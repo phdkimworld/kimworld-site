@@ -230,6 +230,8 @@ profile_map:
   vitd-stuck-search: bone   # 2026-11-28 운영자 "하나 새로 만들어서 바로 올려"(검색어 '비타민D 수치')
   ca-fe-mg-together: energy   # 2026-11-28 운영자 "새로운 롱폼 쇼츠 쓰레드"(마그네슘 4편)
   ca-fe-together-search: energy
+  ca-fe-mg-together2: energy
+  ca-fe-together-search2: energy
   magnesium-type-search2: energy
   omega3-noeffect-search2: blood
   # 첫 주(11-20~21) 성분 이름 slug 편 = 성분 기본 프로필
