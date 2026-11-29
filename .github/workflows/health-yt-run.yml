@@ -82,6 +82,11 @@ jobs:
               GL = re.compile(r"^▶ .*https://health\.drkimworld\.com/guide/([a-z0-9-]+)/\S*$")
               # 2026-11-26 운영자 "제품을 먼저 달고 그 밑에 몰 주소도 달아": "below": {성분: "▶ … 건강몰 링크"} 가 있으면 그 성분 쿠팡 줄 바로 밑에 몰 줄을 넣는다(이미 있으면 그대로)
               BELOW = E.get("below") or {}
+              # 2026-11-29 운영자 "물건을 파는 게 목적 — 링크도 고른 제품 하나로 명확하게": "replace": {옛 쿠팡 검색 링크: 새 '▶ 김박사가 고른 …' 줄} 이면 그 링크가 든 줄을 통째로 바꾼다
+              REPL = E.get("replace") or {}
+              if not all(re.fullmatch(r"https://link\.coupang\.com/a/[A-Za-z0-9]+", o) and isinstance(x, str) and x.startswith("▶ ") and "\n" not in x and len(x) <= 300
+                         and re.search(r"https://link\.coupang\.com/a/[A-Za-z0-9]+$", x) for o, x in REPL.items()):
+                  print("::error::replace 는 {옛 link.coupang.com/a/…: '▶ … https://link.coupang.com/a/…'}"); sys.exit(1)
               if not all(k in AUTO and isinstance(x, str) and x.startswith("▶ ") and "\n" not in x and len(x) <= 300
                          and re.search(r"https://health\.drkimworld\.com/guide/[a-z0-9-]+/\S*$", x) for k, x in BELOW.items()):
                   print("::error::below 는 {성분: '▶ … https://health.drkimworld.com/guide/…'}"); sys.exit(1)
@@ -108,6 +113,9 @@ jobs:
                       m = GL.match(x)
                       if m and m.group(1) in AUTO:
                           L[k] = AUTO[m.group(1)]; hit = True
+                      for o, nl in REPL.items():
+                          if o in L[k] and L[k] != nl:
+                              L[k] = nl; hit = True
                   out = []
                   for k, x in enumerate(L):
                       out.append(x)
