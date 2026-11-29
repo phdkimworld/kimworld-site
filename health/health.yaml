@@ -232,6 +232,8 @@ profile_map:
   ca-fe-together-search: energy
   ca-fe-mg-together2: energy
   ca-fe-together-search2: energy
+  supp-overlap-search: bone
+  vitd-winter-search: bone
   magnesium-type-search2: energy
   omega3-noeffect-search2: blood
   # 첫 주(11-20~21) 성분 이름 slug 편 = 성분 기본 프로필
