@@ -1,0 +1,11 @@
+{
+ "feature": "shared",
+ "run_id": "46235132018",
+ "at": "2026-11-29T06:49:34+00:00",
+ "calls": 1,
+ "usd": 0.0018,
+ "status": "truncated",
+ "out": "/home/runner/work/kimworld-site/kimworld-site/social/llm/tasks/hw-card-46235132018.json",
+ "task": "hw-card",
+ "caller": "healthworld"
+}
