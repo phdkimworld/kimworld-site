@@ -65,7 +65,9 @@ def main():
     x = q[0]
     parts = [p.strip() for p in (x.get("reply") or "").split("\n===\n") if p.strip()]
     if re.search(r"https?://", x["text"]) or any(re.search(r"https?://", p) for p in parts[:-1]) or \
-       any(not LINK_OK.match(u) for u in re.findall(r"https?://\S+", parts[-1] if parts else "")) or len(x["text"]) > 500 or any(len(p) > 500 for p in parts):
+       any(not LINK_OK.match(u) for u in re.findall(r"https?://\S+", parts[-1] if parts else "")) or len(x["text"]) > 500 or any(len(p) > 500 for p in parts) or \
+       len(x["text"]) > 110 or len(x["text"].splitlines()) > 3 or len(parts) > 2 or SIG in x["text"]:
+        # 11-30 Threads 25개 점검(제미나이): 3줄·100자 이하 원글 중앙값 136뷰 vs 그보다 긴 글 38뷰, 4~6단 자기 답글은 몰 링크 전 이탈 → 원글 110자·3줄, 답글 2개까지
         print(f"::error::{x.get('slug')} 형식 위반 — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); return 1
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
