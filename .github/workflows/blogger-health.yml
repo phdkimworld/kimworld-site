@@ -1,0 +1,51 @@
+# 건강월드 블로그(블로그 ID 5216010826772531467, 2026-11-29 운영자 "블로거도 api 받아와")
+# 주식 리포트 블로그(blogger.yml, 7073807355015585186)와 같은 Google 갱신 토큰(BLOGGER_REFRESH_TOKEN, 범위 blogger)을 쓴다.
+# check: 블로그 이름·주소·글 수만 주석(게시 안 함). 게시 통로는 운영자가 용도를 정한 뒤 붙인다.
+name: Blogger health (건강월드 블로그)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check"
+        required: true
+        default: check
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GOOGLE_CLIENT_ID: "385980026755-sdef5j26m2kk509tuiec56s3099jc8av.apps.googleusercontent.com"   # drkimworld web 클라이언트(공개값)
+      BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+      HEALTH_BLOG_ID: "5216010826772531467"
+    steps:
+      - name: Check access
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          tok = None
+          for sec in (os.environ.get("BLOGGER_CLIENT_SECRET"), os.environ.get("GOOGLE_CLIENT_SECRET")):
+              if not sec: continue
+              try:
+                  d = urllib.parse.urlencode({"client_id": os.environ["GOOGLE_CLIENT_ID"], "client_secret": sec,
+                      "refresh_token": os.environ["BLOGGER_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+                  tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d, timeout=30))["access_token"]; break
+              except Exception as e:
+                  print(f"::warning::토큰 받기 실패: {str(e)[:80]}")
+          if not tok:
+              print("::error::Blogger 토큰 없음 — 갱신 토큰 재발급 필요(docs/blogger-guide.md)"); raise SystemExit(1)
+          print(f"::add-mask::{tok}")
+          bid = os.environ["HEALTH_BLOG_ID"]
+          try:
+              r = urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}", headers={"Authorization": f"Bearer {tok}"}), timeout=30)
+              b = json.load(r)
+              print(f"::notice::접근 가능: {b.get('name')} {b.get('url')} 글 {b.get('posts', {}).get('totalItems')}")
+          except urllib.error.HTTPError as e:
+              print(f"::error::건강 블로그 접근 실패 HTTP {e.code} — 이 블로그가 기존 토큰의 Google 계정 소유가 아니면 그 계정을 블로그 작성자(관리자)로 초대하거나 새 토큰 필요"); raise SystemExit(1)
+          PY
