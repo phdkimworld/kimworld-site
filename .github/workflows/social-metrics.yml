@@ -1,0 +1,24 @@
+# 건강 채널 SNS 게시물별 성과 → 릴리스 hw-2026-11-20 자산 social_metrics.json (2026-11-30, scripts/social_metrics.py)
+# 공개 게시물의 공개 지표(조회·좋아요·답글·공유)만. 운영 세션이 읽어 구글 드라이브 점검 자료(제미나이·Duet용)에 넣는다.
+name: Social metrics (건강 채널)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch
+        env:
+          TH: ${{ secrets.DRKIM_THREADS_ACCESS_TOKEN }}
+          IG: ${{ secrets.HEALTH_IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/social_metrics.py
+          gh release upload hw-2026-11-20 social_metrics.json --clobber -R "$GITHUB_REPOSITORY"
