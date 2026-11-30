@@ -1,0 +1,26 @@
+# 라벨 비교표용 쿠팡 상품 찾기(2026-11-30) → 릴리스 hw-2026-11-20 자산 compare_lookup.json. 한 번에 검색 5회까지(쿠팡 시간당 10회 한도 공유).
+name: Compare lookup (건강몰 비교표)
+on:
+  workflow_dispatch:
+    inputs:
+      lookup:
+        description: "성분|검색어;성분|검색어 (최대 5)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyyaml
+      - name: Lookup
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          LOOKUP: ${{ inputs.lookup }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/compare_lookup.py
+          gh release upload hw-2026-11-20 compare_lookup.json --clobber -R "$GITHUB_REPOSITORY"
