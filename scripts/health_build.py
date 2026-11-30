@@ -451,7 +451,8 @@ def funnel(c: dict, *slots: str) -> str:
     return ""
 
 
-def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None) -> str:
+def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
+         og_title: str | None = None, og_img: str = "home") -> str:
     depth = path.count("/")
     up = "../" * depth
     base = c["url"].rstrip("/")
@@ -472,7 +473,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     upd = esc(cat.get("updated") or "")
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
@@ -773,6 +774,10 @@ def build(c: dict, cat: dict, out: Path) -> int:
     base = c["url"].rstrip("/")
     today = dt.datetime.now(KST).date().isoformat()
     w = lambda rel, s: ((out / rel).parent.mkdir(parents=True, exist_ok=True), (out / rel).write_text(s, encoding="utf-8"))
+    # 링크 미리보기 그림(scripts/health_og.py 가 만든 health/og/*.png)
+    (out / "og").mkdir(parents=True, exist_ok=True)
+    for png in (Path(__file__).resolve().parent.parent / "health/og").glob("*.png"):
+        (out / "og" / png.name).write_bytes(png.read_bytes())
     guides = c.get("guides") or []
     res = load_research(today=today)
     cat = {**cat, "has_research": bool(res)}
@@ -822,7 +827,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
                   {"@type": "ListItem", "position": 1, "name": "홈", "item": base + "/"},
                   {"@type": "ListItem", "position": 2, "name": "성분 가이드", "item": base + "/guide/"},
                   {"@type": "ListItem", "position": 3, "name": g["name"], "item": base + "/" + p}]}]
-        w(p + "index.html", page(c, cat, title, body, p, desc, g["slug"], ld=ld))
+        # 11-30 제미나이: og:title 은 짧게 클릭 명분(1알당 값 비교)부터, 검색용 <title> 은 그대로
+        w(p + "index.html", page(c, cat, title, body, p, desc, g["slug"], ld=ld, og_title=f"{g['name']} 뒷면·1알당 값 비교 ({g['og_key']})" if g.get("og_key") else None,
+                                  og_img=g["slug"] if (Path(__file__).resolve().parent.parent / f"health/og/{g['slug']}.png").exists() else "home"))
         seen = [x.get("seen", "") for x in (cat.get("products") or {}).get(g["slug"]) or []]
         lastmod[p] = max([g["verified"]] + seen)
     research_pages(c, cat, res, base, org, w, lastmod)

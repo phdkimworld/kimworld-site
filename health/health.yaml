@@ -250,6 +250,7 @@ profile_map:
 guide_profile: {omega3: blood, coq10: blood, lutein: eye, red-ginseng: energy, magnesium: energy, vitamin-d: bone, probiotics: gut, milk-thistle: liver, saw-palmetto: male, vitamin-c: immune}
 guides:
   - slug: omega3
+    og_key: "EPA+DHA 0.5~2g"
     name: "오메가3"
     aka: "EPA 및 DHA 함유 유지"
     keyword: "오메가3"
@@ -277,6 +278,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: lutein
+    og_key: "루테인 10~20mg"
     name: "루테인"
     aka: "마리골드꽃추출물"
     keyword: "루테인"
@@ -301,6 +303,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: milk-thistle
+    og_key: "실리마린 130mg"
     name: "밀크씨슬"
     aka: "밀크씨슬(카르두스 마리아누스) 추출물"
     keyword: "밀크씨슬"
@@ -322,6 +325,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: coq10
+    og_key: "하루 90~100mg"
     name: "코엔자임Q10"
     aka: "코큐텐"
     keyword: "코엔자임Q10"
@@ -345,6 +349,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: saw-palmetto
+    og_key: "로르산 함량"
     name: "쏘팔메토"
     aka: "쏘팔메토 열매 추출물"
     keyword: "쏘팔메토"
@@ -367,6 +372,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: red-ginseng
+    og_key: "진세노사이드"
     name: "홍삼"
     aka: "홍삼(진세노사이드)"
     keyword: "홍삼"
@@ -393,6 +399,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: probiotics
+    og_key: "보장균수"
     name: "프로바이오틱스"
     aka: "유산균"
     keyword: "프로바이오틱스 유산균"
@@ -417,6 +424,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: magnesium
+    og_key: "94.5~250mg"
     compare:   # 2026-11-30 라벨 비교표 MVP(30일 계획). 확인한 값만 — 국내는 운영자 촬영 사진, 직구는 제조사·아이허브 라벨. 가격·쿠팡 링크는 다음에.
       date: "2026-11-30"
       rows:
@@ -446,6 +454,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: vitamin-d
+    og_key: "상한 4,000IU"
     name: "비타민D"
     aka: "비타민D(영양소)"
     keyword: "비타민D"
@@ -467,6 +476,7 @@ guides:
     verified: "2026-11-19"
 
   - slug: vitamin-c
+    og_key: "30~1,000mg"
     name: "비타민C"
     aka: "비타민C(영양소)"
     keyword: "비타민C"

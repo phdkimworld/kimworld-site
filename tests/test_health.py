@@ -17,6 +17,7 @@ def main() -> int:
     test_research_pages()
     test_unit_price_and_dedupe()
     test_compare_box()
+    test_og_image()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -165,6 +166,18 @@ def test_compare_box():
                                                     "daily": "약 120원", "memo": "2정 기준", "url": "https://link.coupang.com/a/x"}]}
     h = hb.compare_box({}, g)
     assert 'rel="sponsored nofollow noopener"' in h and "추천·보증이 아닙니다" in h and "2026-12-01" in h
+
+
+def test_og_image():
+    """11-30 링크 미리보기: 모든 페이지에 og:image(1200x630), 성분 가이드는 짧은 og:title·성분별 그림."""
+    h = hb.page({"name": "김박사 건강몰", "url": "https://h.example/", "tagline": "t"}, {}, "긴 제목", "", "guide/milk-thistle/", "d",
+                og_title="밀크씨슬 뒷면·1알당 값 비교 (실리마린 130mg)", og_img="milk-thistle")
+    assert 'og:image" content="https://h.example/og/milk-thistle.png?v=1"' in h and 'og:title" content="밀크씨슬 뒷면' in h and "<title>긴 제목</title>" in h
+    import yaml
+    c = yaml.safe_load((ROOT / "health/health.yaml").read_text(encoding="utf-8"))
+    for g in c["guides"]:
+        assert g.get("og_key") and (ROOT / f"health/og/{g['slug']}.png").exists(), g["slug"]
+    assert (ROOT / "health/og/home.png").exists()
 
 
 if __name__ == "__main__":
