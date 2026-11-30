@@ -25,8 +25,9 @@ def call(method, path, params):
         return json.loads(r.read() or b"{}")
 
 
-def pub(text, reply_to=None, topic=None):
-    p = {"media_type": "TEXT", "text": text}
+def pub(text, reply_to=None, topic=None, image=None):
+    # 11-30: 비교표·성분표 이미지형(저장·리포스트가 가장 많은 포맷) — static/social/health/ 아래 그림을 첫 글에 한 장
+    p = {"media_type": "IMAGE", "image_url": "https://drkimworld.com/" + image, "text": text} if image else {"media_type": "TEXT", "text": text}
     if reply_to:
         p["reply_to_id"] = reply_to
     if topic:
@@ -48,7 +49,10 @@ def main():
         print(f"::error::{x.get('slug')} 형식 위반 — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); return 1
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
-    root = pub(text, topic=re.sub(r"[^0-9A-Za-z가-힣]", "", x.get("topic", ""))[:50] or None)
+    img = x.get("image")
+    if img and not (img.startswith("static/social/health/") and (ROOT / img).exists()):
+        print(f"::warning::{x.get('slug')} 그림 없음 {img} — 글만"); img = None
+    root = pub(text, image=img, topic=re.sub(r"[^0-9A-Za-z가-힣]", "", x.get("topic", ""))[:50] or None)
     prev = root; ids = [root]
     for p in parts:
         time.sleep(4); prev = pub(p, reply_to=prev); ids.append(prev)
