@@ -4,17 +4,10 @@ name: Threads drkimworld scheduled post (건강월드 정시 게시)
 # 대기열 social/threads_health/queue.json 은 세션이 채운다(공용 API 초안 + 검사). 비면 아무것도 안 함. 값은 출력하지 않는다.
 on:
   schedule:
-    # 11-29 운영자 "쓰레드는 10개 데일리": 하루 10번(KST) — 아침 피크 4·점심 1·저녁 피크 5
-    - cron: "37 21 * * *"   # 06:37 KST
-    - cron: "27 22 * * *"   # 07:27 KST
-    - cron: "17 23 * * *"   # 08:17 KST
-    - cron: "57 23 * * *"   # 08:57 KST
-    - cron: "27 3 * * *"    # 12:27 KST
-    - cron: "47 9 * * *"    # 18:47 KST
-    - cron: "17 11 * * *"   # 20:17 KST
-    - cron: "7 12 * * *"    # 21:07 KST
-    - cron: "17 13 * * *"   # 22:17 KST
-    - cron: "7 14 * * *"    # 23:07 KST
+    # 11-30 운영자 "알아서 판단해서 결정"(Threads 벤치마크: 하루 2~3개, 출근·점심·저녁 분산, 질 > 양) — 10번에서 3번으로
+    - cron: "11 23 * * *"   # 08:11 KST
+    - cron: "23 3 * * *"    # 12:23 KST
+    - cron: "41 11 * * *"   # 20:41 KST
   workflow_dispatch:
     inputs:
       delete_slug:
