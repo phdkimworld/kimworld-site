@@ -15,7 +15,12 @@ on:
     - cron: "7 12 * * *"    # 21:07 KST
     - cron: "17 13 * * *"   # 22:17 KST
     - cron: "7 14 * * *"    # 23:07 KST
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      delete_slug:
+        description: "이 slug 글을 지움(11-30 '지우고 다시'). 비우면 평소처럼 게시"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -30,6 +35,7 @@ jobs:
     timeout-minutes: 10
     env:
       DRKIM_THREADS_ACCESS_TOKEN: ${{ secrets.DRKIM_THREADS_ACCESS_TOKEN }}
+      DELETE_SLUG: ${{ github.event.inputs.delete_slug }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

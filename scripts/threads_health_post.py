@@ -20,7 +20,8 @@ LINK_OK = re.compile(r"https://(link\.coupang\.com/a/|health\.drkimworld\.com/)"
 
 def call(method, path, params):
     q = urllib.parse.urlencode(dict(params, access_token=TOK))
-    req = urllib.request.Request(f"{API}/{path}?{q}" if method == "GET" else f"{API}/{path}", data=None if method == "GET" else q.encode(), method=method)
+    qs = method in ("GET", "DELETE")
+    req = urllib.request.Request(f"{API}/{path}?{q}" if qs else f"{API}/{path}", data=None if qs else q.encode(), method=method)
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read() or b"{}")
 
@@ -36,9 +37,28 @@ def pub(text, reply_to=None, topic=None, image=None):
     return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
 
 
+def delete(slug):
+    """11-30 운영자 "지우고 다시": posted.json 에 적힌 그 글(원글·이어지는 글·첫 댓글)을 지운다. 이 계정 글만."""
+    done = json.loads(P.read_text()) if P.exists() else []
+    hit = [d for d in done if d.get("slug") == slug and not d.get("deleted")]
+    if not hit:
+        print(f"::error::{slug} 게시 기록 없음"); return 1
+    for d in hit:
+        for mid in [d.get("first_comment")] + list(reversed(d.get("parts", []))) + [d["root"]]:
+            if mid:
+                try: call("DELETE", mid, {}); time.sleep(2)
+                except Exception as e: print(f"::warning::{mid} 지우기 실패 {str(e)[:80]}")
+        d["deleted"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    P.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
+    Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{P.relative_to(ROOT)}\n")
+    print(f"::notice::지움 {slug}"); return 0
+
+
 def main():
     if not TOK:
         print("::notice::토큰 없음 — 건너뜀"); return 0
+    if os.environ.get("DELETE_SLUG"):
+        return delete(os.environ["DELETE_SLUG"].strip())
     q = json.loads(Q.read_text()) if Q.exists() else []
     if not q:
         print("::notice::대기열 비어 있음"); return 0
