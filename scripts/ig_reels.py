@@ -18,7 +18,7 @@ UID = os.environ.get("HEALTH_IG_USER_ID", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "phdkimworld/kimworld-site")
 TAG = os.environ.get("TAG", "")
 MODE = os.environ.get("MODE", "check")
-MAX = int(os.environ.get("MAX", "2") or 2)
+MAX = int(os.environ.get("MAX", "1") or 1)  # 11-30 하루 1편(몰아 올리기 금지)
 ONLY = os.environ.get("ONLY", "").strip()
 
 
