@@ -123,6 +123,18 @@ def gclean(c: dict, g: dict, items: list[dict]) -> list[dict]:
     그리고 prefer 낱말이 든 상품을 앞으로(예: rTG·EPA·DHA 고함량). 2026-11-21 운영자 '제품도 신경써서 찾아놓고'."""
     # not_supplement(2026-11-24 운영자 "제품이 그 설명에 정확히 충족하는지 확실히"): 반려동물 간식·요거트·음료처럼 영양제가 아닌 상품은 모든 가이드에서 뺀다
     out = clean(items, (c.get("drop_words") or []) + (c.get("not_supplement") or []) + (g.get("exclude") or []), g.get("match") or [g["name"]])
+    # 2026-11-29 외부 점검: 같은 상품의 12박스·6박스·2박스가 3칸, 물티슈 끼워팔기, 26만 원 1년치 묶음이 맨 앞 → 클릭 급락.
+    # 끼워팔기 낱말·묶음 상한(bundle_max, 기본 80,000원) 넘는 것은 빼고, 이름 앞 두 낱말(브랜드+제품)이 같으면 더 싼 하나만.
+    spam = c.get("bundle_words") or ["물티슈", "증정", "쇼핑백", "사은품", "+ 물티슈"]
+    cap = int(c.get("bundle_max") or 80000)
+    out = [p for p in out if not any(w in p.get("name", "") for w in spam) and not (p.get("price") and p["price"] > cap)]
+    key = lambda p: " ".join(re.sub(r"[^0-9A-Za-z가-힣 ]", " ", p.get("name", "")).split()[:2]).lower()
+    best = {}
+    for p in out:
+        k = key(p)
+        if k not in best or (p.get("price") or 1e12) < (best[k].get("price") or 1e12):
+            best[k] = p
+    out = [p for p in out if best.get(key(p)) is p]
     pref = [w.lower() for w in g.get("prefer") or []]
     if pref:
         out.sort(key=lambda p: -sum(w in p.get("name", "").lower() for w in pref))
@@ -368,15 +380,23 @@ UNIT = re.compile(r'(\d{2,4})\s*(캡슐|소프트젤|정|포|알|스틱|개입|T
 
 
 def unit_price(p: dict) -> int | None:
-    """상품명에 적힌 개수(예: '180캡슐', '60정, 1개')로 1알(1포)당 값 — 참고값. 묶음(곽·박스·세트·N개)이 섞여 개수가 애매하면 None
-    (틀린 값을 보이느니 안 보인다, 2026-11-22 판매 강화)"""
+    """상품명에 적힌 개수로 1알(1포)당 값 — 참고값. 틀린 값을 보이느니 안 보인다(2026-11-22).
+    2026-11-29 외부 점검: '오메가3 1000 소프트젤'의 1000(함량)을 1,000알로 읽어 1알 21원이 뜸 → 400 넘는 수는 개수로 안 봄.
+    '30캡슐 2박스'·'60정 x 2개'·'180정, 3개'처럼 묶음 수가 하나로 분명하면 곱한다(전엔 비움)."""
     n = p.get("name", ""); m = UNIT.findall(n)
     if len(m) != 1 or not p.get("price"):
         return None
-    if re.search(r'곽|박스|세트|개월|[x×]\s*\d', n) or any(int(k) > 1 for k in re.findall(r'(\d+)\s*개(?!입|월)', n)):
-        return None
     cnt = int(m[0][0])
-    return round(p["price"] / cnt) if cnt >= 10 else None
+    if not 10 <= cnt <= 400:
+        return None
+    if re.search(r'세트|개월', n):
+        return None
+    mult = {int(a or b) for a, b in re.findall(r'[x×]\s*(\d+)|(\d+)\s*(?:박스|곽|팩|병|통|개(?!입|월))', n)} - {cnt}
+    mult.discard(1)
+    if len(mult) > 1 or any(k > 12 for k in mult):
+        return None
+    total = cnt * (mult.pop() if mult else 1)
+    return round(p["price"] / total)
 
 
 def card(p: dict, low: bool = False) -> str:
@@ -414,7 +434,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     nav = [f'<a href="{up}" class="{"on" if on == "home" else ""}">홈</a>', f'<a href="{up}guide/" class="{"on" if on == "guide" else ""}">성분 가이드</a>']
     if cat.get("has_research"):
         nav.append(f'<a href="{up}research/" class="{"on" if on == "research" else ""}">논문 정리</a>')
-    nav += [f'<a href="{up}guide/{g["slug"]}/" class="{"on" if on == g["slug"] else ""}">{esc(g["name"])}</a>' for g in c.get("guides") or []]
+    # 2026-11-29 외부 점검: 성분 10개를 한 줄에 넣다 휴대폰에서 잘림 → 상단은 홈·성분 가이드·논문 정리(·베스트)만, 성분은 가이드 허브·칩에서
     if cat.get("best_shown"):
         nav.append(f'<a href="{up}best/" class="{"on" if on == "best" else ""}">건강식품 베스트</a>')
     v = c.get("verification") or {}
@@ -469,7 +489,7 @@ def profile_box(c: dict, g: dict) -> str:
         steps = "".join(f"<li>{esc(x)}</li>" for x in pr.get("steps") or [])
         nxt = "".join(f'<a class="{"cur" if s == g["slug"] else ""}" href="../{s}/" onclick="hmEv&&hmEv(\'pf-next\')">{esc(gname(c, s))}</a>' for s in pr.get("guides") or [])
         q = (f'<div class="pq" data-food="{esc(pr.get("food", "음식"))}"><p>1분 자가 점검 ① 지금 드시는 약이 있나요?</p><button data-q="1" data-a="y">예</button><button data-q="1" data-a="n">아니요</button>'
-             f'<p>② {esc(pr.get("food", "음식"))}을(를) 자주 드시나요?</p><button data-q="2" data-a="y">예</button><button data-q="2" data-a="n">아니요</button>'
+             f'<p>② {esc(pr.get("food", "음식"))}{"을" if (ord(pr.get("food", "음식")[-1]) - 0xAC00) % 28 else "를"} 자주 드시나요?</p><button data-q="2" data-a="y">예</button><button data-q="2" data-a="n">아니요</button>'
              '<p>③ 고를 때 가장 중요한 것은?</p><button data-q="3" data-a="dose">기준에 맞는 함량</button><button data-q="3" data-a="unit">1알당 값</button><button data-q="3" data-a="fast">빠른 배송</button>'
              '<div class="res"></div></div>')
         attr = ' data-def="1"' if code == dflt else " hidden"
@@ -515,7 +535,7 @@ q.querySelectorAll('button').forEach(function(b){b.addEventListener('click',func
 q.querySelectorAll('button[data-q="'+n+'"]').forEach(function(x){x.classList.toggle('on',x===b)});E('q'+n+'-'+a);
 var t=[];if(A[1]==='y')t.push('드시는 약이 있다면 <a href="#cautions">섭취 시 주의사항</a>을 먼저 보고 의사·약사와 상담하세요.');
 if(A[2]==='y')t.push(food+'(으)로 들어오는 양이 있으니, 함께 생각해 1일 섭취량 기준 범위 안에서 고르세요.');if(A[2]==='n')t.push('음식으로 들어오는 양이 적다면, 먼저 식단을 늘려 보고 보충은 1일 섭취량 기준 범위 안인지 확인하세요.');
-if(A[3]){sortBy(A[3]==='dose'?'base':A[3]);t.push(A[3]==='dose'?'<a href="#fn">식약처 기준 표</a>의 1일 섭취량과 상품 표시사항의 함량을 비교하세요.':A[3]==='unit'?'아래 제품을 1알당 값이 낮은 순으로 바꿔 두었습니다.':'아래 제품을 로켓배송만 남겨 두었습니다.');
+if(A[3]){sortBy(A[3]==='dose'?'base':A[3]);t.push(A[3]==='dose'?'<a href="#fn">식약처 기준 표</a>의 1일 섭취량과 상품 표시사항의 함량을 비교하세요.':A[3]==='unit'?'아래 제품을 1알당 값이 낮은 순으로 바꿔 두었습니다.':'아래 제품을 로켓배송만 남겨 두었습니다.');if(A[3]!=='dose'){var it=document.getElementById('items');if(it)setTimeout(function(){it.scrollIntoView({behavior:'smooth'})},600)}
 t.push('<a class="btn" href="#items">제품 비교 보기 ↓</a>')}
 if(A[1]&&A[2]&&A[3]&&!q.dataset.done){q.dataset.done=1;E('quiz-done')}r.innerHTML=t.join('<br>');r.classList.toggle('on',t.length>0)})})});
 }catch(e){}})();</script>"""
