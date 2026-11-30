@@ -693,23 +693,26 @@ def naver_page(c: dict, cat: dict, w, root: Path) -> int:
         items.append({"id": f.stem, "title": title, "body": body, "pics": ["https://drkimworld.com/" + x for x in pics], "url": link})
     cards = "".join(
         f'<section class="nv" data-id="{esc(x["id"])}"><h2>{esc(x["title"])}</h2><p class="note">{esc(x["id"])} · {len(x["body"])}자</p>'
-        f'<div class="nb"><button data-a="share">네이버 블로그로 보내기</button><button data-a="t">제목 복사</button><button data-a="b">본문 복사</button>'
+        f'<div class="nb"><button data-a="share">① 사진 보내기(본문 자동 복사)</button><button data-a="txt">글만 보내기</button><button data-a="t">제목 복사</button><button data-a="b">본문 복사</button>'
         f'<a class="btn" href="https://m.blog.naver.com/PostWriteForm.naver">글쓰기 열기</a><button data-a="done">발행했어요</button></div>'
         + (f'<p class="note">사진 {len(x["pics"])}장 — 공유에 안 붙으면 길게 눌러 저장 후 글쓰기에서 넣기</p><div class="ph">' + "".join(f'<a href="{esc(u)}" download><img src="{esc(u)}" alt="" loading="lazy"></a>' for u in x["pics"]) + "</div>" if x["pics"] else "")
         + f'<details><summary>본문 보기</summary><pre>{esc(x["body"])}</pre></details></section>' for x in items) or "<p>보낼 초안이 없습니다.</p>"
     js = ("<script>var D=" + json.dumps({x["id"]: x for x in items}, ensure_ascii=False).replace("</", "<\\/") + ";"
           "function cp(t,b){navigator.clipboard.writeText(t).then(function(){b.textContent='복사됨 ✓'})}"
           # 사진(파일)+제목+본문+링크를 한 번에 공유. 파일 공유가 안 되는 기기는 글+링크만.
-          "async function share(x,b){var d={title:x.title,text:x.title+'\\n\\n'+x.body};if(x.url)d.url=x.url;"
-          "try{if(x.pics&&x.pics.length&&navigator.canShare){var fs=await Promise.all(x.pics.map(async function(u,i){var r=await fetch(u);var bl=await r.blob();return new File([bl],x.id+'-'+(i+1)+'.png',{type:'image/png'})}));"
-          "if(navigator.canShare({files:fs})){d.files=fs}}}catch(e){}"
-          "if(navigator.share){navigator.share(d).catch(function(){})}else cp(d.text,b)}"
+          # 11-30 운영자 "이미지만 붙고 본문은 안 가": 네이버 앱은 파일을 받으면 글을 버림 → 본문을 먼저 클립보드에 복사하고 사진만 공유(글쓰기 화면에서 길게 눌러 붙여넣기).
+          # 사진은 페이지 열 때 미리 받아 둔다(공유는 누른 직후여야 함). '글만 보내기'는 제목·본문·링크만.
+          "var PF={};Object.keys(D).forEach(function(k){var x=D[k];if(x.pics&&x.pics.length)Promise.all(x.pics.map(function(u,i){return fetch(u).then(function(r){return r.blob()}).then(function(bl){return new File([bl],x.id+'-'+(i+1)+'.png',{type:'image/png'})})})).then(function(fs){PF[k]=fs}).catch(function(){})});"
+          "function share(x,b,textOnly){var t=x.title+'\\n\\n'+x.body;var fs=PF[x.id];"
+          "if(!textOnly&&fs&&navigator.canShare&&navigator.canShare({files:fs})){try{navigator.clipboard.writeText(t)}catch(e){}"
+          "b.textContent='본문 복사됨 → 글쓰기에서 붙여넣기';navigator.share({files:fs}).catch(function(){});return}"
+          "var d={title:x.title,text:t};if(x.url)d.url=x.url;if(navigator.share){navigator.share(d).catch(function(){})}else cp(t,b)}"
           "document.querySelectorAll('.nv').forEach(function(s){var x=D[s.dataset.id];try{if(localStorage.getItem('nv_'+x.id))s.classList.add('dn')}catch(e){}"
           "s.querySelectorAll('button').forEach(function(b){b.onclick=function(){var a=b.dataset.a;"
-          "if(a==='share'){share(x,b)}"
+          "if(a==='share'){share(x,b,false)}else if(a==='txt'){share(x,b,true)}"
           "else if(a==='t')cp(x.title,b);else if(a==='b')cp(x.body,b);else if(a==='done'){try{localStorage.setItem('nv_'+x.id,'1')}catch(e){}s.classList.add('dn')}}})});</script>")
     css = "<style>.nv{border:2px solid #111;padding:12px;margin:14px 0}.nv.dn{opacity:.4}.nb{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.nb button,.nb .btn{padding:10px 12px;font-size:15px}.nv pre{white-space:pre-wrap;font:inherit}.ph{display:flex;gap:6px;overflow-x:auto}.ph img{width:110px;border:1px solid #ccc}</style>"
-    body = (css + '<h1 class="t">네이버 블로그 보내기</h1><p class="note">운영자용. ① 네이버 블로그로 보내기 → 공유 목록에서 \'네이버 블로그\' → 발행. '
+    body = (css + '<h1 class="t">네이버 블로그 보내기</h1><p class="note">운영자용. ① 사진 보내기 → 공유 목록에서 \'네이버 블로그\' → 글쓰기 화면 본문 자리를 길게 눌러 붙여넣기(본문은 이미 복사됨) → 발행. '
             '공유 목록에 없으면 ② 제목 복사·본문 복사 → 글쓰기 열기에 붙여넣기. 하루 1~2편.</p>' + cards + js)
     w("n/index.html", page(c, cat, "네이버 블로그 보내기", body, "n/", "운영자용", noindex=True))
     return len(items)
