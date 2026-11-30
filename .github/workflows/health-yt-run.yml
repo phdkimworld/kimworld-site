@@ -72,7 +72,8 @@ jobs:
               # 2026-11-26 운영자 "영상에도 그냥 다 제품 링크를 달아": 채널의 모든 영상에서 몰 가이드 링크가 든 '▶ ' 줄(설명란, comments=true면 채널 자신의 댓글도)을
               # 그 가이드 성분의 쿠팡 줄로. 이미 바뀐 영상은 건너뛰고, 할당량이 끝나면 멈춘다(다시 돌리면 이어서).
               AUTO = E["auto"]; DO_C = bool(E.get("comments"))
-              if not AUTO or not all(re.fullmatch(r"[a-z0-9-]+", k) and isinstance(x, str) and x.startswith("▶ ") and "\n" not in x and len(x) <= 300
+              # {"auto":{}, "dedupe":true, "comments":true}: 바꾸지 않고 중복 '▶ ' 줄만 정리
+              if (not AUTO and not E.get("dedupe")) or not all(re.fullmatch(r"[a-z0-9-]+", k) and isinstance(x, str) and x.startswith("▶ ") and "\n" not in x and len(x) <= 300
                                      and re.search(r"https://link\.coupang\.com/a/[A-Za-z0-9]+$", x) for k, x in AUTO.items()):
                   print("::error::auto 는 {성분: '▶ … https://link.coupang.com/a/…'}"); sys.exit(1)
               from googleapiclient.errors import HttpError
@@ -111,7 +112,8 @@ jobs:
                   L = text.split("\n"); hit = False
                   for k, x in enumerate(L):
                       m = GL.match(x)
-                      if m and m.group(1) in AUTO:
+                      # 쿠팡 줄 바로 밑의 몰 줄(BELOW)은 그대로 둔다 — 바꾸면 실행마다 쿠팡+몰 쌍이 하나씩 늘었다(11-29 발견)
+                      if m and m.group(1) in AUTO and not (k > 0 and "link.coupang.com" in L[k - 1]):
                           L[k] = AUTO[m.group(1)]; hit = True
                       for o, nl in REPL.items():
                           if o in L[k] and L[k] != nl:
@@ -122,7 +124,12 @@ jobs:
                       for ing, cl in AUTO.items():
                           if x == cl and ing in BELOW and not (k + 1 < len(L) and "health.drkimworld.com/guide/" in L[k + 1]):
                               out.append(BELOW[ing].replace("utm_medium=desc", f"utm_medium={medium}")); hit = True
-                  return ("\n".join(out) if hit else None)
+                  seen = set(); out2 = []  # 같은 '▶ ' 줄이 두 번 이상이면 처음 것만(이미 늘어난 설명란 정리)
+                  for x in out:
+                      if x.startswith("▶ ") and x in seen:
+                          hit = True; continue
+                      seen.add(x); out2.append(x)
+                  return ("\n".join(out2) if hit else None)
               try:
                   for j in range(0, len(ids), 50):
                       for v in yt.videos().list(part="snippet", id=",".join(ids[j:j + 50])).execute().get("items", []):
