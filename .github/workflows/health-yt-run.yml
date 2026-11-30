@@ -114,7 +114,8 @@ jobs:
                   for k, x in enumerate(L):
                       m = GL.match(x)
                       # 쿠팡 줄 바로 밑의 몰 줄(BELOW)은 그대로 둔다 — 바꾸면 실행마다 쿠팡+몰 쌍이 하나씩 늘었다(11-29 발견)
-                      if m and m.group(1) in AUTO and not (k > 0 and "link.coupang.com" in L[k - 1]):
+                      # 11-30: 몰 줄이 쿠팡 줄 바로 위(mall_first)여도 그대로 둔다
+                      if m and m.group(1) in AUTO and not (k > 0 and "link.coupang.com" in L[k - 1]) and not (k + 1 < len(L) and "link.coupang.com" in L[k + 1]):
                           L[k] = AUTO[m.group(1)]; hit = True
                       for o, nl in REPL.items():
                           if o in L[k] and L[k] != nl:
@@ -123,13 +124,18 @@ jobs:
                   for k, x in enumerate(L):
                       out.append(x)
                       for ing, cl in AUTO.items():
-                          if x == cl and ing in BELOW and not (k + 1 < len(L) and "health.drkimworld.com/guide/" in L[k + 1]):
+                          if x == cl and ing in BELOW and not (k + 1 < len(L) and "health.drkimworld.com/guide/" in L[k + 1]) and not (k > 0 and "health.drkimworld.com/guide/" in L[k - 1]):
                               out.append(BELOW[ing].replace("utm_medium=desc", f"utm_medium={medium}")); hit = True
                   seen = set(); out2 = []  # 같은 '▶ ' 줄이 두 번 이상이면 처음 것만(이미 늘어난 설명란 정리)
                   for x in out:
                       if x.startswith("▶ ") and x in seen:
                           hit = True; continue
                       seen.add(x); out2.append(x)
+                  # 11-30 제미나이 점검: 롱폼 음성은 "비교표는 설명란 첫 줄"인데 첫 줄이 쿠팡 → {"mall_first": true} 면 쿠팡 줄 바로 밑 몰 줄을 위로
+                  if E.get("mall_first"):
+                      for k in range(len(out2) - 1):
+                          if "link.coupang.com" in out2[k] and "health.drkimworld.com/guide/" in out2[k + 1]:
+                              out2[k], out2[k + 1] = out2[k + 1], out2[k]; hit = True
                   return ("\n".join(out2) if hit else None)
               try:
                   for j in range(0, len(ids), 50):
