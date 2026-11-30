@@ -138,6 +138,25 @@ jobs:
                           if sn["channelId"] != CH or DISC not in sn.get("description", "").split("\n")[0]:
                               skip += 1; continue
                           nd_ = swap(sn["description"])
+                          # 11-30 외부 평가(ArRR4HRuRe0): "video_edits": {영상id: [[옛 문구, 새 문구], ...]} — 그 영상 설명란만 문구 교체(챕터 시간·링크 순서)
+                          for o_, n_ in (E.get("video_edits") or {}).get(v["id"], []):
+                              cur = nd_ or sn["description"]
+                              # 같은 링크만 자리를 바꿀 수 있다(새 링크 추가 금지)
+                              if isinstance(o_, str) and isinstance(n_, str) and o_ and o_ in cur and sorted(re.findall(r"https?://\S+", n_)) == sorted(re.findall(r"https?://\S+", o_)):
+                                  nd_ = cur.replace(o_, n_, 1)
+                          # 11-30 평가(2h-hsiDAB7I·ArRR4HRuRe0): 영상이 "설명란 첫 링크 = 비교표"라고 말함 → "mall_first": true 면 쿠팡 ▶줄 바로 밑 몰 ▶줄을 위로
+                          if E.get("mall_first"):
+                              Lm = (nd_ or sn["description"]).split("\n"); sw = False
+                              for k in range(len(Lm) - 1):
+                                  if Lm[k].startswith("▶ ") and "link.coupang.com" in Lm[k] and Lm[k + 1].startswith("▶ ") and "health.drkimworld.com/guide/" in Lm[k + 1]:
+                                      Lm[k], Lm[k + 1] = Lm[k + 1], Lm[k]; sw = True
+                              if sw: nd_ = "\n".join(Lm)
+                          # "video_chapters": {영상id: "0:00 …\n0:41 …"} — 챕터가 없는 설명란에만, 첫 빈 줄 뒤에 넣는다(링크 없는 글만)
+                          chp = (E.get("video_chapters") or {}).get(v["id"])
+                          if isinstance(chp, str) and chp.startswith("0:00 ") and "http" not in chp:
+                              cur = nd_ or sn["description"]
+                              if not re.search(r"(?m)^0:00 ", cur) and "\n\n" in cur:
+                                  nd_ = cur.replace("\n\n", "\n\n" + chp.strip() + "\n", 1)
                           if nd_:
                               body = {"id": v["id"], "snippet": {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}}
                               body["snippet"]["description"] = nd_
