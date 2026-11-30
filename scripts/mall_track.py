@@ -1,5 +1,6 @@
 """김박사 건강몰 방문·클릭 추적 스크립트(김박사 몰은 scripts/mall_build.py TRACK → /v1/mall 이 맡는다, 2026-11-20 운영자 "몰 페이지 트래픽좀 다각화해서 체계적으로 잘 추적해서 저장해놓고 인사이트로 활용해").
 
+내부 방문 제외(2026-11-29): 한 번 ?notrack=1 로 열면 그 브라우저는 집계 안 함(?notrack=0 으로 해제).
 페이지를 떠날 때(숨겨질 때) 워커 /v1/mhit 로 한 번 보낸다(sendBeacon, text/plain → CORS 사전 요청 없음). 쿠키·개인 식별값 없음, sessionStorage 만.
 - 유입 채널(세션 첫 페이지에서 정하고 세션 동안 유지): utm_source 우선, 없으면 리퍼러 호스트로
   search(구글·네이버·다음·빙…) · ai(챗GPT·퍼플렉시티·제미나이…) · youtube · social(Threads·인스타·페북·X) · messenger(카톡·텔레그램)
@@ -19,7 +20,7 @@ from __future__ import annotations
 
 API = "https://api.drkimworld.com/v1/mhit"
 
-_JS = r"""<script>(function(){try{var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0;
+_JS = r"""<script>(function(){try{try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('hm_nt','1');if(/[?&]notrack=0/.test(location.search))localStorage.removeItem('hm_nt');if(localStorage.getItem('hm_nt'))return}catch(e){}var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0;
 var PATH=location.pathname.replace(/index\.html$/,'');var n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n);
 function cls(h){h=(h||'').toLowerCase();if(!h)return 'direct';
 if(/(^|\.)(google|naver|daum|bing|yahoo|yandex|duckduckgo|zum|ecosia|nate)\./.test(h)&&!/mail\./.test(h))return 'search';
