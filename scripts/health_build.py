@@ -722,7 +722,7 @@ def naver_page(c: dict, cat: dict, w, root: Path) -> int:
         f'<a class="btn" href="https://m.blog.naver.com/PostWriteForm.naver">글쓰기 열기</a><button data-a="done">발행했어요</button></div>'
         + (f'<p class="note">사진 {len(x["pics"])}장 — 공유에 안 붙으면 길게 눌러 저장 후 글쓰기에서 넣기</p><div class="ph">' + "".join(f'<a href="{esc(u)}" download><img src="{esc(u)}" alt="" loading="lazy"></a>' for u in x["pics"]) + "</div>" if x["pics"] else "")
         + f'<details><summary>본문 보기</summary><pre>{esc(x["body"])}</pre></details></section>' for x in items) or "<p>보낼 초안이 없습니다.</p>"
-    js = ("<script>var D=" + json.dumps({x["id"]: x for x in items}, ensure_ascii=False).replace("</", "<\\/") + ";"
+    js = ("<script>try{localStorage.setItem('hm_nt','1')}catch(e){}var D=" + json.dumps({x["id"]: x for x in items}, ensure_ascii=False).replace("</", "<\\/") + ";"
           "function cp(t,b){navigator.clipboard.writeText(t).then(function(){b.textContent='복사됨 ✓'})}"
           # 사진(파일)+제목+본문+링크를 한 번에 공유. 파일 공유가 안 되는 기기는 글+링크만.
           # 11-30 운영자 "이미지만 붙고 본문은 안 가": 네이버 앱은 파일을 받으면 글을 버림 → 본문을 먼저 클립보드에 복사하고 사진만 공유(글쓰기 화면에서 길게 눌러 붙여넣기).
