@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # upload 뒤 ig-reels.yml 부르기
 
 concurrency:
   group: health-yt-run
@@ -237,6 +238,8 @@ jobs:
               for f in *__*.mp4 *__*.jpg; do [ -e "$f" ] || continue; s=${f%%__*}; mkdir -p out/$s; cp "$f" "out/$s/${f#*__}"; done
               rc=0; python3 hw_upload.py meta.json out uploaded.json || rc=$?
               [ -s uploaded.json ] && gh release upload "$TAG" uploaded.json --clobber -R "$GITHUB_REPOSITORY"
+              # 11-29 운영자 "진행해": 새 쇼츠는 인스타 @drkim_world 릴스로도(mp4 자산이 있을 때, 최대 2편)
+              ls *__short.mp4 >/dev/null 2>&1 && gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ig-reels.yml/dispatches" -f ref=main -f "inputs[tag]=$TAG" -f "inputs[mode]=post" || true
               exit $rc ;;
             thumbs)
               mkdir -p out
