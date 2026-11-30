@@ -1,17 +1,5 @@
 [
  {
-  "slug": "milk-thistle-label",
-  "kind": "info",
-  "role": "팔기",
-  "topic": "영양제",
-  "text": "밀크씨슬 통 앞면에 크게 적힌 숫자는 대개 추출물 전체 무게다.\n간 건강 기능을 가르는 숫자는 그 안에 따로 있다.\n뒷면 어느 칸을 보면 되는지 아래에 적는다.",
-  "reply": "공식으로 인정된 기능은 '간 건강에 도움을 줄 수 있음'이고, 이걸 가르는 성분은 실리마린이다. 기준은 하루 '실리마린으로서 130mg'이다.\n그래서 볼 칸은 뒷면 영양·기능정보의 '실리마린 ○mg' 한 줄이다. 앞면에 1,000mg이라고 크게 적혀 있어도 실리마린이 130mg에 못 미치면 기준 밖이다.\n국화과 식물 알레르기가 있거나, 질환이 있거나, 약을 먹고 있다면 상담이 먼저다.\n지금 먹는 제품 뒷면 실리마린 숫자를 남기면 기준에 맞는지 봐 준다.\n성분 기준과 제품별 1알당 값 비교: https://health.drkimworld.com/guide/milk-thistle/?utm_source=threads&utm_medium=post&utm_campaign=milk-thistle-label",
-  "first_comment": "",
-  "stairs_src": [
-   "건강몰 성분 가이드(밀크씨슬 기준)"
-  ]
- },
- {
   "slug": "vitd-meal-v2",
   "kind": "info",
   "role": "모으기",
