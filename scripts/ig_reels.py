@@ -76,7 +76,7 @@ def main():
         key = f"{m['slug']}/short"
         if key in log or (ONLY and m["slug"] != ONLY):
             continue
-        a = assets.get(f"{m['slug']}__short.mp4")
+        a = assets.get(f"{m['slug']}__reel.mp4") or assets.get(f"{m['slug']}__short.mp4")  # 11-30: 릴스용 클린 엔딩 판이 있으면 그것
         if a:
             todo.append((key, m, a["browser_download_url"]))
     if not todo and MODE == "check" and ONLY:  # meta 에 없어도 자산만으로 주소 시험
