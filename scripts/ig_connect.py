@@ -46,6 +46,8 @@ def main() -> int:
     prefix = os.environ.get("PREFIX", "HEALTH_IG")
     if os.environ.get("PLATFORM") == "threads":
         return threads(code, secret, pat, expect, prefix)
+    if os.environ.get("PLATFORM") == "google":
+        return google(code, pat, expect, prefix)
     if not (code and secret and pat):
         print("::error::code·HEALTH_IG_APP_SECRET·GH_SECRETS_PAT 중 빠진 것이 있음")
         return 1
@@ -119,6 +121,40 @@ def threads(code: str, secret: str, pat: str, expect: str, prefix: str) -> int:
     print(f"::notice::연결됨 Threads @{name} → 비밀값 {prefix}_ACCESS_TOKEN 저장(60일, token-refresh 가 갱신)")
     return 0
 
+
+
+GOOGLE_ID = "385980026755-sdef5j26m2kk509tuiec56s3099jc8av.apps.googleusercontent.com"  # drkimworld web(공개값)
+GOOGLE_REDIRECT = "https://developers.google.com/oauthplayground"  # 클라이언트에 등록된 리디렉션(docs/blogger-guide.md 5-1)
+
+
+def google(code: str, pat: str, blog_id: str, prefix: str) -> int:
+    """2026-11-30 운영자 "그냥 주인 계정으로 토큰 받아놔": 건강 블로그(김박사 월드 아카이브) 주인 계정의 Blogger 갱신 토큰.
+    주식 블로그 토큰(BLOGGER_REFRESH_TOKEN)은 다른 계정이라 그대로 두고 <prefix>_REFRESH_TOKEN 에 따로 저장.
+    EXPECT = 쓰기 권한을 확인할 블로그 ID(토큰 계정의 ADMIN·AUTHOR 블로그 목록에 있어야 저장)."""
+    if not (code and pat):
+        print("::error::code·GH_SECRETS_PAT 중 빠진 것"); return 1
+    tok = None
+    for name in ("BLOGGER_CLIENT_SECRET", "GOOGLE_CLIENT_SECRET"):
+        sec = os.environ.get(name, "")
+        if not sec:
+            continue
+        st, r = post_form("https://oauth2.googleapis.com/token", {"code": code, "client_id": GOOGLE_ID, "client_secret": sec,
+                                                                  "redirect_uri": GOOGLE_REDIRECT, "grant_type": "authorization_code"})
+        if st == 200 and r.get("refresh_token"):
+            tok = r; break
+        print(f"::warning::[google] {name}로 교환 실패 HTTP {st}: {str(r.get('error_description') or r.get('error'))[:120]}")
+    if not tok:
+        print("::error::[google] 코드 교환 실패 — 코드는 1회용, 승인 주소를 다시 열어 새 코드로"); return 1
+    print(f"::add-mask::{tok['refresh_token']}"); print(f"::add-mask::{tok['access_token']}")
+    req = urllib.request.Request("https://www.googleapis.com/blogger/v3/users/self/blogs?role=ADMIN&role=AUTHOR",
+                                 headers={"Authorization": f"Bearer {tok['access_token']}"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        blogs = {b["id"]: b.get("name") for b in json.load(r).get("items", [])}
+    if blog_id not in blogs:
+        print(f"::error::[google] 이 계정은 건강 블로그에 쓸 수 없음(쓸 수 있는 블로그: {', '.join(blogs.values()) or '없음'}) — 저장 안 함"); return 1
+    put_secret(f"{prefix}_REFRESH_TOKEN", tok["refresh_token"], pat)
+    print(f"::notice::연결됨 Blogger {blogs[blog_id]} → {prefix}_REFRESH_TOKEN")
+    return 0
 
 if __name__ == "__main__":
     sys.exit(main())
