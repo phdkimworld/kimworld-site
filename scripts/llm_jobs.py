@@ -626,6 +626,12 @@ def task(args):
         if len(prompt) > MAX_PROMPT:
             res.update(status="error", error=f"prompt {len(prompt)}자 > {MAX_PROMPT}(길면 llm-tasks/{name}.md 로 커밋)")
             return res, out_path
+    if getattr(args, "style_path", ""):
+        st = ROOT / args.style_path
+        if not _inside(st, TASKS_DIR) or not st.is_file():
+            res.update(status="error", error="style_path 는 저장소의 llm-tasks/ 아래 파일")
+            return res, out_path
+        prompt = st.read_text(encoding="utf-8")[:MAX_PROMPT_FILE] + "\n\n" + prompt
     schema = None
     if args.schema_path:
         sp = ROOT / args.schema_path
@@ -678,7 +684,8 @@ def main(argv):
     t.add_argument("--schema-path", default="")
     t.add_argument("--max-tokens", default="1500")
     t.add_argument("--caller", default="")
-    t.add_argument("--tier", default="cheap", choices=["cheap", "judge"])  # 11-29 건강월드 카드 품질
+    t.add_argument("--tier", default="cheap", choices=["cheap", "judge", "top"])
+    t.add_argument("--style-path", default="")  # 11-30: llm-tasks/ 아래 문체 지침을 프롬프트 앞에 붙임  # 11-29 건강월드 카드 품질
     a = ap.parse_args(argv)
     if a.cmd != "task" and not SLUG_RE.match(a.slug):
         print("::error::slug 는 영문 소문자·숫자·하이픈")

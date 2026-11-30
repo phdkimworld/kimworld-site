@@ -35,10 +35,11 @@ API = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2026-10-21"
 
 # 모델 ID 상수(가격은 claude-api 스킬 표, 2026-11-03 기준, 1M 토큰당 달러)
-MODELS = {"cheap": "claude-haiku-5-5", "judge": "claude-sonnet-5-5"}
+MODELS = {"cheap": "claude-haiku-5-5", "judge": "claude-sonnet-5-5", "top": "claude-opus-5-5"}  # 11-30 운영자 "API는 opus가 아니야?" → top 추가
 PRICES = {  # 입력, 출력. 저가 모델은 입력 100K 토큰을 넘는 요청에서 단가가 오른다
     "claude-haiku-5-5": {"in": 0.10, "out": 0.50, "in_long": 0.50, "out_long": 2.50, "long_from": 100_000},
     "claude-sonnet-5-5": {"in": 2.00, "out": 10.00},
+    "claude-opus-5-5": {"in": 4.00, "out": 20.00},
 }
 FALLBACK_PRICE = {"in": 5.00, "out": 25.00}   # 모르는 모델(서버 대체 응답 등)은 비싸게 셈
 
@@ -220,7 +221,7 @@ def ask(feature, system, user, tier="cheap", max_tokens=1024, effort=None, schem
         body["output_config"] = oc
     headers = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": API_VERSION,
                "content-type": "application/json"}
-    if tier == "judge":   # 판단용 모델은 안전 분류기 거절에 대비해 서버 대체를 켠다(스킬 기본값)
+    if tier in ("judge", "top"):   # 판단용 모델은 안전 분류기 거절에 대비해 서버 대체를 켠다(스킬 기본값)
         headers["anthropic-beta"] = "server-side-fallback-2026-07-01"
         body["fallbacks"] = "default"
     resp = None

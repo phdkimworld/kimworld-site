@@ -26,8 +26,12 @@ on:
         description: "출력 상한(1~8000, 기본 1500)"
         required: false
         default: "1500"
+      style_path:
+        description: "llm-tasks/ 아래 문체 지침 파일(프롬프트 앞에 붙음, 선택)"
+        required: false
+        default: ""
       tier:
-        description: "모델 등급 cheap(기본)|judge(11-29: 건강월드 카드 품질용)"
+        description: "모델 등급 cheap(기본)|judge|top(Opus, 11-30 건강월드 글)"
         required: false
         default: "cheap"
       caller:
@@ -55,6 +59,7 @@ jobs:
       MAX_TOKENS: ${{ github.event.inputs.max_tokens }}
       CALLER: ${{ github.event.inputs.caller }}
       TIER: ${{ github.event.inputs.tier }}
+      STYLE_PATH: ${{ github.event.inputs.style_path }}
       DRY: ${{ github.event.inputs.dry }}
       CHANGED_FILE: /tmp/changed.txt
     steps:
@@ -69,7 +74,7 @@ jobs:
         run: |
           : > "$CHANGED_FILE"
           case "$MAX_TOKENS" in ''|*[!0-9]*) MAX_TOKENS=1500;; esac
-          ARGS=(task --task "$TASK" --prompt-path "$PROMPT_PATH" --prompt "$PROMPT" --schema-path "$SCHEMA_PATH" --max-tokens "$MAX_TOKENS" --caller "$CALLER" --tier "${TIER:-cheap}")
+          ARGS=(task --task "$TASK" --prompt-path "$PROMPT_PATH" --prompt "$PROMPT" --schema-path "$SCHEMA_PATH" --max-tokens "$MAX_TOKENS" --caller "$CALLER" --tier "${TIER:-cheap}" --style-path "$STYLE_PATH")
           if [ "$DRY" = "1" ]; then python scripts/llm_jobs.py "${ARGS[@]}" --mock --no-write | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           python scripts/llm_jobs.py "${ARGS[@]}" | tail -2 | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/llm.py status >> "$GITHUB_STEP_SUMMARY"
