@@ -11,11 +11,11 @@ on:
         description: "자산이 있는 릴리스 태그(예: hw-2026-11-20)"
         required: true
       mode:
-        description: "upload | thumbs | stats | reach | channel | comments | reply | hide | unhide | desc"
+        description: "upload | thumbs | stats | reach | channel | comments | reply | hide | unhide | unlist | desc | tidy"
         required: true
         default: upload
       videos:
-        description: "hide/unhide 용 영상 id(쉼표로 여러 개, 최대 10). 건강월드 채널 영상만 바뀐다"
+        description: "hide/unhide/unlist 용 영상 id(쉼표, hide·unhide 최대 10, unlist 최대 20). 건강월드 채널 영상만 바뀐다"
         required: false
         default: ""
       edits:
@@ -226,7 +226,63 @@ jobs:
           PY
             exit $?
           fi
-          if [ "$MODE" = hide ] || [ "$MODE" = unhide ]; then
+          if [ "$MODE" = tidy ]; then
+            # 11-30 운영자 "나머지는 알아서 해"(제미나이 채널 점검): edits JSON =
+            # {"description": 채널 소개, "trailer": 비구독자용 대표 영상 id, "playlists": [{"title","description","videos":[id..]}], "prepend": {영상id: 설명란 맨 위에 넣을 한 줄}}
+            python3 - <<'PY'
+          import json, os, re, sys
+          from google.oauth2.credentials import Credentials
+          from googleapiclient.discovery import build
+          CH = "UCNh9LrCUc0nTPKLMWPhnviw"
+          E = json.loads(os.environ.get("EDITS") or "{}")
+          cr = Credentials(None, refresh_token=os.environ["HEALTH_YT_REFRESH_TOKEN"], token_uri="https://oauth2.googleapis.com/token",
+                           client_id=os.environ["HEALTH_YT_CLIENT_ID"], client_secret=os.environ["HEALTH_YT_CLIENT_SECRET"])
+          yt = build("youtube", "v3", credentials=cr, cache_discovery=False)
+          ch = yt.channels().list(part="brandingSettings", id=CH).execute()["items"][0]
+          bs = ch["brandingSettings"]
+          if E.get("description") or E.get("trailer"):
+              if E.get("description"):
+                  bs.setdefault("channel", {})["description"] = E["description"]
+              if E.get("trailer"):
+                  bs.setdefault("channel", {})["unsubscribedTrailer"] = E["trailer"]
+              yt.channels().update(part="brandingSettings", body={"id": CH, "brandingSettings": {"channel": bs["channel"]}}).execute()
+              print("::notice::채널 소개·비구독자 대표 영상 바꿈")
+          have = {}
+          tok = None
+          while True:
+              r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+              for p in r.get("items", []):
+                  have[p["snippet"]["title"]] = p["id"]
+              tok = r.get("nextPageToken")
+              if not tok: break
+          for pl in E.get("playlists") or []:
+              pid = have.get(pl["title"])
+              if not pid:
+                  pid = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": pl["title"], "description": pl.get("description", "")}, "status": {"privacyStatus": "public"}}).execute()["id"]
+              cur = set()
+              tok = None
+              while True:
+                  r = yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+                  cur |= {i["contentDetails"]["videoId"] for i in r.get("items", [])}
+                  tok = r.get("nextPageToken")
+                  if not tok: break
+              n = 0
+              for vid in pl.get("videos") or []:
+                  if vid not in cur:
+                      yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute(); n += 1
+              print(f"::notice::재생목록 '{pl['title']}' +{n}")
+          for vid, line in (E.get("prepend") or {}).items():
+              v = yt.videos().list(part="snippet", id=vid).execute()["items"][0]; sn = v["snippet"]
+              if sn["channelId"] != CH or line in sn.get("description", ""):
+                  continue
+              d = sn.get("description", "").split("\n")
+              d.insert(1 if d and "쿠팡 파트너스" in d[0] else 0, line)  # 대가성 문구가 첫 줄이면 그 다음
+              yt.videos().update(part="snippet", body={"id": vid, "snippet": {"title": sn["title"], "description": "\n".join(d), "categoryId": sn["categoryId"], "tags": sn.get("tags", [])}}).execute()
+              print(f"::notice::{vid} 설명란에 몰 줄 넣음")
+          PY
+            exit $?
+          fi
+          if [ "$MODE" = hide ] || [ "$MODE" = unhide ] || [ "$MODE" = unlist ]; then
             # 잘못 올라간 편 숨기기(비공개) / 되돌리기(공개). 지우지 않는다(되돌릴 수 있게). 2026-11-22 운영자 "제작팀이 권한이 없다는데"
             python3 - <<'PY'
           import os, re, sys
@@ -234,12 +290,13 @@ jobs:
           from googleapiclient.discovery import build
           CH = "UCNh9LrCUc0nTPKLMWPhnviw"
           ids = [x.strip() for x in os.environ.get("VIDEOS", "").split(",") if x.strip()]
-          if not ids or len(ids) > 10 or not all(re.fullmatch(r"[A-Za-z0-9_-]{11}", x) for x in ids):
+          if not ids or len(ids) > (20 if os.environ["MODE"] == "unlist" else 10) or not all(re.fullmatch(r"[A-Za-z0-9_-]{11}", x) for x in ids):
               print("::error::videos 에 영상 id 1~10개(11자)를 쉼표로"); sys.exit(1)
           cr = Credentials(None, refresh_token=os.environ["HEALTH_YT_REFRESH_TOKEN"], token_uri="https://oauth2.googleapis.com/token",
                            client_id=os.environ["HEALTH_YT_CLIENT_ID"], client_secret=os.environ["HEALTH_YT_CLIENT_SECRET"])
           yt = build("youtube", "v3", credentials=cr, cache_discovery=False)
-          to = "private" if os.environ["MODE"] == "hide" else "public"
+          # 11-30 unlist: 조회 0~3 중복 롱폼을 '일부 공개'로(제미나이 채널 점검, 링크·재생목록은 그대로)
+          to = {"hide": "private", "unhide": "public", "unlist": "unlisted"}[os.environ["MODE"]]
           bad = 0
           for v in yt.videos().list(part="snippet,status", id=",".join(ids)).execute().get("items", []):
               if v["snippet"]["channelId"] != CH:
@@ -275,5 +332,5 @@ jobs:
             channel) python3 hw_channel.py ;;
             comments) python3 hw_comments.py fetch comments.json && gh release upload "$TAG" comments.json --clobber -R "$GITHUB_REPOSITORY" ;;
             reply) python3 hw_comments.py reply replies.json replied.json; [ -s replied.json ] && gh release upload "$TAG" replied.json --clobber -R "$GITHUB_REPOSITORY" ;;
-            *) echo "::error::mode는 upload|thumbs|stats|reach|channel|comments|reply|hide|unhide|desc"; exit 1 ;;
+            *) echo "::error::mode는 upload|thumbs|stats|reach|channel|comments|reply|hide|unhide|unlist|desc|tidy"; exit 1 ;;
           esac
