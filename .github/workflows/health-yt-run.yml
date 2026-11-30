@@ -15,7 +15,7 @@ on:
         required: true
         default: upload
       videos:
-        description: "hide/unhide/unlist 용 영상 id(쉼표, hide·unhide 최대 10, unlist 최대 20). 건강월드 채널 영상만 바뀐다"
+        description: "hide/unhide/unlist 용 영상 id(쉼표, hide·unhide 최대 10, unlist 최대 20). thumbs 는 slug(쉼표, 비우면 전부). 건강월드 채널 영상만 바뀐다"
         required: false
         default: ""
       edits:
@@ -325,7 +325,13 @@ jobs:
               exit $rc ;;
             thumbs)
               mkdir -p out
-              for f in *__*.jpg; do [ -e "$f" ] || continue; s=${f%%__*}; mkdir -p out/$s; cp "$f" "out/$s/${f#*__}"; done
+              # 11-30: 세션은 릴리스 자산을 못 바꿈 → 저장소 social/youtube_health/thumbs/<slug>__long_thumb.jpg 가 있으면 그걸 쓰고 릴리스에도 올림
+              for f in $(gh api "repos/$GITHUB_REPOSITORY/contents/social/youtube_health/thumbs" -q '.[].name' 2>/dev/null | grep '__.*\.jpg$'); do
+                gh api "repos/$GITHUB_REPOSITORY/contents/social/youtube_health/thumbs/$f" -H "Accept: application/vnd.github.raw" > "$f" && gh release upload "$TAG" "$f" --clobber -R "$GITHUB_REPOSITORY"
+              done
+              # 11-30: videos 에 slug(쉼표)를 주면 그 썸네일만(전부 바꾸면 50단위×50편 — 하루 한도를 다 씀)
+              for f in *__*.jpg; do [ -e "$f" ] || continue; s=${f%%__*}; case ",${VIDEOS:-$s}," in *",$s,"*) ;; *) continue ;; esac; mkdir -p out/$s; cp "$f" "out/$s/${f#*__}"; done
+              ls out
               python3 hw_upload.py meta.json out uploaded.json --thumbs ;;
             stats) python3 hw_stats.py uploaded.json stats.json && gh release upload "$TAG" stats.json --clobber -R "$GITHUB_REPOSITORY" ;;
             reach) python3 hw_reach.py uploaded.json reach.json && gh release upload "$TAG" reach.json --clobber -R "$GITHUB_REPOSITORY" ;;  # 노출·CTR(Reporting API, 2026-11-22)
