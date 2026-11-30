@@ -667,6 +667,41 @@ def research_pages(c: dict, cat: dict, res: dict, base: str, org: dict, w, lastm
         lastmod[pth] = eps[0]["date"]
 
 
+
+# ---------- 네이버 블로그 보내기(2026-11-29 운영자 "휴대폰으로 하되 … 2번 해봐") ----------
+# 네이버 블로그 글쓰기 API는 2020-05 종료 → 자동 발행 대신 운영자가 휴대폰에서 [네이버 블로그로 보내기](공유) → 발행.
+# 초안: 저장소 social/naver_health/drafts/<slug>.md (첫 줄 '# 제목', 둘째 줄 '태그: a, b', 나머지 본문). /n/ 는 noindex·robots 제외.
+def naver_page(c: dict, cat: dict, w, root: Path) -> int:
+    d = root / "social" / "naver_health" / "drafts"
+    items = []
+    for f in sorted(d.glob("*.md"), reverse=True) if d.exists() else []:
+        t = f.read_text(encoding="utf-8").strip().split("\n")
+        if not t or not t[0].startswith("# "):
+            continue
+        title = t[0][2:].strip(); tags = ""; rest = t[1:]
+        if rest and rest[0].startswith("태그:"):
+            tags = rest[0][3:].strip(); rest = rest[1:]
+        body = "\n".join(rest).strip()
+        if tags:
+            body += "\n\n" + " ".join("#" + x.strip().replace(" ", "") for x in tags.split(",") if x.strip())
+        items.append({"id": f.stem, "title": title, "body": body})
+    cards = "".join(
+        f'<section class="nv" data-id="{esc(x["id"])}"><h2>{esc(x["title"])}</h2><p class="note">{esc(x["id"])} · {len(x["body"])}자</p>'
+        f'<div class="nb"><button data-a="share">네이버 블로그로 보내기</button><button data-a="t">제목 복사</button><button data-a="b">본문 복사</button>'
+        f'<a class="btn" href="https://m.blog.naver.com/PostWriteForm.naver">글쓰기 열기</a><button data-a="done">발행했어요</button></div>'
+        f'<details><summary>본문 보기</summary><pre>{esc(x["body"])}</pre></details></section>' for x in items) or "<p>보낼 초안이 없습니다.</p>"
+    js = ("<script>var D=" + json.dumps({x["id"]: x for x in items}, ensure_ascii=False).replace("</", "<\\/") + ";"
+          "function cp(t,b){navigator.clipboard.writeText(t).then(function(){b.textContent='복사됨 ✓'})}"
+          "document.querySelectorAll('.nv').forEach(function(s){var x=D[s.dataset.id];try{if(localStorage.getItem('nv_'+x.id))s.classList.add('dn')}catch(e){}"
+          "s.querySelectorAll('button').forEach(function(b){b.onclick=function(){var a=b.dataset.a;"
+          "if(a==='share'){if(navigator.share){navigator.share({title:x.title,text:x.title+'\\n\\n'+x.body}).catch(function(){})}else cp(x.title+'\\n\\n'+x.body,b)}"
+          "else if(a==='t')cp(x.title,b);else if(a==='b')cp(x.body,b);else if(a==='done'){try{localStorage.setItem('nv_'+x.id,'1')}catch(e){}s.classList.add('dn')}}})});</script>")
+    css = "<style>.nv{border:2px solid #111;padding:12px;margin:14px 0}.nv.dn{opacity:.4}.nb{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.nb button,.nb .btn{padding:10px 12px;font-size:15px}.nv pre{white-space:pre-wrap;font:inherit}</style>"
+    body = (css + '<h1 class="t">네이버 블로그 보내기</h1><p class="note">운영자용. ① 네이버 블로그로 보내기 → 공유 목록에서 \'네이버 블로그\' → 발행. '
+            '공유 목록에 없으면 ② 제목 복사·본문 복사 → 글쓰기 열기에 붙여넣기. 하루 1~2편.</p>' + cards + js)
+    w("n/index.html", page(c, cat, "네이버 블로그 보내기", body, "n/", "운영자용", noindex=True))
+    return len(items)
+
 def build(c: dict, cat: dict, out: Path) -> int:
     errs = check(c)
     if errs:
@@ -730,6 +765,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         seen = [x.get("seen", "") for x in (cat.get("products") or {}).get(g["slug"]) or []]
         lastmod[p] = max([g["verified"]] + seen)
     research_pages(c, cat, res, base, org, w, lastmod)
+    naver_page(c, cat, w, Path(__file__).resolve().parent.parent)
     # 베스트(상품만 있는 페이지 — 검색 색인 제외)
     if best:
         w("best/index.html", page(c, cat, f"헬스·건강식품 베스트 | {c['name']}", f'<h1 class="t">헬스·건강식품 베스트<span class="ad">광고</span></h1><p class="lead">쿠팡 헬스/건강식품 카테고리 베스트를 자동으로 가져옵니다. 추천·보증이 아닙니다.</p><div class="grid" data-sub="best">{"".join(card(p) for p in best)}</div>',
@@ -751,7 +787,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         w(f"{c['indexnow_key']}.txt", c["indexnow_key"])
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
-    w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
+    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
     print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} → {out}")
     return 0
 
