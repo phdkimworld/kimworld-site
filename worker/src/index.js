@@ -1003,6 +1003,13 @@ export default {
           const AUTH = { google: "https://accounts.google.com/o/oauth2/v2/auth?", kakao: "https://kauth.kakao.com/oauth/authorize?", naver: "https://nid.naver.com/oauth2.0/authorize?" };
           return redirect(AUTH[prov] + q);
         }
+        // 2026-11-30 운영자 "주인 계정으로 토큰 받아놔": state=manual 이면 교환하지 않고 code 만 보여 준다(운영자가 휴대폰에서 복사 → ig-connect blogger-health).
+        // 로그인 흐름(state 는 randHex)과 겹치지 않고, 코드는 그 화면을 연 사람에게만 보인다.
+        if (step === "callback" && prov === "google" && url.searchParams.get("state") === "manual") {
+          const c = String(url.searchParams.get("code") || "").replace(/[^0-9A-Za-z/_\-.]/g, "");
+          const h = `<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>코드 복사</title><body style="font:16px system-ui;padding:20px"><p>아래 코드를 복사해 GitHub ig-connect(target blogger-health)의 code 칸에 붙여 넣으세요. 몇 분 안에 1번만 쓸 수 있습니다.</p><textarea id=c readonly style="width:100%;height:120px">${c}</textarea><p><button onclick="navigator.clipboard.writeText(document.getElementById('c').value).then(()=>this.textContent='복사됨')" style="font-size:18px;padding:10px 16px">복사</button></p></body>`;
+          return new Response(h, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "referrer-policy": "no-referrer" } });
+        }
         const st = await db.prepare("SELECT provider, ret, exp FROM oauth_state WHERE state = ?").bind(url.searchParams.get("state") || "").first();
         await db.prepare("DELETE FROM oauth_state WHERE state = ? OR exp < ?").bind(url.searchParams.get("state") || "", now).run();
         const back = (r, flag) => { const [path, hash] = r.split("#"); return `${SITE}${path}${path.includes("?") ? "&" : "?"}login=${flag}${hash ? "#" + hash : ""}`; };

@@ -124,7 +124,7 @@ def threads(code: str, secret: str, pat: str, expect: str, prefix: str) -> int:
 
 
 GOOGLE_ID = "385980026755-sdef5j26m2kk509tuiec56s3099jc8av.apps.googleusercontent.com"  # drkimworld web(공개값)
-GOOGLE_REDIRECT = "https://developers.google.com/oauthplayground"  # 클라이언트에 등록된 리디렉션(docs/blogger-guide.md 5-1)
+GOOGLE_REDIRECT = "https://api.drkimworld.com/v1/auth/google/callback"  # 등록된 리디렉션. state=manual 이면 워커가 교환 없이 code 만 보여 줌(11-30, 플레이그라운드는 코드를 자기가 써 버림)
 
 
 def google(code: str, pat: str, blog_id: str, prefix: str) -> int:
