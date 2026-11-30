@@ -1,0 +1,91 @@
+# 건강월드 블로그(블로그 ID 5216010826772531467, 2026-11-29 운영자 "블로거도 api 받아와")
+# 주식 리포트 블로그(blogger.yml, 7073807355015585186)와 같은 Google 갱신 토큰(BLOGGER_REFRESH_TOKEN, 범위 blogger)을 쓴다.
+# 용도: 건강월드(영양제) 글 전용(운영자 2026-11-29 "건강월드 글을 올릴거야"). 지침 = 미디어 skill/health/HEALTH_CHANNEL.md 4.19.
+# check: 블로그 이름·주소·글 수만 주석(게시 안 함).
+# post: 저장소의 social/blogger_health/queue/<slug>.html 하나를 게시(첫 줄 <!-- title: … | labels: a,b -->), 하루 2편 상한,
+#       게시 뒤 social/blogger_health/posted/ 로 옮기고 posted.json 에 주소를 남긴다(커밋).
+name: Blogger health (건강월드 블로그)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check | post"
+        required: true
+        default: check
+      file:
+        description: "post: social/blogger_health/queue/<slug>.html"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GOOGLE_CLIENT_ID: "385980026755-sdef5j26m2kk509tuiec56s3099jc8av.apps.googleusercontent.com"   # drkimworld web 클라이언트(공개값)
+      BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+      HEALTH_BLOG_ID: "5216010826772531467"
+      MODE: ${{ inputs.mode }}
+      FILE: ${{ inputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check access / post
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          tok = None
+          for sec in (os.environ.get("BLOGGER_CLIENT_SECRET"), os.environ.get("GOOGLE_CLIENT_SECRET")):
+              if not sec: continue
+              try:
+                  d = urllib.parse.urlencode({"client_id": os.environ["GOOGLE_CLIENT_ID"], "client_secret": sec,
+                      "refresh_token": os.environ["BLOGGER_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+                  tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d, timeout=30))["access_token"]; break
+              except Exception as e:
+                  print(f"::warning::토큰 받기 실패: {str(e)[:80]}")
+          if not tok:
+              print("::error::Blogger 토큰 없음 — 갱신 토큰 재발급 필요(docs/blogger-guide.md)"); raise SystemExit(1)
+          print(f"::add-mask::{tok}")
+          bid = os.environ["HEALTH_BLOG_ID"]
+          try:
+              r = urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}", headers={"Authorization": f"Bearer {tok}"}), timeout=30)
+              b = json.load(r)
+              print(f"::notice::접근 가능: {b.get('name')} {b.get('url')} 글 {b.get('posts', {}).get('totalItems')}")
+              if os.environ.get("MODE") == "post":
+                  import re, datetime, pathlib, subprocess
+                  f = pathlib.Path(os.environ.get("FILE", ""))
+                  if not re.fullmatch(r"social/blogger_health/queue/[a-z0-9-]+\.html", str(f)) or not f.exists():
+                      print("::error::file 은 social/blogger_health/queue/<slug>.html"); raise SystemExit(1)
+                  html = f.read_text(encoding="utf-8")
+                  m = re.match(r"<!--\s*title:\s*(.+?)\s*\|\s*labels:\s*(.*?)\s*-->\s*", html)
+                  if not m:
+                      print("::error::첫 줄은 <!-- title: … | labels: a,b -->"); raise SystemExit(1)
+                  title, labels, content = m.group(1), [x.strip() for x in m.group(2).split(",") if x.strip()], html[m.end():]
+                  if "link.coupang.com" in content and "쿠팡 파트너스 활동의 일환" not in content[:600]:
+                      print("::error::쿠팡 링크가 있으면 글 맨 앞에 대가성 문구 필요"); raise SystemExit(1)
+                  BAN = re.compile(r"(치료|완치|예방|낫는다|특효|처방)")
+                  if BAN.search(re.sub(r"<[^>]+>", "", content)):
+                      print(f"::error::금지어 '{BAN.search(re.sub(r'<[^>]+>', '', content)).group(1)}' — HEALTH_CHANNEL 2장"); raise SystemExit(1)
+                  logp = pathlib.Path("social/blogger_health/posted.json")
+                  log = json.loads(logp.read_text()) if logp.exists() else {}
+                  today = datetime.date.today().isoformat()
+                  if sum(1 for v in log.values() if v.get("day") == today) >= 2:
+                      print("::warning::오늘 2편 상한 — 내일 다시"); raise SystemExit(0)
+                  req = urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}/posts/", method="POST",
+                        data=json.dumps({"title": title, "content": content, "labels": labels}).encode(),
+                        headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
+                  url = json.load(urllib.request.urlopen(req, timeout=60)).get("url")
+                  log[f.stem] = {"day": today, "url": url, "title": title}
+                  logp.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+                  dst = pathlib.Path("social/blogger_health/posted") / f.name; dst.parent.mkdir(parents=True, exist_ok=True); f.rename(dst)
+                  print(f"::notice::게시 {f.stem} → {url}")
+                  subprocess.run("git config user.name kimworld-bot && git config user.email bot@drkimworld.com && git add -A social/blogger_health && "
+                                 f"git commit -qm 'blogger health: {f.stem}' && (git push -q || (git pull -q --rebase && git push -q))", shell=True, check=True)
+          except urllib.error.HTTPError as e:
+              print(f"::error::건강 블로그 접근 실패 HTTP {e.code} — 이 블로그가 기존 토큰의 Google 계정 소유가 아니면 그 계정을 블로그 작성자(관리자)로 초대하거나 새 토큰 필요"); raise SystemExit(1)
+          PY
