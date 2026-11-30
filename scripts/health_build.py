@@ -118,23 +118,48 @@ def clean(items: list[dict], drop: list[str], match: list[str] | None = None) ->
     return out
 
 
+def junk(c: dict, items: list[dict]) -> list[dict]:
+    """끼워팔기 낱말(bundle_words)·묶음 상한(bundle_max, 기본 80,000원)을 넘는 상품 빼기.
+    2026-11-29 외부 점검(같은 상품 12박스·물티슈 끼워팔기·26만 원 1년치가 맨 앞) → 11-30 제미나이 점검: fetch 에서도 걸러 keep_items 자리를 안 차지하게."""
+    spam = c.get("bundle_words") or ["물티슈", "증정", "쇼핑백", "사은품"]
+    cap = int(c.get("bundle_max") or 80000)
+    return [p for p in items if not any(w in p.get("name", "") for w in spam) and not (p.get("price") and p["price"] > cap)]
+
+
+def dkey(name: str) -> str:
+    """같은 상품 묶음 판단 열쇠 = 브랜드(첫 낱말) + 첫 함량 표기(1000IU·400mg 등).
+    11-30 제미나이 점검: 앞 두 낱말은 '1+1'·'[국내배송]'에 걸려 다른 상품이 지워지고, '건기남의'·띄어쓰기 차이로 같은 상품이 남았다."""
+    n = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", name)
+    n = re.sub(r"\d+\s*\+\s*\d+", " ", n)
+    words = re.sub(r"[^0-9A-Za-z가-힣]", " ", n).split()
+    brand = re.sub(r"의$", "", words[0]).lower() if words else ""
+    m = re.search(r"(\d[\d,.]*)\s*(mg|mcg|μg|iu|IU|억|g)\b", n)
+    return brand + "|" + (m.group(1).replace(",", "") + m.group(2).lower() if m else "")
+
+
+def dedupe(items: list[dict]) -> list[dict]:
+    """같은 열쇠면 하나만: 둘 다 1알당 값이 있으면 낮은 쪽, 한쪽만 있으면 있는 쪽, 둘 다 없으면 총액 낮은 쪽. 순서는 원래대로."""
+    def better(a, b):
+        ua, ub = unit_price(a), unit_price(b)
+        if ua and ub:
+            return ua < ub
+        if ua or ub:
+            return bool(ua)
+        return (a.get("price") or 1e12) < (b.get("price") or 1e12)
+    best = {}
+    for p in items:
+        k = dkey(p.get("name", ""))
+        if k not in best or better(p, best[k]):
+            best[k] = p
+    return [p for p in items if best.get(dkey(p.get("name", ""))) is p]
+
+
 def gclean(c: dict, g: dict, items: list[dict]) -> list[dict]:
     """가이드 진열: 공통 금지어 + 그 가이드의 exclude(편에 안 맞는 상품 — 예: 오메가3의 임산부용·SDA·대량 묶음) + match,
     그리고 prefer 낱말이 든 상품을 앞으로(예: rTG·EPA·DHA 고함량). 2026-11-21 운영자 '제품도 신경써서 찾아놓고'."""
     # not_supplement(2026-11-24 운영자 "제품이 그 설명에 정확히 충족하는지 확실히"): 반려동물 간식·요거트·음료처럼 영양제가 아닌 상품은 모든 가이드에서 뺀다
     out = clean(items, (c.get("drop_words") or []) + (c.get("not_supplement") or []) + (g.get("exclude") or []), g.get("match") or [g["name"]])
-    # 2026-11-29 외부 점검: 같은 상품의 12박스·6박스·2박스가 3칸, 물티슈 끼워팔기, 26만 원 1년치 묶음이 맨 앞 → 클릭 급락.
-    # 끼워팔기 낱말·묶음 상한(bundle_max, 기본 80,000원) 넘는 것은 빼고, 이름 앞 두 낱말(브랜드+제품)이 같으면 더 싼 하나만.
-    spam = c.get("bundle_words") or ["물티슈", "증정", "쇼핑백", "사은품", "+ 물티슈"]
-    cap = int(c.get("bundle_max") or 80000)
-    out = [p for p in out if not any(w in p.get("name", "") for w in spam) and not (p.get("price") and p["price"] > cap)]
-    key = lambda p: " ".join(re.sub(r"[^0-9A-Za-z가-힣 ]", " ", p.get("name", "")).split()[:2]).lower()
-    best = {}
-    for p in out:
-        k = key(p)
-        if k not in best or (p.get("price") or 1e12) < (best[k].get("price") or 1e12):
-            best[k] = p
-    out = [p for p in out if best.get(key(p)) is p]
+    out = dedupe(junk(c, out))
     pref = [w.lower() for w in g.get("prefer") or []]
     if pref:
         out.sort(key=lambda p: -sum(w in p.get("name", "").lower() for w in pref))
@@ -217,7 +242,7 @@ def fetch(c: dict, searcher=None, getter=get) -> dict:
                     print(f"::warning title=김박사 건강몰::{kw} 검색 0개 rCode={js.get('rCode')} {str(js.get('rMessage') or '')[:80]}")
             else:
                 raw = searcher(kw, g["sub"], int(c.get("per_search") or 10), access, secret)
-            items = clean(raw, drop + (g.get("exclude") or []), g.get("match") or [g["name"]])
+            items = junk(c, clean(raw, drop + (c.get("not_supplement") or []) + (g.get("exclude") or []), g.get("match") or [g["name"]]))
             prods[g["slug"]] = merge(items, prods.get(g["slug"]) or [], today, int(c.get("keep_items") or 24), int(c.get("keep_days") or 14))
             ok += bool(items)
             print(f"{kw}: 받은 {len(raw)} · 관련 {len(items)} · 쌓인 {len(prods[g['slug']])}")

@@ -15,6 +15,7 @@ import health_build as hb  # noqa: E402
 def main() -> int:
     test_threads_post()
     test_research_pages()
+    test_unit_price_and_dedupe()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -133,6 +134,26 @@ def test_research_pages():
         assert 'class="rbox" href="../../research/omega3/"' in g
         assert "코엔자임Q10을 찾는 분" not in g  # 다른 성분 줄은 그 가이드에서만
         assert "research/omega3/" in (out / "sitemap.xml").read_text(encoding="utf-8")
+
+
+def test_unit_price_and_dedupe():
+    """11-29 외부 점검·11-30 제미나이 점검 회귀: 함량을 개수로 오인, 묶음 곱셈, 끼워팔기·고가 묶음, 중복 열쇠."""
+    up = lambda n, pr: hb.unit_price({"name": n, "price": pr})
+    assert up("유니마트 DHA & EPA 오메가3 1000 소프트젤", 21070) is None  # 함량 1000 ≠ 1,000알
+    assert up("루테인 30캡슐 2박스", 20000) == 333
+    assert up("비타민D 60정 x 2개", 24000) == 200
+    assert up("마그네슘 180정, 3개", 54000) == 100
+    assert up("오메가3 500정", 50000) is None  # 400 넘으면 개수로 보지 않음
+    assert up("홍삼 30포 2개월분", 30000) is None
+    c = {"bundle_max": 80000}
+    j = hb.junk(c, [{"name": "커클랜드 오메가3 + 물티슈", "price": 36900}, {"name": "건기남 오메가3 12박스", "price": 262600},
+                    {"name": "커클랜드 오메가3 180정", "price": 24570}])
+    assert [p["name"] for p in j] == ["커클랜드 오메가3 180정"]
+    assert hb.dkey("1+1 쏘팔메토 맥스 320mg") != hb.dkey("2+2 닥터스베스트 마그네슘 100mg")
+    assert hb.dkey("[국내배송] 나우푸드 비타민D3 1000IU") != hb.dkey("나우푸드 비타민D3 5000IU")
+    assert hb.dkey("건기남의 알래스카 rTG 오메가3") == hb.dkey("건기남 오메가3 알래스카")
+    d = hb.dedupe([{"name": "나우푸드 울트라 오메가3 30정", "price": 15000}, {"name": "나우푸드 울트라 오메가3 180정, 1개", "price": 35000}])
+    assert [p["price"] for p in d] == [35000]  # 1알당 값이 낮은 쪽
 
 
 if __name__ == "__main__":
