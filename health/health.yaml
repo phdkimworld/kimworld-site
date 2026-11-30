@@ -23,7 +23,7 @@ best_subid: hmbest
 per_search: 10            # 쿠팡 검색 API 한 번 최대 10개
 keep_items: 24            # 성분별로 쌓아 두는 상품 수(새로 찾은 것이 앞)
 keep_days: 14             # 이 기간 동안 검색에 다시 안 잡힌 상품은 뺀다
-searches_per_run: 3          # 2시간마다 실행(health.yml) → 하루 36회 검색. 손 실행 때 searches 입력으로 늘릴 수 있음(2026-11-20 운영자 '주요 영양제 상품 채워놔'). 쿠팡 검색 API는 시간당 10회 — 사이트 배포(coupang_sync)가 시간당 8회까지 쓰므로 여기서는 2회만
+searches_per_run: 2          # 11-30 제미나이 점검: 주석과 어긋나 3→2로. 2시간마다 실행(health.yml) → 하루 36회 검색. 손 실행 때 searches 입력으로 늘릴 수 있음(2026-11-20 운영자 '주요 영양제 상품 채워놔'). 쿠팡 검색 API는 시간당 10회 — 사이트 배포(coupang_sync)가 시간당 8회까지 쓰므로 여기서는 2회만
 indexnow_key: "7a1d6437e712e2a606dfc68baf33f33d"   # IndexNow 공개 키(빙·네이버·얀덱스에 새 주소 알림). 같은 이름의 .txt를 사이트 맨 위에 둔다
 verification:                # 서치 콘솔·서치어드바이저에서 이 사이트(health.drkimworld.com)를 등록하고 받은 HTML 태그 값(공개값)
   google: "MkduUezdSLhoQCWYmilJ2kwYezMuNcJ7YkqMRGiv0rI"   # 건강월드 계정, 2026-11-20 사이트 확인 API로 받음
