@@ -2,7 +2,7 @@ name: LLM task (다른 세션 공용 작업)
 
 # 운영자 지시 2026-11-27 "다른 세션에서도 좀 쓰게": 키가 없는 세션(healthworld·다른 팀 등)이 API 크레딧을 쓰는 공용 통로.
 # 프롬프트는 저장소에 커밋한 llm-tasks/<task>.md(최대 40,000자) 또는 입력 prompt(4,000자 이하) 하나, 선택 schema_path(llm-tasks/ 아래 JSON 스키마).
-# 저가 모델 1회, max_tokens ≤ 4000. 결과 social/llm/tasks/<task>-<run_id>.json. 비밀값·개인정보 모양이 있으면 보내지 않고 refused 로 남긴다.
+# 저가 모델 1회, max_tokens ≤ 8000(11-29). 결과 social/llm/tasks/<task>-<run_id>.json. 비밀값·개인정보 모양이 있으면 보내지 않고 refused 로 남긴다.
 # 예산 shared 20달러/월(전체 상한 120 안), 하루 20회(모든 세션 합). 사용법: docs/LLM_ACCESS.md
 on:
   workflow_dispatch:
@@ -23,9 +23,13 @@ on:
         required: false
         default: ""
       max_tokens:
-        description: "출력 상한(1~4000, 기본 1500)"
+        description: "출력 상한(1~8000, 기본 1500)"
         required: false
         default: "1500"
+      tier:
+        description: "모델 등급 cheap(기본)|judge(11-29: 건강월드 카드 품질용)"
+        required: false
+        default: "cheap"
       caller:
         description: "부르는 세션·팀 이름(예: healthworld, 선택 — 사용량 기록용)"
         required: false
@@ -50,6 +54,7 @@ jobs:
       SCHEMA_PATH: ${{ github.event.inputs.schema_path }}
       MAX_TOKENS: ${{ github.event.inputs.max_tokens }}
       CALLER: ${{ github.event.inputs.caller }}
+      TIER: ${{ github.event.inputs.tier }}
       DRY: ${{ github.event.inputs.dry }}
       CHANGED_FILE: /tmp/changed.txt
     steps:
@@ -64,7 +69,7 @@ jobs:
         run: |
           : > "$CHANGED_FILE"
           case "$MAX_TOKENS" in ''|*[!0-9]*) MAX_TOKENS=1500;; esac
-          ARGS=(task --task "$TASK" --prompt-path "$PROMPT_PATH" --prompt "$PROMPT" --schema-path "$SCHEMA_PATH" --max-tokens "$MAX_TOKENS" --caller "$CALLER")
+          ARGS=(task --task "$TASK" --prompt-path "$PROMPT_PATH" --prompt "$PROMPT" --schema-path "$SCHEMA_PATH" --max-tokens "$MAX_TOKENS" --caller "$CALLER" --tier "${TIER:-cheap}")
           if [ "$DRY" = "1" ]; then python scripts/llm_jobs.py "${ARGS[@]}" --mock --no-write | tail -20 | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           python scripts/llm_jobs.py "${ARGS[@]}" | tail -2 | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/llm.py status >> "$GITHUB_STEP_SUMMARY"

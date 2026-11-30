@@ -46,7 +46,8 @@ def main():
     if re.search(r"https?://", x["text"]) or any(re.search(r"https?://", p) for p in parts[:-1]) or \
        any(not LINK_OK.match(u) for u in re.findall(r"https?://\S+", parts[-1] if parts else "")) or len(x["text"]) > 500 or any(len(p) > 500 for p in parts):
         print(f"::error::{x.get('slug')} 형식 위반 — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); return 1
-    text = x["text"] if SIG in x["text"] or len(x["text"]) + len(SIG) + 2 > 500 else x["text"].rstrip() + "\n\n" + SIG
+    # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
+    text = x["text"]
     root = pub(text, topic=re.sub(r"[^0-9A-Za-z가-힣]", "", x.get("topic", ""))[:50] or None)
     prev = root; ids = [root]
     for p in parts:

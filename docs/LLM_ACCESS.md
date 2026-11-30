@@ -15,7 +15,7 @@
 ## 2. 쓸 수 있는 워크플로 (ref 는 언제나 `main`)
 | 워크플로 | 하는 일 | 입력 | 결과 파일 | 예산(월) |
 |---|---|---|---|---|
-| `llm-task.yml` | **범용(다른 세션 몫)**: 프롬프트 하나 → 답(글 또는 JSON 스키마) | `task`, `prompt`(≤4,000자) 또는 `prompt_path`(`llm-tasks/` 아래), 선택 `schema_path`·`max_tokens`(≤4000)·`caller` | `social/llm/tasks/<task>-<run_id>.json` | shared 20달러 |
+| `llm-task.yml` | **범용(다른 세션 몫)**: 프롬프트 하나 → 답(글 또는 JSON 스키마) | `task`, `prompt`(≤4,000자) 또는 `prompt_path`(`llm-tasks/` 아래), 선택 `schema_path`·`max_tokens`(≤8000)·`caller` | `social/llm/tasks/<task>-<run_id>.json` | shared 20달러 |
 | `extract.yml` | 공시·IR 페이지 → 정해진 숫자 표(JSON) | `slug`, `urls`(https, 쉼표, ≤6, PDF 안 됨), `preset`(filing), 선택 `focus` | `social/llm/extract/<slug>.json` | extract 15달러 |
 | `sns-draft.yml` | 리포트 → Threads th1/th2(+관찰 글)·릴스 캡션 초안 + 규칙 검사 | `slug`, 선택 `facts`·`observe` | `social/llm/sns/<slug>.json` | sns 10달러 |
 | `blogger-draft.yml` | 리포트 → 블로거 머리말 `blog_slug`·`blog_intro`·`blog_faq` 초안 + 검사 | `slug` | `social/llm/blogger/<slug>.md` | blogger 5달러 |

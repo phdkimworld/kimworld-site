@@ -645,11 +645,11 @@ def task(args):
     if hits:
         res.update(status="refused", error="비밀값·개인정보 모양이 있어 보내지 않음: " + ", ".join(hits))
         return res, out_path
-    mt = max(1, min(int(args.max_tokens or 1500), 4000))
+    mt = max(1, min(int(args.max_tokens or 1500), 8000))  # 11-29 운영자 "API는 너만 쓸 거야" — 깊이 늘린 카드가 4000에서 잘림
     if args.mock:
         os.environ["LLM_MOCK_RESPONSE"] = json.dumps({"mock": True}) if schema else "모의 응답(mock)"
     caller = Caller("shared", mock=args.mock)
-    r = caller.ask(system=TASK_SYSTEM, user=prompt, tier="cheap", max_tokens=mt, schema=schema)
+    r = caller.ask(system=TASK_SYSTEM, user=prompt, tier=getattr(args, "tier", "cheap") or "cheap", max_tokens=mt, schema=schema)
     res.update(status=r["status"], error=r.get("error", ""), usd=round(caller.usd, 6), text=r.get("text", "") if not schema else "",
                json=r.get("json"))
     caller.log(out_path, res["status"], {"task": name, "caller": res["caller"]})
@@ -678,6 +678,7 @@ def main(argv):
     t.add_argument("--schema-path", default="")
     t.add_argument("--max-tokens", default="1500")
     t.add_argument("--caller", default="")
+    t.add_argument("--tier", default="cheap", choices=["cheap", "judge"])  # 11-29 건강월드 카드 품질
     a = ap.parse_args(argv)
     if a.cmd != "task" and not SLUG_RE.match(a.slug):
         print("::error::slug 는 영문 소문자·숫자·하이픈")
