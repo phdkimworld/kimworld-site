@@ -152,7 +152,9 @@ def google(code: str, pat: str, blog_id: str, prefix: str) -> int:
         blogs = {b["id"]: b.get("name") for b in json.load(r).get("items", [])}
     if blog_id not in blogs:
         print(f"::error::[google] 이 계정은 건강 블로그에 쓸 수 없음(쓸 수 있는 블로그: {', '.join(blogs.values()) or '없음'}) — 저장 안 함"); return 1
-    put_secret(f"{prefix}_REFRESH_TOKEN", tok["refresh_token"], pat)
+    err = put_secret(pat, f"{prefix}_REFRESH_TOKEN", tok["refresh_token"])
+    if err:
+        print(f"::error::[google] {err}"); return 1
     print(f"::notice::연결됨 Blogger {blogs[blog_id]} → {prefix}_REFRESH_TOKEN")
     return 0
 
