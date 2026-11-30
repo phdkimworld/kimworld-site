@@ -56,6 +56,12 @@ jobs:
               r = urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}", headers={"Authorization": f"Bearer {tok}"}), timeout=30)
               b = json.load(r)
               print(f"::notice::접근 가능: {b.get('name')} {b.get('url')} 글 {b.get('posts', {}).get('totalItems')}")
+              try:  # 11-30: 읽기는 공개라 토큰과 무관 — 쓰기 권한은 토큰 계정의 블로그 목록에 이 블로그가 있는지로 본다
+                  mine = json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/blogger/v3/users/self/blogs?role=ADMIN&role=AUTHOR", headers={"Authorization": f"Bearer {tok}"}), timeout=30))
+                  ids = {x["id"]: x.get("name") for x in mine.get("items", [])}
+                  print(f"::notice::토큰 계정이 쓸 수 있는 블로그 {len(ids)}개: {', '.join(ids.values())} — 건강 블로그 {'포함' if bid in ids else '없음(작성자 초대 필요)'}")
+              except Exception as e:
+                  print(f"::warning::블로그 목록 확인 실패 {str(e)[:60]}")
               if os.environ.get("MODE") == "post":
                   import re, datetime, pathlib, subprocess
                   f = pathlib.Path(os.environ.get("FILE", ""))
