@@ -29,7 +29,8 @@ jobs:
       GOOGLE_CLIENT_ID: "385980026755-sdef5j26m2kk509tuiec56s3099jc8av.apps.googleusercontent.com"   # drkimworld web 클라이언트(공개값)
       BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
       GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
-      BLOGGER_REFRESH_TOKEN: ${{ secrets.HEALTH_BLOGGER_REFRESH_TOKEN || secrets.BLOGGER_REFRESH_TOKEN }}  # 11-30 건강 블로그 주인 계정 토큰 먼저
+      HEALTH_BLOGGER_REFRESH_TOKEN: ${{ secrets.HEALTH_BLOGGER_REFRESH_TOKEN }}  # 11-30 건강 블로그 주인 계정(김박사 월드 아카이브) 토큰
+      BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
       HEALTH_BLOG_ID: "5216010826772531467"
       MODE: ${{ inputs.mode }}
       FILE: ${{ inputs.file }}
@@ -40,11 +41,13 @@ jobs:
           python3 - <<'PY'
           import json, os, urllib.parse, urllib.request
           tok = None
-          for sec in (os.environ.get("BLOGGER_CLIENT_SECRET"), os.environ.get("GOOGLE_CLIENT_SECRET")):
+          rt = os.environ.get("HEALTH_BLOGGER_REFRESH_TOKEN") or os.environ["BLOGGER_REFRESH_TOKEN"]
+          print(f"::notice::갱신 토큰: {'HEALTH_BLOGGER_REFRESH_TOKEN' if os.environ.get('HEALTH_BLOGGER_REFRESH_TOKEN') else 'BLOGGER_REFRESH_TOKEN(주식 블로그 계정)'}")
+          for sec in (os.environ.get("GOOGLE_CLIENT_SECRET"), os.environ.get("BLOGGER_CLIENT_SECRET")):
               if not sec: continue
               try:
                   d = urllib.parse.urlencode({"client_id": os.environ["GOOGLE_CLIENT_ID"], "client_secret": sec,
-                      "refresh_token": os.environ["BLOGGER_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+                      "refresh_token": rt, "grant_type": "refresh_token"}).encode()
                   tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d, timeout=30))["access_token"]; break
               except Exception as e:
                   print(f"::warning::토큰 받기 실패: {str(e)[:80]}")
