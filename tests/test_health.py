@@ -16,6 +16,7 @@ def main() -> int:
     test_threads_post()
     test_research_pages()
     test_unit_price_and_dedupe()
+    test_compare_box()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -154,6 +155,16 @@ def test_unit_price_and_dedupe():
     assert hb.dkey("건기남의 알래스카 rTG 오메가3") == hb.dkey("건기남 오메가3 알래스카")
     d = hb.dedupe([{"name": "나우푸드 울트라 오메가3 30정", "price": 15000}, {"name": "나우푸드 울트라 오메가3 180정, 1개", "price": 35000}])
     assert [p["price"] for p in d] == [35000]  # 1알당 값이 낮은 쪽
+
+
+def test_compare_box():
+    """11-30 라벨 비교표: 비어 있으면 안 그림, 있으면 sponsored·추천 아님·기준일."""
+    g = {"slug": "magnesium"}
+    assert hb.compare_box({}, g) == ""
+    g["compare"] = {"date": "2026-12-01", "rows": [{"name": "A 마그네슘", "kind": "국내 건기식", "form": "산화마그네슘", "meets": "충족",
+                                                    "daily": "약 120원", "memo": "2정 기준", "url": "https://link.coupang.com/a/x"}]}
+    h = hb.compare_box({}, g)
+    assert 'rel="sponsored nofollow noopener"' in h and "추천·보증이 아닙니다" in h and "2026-12-01" in h
 
 
 if __name__ == "__main__":

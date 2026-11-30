@@ -337,7 +337,7 @@ table.fn th{background:var(--soft)}h1.t{font-weight:900;letter-spacing:-.5px}
 .pq .res.on{display:block}.pn{margin:8px 0 0;font-size:14px}.pn a{display:inline-block;margin:4px 6px 0 0;padding:5px 12px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none}
 .pn a.cur{background:#fff;color:#111;border:1px solid #111}
 /* 논문 정리(2026-11-26) */
-.rbox{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;margin:16px 0;padding:14px 16px;border-radius:16px;background:var(--brand);color:#fff;text-decoration:none;box-shadow:4px 4px 0 #111}
+.tw{overflow-x:auto}.cmp{border-collapse:collapse;min-width:640px;font-size:14px}.cmp th,.cmp td{border:1px solid #ccc;padding:6px;vertical-align:top}.rbox{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;margin:16px 0;padding:14px 16px;border-radius:16px;background:var(--brand);color:#fff;text-decoration:none;box-shadow:4px 4px 0 #111}
 .rbox .rk{grid-column:1;font-size:12px;font-weight:800;color:var(--hl)}.rbox b{grid-column:1;font-size:17px}.rbox .rn{grid-column:1;font-size:13px;color:#d7e7de}
 .rbox .rg{grid-column:2;grid-row:1/4;font-weight:900;color:#111;background:var(--hl);border-radius:999px;padding:8px 14px;white-space:nowrap}
 .rbox.go{background:#fff;color:var(--ink);border:2px solid #111}.rbox.go .rk{color:var(--accent)}
@@ -566,6 +566,26 @@ if(A[1]&&A[2]&&A[3]&&!q.dataset.done){q.dataset.done=1;E('quiz-done')}r.innerHTM
 }catch(e){}})();</script>"""
 
 
+
+def compare_box(c: dict, g: dict) -> str:
+    """라벨 검산 비교표(11-30 제미나이 사업 점검 MVP: 마그네슘·유산균·오메가3 × 5개, 쿠팡 자동 진열보다 '방문할 이유').
+    health.yaml guides[].compare = {date: 'YYYY-MM-DD', rows: [{name, kind(국내 건기식|해외직구), form, meets(충족|미달|참고), daily, memo, url}]}.
+    뒷면 표시사항·산술값만 — 효능·순위·추천 낱말 없음(check() 의 banned 가 본문 전체를 본다). 비어 있으면 아무것도 안 그린다."""
+    cp = g.get("compare") or {}
+    rows = cp.get("rows") or []
+    if not rows:
+        return ""
+    tr = "".join(
+        f'<tr><td>{esc(r["name"])}<br><small>{esc(r.get("kind", ""))}</small></td><td>{esc(r.get("form", ""))}</td>'
+        f'<td>{esc(r.get("meets", ""))}</td><td>{esc(r.get("daily", ""))}</td><td>{esc(r.get("memo", ""))}</td>'
+        f'<td>{f"""<a href="{esc(r["url"])}" rel="sponsored nofollow noopener" target="_blank" data-sub="c-{g["slug"]}">쿠팡 보기</a>""" if r.get("url") else ""}</td></tr>'
+        for r in rows)
+    return (f'<h2 id="compare">뒷면 표시사항 비교표 <small>{esc(cp.get("date", ""))} 기준</small><span class="ad">광고</span></h2>'
+            '<p class="note">제품 뒷면 표시사항을 옮겨 적고 산술로 나눈 객관적 수치 비교이며, 추천·보증이 아닙니다. 가격은 기준일 값이라 바뀔 수 있습니다. '
+            '쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 수수료를 제공받을 수 있습니다.</p>'
+            '<div class="tw"><table class="cmp"><thead><tr><th>제품</th><th>핵심 원료·형태</th><th>식약처 1일 기준</th><th>1일 참고 비용</th><th>뒷면 메모</th><th>확인</th></tr></thead>'
+            f'<tbody>{tr}</tbody></table></div>')
+
 def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[str, str]:
     others = '<h2>다른 성분 가이드</h2><nav class="chips">' + "".join(
         f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in c.get("guides") or [] if o["slug"] != g["slug"]) + "</nav>"
@@ -578,7 +598,7 @@ def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[st
              f'<div class="grid" data-sub="g-{g["slug"]}">{cards(items[:20])}</div>') if items else '<p class="empty">상품 목록을 준비하고 있습니다.</p>'
     body = f"""<p class="crumb"><a href="../../">홈</a> › <a href="../">성분 가이드</a> › {esc(g['name'])}</p>
 <h1 class="t">{esc(g['name'])} 고르는 법: 식약처 기능성·하루 섭취량·주의사항</h1>
-<p><a class="btn jump" href="#items">기준과 제품 비교 바로 보기 ↓</a></p>
+<p><a class="btn jump" href="#{"compare" if (g.get("compare") or {}).get("rows") else "items"}">기준과 제품 비교 바로 보기 ↓</a></p>
 <p class="lead">{esc(g['intro'])}</p>
 {research_box(c, g, (res or {}).get(g["slug"]) or [])}
 {profile_box(c, g)}
@@ -589,6 +609,7 @@ def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[st
 {ad_slot(c)}
 <h2>고를 때 확인할 것</h2><ul class="ck">{"".join(f"<li>{esc(x)}</li>" for x in g['choose'])}</ul>
 {funnel(c, "guide-" + g["slug"], "guide")}
+{compare_box(c, g)}
 {prods}
 {profile_next(c, g)}
 {others}
