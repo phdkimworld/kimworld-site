@@ -1,0 +1,45 @@
+# 건강월드 쇼츠 → 인스타 @drkim_world 릴스 (2026-11-29 운영자 "진행해") — scripts/ig_reels.py
+# health-yt-run.yml upload 가 끝나면 mode=post 로 부른다(새 쇼츠 mp4 자산이 릴리스에 있을 때).
+# check: 컨테이너만 만들어 주소 시험(게시 안 함). post: 안 올린 쇼츠 최대 2편 게시, 기록은 릴리스 자산 ig_reels.json.
+name: IG reels (건강월드 쇼츠 → @drkim_world)
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "쇼츠 mp4·meta.json 이 있는 릴리스 태그"
+        required: true
+        default: hw-2026-11-20
+      mode:
+        description: "check(게시 안 함) | post"
+        required: true
+        default: check
+      only:
+        description: "slug 하나만(선택)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-reels
+  cancel-in-progress: false
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post
+        env:
+          HEALTH_IG_ACCESS_TOKEN: ${{ secrets.HEALTH_IG_ACCESS_TOKEN }}
+          HEALTH_IG_USER_ID: ${{ secrets.HEALTH_IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          MODE: ${{ inputs.mode }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          gh release download "$TAG" -p meta.json -p ig_reels.json --clobber -R "$GITHUB_REPOSITORY" || true
+          python3 scripts/ig_reels.py

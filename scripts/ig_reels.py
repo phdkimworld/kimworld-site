@@ -1,0 +1,116 @@
+"""건강월드 쇼츠 → 인스타 @drkim_world 릴스 (2026-11-29 운영자 "진행해": 쇼츠를 릴스로, 프로필 링크가 바로 눌리는 인스타에서 몰로)
+
+health-yt-run.yml 이 부른다. 릴리스(TAG)의 `<slug>__short.mp4` 자산 주소를 그대로 video_url 로 쓴다(공개 저장소).
+캡션 = meta.json 의 제목(#Shorts 뺌) + 설명란의 ※ 안내 줄 + '기준표·제품 목록은 프로필 링크' + 해시태그 5개.
+쿠팡 링크·가격·효능 문장은 넣지 않는다(인스타 캡션 링크는 눌리지 않고, 법·정책은 HEALTH_CHANNEL 2장).
+같은 영상을 두 번 올리지 않도록 릴리스 자산 ig_reels.json {slug/kind: media_id} 에 적는다.
+
+모드:
+  check  — 첫 대상 하나로 컨테이너만 만들고 FINISHED 까지 확인(게시 안 함). 주소를 인스타가 받아 가는지 시험.
+  post   — 아직 안 올린 쇼츠를 최대 MAX(기본 2)편 게시.
+환경: HEALTH_IG_ACCESS_TOKEN, HEALTH_IG_USER_ID, GH_TOKEN, TAG, GITHUB_REPOSITORY, MODE, ONLY(선택: slug 하나)
+"""
+import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+
+G = "https://graph.instagram.com/v23.0"
+TOK = os.environ.get("HEALTH_IG_ACCESS_TOKEN", "")
+UID = os.environ.get("HEALTH_IG_USER_ID", "")
+REPO = os.environ.get("GITHUB_REPOSITORY", "phdkimworld/kimworld-site")
+TAG = os.environ.get("TAG", "")
+MODE = os.environ.get("MODE", "check")
+MAX = int(os.environ.get("MAX", "2") or 2)
+ONLY = os.environ.get("ONLY", "").strip()
+
+
+def call(method, path, **params):
+    params["access_token"] = TOK
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{G}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.status, json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            return e.code, json.load(e)
+        except Exception:
+            return e.code, {}
+
+
+def gh(*a):
+    return subprocess.run(["gh", *a], capture_output=True, text=True)
+
+
+def caption(m):
+    title = re.sub(r"\s*#Shorts\s*", " ", m.get("title", "")).strip()
+    notes = [l.strip() for l in m.get("description", "").split("\n") if l.strip().startswith("※")][:2]
+    tags = []
+    for t in m.get("tags", []):
+        t = re.sub(r"[^0-9A-Za-z가-힣]", "", t)
+        if t and t not in tags:
+            tags.append(t)
+    lines = [title, "", "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
+    if notes:
+        lines += [""] + notes
+    lines += ["", " ".join("#" + t for t in tags[:5])]
+    return "\n".join(lines)[:2000]
+
+
+def main():
+    if not (TOK and UID and TAG):
+        print("::error::HEALTH_IG_ACCESS_TOKEN·HEALTH_IG_USER_ID·TAG 중 빠진 것"); return 1
+    st, me = call("GET", "me", fields="username")
+    if st != 200 or me.get("username") != "drkim_world":
+        print(f"::error::토큰 계정 확인 실패(HTTP {st}, {me.get('username')}) — @drkim_world 만 게시"); return 1
+    rel = json.loads(gh("api", f"repos/{REPO}/releases/tags/{TAG}").stdout or "{}")
+    assets = {a["name"]: a for a in rel.get("assets", [])}
+    meta = json.load(open("meta.json")) if os.path.exists("meta.json") else []
+    log = json.load(open("ig_reels.json")) if os.path.exists("ig_reels.json") else {}
+    todo = []
+    for m in meta:
+        if m.get("kind") != "short":
+            continue
+        key = f"{m['slug']}/short"
+        if key in log or (ONLY and m["slug"] != ONLY):
+            continue
+        a = assets.get(f"{m['slug']}__short.mp4")
+        if a:
+            todo.append((key, m, a["browser_download_url"]))
+    if not todo and MODE == "check" and ONLY:  # meta 에 없어도 자산만으로 주소 시험
+        a = assets.get(f"{ONLY}__short.mp4")
+        if a:
+            todo.append((f"{ONLY}/short", {"title": ONLY}, a["browser_download_url"]))
+    if not todo:
+        print("::notice::올릴 쇼츠 없음(이미 올렸거나 mp4 자산 없음)"); return 0
+    done = 0
+    for key, m, url in todo[: (1 if MODE == "check" else MAX)]:
+        st, c = call("POST", f"{UID}/media", media_type="REELS", video_url=url, caption=caption(m), share_to_feed="true")
+        cid = c.get("id")
+        if st != 200 or not cid:
+            print(f"::error::{key} 컨테이너 실패 HTTP {st}: {str(c.get('error', c))[:200]}"); continue
+        status = ""
+        for _ in range(40):  # 최대 약 6~7분
+            time.sleep(10)
+            _, s = call("GET", cid, fields="status_code,status")
+            status = s.get("status_code", "")
+            if status in ("FINISHED", "ERROR", "EXPIRED"):
+                break
+        if status != "FINISHED":
+            print(f"::error::{key} 처리 실패 {status}: {str(s.get('status', ''))[:150]}"); continue
+        if MODE == "check":
+            print(f"::notice::{key} 주소 시험 통과(컨테이너 FINISHED, 게시 안 함)"); return 0
+        st, p = call("POST", f"{UID}/media_publish", creation_id=cid)
+        if st != 200 or not p.get("id"):
+            print(f"::error::{key} 게시 실패 HTTP {st}: {str(p.get('error', p))[:200]}"); continue
+        log[key] = p["id"]; done += 1
+        json.dump(log, open("ig_reels.json", "w"), ensure_ascii=False, indent=1)
+        gh("release", "upload", TAG, "ig_reels.json", "--clobber", "-R", REPO)
+        print(f"::notice::릴스 게시 {key} → media {p['id']}")
+    return 0 if (done or MODE == "check") else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
