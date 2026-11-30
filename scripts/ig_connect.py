@@ -56,7 +56,7 @@ def main() -> int:
     short = (r or {}).get("access_token") if isinstance(r, dict) else None
     if st != 200 or not short:
         err = r.get("error_message") or r.get("error", {}) if isinstance(r, dict) else ""
-        print(f"::error::코드 교환 실패 HTTP {st}: {str(err)[:200]} — 코드는 1시간·1회용이니 승인을 다시 하고 새 코드로")
+        print(f"::error::[instagram] 코드 교환 실패 HTTP {st}: {str(err)[:200]} — 코드는 1시간·1회용이니 승인을 다시 하고 새 코드로")
         return 1
     print(f"::add-mask::{short}")
     q = urllib.parse.urlencode({"grant_type": "ig_exchange_token", "client_secret": secret, "access_token": short})
@@ -97,7 +97,7 @@ def threads(code: str, secret: str, pat: str, expect: str, prefix: str) -> int:
     short = r.get("access_token") if isinstance(r, dict) else None
     if st != 200 or not short:
         err = (r.get("error") or {}).get("message", "") if isinstance(r, dict) and isinstance(r.get("error"), dict) else r.get("error_message", "") if isinstance(r, dict) else ""
-        print(f"::error::코드 교환 실패 HTTP {st}: {str(err)[:200]} — 코드는 1시간·1회용이니 승인을 다시 하고 새 코드로")
+        print(f"::error::[threads] 코드 교환 실패 HTTP {st}: {str(err)[:200]} — 코드는 1시간·1회용이니 승인을 다시 하고 새 코드로")
         return 1
     print(f"::add-mask::{short}")
     q = urllib.parse.urlencode({"grant_type": "th_exchange_token", "client_secret": secret, "access_token": short})
