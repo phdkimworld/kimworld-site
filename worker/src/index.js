@@ -2159,11 +2159,15 @@ export const HEALTH_SLOTS_KST = {
   "ig-health-cards.yml": { inputs: { mode: "post" }, at: ["07:29", "08:53", "10:23", "11:41", "13:17", "15:07", "16:33", "18:21", "20:07", "21:57"] },
   "threads-health-kicks.yml#greet": { inputs: { kick: "greet" }, at: ["07:07"] },
   "threads-health-kicks.yml#repost": { inputs: { kick: "repost" }, at: ["21:27"] },
+  // 12-01 운영자 "모든 플랫폼 댓글 답변 맡아서 해": 20분마다 Threads·유튜브·인스타 댓글 확인(GitHub 예약은 하루 3번만 돌았음)
+  "threads-health-inbox.yml": { inputs: {}, every: [5, 25, 45] },
+  "health-comments.yml": { inputs: { mode: "run" }, every: [15, 35, 55] },
 };
 export function slotJobs(ms) {
   const d = new Date(ms + 9 * 3600 * 1000);
   const hm = String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
-  return Object.entries(HEALTH_SLOTS_KST).filter(([, v]) => v.at.includes(hm)).map(([k, v]) => ({ wf: k.split("#")[0], inputs: v.inputs }));
+  const mm = d.getUTCMinutes();
+  return Object.entries(HEALTH_SLOTS_KST).filter(([, v]) => (v.at || []).includes(hm) || (v.every || []).includes(mm)).map(([k, v]) => ({ wf: k.split("#")[0], inputs: v.inputs }));
 }
 async function dispatchWorkflow(env, wf, inputs) {
   const r = await fetch(`https://api.github.com/repos/phdkimworld/kimworld-site/actions/workflows/${wf}/dispatches`, {

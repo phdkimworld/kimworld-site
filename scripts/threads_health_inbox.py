@@ -127,7 +127,7 @@ def main():
     print(f"원글 {len(roots)} · 새 답글 {len(new)}")
     if not new:
         return 0
-    caller = Caller("shared", mock=dry); changed = False
+    caller = Caller("hwcomments", mock=dry); changed = False  # 12-01: shared 는 실행당 1회라 두 번째 댓글부터 실패로 표시됐음
     for t, x in new[:6]:
         txt = (x.get("text") or "").strip()
         if SPAM.search(txt):
@@ -148,7 +148,9 @@ def main():
             dry or keep_idea(t, x, txt, "flagged"); continue
         dry or keep_idea(t, x, txt, "answered")
         facts = facts_for((t.get("text") or "") + " " + txt) or facts_for("오메가3 비타민D 마그네슘")
-        r = caller.ask(system=SYSTEM, user=f"우리 원글: {(t.get('text') or '')[:400]}\n댓글: {txt}\n\n식약처 근거:\n{facts}", tier="cheap", max_tokens=1200)  # 400은 잘림(11-27 실측)
+        r = caller.ask(system=SYSTEM, user=f"우리 원글: {(t.get('text') or '')[:400]}\n댓글: {txt}\n\n식약처 근거:\n{facts}", tier="judge", max_tokens=1200)  # 400은 잘림(11-27 실측)
+        if r["status"] in ("run_cap", "daily_cap", "no_key", "no_credit", "budget", "bad_key"):
+            print(f"::notice::모델 상한·키 없음({r['status']}) — 남은 댓글은 다음 실행"); break
         ans = (r.get("text") or "").strip()
         why = r["status"] if r["status"] != "ok" else check(ans, facts)
         if why:
