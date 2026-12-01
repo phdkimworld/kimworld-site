@@ -57,7 +57,10 @@ def main() -> int:
         assert "noindex" not in g and '"@type": "Article"' in g
         assert "noindex" in (out / "best/index.html").read_text(encoding="utf-8")
         # 애드센스: 색인 페이지에만 계정 코드, noindex 페이지에는 없음, ads.txt
-        assert "pagead2.googlesyndication.com" in g and "pagead2.googlesyndication.com" not in (out / "best/index.html").read_text(encoding="utf-8")
+        # 12-01: 구매 페이지(홈·가이드)는 광고 끔, 성분 가이드 목록 같은 정보 페이지에는 계정 코드
+        assert "pagead2.googlesyndication.com" not in g and "pagead2.googlesyndication.com" not in (out / "index.html").read_text(encoding="utf-8")
+        assert "pagead2.googlesyndication.com" in (out / "guide/index.html").read_text(encoding="utf-8")
+        assert "pagead2.googlesyndication.com" not in (out / "best/index.html").read_text(encoding="utf-8")
         assert (out / "ads.txt").read_text().startswith("google.com, pub-")
         # 몰 유입 추적: 모든 페이지에 건강몰 추적(site='health'), 진열 줄에 자리 이름(data-sub)
         for f in out.rglob("*.html"):
@@ -75,7 +78,8 @@ def main() -> int:
     c2["funnels"] = {"guide-omega3": {"title": "t", "text": "x", "url": "https://example.com/f"}}
     with tempfile.TemporaryDirectory() as d:
         hb.build(c2, cat, Path(d))
-        assert 'data-slot="guide-omega3"' in (Path(d) / "guide/omega3/index.html").read_text(encoding="utf-8")
+        # 12-01: 가이드는 구매 집중 — 영상 상자(퍼널)는 가이드에 안 넣는다
+        assert 'data-slot' not in (Path(d) / "guide/omega3/index.html").read_text(encoding="utf-8")
         assert 'data-slot' not in (Path(d) / "guide/lutein/index.html").read_text(encoding="utf-8")
     # 시청자 프로필(2026-11-24): 가이드마다 기본 프로필 상자는 보이고 나머지는 숨김, 진열 정렬 버튼, 추적에 프로필 표(aud·profile_map), 쿠팡 하위 ID에 p<코드>
     with tempfile.TemporaryDirectory() as d:
@@ -85,7 +89,8 @@ def main() -> int:
         assert 'class="pm"' in g and "이런 조건의 제품" in g
         assert 'class="sortbar"' in g and 'data-per=' in g and 'id="cautions"' in g and 'id="fn"' in g
         assert '"dryeye-omega3":"eye"' in g and "'p'+PFX" in g and "hmEv" in g
-        assert g.index('class="pf"') < g.index('id="items"'), "프로필 상자는 상품 진열보다 위(상품 옆에 질병 문장 없음)"
+        # 12-01 구매 전환: 기준 상자 → 제품이 맨 위, 프로필·기능성·주의사항은 접힌 '자세히' 안(상품과 떨어진 아래, 질병 문장 상품 옆에 없음)
+        assert g.index('class="kbox"') < g.index('id="items"') < g.index('id="more"') < g.index('class="pf"') < g.index('id="cautions"')
     bad = json.loads(json.dumps(c))
     bad["profile_map"] = {"x-long": "nope"}
     bad["profiles"][0]["steps"] = ["치료에 좋습니다"]
@@ -134,7 +139,7 @@ def test_research_pages():
             t = _re.sub("<[^>]+>", " ", h)
             assert not [w for w in c["banned"] if w in t], (f, [w for w in c["banned"] if w in t])
         g = (out / "guide" / "omega3" / "index.html").read_text(encoding="utf-8")
-        assert 'class="rbox" href="../../research/omega3/"' in g
+        assert 'class="rbox" href="../../research/omega3/"' not in g  # 12-01: 가이드에서 논문 상자 뺌(상단 메뉴 '논문 정리'로)
         assert "코엔자임Q10을 찾는 분" not in g  # 다른 성분 줄은 그 가이드에서만
         assert "research/omega3/" in (out / "sitemap.xml").read_text(encoding="utf-8")
 
