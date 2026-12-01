@@ -19,6 +19,18 @@ from llm_jobs import Caller, secret_hits  # noqa: E402
 
 API = "https://graph.threads.net/v1.0"
 STATE = ROOT / "social/llm/threads_health/state.json"
+# 12-01 운영자 "앞으로는 댓글 달리는 것들 잘 저장해 뒀다가 추후 주제로 삼아": 광고·짧은 댓글을 뺀 모든 댓글 원문을 주제 후보로 쌓는다(아이디는 남기지 않음).
+IDEAS = ROOT / "social/health_comments/threads.json"
+
+
+def keep_idea(t, x, txt, how):
+    log = json.loads(IDEAS.read_text()) if IDEAS.exists() else []
+    if any(e["id"] == x["id"] for e in log):
+        return
+    log.append({"id": x["id"], "at": (x.get("timestamp") or "")[:16], "post": (t.get("text") or "").split("\n")[0][:60],
+                "text": txt[:400], "how": how, "used": None})
+    IDEAS.parent.mkdir(parents=True, exist_ok=True)
+    IDEAS.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n")
 TOK = os.environ.get("DRKIM_THREADS_ACCESS_TOKEN", "")
 FLAG = re.compile(r"약을|약 먹|복용|처방|진단|수술|암|당뇨|고혈압|혈압약|신장|간 수치|임신|수유|아기|아이|어린이|부작용|병원|검사 결과|수치가")
 # 광고성 댓글(운영자 11-27 "광고성 댓글 다는 애들 다 차단 및 삭제"): API로는 남의 댓글 삭제·계정 차단이 안 되므로 '숨김'(manage_reply hide)으로 처리하고
@@ -124,7 +136,9 @@ def main():
         if len(txt) < 4 or re.fullmatch(r"[\W\d_ㅋㅎ]+", txt):
             st["skipped"][x["id"]] = {"why": "짧음·이모지", "at": x.get("timestamp")}; changed = True; continue
         if FLAG.search(txt) or re.search(r"https?://", txt) or len(txt) > 400:
-            st["flagged"][x["id"]] = {"why": "의료 판단·링크·긴 글 — 세션 확인", "who": x.get("username"), "text": txt[:300], "root": t["id"]}; changed = True; continue
+            st["flagged"][x["id"]] = {"why": "의료 판단·링크·긴 글 — 세션 확인", "who": x.get("username"), "text": txt[:300], "root": t["id"]}; changed = True
+            dry or keep_idea(t, x, txt, "flagged"); continue
+        dry or keep_idea(t, x, txt, "answered")
         facts = facts_for((t.get("text") or "") + " " + txt) or facts_for("오메가3 비타민D 마그네슘")
         r = caller.ask(system=SYSTEM, user=f"우리 원글: {(t.get('text') or '')[:400]}\n댓글: {txt}\n\n식약처 근거:\n{facts}", tier="cheap", max_tokens=1200)  # 400은 잘림(11-27 실측)
         ans = (r.get("text") or "").strip()
@@ -144,7 +158,7 @@ def main():
         STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1) + "\n")
         cf = os.environ.get("CHANGED_FILE")
         if cf:
-            Path(cf).write_text(str(STATE.relative_to(ROOT)) + "\n")
+            Path(cf).write_text(str(STATE.relative_to(ROOT)) + "\n" + (str(IDEAS.relative_to(ROOT)) + "\n" if IDEAS.exists() else ""))
     caller.log(ROOT / "social/llm/threads_health/last.json", caller.last or "ok")
     return 0
 

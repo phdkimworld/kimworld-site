@@ -66,6 +66,13 @@ def main():
     q = json.loads(Q.read_text()) if Q.exists() else []
     if not q:
         print("::notice::카드뉴스 대기열 비어 있음"); return 0
+    if MODE == "post":  # 12-01 운영자 "인스타도 카드까지 해서 10개 채워": 그날(KST) 계정 게시물(릴스 포함)이 10개면 쉰다
+        from datetime import timedelta
+        today = (datetime.now(timezone.utc) + timedelta(hours=9)).date()
+        st, m = call("GET", f"{UID}/media", fields="timestamp", limit="30")
+        n = sum(1 for d in m.get("data", []) if (datetime.strptime(d["timestamp"][:19], "%Y-%m-%dT%H:%M:%S") + timedelta(hours=9)).date() == today)
+        if n >= 10:
+            print(f"::notice::오늘 인스타 {n}개 — 하루 10개 채움, 쉼"); return 0
     x = q[0]
     why = problems(x)
     if why:

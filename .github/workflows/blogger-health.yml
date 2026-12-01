@@ -2,17 +2,26 @@
 # 주식 리포트 블로그(blogger.yml, 7073807355015585186)와 같은 Google 갱신 토큰(BLOGGER_REFRESH_TOKEN, 범위 blogger)을 쓴다.
 # 용도: 건강월드(영양제) 글 전용(운영자 2026-11-29 "건강월드 글을 올릴거야"). 지침 = 미디어 skill/health/HEALTH_CHANNEL.md 4.19.
 # check: 블로그 이름·주소·글 수만 주석(게시 안 함).
-# post: 저장소의 social/blogger_health/queue/<slug>.html 하나를 게시(첫 줄 <!-- title: … | labels: a,b -->), 하루 5편 상한(12-01),
+# post: 저장소의 social/blogger_health/queue/<slug>.html 하나를 게시(첫 줄 <!-- title: … | labels: a,b -->), 하루 10편 상한(12-01 운영자 "블로거도 하루 10개 타겟"),
 #       게시 뒤 social/blogger_health/posted/ 로 옮기고 posted.json 에 주소를 남긴다(커밋).
 name: Blogger health (건강월드 블로그)
 
 on:
   # 12-01 운영자 "블로거와 인스타도 다시 시작해. 하루 10개 타겟" → 블로그 하루 5편: 대기열에서 가장 오래된 글 하나씩(KST 07·10·13·17·21시대)
   schedule:
+    - cron: "13 21 * * *"
     - cron: "13 22 * * *"
-    - cron: "43 1 * * *"
+    - cron: "43 23 * * *"
+    - cron: "47 0 * * *"
+    - cron: "17 1 * * *"
+    - cron: "43 2 * * *"
+    - cron: "51 3 * * *"
     - cron: "23 4 * * *"
+    - cron: "51 5 * * *"
+    - cron: "19 7 * * *"
     - cron: "37 8 * * *"
+    - cron: "49 9 * * *"
+    - cron: "7 10 * * *"
     - cron: "11 12 * * *"
   workflow_dispatch:
     inputs:
@@ -127,9 +136,9 @@ jobs:
                       print(f"::error::금지어 '{BAN.search(re.sub(r'<[^>]+>', '', content)).group(1)}' — HEALTH_CHANNEL 2장"); raise SystemExit(1)
                   logp = pathlib.Path("social/blogger_health/posted.json")
                   log = json.loads(logp.read_text()) if logp.exists() else {}
-                  today = datetime.date.today().isoformat()
-                  if sum(1 for v in log.values() if v.get("day") == today) >= 5:
-                      print("::warning::오늘 5편 상한 — 내일 다시"); raise SystemExit(0)
+                  today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()  # KST 하루
+                  if sum(1 for v in log.values() if v.get("day") == today) >= 10:
+                      print("::warning::오늘 10편 상한 — 내일 다시"); raise SystemExit(0)
                   req = urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}/posts/", method="POST",
                         data=json.dumps({"title": title, "content": content, "labels": labels}).encode(),
                         headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
