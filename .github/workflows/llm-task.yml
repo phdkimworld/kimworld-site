@@ -3,7 +3,7 @@ name: LLM task (다른 세션 공용 작업)
 # 운영자 지시 2026-11-27 "다른 세션에서도 좀 쓰게": 키가 없는 세션(healthworld·다른 팀 등)이 API 크레딧을 쓰는 공용 통로.
 # 프롬프트는 저장소에 커밋한 llm-tasks/<task>.md(최대 40,000자) 또는 입력 prompt(4,000자 이하) 하나, 선택 schema_path(llm-tasks/ 아래 JSON 스키마).
 # 저가 모델 1회, max_tokens ≤ 8000(11-29). 결과 social/llm/tasks/<task>-<run_id>.json. 비밀값·개인정보 모양이 있으면 보내지 않고 refused 로 남긴다.
-# 예산 shared 20달러/월(전체 상한 120 안), 하루 20회(모든 세션 합). 사용법: docs/LLM_ACCESS.md
+# 예산 shared 100달러/월(전체 상한 120 안), 하루 60회(모든 세션 합, 12-01 블로그·인스타 하루 10개씩). 사용법: docs/LLM_ACCESS.md
 on:
   workflow_dispatch:
     inputs:

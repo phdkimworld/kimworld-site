@@ -15,7 +15,7 @@
 ## 2. 쓸 수 있는 워크플로 (ref 는 언제나 `main`)
 | 워크플로 | 하는 일 | 입력 | 결과 파일 | 예산(월) |
 |---|---|---|---|---|
-| `llm-task.yml` | **범용(다른 세션 몫)**: 프롬프트 하나 → 답(글 또는 JSON 스키마) | `task`, `prompt`(≤4,000자) 또는 `prompt_path`(`llm-tasks/` 아래), 선택 `schema_path`·`max_tokens`(≤8000)·`tier`(cheap|judge|top=Opus)·`style_path`(llm-tasks/ 문체 지침)·`caller` | `social/llm/tasks/<task>-<run_id>.json` | shared 20달러 |
+| `llm-task.yml` | **범용(다른 세션 몫)**: 프롬프트 하나 → 답(글 또는 JSON 스키마) | `task`, `prompt`(≤4,000자) 또는 `prompt_path`(`llm-tasks/` 아래), 선택 `schema_path`·`max_tokens`(≤8000)·`tier`(cheap|judge|top=Opus)·`style_path`(llm-tasks/ 문체 지침)·`caller` | `social/llm/tasks/<task>-<run_id>.json` | shared 100달러 |
 | `extract.yml` | 공시·IR 페이지 → 정해진 숫자 표(JSON) | `slug`, `urls`(https, 쉼표, ≤6, PDF 안 됨), `preset`(filing), 선택 `focus` | `social/llm/extract/<slug>.json` | extract 15달러 |
 | `sns-draft.yml` | 리포트 → Threads th1/th2(+관찰 글)·릴스 캡션 초안 + 규칙 검사 | `slug`, 선택 `facts`·`observe` | `social/llm/sns/<slug>.json` | sns 10달러 |
 | `blogger-draft.yml` | 리포트 → 블로거 머리말 `blog_slug`·`blog_intro`·`blog_faq` 초안 + 검사 | `slug` | `social/llm/blogger/<slug>.md` | blogger 5달러 |
@@ -57,8 +57,8 @@ SNS·블로거 초안: `{"workflow_id": "sns-draft.yml", "inputs": {"slug": "<�
 - `status` 값: `ok` · `ok_with_problems`(초안은 있으나 규칙 검사 지적이 남음, `problems` 참고) · `no_key`/`no_credit`/`budget`/`bad_key`(건너뜀 — 세션이 예전 방식으로 처리) · `daily_cap`/`run_cap`(하루·실행 상한) · `refused`(비밀값·개인정보 모양) · `truncated`(max_tokens 부족) · `refusal` · `error`.
 
 ## 5. 예산·상한 확인
-- 월 예산(사이트 `scripts/llm.py` BUDGETS): comments 40 · judge 25 · weekly 10 · extract 15 · sns 10 · blogger 5 · **shared 20** 달러, 전체 상한 120달러(기능별 합이 넘어도 120에서 모두 멈춤). 사이트 Q&A 몫은 따로.
-- 하루 호출 상한: extract 10 · sns 8 · blogger 8 · **shared 20(모든 세션 합)**. 실행당 extract 1 · sns 2 · blogger 2 · task 1회.
+- 월 예산(사이트 `scripts/llm.py` BUDGETS): comments 40 · judge 25 · weekly 10 · extract 15 · sns 10 · blogger 5 · **shared 100** 달러(12-01 운영자 "Api는 너만 쓸거야"), 전체 상한 120달러(기능별 합이 넘어도 120에서 모두 멈춤). 사이트 Q&A 몫은 따로.
+- 하루 호출 상한: extract 10 · sns 8 · blogger 8 · **shared 60(모든 세션 합, 12-01)**. 실행당 extract 1 · sns 2 · blogger 2 · task 1회.
 - 현황: 복제본에서 `python3 scripts/llm.py status`(키 없음으로 나오는 것이 정상, 금액은 장부 `social/llm/usage.json` 기준). 오늘 쓴 횟수: `ls social/llm/runs/$(date -u +%F)/`.
 
 ## 6. 보내면 안 되는 것
@@ -67,8 +67,8 @@ SNS·블로거 초안: `{"workflow_id": "sns-draft.yml", "inputs": {"slug": "<�
 - 공개 전 민감한 숫자(발표 전 실적·내부 계약 조건 등)와 남의 유료 리포트 원문. 결과 파일은 저장소에 커밋되어 남는다는 점을 기억한다.
 - 모델 답은 초안이다. 숫자·사실의 최종 판단, 대본·리포트 본문 집필, 투자 판단은 맡기지 않는다. 표 뽑기 결과도 핵심 숫자 2~3개는 원문에서 직접 확인한다.
 
-## 7. 비용 예절 (shared 20달러/월을 여러 세션이 나눠 씀)
-- 작은 질문 여러 개는 한 프롬프트로 묶어 한 번에 보낸다(하루 20회는 모든 세션 합).
+## 7. 비용 예절 (shared 100달러/월을 여러 세션이 나눠 씀)
+- 작은 질문 여러 개는 한 프롬프트로 묶어 한 번에 보낸다(하루 60회는 모든 세션 합).
 - 긴 자료는 필요한 부분만 잘라 `llm-tasks/`에 커밋한다. 같은 요청을 되풀이하지 않는다(결과 파일을 다시 읽는다).
 - `max_tokens`는 필요한 만큼만(기본 1500). JSON이 필요하면 스키마를 줘서 다시 묻는 일을 줄인다.
 - 처음 쓰는 형식은 `dry: "1"`로 입력부터 확인한다.
