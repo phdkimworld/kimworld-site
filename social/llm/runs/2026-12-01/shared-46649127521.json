@@ -1,0 +1,11 @@
+{
+ "feature": "shared",
+ "run_id": "46649127521",
+ "at": "2026-12-01T12:45:18+00:00",
+ "calls": 1,
+ "usd": 0.092196,
+ "status": "ok",
+ "out": "/home/runner/work/kimworld-site/kimworld-site/social/llm/tasks/hw-igcard-46649127521.json",
+ "task": "hw-igcard",
+ "caller": "healthworld"
+}
