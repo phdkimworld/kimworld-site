@@ -50,7 +50,7 @@ jobs:
       TOPIC: ${{ inputs.topic }}
     steps:
       - uses: actions/checkout@v4
-        if: env.MODE == 'health' || env.MODE == 'preview'
+        if: env.MODE == 'health' || env.MODE == 'preview' || env.MODE == 'selflink'  # selflink 은 scripts/tone_ko.py 를 씀
       - name: Compose health post
         if: env.MODE == 'health' || env.MODE == 'preview'
         run: |
