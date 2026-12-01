@@ -41,7 +41,8 @@ self.addEventListener('push', (e) => {
 });
 self.addEventListener('notificationclick', (e) => {
   e.notification.close();
-  const url0 = new URL(BASE + ((e.notification.data && e.notification.data.u) || '/'), self.location.origin);
+  const u0 = (e.notification.data && e.notification.data.u) || '/';
+  const url0 = new URL(/^https:\/\//.test(u0) ? u0 : BASE + u0, self.location.origin); // 12-01: 건강몰 댓글 알림은 건강몰 절대 주소
   url0.searchParams.set('from', 'push'); // 운영 통계에서 '앱 > 푸시 알림' 유입으로 센다
   const url = url0.href;
   e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((cs) => {

@@ -49,6 +49,12 @@ const shortTitle = (t) => String(t || "").replace(/^.*?(주가|가격) 내러티
 const who = (r) => (r.from_nick || "누군가") + "님" + (r.n > 1 ? " 외 " + (r.n - 1) + "명" : "");
 export function pushMessage(r) {
   const g = r.type + ":" + r.ref; // 같은 대상 알림은 기기에서 한 칸을 덮어쓴다
+  // 12-01 건강몰 페이지 댓글(slug h-<페이지>): 알림을 누르면 건강몰 그 페이지 댓글로
+  if (/^h-[a-z0-9-]+$/.test(r.slug || "") && ["reply", "like", "mention", "quote"].includes(r.type)) {
+    const pg = r.slug === "h-home" ? "" : "guide/" + r.slug.slice(2) + "/";
+    const T = { reply: (r.from_nick || "누군가") + "님이 내 댓글에 답글을 달았습니다", like: "내 댓글에 새 좋아요" + (r.n > 1 ? " " + r.n + "개" : ""), mention: (r.from_nick || "누군가") + "님이 나를 언급했습니다", quote: (r.from_nick || "누군가") + "님이 내 댓글을 인용했습니다" };
+    return { t: T[r.type], b: "김박사 건강몰", u: "https://health.drkimworld.com/" + pg + "#c" + r.ref, g };
+  }
   switch (r.type) {
     case "report": { const m = /^([a-z0-9.]+)-\d{4}-\d{2}/.exec(r.ref); return { t: "새 리포트" + (m ? " · " + m[1].toUpperCase() : ""), b: shortTitle(r.from_nick) || "팔로우한 종목의 새 리포트가 나왔습니다", u: "/r/" + r.ref + "/", g }; }
     case "reply": return { t: who(r) + "이 답글을 달았습니다", b: "내 글에 새 답글", u: "/p/?id=" + r.ref, g };

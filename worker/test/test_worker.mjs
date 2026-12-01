@@ -1056,6 +1056,32 @@ console.log("리포트에 질문하기");
   check(seen === null, "storytime: 다른 경로는 넘기지 않음");
   delete env.STORYTIME;
 }
+// 12-01 건강몰: 익명 댓글(h-…), 로그인 뒤 건강몰로 돌아가기, 인기, 내 기록(로그인만)
+{
+  console.log("건강몰");
+  let r = await call("POST", "/v1/comments", { body: { slug: "h-omega3", nick: "", body: "뒷면 EPA+DHA 칸 찾았어요", t: 8000 }, ip: "90.0.0.1", origin: "https://health.drkimworld.com" });
+  check(r.data.ok && r.data.status === "ok" && /^익명#/.test(r.data.nick), "건강몰 페이지 익명 댓글");
+  r = await call("GET", "/v1/comments?slug=h-omega3", { ip: "90.0.0.2", origin: "https://health.drkimworld.com" });
+  check(r.data.comments.length === 1 && r.headers.get("Access-Control-Allow-Origin") === "https://health.drkimworld.com", "건강몰에서 댓글 읽기");
+  r = await call("GET", "/v1/hm/trending", { ip: "90.0.0.3" });
+  check(r.status === 200 && Array.isArray(r.data.list) && r.data.list.some((x) => x.slug === "omega3" && x.comments === 1), "건강몰 인기(댓글 수 포함)");
+  r = await call("GET", "/v1/hm/me", { ip: "90.0.0.4" });
+  check(r.status === 401, "내 기록은 로그인한 회원만");
+  const st = await call("GET", "/v1/auth/google/start?return=" + encodeURIComponent("https://health.drkimworld.com/guide/omega3/"), { ip: "90.0.0.5", dev: null });
+  check(st.status === 302, "건강몰에서 로그인 시작");
+  const bad = await call("GET", "/v1/auth/google/start?return=" + encodeURIComponent("https://evil.example/x"), { ip: "90.0.0.6", dev: null });
+  check(bad.status === 302, "다른 사이트 주소는 무시(홈으로)");
+  const L = await login("google", "hm-user-1", "90.0.0.7", "https://health.drkimworld.com/guide/omega3/");
+  check(L.location.startsWith("https://health.drkimworld.com/guide/omega3/?login=ok"), "로그인 뒤 건강몰 그 페이지로 돌아옴");
+  const H = { cookie: L.cookie, ip: "90.0.0.7", origin: "https://health.drkimworld.com" };
+  r = await call("POST", "/v1/me", { ...H, body: { nick: "영양검산" } });
+  check(r.data.ok && r.data.user.nick === "영양검산", "필명 정하기");
+  r = await call("POST", "/v1/hm/me", { ...H, body: { ops: [{ op: "save", item: { k: "p1", t: "오메가3 1000", u: "https://link.coupang.com/a/x1", p: 19900, g: "omega3" } },
+    { op: "hist", item: { k: "p2", t: "루테인", u: "https://link.coupang.com/a/x2" } }, { op: "save", item: { k: "bad", t: "x", u: "https://evil.example/" } }] } });
+  check(r.data.saves.length === 1 && r.data.saves[0].p === 19900 && r.data.hist.length === 1, "저장·최근 본 것(다른 주소는 버림)");
+  r = await call("POST", "/v1/comments", { ...H, body: { slug: "h-home", nick: "아무개", body: "로그인하면 필명으로", t: 8000 } });
+  check(r.data.nick === "영양검산", "로그인하면 필명으로 댓글");
+}
 // 11-30 Threads 정시 게시: KST 20:41 = UTC 11:41 에만 참
 {
   const at = (h, m) => Date.UTC(2026, 11, 1, h, m, 20);
