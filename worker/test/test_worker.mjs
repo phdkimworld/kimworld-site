@@ -2,7 +2,7 @@
 // Cloudflare D1과 같은 모양(prepare/bind/first/all/run/batch)을 node 내장 SQLite로 흉내 내어 실제 코드를 돌린다.
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync } from "node:fs";
-import worker, { needsHold } from "../src/index.js";
+import worker, { needsHold, threadsSlot } from "../src/index.js";
 
 const sqlite = new DatabaseSync(":memory:");
 import { readdirSync } from "node:fs";
@@ -1056,5 +1056,12 @@ console.log("리포트에 질문하기");
   check(seen === null, "storytime: 다른 경로는 넘기지 않음");
   delete env.STORYTIME;
 }
+// 11-30 Threads 정시 게시: KST 20:41 = UTC 11:41 에만 참
+{
+  const at = (h, m) => Date.UTC(2026, 11, 1, h, m, 20);
+  if (!threadsSlot(at(11, 41)) || threadsSlot(at(11, 42)) || !threadsSlot(at(22, 43)) || threadsSlot(at(20, 41))) { console.error("threadsSlot 틀림"); process.exit(1); }
+  console.log("threadsSlot ok");
+}
 console.log(fails ? `\n실패 ${fails}개` : "\n모두 통과");
 process.exit(fails ? 1 : 0);
+

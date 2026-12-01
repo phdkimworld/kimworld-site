@@ -2087,5 +2087,23 @@ export default {
   // 1분마다: 푸시 알림 대기열 보내기(wrangler.toml [triggers])
   async scheduled(ev, env, ctx) {
     ctx.waitUntil(drainPush(env.DB, Date.now()).catch(() => {}));
+    // 11-30 운영자 "쓰레드는 하루 10개" + "알아서 고쳐": GitHub 예약 실행이 몇 시간씩 늦거나 건너뜀 → 이 1분 크론이 정시에 게시 작업을 부른다
+    if (env.GH_DISPATCH_TOKEN && threadsSlot(Date.now())) ctx.waitUntil(dispatchThreads(env).catch(() => {}));
   },
 };
+
+// 건강월드 Threads 정시 게시 시각(KST). 사이트 .github/workflows/threads-health-post.yml 을 부른다(대기열 맨 위 1편).
+export const THREADS_SLOTS_KST = ["07:43", "09:17", "11:13", "12:37", "14:07", "15:41", "17:19", "19:03", "20:41", "22:53"];
+export function threadsSlot(ms) {
+  const d = new Date(ms + 9 * 3600 * 1000);
+  const hm = String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
+  return THREADS_SLOTS_KST.includes(hm);
+}
+async function dispatchThreads(env) {
+  const r = await fetch("https://api.github.com/repos/phdkimworld/kimworld-site/actions/workflows/threads-health-post.yml/dispatches", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "kimworld-api", "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  return r.status;
+}

@@ -43,6 +43,7 @@ jobs:
       ADFIT_INGEST_KEY: ${{ secrets.ADFIT_INGEST_KEY }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+      GH_DISPATCH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}  # 11-30 Threads 정시 게시를 워커 크론이 부름(값 출력 금지)
       NAVER_LIVE: ${{ vars.NAVER_LIVE }}
     defaults:
       run:
@@ -81,7 +82,7 @@ jobs:
           ADMIN=${ADMIN_IN:-$(printf '%s' "$CLOUDFLARE_API_TOKEN:admin" | sha256sum | cut -c1-40)}
           printf '%s' "$SALT" | $W secret put SALT
           printf '%s' "$ADMIN" | $W secret put ADMIN_TOKEN
-          for k in GOOGLE_CLIENT_ID GOOGLE_CLIENT_SECRET KAKAO_REST_KEY KAKAO_CLIENT_SECRET NAVER_CLIENT_ID NAVER_CLIENT_SECRET NAVER_LIVE ADFIT_INGEST_KEY ANTHROPIC_API_KEY; do
+          for k in GOOGLE_CLIENT_ID GOOGLE_CLIENT_SECRET KAKAO_REST_KEY KAKAO_CLIENT_SECRET NAVER_CLIENT_ID NAVER_CLIENT_SECRET NAVER_LIVE ADFIT_INGEST_KEY ANTHROPIC_API_KEY GH_DISPATCH_TOKEN; do
             v="${!k}"
             if [ -n "$v" ]; then printf '%s' "$v" | $W secret put "$k" >/dev/null && echo "::notice::$k 설정함"; else echo "::notice::$k 없음"; fi
           done
