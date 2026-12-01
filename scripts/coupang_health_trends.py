@@ -36,6 +36,16 @@ ING = {
 }
 
 
+# 12-02 성분 사전 확장: data/health_ingredients.json(운영자 쿠팡 목록 v159의 이름·별칭, 링크 없음)
+try:
+    for _k, _al in json.loads((ROOT / "data/health_ingredients.json").read_text())["ingredients"].items():
+        _base = re.sub(r"\s*\(.*?\)", "", _k).strip()
+        if _base and not any(re.search(rx, _base, re.I) for rx, _ in ING.values()):
+            ING[_base] = ("|".join(re.escape(a) for a in sorted({_base, *[a for a in _al if len(a) >= 3 or re.search(r"[가-힣]{2}", a)]}, key=len, reverse=True)), None)
+except Exception:
+    pass
+
+
 def ings(name):
     return [k for k, (rx, _) in ING.items() if re.search(rx, name, re.I)]
 
