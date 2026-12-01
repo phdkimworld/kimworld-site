@@ -1,0 +1,11 @@
+{
+ "task": "hw-igcard",
+ "caller": "healthworld",
+ "run_id": "46649669377",
+ "at": "2026-12-01T12:48:18+00:00",
+ "status": "daily_cap",
+ "error": "shared 하루 20회 상한",
+ "usd": 0.0,
+ "text": "",
+ "json": null
+}
