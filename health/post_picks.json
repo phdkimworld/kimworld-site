@@ -476,5 +476,31 @@
    }
   ],
   "guide": null
+ },
+ "collagen-peptide-story": {
+  "title": "콜라겐 펩타이드(가수분해) 파우더",
+  "point": "시험은 콜라겐 펩타이드를 하루 2.5~5g, 8주 먹었습니다",
+  "checks": [
+   "원재료명에 '콜라겐 펩타이드' 또는 '가수분해 콜라겐'",
+   "1회 섭취량이 몇 g인지(2.5~5g)",
+   "알약이라면 몇 알을 먹어야 그 양이 되는지"
+  ],
+  "items": [
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "guide": null
  }
 }
