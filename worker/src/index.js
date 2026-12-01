@@ -2183,6 +2183,8 @@ export const HEALTH_SLOTS_KST = {
   "coupang-health-trends.yml": { inputs: {}, at: ["05:31", "17:31"] },
   // 12-02 운영자 "제품 적은건 우선적으로 채워": 글 맞춤 제품 페이지 보충(매시 41분, 쿠팡 검색 1회)
   "post-picks-fill.yml": { inputs: { searches: "1" }, every: [41] },
+  // 12-02 운영자 "제품 이미지 찾아서 넣어": 목록 제품 사진·가격(매시 3분, 검색 2회)
+  "shop-images.yml": { inputs: { searches: "2" }, every: [3] },
 };
 export function slotJobs(ms) {
   const d = new Date(ms + 9 * 3600 * 1000);

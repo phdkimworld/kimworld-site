@@ -610,7 +610,9 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="{up}">{EMBLEM.format(px=30)}김박사 <span>건강몰</span></a><span class="tag">{esc(c['tagline'])}</span></div>
-<nav class="gn" aria-label="메뉴">{''.join(nav)}</nav><form class="hs" action="{up}search/" role="search"><input name="q" type="search" placeholder="제품·성분·논문 검색" aria-label="검색"></form></div></header><style>.hs{{margin:6px 0 2px}}.hs input{{width:100%;box-sizing:border-box;font-size:15px;padding:9px 12px;border:1px solid #ccc;border-radius:12px;background:var(--soft)}}</style>
+</div></header><div class="wrap sub"><nav class="gn" aria-label="메뉴">{''.join(nav)}</nav><form class="hs" action="{up}search/" role="search"><input name="q" type="search" placeholder="제품·성분·논문 검색" aria-label="검색"></form></div>
+<style>/* 12-02 운영자 "가독성 개선": 위에 붙는 머리말은 로고 줄만, 메뉴·검색은 함께 스크롤 */
+.sub{{padding-top:8px}}.sub .gn{{margin:0}}.hs{{margin:8px 0 4px}}.hs input{{width:100%;box-sizing:border-box;font-size:15px;padding:9px 12px;border:1px solid #ccc;border-radius:12px;background:var(--soft)}}</style>
 <main class="wrap"><p class="disc">{esc(DISCLOSURE)}</p>
 {body}</main>
 <footer><div class="wrap"><p>{esc(DISCLOSURE)} 성분 가이드는 식약처가 인정한 기능성 문구와 공개된 섭취 시 주의사항을 옮겨 정리한 일반 정보이며, 의학적 진단·상담을 대신하지 않습니다. 질환이 있거나 의약품을 복용 중이라면 의사·약사와 먼저 상담하세요.
@@ -757,20 +759,43 @@ def compare_box(c: dict, g: dict) -> str:
 SHOP = Path(__file__).resolve().parent.parent / "health/shop.json"
 
 
+IMGS = Path(__file__).resolve().parent.parent / "health/shop_images.json"
+
+
+def load_imgs() -> dict:
+    try:
+        return {k: v for k, v in json.loads(IMGS.read_text(encoding="utf-8")).items() if v.get("image")}
+    except Exception:
+        return {}
+
+
+def with_img(p: dict, im: dict) -> dict:
+    """12-02 운영자 "제품 이미지 찾아서 넣어": 목록 제품에 쿠팡 검색에서 찾은 같은 제품의 사진·가격을 붙인다(링크는 그대로)."""
+    x = im.get(p.get("url"))
+    return {**p, "image": x["image"], "price": x.get("price") or 0, "rocket": x.get("rocket", False)} if x and not p.get("image") else p
+
+
 def load_shop(path: Path = SHOP) -> dict:
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        d = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return {"groups": []}
+    im = load_imgs()
+    for g in d.get("groups") or []:
+        for i in g["ingredients"]:
+            i["items"] = [with_img(p, im) for p in i["items"]]
+    return d
 
 
 def shop_card(p: dict) -> str:
+    if p.get("image"):
+        return card(p)
     sub = " · ".join(x for x in (p.get("brand"), p.get("form")) if x)
     return (f'<a class="card sc" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
             f'<div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
 
 
-SHOP_CSS = ("<style>.row,h2.sec,section.ing{scroll-margin-top:160px}.sc .b{padding:12px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
+SHOP_CSS = ("<style>.row,h2.sec,section.ing{scroll-margin-top:84px}.sc .b{padding:12px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
             ".sg a{display:block;padding:14px;border-radius:14px;background:var(--soft);text-decoration:none;color:inherit}.sg b{display:block;font-size:16px}.sg small{color:var(--muted)}"
             ".ing h3{font-size:16px;margin:18px 0 6px}.ing h3 small{font-weight:500;color:var(--muted);font-size:12px;margin-left:6px}</style>")
 
@@ -828,13 +853,20 @@ def post_pages(c: dict, cat: dict, w) -> int:
         if not re.fullmatch(r"[a-z0-9-]{3,60}", slug) or not d.get("items"):
             continue
         checks = "".join(f"<li>{esc(x)}</li>" for x in d.get("checks") or [])
+        _im = load_imgs(); d = {**d, "items": [with_img(p_, _im) for p_ in d["items"]]}
         grid = "".join(card(p) if p.get("image") else shop_card(p) for p in d["items"])
         more = f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>'
-        body = (f'<h1 class="t">{esc(d["title"])}<span class="ad">광고</span></h1>'
-                f'<div class="kbox"><p class="kk"><b>{esc(d["point"])}</b></p>{f"<ul class=ck>{checks}</ul>" if checks else ""}</div>'
-                '<p class="note">글에서 말씀드린 기준에 맞는 제품만 모았습니다. 쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량은 상품 페이지 표시사항에서 확인하세요.</p>'
-                f'<div class="grid" data-sub="p-{slug}">{grid}</div>{more}{SHOP_CSS}'
-                '<style>.kbox{padding:12px 14px;border-radius:14px;background:var(--soft);margin:0 0 12px}.kk b{font-size:18px;color:#00704A}.kbox .ck{margin:6px 0 0;padding-left:18px;font-size:14px}</style>')
+        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p><h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
+                f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
+                + (f'<p class="pl">통 뒷면에서 볼 것</p><ol class="pc">{checks}</ol>' if checks else "") + '</div>'
+                f'<h2 class="ph">기준에 맞는 제품 {len(d["items"])}개</h2>'
+                f'<div class="grid" data-sub="p-{slug}">{grid}</div>'
+                '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량은 상품 페이지 표시사항에서 확인하세요.</p>'
+                f'{more}{SHOP_CSS}'
+                '<style>.pk0{margin:10px 0 2px;font-size:13px;color:var(--muted)}.pt{font-size:21px;line-height:1.35;margin:0 0 10px}'
+                '.pbox{padding:14px 16px;border-radius:14px;background:var(--soft);margin:0 0 16px}.pl{margin:0 0 4px;font-size:12px;font-weight:800;color:var(--muted)}'
+                '.pp{margin:0 0 12px;font-size:16px;line-height:1.5;font-weight:700;color:#00704A}.pc{margin:0;padding-left:20px;font-size:15px;line-height:1.6}.pc li{margin:2px 0}'
+                '.ph{font-size:17px;margin:4px 0 10px}</style>')
         w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True))
         n += 1
     return n
