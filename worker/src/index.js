@@ -817,6 +817,21 @@ export default {
         const list = Object.values(g).map((x) => ({ ...x, score: x.views + 5 * x.clicks + 3 * x.comments })).sort((a, b) => b.score - a.score).slice(0, 10);
         return json(req, { since, list }, 200, { "Cache-Control": "public, max-age=600" });
       }
+      // ---------- 건강몰 관리(12-01 운영자 "관리자로 등록하고 관리자 페이지엔 트래픽 애널리틱스") — 운영자 계정(owners)만, 합계만 ----------
+      if (p === "/v1/hm/admin" && req.method === "GET") {
+        const me = session ? await userByActor(db, actor) : null;
+        const own = !!me && !!(await db.prepare("SELECT 1 AS y FROM owners WHERE uid = ?").bind(me.id).first());
+        if (!own) return json(req, { error: "owner" }, 403, { "Cache-Control": "no-store" });
+        const days = Math.max(1, Math.min(90, parseInt(url.searchParams.get("days"), 10) || 14));
+        const since = kstDay(now - (days - 1) * 864e5), prevSince = kstDay(now - (2 * days - 1) * 864e5);
+        const [st, mem, cm, cmd] = await Promise.all([
+          mallStats(db, since, prevSince),
+          db.prepare("SELECT COUNT(*) AS n, SUM(json_array_length(saves)) AS saves FROM hm_user").first(),
+          db.prepare("SELECT slug, COUNT(*) AS n, SUM(uid IS NOT NULL) AS named FROM comments WHERE slug LIKE 'h-%' AND status = 'ok' AND created > ? GROUP BY slug ORDER BY n DESC LIMIT 20").bind(now - days * 864e5).all(),
+          db.prepare("SELECT COUNT(*) AS n FROM comments WHERE slug LIKE 'h-%' AND status = 'held'").first(),
+        ]);
+        return json(req, { days, since, ...st, members: { n: mem?.n || 0, saves: mem?.saves || 0 }, comments: cm.results || [], held: cmd?.n || 0 }, 200, { "Cache-Control": "no-store" });
+      }
       // ---------- 건강몰 내 기록(저장한 제품·최근 본 것) — 로그인 회원 본인만 ----------
       if (p === "/v1/hm/me" && (req.method === "GET" || req.method === "POST")) {
         const me = session ? await userByActor(db, actor) : null;
@@ -1091,12 +1106,14 @@ export default {
         const me = session ? await userByActor(db, actor) : null;
         const base = { providers: providers(env, url.searchParams.get("nt") === "1"), loggedIn: !!session };
         if (!me) return json(req, { ...base, user: null }, 200, { "Cache-Control": "no-store" });
-        const [un, dmc, bl] = await Promise.all([
+        const [un, dmc, bl, ow] = await Promise.all([
           db.prepare("SELECT COUNT(*) AS n FROM notifs WHERE uid = ? AND seen = 0").bind(me.id).first(),
           dmUnread(db, me.id),
           db.prepare("SELECT blocked FROM blocks WHERE blocker = ? LIMIT 500").bind(me.id).all(),
+          db.prepare("SELECT 1 AS y FROM owners WHERE uid = ?").bind(me.id).first(),
         ]);
-        return json(req, { ...base, user: { id: me.id, nick: me.nick, bio: me.bio, created: me.created, status: me.status, nickNext: nickNext(me), av: me.av || 0, dmPref: me.dm_pref || "all" },
+        const own = !!ow; // 12-01 운영자 계정이면 건강몰에 '관리' 칸
+        return json(req, { ...base, user: { id: me.id, nick: me.nick, bio: me.bio, created: me.created, status: me.status, nickNext: nickNext(me), av: me.av || 0, dmPref: me.dm_pref || "all", owner: own },
           unread: un?.n || 0, ...dmc, blocked: (bl.results || []).map((x) => x.blocked) }, 200, { "Cache-Control": "no-store" });
       }
       if (p === "/v1/me" && req.method === "POST") {

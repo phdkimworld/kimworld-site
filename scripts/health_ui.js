@@ -54,13 +54,42 @@
     if (!tw) { tw = document.createElement('div'); tw.className = 'hmt'; document.body.appendChild(tw); }
     tw.textContent = m; tw.classList.add('on'); clearTimeout(tw._t); tw._t = setTimeout(function () { tw.classList.remove('on'); }, 2200);
   }
+  // ---------- 성분별 주안점 정렬(홈 설문 3번·가이드 정렬 줄 같이 씀) ----------
+  // mode: 'per' 1알당 값, 'rk' 로켓배송, 그 밖은 상품명 정규식 → 맞는 제품 위로(그 안에서 1알당 값 순). 맞은 개수를 돌려준다
+  window.hmFocusSort = function (G, mode) {
+    var cs = [].slice.call(G.children), re = null, n = 0;
+    if (mode !== 'per' && mode !== 'rk') { try { re = new RegExp(mode, 'i'); } catch (e) { re = null; } }
+    var per = function (c) { return +c.dataset.per || 1e9; }, nm = function (c) { var x = c.querySelector('.n'); return x ? x.textContent : ''; };
+    var hit = function (c) { return re && re.test(nm(c)) ? 1 : 0; };
+    cs.forEach(function (c) { c.classList.remove('hide'); if (hit(c)) n++; c.classList.toggle('fhit', !!hit(c)); });
+    cs.sort(function (a, b) { if (mode === 'rk') return (+b.dataset.rk) - (+a.dataset.rk) || per(a) - per(b); if (re) return hit(b) - hit(a) || per(a) - per(b); return per(a) - per(b); })
+      .forEach(function (c) { G.appendChild(c); });
+    return n;
+  };
+  (function () {
+    var m = /^\/guide\/([a-z0-9-]+)\/$/.exec(location.pathname), bar = document.querySelector('.sortbar'), L = m && (window.HMF || {})[m[1]];
+    if (!bar || !L) return;
+    var G = document.querySelector('.grid[data-sub^="g-"]'), note = document.createElement('p'); note.className = 'fnote';
+    L.slice().reverse().forEach(function (x) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = x.l; b.title = x.d;
+      b.addEventListener('click', function () {
+        bar.querySelectorAll('button').forEach(function (y) { y.classList.toggle('on', y === b); });
+        var n = window.hmFocusSort(G, x.re); E('focus', m[1] + ':' + x.l);
+        note.textContent = x.d + ' · ' + (n ? '이름에 표기된 제품 ' + n + '개를 위로(그 안에서 1알당 값 순)' : '이름에 표기된 제품이 아직 없어 1알당 값 순') + '. 정확한 함량은 상품 페이지 표시사항에서 확인하세요.';
+      });
+      bar.insertBefore(b, bar.firstChild.nextSibling);
+    });
+    bar.parentNode.insertBefore(note, bar.nextSibling);
+  })();
   // ---------- 계정(머리글) ----------
   function head() {
-    var nav = document.querySelector('header nav') || document.querySelector('nav');
+    // 12-01 "레이아웃이 왜 이래": 메뉴 줄 끝에 붙여 두 줄로 밀리던 것 → 로고 줄 오른쪽 작은 칸으로
+    var nav = document.querySelector('header .top') || document.querySelector('header nav');
     if (!nav || document.getElementById('hm-acct')) return;
     var a = document.createElement('a'); a.id = 'hm-acct'; a.href = '/me/';
-    a.textContent = ME.user ? (ME.user.nick + ' · 내 목록') : '내 목록';
+    a.textContent = ME.user ? ME.user.nick : '내 목록'; a.title = '내 목록';
     nav.appendChild(a);
+    if (ME.user && ME.user.owner) { var ad = document.createElement('a'); ad.id = 'hm-admin'; ad.href = '/admin/'; ad.textContent = '관리'; nav.appendChild(ad); }
     if (!ME.loggedIn) {
       var l = document.createElement('a'); l.id = 'hm-login'; l.href = loginUrl(); l.textContent = '로그인';
       l.addEventListener('click', function () { E('login-start'); });
