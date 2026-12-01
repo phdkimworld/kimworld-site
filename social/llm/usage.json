@@ -63,6 +63,14 @@
   },
   "2026-12": {
    "features": {
+    "hwcomments": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "calls": 3,
+     "in": 3429,
+     "out": 1904,
+     "usd": 0.025898
+    },
     "shared": {
      "cache_read": 0,
      "cache_write": 0,
@@ -72,7 +80,7 @@
      "usd": 4.687339
     }
    },
-   "usd": 4.687339
+   "usd": 4.713237
   }
  }
 }
