@@ -4,7 +4,7 @@
 원글에 first_comment 를 단 뒤 대기열에서 빼고 social/threads_health/posted.json 에 기록. 대기열이 비면 아무것도 안 함.
 대기열 채우기는 세션(운영 저장소 tools/hw_threads_llm.py — 공용 API 초안 + 검사) 몫. 값·토큰은 출력하지 않는다.
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -35,6 +35,24 @@ def pub(text, reply_to=None, topic=None, image=None):
         p["topic_tag"] = topic
     c = call("POST", "me/threads", p); time.sleep(5)
     return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
+
+
+def find_existing(text, parts):
+    """최근 내 글 중 원글이 같은 것이 있으면 (원글 id, 이미 단 이어지는 글 id 목록[순서대로])."""
+    r = call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 15})
+    root = next((t["id"] for t in r.get("data", []) if (t.get("text") or "").strip() == text.strip()), None)
+    if not root:
+        return None, []
+    me = call("GET", "me", {"fields": "username"}).get("username")
+    conv = call("GET", f"{root}/conversation", {"fields": "id,text,username", "reverse": "false"}).get("data", [])
+    mine = {(c.get("text") or "").strip(): c["id"] for c in conv if c.get("username") == me}
+    out = []
+    for p in parts:
+        if p.strip() in mine:
+            out.append(mine[p.strip()])
+        else:
+            break
+    return root, out
 
 
 def delete(slug):
@@ -75,10 +93,20 @@ def main():
     img = x.get("image")
     if img and not (img.startswith("static/social/health/") and (ROOT / img).exists()):
         print(f"::warning::{x.get('slug')} 그림 없음 {img} — 글만"); img = None
-    root = pub(text, image=img, topic=re.sub(r"[^0-9A-Za-z가-힣]", "", x.get("topic", ""))[:50] or None)
-    prev = root; ids = [root]
-    for p in parts:
-        time.sleep(4); prev = pub(p, reply_to=prev); ids.append(prev)
+    # 11-30: 이어지는 글 4개로 늘린 뒤 중간 실패(원글만 올라가고 기록 없음)가 나옴 → 같은 원글이 이미 있으면 이어서 단다, 실패하면 이유를 주석으로
+    try:
+        root, done_parts = find_existing(text, parts)
+        if root:
+            print(f"::warning::{x.get('slug')} 원글이 이미 있음({root}) — 빠진 이어지는 글 {len(parts) - len(done_parts)}개만 단다")
+        else:
+            root = pub(text, image=img, topic=re.sub(r"[^0-9A-Za-z가-힣]", "", x.get("topic", ""))[:50] or None)
+            done_parts = []
+        prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
+        for p in parts[len(done_parts):]:
+            time.sleep(6); prev = pub(p, reply_to=prev); ids.append(prev)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:300]
+        print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
     fc = None
     if x.get("first_comment"):
         time.sleep(4); fc = pub(x["first_comment"], reply_to=root)
