@@ -2,11 +2,18 @@
 # 주식 리포트 블로그(blogger.yml, 7073807355015585186)와 같은 Google 갱신 토큰(BLOGGER_REFRESH_TOKEN, 범위 blogger)을 쓴다.
 # 용도: 건강월드(영양제) 글 전용(운영자 2026-11-29 "건강월드 글을 올릴거야"). 지침 = 미디어 skill/health/HEALTH_CHANNEL.md 4.19.
 # check: 블로그 이름·주소·글 수만 주석(게시 안 함).
-# post: 저장소의 social/blogger_health/queue/<slug>.html 하나를 게시(첫 줄 <!-- title: … | labels: a,b -->), 하루 2편 상한,
+# post: 저장소의 social/blogger_health/queue/<slug>.html 하나를 게시(첫 줄 <!-- title: … | labels: a,b -->), 하루 5편 상한(12-01),
 #       게시 뒤 social/blogger_health/posted/ 로 옮기고 posted.json 에 주소를 남긴다(커밋).
 name: Blogger health (건강월드 블로그)
 
 on:
+  # 12-01 운영자 "블로거와 인스타도 다시 시작해. 하루 10개 타겟" → 블로그 하루 5편: 대기열에서 가장 오래된 글 하나씩(KST 07·10·13·17·21시대)
+  schedule:
+    - cron: "13 22 * * *"
+    - cron: "43 1 * * *"
+    - cron: "23 4 * * *"
+    - cron: "37 8 * * *"
+    - cron: "11 12 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -40,7 +47,7 @@ jobs:
       HEALTH_BLOGGER_REFRESH_TOKEN: ${{ secrets.HEALTH_BLOGGER_REFRESH_TOKEN }}  # 11-30 건강 블로그 주인 계정(김박사 월드 아카이브) 토큰
       BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
       HEALTH_BLOG_ID: "5216010826772531467"
-      MODE: ${{ inputs.mode }}
+      MODE: ${{ inputs.mode || 'post' }}
       BEFORE: ${{ inputs.before }}
       DRY: ${{ inputs.dry }}
       FILE: ${{ inputs.file }}
@@ -101,6 +108,11 @@ jobs:
               if os.environ.get("MODE") == "post":
                   import re, datetime, pathlib, subprocess
                   f = pathlib.Path(os.environ.get("FILE", ""))
+                  if not os.environ.get("FILE"):  # 예약 실행: 대기열에서 가장 오래된(이름순 첫) 글
+                      q = sorted(pathlib.Path("social/blogger_health/queue").glob("*.html"))
+                      if not q:
+                          print("::notice::블로그 대기열 비어 있음"); raise SystemExit(0)
+                      f = q[0]
                   if not re.fullmatch(r"social/blogger_health/queue/[a-z0-9-]+\.html", str(f)) or not f.exists():
                       print("::error::file 은 social/blogger_health/queue/<slug>.html"); raise SystemExit(1)
                   html = f.read_text(encoding="utf-8")
@@ -116,8 +128,8 @@ jobs:
                   logp = pathlib.Path("social/blogger_health/posted.json")
                   log = json.loads(logp.read_text()) if logp.exists() else {}
                   today = datetime.date.today().isoformat()
-                  if sum(1 for v in log.values() if v.get("day") == today) >= 2:
-                      print("::warning::오늘 2편 상한 — 내일 다시"); raise SystemExit(0)
+                  if sum(1 for v in log.values() if v.get("day") == today) >= 5:
+                      print("::warning::오늘 5편 상한 — 내일 다시"); raise SystemExit(0)
                   req = urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}/posts/", method="POST",
                         data=json.dumps({"title": title, "content": content, "labels": labels}).encode(),
                         headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})

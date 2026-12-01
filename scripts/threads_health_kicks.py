@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""건강월드 Threads 운영 킥(12-01 운영자 "셀프 리포, 일일 덕담 등. 쓰레드 킥들도 다시 해. 이건 10개 외로 치는거야").
+하루 10개 목표(유튜브·블로그·인스타)와 별도. 값·토큰은 출력하지 않는다.
+  KICK=greet  : social/threads_health/greetings.json 에서 30일 안 안 쓴 인사 글 하나(링크·제품·숫자 없음, 질문으로 끝) — 하루 1번
+  KICK=repost : posted.json 원글 중 2~21일 지난 것, 조회수 가장 높은 것 하나를 내 계정으로 리포스트(같은 글 두 번 안 함, 풀었다 다시 하기 없음) — 하루 1번
+남의 글에는 손대지 않는다(댓글·리포스트 자동화 금지 유지)."""
+import json, os, random, sys, time, urllib.error
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from threads_health_post import call, pub, TOK, ROOT, P  # noqa: E402
+
+G = ROOT / "social/threads_health/greetings.json"
+K = ROOT / "social/threads_health/kicks.json"
+now = datetime.now(timezone.utc)
+
+
+def load(p, d):
+    return json.loads(p.read_text()) if p.exists() else d
+
+
+def done_today(log, kind):
+    kst = (now + timedelta(hours=9)).date().isoformat()
+    return any(e["kind"] == kind and e.get("kst_day") == kst for e in log)
+
+
+def greet(log):
+    pool = load(G, [])
+    recent = {e.get("key") for e in log if e["kind"] == "greet" and datetime.fromisoformat(e["at"]) > now - timedelta(days=30)}
+    dow = (now + timedelta(hours=9)).weekday()  # 0=월
+    only = {"weekend": (5, 6), "mon-label": (0,), "monday-reset": (0,)}
+    left = [g for g in pool if g["key"] not in recent and dow in only.get(g["key"], range(7))]
+    if not left:
+        print("::warning::인사 글이 모두 30일 안에 쓰임 — greetings.json 을 채울 것"); return None
+    g = left[0] if os.environ.get("PICK_FIRST") else random.choice(left)
+    if "http" in g["text"] or len(g["text"]) > 300:
+        print(f"::error::인사 글 {g['key']} 형식 위반"); return None
+    mid = pub(g["text"], topic="영양제")
+    return {"kind": "greet", "key": g["key"], "id": mid}
+
+
+def repost(log):
+    seen = {e.get("key") for e in log if e["kind"] == "repost"}
+    cands = []
+    for d in load(P, []):
+        if d.get("deleted") or not d.get("root") or d["root"] in seen:
+            continue
+        at = datetime.fromisoformat(d["at"])
+        if not (now - timedelta(days=21) < at < now - timedelta(days=2)):
+            continue
+        try:
+            m = call("GET", f"{d['root']}/insights", {"metric": "views"})
+            v = m["data"][0].get("values", [{}])[0].get("value") or m["data"][0].get("total_value", {}).get("value") or 0
+        except Exception:
+            continue
+        cands.append((v, d)); time.sleep(1)
+    if not cands:
+        print("::notice::리포스트할 글 없음(2~21일 지난 원글)"); return None
+    v, d = max(cands, key=lambda x: x[0])
+    r = call("POST", f"{d['root']}/repost", {})
+    return {"kind": "repost", "key": d["root"], "slug": d.get("slug"), "views_before": v, "id": r.get("id")}
+
+
+def main():
+    if not TOK:
+        print("::notice::토큰 없음 — 건너뜀"); return 0
+    kind = os.environ.get("KICK", "")
+    if kind not in ("greet", "repost"):
+        print("::error::KICK 은 greet·repost"); return 1
+    log = load(K, [])
+    if done_today(log, kind):
+        print(f"::notice::오늘 {kind} 이미 함"); return 0
+    try:
+        e = greet(log) if kind == "greet" else repost(log)
+    except urllib.error.HTTPError as x:
+        print(f"::error::{kind} 실패 HTTP {x.code}: {x.read().decode('utf-8', 'replace')[:300]}"); return 1
+    if not e:
+        return 0
+    e.update(at=now.isoformat(timespec="minutes"), kst_day=(now + timedelta(hours=9)).date().isoformat())
+    log.append(e); K.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n")
+    Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{K.relative_to(ROOT)}\n")
+    print(f"::notice::{kind} 완료 {e.get('key')} id={e.get('id')}"); return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

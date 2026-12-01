@@ -1,0 +1,43 @@
+name: Threads health kicks (건강월드 덕담·셀프 리포스트)
+
+# 12-01 운영자 "셀프 리포, 일일 덕담 등. 쓰레드 킥들도 다시 해. 이건 10개 외로 치는거야".
+# greet: 아침 인사 글 1개(링크·제품 없음). repost: 2~21일 지난 내 원글 중 조회수 최고 1개를 리포스트. 둘 다 하루 1번, 기록 social/threads_health/kicks.json.
+# 남의 글 자동 댓글·리포스트는 하지 않는다. 첫 댓글(내 글에 1분 안)은 정시 게시(threads-health-post.yml)가 이미 한다.
+on:
+  schedule:
+    - cron: "7 22 * * *"   # KST 07:07 덕담
+    - cron: "17 12 * * *"  # KST 21:17 셀프 리포스트(밤 피크)
+  workflow_dispatch:
+    inputs:
+      kick:
+        description: "greet 또는 repost"
+        required: true
+        default: greet
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads-health-post
+  cancel-in-progress: false
+
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DRKIM_THREADS_ACCESS_TOKEN: ${{ secrets.DRKIM_THREADS_ACCESS_TOKEN }}
+      KICK: ${{ inputs.kick || (github.event.schedule == '7 22 * * *' && 'greet' || 'repost') }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_kicks.py
+      - name: Commit
+        if: always()
+        run: |
+          [ -s /tmp/changed.txt ] || { echo "바뀐 기록 없음"; exit 0; }
+          python scripts/llm.py commit -m "건강월드 Threads ${KICK} $(TZ=Asia/Seoul date '+%m-%d %H:%M') KST" $(cat /tmp/changed.txt)
