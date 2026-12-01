@@ -67,7 +67,7 @@ def main() -> int:
             assert "api.drkimworld.com/v1/mhit" in f.read_text(encoding="utf-8") and "SITE='health'" in f.read_text(encoding="utf-8"), f
         assert 'data-sub="g-omega3"' in g
         sm = (out / "sitemap.xml").read_text(encoding="utf-8")
-        nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0)
+        nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0)  # 12-02 전체 제품(/shop/)
         for f in out.rglob("*.html"):
             s = f.read_text(encoding="utf-8")
             assert hb.DISCLOSURE in s, f
@@ -102,6 +102,13 @@ def main() -> int:
             {"name": "락토핏 생유산균 프로바이오틱스 60포", "url": "https://link.coupang.com/c", "price": 1000}]
     kept = [p["name"] for p in hb.gclean(c, gp, junk)]
     assert kept == ["락토핏 생유산균 프로바이오틱스 60포"], kept
+    # 12-02 전체 제품(/shop/): 운영자 목록 진열 — 분류 페이지·쿠팡 대가성 링크
+    with tempfile.TemporaryDirectory() as _d:
+        _o = Path(_d); hb.build(hb.cfg(), hb.load_cat(), _o)
+        if hb.load_shop().get("groups"):
+            _si = (_o / "shop/index.html").read_text(encoding="utf-8")
+            _sp = (_o / f"shop/{hb.load_shop()['groups'][0]['slug']}/index.html").read_text(encoding="utf-8")
+            assert "전체 제품" in _si and 'rel="sponsored nofollow noopener"' in _sp and "추천·보증이 아닙니다" in _sp
     print("health ok")
     return 0
 

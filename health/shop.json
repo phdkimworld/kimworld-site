@@ -1,0 +1,4908 @@
+{
+"note": "12-02 운영자 \"제품 하나도 안 늘었는데\": 운영자 쿠팡 목록 v159(운영 저장소 research/supplement_catalog.json)에서 만든 /shop/ 진열 원본. 쿠팡 파트너스 링크(운영자 계정). 이름·브랜드·제형만, 효능 문구 없음.",
+"groups": [
+{
+"slug": "vitamins",
+"name": "비타민",
+"ingredients": [
+{
+"name": "리보플라빈",
+"aliases": [
+"Riboflavin",
+"리보플라빈",
+"비타민B2"
+],
+"items": [
+{
+"name": "Allergy Research Group ATP Cofactor 미토콘드리아 건강 증진 90정 OPT-01201, 1",
+"brand": "Allergy Research Group",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/falbv4WPrE"
+}
+]
+},
+{
+"name": "멀티비타민",
+"aliases": [
+"Multivitamin",
+"멀티비타민",
+"종합비타민"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 뉴트리언트 투퍼데이 소프트젤 캡슐, 60정, 2개",
+"brand": "쏜리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8FqeFXs7g"
+},
+{
+"name": "쏜리서치 어드밴스드 뉴트리언트 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8F8ublqy4"
+},
+{
+"name": "퓨어인캡슐레이션 O.N.E. 멀티비타민 캡슐, 120정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NoFcvj64"
+},
+{
+"name": "퓨어인캡슐레이션 남성용 멀티비타민 180캡슐 Pure encapsulations Men's Nutrients 맨 뉴트리언트, 180정, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OgxJERZA"
+},
+{
+"name": "Garden of Life 비타민 코드 우먼 베지테리안 캡슐, 120정, 1개",
+"brand": "가든오브라이프",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fhk0OaVEiq"
+},
+{
+"name": "마이카인드 가든오브라이프 유기농 남성 멀티비타민, 3개, 30정",
+"brand": "가든오브라이프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fhk4nvdVpk"
+},
+{
+"name": "라이프익스텐션 투-퍼-데이 멀티비타민 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8VXZgGFdk"
+},
+{
+"name": "쏜리서치 베이직 프레나탈 포 프레그넌트 앤 락테이팅 우먼 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8Iw7a6h4e"
+},
+{
+"name": "쏜리서치 메디클리어 플러스, 1개, 773g",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8GI9zfyAm"
+}
+]
+},
+{
+"name": "비오틴",
+"aliases": [
+"Biotin",
+"비오틴",
+"비타민B7",
+"비타민H"
+],
+"items": [
+{
+"name": "스포츠리서치 비오틴 10000mcg 코코넛 오일 포함 베지 소프트젤, 1개, 120정",
+"brand": "스포츠리서치",
+"form": "베지 소프트젤",
+"url": "https://link.coupang.com/a/fdXqzyi7Vs"
+},
+{
+"name": "재로우 R-알파 리포익 애시드 + 바이오틴 캡슐, 60개입, 1개, 60정",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdWfzeZ53c"
+}
+]
+},
+{
+"name": "비타민A",
+"aliases": [
+"Beta-Carotene",
+"Retinol",
+"Retinyl Palmitate",
+"Vitamin A",
+"레티놀",
+"베타카로틴"
+],
+"items": [
+{
+"name": "Pure Encapsulations Vitamin A 퓨어 인캡슐레이션 비타민 A 10000IU 120소프트젤 캡슐 2팩, 2개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8NOmlk4Ga"
+}
+]
+},
+{
+"name": "비타민B1",
+"aliases": [
+"Thiamin",
+"Thiamine",
+"Vitamin B1",
+"비타민B1",
+"티아민",
+"푸르설티아민"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "라이프익스텐션 벤포티아민 100mg 베지테리안 캡슐, 1개, 120정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8ZTFxYeHY"
+},
+{
+"name": "라이프익스텐션 비타민 B1 추출물 벤포티아민 티아민 함유 120베지캡슐 4개월분, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8ZUYd1roq"
+}
+]
+},
+{
+"name": "비타민B12",
+"aliases": [
+"Cobalamin",
+"Cyanocobalamin",
+"Methylcobalamin",
+"Vitamin B12",
+"메틸코발라민",
+"비타민B12"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "라이프익스텐션 호모시스테인 리지스트 베지테리안 캡슐, 60개입, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8ZX0rMgWO"
+},
+{
+"name": "라이프익스텐션 액티브 폴레이트 & 비타민 B12 베지테리안 캡슐, 1개, 90정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Ygxbr6K4"
+},
+{
+"name": "쏜리서치 메틸코발라민 베지테리안 캡슐",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/epcJn7Jwd2"
+},
+{
+"name": "재로우 메틸 B-12 1000mcg 레몬맛 츄어블 타블렛, 100정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "츄어블 타블렛",
+"url": "https://link.coupang.com/a/fdWbyNHMSy"
+},
+{
+"name": "쏜리서치 메틸코발라민 베지테리안 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmSCjvOCxo"
+},
+{
+"name": "솔가 메틸코발라민 비타민 B12 5000mcg 너겟, 1개, 30개입, 30정",
+"brand": "솔가",
+"form": "너겟",
+"url": "https://link.coupang.com/a/fmSBxiHWdU"
+},
+{
+"name": "뉴트리코스트 비타민 B12 5000MCG 240캡슐, 240정, 1개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmSAZWgFgG"
+},
+{
+"name": "솔가 활성 엽산 680 위드 비타민 B12, 60정, 1개",
+"brand": "솔가",
+"form": "정제",
+"url": "https://link.coupang.com/a/fmVqhthrLU"
+},
+{
+"name": "Solgar 솔가 맥주 효모 7 1/2 곡물과 비타민 B12 250 타블렛, 250정, 1개",
+"brand": "솔가",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fmXEqoOhbg"
+}
+]
+},
+{
+"name": "비타민B2",
+"aliases": [
+"Riboflavin",
+"Vitamin B2",
+"리보플라빈",
+"비타민B2"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "라이프익스텐션 호모시스테인 리지스트 베지테리안 캡슐, 60개입, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8ZX0rMgWO"
+}
+]
+},
+{
+"name": "비타민B3",
+"aliases": [
+"Niacin",
+"Niacinamide",
+"Nicotinamide",
+"Vitamin B3",
+"나이아신",
+"나이아신아미드"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "쏜리서치 나이아신아미드 캡슐, 180정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8Ngn48wWi"
+}
+]
+},
+{
+"name": "비타민B5",
+"aliases": [
+"Pantothenic Acid",
+"Vitamin B5",
+"비타민B5",
+"판토텐산",
+"판토텐산 칼슘"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "재로우 펜토텐산 B5 500mg 캡슐, 100정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdWdaFgEai"
+}
+]
+},
+{
+"name": "비타민B6",
+"aliases": [
+"P5P",
+"Pyridoxal 5-Phosphate",
+"Pyridoxine",
+"Vitamin B6",
+"비타민B6",
+"피리독살-5-포스페이트"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "라이프익스텐션 호모시스테인 리지스트 베지테리안 캡슐, 60개입, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8ZX0rMgWO"
+},
+{
+"name": "퓨어인캡슐레이션 P5P 50 액티베이티드 B6 캡슐, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OlSSJh92"
+}
+]
+},
+{
+"name": "비타민B7",
+"aliases": [
+"Biotin",
+"Vitamin B7",
+"비오틴",
+"비타민B7"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+}
+]
+},
+{
+"name": "비타민B9",
+"aliases": [
+"5-MTHF",
+"Folate",
+"Folic Acid",
+"Methylfolate",
+"Vitamin B9",
+"비타민B9"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+},
+{
+"name": "라이프익스텐션 호모시스테인 리지스트 베지테리안 캡슐, 60개입, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8ZX0rMgWO"
+},
+{
+"name": "쏜리서치 5-MTHF 5mg 베지테리안 캡슐, 1개, 60정",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8GERcpHhd"
+},
+{
+"name": "라이프익스텐션 액티브 폴레이트 & 비타민 B12 베지테리안 캡슐, 1개, 90정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Ygxbr6K4"
+},
+{
+"name": "알러지리서치그룹- 4세대 5-MTHF 활성 엽산 베지 90캡슐, 1개",
+"brand": "Allergy Research Group",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/faiWdHR3lI"
+},
+{
+"name": "솔가 활성 엽산 680 위드 비타민 B12, 60정, 1개",
+"brand": "솔가",
+"form": "정제",
+"url": "https://link.coupang.com/a/fmVqhthrLU"
+}
+]
+},
+{
+"name": "비타민C",
+"aliases": [
+"Ascorbate",
+"Ascorbic Acid",
+"Vitamin C",
+"메가도스 비타민C",
+"아스코르브산",
+"아스코르빅산"
+],
+"items": [
+{
+"name": "쏜리서치 버퍼드 C 파우더 236g",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/erVvyoCkiO"
+},
+{
+"name": "쏜리서치 비타민 C 플라보노이드 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8I0TKBBOC"
+},
+{
+"name": "퓨어인캡슐레이션 아스코르브산 파우더 글루텐 프리, 1개, 227g",
+"brand": "퓨어인캡슐레이션",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8OQlAP8RU"
+},
+{
+"name": "나우푸드 비타민 C 크리스탈 아스코르브산 퓨어 파우더, 227g, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fhjXEMkN3c"
+},
+{
+"name": "라이프익스텐션 비타민 C 앤 케르세틴 베지테리안 타블렛, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8YubQED1M"
+}
+]
+},
+{
+"name": "비타민D",
+"aliases": [
+"Cholecalciferol",
+"Ergocalciferol",
+"Vitamin D",
+"Vitamin D2",
+"Vitamin D3",
+"비타민D"
+],
+"items": [
+{
+"name": "쏜리서치 D 1000 베지테리안 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8LpqjRtD2"
+},
+{
+"name": "쏜리서치 비타민 D-5000 베지테리안 캡슐",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/epWIyqu7Ma"
+},
+{
+"name": "Pure Encapsulations 비타민 D3 1000 IU 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NQMPio2K"
+},
+{
+"name": "퓨어인캡슐레이션 비타민 D3 5000 IU 캡슐, 120정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NRt4PflQ"
+},
+{
+"name": "가든오브라이프 유기농 타블렛 비타민D, 60정, 1개",
+"brand": "가든오브라이프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fhkZ722ami"
+},
+{
+"name": "라이프익스텐션 비타민 D3 5000IU 소프트젤, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8X4FsT348"
+},
+{
+"name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8NVLBsJFY"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OA1TP6c1"
+},
+{
+"name": "라이프익스텐션 비타마인드 D 앤 K 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e804dcG8Iu"
+},
+{
+"name": "퓨어인캡슐레이션 칼슘 K/D 캡슐, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OmO4ObKe"
+},
+{
+"name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fn3RsvZEt2"
+},
+{
+"name": "라이프익스텐션 비타마인드 D 앤 K 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fn3Qs1Q5IG"
+}
+]
+},
+{
+"name": "비타민D3",
+"aliases": [
+"Cholecalciferol",
+"Vitamin D",
+"Vitamin D3",
+"비타민D3",
+"콜레칼시페롤"
+],
+"items": [
+{
+"name": "라이프익스텐션 본 리스토어 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8W1rAAuOq"
+}
+]
+},
+{
+"name": "비타민E",
+"aliases": [
+"Tocopherol",
+"Tocotrienol",
+"Vitamin E",
+"토코트리에놀",
+"토코페롤"
+],
+"items": [
+{
+"name": "라이프익스텐션 감마 E 소프트젤",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/er1qQ5Gtl6"
+}
+]
+},
+{
+"name": "비타민K",
+"aliases": [
+"MK-4",
+"MK-7",
+"Menaquinone",
+"Phylloquinone",
+"Vitamin K",
+"Vitamin K1"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8NVLBsJFY"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OA1TP6c1"
+},
+{
+"name": "라이프익스텐션 비타마인드 D 앤 K 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e804dcG8Iu"
+},
+{
+"name": "쏜리서치 비타민 K 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/eqcggRKt3s"
+},
+{
+"name": "라이프익스텐션 슈퍼 K 소프트젤, 90정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8Ypg66BtQ"
+},
+{
+"name": "퓨어인캡슐레이션 칼슘 K/D 캡슐, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OmO4ObKe"
+},
+{
+"name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fn3RsvZEt2"
+},
+{
+"name": "라이프익스텐션 비타마인드 D 앤 K 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fn3Qs1Q5IG"
+}
+]
+},
+{
+"name": "비타민K2",
+"aliases": [
+"Menaquinone",
+"Vitamin K",
+"Vitamin K2",
+"메나퀴논",
+"비타민K2"
+],
+"items": [
+{
+"name": "라이프익스텐션 본 리스토어 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8W1rAAuOq"
+}
+]
+},
+{
+"name": "비타민U",
+"aliases": [
+"S-메틸메티오닌",
+"SMM",
+"Vitamin U"
+],
+"items": [
+{
+"name": "유기농 양배추 환 고함량 비타민u",
+"brand": "안심 품질 브랜드",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/ew0xqmcOK4"
+}
+]
+},
+{
+"name": "이노시톨",
+"aliases": [
+"Inositol",
+"Myo-Inositol",
+"미오이노시톨",
+"이노시톨"
+],
+"items": [
+{
+"name": "라이프익스텐션 이노시톨 1000mg 베지테리안 캡슐, 360회분, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8XfE418Me"
+},
+{
+"name": "뉴트리킷 콜린 이노시톨 4000 엽산 질유산균 40:1 고함량 배합 미오 D-카이로 이노시톨 포 우먼 ( 여성 케어 ), 1개, 153g",
+"brand": "뉴트리킷",
+"form": "분말 스틱",
+"url": "https://link.coupang.com/a/eKPmFTFh3A"
+}
+]
+},
+{
+"name": "콜린",
+"aliases": [
+"Choline",
+"콜린"
+],
+"items": [
+{
+"name": "뉴트리킷 콜린 이노시톨 4000 엽산 질유산균 40:1 고함량 배합 미오 D-카이로 이노시톨 포 우먼 ( 여성 케어 ), 1개, 153g",
+"brand": "뉴트리킷",
+"form": "분말 스틱",
+"url": "https://link.coupang.com/a/eKPmFTFh3A"
+}
+]
+},
+{
+"name": "포스콜린",
+"aliases": [
+"Forskolin",
+"포스콜린"
+],
+"items": [
+{
+"name": "Allergy Research Group 리서치그룹 Thyroid Zen Defense 90 베지 캡슐 보충제, Allergy Research Group 리서치그룹 T, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/falk6QLHYO"
+}
+]
+},
+{
+"name": "포스파티딜콜린",
+"aliases": [
+"Lecithin",
+"PC",
+"PPC",
+"Phosphatidylcholine",
+"레시틴"
+],
+"items": [
+{
+"name": "라이프익스텐션 헤파토프로 소프트젤, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8W34sjri0"
+}
+]
+},
+{
+"name": "헥사니코티네이트",
+"aliases": [
+"Hexanicotinate",
+"나이아신",
+"헥사니코티네이트"
+],
+"items": [
+{
+"name": "Allergy Research Group ATP Cofactor 미토콘드리아 건강 증진 90정 OPT-01201, 1",
+"brand": "Allergy Research Group",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/falbv4WPrE"
+}
+]
+},
+{
+"name": "시티콜린",
+"aliases": [
+"CDP 콜린",
+"CDP-Choline",
+"Citicoline",
+"시티딘 5-이인산콜린",
+"시티콜린"
+],
+"items": [
+{
+"name": "네이처벨 고흡수 시티콜린 500mg 120캡슐 | CDP 콜린 & 티로신 복합 포뮬러 기억력 & 집중력 지원 | 성인 뇌 기능 보조제 | 비유전자변형 글루텐 프리, 2개, 120정",
+"brand": "네이처벨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fl3IJwSHCu"
+}
+]
+},
+{
+"name": "알파 GPC",
+"aliases": [
+"Alpha GPC",
+"Alpha-GPC",
+"L-Alpha Glycerylphosphorylcholine",
+"L-알파글리세릴포스포릴콜린",
+"알파 GPC",
+"알파 글리세로포스포콜린"
+],
+"items": [
+{
+"name": "쏜 리서치 크레아틴 알파 GPC(워터멜론 레모네이드 맛) 231g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fmI16Ga0jc"
+},
+{
+"name": "라이프익스텐션 Cognitex Alpha GPC 소프트젤 30정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fmI0is5cR2"
+},
+{
+"name": "스포츠리서치 알파 GPC 엑스트라 스트렝스 630mg 리퀴드 베지 캡슐, 1개, 60정",
+"brand": "스포츠리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmIZANpy6C"
+},
+{
+"name": "뉴트리코스트 알파 GPC 600mg 캡슐, 60정, 3개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmIYLBd7RY"
+}
+]
+},
+{
+"name": "비타민B 컴플렉스",
+"aliases": [
+"Active vitamin b complex",
+"B Complex",
+"B-Complex",
+"Vitamin B Complex",
+"Vitamin_B_Complex",
+"비타민 B군"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FBuPwhjw"
+},
+{
+"name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IQKYwpfE"
+},
+{
+"name": "퓨어인캡슐레이션 퓨어 제노믹스 B-콤플렉스 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NMUYfuwK"
+}
+]
+},
+{
+"name": "비타민 D3 & K2",
+"aliases": [
+"D3 K2",
+"D3 K2 복합제",
+"D3+K2",
+"Vit D3 K2",
+"Vit_D3_K2",
+"Vitamin D & K"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NVLBsJFY"
+},
+{
+"name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fn3RsvZEt2"
+},
+{
+"name": "라이프익스텐션 비타마인드 D 앤 K 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fn3Qs1Q5IG"
+}
+]
+},
+{
+"name": "루틴",
+"aliases": [
+"Rutin",
+"Vitamin P",
+"루틴",
+"비타민P"
+],
+"items": [
+{
+"name": "나우푸드 루틴 450mg 베지 캡슐, 100정, 1개",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpmKjybtn2"
+},
+{
+"name": "Solaray 루틴 500mg 베지 캡슐 90정, 1개",
+"brand": "솔라레이",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpmNq1uAYn"
+},
+{
+"name": "뉴트리코스트 루틴 500mg 180캡슐, 180정, 2개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpmK3iQ8dg"
+}
+]
+},
+{
+"name": "벤포티아민",
+"aliases": [
+"Benfotiamine",
+"벤포티아민",
+"지용성 비타민B1",
+"활성비타민B1"
+],
+"items": [
+{
+"name": "라이프익스텐션 벤포티아민 100mg 베지테리안 캡슐, 1개, 120정",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fppU7rcjYG"
+},
+{
+"name": "닥터스베스트 벤포티아민 150mg 베지 캡, 120정, 1개",
+"brand": "닥터스베스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fppXrz2PlY"
+}
+]
+},
+{
+"name": "리포솜 비타민C",
+"aliases": [
+"Liposomal Vitamin C",
+"Liposomal_Vitamin_C",
+"리포소멀 비타민C",
+"리포솜 비타민C",
+"리포좀 비타민",
+"리포좀 비타민C"
+],
+"items": [
+{
+"name": "닥터머콜라 리포솜 비타민 C 1000mg 캡슐, 180정, 1개",
+"brand": "닥터머콜라",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpGyiKY8Q0"
+},
+{
+"name": "스포츠리서치 리포소멀 비타민 C 하이 포텐시 1000mg 리퀴드 베지 캡슐, 1개, 180정",
+"brand": "스포츠리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpGz2gFSj6"
+},
+{
+"name": "고려은단 리포좀 비타민C 54g, 60정, 1개",
+"brand": "고려은단",
+"form": "정제",
+"url": "https://link.coupang.com/a/fpGzjk8baC"
+}
+]
+}
+]
+},
+{
+"slug": "minerals",
+"name": "미네랄",
+"ingredients": [
+{
+"name": "구리",
+"aliases": [
+"Copper",
+"Cu",
+"구리"
+],
+"items": [
+{
+"name": "쏜리서치 구리 비스글리시네이트 60캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/ep5sLB9wJg"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "리튬",
+"aliases": [
+"Lithium",
+"Lithium Orotate",
+"리튬 오로레이트",
+"리튬 오로테이트",
+"오로트산 리튬"
+],
+"items": [
+{
+"name": "리튬 오로레이트 5mg 210캡슐 (제3자 검증 비건 안전 비GMO) 더블 우드 서플리먼트 차분 마음 더 균형 잡힌 나은 밤 휴식, 1개",
+"brand": "더블우드 서플리먼트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fd51O8FinY"
+}
+]
+},
+{
+"name": "마그네슘",
+"aliases": [
+"Magnesium",
+"Mg",
+"구연산 마그네슘",
+"글리시네이트 마그네슘",
+"마그네슘"
+],
+"items": [
+{
+"name": "쏜리서치 리커버리프로 476g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8MQnXM57s"
+},
+{
+"name": "쏜 리서치 마그네슘 글리시네이트 캡슐, 1개, 90정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8MJM90BEG"
+},
+{
+"name": "쏜리서치 마그네슘 시트라메이트 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8F9Z2RNPo"
+},
+{
+"name": "메타제닉스 마그네슘 글리시네이트 타블렛, 1개, 240정",
+"brand": "메타제닉스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdVP84zVYW"
+},
+{
+"name": "퓨어인캡슐레이션 마그네슘 글리시네이트 캡슐, 1개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NrICBxYG"
+},
+{
+"name": "헁복하고 건강하세요 Metagenics 마그네슘시트레이트 근육 건강 120정 늘 챙기셔야합니다, Metagenics마그네슘시트레이트근육건강120정, 1개",
+"brand": "메타제닉스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdVRwsh9tk"
+},
+{
+"name": "가든오브라이프 유기농 타블렛 마그네슘, 96정, 1개",
+"brand": "가든오브라이프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fhkXGgsK3o"
+},
+{
+"name": "스포츠리서치 마그네슘 옥사이드 420mg 소프트젤, 1개, 90정",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdXrLMRu32"
+},
+{
+"name": "쏜리서치 칼슘-마그네슘 말레이트 소프트젤 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8FxpijV8K"
+},
+{
+"name": "퓨어인캡슐레이션 Cal/Mag 2:1 캡슐, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NP2ZCoou"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+},
+{
+"name": "라이프익스텐션 본 리스토어 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8W1rAAuOq"
+}
+]
+},
+{
+"name": "마그네슘 L-트레오네이트",
+"aliases": [
+"Magnesium L-Threonate",
+"Magtein",
+"마그네슘 L-트레오네이트",
+"마그네슘 트레오네이트",
+"마그테인",
+"트레온산 마그네슘"
+],
+"items": [
+{
+"name": "라이프익스텐션 뉴로-매그 마그네슘 L-트레오네이트 베지테리안 캡슐, 90정, 2개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8WiTytIUm"
+},
+{
+"name": "라이프익스텐션 뉴로-매그 마그네슘 L-트레오네이트 트로피컬 펀치, 93.35g, 1개",
+"brand": "라이프익스텐션",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8W3b3SR8C"
+}
+]
+},
+{
+"name": "망간",
+"aliases": [
+"Manganese",
+"Mn",
+"망간"
+],
+"items": [
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "몰리브덴",
+"aliases": [
+"Mo",
+"Molybdenum",
+"몰리브덴"
+],
+"items": [
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "미네랄",
+"aliases": [
+"Minerals",
+"미네랄",
+"종합미네랄"
+],
+"items": [
+{
+"name": "쏜리서치 베이직 뉴트리언트 투퍼데이 소프트젤 캡슐, 60정, 2개",
+"brand": "쏜리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8FqeFXs7g"
+},
+{
+"name": "쏜리서치 어드밴스드 뉴트리언트 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8F8ublqy4"
+},
+{
+"name": "퓨어인캡슐레이션 O.N.E. 멀티비타민 캡슐, 120정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NoFcvj64"
+},
+{
+"name": "퓨어인캡슐레이션 남성용 멀티비타민 180캡슐 Pure encapsulations Men's Nutrients 맨 뉴트리언트, 180정, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OgxJERZA"
+},
+{
+"name": "Garden of Life 비타민 코드 우먼 베지테리안 캡슐, 120정, 1개",
+"brand": "가든오브라이프",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fhk0OaVEiq"
+},
+{
+"name": "마이카인드 가든오브라이프 유기농 남성 멀티비타민, 3개, 30정",
+"brand": "가든오브라이프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fhk4nvdVpk"
+},
+{
+"name": "라이프익스텐션 투-퍼-데이 멀티비타민 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8VXZgGFdk"
+},
+{
+"name": "쏜리서치 베이직 프레나탈 포 프레그넌트 앤 락테이팅 우먼 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8Iw7a6h4e"
+},
+{
+"name": "쏜리서치 메디클리어 플러스, 1개, 773g",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8GI9zfyAm"
+}
+]
+},
+{
+"name": "셀레늄",
+"aliases": [
+"Se",
+"Selenium",
+"Selenomethionine",
+"셀레늄",
+"셀렌"
+],
+"items": [
+{
+"name": "쏜리서치 셀레늄 200mcg 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/ep3uzs5DdA"
+},
+{
+"name": "퓨어인캡슐레이션 셀레늄 (셀레노메티오닌) 캡슐, 1개, 60개입, 60정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8O0ppJQfQ"
+},
+{
+"name": "라이프익스텐션 슈퍼 셀레늄 콤플렉스 200mcg & 비타민 E 베지테리안 캡슐, 100정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Z1xOkscS"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "실리콘",
+"aliases": [
+"Silicon",
+"실리콘"
+],
+"items": [
+{
+"name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8ZWvuaZLE"
+}
+]
+},
+{
+"name": "아연",
+"aliases": [
+"Zinc",
+"Zn",
+"아연"
+],
+"items": [
+{
+"name": "Metagenics 농축 울트라 프로스타겐 캡슐 60정 MTG-95498, 1",
+"brand": "메타제닉스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdVYV1Ixjw"
+},
+{
+"name": "쏜리서치 아연 피콜리네이트 30mg 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/ep5rNwiJoq"
+},
+{
+"name": "퓨어인캡슐레이션 아연 15 캡슐, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8Ov5PqHrU"
+},
+{
+"name": "Pure Encapsulations Peptic-Care 퓨어인캡슐레이션 펩틱 케어 징크 카르노신 아연 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8PWSjRLzM"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "요오드",
+"aliases": [
+"I",
+"Iodine",
+"아이오딘",
+"요오드"
+],
+"items": [
+{
+"name": "Allergy Research Group 리서치그룹 Thyroid Zen Defense 90 베지 캡슐 보충제, Allergy Research Group 리서치그룹 T, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/falk6QLHYO"
+},
+{
+"name": "퓨어인캡슐레이션 아이오딘 (포타슘 아이오다이드) 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OYK1GufQ"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "철분",
+"aliases": [
+"Fe",
+"Ferrous Bisglycinate",
+"Iron",
+"Iron Bisglycinate",
+"비헴철",
+"아미노산 킬레이트 철분"
+],
+"items": [
+{
+"name": "쏜리서치 철분 비스글리시네이트 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8MFW242Kq"
+},
+{
+"name": "퓨어인캡슐레이션 철분-C 캡슐, 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8ORKXBp24"
+}
+]
+},
+{
+"name": "아연 L-카르노신",
+"aliases": [
+"Polaprezinc",
+"Zinc L-Carnosine",
+"Zinc_L_Carnosine",
+"아연 L-카르노신",
+"징크 카르노신",
+"폴라프레징크"
+],
+"items": [
+{
+"name": "Pure Encapsulations Peptic-Care 퓨어인캡슐레이션 펩틱 케어 징크 카르노신 아연 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8PWSjRLzM"
+},
+{
+"name": "닥터스베스트 아연 L-카르노신 콤플렉스 베지 캡 비건 글루텐 프리, 120정, 1개",
+"brand": "닥터스베스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpEv4KI4Wq"
+}
+]
+},
+{
+"name": "칼륨",
+"aliases": [
+"K",
+"Potassium",
+"Potassium Citrate",
+"포타슘"
+],
+"items": [
+{
+"name": "쏜리서치 칼륨 구연산 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/eBy5Orb1GK"
+}
+]
+},
+{
+"name": "칼슘",
+"aliases": [
+"Ca",
+"Calcium",
+"Calcium Carbonate",
+"Calcium Citrate",
+"칼슘"
+],
+"items": [
+{
+"name": "라이프익스텐션 칼슘 시트레이트 비타민 D 포함 캡슐, 200정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8YdDZ1rX2"
+},
+{
+"name": "쏜리서치 칼슘-마그네슘 말레이트 소프트젤 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8FxpijV8K"
+},
+{
+"name": "퓨어인캡슐레이션 Cal/Mag 2:1 캡슐, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NP2ZCoou"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+},
+{
+"name": "퓨어인캡슐레이션 칼슘 K/D 캡슐, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OmO4ObKe"
+},
+{
+"name": "라이프익스텐션 디 리보스 100베지타블릿 2개 Bioenergy D RIBOSE 이인산 칼슘, 100정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fl1mr4yVHM"
+}
+]
+},
+{
+"name": "크로뮴",
+"aliases": [
+"Chromium",
+"Chromium Picolinate",
+"Cr",
+"크로뮴",
+"크로뮴 피콜리네이트",
+"크롬"
+],
+"items": [
+{
+"name": "알러지리서치그룹 베르베린 플러스 크로뮴 60캡슐 베르베린500mg 크로뮴200mcg, 1개, 60정",
+"brand": "Allergy Research Group",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/faiVzpoMrQ"
+},
+{
+"name": "퓨어인캡슐레이션 메타볼릭 엑스트라 캡슐 Pure Encapsulations Metabolic Xtra, 2개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OUyrBEWW"
+},
+{
+"name": "퓨어 인캡슐레이션 미네랄 650 캡슐 180개 칼슘 아연, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8POD3A2k8"
+}
+]
+},
+{
+"name": "탄산칼슘",
+"aliases": [
+"Ca",
+"Calcium",
+"칼슘",
+"탄산칼슘"
+],
+"items": [
+{
+"name": "라이프익스텐션 본 리스토어 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8W1rAAuOq"
+}
+]
+},
+{
+"name": "트레이스 미네랄",
+"aliases": [
+"Trace Minerals",
+"미량 미네랄",
+"희귀 미네랄"
+],
+"items": [
+{
+"name": "쏜리서치 트레이스 미네랄 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8MdowoVUW"
+}
+]
+},
+{
+"name": "프럭토보레이트",
+"aliases": [
+"Fructoborate",
+"프럭토보레이트"
+],
+"items": [
+{
+"name": "쉬프 무브프리 어드밴스드 조인트 헬스 글루코사민 + 콘드로이틴 + 프루트X-B 타블렛, 200정, 1개",
+"brand": "쉬프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8UlK5j6Fo"
+},
+{
+"name": "라이프익스텐션 본 리스토어 캡슐, 120정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8W1rAAuOq"
+}
+]
+},
+{
+"name": "칼슘 D-글루카레이트",
+"aliases": [
+"CDG",
+"Calcium D-Glucarate",
+"Calcium Glucarate",
+"칼슘 D-글루카레이트",
+"칼슘 디글루카레이트",
+"칼슘글루카레이트"
+],
+"items": [
+{
+"name": "라이프익스텐션 칼슘 D-글루카레이트 200mg 베지테리안 캡슐, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fk0Le9TtkG"
+},
+{
+"name": "라이프익스텐션 칼슘 D 글루카레이트 200mg 60정 Glucarate 3통, 3개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fk0ONm89iC"
+},
+{
+"name": "나우푸드 칼슘 D-글루카레이트 500mg 베지 캡슐, 90정, 1개",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fk0M7IMKZg"
+}
+]
+},
+{
+"name": "마그네슘 타우레이트",
+"aliases": [
+"Magnesium Taurate",
+"Magnesium Taurinate",
+"마그네슘 타우레이트",
+"마그네슘 타우린",
+"타우레이트 마그네슘",
+"타우린산 마그네슘"
+],
+"items": [
+{
+"name": "Swanson 마그네슘 타우레이트 100mg Magnesium Taurate 120정, 2개",
+"brand": "스완슨",
+"form": "정제",
+"url": "https://link.coupang.com/a/fmVSqkxEvk"
+},
+{
+"name": "더블우드 마그네슘 타우레이트 1500mg 캡슐, 210정, 1개",
+"brand": "더블우드 서플리먼트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmVRYENvHg"
+},
+{
+"name": "마그네슘 타우레이트 타우린 1500mg 180캡슐 허바 캐나다, 2개, 180정",
+"brand": "허바 캐나다",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmVRpiuj4m"
+}
+]
+},
+{
+"name": "마그네슘 말레이트",
+"aliases": [
+"Magnesium Malate",
+"Magnesium_Malate",
+"마그네슘 말레이트",
+"말산 마그네슘",
+"사과산 마그네슘"
+],
+"items": [
+{
+"name": "나우푸드 마그네슘 말레이트 1000mg 타블렛, 180정, 1개",
+"brand": "나우푸드",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fn4qJsmybc"
+},
+{
+"name": "Swanson 마그네슘 말레이트 1000mg 비건 정제 60정, Swanson마그네슘말레이트1000mg비건정제60정, 1개",
+"brand": "스완슨",
+"form": "정제",
+"url": "https://link.coupang.com/a/fn4qgSBAsu"
+},
+{
+"name": "마그네슘 말레이트 분말(300g), 143회분, 1개",
+"brand": "안심 품질 브랜드",
+"form": "분말",
+"url": "https://link.coupang.com/a/fn4pxcBDIO"
+}
+]
+},
+{
+"name": "마그네슘 글리시네이트",
+"aliases": [
+"Magnesium Bisglycinate",
+"Magnesium Glycinate",
+"Magnesium_Bisglycinate",
+"마그네슘 글리시네이트",
+"마그네슘 비스글리시네이트",
+"비스글리시네이트"
+],
+"items": [
+{
+"name": "쏜 리서치 마그네슘 글리시네이트 캡슐, 1개, 90정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8MJM90BEG"
+},
+{
+"name": "메타제닉스 마그네슘 글리시네이트 타블렛, 1개, 240정",
+"brand": "메타제닉스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdVP84zVYW"
+},
+{
+"name": "퓨어인캡슐레이션 마그네슘 글리시네이트 캡슐, 1개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NrICBxYG"
+}
+]
+},
+{
+"name": "아연 피콜리네이트",
+"aliases": [
+"Zinc Picolinate",
+"Zinc_Picolinate",
+"아연 피콜리네이트",
+"피콜린산 아연"
+],
+"items": [
+{
+"name": "쏜리서치 아연 피콜리네이트 30mg 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/ep5rNwiJoq"
+}
+]
+},
+{
+"name": "산화 마그네슘",
+"aliases": [
+"Magnesium Oxide",
+"Magnesium_Oxide",
+"마그네슘 옥사이드",
+"산화 마그네슘",
+"산화마그네슘"
+],
+"items": [
+{
+"name": "스포츠리서치 마그네슘 옥사이드 420mg 소프트젤, 1개, 90정",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fpp0WK7kqq"
+},
+{
+"name": "스완슨 마그네슘 옥사이드 500mg 캡슐, 100정, 1개",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpp0baKErQ"
+},
+{
+"name": "뉴트리코스트 마그네슘 옥사이드 375mg 240캡슐 2병, 240개입, 2개, 240정",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fppZr3Z92a"
+}
+]
+},
+{
+"name": "켈프",
+"aliases": [
+"Iodine",
+"Kelp",
+"다시마 추출물",
+"아이오딘",
+"요오드",
+"켈프"
+],
+"items": [
+{
+"name": "나우푸드 켈프 150mcg 타블렛 비건, 1개, 200정",
+"brand": "나우푸드",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fpOjoGVtWm"
+},
+{
+"name": "뉴트리코스트 켈프 325mcg 240태블릿, 240정, 1개",
+"brand": "뉴트리코스트",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fpOjR82ZrM"
+},
+{
+"name": "베스트 내추럴 켈프 150 mcg 300 태블릿, 1개, 300정",
+"brand": "베스트 내추럴",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fpOksAZfk4"
+}
+]
+}
+]
+},
+{
+"slug": "gut",
+"name": "장·소화",
+"ingredients": [
+{
+"name": "D-마노스",
+"aliases": [
+"D-Mannose",
+"D-마노스",
+"D만노스",
+"디마노스"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 크랜베리/d-마노스 캡슐 글루텐 프리, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fd4RZNq5ds"
+},
+{
+"name": "나우푸드 D-마노스 500mg 베지 캡슐, 120정, 1개",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fkWs6gw92i"
+}
+]
+},
+{
+"name": "DGL",
+"aliases": [
+"DGL",
+"Deglycyrrhizinated Licorice",
+"디글리시리진 감초 추출물",
+"탈감초 감초"
+],
+"items": [
+{
+"name": "Vital Nutrients DGL Licorice Root Powder Supplement 120g",
+"brand": "Vital Nutrients",
+"form": "파우더",
+"url": "https://link.coupang.com/a/eqodT4eBTU"
+}
+]
+},
+{
+"name": "L-글루타민",
+"aliases": [
+"Glutamine",
+"L-Glutamine",
+"글루타민",
+"엘-글루타민",
+"엘글루타민"
+],
+"items": [
+{
+"name": "쏜리서치 L 글루타민 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8MhmhTZme"
+},
+{
+"name": "퓨어인캡슐레이션 L-글루타민 파우더, 227g, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8Ou32shqu"
+}
+]
+},
+{
+"name": "담즙산",
+"aliases": [
+"Bile Acid",
+"Bile Acids",
+"UDCA",
+"담즙산",
+"쓸개즙",
+"우르소데옥시콜산"
+],
+"items": [
+{
+"name": "Allergy Research Group 소 담즙 125mg 베지 캡슐 180정 ALG-76370, 1",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/falcQkQscS"
+},
+{
+"name": "Allergy Research Group 소 담즙 500mg 베지 캡슐 100정 ALG-70850, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/faiZAQeoWO"
+},
+{
+"name": "퓨어인캡슐레이션 다이제스쳔 GB 캡슐 Pure Encapsulations Digestion GB, 1개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OXtV4DwO"
+}
+]
+},
+{
+"name": "락토페린",
+"aliases": [
+"Lactoferrin"
+],
+"items": [
+{
+"name": "미국 락토페린 자로우 락토페린 250mg 60캡슐, 60정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdWhAYH0Bo"
+}
+]
+},
+{
+"name": "루테리 유산균",
+"aliases": [
+"Lactobacillus reuteri",
+"락토바실러스 루테리",
+"루테리균"
+],
+"items": [
+{
+"name": "네이쳐스웨이 프리마도필러스 루테리 유산균 50억",
+"brand": "네이처스웨이",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/er5RuZPrDo"
+}
+]
+},
+{
+"name": "룸브로키나제",
+"aliases": [
+"Lumbrokinase",
+"지렁이 추출 효소"
+],
+"items": [
+{
+"name": "알러지리서치 그룹 지연방출 룸브로키나제 600 000 IU 베지캡슐 혈액순환 & 혈전 관리 효소 보충제, 1개, 30정",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fajb6omg9I"
+}
+]
+},
+{
+"name": "매스틱 검",
+"aliases": [
+"Mastic Gum",
+"매스틱"
+],
+"items": [
+{
+"name": "알러지리서치 그룹 키오스 매스틱 검 240 베지캡슐 매스틱검 메스틱검, 기본, 1개, 240정",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fai3VRXG3M"
+}
+]
+},
+{
+"name": "베타인HCL",
+"aliases": [
+"Betaine HCL",
+"Betaine HCl",
+"HCL",
+"베타인",
+"염산베타인"
+],
+"items": [
+{
+"name": "쏜리서치 베타인HCL & 펩신 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/er5xGANRBI"
+},
+{
+"name": "Pure Encapsulations 다이제스티브 엔자임 울트라 with 베타인 Hcl 캡슐, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OO8sdDae"
+}
+]
+},
+{
+"name": "부티레이트",
+"aliases": [
+"Butyrate",
+"낙산",
+"부티르산"
+],
+"items": [
+{
+"name": "알러지리서치 부티렌 장 건강 부티레이트 프리바이오틱, 3개, 100정",
+"brand": "Allergy Research Group",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/falmsozI2m"
+}
+]
+},
+{
+"name": "사카로마이세스 보울라디",
+"aliases": [
+"Probiotic Yeast",
+"Saccharomyces boulardii"
+],
+"items": [
+{
+"name": "쏜리서치 사카로미세스 보울라디 250mg",
+"brand": "쏜리서치",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/epSJkPtX0S"
+}
+]
+},
+{
+"name": "세라펩타제",
+"aliases": [
+"Serrapeptase",
+"단백질 분해 효소",
+"세라티오펩티다제"
+],
+"items": [
+{
+"name": "칼슨랩스 세라펩타제 120000 스퍼스 베지테리안 캡슐, 1개",
+"brand": "칼슨랩스",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fd4VljUK9Q"
+}
+]
+},
+{
+"name": "소화효소",
+"aliases": [
+"Digestive Enzymes",
+"멀티엔자임",
+"소화효소"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 다이제스쳔 GB 캡슐 Pure Encapsulations Digestion GB, 1개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OXtV4DwO"
+},
+{
+"name": "쏜리서치 어드밴스드 다이제스티브 엔자임 (제스트 다이제스티브), 180정, 1개",
+"brand": "쏜리서치",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8Ni58gylg"
+},
+{
+"name": "퓨어인캡슐레이션 소화 효소 울트라 캡슐, 1개, 180정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OtPm6TWC"
+},
+{
+"name": "Pure Encapsulations 다이제스티브 엔자임 울트라 with 베타인 Hcl 캡슐, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OO8sdDae"
+}
+]
+},
+{
+"name": "식이섬유",
+"aliases": [
+"Dietary Fiber",
+"Fiber",
+"파이버",
+"프리바이오틱스",
+"화이버"
+],
+"items": [
+{
+"name": "가든오브라이프 로우 파이버 글루텐 프리 비건, 803g, 1개",
+"brand": "가든오브라이프",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fhk3CH5bVs"
+}
+]
+},
+{
+"name": "애사비",
+"aliases": [
+"ACV",
+"Apple Cider Vinegar",
+"사과초모식초",
+"애플사이다비니거"
+],
+"items": [
+{
+"name": "브래그사과식초 애플사이다비니거 애사비 캡슐형",
+"brand": "브래그",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/epZKloczcW"
+}
+]
+},
+{
+"name": "크랜베리",
+"aliases": [
+"Cranberry",
+"크랜베리"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 크랜베리/d-마노스 캡슐 글루텐 프리, 180정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fd4RZNq5ds"
+}
+]
+},
+{
+"name": "프로바이오틱스",
+"aliases": [
+"Bifidobacterium",
+"Lactic Acid Bacteria",
+"Lactobacillus",
+"Probiotic",
+"Probiotics",
+"유산균"
+],
+"items": [
+{
+"name": "쏜리서치 플로라스포츠 20B 멀티 스트레인 프로바이오틱",
+"brand": "쏜리서치",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/epUF7rwf6G"
+},
+{
+"name": "Allergy Research Group Essential-Biotic® Complete 50억 CFU 지연 방출 베지 캡슐 60정 ALG-77300, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fajajP6xVI"
+},
+{
+"name": "가든오브라이프 원스 데일리 여성 유산균, 30정, 1개",
+"brand": "가든오브라이프",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fhkWumeahU"
+},
+{
+"name": "라이프익스텐션 플로라시스트 데일리 바월 레귤레러티 베지테리안 캡슐, 30정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8XlAbaGsu"
+},
+{
+"name": "[Jarrow Formulas] 자로우 포뮬러스 도피러스 EPS 유산균 100억 CFU, 120정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fdWmq3P5d6"
+},
+{
+"name": "재로우 우먼스 펨 도피러스 유산균 캡슐, 60정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdWnbHbHUW"
+},
+{
+"name": "컬처렐 다이제스티브 데일리 프로바이오틱 베지테리안 캡슐, 50정, 1개",
+"brand": "컬처렐",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Td5yullQ"
+},
+{
+"name": "컬처렐 데일리 프로바이오틱스 30p, 30정, 1개",
+"brand": "컬처렐",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8TdeXAnCe"
+},
+{
+"name": "컬처렐 헬스 & 웰니스 프로바이오틱스 베지테리안 캡슐, 1개, 50정",
+"brand": "컬처렐",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Te6tK7B6"
+}
+]
+},
+{
+"name": "프리바이오틱스",
+"aliases": [
+"FOS",
+"Inulin",
+"Prebiotic",
+"Prebiotics",
+"올리고당",
+"이눌린"
+],
+"items": [
+{
+"name": "라이프익스텐션 플로라시스트 프리바이오틱 스트로베리 츄어블 타블렛, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8Xhe6ih88"
+}
+]
+},
+{
+"name": "감초 뿌리",
+"aliases": [
+"Licorice",
+"Licorice Root",
+"Licorice_Root",
+"감초",
+"감초 뿌리",
+"감초 추출물"
+],
+"items": [
+{
+"name": "네이처스 웨이 감초 뿌리 베지 캡슐 100정, 1개",
+"brand": "네이처스웨이",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpAVoF6lSm"
+},
+{
+"name": "Swanson 감초 뿌리 450mg 캡슐 100정, 1개, 100 CAPSULES",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpAUhTBaAC"
+},
+{
+"name": "뉴트리코스트 리코라이스 뿌리 (감초) 500mg 120캡슐 2병, 2개, 120정",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpATayyhS8"
+}
+]
+}
+]
+},
+{
+"slug": "eye",
+"name": "눈",
+"ingredients": [
+{
+"name": "C3G",
+"aliases": [
+"C3G",
+"Cyanidin-3-Glucoside"
+],
+"items": [
+{
+"name": "Life Extension 마쿠가드 오큘러 서포트 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8W6dBltjo"
+}
+]
+},
+{
+"name": "루테인",
+"aliases": [
+"Lutein",
+"Marigold Extract",
+"Marigold Flower Extract",
+"Marigold_Flower_Extract",
+"루테인",
+"마리골드 꽃 추출물"
+],
+"items": [
+{
+"name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+"brand": "스포츠리서치",
+"form": "베지 소프트젤",
+"url": "https://link.coupang.com/a/fdOp6AYZk4"
+},
+{
+"name": "Life Extension 마쿠가드 오큘러 서포트 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8W6dBltjo"
+},
+{
+"name": "라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdOsVRWHFQ"
+}
+]
+},
+{
+"name": "메조-지아잔틴",
+"aliases": [
+"Meso-Zeaxanthin",
+"메조지아잔틴"
+],
+"items": [
+{
+"name": "Life Extension 마쿠가드 오큘러 서포트 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8W6dBltjo"
+}
+]
+},
+{
+"name": "빌베리",
+"aliases": [
+"Bilberry",
+"빌베리 추출물"
+],
+"items": [
+{
+"name": "라이프익스텐션 스탠더다이즈드 유러피안 빌베리 추출물 100mg 베지테리안 캡슐, 90정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8WAWLnMHc"
+}
+]
+},
+{
+"name": "빌베리 추출물",
+"aliases": [
+"Bilberry Extract",
+"빌베리"
+],
+"items": [
+{
+"name": "라이프익스텐션 아이 프레셔 써포트 머토제놀 베지테리안 캡슐, 30정, 40g, 1.5L, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8WzFci6Cq"
+}
+]
+},
+{
+"name": "사프란",
+"aliases": [
+"Saffron",
+"사프란"
+],
+"items": [
+{
+"name": "Life Extension 마쿠가드 오큘러 서포트 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8W6dBltjo"
+}
+]
+},
+{
+"name": "아스타잔틴",
+"aliases": [
+"Astaxanthin",
+"아스타잔틴",
+"아스타크산틴",
+"헤마토코쿠스"
+],
+"items": [
+{
+"name": "라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdOsVRWHFQ"
+},
+{
+"name": "스포츠리서치 아스타크산틴 6mg 소프트젤, 120정, 1개",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdXmTsMPsW"
+}
+]
+},
+{
+"name": "지아잔틴",
+"aliases": [
+"Zeaxanthin",
+"지아잔틴"
+],
+"items": [
+{
+"name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+"brand": "스포츠리서치",
+"form": "베지 소프트젤",
+"url": "https://link.coupang.com/a/fdOp6AYZk4"
+},
+{
+"name": "Life Extension 마쿠가드 오큘러 서포트 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8W6dBltjo"
+},
+{
+"name": "라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdOsVRWHFQ"
+}
+]
+}
+]
+},
+{
+"slug": "heart",
+"name": "혈관·심장",
+"ingredients": [
+{
+"name": "공액리놀레산",
+"aliases": [
+"CLA"
+],
+"items": [
+{
+"name": "스포츠리서치 맥스 포텐시 CLA 1250mg 새플라워 오일 소프트젤, 180정, 1개",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdXtfys7RA"
+}
+]
+},
+{
+"name": "나토키나제",
+"aliases": [
+"Nattokinase",
+"나토균배양분말",
+"나토키나제",
+"낫토키나제"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 NSK-SD 100mg 캡슐, 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OTpDzkbY"
+},
+{
+"name": "알러지 리서치 그룹 나토키나제 100mg 소프트젤 혈액순환 & 심혈관 건강 지원 효소 보충제, 2개, 60정",
+"brand": "Allergy Research Group",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fai0vBIOIK"
+},
+{
+"name": "라이프익스텐션 베노플로우 베지테리안 캡슐, 1개, 30정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Z9UmBphQ"
+}
+]
+},
+{
+"name": "대구간유",
+"aliases": [
+"Cod Liver Oil",
+"대구간오일"
+],
+"items": [
+{
+"name": "노르딕내추럴스 대구 간유 1060mg",
+"brand": "노르딕내추럴스",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/eqkDlGoF6i"
+}
+]
+},
+{
+"name": "레스베라트롤",
+"aliases": [
+"Resveratrol",
+"Trans-Resveratrol",
+"레스베라트롤",
+"트랜스레스베라트롤"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 레스베라트롤 엑스트라 캡슐, 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NTXxzjVZ"
+},
+{
+"name": "퓨어인캡슐레이션 메타볼릭 엑스트라 캡슐 Pure Encapsulations Metabolic Xtra, 2개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OUyrBEWW"
+}
+]
+},
+{
+"name": "오메가3",
+"aliases": [
+"DHA",
+"EPA",
+"Fish Oil",
+"Omega 3",
+"Omega-3",
+"불포화지방산"
+],
+"items": [
+{
+"name": "Allergy Research Group 슈퍼 EPA 피시 오일 콘센트레이트 200 소프트젤 ALG-73870, Allergy Research Group 알러지 리서치, 1개",
+"brand": "Allergy Research Group",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/faljkRuo6S"
+},
+{
+"name": "라이프익스텐션 슈퍼 오메가 3 엔터릭 코티드 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8Yxu91380"
+},
+{
+"name": "[1+1] 노르딕네추럴스 칠드런스 DHA 오메가3 530mg 1세 이상 딸기맛 119ml / 해외직구 미국정품, 2개",
+"brand": "노르딕내추럴스",
+"form": "액상",
+"url": "https://link.coupang.com/a/e8RJk877L2"
+},
+{
+"name": "[노르딕내추럴] 얼티메이트 오메가3 180정, 1개",
+"brand": "노르딕내추럴스",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8RHgz1VMO"
+},
+{
+"name": "노르딕내츄럴스 오메가 3 1600mg 레몬, 237ml, 1개",
+"brand": "노르딕내추럴스",
+"form": "액상",
+"url": "https://link.coupang.com/a/e8RKkOXRHE"
+},
+{
+"name": "노르딕내츄럴스 프로DHA 1000 410 EPA/960 DHA 스트로베리 소프트 젤, 120정, 1개",
+"brand": "노르딕내추럴스",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8RL3rAa1k"
+},
+{
+"name": "노르딕내츄럴스 프로오메가 2000 레몬맛 소프트젤 120정, 1개",
+"brand": "노르딕내추럴스",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8RIjgg5XU"
+}
+]
+},
+{
+"name": "코엔자임Q10",
+"aliases": [
+"CoQ10",
+"Coenzyme Q10",
+"Ubiquinol",
+"Ubiquinone",
+"유비퀴논",
+"유비퀴놀"
+],
+"items": [
+{
+"name": "Thorne Research Q10 Plus Coenzyme 쏜리서치 큐텐",
+"brand": "쏜리서치",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/eqJNfV8Ido"
+},
+{
+"name": "퓨어인캡슐레이션 CoQ10 120mg 캡슐 글루텐 프리, 1개, 30정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OkZiKY4O"
+},
+{
+"name": "라이프익스텐션 슈퍼 유비퀴놀 CoQ10 100mg 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/e8V0eGgdzw"
+}
+]
+},
+{
+"name": "트랜스-프테로스틸벤",
+"aliases": [
+"Pterostilbene",
+"디메틸레스베라트롤",
+"프테로스틸벤"
+],
+"items": [
+{
+"name": "재로우 트랜스-프테로스틸벤 50mg 베지 캡 비건, 1개, 60정",
+"brand": "재로우 포뮬러스",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fdWgmRXR2y"
+}
+]
+},
+{
+"name": "특화 지방산 대사물질",
+"aliases": [
+"17-HDHA",
+"18-HEPE",
+"SPM",
+"SPMs",
+"Specialized Pro-resolving Mediators"
+],
+"items": [
+{
+"name": "메타제닉스 SPM 엑티브 소프트젤 Metagenics SPM Active, 1개, 120정",
+"brand": "메타제닉스",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdVPg70fW8"
+}
+]
+},
+{
+"name": "프랑스 해안송 껍질 추출물",
+"aliases": [
+"French Maritime Pine Bark Extract",
+"소나무 껍질 추출물",
+"피크노제놀"
+],
+"items": [
+{
+"name": "라이프익스텐션 아이 프레셔 써포트 머토제놀 베지테리안 캡슐, 30정, 40g, 1.5L, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8WzFci6Cq"
+}
+]
+},
+{
+"name": "피크노제놀",
+"aliases": [
+"Pine Bark Extract",
+"Pycnogenol",
+"소나무 껍질 추출물",
+"프랑스 해안송 껍질 추출물",
+"피크노제놀"
+],
+"items": [
+{
+"name": "라이프익스텐션 피크노제놀 100mg 베지테리안 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8VU2qqGxU"
+},
+{
+"name": "라이프익스텐션 베노플로우 베지테리안 캡슐, 1개, 30정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Z9UmBphQ"
+},
+{
+"name": "Life Extension 아터리얼 프로텍트 베지테리안 캡슐, 30정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8VV9p5OcC"
+},
+{
+"name": "라이프익스텐션 아터리얼 프로텍트 베지테리안 캡슐, 30정, 2개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8VVyMrJIG"
+}
+]
+},
+{
+"name": "rTG 오메가3",
+"aliases": [
+"DHA",
+"EPA",
+"Omega 3",
+"Omega-3",
+"rTG Omega-3",
+"rTG 오메가3"
+],
+"items": [
+{
+"name": "트루엔 알티지 RTG 오메가3 100캡슐, 100정, 2개",
+"brand": "트루엔",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpywaCfvxc"
+},
+{
+"name": "종근당건강 프로메가 알티지 오메가3 듀얼, 60정, 4개",
+"brand": "종근당건강",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpyvfAXwd2"
+},
+{
+"name": "내츄럴플러스 알티지 오메가3 1200 비타민D 60캡슐 1박스 / 혈행 기억력개선, 60정, 1개",
+"brand": "내츄럴플러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpyyamSY9s"
+}
+]
+}
+]
+},
+{
+"slug": "joint",
+"name": "관절·뼈",
+"ingredients": [
+{
+"name": "MSM",
+"aliases": [
+"MSM",
+"Methylsulfonylmethane",
+"디메틸설폰",
+"메틸설포닐메탄",
+"식이유황",
+"엠에스엠"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 MSM 캡슐, 360정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NSOGDE9Q"
+},
+{
+"name": "쏜리서치 조인트 서포트 뉴트리언츠 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GHJZ1KDc"
+},
+{
+"name": "재로우 MSM 1000mg 베지 캡슐, 200정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpxhFnGNUq"
+},
+{
+"name": "닥터스베스트 엠에스엠 1500, 120정, 1개",
+"brand": "닥터스베스트",
+"form": "정제",
+"url": "https://link.coupang.com/a/fpxipJG4Iu"
+},
+{
+"name": "닥터스베스트 MSM 파우더, 1개, 250g",
+"brand": "닥터스베스트",
+"form": "분말",
+"url": "https://link.coupang.com/a/fpxjJfOQCG"
+}
+]
+},
+{
+"name": "글루코사민",
+"aliases": [
+"Glucosamine",
+"글루코사민"
+],
+"items": [
+{
+"name": "쏜리서치 조인트 서포트 뉴트리언츠 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GHJZ1KDc"
+},
+{
+"name": "쉬프 무브프리 어드밴스드 조인트 헬스 글루코사민 + 콘드로이틴 + 프루트X-B 타블렛, 200정, 1개",
+"brand": "쉬프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8UlK5j6Fo"
+}
+]
+},
+{
+"name": "보스웰리아",
+"aliases": [
+"Boswellia",
+"Boswellia serrata",
+"보스웰리아",
+"유향"
+],
+"items": [
+{
+"name": "쏜리서치 보스웰리아 피토섬 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/eqAhmZqRsi"
+},
+{
+"name": "라이프익스텐션 5-LOX 인히비터 100mg 보스웰리아 베지테리안 캡슐, 1개, 60 CAPSULES",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8X2VXtlIa"
+},
+{
+"name": "쏜리서치 피토프로펜 캡슐, 2개, 60정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GF9U1h8e"
+}
+]
+},
+{
+"name": "브로멜라인",
+"aliases": [
+"Bromelain",
+"브로멜라인",
+"파인애플 추출 효소"
+],
+"items": [
+{
+"name": "쏜리서치 피토프로펜 캡슐, 2개, 60정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GF9U1h8e"
+},
+{
+"name": "라이프익스텐션 스페셜리-코티드 브로멜라인 500mg 엔터릭 코티드 타블렛, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8YecqAX7c"
+},
+{
+"name": "퓨어인캡슐레이션 A.C. 포뮬라 II 카프릴산 브로멜라인 캡슐 Pure Encapsulations, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e81j4rsitg"
+}
+]
+},
+{
+"name": "커큐민",
+"aliases": [
+"Curcumin",
+"Turmeric",
+"강황",
+"강황 추출물",
+"커큐민",
+"턴머릭"
+],
+"items": [
+{
+"name": "쏜리서치 피토프로펜 캡슐, 2개, 60정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GF9U1h8e"
+},
+{
+"name": "쏜리서치 커큐민 피토섬 1000mg (2캡슐당 1000mg), 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GKjzYkXA"
+},
+{
+"name": "Allergy Research Group CurcuWIN® 500 500mg 베지 캡슐 60정 ALG-77290, 알약/캡슐, 1",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fak8VZI7pY"
+}
+]
+},
+{
+"name": "콘드로이틴",
+"aliases": [
+"Chondroitin",
+"콘드로이틴"
+],
+"items": [
+{
+"name": "쏜리서치 조인트 서포트 뉴트리언츠 캡슐, 240정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GHJZ1KDc"
+},
+{
+"name": "쉬프 무브프리 어드밴스드 조인트 헬스 글루코사민 + 콘드로이틴 + 프루트X-B 타블렛, 200정, 1개",
+"brand": "쉬프",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8UlK5j6Fo"
+}
+]
+},
+{
+"name": "콜라겐",
+"aliases": [
+"Collagen",
+"Collagen Peptides",
+"Hydrolyzed Collagen",
+"콜라겐",
+"콜라겐 펩타이드 (Collagen Peptides)"
+],
+"items": [
+{
+"name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/erTukoRn52"
+},
+{
+"name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+"brand": "스포츠리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fdXn4rfZ36"
+},
+{
+"name": "스포츠리서치 멀티 콜라겐 180정 x2통, 1개",
+"brand": "스포츠리서치",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdXpx9XNWC"
+},
+{
+"name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8ZWvuaZLE"
+}
+]
+}
+]
+},
+{
+"slug": "liver",
+"name": "간·대사",
+"ingredients": [
+{
+"name": "DIM",
+"aliases": [
+"DIM",
+"Diindolylmethane",
+"디인돌리메탄",
+"디인돌릴메탄"
+],
+"items": [
+{
+"name": "Allergy Research Group DIM 강화 전달 시스템 베지 캡슐 120정",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8DPZ1zj5M"
+}
+]
+},
+{
+"name": "S.A.T",
+"aliases": [
+"SAT",
+"실리마린 아티초크 강황 복합체",
+"에스에이티"
+],
+"items": [
+{
+"name": "쏜리서치 S.A.T 캡슐, 60정, 2개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8FzWYKMk8"
+}
+]
+},
+{
+"name": "SAMe",
+"aliases": [
+"S-Adenosyl Methionine",
+"S-아데노실메티오닌",
+"SAMe",
+"사메"
+],
+"items": [
+{
+"name": "라이프익스텐션 SAMe 400mg S-아데노실-메티오닌 엔테릭 코티드 타블렛, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "장용성 타블렛",
+"url": "https://link.coupang.com/a/fd4K76sQxw"
+}
+]
+},
+{
+"name": "TUDCA",
+"aliases": [
+"TUDCA",
+"Tauroursodeoxycholic acid",
+"타우로우르소데옥시콜산",
+"투드카"
+],
+"items": [
+{
+"name": "올맥스 투드카 리버 프로텍턴트 캡슐",
+"brand": "올맥스 뉴트리션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/er1JMGdK56"
+}
+]
+},
+{
+"name": "글루타치온",
+"aliases": [
+"GSH",
+"Liposomal Glutathione",
+"glutathione",
+"글루타티온",
+"리듀스드 글루타치온",
+"환원형 글루타치온"
+],
+"items": [
+{
+"name": "쏜리서치 글루타티온-SR 베지테리안 캡슐, 60정, 2개",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8NeOgmQKG"
+},
+{
+"name": "PureEncapsulations 퓨어 리듀스드 글루타치온, 120정, 2개",
+"brand": "퓨어인캡슐레이션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8OwVTUWbc"
+},
+{
+"name": "퓨어 엔캡슐레이션 리포소말 글루타치온, 1개, 60정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8NmSwEjbU"
+}
+]
+},
+{
+"name": "녹차",
+"aliases": [
+"Green Tea",
+"그린티",
+"녹차 추출물"
+],
+"items": [
+{
+"name": "Pure Encapsulations 그린 티 추출물 디카페인 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8Ox6bFwTQ"
+}
+]
+},
+{
+"name": "돌외잎 추출물",
+"aliases": [
+"Gynostemma Extract",
+"돌외잎"
+],
+"items": [
+{
+"name": "라이프익스텐션 AMPK 메타볼릭 액티베이터 베지테리안 타블렛, 30정, 2개",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8X1XI6HVQ"
+}
+]
+},
+{
+"name": "밀크씨슬",
+"aliases": [
+"Milk Thistle",
+"Silybum marianum",
+"Silymarin",
+"실리마린",
+"흰무늬엉겅퀴"
+],
+"items": [
+{
+"name": "쏜리서치 실리포스 밀크시슬 베지테리안 캡슐, 90정, 1개",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8MbAAtZi8"
+},
+{
+"name": "퓨어인캡슐레이션 실리마린 밀크 시슬 추출물 캡슐, 120정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8PQJxxQPs"
+},
+{
+"name": "라이프익스텐션 유로피안 밀크 시슬 베지테리안 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8WdkjF9qu"
+}
+]
+},
+{
+"name": "베르베린",
+"aliases": [
+"Berberine",
+"베르베린",
+"베르베린 HCl"
+],
+"items": [
+{
+"name": "쏜리서치 버버린 1000mg 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IieprdmK"
+},
+{
+"name": "알러지리서치그룹 베르베린 500mg 90캡슐 Berberine HCl 97% 식물성캡슐, 1개, 90정",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/faiUSGJzBQ"
+},
+{
+"name": "알러지리서치그룹 베르베린 플러스 크로뮴 60캡슐 베르베린500mg 크로뮴200mcg, 1개, 60정",
+"brand": "Allergy Research Group",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/faiVzpoMrQ"
+},
+{
+"name": "퓨어인캡슐레이션 메타볼릭 엑스트라 캡슐 Pure Encapsulations Metabolic Xtra, 2개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OUyrBEWW"
+}
+]
+},
+{
+"name": "아티초크 잎 추출물",
+"aliases": [
+"Artichoke",
+"아티초크"
+],
+"items": [
+{
+"name": "재로우 아티초크 500mg 캡슐, 180정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdWkcBM5jU"
+}
+]
+},
+{
+"name": "알파리포산",
+"aliases": [
+"ALA",
+"Alpha Lipoic Acid",
+"R-Lipoic Acid",
+"Thioctic Acid",
+"알파리포산",
+"치옥트산"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 메타볼릭 엑스트라 캡슐 Pure Encapsulations Metabolic Xtra, 2개, 90정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OUyrBEWW"
+},
+{
+"name": "쏜리서치 알파 리포산 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/epcMjWAG1A"
+},
+{
+"name": "재로우 R-알파 리포익 애시드 + 바이오틴 캡슐, 60개입, 1개, 60정",
+"brand": "재로우 포뮬러스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdWfzeZ53c"
+}
+]
+},
+{
+"name": "피버퓨",
+"aliases": [
+"Feverfew",
+"Tanacetum parthenium",
+"피버퓨",
+"화란국화"
+],
+"items": [
+{
+"name": "ProHealth Longevity 피버퓨 추출 380mg Feverfew, 120정, 2개",
+"brand": "프로헬스 론제비티",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fkYuQzRuWy"
+},
+{
+"name": "네이쳐스웨이 피버퓨 리프 허브 380mg 베지테리안 캡슐, 1개, 180정",
+"brand": "네이처스웨이",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fkYtzeG2Mu"
+},
+{
+"name": "나우푸드 피버퓨 베지 캡슐, 1개, 100정",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fkYuc3dSns"
+}
+]
+},
+{
+"name": "가르시니아",
+"aliases": [
+"Garcinia",
+"Garcinia Cambogia",
+"Garcinia_Cambogia",
+"HCA",
+"가르시니아",
+"가르시니아 캄보지아"
+],
+"items": [
+{
+"name": "[미국빠른직구] 신제품 마이라이프 내추럴스 가르시니아 캄보지아 1500mg (HCA 60%), 2개, 180정",
+"brand": "마이라이프 내추럴스",
+"form": "정제",
+"url": "https://link.coupang.com/a/fnWsIhVZTw"
+},
+{
+"name": "가르시니아 캄보지아 10배 추출물 3000mg 고함량 180캡슐 대용량 미국산, 180정, 1개",
+"brand": "안심 품질 브랜드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnWutDCjjE"
+},
+{
+"name": "투비컷 가르시니아캄보지아추출물 54g, 60정, 1개",
+"brand": "투비컷",
+"form": "정제",
+"url": "https://link.coupang.com/a/fnWtFLsWFE"
+}
+]
+},
+{
+"name": "EGCG",
+"aliases": [
+"EGCG",
+"Epigallocatechin Gallate",
+"Epigallocatechin_Gallate",
+"녹차 EGCG",
+"에피갈로카테킨갈레이트"
+],
+"items": [
+{
+"name": "프로토콜포라이프밸런스 EGCg 그린 티 추출물 베지 캡슐 비건 글루텐 프리, 1개, 90정",
+"brand": "프로토콜 포 라이프 밸런스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpC3rnY9HU"
+},
+{
+"name": "소스내츄럴스 EGCG 350mg 글루텐 프리 무설탕 타블렛, 1개, 60정",
+"brand": "소스내추럴스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fpC4EoUY8a"
+},
+{
+"name": "나우푸드 EGCg 녹차 추출물 400mg 베지 캡슐, 1개, 90정",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpC1WkoM1I"
+}
+]
+}
+]
+},
+{
+"slug": "brain",
+"name": "뇌·수면·스트레스",
+"ingredients": [
+{
+"name": "L-테아닌",
+"aliases": [
+"L-Theanine",
+"L-테아닌",
+"Theanine",
+"엘-테아닌",
+"엘테아닌",
+"테아닌"
+],
+"items": [
+{
+"name": "Pure Encapsulations L-티아닌 캡슐, 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OMX70xMa"
+},
+{
+"name": "라이프익스텐션 L-테아닌 100mg 베지테리안 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8Z6ukvcZM"
+},
+{
+"name": "쏜리서치 리커버리프로 476g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8MQnXM57s"
+},
+{
+"name": "NUQIIT 3in1 보충제 750mg L-테아닌 200mg 및 (5-하이드록시 트립토판) - 1000mg에, 1, 90",
+"brand": "NUQIIT",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnXc1qPnOe"
+}
+]
+},
+{
+"name": "L-티로신",
+"aliases": [
+"L-Tyrosine",
+"L-티로신",
+"Tyrosine",
+"티로신"
+],
+"items": [
+{
+"name": "Allergy Research Group 리서치그룹 Thyroid Zen Defense 90 베지 캡슐 보충제, Allergy Research Group 리서치그룹 T, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/falk6QLHYO"
+},
+{
+"name": "네이처벨 고흡수 시티콜린 500mg 120캡슐 | CDP 콜린 & 티로신 복합 포뮬러 기억력 & 집중력 지원 | 성인 뇌 기능 보조제 | 비유전자변형 글루텐 프리, 2개, 120정",
+"brand": "네이처벨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fl3IJwSHCu"
+}
+]
+},
+{
+"name": "PQQ",
+"aliases": [
+"PQQ",
+"Pyrroloquinoline quinone",
+"피롤로퀴놀린퀴논",
+"피큐큐"
+],
+"items": [
+{
+"name": "라이프익스텐션 미토콘드리알 베이직 PQQ 베지테리안 캡슐, 표준 포장, 1개, 30정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8XgrpVkA0"
+}
+]
+},
+{
+"name": "가바",
+"aliases": [
+"GABA",
+"Gamma-Aminobutyric Acid",
+"가바"
+],
+"items": [
+{
+"name": "쏜리서치 리커버리프로 476g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8MQnXM57s"
+}
+]
+},
+{
+"name": "글리신",
+"aliases": [
+"Glycine",
+"글라이신"
+],
+"items": [
+{
+"name": "쏜리서치 글리신 베지테리안 캡슐",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/erTqxxVI1k"
+}
+]
+},
+{
+"name": "레몬밤",
+"aliases": [
+"Melissa officinalis",
+"멜리사"
+],
+"items": [
+{
+"name": "다비앙 유기농 레몬밤",
+"brand": "다비앙",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/evvRsubOaO"
+}
+]
+},
+{
+"name": "로디올라 추출물",
+"aliases": [
+"Rhodiola",
+"홍경천",
+"홍경천 추출물"
+],
+"items": [
+{
+"name": "쏜리서치 로디올라 베지테리안 캡슐, 1개, 60정",
+"brand": "쏜리서치",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fd4MAy271U"
+}
+]
+},
+{
+"name": "아세틸 L-카르니틴",
+"aliases": [
+"ALCAR",
+"Acetyl-L-Carnitine",
+"아세틸엘카르니틴"
+],
+"items": [
+{
+"name": "라이프익스텐션 아세틸 L-카르니틴 500mg 베지테리안 캡슐, 100개입, 1개, 100정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fd4JHzoSkK"
+}
+]
+},
+{
+"name": "아슈와간다",
+"aliases": [
+"Ashwagandha",
+"Withania somnifera",
+"아슈와간다",
+"윈터 체리",
+"인도의 인삼"
+],
+"items": [
+{
+"name": "Allergy Research Group 리서치그룹 Thyroid Zen Defense 90 베지 캡슐 보충제, Allergy Research Group 리서치그룹 T, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/falk6QLHYO"
+},
+{
+"name": "쏜리서치 아슈와간다 캡슐",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/ervFWMNhca"
+},
+{
+"name": "퓨어인캡슐레이션 아슈와간다 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OKGO7Cuq"
+},
+{
+"name": "라이프익스텐션 옵티마이즈드 아쉬와간다 추출물 베지테리안 캡슐, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8YcPZOcxw"
+}
+]
+},
+{
+"name": "아슈와간다 추출물",
+"aliases": [
+"아슈와간다 추출물",
+"아슈와간다 추출물 Supplement"
+],
+"items": [
+{
+"name": "라이프익스텐션 인핸스드 슬립 멜라토닌 무첨가 캡슐, 30정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8ZZynngjs"
+}
+]
+},
+{
+"name": "아피게닌",
+"aliases": [
+"Apigenin",
+"Chamomile Extract",
+"아피게닌",
+"아피제닌",
+"카모마일 추출물",
+"파세리 추출물"
+],
+"items": [
+{
+"name": "코드에이지 리포소멀 아피게닌 서플먼트 캡슐, 90정, 1개",
+"brand": "코드에이지",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fd5xsrVNOC"
+}
+]
+},
+{
+"name": "야생 귀리 추출물",
+"aliases": [
+"Neuravena"
+],
+"items": [
+{
+"name": "라이프익스텐션 도파-마인드 베지테리안 타블렛, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8ZI2lGA4y"
+}
+]
+},
+{
+"name": "타르트 체리",
+"aliases": [
+"Tart Cherry",
+"몽모랑시 타르트체리"
+],
+"items": [
+{
+"name": "라이프익스텐션 타르트 체리 퓨어 베지테리안 캡슐, 60정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8YrFkBPa0"
+}
+]
+},
+{
+"name": "포스파티딜세린",
+"aliases": [
+"PS",
+"Phosphatidylserine",
+"포스파티딜 세린"
+],
+"items": [
+{
+"name": "쏜리서치 아이소-포스 포스파티딜세린 캡슐, 60정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fd4HLHHW8q"
+}
+]
+},
+{
+"name": "L-트립토판",
+"aliases": [
+"L-Tryptophan",
+"L-트립토판",
+"Tryptophan",
+"엘 트립토판",
+"엘트립토판",
+"트립토판"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 L-트립토판 캡슐, 90정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnL1zr1Rv2"
+},
+{
+"name": "뉴트리코스트 L-트립토판 500mg 캡슐 글루텐 프리, 120정, 1개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnL29snmOi"
+},
+{
+"name": "프랑드유로 L 트립토판 36000 [순도 99.4%], 2박스, 120정",
+"brand": "프랑드유로",
+"form": "정제",
+"url": "https://link.coupang.com/a/fnL3MJDVZI"
+}
+]
+},
+{
+"name": "세인트존스워트",
+"aliases": [
+"Hypericum perforatum",
+"St Johns Wort",
+"St. John's Wort",
+"성요한풀",
+"세인트 존스 워트",
+"세인트존스워트"
+],
+"items": [
+{
+"name": "글로우웰 리포조말 세인트존스워트 5-HTP 의사 배합 식물성 멜라토닌 슬리무드, 30개, 24g",
+"brand": "글로우웰",
+"form": "정제/캡슐",
+"url": "https://link.coupang.com/a/fnXa9qy91w"
+}
+]
+},
+{
+"name": "5-HTP",
+"aliases": [
+"5 HTP",
+"5-HTP",
+"5-Hydroxytryptophan",
+"5-하이드록시 트립토판",
+"5-하이드록시트립토판",
+"5HTP"
+],
+"items": [
+{
+"name": "글로우웰 리포조말 세인트존스워트 5-HTP 의사 배합 식물성 멜라토닌 슬리무드, 30개, 24g",
+"brand": "글로우웰",
+"form": "정제/캡슐",
+"url": "https://link.coupang.com/a/fnXa9qy91w"
+},
+{
+"name": "NUQIIT 3in1 보충제 750mg L-테아닌 200mg 및 (5-하이드록시 트립토판) - 1000mg에, 1, 90",
+"brand": "NUQIIT",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnXc1qPnOe"
+}
+]
+},
+{
+"name": "L-카르니틴",
+"aliases": [
+"Carnitine",
+"L-Carnitine",
+"L-카르니틴",
+"L_Carnitine",
+"엘-카르니틴",
+"엘카르니틴"
+],
+"items": [
+{
+"name": "나우푸드 L-카르니틴 1000 mg 타블렛, 100정, 1개",
+"brand": "나우푸드",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fpmddNyVe8"
+},
+{
+"name": "뉴트리코스트 L-카르니틴 타르트레이트 1000mg 캡슐, 240정, 1개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpme71CI7E"
+},
+{
+"name": "프랑드유로 L 카르니틴 72000 [순도 99.1%] 아르기닌, 2박스, 120정",
+"brand": "프랑드유로",
+"form": "정제",
+"url": "https://link.coupang.com/a/fpmcunSeVE"
+}
+]
+}
+]
+},
+{
+"slug": "men-women",
+"name": "남성·여성",
+"ingredients": [
+{
+"name": "L-아르기닌",
+"aliases": [
+"Arginine",
+"L-Arginine",
+"L-아르기닌",
+"아르기닌",
+"엘-아르기닌",
+"엘아르기닌"
+],
+"items": [
+{
+"name": "쏜리서치 L-아르기닌 캡슐, 120정, 1개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8IuDyp8to"
+},
+{
+"name": "아임뉴트리 하이퍼 아르기닌 1200 젤라틴화 블랙마카 식약처 HACCP 인증, 2개, 120정",
+"brand": "아임뉴트리",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fd5FeV33ro"
+}
+]
+},
+{
+"name": "마카",
+"aliases": [
+"Maca",
+"마카"
+],
+"items": [
+{
+"name": "아임뉴트리 하이퍼 아르기닌 1200 젤라틴화 블랙마카 식약처 HACCP 인증, 2개, 120정",
+"brand": "아임뉴트리",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fd5FeV33ro"
+}
+]
+},
+{
+"name": "쏘팔메토",
+"aliases": [
+"Lauric Acid",
+"Saw Palmetto",
+"Serenoa repens",
+"로르산",
+"소팔메토",
+"쏘 팔메토"
+],
+"items": [
+{
+"name": "Metagenics 농축 울트라 프로스타겐 캡슐 60정 MTG-95498, 1",
+"brand": "메타제닉스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdVYV1Ixjw"
+},
+{
+"name": "나우푸드 쏘 팔메토 추출물 320mg 베지 소프트젤, 90정, 1개",
+"brand": "나우푸드",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/flXcwfVjB6"
+},
+{
+"name": "순수식품 쏘팔메토 로르산 115 옥타코사놀, 60정, 3개",
+"brand": "순수식품",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/flXc0HXYnk"
+}
+]
+},
+{
+"name": "호로파",
+"aliases": [
+"Fenugreek",
+"페누그릭"
+],
+"items": [
+{
+"name": "솔라레이 호로파씨 페뉴그릭 1240mg",
+"brand": "솔라레이",
+"form": "캡슐/타블렛",
+"url": "https://link.coupang.com/a/er1xiQzANo"
+}
+]
+},
+{
+"name": "L-시트룰린",
+"aliases": [
+"Citrulline",
+"Citrulline Malate",
+"L-Citrulline",
+"L-시트룰린",
+"L_Citrulline",
+"시트롤린"
+],
+"items": [
+{
+"name": "아르기닌 지방 출처 내추럴스 L시트롤린 운동 에너지 * 1000mg 60정, 30 Count (Pack of 1), 1개, 30정",
+"brand": "안심 품질 브랜드",
+"form": "정제",
+"url": "https://link.coupang.com/a/fped4oGVgW"
+},
+{
+"name": "아르기닌 스완슨 L시트롤린 말레이트 에너지 생산 혈액 순환 아미노산 웰빙 포뮬러 (각 60캡슐 750mg) 3팩, 60 Count (Pack of 3), 60 CAPSULES",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpef8BExDE"
+},
+{
+"name": "Nutricost L-Citrullin 1회 제공량 2500mg 60인분 정제당 1250mg 120탭, 120 Count (Pack of 2), 120정, 2개",
+"brand": "뉴트리코스트",
+"form": "정제",
+"url": "https://link.coupang.com/a/fpedoCt1ae"
+}
+]
+}
+]
+},
+{
+"slug": "aging",
+"name": "노화·세포",
+"ingredients": [
+{
+"name": "AHCC",
+"aliases": [
+"AHCC",
+"Active Hexose Correlated Compound",
+"아세틸화 알파글루칸",
+"표고버섯 균사체 추출물"
+],
+"items": [
+{
+"name": "Quality of Life Labs AHCC RX 300mg 소프트젤",
+"brand": "Quality of Life Labs",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/eDC4sktDKm"
+}
+]
+},
+{
+"name": "NMN",
+"aliases": [
+"NMN",
+"Nicotinamide Mononucleotide",
+"니코틴아미드 모노뉴클레오티드",
+"엔엠엔"
+],
+"items": [
+{
+"name": "여에스더 리포좀 NMN 파이토에스 울트라X 1박스, 30회분",
+"brand": "에스더포뮬러",
+"form": "분말 스틱/일반 제형",
+"url": "https://link.coupang.com/a/fd5oV3DaIC"
+}
+]
+},
+{
+"name": "유롤리틴 A",
+"aliases": [
+"Mitopure",
+"Urolithin A",
+"미토퓨어",
+"우롤리틴",
+"유로리틴"
+],
+"items": [
+{
+"name": "Timeline 미토퓨어 Urolithin A 소프트젤 우롤리틴 유롤리틴 유로리틴 미토파지 미토콘드리아, ., 1개, 60정",
+"brand": "퓨어인캡슐레이션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fd47hFYsZE"
+}
+]
+},
+{
+"name": "L-카르노신",
+"aliases": [
+"Carnosine",
+"L-Carnosine",
+"L-카르노신",
+"엘카르노신",
+"카르노신"
+],
+"items": [
+{
+"name": "라이프익스텐션 슈퍼 카르노신 500mg 베지테리안 캡슐, 1개, 60개입, 60정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8V1aWjzeS"
+},
+{
+"name": "나우푸드 L-카르노신 500mg 베지 캡슐 비건, 100정, 1개",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpEuED8P2y"
+},
+{
+"name": "뉴트리코스트 L-카르노신 파우더 500mg 200회분 100g, 1개",
+"brand": "뉴트리코스트",
+"form": "분말",
+"url": "https://link.coupang.com/a/fpEt6ujln2"
+}
+]
+},
+{
+"name": "퀘르세틴",
+"aliases": [
+"Quercetin",
+"퀘르세틴"
+],
+"items": [
+{
+"name": "라이프익스텐션 비타민 C 앤 케르세틴 베지테리안 타블렛, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8YubQED1M"
+},
+{
+"name": "Group 퀘르세틴 100정 1병 미국직구 바이오플라노이드 Allergy Research, 1개",
+"brand": "Allergy Research Group",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/falfF31I9k"
+},
+{
+"name": "퓨어인캡슐레이션 쿼세틴 캡슐, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OBL0cU5Q"
+}
+]
+},
+{
+"name": "피세틴",
+"aliases": [
+"Fisetin",
+"코티누스 코기그리아 추출물"
+],
+"items": [
+{
+"name": "라이프익스텐션 피세틴 베지테리안 캡슐, 30개입, 1개, 30정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8YwcsyROe"
+}
+]
+},
+{
+"name": "후코이단",
+"aliases": [
+"Fucoidan",
+"갈조류 추출물"
+],
+"items": [
+{
+"name": "라이프익스텐션 옵티마이즈드 후코이단 베지테리안 캡슐, 1개, 60정",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8W2aqDQKi"
+}
+]
+}
+]
+},
+{
+"slug": "protein",
+"name": "단백질·운동",
+"ingredients": [
+{
+"name": "식물성 단백질",
+"aliases": [
+"Pea Protein",
+"Plant Protein",
+"Rice Protein",
+"Vegan Protein",
+"비건 단백질",
+"식물성 프로틴"
+],
+"items": [
+{
+"name": "가든오브라이프 유기농 프로틴 초콜릿맛, 600g, 1개",
+"brand": "가든오브라이프",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fhkZjJcXJc"
+},
+{
+"name": "가든오브라이프 로우 프로틴 포뮬러, 560g, 1개",
+"brand": "가든오브라이프",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fhk1AfFpbU"
+},
+{
+"name": "가든오브라이프 유기농 프로틴 오리지널, 480g, 1개",
+"brand": "가든오브라이프",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fhk2oUZ3aC"
+}
+]
+},
+{
+"name": "쌀 단백",
+"aliases": [
+"Rice Protein",
+"식물성 단백질",
+"쌀 단백질"
+],
+"items": [
+{
+"name": "쏜리서치 메디클리어 플러스, 1개, 773g",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8GI9zfyAm"
+}
+]
+},
+{
+"name": "완두 단백",
+"aliases": [
+"Pea Protein",
+"식물성 단백질",
+"완두 단백질"
+],
+"items": [
+{
+"name": "쏜리서치 메디클리어 플러스, 1개, 773g",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8GI9zfyAm"
+}
+]
+},
+{
+"name": "유청 단백질",
+"aliases": [
+"WPC",
+"WPI",
+"Whey Protein",
+"Whey Protein Isolate",
+"단백질 보충제",
+"유청 단백"
+],
+"items": [
+{
+"name": "쏜리서치 웨이 프로틴 아이솔레이트 초콜릿 맛 14.91온스, 422g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8IssRbIBg"
+}
+]
+},
+{
+"name": "크레아틴",
+"aliases": [
+"Creatine",
+"Creatine Monohydrate",
+"크레아틴 모노하이드레이트"
+],
+"items": [
+{
+"name": "쏜리서치 크레아틴 글루텐 프리 450g (16 OZ) 90회분, 1개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8MH85vKGi"
+},
+{
+"name": "쏜 리서치 크레아틴 알파 GPC(워터멜론 레모네이드 맛) 231g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fmI16Ga0jc"
+}
+]
+},
+{
+"name": "타우린",
+"aliases": [
+"L-Taurine",
+"L-타우린",
+"Taurine",
+"아미노에틸설폰산",
+"타우린"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 타우린 1000mg 캡슐, 120정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8OyVemZjg"
+},
+{
+"name": "마그네슘 타우레이트 타우린 1500mg 180캡슐 허바 캐나다, 2개, 180정",
+"brand": "허바 캐나다",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmVRpiuj4m"
+}
+]
+},
+{
+"name": "D-리보스",
+"aliases": [
+"Bioenergy Ribose",
+"D-Ribose",
+"D-리보스",
+"Ribose",
+"d리보스",
+"디 리보스"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 D-리보스 파우더 RIBOSE 250g, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fl1nRL2Dgy"
+},
+{
+"name": "라이프익스텐션 D-리보스 파우더, 150g, 1개",
+"brand": "라이프익스텐션",
+"form": "파우더",
+"url": "https://link.coupang.com/a/fl1lCsgcMu"
+},
+{
+"name": "라이프익스텐션 디 리보스 100베지타블릿 2개 Bioenergy D RIBOSE 이인산 칼슘, 100정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fl1mr4yVHM"
+}
+]
+}
+]
+},
+{
+"slug": "other",
+"name": "기타",
+"ingredients": [
+{
+"name": "L-라이신",
+"aliases": [
+"L-Lysine",
+"L-리신",
+"L_Lysine",
+"Lysine",
+"라이신",
+"리신"
+],
+"items": [
+{
+"name": "쏜리서치 L 라이신 캡슐, 60정, 2개",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fd53Hk4q84"
+},
+{
+"name": "나우푸드 L-리신 1000mg 타블렛, 250정, 1개",
+"brand": "나우푸드",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fpFmUQmPEy"
+},
+{
+"name": "뉴트리코스트 L-리신 1000mg 캡슐, 250정, 1개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpFnOLfuCa"
+}
+]
+},
+{
+"name": "동결건조 글랜드 추출물",
+"aliases": [
+"Freeze-Dried Glandular Extract",
+"Glandulars"
+],
+"items": [
+{
+"name": "Allergy Research Group TG 100 100정, 1개",
+"brand": "Allergy Research Group",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/falil28nQa"
+},
+{
+"name": "Allergy Research Group 부신 천연 선 베지 캡슐 150정(캡슐 1정당 100mg) ALG-70461, Allergy Research Group, 부신, 천연, 1, 150정",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fai2tUjCua"
+}
+]
+},
+{
+"name": "레마니아 복합 허브",
+"aliases": [
+"Rehmannia",
+"레마니아"
+],
+"items": [
+{
+"name": "Metagenics Serenagen® 60정 MTG-92677, 1",
+"brand": "메타제닉스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdVU7hFltI"
+}
+]
+},
+{
+"name": "모놀라우린",
+"aliases": [
+"Monolaurin",
+"모놀라우린"
+],
+"items": [
+{
+"name": "Allergy Research Group 후믹-모놀로랭 컴플렉스 베지 캡슐 120개 ALG-76720, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fajdKQl4zk"
+}
+]
+},
+{
+"name": "모디파이드 시트러스 펙틴",
+"aliases": [
+"MCP",
+"Modified Citrus Pectin",
+"변성 시트러스 펙틴"
+],
+"items": [
+{
+"name": "알러지리서치그룹 모디파이드 시트러스 펙틴 캡슐 Allergy Research Group Modified Citrus Pectin MCP, 1개, 120정, 120정",
+"brand": "Allergy Research Group",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/faiWXcLvSS"
+}
+]
+},
+{
+"name": "베타-시토스테롤",
+"aliases": [
+"Beta-Sitosterol",
+"시토스테롤"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 베타-시토스테롤 캡슐, 270정, 1개",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8Ojv97RWC"
+}
+]
+},
+{
+"name": "블랙 큐민 씨드 오일",
+"aliases": [
+"Black Cumin Seed Oil",
+"Nigella sativa",
+"Thymoquinone",
+"니젤라 사티바",
+"티모퀴논"
+],
+"items": [
+{
+"name": "라이프익스텐션 블랙 큐민 씨드 오일 소프트젤, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fd5qtnbBts"
+}
+]
+},
+{
+"name": "생강 추출물",
+"aliases": [
+"Ginger Extract",
+"생강"
+],
+"items": [
+{
+"name": "쏜리서치 피토프로펜 캡슐, 2개, 60정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8GF9U1h8e"
+}
+]
+},
+{
+"name": "설포라판 글루코시놀레이트",
+"aliases": [
+"Sulforaphane",
+"글루코라파닌",
+"브로콜리 씨앗 추출물",
+"설포라판"
+],
+"items": [
+{
+"name": "재로우 브로코 맥스 베지 캡, 120정, 1개",
+"brand": "재로우 포뮬러스",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fdWeeZyQwu"
+}
+]
+},
+{
+"name": "세라마이드",
+"aliases": [
+"Phytoceramides",
+"세라마이드",
+"피토세라마이드"
+],
+"items": [
+{
+"name": "스포츠리서치 피토세라마이드 스킨 하이드레이션 350mg 소프트젤, 30정, 1개",
+"brand": "스포츠리서치",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdXu7ft8a4"
+}
+]
+},
+{
+"name": "센텔라 아시아티카",
+"aliases": [
+"Centella Asiatica",
+"Gotu Kola",
+"고투 콜라",
+"고투 쿨라",
+"고투콜라",
+"병풀"
+],
+"items": [
+{
+"name": "Life Extension 아터리얼 프로텍트 베지테리안 캡슐, 30정, 1개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8VV9p5OcC"
+},
+{
+"name": "라이프익스텐션 아터리얼 프로텍트 베지테리안 캡슐, 30정, 2개",
+"brand": "라이프익스텐션",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/e8VVyMrJIG"
+},
+{
+"name": "네이쳐스웨이 고투 쿨라 허브 950mg 베지테리안 캡슐, 180정, 1개",
+"brand": "네이처스웨이",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpUWxR6TjE"
+},
+{
+"name": "나우푸드 고투콜라 450mg 병풀잎 베지캡슐 100정 병풀추출물 센텔라아시아티카 코티콜라, 1개",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpUX4ph2rs"
+},
+{
+"name": "스완슨 고투 콜라 435mg 캡슐, 1개, 60정",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpUXlgMrSe"
+}
+]
+},
+{
+"name": "쐐기풀",
+"aliases": [
+"Nettle Root",
+"쐐기풀"
+],
+"items": [
+{
+"name": "Metagenics 농축 울트라 프로스타겐 캡슐 60정 MTG-95498, 1",
+"brand": "메타제닉스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdVYV1Ixjw"
+}
+]
+},
+{
+"name": "아미노산",
+"aliases": [
+"Amino Acids",
+"아미노산"
+],
+"items": [
+{
+"name": "Metagenics 농축 울트라 프로스타겐 캡슐 60정 MTG-95498, 1",
+"brand": "메타제닉스",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fdVYV1Ixjw"
+}
+]
+},
+{
+"name": "오레가노 오일",
+"aliases": [
+"Oregano Oil",
+"오레가노 오일"
+],
+"items": [
+{
+"name": "가든오브라이프 오일 오브 오레가노 시즈널 드롭",
+"brand": "가든오브라이프",
+"form": "액상",
+"url": "https://link.coupang.com/a/epS6WYJFPo"
+},
+{
+"name": "메타제닉스 캔디박틴 - AR 소프트젤, 1개, 120정",
+"brand": "메타제닉스",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdVSVkoKBw"
+}
+]
+},
+{
+"name": "오미자",
+"aliases": [
+"Schisandra",
+"오미자"
+],
+"items": [
+{
+"name": "Metagenics Serenagen® 60정 MTG-92677, 1",
+"brand": "메타제닉스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdVU7hFltI"
+}
+]
+},
+{
+"name": "운데실렌산",
+"aliases": [
+"Undecylenic Acid",
+"운데실렌산"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 A.C. 포뮬라 II 카프릴산 브로멜라인 캡슐 Pure Encapsulations, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e81j4rsitg"
+}
+]
+},
+{
+"name": "유청 펩타이드",
+"aliases": [
+"Whey Peptides",
+"유청 펩타이드"
+],
+"items": [
+{
+"name": "쏜리서치 리커버리프로 476g, 2개",
+"brand": "쏜리서치",
+"form": "파우더",
+"url": "https://link.coupang.com/a/e8MQnXM57s"
+}
+]
+},
+{
+"name": "인삼",
+"aliases": [
+"Asian Ginseng",
+"Ginseng",
+"Panax Ginseng",
+"Panax_Ginseng",
+"고려 인삼",
+"아시아 인삼"
+],
+"items": [
+{
+"name": "Metagenics Serenagen® 60정 MTG-92677, 1",
+"brand": "메타제닉스",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fdVU7hFltI"
+},
+{
+"name": "네이처스웨이 인삼 아시아 진성 Ginseng 캡슐 50정, 1개",
+"brand": "네이처스웨이",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpA8OSAxtA"
+},
+{
+"name": "뉴트리코스트 파낙스 진셍 1000mg 캡슐, 240정, 1개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpA55fGz6G"
+}
+]
+},
+{
+"name": "자몽씨 추출물",
+"aliases": [
+"GSE",
+"Grapefruit Seed Extract",
+"자몽씨 추출물"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 A.C. 포뮬라 II 카프릴산 브로멜라인 캡슐 Pure Encapsulations, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e81j4rsitg"
+}
+]
+},
+{
+"name": "카제인 데카펩타이드",
+"aliases": [
+"카제인 데카펩타이드",
+"카제인 데카펩타이드 Supplement"
+],
+"items": [
+{
+"name": "라이프익스텐션 인핸스드 슬립 멜라토닌 무첨가 캡슐, 30정, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e8ZZynngjs"
+}
+]
+},
+{
+"name": "카프릴산",
+"aliases": [
+"Caprylic Acid",
+"카프릴산"
+],
+"items": [
+{
+"name": "퓨어인캡슐레이션 A.C. 포뮬라 II 카프릴산 브로멜라인 캡슐 Pure Encapsulations, 1개, 120정",
+"brand": "퓨어인캡슐레이션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/e81j4rsitg"
+}
+]
+},
+{
+"name": "케라틴",
+"aliases": [
+"Keratin",
+"케라틴"
+],
+"items": [
+{
+"name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8ZWvuaZLE"
+}
+]
+},
+{
+"name": "타임 오일",
+"aliases": [
+"Thyme Oil",
+"타임 오일"
+],
+"items": [
+{
+"name": "메타제닉스 캔디박틴 - AR 소프트젤, 1개, 120정",
+"brand": "메타제닉스",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fdVSVkoKBw"
+}
+]
+},
+{
+"name": "헤스페리딘",
+"aliases": [
+"Hesperidin",
+"헤스페리딘"
+],
+"items": [
+{
+"name": "라이프익스텐션 AMPK 메타볼릭 액티베이터 베지테리안 타블렛, 30정, 2개",
+"brand": "라이프익스텐션",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/e8X1XI6HVQ"
+}
+]
+},
+{
+"name": "후믹산",
+"aliases": [
+"Humic Acid",
+"후믹산"
+],
+"items": [
+{
+"name": "Allergy Research Group 후믹-모놀로랭 컴플렉스 베지 캡슐 120개 ALG-76720, 1개",
+"brand": "Allergy Research Group",
+"form": "베지 캡슐",
+"url": "https://link.coupang.com/a/fajdKQl4zk"
+}
+]
+},
+{
+"name": "옥타코사놀",
+"aliases": [
+"Octacosanol",
+"옥타코사놀"
+],
+"items": [
+{
+"name": "순수식품 쏘팔메토 로르산 115 옥타코사놀, 60정, 3개",
+"brand": "순수식품",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/flXc0HXYnk"
+}
+]
+},
+{
+"name": "올리브 잎",
+"aliases": [
+"Olea europaea",
+"Oleuropein",
+"Olive Leaf",
+"올러유러핀",
+"올리브 리프",
+"올리브 잎"
+],
+"items": [
+{
+"name": "라이프익스텐션 어드밴스드 올리브 리프 배스큘러 서포트 셀러리 씨드 추출물 베지테리안 캡슐, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmd0rUUWsu"
+}
+]
+},
+{
+"name": "셀러리 씨앗",
+"aliases": [
+"Apium graveolens",
+"Celery Seed",
+"샐러리 시드",
+"샐러리 씨앗",
+"샐러리씨",
+"셀러리 시드"
+],
+"items": [
+{
+"name": "라이프익스텐션 어드밴스드 올리브 리프 배스큘러 서포트 셀러리 씨드 추출물 베지테리안 캡슐, 1개",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmd0rUUWsu"
+},
+{
+"name": "뉴트리코스트 샐러리 시드 씨앗 추출물 5000mg 캡슐 240정 2개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmdYMYC28G"
+},
+{
+"name": "요산 디톡스 캡슐 - 셀러리씨 함유로 요산을 강력하게 제거하여 신장 기능의 밸런스를 맞춰주고 관절과 비뇨기 계통의 건강을 증진시켜 줍니다, 2개, 60회분",
+"brand": "안심 품질 브랜드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmd1RDXYgC"
+}
+]
+},
+{
+"name": "감마리놀렌산",
+"aliases": [
+"Borage Oil",
+"Evening Primrose Oil",
+"GLA",
+"Gamma Linolenic Acid",
+"Gamma_Linolenic_Acid",
+"감마 리놀렌산"
+],
+"items": [
+{
+"name": "솔가 슈퍼 GLA 300mg 소프트젤, 60정, 1개",
+"brand": "솔가",
+"form": "소프트젤",
+"url": "https://link.coupang.com/a/fmpEFZi0zs"
+},
+{
+"name": "CNC네추럴 감마리놀렌산 보라지유(6개월분) 여성갱년기영양제, 1박스, 180회분",
+"brand": "CNC네추럴",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmpIQm2tXg"
+}
+]
+},
+{
+"name": "맥주효모",
+"aliases": [
+"Brewer's Yeast",
+"Brewers Yeast",
+"건조효모",
+"맥주 효모",
+"맥주효모",
+"영양효모"
+],
+"items": [
+{
+"name": "Solgar 솔가 맥주 효모 7 1/2 곡물과 비타민 B12 250 타블렛, 250정, 1개",
+"brand": "솔가",
+"form": "타블렛",
+"url": "https://link.coupang.com/a/fmXEqoOhbg"
+}
+]
+},
+{
+"name": "은행잎 추출물",
+"aliases": [
+"Ginkgo",
+"Ginkgo Biloba",
+"깅코",
+"은행잎",
+"은행잎 추출물",
+"은행잎추출물"
+],
+"items": [
+{
+"name": "라이프익스텐션 징코 빌로바 120mg 베지테리안 캡슐, 1개, 365정",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmXHpU4s0G"
+},
+{
+"name": "닥터스베스트 엑스트라 스트렝스 징코 120mg 베지 캡슐, 360정, 1개",
+"brand": "닥터스베스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmXJJtIRjM"
+},
+{
+"name": "뉴트리코스트 징코빌로바 은행잎 추출 120mg 240캡슐 x 2통 Ginkgo Biloba, 240정, 2개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fmXI7zPePA"
+}
+]
+},
+{
+"name": "홀리바질",
+"aliases": [
+"Holy Basil",
+"Ocimum sanctum",
+"Ocimum tenuiflorum",
+"Tulsi",
+"툴시",
+"홀리 바질"
+],
+"items": [
+{
+"name": "네이쳐스웨이 홀리 바질 450mg 비건 캡슐 글루텐 프리 무설탕, 60정, 1개",
+"brand": "네이처스웨이",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnCBgaMlC8"
+},
+{
+"name": "스완슨 홀리 바질 리프 400mg 캡슐, 1개, 120정",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnCywj7M3E"
+},
+{
+"name": "아이허브 홀리 바질 500mg 베지 캡슐 120정, 1개",
+"brand": "안심 품질 브랜드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnCz16QGBg"
+}
+]
+},
+{
+"name": "DL-페닐알라닌",
+"aliases": [
+"D-Phenylalanine",
+"D-페닐알라닌",
+"DL-Phenylalanine",
+"DL-페닐알라닌",
+"DLPA",
+"L-Phenylalanine"
+],
+"items": [
+{
+"name": "라이프익스텐션 D & L 페닐알라닌 500mg 베지테리안 캡슐, 100개입, 1개, 100정",
+"brand": "라이프익스텐션",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnPb4Rrzps"
+},
+{
+"name": "솔가 DLPA 페닐알라닌 500mg 100캡슐 phenylalanine, 100정, 2개",
+"brand": "솔가",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnPdrNT0iy"
+},
+{
+"name": "[3병] 소스내추럴스 고함량 DL 페닐알라닌 750mg 60정 DLPA 영양제 페닐에틸아민, 3개",
+"brand": "소스내추럴스",
+"form": "정제",
+"url": "https://link.coupang.com/a/fnPcQsNBqm"
+}
+]
+},
+{
+"name": "체스트베리",
+"aliases": [
+"Chaste Tree",
+"Chasteberry",
+"Vitex",
+"Vitex agnus-castus",
+"바이텍스",
+"체스트 트리"
+],
+"items": [
+{
+"name": "가이아허브 Vitex Berry 체이스트나무열매추출물 1000mg 여성용 캡슐 60정, 1개",
+"brand": "가이아 허브",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnT9zJ9uGi"
+},
+{
+"name": "나우푸드 체이스트 베리 바이텍스 추출물 300mg 베지 캡슐, 1개, 90정",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnT8YSH7HE"
+},
+{
+"name": "스완슨 체이스트베리 프루트 400mg 캡슐, 1개, 120정",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnT8dgPTTU"
+}
+]
+},
+{
+"name": "아답토젠 복합체",
+"aliases": [
+"Adaptogen",
+"Stress Balance",
+"스트레스 밸런스",
+"아답토젠 복합"
+],
+"items": [
+{
+"name": "쏜리서치 스트레스 밸런스 60 캡슐, 1개, 60정",
+"brand": "쏜리서치",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fnXg7Mx11o"
+}
+]
+},
+{
+"name": "팔미토일에탄올아마이드",
+"aliases": [
+"PEA",
+"Palmitoylethanolamide",
+"팔미토일 에탄올아마이드",
+"팔미토일에탄올아마이드",
+"피 디스컴포트",
+"피이에이"
+],
+"items": [
+{
+"name": "라이프익스텐션 피 디스컴포트 릴리프 츄어블 타블렛, 60정, 1개",
+"brand": "라이프익스텐션",
+"form": "츄어블 타블렛",
+"url": "https://link.coupang.com/a/fn3TsXi2OO"
+},
+{
+"name": "저스트글로우 PEA 팔미토일에탄올아마이드 600mg, 1개, 120정",
+"brand": "저스트글로우",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fn3VVL7lG8"
+}
+]
+},
+{
+"name": "유리딘",
+"aliases": [
+"Uridine",
+"Uridine Monophosphate",
+"Uridine_Monophosphate",
+"우리딘",
+"우리딘 모노포스페이트",
+"유리딘"
+],
+"items": [
+{
+"name": "Nootropics 노트로픽스 데포 우리딘 모노포스페이트 분말, 1개, 30g",
+"brand": "Nootropics Depot",
+"form": "분말",
+"url": "https://link.coupang.com/a/fonfM5r1rg"
+},
+{
+"name": "더블우드 우리딘 모노포스페이트 300mg 60정 Double Wood Uridine Monophosphate, 1개",
+"brand": "더블우드 서플리먼트",
+"form": "캡슐/정제",
+"url": "https://link.coupang.com/a/fongxByi9k"
+}
+]
+},
+{
+"name": "시베리안 진생",
+"aliases": [
+"Eleuthero",
+"Siberian Ginseng",
+"Siberian_Ginseng",
+"가시오가피",
+"시베리아 인삼",
+"시베리안 진생"
+],
+"items": [
+{
+"name": "뉴트리코스트 Siberian Eleuthero 시베리아 인삼 500mg 240캡슐, 3개, 240개입, 240정",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpA7nS3E7w"
+}
+]
+},
+{
+"name": "프로폴리스",
+"aliases": [
+"Propolis",
+"프로폴리스"
+],
+"items": [
+{
+"name": "트루블루 프로폴리스 2500 300캡슐 (호주) True Blue Propolis 2500mg, 300정, 1개",
+"brand": "트루블루",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpEeerGOKy"
+},
+{
+"name": "프렌즈허브 프로폴리스 메가 플러스 144g, 1개, 180정",
+"brand": "프렌즈허브",
+"form": "정제",
+"url": "https://link.coupang.com/a/fpEcWaTNbo"
+},
+{
+"name": "면역력을 높이는 호주산 프로폴리스 40mg 아연 C D 셀렌 요오드가 함유된 프리미엄 항산화 건강기능식품, 1개, 60정",
+"brand": "안심 품질 브랜드",
+"form": "정제",
+"url": "https://link.coupang.com/a/fpEfjFnvPw"
+}
+]
+},
+{
+"name": "포도씨 추출물",
+"aliases": [
+"Grape Seed",
+"Grape Seed Extract",
+"OPC",
+"포도씨",
+"포도씨 추출물",
+"포도씨추출물"
+],
+"items": [
+{
+"name": "나우푸드 맥시멈 스트렝스 포도씨 추출물 500mg 베지 캡슐, 1개, 90정",
+"brand": "나우푸드",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpUTLekBqK"
+},
+{
+"name": "뉴트리코스트 포도 씨 추출물 28000mg 캡슐, 240정, 1개",
+"brand": "뉴트리코스트",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpUS28eGxo"
+},
+{
+"name": "스완슨 그레이프 씨드 380mg 캡슐, 1개, 100정",
+"brand": "스완슨",
+"form": "캡슐",
+"url": "https://link.coupang.com/a/fpUUrvAkG4"
+}
+]
+}
+]
+}
+]
+}

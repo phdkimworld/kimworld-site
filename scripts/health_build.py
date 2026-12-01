@@ -588,7 +588,8 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     up = "../" * depth
     base = c["url"].rstrip("/")
     canon = f"{base}/{path}"
-    nav = [f'<a href="{up}" class="{"on" if on == "home" else ""}">홈</a>', f'<a href="{up}guide/" class="{"on" if on == "guide" else ""}">성분 가이드</a>']
+    nav = [f'<a href="{up}" class="{"on" if on == "home" else ""}">홈</a>', f'<a href="{up}guide/" class="{"on" if on == "guide" else ""}">성분 가이드</a>',
+           f'<a href="{up}shop/" class="{"on" if on == "shop" else ""}">전체 제품</a>']
     if cat.get("has_research"):
         nav.append(f'<a href="{up}research/" class="{"on" if on == "research" else ""}">논문 정리</a>')
     # 2026-11-29 외부 점검: 성분 10개를 한 줄에 넣다 휴대폰에서 잘림 → 상단은 홈·성분 가이드·논문 정리(·베스트)만, 성분은 가이드 허브·칩에서
@@ -751,6 +752,68 @@ def compare_box(c: dict, g: dict) -> str:
             '<div class="tw"><table class="cmp"><thead><tr><th>제품</th><th>핵심 원료·형태</th><th>식약처 1일 기준</th><th>1일 참고 비용</th><th>뒷면 메모</th><th>확인</th></tr></thead>'
             f'<tbody>{tr}</tbody></table></div>')
 
+# ---------- 전체 제품(12-02 운영자 "제품 하나도 안 늘었는데") ----------
+# 운영자가 모아 둔 쿠팡 파트너스 링크 목록(v159 → health/shop.json)을 분류별로 진열한다. 이름·브랜드·제형만, 효능 문구 없음.
+SHOP = Path(__file__).resolve().parent.parent / "health/shop.json"
+
+
+def load_shop(path: Path = SHOP) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {"groups": []}
+
+
+def shop_card(p: dict) -> str:
+    sub = " · ".join(x for x in (p.get("brand"), p.get("form")) if x)
+    return (f'<a class="card sc" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
+            f'<div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
+
+
+SHOP_CSS = ("<style>.sc .b{padding:12px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
+            ".sg a{display:block;padding:14px;border-radius:14px;background:var(--soft);text-decoration:none;color:inherit}.sg b{display:block;font-size:16px}.sg small{color:var(--muted)}"
+            ".ing h3{font-size:16px;margin:18px 0 6px}.ing h3 small{font-weight:500;color:var(--muted);font-size:12px;margin-left:6px}</style>")
+
+
+def shop_for_guide(shop: dict, g: dict) -> list[dict]:
+    """가이드 성분과 이름·별칭이 맞는 목록 제품(같은 링크는 한 번)."""
+    ms = [m.lower() for m in (g.get("match") or [g.get("name", "")]) if m]
+    out, seen = [], set()
+    for grp in shop.get("groups") or []:
+        for ing in grp["ingredients"]:
+            hay = " ".join([ing["name"], *ing.get("aliases", [])]).lower()
+            if any(m in hay for m in ms):
+                for p in ing["items"]:
+                    if p["url"] not in seen:
+                        seen.add(p["url"]); out.append(p)
+    return out
+
+
+def shop_pages(c: dict, cat: dict, w, lastmod: dict, today: str) -> int:
+    shop = load_shop()
+    gs = shop.get("groups") or []
+    if not gs:
+        return 0
+    disc = '<p class="note">김박사가 모아 둔 쿠팡 목록이며 추천·보증이 아닙니다(해외 직구 포함 — 국내 건강기능식품 표시가 없을 수 있음). 함량·섭취량은 상품 페이지 표시사항에서 확인하세요.</p>'
+    n_all = len({p["url"] for g in gs for i in g["ingredients"] for p in i["items"]})
+    tiles = '<div class="sg">' + "".join(
+        f'<a href="{g["slug"]}/"><b>{esc(g["name"])}</b><small>성분 {len(g["ingredients"])}종 · 제품 {sum(len(i["items"]) for i in g["ingredients"])}개</small></a>' for g in gs) + "</div>"
+    w("shop/index.html", page(c, cat, f"영양제 전체 제품 | {c['name']}", f'<p class="crumb"><a href="../">홈</a> › 전체 제품</p><h1 class="t">영양제 전체 제품<span class="ad">광고</span></h1>'
+                              f'<p class="lead">분류 {len(gs)}개 · 제품 {n_all}개. 분류를 고르면 성분별로 모아 보여 드립니다.</p>{disc}{tiles}{SHOP_CSS}',
+                              "shop/", f"비타민·미네랄·장 건강·눈·혈관·관절 등 영양제 {n_all}개를 분류·성분별로 모았습니다.", "shop"))
+    lastmod["shop/"] = today
+    for g in gs:
+        chips = '<nav class="chips">' + "".join(f'<a href="#i{k}">{esc(i["name"])}</a>' for k, i in enumerate(g["ingredients"])) + "</nav>"
+        secs = "".join(f'<section class="ing" id="i{k}"><h3>{esc(i["name"])}<small>{esc(", ".join(i.get("aliases", [])[:3]))}</small></h3>'
+                       f'<div class="grid" data-sub="s-{g["slug"]}">{"".join(shop_card(p) for p in i["items"])}</div></section>' for k, i in enumerate(g["ingredients"]))
+        other = '<h2>다른 분류</h2><nav class="chips">' + "".join(f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in gs if o["slug"] != g["slug"]) + "</nav>"
+        w(f"shop/{g['slug']}/index.html", page(c, cat, f"{g['name']} 영양제 제품 | {c['name']}",
+                                              f'<p class="crumb"><a href="../../">홈</a> › <a href="../">전체 제품</a> › {esc(g["name"])}</p><h1 class="t">{esc(g["name"])} 영양제<span class="ad">광고</span></h1>{disc}{chips}{secs}{other}{SHOP_CSS}',
+                                              f"shop/{g['slug']}/", f"{g['name']} 영양제 제품을 성분별로 모았습니다.", "shop"))
+        lastmod[f"shop/{g['slug']}/"] = today
+    return n_all
+
+
 def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[str, str]:
     others = '<h2>다른 성분 가이드</h2><nav class="chips">' + "".join(
         f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in c.get("guides") or [] if o["slug"] != g["slug"]) + "</nav>"
@@ -760,6 +823,10 @@ def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[st
              f'<p class="note">쿠팡 검색 결과 · 추천·보증 아님 · 1알당 값은 상품명 개수로 나눈 참고값입니다. 함량은 상품 페이지 표시사항에서 위 기준과 비교하세요.</p>'
              '<div class="sortbar"><button data-m="base" class="on">기본 순</button><button data-m="unit">1알당 값 낮은 순</button><button data-m="fast">로켓배송만</button></div>'
              f'<div class="grid" data-sub="g-{g["slug"]}">{cards(items[:20])}</div>') if items else '<p class="empty">상품 목록을 준비하고 있습니다.</p>'
+    mine = shop_for_guide(load_shop(), g)
+    if mine:  # 12-02: 운영자 목록(해외 직구 포함)에서 이 성분 제품
+        prods += (f'<h2 id="mine">김박사 목록의 {esc(g["name"])} 제품<span class="ad">광고</span></h2><p class="note">김박사가 모아 둔 목록입니다(해외 직구 포함 — 국내 건강기능식품 표시가 없을 수 있음). 추천·보증 아님.</p>'
+                  f'<div class="grid" data-sub="gm-{g["slug"]}">{"".join(shop_card(p) for p in mine)}</div>{SHOP_CSS}')
     # 12-01 운영자 "실제로 링크로 공유되는 페이지 말야 거기에서 구매 전환을 극대화 했으면 좋겠어 쓸데없는거 다 지우고":
     # 위에서부터 ① 핵심 기준 한 상자 ② 뒷면 비교표 ③ 제품(정렬) ④ 나머지(기능성 표·주의사항·고를 것·출처·자가 점검)는 접어서 아래.
     # 뺀 것: 소개 문단, 논문 상자, 영상 상자, 광고(애드센스), 다음 가이드 상자, 다른 성분 칩, 떠 있는 버튼.
@@ -986,6 +1053,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
     if rows:
         home.append('<div id="hm-trend" hidden></div>')
         home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>')
+        n_shop = len({p["url"] for g_ in load_shop().get("groups") or [] for i in g_["ingredients"] for p in i["items"]})
+        if n_shop:
+            home.append(f'<p class="cta"><a class="btn" href="shop/">영양제 전체 제품 {n_shop}개 보기 ›</a></p>')
     home.append(cm_box("home"))
     home.append(QUIZ_JS)
     w("index.html", page(c, cat, f"{c['name']} — {c['tagline']}", "".join(home), "", "오메가3·루테인·밀크씨슬·홍삼 등 영양제의 식약처 인정 기능성, 하루 섭취량, 섭취 시 주의사항을 성분별로 정리한 가이드.", "home",
@@ -1014,6 +1084,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         seen = [x.get("seen", "") for x in (cat.get("products") or {}).get(g["slug"]) or []]
         lastmod[p] = max([g["verified"]] + seen)
     research_pages(c, cat, res, base, org, w, lastmod)
+    n_shop = shop_pages(c, cat, w, lastmod, today)
     naver_page(c, cat, w, Path(__file__).resolve().parent.parent)
     # 베스트(상품만 있는 페이지 — 검색 색인 제외)
     if best:
@@ -1037,7 +1108,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
     w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
-    print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} → {out}")
+    print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} → {out}")
     return 0
 
 

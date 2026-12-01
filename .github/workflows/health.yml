@@ -22,7 +22,7 @@ on:
         default: ""
   push:
     branches: [main]
-    paths: ["health/health.yaml", "health/research.json", "scripts/health_build.py", "scripts/mall_track.py", "social/naver_health/**", "health/og/**", ".github/workflows/health.yml"]
+    paths: ["health/health.yaml", "health/research.json", "health/shop.json", "scripts/health_build.py", "scripts/mall_track.py", "social/naver_health/**", "health/og/**", ".github/workflows/health.yml"]
 
 permissions:
   contents: write
