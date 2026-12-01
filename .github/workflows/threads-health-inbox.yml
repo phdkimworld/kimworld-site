@@ -44,6 +44,10 @@ jobs:
           if [ "$DRY" = "1" ]; then python scripts/threads_health_inbox.py --dry; exit 0; fi
           if [ "${{ github.event.schedule }}" = "3 0 * * *" ]; then CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_inbox.py --review; exit 0; fi
           CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_inbox.py
+          # 12-01: 09:03 예약이 자주 건너뛰어 복기표가 11-28에 멈춤 → 20분 실행마다 표가 6시간 넘었으면 다시 만든다(유튜브 주제 고르기에 씀)
+          if python -c "import json,sys,datetime as d;a=json.load(open('social/llm/threads_health/review.json'))['at'];sys.exit(0 if d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(a)>d.timedelta(hours=6) else 1)" 2>/dev/null || [ ! -f social/llm/threads_health/review.json ]; then
+            CHANGED_FILE=/tmp/changed2.txt python scripts/threads_health_inbox.py --review && cat /tmp/changed2.txt >> /tmp/changed.txt || true
+          fi
       - name: Commit
         if: always() && env.DRY != '1'
         run: |

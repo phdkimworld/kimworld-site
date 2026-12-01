@@ -84,14 +84,22 @@ def review():
     for t in call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 40}).get("data", []):
         try:
             m = {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value", 0))
-                 for d in call("GET", f"{t['id']}/insights", {"metric": "views,likes,replies,reposts,quotes"}).get("data", [])}
+                 for d in call("GET", f"{t['id']}/insights", {"metric": "views,likes,replies,reposts,quotes,shares"}).get("data", [])}
         except Exception:
             m = {}
         rows.append({"id": t["id"], "at": t["timestamp"][:16], "hook": (t.get("text") or "").split("\n")[0][:60], **m})
+    # 12-01 운영자 "유튜브는 아무거나 만들지 말고 쓰레드에서 잘된거로 골라서 만들어": 정시 게시 기록(slug)과 잇고 전부 남긴다
+    posted = json.loads((ROOT / "social/threads_health/posted.json").read_text()) if (ROOT / "social/threads_health/posted.json").exists() else []
+    slug = {d.get("root"): d.get("slug") for d in posted}
+    own = {d.get("root"): len(d.get("parts") or []) + (1 if d.get("first_comment") else 0) for d in posted}
+    for r in rows:
+        r["slug"] = slug.get(r["id"])
+        r["their_replies"] = max(0, (r.get("replies") or 0) - own.get(r["id"], 0))  # 내 이어지는 글·첫 댓글 빼고 남이 단 답글
+        r["score"] = (r.get("views") or 0) + 30 * r["their_replies"] + 20 * (r.get("likes") or 0) + 50 * ((r.get("reposts") or 0) + (r.get("quotes") or 0) + (r.get("shares") or 0))
     rows.sort(key=lambda r: -(r.get("views") or 0))
     out = ROOT / "social/llm/threads_health/review.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "posts": rows[:20]}, ensure_ascii=False, indent=1) + "\n")
+    out.write_text(json.dumps({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "posts": rows}, ensure_ascii=False, indent=1) + "\n")
     cf = os.environ.get("CHANGED_FILE")
     if cf:
         Path(cf).write_text(str(out.relative_to(ROOT)) + "\n")
