@@ -452,9 +452,14 @@ def funnel(c: dict, *slots: str) -> str:
 
 
 SW_JS = """// 김박사 건강몰 서비스 워커(11-30): 페이지는 항상 네트워크 먼저(가격·상품이 바뀌므로), 끊기면 오프라인 안내. 그림만 캐시.
-const C = 'hm-v1';
+const C = 'hm-v2';
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/offline/', '/og/icon-192.png'])).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+// 12-01 앱 알림: 내 댓글 답글·좋아요(서버 push.js 가 보낸 {t,b,u,g})
+self.addEventListener('push', e => { let d = {}; try { d = e.data ? e.data.json() : {}; } catch (x) { d = { t: e.data ? e.data.text() : '' }; }
+  e.waitUntil(self.registration.showNotification(d.t || '김박사 건강몰', { body: d.b || '', icon: '/og/icon-192.png', tag: d.g || undefined, data: { u: d.u || '/' }, lang: 'ko' })); });
+self.addEventListener('notificationclick', e => { e.notification.close(); const u = new URL((e.notification.data && e.notification.data.u) || '/', self.location.origin); u.searchParams.set('from', 'push');
+  e.waitUntil(self.clients.openWindow(u.href)); });
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin) return;
@@ -489,6 +494,23 @@ r.hidden=false;E('quiz-home-done',g);setTimeout(function(){sec.scrollIntoView({b
 })();</script>"""
 
 
+UI_CSS = """<style>nav.gn{flex-wrap:wrap;row-gap:6px}a.card{position:relative}.card .im{position:relative}.sv{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:18px;border:0;background:rgba(255,255,255,.92);font-size:20px;line-height:36px;color:#d33;box-shadow:0 1px 4px rgba(0,0,0,.2);cursor:pointer;z-index:2}
+#hm-acct,#hm-login{margin-left:auto}#hm-login{background:#141414;color:#fff!important;border-radius:999px;padding:4px 10px}
+.hmt{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:#141414;color:#fff;padding:10px 14px;border-radius:12px;font-size:14px;z-index:2147483646;transition:.2s;pointer-events:none}.hmt.on{opacity:1;transform:translateX(-50%)}
+.trd{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.trd a{display:block;padding:10px;border:1.5px solid #e2e2e2;border-radius:12px;text-decoration:none;color:inherit;font-weight:700}.trd b{color:#00704A;margin-right:6px}.trd small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+section.cm{margin:26px 0}.cmf textarea{width:100%;box-sizing:border-box;border:1.5px solid #d6d6d6;border-radius:12px;padding:10px;font:inherit;font-size:15px}.cmf input[name=nick]{border:1.5px solid #d6d6d6;border-radius:10px;padding:8px;font-size:14px;width:150px;margin-bottom:6px}
+.cmf button{margin-top:6px;background:#141414;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:800;font-size:15px}.cmn{font-size:13px;margin-bottom:6px}.hp{position:absolute;left:-9999px}.cmm{color:#b3261e;font-size:13px;margin:4px 0}
+.cml{list-style:none;padding:0}.cml li{border-top:1px solid #eee;padding:10px 0}.cmh{margin:0;font-size:13px}.cmh small{color:var(--muted)}.cmb{margin:4px 0;white-space:pre-wrap;font-size:15px}.lk{border:1px solid #ddd;background:#fff;border-radius:999px;padding:2px 10px;font-size:13px;color:#888}.lk.on{color:#d33;border-color:#d33}
+.mel{list-style:none;padding:0}.mel li{display:flex;align-items:center;gap:8px;border-top:1px solid #eee;padding:8px 0}.mel a{display:flex;gap:10px;align-items:center;flex:1;text-decoration:none;color:inherit}.mel img,.mel .ph{width:56px;height:56px;border-radius:8px;object-fit:cover;background:#f2f2f2;flex:none}.mel small{display:block;color:var(--muted)}
+.rm,.clr{border:1px solid #ddd;background:#fff;border-radius:8px;padding:4px 8px;font-size:12px}.me-a{padding:12px 14px;border-radius:14px;background:var(--soft)}.nk input{border:1.5px solid #d6d6d6;border-radius:10px;padding:8px;font-size:15px}.nk button{margin-left:4px}</style>"""
+UI_JS = "<script>" + (Path(__file__).resolve().parent / "health_ui.js").read_text(encoding="utf-8") + "</script>"
+
+
+def cm_box(slug: str) -> str:
+    """12-01 페이지 댓글 자리(익명·필명). slug 는 h-<페이지>."""
+    return f'<section class="cm" data-slug="h-{esc(slug)}"></section>'
+
+
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
          og_title: str | None = None, og_img: str = "home", ads: bool = True) -> str:
     depth = path.count("/")
@@ -521,7 +543,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
 {body}</main>
 <footer><div class="wrap"><p>{esc(DISCLOSURE)} 성분 가이드는 식약처가 인정한 기능성 문구와 공개된 섭취 시 주의사항을 옮겨 정리한 일반 정보이며, 의학적 진단·상담을 대신하지 않습니다. 질환이 있거나 의약품을 복용 중이라면 의사·약사와 먼저 상담하세요.
 상품 목록은 쿠팡 검색·베스트 결과를 자동으로 가져온 것으로 추천·보증이 아니며, 건강기능식품 여부·함량·가격은 쿠팡 상품 페이지의 표시사항이 기준입니다{f" · 상품 갱신 {upd}(한국 시각)" if upd else ""}.</p>
-<p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}{APP_JS}</body></html>"""
+<p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}{APP_JS}{UI_CSS}<script>window.HMG={json.dumps({g["slug"]: g["name"] for g in c.get("guides") or []}, ensure_ascii=False)}</script>{UI_JS}</body></html>"""
 
 
 def ad_slot(c: dict) -> str:
@@ -677,6 +699,7 @@ def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[st
 <p class="kc"><a href="#more" onclick="var d=document.getElementById('more');d&&(d.open=true)">약을 드시거나 질환이 있다면 섭취 시 주의사항 먼저 ›</a></p></div>
 {compare_box(c, g)}
 {prods}
+{cm_box(g["slug"])}
 <details id="more" class="more"><summary>기능성·주의사항·고르는 법 자세히</summary>
 {profile_box(c, g)}
 <h2 id="fn">식약처가 인정한 기능성 <small>{esc(g['aka'])}</small></h2>
@@ -856,6 +879,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
                   {"src": "/og/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
         "shortcuts": [{"name": "성분 가이드", "url": "/guide/?utm_source=pwa&utm_medium=shortcut"}]}, ensure_ascii=False), encoding="utf-8")
     (out / "sw.js").write_text(SW_JS, encoding="utf-8")
+    w("me/index.html", page(c, cat, f"내 목록 | {c['name']}", '<div id="hm-mepage"><h1 class="t">내 목록</h1><p>불러오는 중…</p></div>', "me/", "저장한 제품·최근 본 것", noindex=True))
     w("offline/index.html", page(c, cat, f"연결이 끊겼습니다 | {c['name']}", '<h1 class="t">인터넷 연결이 끊겼습니다</h1><p>연결되면 다시 열어 주세요.</p>', "offline/", "오프라인", noindex=True))
     # 링크 미리보기 그림(scripts/health_og.py 가 만든 health/og/*.png)
     (out / "og").mkdir(parents=True, exist_ok=True)
@@ -888,7 +912,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
             '<div class="qq" data-step="3" hidden><p><b>3</b> 무엇을 먼저 보시나요?</p><div class="qo two"><button type="button" data-a="per">1알당 값이 낮은 순</button><button type="button" data-a="rk">로켓배송 먼저</button></div></div>'
             '<div class="qr" hidden></div></section>']
     if rows:
+        home.append('<div id="hm-trend" hidden></div>')
         home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>')
+    home.append(cm_box("home"))
     home.append(QUIZ_JS)
     w("index.html", page(c, cat, f"{c['name']} — {c['tagline']}", "".join(home), "", "오메가3·루테인·밀크씨슬·홍삼 등 영양제의 식약처 인정 기능성, 하루 섭취량, 섭취 시 주의사항을 성분별로 정리한 가이드.", "home",
                          ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": c["name"], "url": base + "/", "inLanguage": "ko-KR", "publisher": org}], ads=False))

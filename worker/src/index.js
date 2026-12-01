@@ -278,7 +278,11 @@ function cookieOf(req, name) {
   return m ? m[1] : "";
 }
 function randHex(n) { return [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join(""); }
-function safeReturn(r) { r = String(r || "/"); return /^\/(?!\/)[\w\-./?=&%#~]*$/.test(r) ? r : "/"; }
+function safeReturn(r) {
+  r = String(r || "/");
+  if (/^https:\/\/health\.drkimworld\.com\/[\w\-./?=&%#~]*$/.test(r)) return r; // 12-01 건강몰 로그인 뒤 돌아갈 곳
+  return /^\/(?!\/)[\w\-./?=&%#~]*$/.test(r) ? r : "/";
+}
 function redirect(to, extra = {}) { return new Response(null, { status: 302, headers: { Location: to, "Cache-Control": "no-store", ...extra } }); }
 function b64urlJson(part) {
   const s = part.replace(/-/g, "+").replace(/_/g, "/");
@@ -796,6 +800,53 @@ export default {
 
       // ---------- 김박사 건강몰 방문·클릭(2026-11-20, hm_* 표). 본 사이트 an_* 와 섞지 않는다(애드센스 재신청 기준 보호). 김박사 몰은 위 /v1/mall ----------
       // 화면은 페이지를 떠날 때 sendBeacon(text/plain) 한 번: {site, p, ch, sd, c, lp, s, a, sc, m, en, k:[{k,sub}]}
+      // ---------- 건강몰 인기(12-01 "관심 영양제 및 영양소 등 트렌딩 피쳐") ----------
+      // 최근 7일 성분 가이드 조회·쿠팡 클릭·댓글 수(합계만, 사람 정보 없음)
+      if (p === "/v1/hm/trending" && req.method === "GET") {
+        const since = kstDay(now - 7 * 864e5);
+        const [pv, ck, cm] = await Promise.all([
+          db.prepare("SELECT path, SUM(pv) AS pv FROM hm_page WHERE site = 'health' AND day >= ? AND path LIKE '/guide/%' GROUP BY path ORDER BY pv DESC LIMIT 20").bind(since).all(),
+          db.prepare("SELECT sub, SUM(n) AS n FROM hm_click WHERE site = 'health' AND day >= ? AND kind = 'coupang' GROUP BY sub ORDER BY n DESC LIMIT 20").bind(since).all(),
+          db.prepare("SELECT slug, COUNT(*) AS n FROM comments WHERE slug LIKE 'h-%' AND status = 'ok' AND created > ? GROUP BY slug ORDER BY n DESC LIMIT 20").bind(now - 7 * 864e5).all(),
+        ]);
+        const g = {};
+        const add = (k, f, v) => { if (!/^[a-z0-9-]{2,30}$/.test(k)) return; (g[k] = g[k] || { slug: k, views: 0, clicks: 0, comments: 0 })[f] += v || 0; };
+        for (const r of pv.results || []) { const m = /^\/guide\/([a-z0-9-]+)\/?$/.exec(r.path); if (m) add(m[1], "views", r.pv); }
+        for (const r of ck.results || []) { const m = /^[gh]-([a-z0-9-]+)$/.exec(r.sub); if (m) add(m[1], "clicks", r.n); }
+        for (const r of cm.results || []) add(r.slug.slice(2), "comments", r.n);
+        const list = Object.values(g).map((x) => ({ ...x, score: x.views + 5 * x.clicks + 3 * x.comments })).sort((a, b) => b.score - a.score).slice(0, 10);
+        return json(req, { since, list }, 200, { "Cache-Control": "public, max-age=600" });
+      }
+      // ---------- 건강몰 내 기록(저장한 제품·최근 본 것) — 로그인 회원 본인만 ----------
+      if (p === "/v1/hm/me" && (req.method === "GET" || req.method === "POST")) {
+        const me = session ? await userByActor(db, actor) : null;
+        if (!me) return json(req, { error: "login" }, 401, { "Cache-Control": "no-store" });
+        const row = await db.prepare("SELECT saves, hist FROM hm_user WHERE uid = ?").bind(me.id).first();
+        let saves = JSON.parse(row?.saves || "[]"), hist = JSON.parse(row?.hist || "[]");
+        if (req.method === "POST") {
+          if (!(await allow(db, `hmme|${me.id}`, 600, 864e5, now))) return json(req, { error: "rate" }, 429);
+          const b = await readJson(req);
+          const item = (x) => {
+            const u = String(x?.u || "");
+            if (!/^https:\/\/(link\.coupang\.com\/|www\.coupang\.com\/|health\.drkimworld\.com\/)/.test(u) || u.length > 400) return null;
+            const img = String(x?.i || "");
+            return { k: String(x?.k || u).slice(0, 120), t: cleanText(x?.t, 120), u, i: /^https:\/\/[\w.-]+\/[\w\-./%~]*$/.test(img) && img.length < 400 ? img : "",
+              p: Math.max(0, Math.min(10000000, parseInt(x?.p, 10) || 0)), g: /^[a-z0-9-]{0,30}$/.test(String(x?.g || "")) ? String(x?.g || "") : "", at: now };
+          };
+          const ops = Array.isArray(b.ops) ? b.ops.slice(0, 60) : [];
+          for (const o of ops) {
+            const it = item(o.item);
+            if (!it) continue;
+            if (o.op === "save") saves = [it, ...saves.filter((x) => x.k !== it.k)].slice(0, 100);
+            else if (o.op === "unsave") saves = saves.filter((x) => x.k !== it.k);
+            else if (o.op === "hist") hist = [it, ...hist.filter((x) => x.k !== it.k)].slice(0, 50);
+          }
+          if (b.clearHist === true) hist = [];
+          await db.prepare("INSERT INTO hm_user (uid, saves, hist, updated) VALUES (?, ?, ?, ?) ON CONFLICT(uid) DO UPDATE SET saves = excluded.saves, hist = excluded.hist, updated = excluded.updated")
+            .bind(me.id, JSON.stringify(saves), JSON.stringify(hist), now).run();
+        }
+        return json(req, { nick: me.nick, saves, hist }, 200, { "Cache-Control": "no-store" });
+      }
       if (p === "/v1/mhit" && req.method === "POST") {
         const b = await readJson(req);
         const site = b.site === "health" ? "health" : "";  // 김박사 몰은 /v1/mall(mall_ev)이 맡는다
@@ -886,7 +937,8 @@ export default {
         const slug = b.slug || "";
         if (!SLUG_RE.test(slug)) return json(req, { error: "slug" }, 400);
         // 커뮤니티 하나: 모든 글은 종목 묶음(b-티커)이나 b-talk에 올린다. 리포트 이야기는 리포트를 공유·인용한 커뮤니티 글로
-        if (!isBoard(slug)) return json(req, { error: "community", message: "리포트 댓글은 이제 커뮤니티 글로 올립니다. 화면을 새로 고쳐 주세요." }, 400);
+        // 12-01 운영자 "댓글도 달수 있게 해주고 여기저기 / 익명도 되고 로그인 시 필명도": 건강몰 페이지 댓글은 slug h-<페이지>
+        if (!isBoard(slug) && !slug.startsWith("h-")) return json(req, { error: "community", message: "리포트 댓글은 이제 커뮤니티 글로 올립니다. 화면을 새로 고쳐 주세요." }, 400);
         if (b.website) return json(req, { ok: true, status: "held" }); // 로봇이 채우는 숨은 칸
         if (typeof b.t === "number" && b.t < LIMITS.minTypingMs) return json(req, { error: "too_fast", message: "조금 천천히 다시 시도해 주세요." }, 429);
         const body = cleanText(b.body, LIMITS.bodyMax + 1);
@@ -1012,7 +1064,7 @@ export default {
         }
         const st = await db.prepare("SELECT provider, ret, exp FROM oauth_state WHERE state = ?").bind(url.searchParams.get("state") || "").first();
         await db.prepare("DELETE FROM oauth_state WHERE state = ? OR exp < ?").bind(url.searchParams.get("state") || "", now).run();
-        const back = (r, flag) => { const [path, hash] = r.split("#"); return `${SITE}${path}${path.includes("?") ? "&" : "?"}login=${flag}${hash ? "#" + hash : ""}`; };
+        const back = (r, flag) => { const [path, hash] = r.split("#"); return `${/^https:\/\//.test(path) ? "" : SITE}${path}${path.includes("?") ? "&" : "?"}login=${flag}${hash ? "#" + hash : ""}`; };
         if (!st || st.provider !== prov || st.exp < now || !url.searchParams.get("code")) return redirect(back("/", "fail"));
         let subject = null, oNick = "";
         try { subject = await oauthSubject(prov, url.searchParams.get("code"), env, redirectUri, url.searchParams.get("state")); } catch { subject = null; }
