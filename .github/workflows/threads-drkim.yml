@@ -112,6 +112,23 @@ jobs:
                   t = (x.get("text") or "").replace("\n", " ")[:300]
                   print(f"::notice::답글 {x.get('id')} @{x.get('username')} {x.get('timestamp')}: {t}")
               print(f"::notice::남이 단 답글 {n}개"); sys.exit(0)
+          if mode == "selflink":
+              # 12-02 운영자 "커큐민 링크 상품이 안 나오는데": 이 계정 글(ids)에만 제품 링크 답글. 쿠팡 /a/·건강몰 링크만, 쿠팡이면 대가성 문구 필수, 말투 검사.
+              tid = (os.environ.get("IDS", "").split(",") or [""])[0].strip()
+              text = os.environ.get("TEXT", "").strip()
+              urls = re.findall(r"https?://\S+", text)
+              ok_url = all(re.match(r"https://(link\.coupang\.com/a/|health\.drkimworld\.com/)", u) for u in urls)
+              sys.path.insert(0, "scripts"); from tone_ko import bad_tone
+              if not tid.isdigit() or not text or len(text) > 500 or not urls or not ok_url or bad_tone(text) or \
+                 (any("coupang" in u for u in urls) and "쿠팡 파트너스 활동의 일환" not in text):
+                  print("::error::selflink: 이 계정 글 id 하나, 500자, 쿠팡 /a/·건강몰 링크만, 쿠팡이면 대가성 문구, 존댓말"); sys.exit(1)
+              q = call("GET", tid, {"fields": "id,username"})
+              if q.get("username") != me.get("username"):
+                  print("::error::selflink 는 이 계정 글에만"); sys.exit(1)
+              c = call("POST", "me/threads", {"media_type": "TEXT", "text": text, "reply_to_id": tid})
+              time.sleep(5)
+              p = call("POST", "me/threads_publish", {"creation_id": c["id"]})
+              print(f"::notice::제품 링크 답글 게시됨 id={p.get('id')}"); sys.exit(0)
           if mode in ("answer", "quote"):
               # answer: ids 의 답글(첫 번째)에 text 로 대댓 / quote: ids 의 내 글을 인용해 text 한 글. 둘 다 링크 금지
               tid = (os.environ.get("IDS", "").split(",") or [""])[0].strip()
@@ -179,7 +196,7 @@ jobs:
               print(f"::notice title=쿠팡 링크 든 글 {len(rows)}개::" + "%0A".join(rows[:300]))
               sys.exit(0)
           if mode not in ("post", "health", "preview"):
-              print("::error::mode 는 ping·post·health·preview·delete·replies·answer·quote"); sys.exit(1)
+              print("::error::mode 는 ping·post·health·preview·delete·replies·answer·quote·selflink"); sys.exit(1)
           text = (open(os.environ["TEXT_FILE"], encoding="utf-8").read() if mode in ("health", "preview") else os.environ.get("TEXT", "")).strip()
           if mode == "preview":
               print("::notice::" + text.replace("\n", "%0A")); sys.exit(0)
