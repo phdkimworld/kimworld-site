@@ -247,6 +247,10 @@ jobs:
                   bs.setdefault("channel", {})["unsubscribedTrailer"] = E["trailer"]
               yt.channels().update(part="brandingSettings", body={"id": CH, "brandingSettings": {"channel": bs["channel"]}}).execute()
               print("::notice::채널 소개·비구독자 대표 영상 바꿈")
+          import sys as _s
+          def _hook(t, e, tb):  # 12-01: 재생목록·설명란 단계 실패 이유를 주석으로(로그는 세션에서 못 읽음)
+              print(f"::error::tidy 실패 {t.__name__}: {str(e)[:300]}")
+          _s.excepthook = _hook
           have = {}
           tok = None
           while True:
