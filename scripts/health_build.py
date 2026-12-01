@@ -464,8 +464,33 @@ self.addEventListener('fetch', e => {
 """
 
 
+CONCERN = {  # 홈 설문 1번 보기(식약처 기능성 분야 이름으로만, 효능 단정 아님)
+    "omega3": "혈중 중성지방·혈행", "lutein": "눈(황반색소)", "milk-thistle": "간 건강", "coq10": "항산화·혈압",
+    "saw-palmetto": "전립선 건강", "red-ginseng": "피로·면역", "probiotics": "장 건강", "magnesium": "에너지·신경·근육",
+    "vitamin-d": "뼈 건강", "vitamin-c": "항산화(비타민C)"}
+QUIZ_JS = r"""<style>.qz{margin:14px 0 10px;padding:18px 16px;border-radius:16px;background:var(--soft)}.qz h1{margin:0 0 4px;font-size:22px}.qs{margin:0 0 12px;color:var(--muted);font-size:14px}
+.qq p{margin:12px 0 8px;font-weight:800}.qq p b{display:inline-block;width:22px;height:22px;border-radius:11px;background:#141414;color:#fff;text-align:center;font-size:13px;line-height:22px;margin-right:6px}
+.qo{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.qo button{padding:11px 10px;border:1.5px solid #d6d6d6;border-radius:12px;background:#fff;font-size:15px;font-weight:700;text-align:left;cursor:pointer}
+.qo button small{display:block;font-weight:500;color:var(--muted);font-size:12px}.qo button.on{border-color:#00704A;background:#E8F5EE}
+.qr{margin-top:12px;padding:12px;border-radius:12px;background:#fff;font-size:14px;line-height:1.6}.row.hit{outline:3px solid #00704A;outline-offset:6px;border-radius:12px}
+@media(min-width:720px){.qo{grid-template-columns:repeat(5,1fr)}.qo.two{grid-template-columns:repeat(2,minmax(0,220px))}}</style>
+<script>(function(){var Z=document.getElementById('quiz');if(!Z)return;var A={},E=window.hmEv||function(){};
+function step(n){Z.querySelectorAll('.qq').forEach(function(q){if(+q.dataset.step===n)q.hidden=false})}
+Z.querySelectorAll('.qq').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+q.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var s=+q.dataset.step;A[s]=b.dataset.g||b.dataset.a;E('quiz-home-'+s,A[s]);
+if(s<3){step(s+1);return}go()}})});
+function go(){var g=A[1],R=document.getElementById('rows'),sec=document.getElementById(g);if(!R||!sec)return;
+R.insertBefore(sec,R.firstChild);document.querySelectorAll('.row.hit').forEach(function(x){x.classList.remove('hit')});sec.classList.add('hit');
+var G=sec.querySelector('.grid'),cs=[].slice.call(G.children);
+cs.sort(function(a,b){if(A[3]==='rk')return(+b.dataset.rk)-(+a.dataset.rk);var x=+a.dataset.per||1e9,y=+b.dataset.per||1e9;return x-y}).forEach(function(c){G.appendChild(c)});
+var r=Z.querySelector('.qr'),nm=sec.querySelector('h2').firstChild.textContent;
+r.innerHTML='<b>'+nm+'</b> 제품을 '+(A[3]==='rk'?'로켓배송 먼저':'1알당 값이 낮은 순')+'으로 맨 위에 모았습니다.'+(A[2]==='y'?'<br>드시는 약이 있다면 <a href="guide/'+g+'/#cautions">섭취 시 주의사항</a>을 먼저 확인하고, 필요하면 약사·의사와 상담하세요.':'')+'<br><a href="guide/'+g+'/">뒷면에서 볼 숫자 먼저 보기 ›</a>';
+r.hidden=false;E('quiz-home-done',g);setTimeout(function(){sec.scrollIntoView({behavior:'smooth',block:'start'})},250)}
+})();</script>"""
+
+
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
-         og_title: str | None = None, og_img: str = "home") -> str:
+         og_title: str | None = None, og_img: str = "home", ads: bool = True) -> str:
     depth = path.count("/")
     up = "../" * depth
     base = c["url"].rstrip("/")
@@ -480,7 +505,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     meta = "".join(f'<meta name="{n}" content="{esc(v[k])}">' for k, n in (("google", "google-site-verification"), ("naver", "naver-site-verification"), ("bing", "msvalidate.01")) if v.get(k))
     ad = c.get("adsense") or {}
     adsense_head = (f'<meta name="google-adsense-account" content="{esc(ad["client"])}"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(ad["client"])}" crossorigin="anonymous"></script>'
-                    if ad.get("client") and not noindex else "")
+                    if ad.get("client") and not noindex and ads else "")  # 12-01: 구매 페이지(홈·가이드)는 광고 끔(아래 앵커 광고가 버튼을 가림·구매 집중)
     robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     upd = esc(cat.get("updated") or "")
@@ -563,21 +588,35 @@ def profile_next(c: dict, g: dict) -> str:
 
 # 11-30 운영자 "건강몰 앱 설치 기능도 추가": 홈 화면 설치(웹앱). 안드로이드·데스크톱 크롬은 설치 창, 아이폰 사파리는 '공유 → 홈 화면에 추가' 안내.
 # 이미 설치해 연 화면(standalone)·한 번 닫은 사람(localStorage hm_app_x)에게는 버튼을 안 보인다. 서비스 워커는 오프라인 안내용(HTML 은 항상 새로).
-APP_JS = r"""<div id="hmapp" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:520px;margin:0 auto;background:#141414;color:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px">
-<img src="/og/icon-192.png" width="36" height="36" alt="" style="border-radius:8px"><span id="hmapp-t" style="flex:1">김박사 건강몰을 앱처럼 홈 화면에 두기</span>
-<button id="hmapp-b" type="button" style="background:#00704A;color:#fff;border:0;border-radius:10px;padding:8px 12px;font-weight:800;font-size:15px">설치</button>
-<button id="hmapp-x" type="button" aria-label="닫기" style="background:none;border:0;color:#bbb;font-size:20px;padding:0 4px">×</button></div>
+APP_JS = r"""<style>#hmapp{position:fixed;left:10px;right:10px;top:10px;z-index:2147483647;max-width:520px;margin:0 auto;background:#141414;color:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);font-size:15px;line-height:1.4}
+#hmapp[hidden]{display:none!important}#hmapp button{touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#hmapp-b{background:#00704A;color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:800;font-size:15px;white-space:nowrap}
+#hmapp-x{background:none;border:0;color:#ddd;font-size:24px;line-height:1;padding:8px 10px;min-width:44px;min-height:44px}</style>
+<div id="hmapp" hidden role="dialog" aria-label="앱 설치"><img src="/og/icon-192.png" width="36" height="36" alt="" style="border-radius:8px;flex:none"><span id="hmapp-t" style="flex:1">김박사 건강몰을 앱처럼 홈 화면에 두기</span>
+<button id="hmapp-b" type="button">설치</button><button id="hmapp-x" type="button" aria-label="닫기">×</button></div>
 <script>(function(){try{
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(function(){});
-var S=window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(S)return;
-var ls=function(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};if(ls('hm_app_x'))return;
-var box=document.getElementById('hmapp'),b=document.getElementById('hmapp-b'),E=window.hmEv||function(){},ev=null;
-document.getElementById('hmapp-x').onclick=function(){box.hidden=true;ls('hm_app_x','1');E('app-close')};
-window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;box.hidden=false;E('app-show')});
-b.onclick=function(){if(ev){ev.prompt();ev.userChoice.then(function(r){E(r&&r.outcome==='accepted'?'app-install':'app-dismiss');box.hidden=true;ev=null})}
-else{document.getElementById('hmapp-t').textContent='아래 공유 버튼(□↑) → \'홈 화면에 추가\'를 누르세요';b.hidden=true;E('app-ios')}};
-var ua=navigator.userAgent||'';if(/iPhone|iPad|iPod/.test(ua)&&/Safari/.test(ua)&&!/CriOS|FxiOS|KAKAOTALK|Instagram|FBAN|NAVER/.test(ua)){setTimeout(function(){box.hidden=false;E('app-show-ios')},4000)}
-window.addEventListener('appinstalled',function(){box.hidden=true;E('app-installed')});
+var S=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;if(S)return;
+var ls=function(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};
+var box=document.getElementById('hmapp'),b=document.getElementById('hmapp-b'),x=document.getElementById('hmapp-x'),t=document.getElementById('hmapp-t'),E=window.hmEv||function(){},ev=null;
+var ua=navigator.userAgent||'',ios=/iPhone|iPad|iPod/.test(ua),and=/Android/.test(ua),inapp=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(ua);
+function show(m){if(ls('hm_app_x'))return;box.hidden=false;E(m)}
+function hide(){box.hidden=true}
+function on(el,f){el.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();f()})}
+on(x,function(){hide();ls('hm_app_x','1');E('app-close')});
+// 12-01 운영자 "앱 설치 버튼 안돼 / 꺼지는 버튼도 안 눌려": 아래쪽에 두면 광고(앵커)에 가려 눌리지 않음 → 위쪽·최상단 레이어, 버튼 터치 영역 44px
+// 카톡·인스타·Threads 안의 브라우저는 설치를 못 함 → 크롬/사파리로 열기 안내
+on(b,function(){
+ if(ev){ev.prompt();ev.userChoice.then(function(r){E(r&&r.outcome==='accepted'?'app-install':'app-dismiss');hide();ev=null});return}
+ if(inapp&&and){E('app-open-chrome');location.href='intent://'+location.host+location.pathname+location.search+'#Intent;scheme=https;package=com.android.chrome;end';return}
+ if(inapp&&ios){t.textContent='오른쪽 위 ⋯ 또는 공유 → \'Safari로 열기\' 후 홈 화면에 추가하세요';b.hidden=true;E('app-inapp-ios');return}
+ if(ios){t.textContent='아래 공유 버튼(□↑) → \'홈 화면에 추가\'를 누르세요';b.hidden=true;E('app-ios');return}
+ t.textContent='브라우저 메뉴(⋮) → \'앱 설치\' 또는 \'홈 화면에 추가\'를 누르세요';b.hidden=true;E('app-menu')});
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;b.hidden=false;t.textContent='김박사 건강몰을 앱처럼 홈 화면에 두기';show('app-show')});
+window.addEventListener('appinstalled',function(){hide();E('app-installed')});
+if(inapp){t.textContent=and?'크롬에서 열면 앱으로 설치할 수 있어요':'사파리에서 열면 홈 화면에 둘 수 있어요';b.textContent=and?'크롬으로 열기':'방법 보기';setTimeout(function(){show('app-show-inapp')},3000)}
+else if(ios){setTimeout(function(){show('app-show-ios')},3000)}
+else if(and){setTimeout(function(){if(!ev)show('app-show-menu')},6000)}
 }catch(e){}})();</script>"""
 
 PF_JS = r"""<script>(function(){try{var pf=document.documentElement.getAttribute('data-pf')||'-',E=window.hmEv||function(){};
@@ -624,31 +663,32 @@ def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[st
         f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in c.get("guides") or [] if o["slug"] != g["slug"]) + "</nav>"
     rows = "".join(f"<tr><td>{esc(f['text'])}</td><td>{esc(f['dose'])}</td></tr>" for f in g["functions"])
     items = gclean(c, g, (cat.get("products") or {}).get(g["slug"]) or [])
-    prods = (f'<h2 id="items">쿠팡 검색 결과: {esc(g["keyword"])}<span class="ad">광고</span></h2>'
-             f'<p class="note">쿠팡 검색 결과를 자동으로 보여 줍니다. 추천·보증이 아니며, 건강기능식품 여부·기능성·함량은 상품 페이지의 표시사항에서 위 기준과 비교해 확인하세요.</p>'
-             f'<p class="note">1알(1포)당 값은 상품명에 적힌 개수로 나눈 참고값입니다. 하루 몇 알인지는 제품마다 다르니 표시사항을 확인하세요.</p>'
+    prods = (f'<h2 id="items">{esc(g["name"])} 제품<span class="ad">광고</span></h2>'
+             f'<p class="note">쿠팡 검색 결과 · 추천·보증 아님 · 1알당 값은 상품명 개수로 나눈 참고값입니다. 함량은 상품 페이지 표시사항에서 위 기준과 비교하세요.</p>'
              '<div class="sortbar"><button data-m="base" class="on">기본 순</button><button data-m="unit">1알당 값 낮은 순</button><button data-m="fast">로켓배송만</button></div>'
              f'<div class="grid" data-sub="g-{g["slug"]}">{cards(items[:20])}</div>') if items else '<p class="empty">상품 목록을 준비하고 있습니다.</p>'
-    body = f"""<p class="crumb"><a href="../../">홈</a> › <a href="../">성분 가이드</a> › {esc(g['name'])}</p>
-<h1 class="t">{esc(g['name'])} 고르는 법: 식약처 기능성·하루 섭취량·주의사항</h1>
-<p><a class="btn jump" href="#{"compare" if (g.get("compare") or {}).get("rows") else "items"}">기준과 제품 비교 바로 보기 ↓</a></p>
-<p class="lead">{esc(g['intro'])}</p>
-{research_box(c, g, (res or {}).get(g["slug"]) or [])}
+    # 12-01 운영자 "실제로 링크로 공유되는 페이지 말야 거기에서 구매 전환을 극대화 했으면 좋겠어 쓸데없는거 다 지우고":
+    # 위에서부터 ① 핵심 기준 한 상자 ② 뒷면 비교표 ③ 제품(정렬) ④ 나머지(기능성 표·주의사항·고를 것·출처·자가 점검)는 접어서 아래.
+    # 뺀 것: 소개 문단, 논문 상자, 영상 상자, 광고(애드센스), 다음 가이드 상자, 다른 성분 칩, 떠 있는 버튼.
+    key = g.get("og_key") or g["functions"][0]["dose"]
+    look = (g.get("choose") or [""])[0]
+    body = f"""<h1 class="t gt">{esc(g['name'])} <small>뒷면 기준과 제품 비교</small></h1>
+<div class="kbox"><p class="kk">기준 숫자 <b>{esc(key)}</b></p><p class="kl">{esc(look)}</p>
+<p class="kc"><a href="#more" onclick="var d=document.getElementById('more');d&&(d.open=true)">약을 드시거나 질환이 있다면 섭취 시 주의사항 먼저 ›</a></p></div>
+{compare_box(c, g)}
+{prods}
+<details id="more" class="more"><summary>기능성·주의사항·고르는 법 자세히</summary>
 {profile_box(c, g)}
 <h2 id="fn">식약처가 인정한 기능성 <small>{esc(g['aka'])}</small></h2>
 <table class="fn"><thead><tr><th>기능성 내용(인정 문구)</th><th>1일 섭취량 기준</th></tr></thead><tbody>{rows}</tbody></table>
 <p class="note">기능성 문구는 그 기능성 원료를 기준 섭취량만큼 넣어 인정받은 '건강기능식품'에만 표시할 수 있습니다. 같은 성분 이름이어도 일반식품에는 이 기능성이 없습니다.</p>
 <h2 id="cautions">섭취 시 주의사항</h2><div class="box"><ul class="ck">{"".join(f"<li>{esc(x)}</li>" for x in g['cautions'])}</ul></div>
-{ad_slot(c)}
 <h2>고를 때 확인할 것</h2><ul class="ck">{"".join(f"<li>{esc(x)}</li>" for x in g['choose'])}</ul>
-{funnel(c, "guide-" + g["slug"], "guide")}
-{compare_box(c, g)}
-{prods}
-{profile_next(c, g)}
-{others}
-<a class="stick" href="#items">제품 비교 보기</a>
 <h2>출처</h2><ul class="src">{"".join(f'<li><a href="{esc(s["url"])}" rel="nofollow noopener" target="_blank">{esc(s["title"])}</a></li>' for s in g['sources'])}</ul>
-<p class="note">내용 확인일 {esc(g['verified'])}. 기준은 바뀔 수 있으니 제품 표시사항과 식품안전나라에서 함께 확인하세요.</p>"""
+<p class="note">내용 확인일 {esc(g['verified'])}. 기준은 바뀔 수 있으니 제품 표시사항과 식품안전나라에서 함께 확인하세요.</p></details>
+<style>.gt{{font-size:22px;margin:12px 0 8px}}.gt small{{display:block;font-size:14px;color:var(--muted);font-weight:600}}
+.kbox{{padding:12px 14px;border-radius:14px;background:var(--soft);margin:0 0 12px}}.kbox p{{margin:2px 0;font-size:14px}}.kk b{{font-size:20px;color:#00704A}}.kc a{{font-size:13px}}
+details.more{{margin:22px 0;border-top:1px solid #ddd;padding-top:10px}}details.more summary{{cursor:pointer;font-weight:800;padding:10px 0}}</style>"""
     desc = f"{g['name']}({g['aka']}) 식약처 인정 기능성 문구, 1일 섭취량 기준, 섭취 시 주의사항과 고를 때 확인할 것을 한 페이지에 정리했습니다."
     return body, desc
 
@@ -832,26 +872,26 @@ def build(c: dict, cat: dict, out: Path) -> int:
     cat = {**cat, "best_shown": bool(best)}
     prods = cat.get("products") or {}
     chips = '<nav class="chips" aria-label="성분">' + "".join(f'<a href="#{g["slug"]}">{esc(g["name"])}</a>' for g in guides if prods.get(g["slug"])) + "</nav>"
-    home = ['<section class="hero"><div class="pills" aria-hidden="true"><i></i><i></i><i></i></div><p class="kicker">김박사 건강몰</p><h1>영양제, 사기 전에<br><em>확인할 것만</em> 모았습니다</h1>'
-            '<p>성분마다 식약처가 인정한 기능성 문구, 하루 섭취량 기준, 섭취 시 주의사항을 먼저 정리했습니다. 확인한 다음 쿠팡에서 비교해 보세요.</p>'
-            '<a class="btn" href="guide/">성분 가이드 보기</a><div class="trust"><span>식약처 인정 문구 그대로</span><span>PubMed 논문 근거</span><span>1알당 값 비교</span></div></section>',
-            '<h2>성분 가이드<small>기능성·섭취량·주의사항</small></h2>' + gl.replace("{up}", ""), funnel(c, "home")]
-    if res:
-        nq = sum(len(v) for v in res.values())
-        home.append('<a class="rbox" href="research/" onclick="hmEv&&hmEv(\'research-home\')"><span class="rk">논문으로 따져 봤습니다</span>'
-                    f'<b>영양제 논문 정리</b><span class="rn">성분 {len(res)}개 · 질문 {nq}개 · 대형 임상·메타분석</span><span class="rg">보기 ›</span></a>')
+    # 12-01 운영자 "랜딩 페이지에 쓸데없는게 너무 많아. 설문지 그리고 제품 목록으로 바로 나왔으면 좋겠어":
+    # 홈 = 3문항 설문(관심 → 복용 약 → 먼저 볼 것) + 성분별 상품 목록뿐. 소개 상자·가이드 카드·논문 상자·베스트는 홈에서 뺐다(각 페이지는 그대로).
     rows = []
     for g in guides:
         items = gclean(c, g, prods.get(g["slug"]) or [])
         if items:
-            rows.append(f'<section class="row" id="{g["slug"]}"><h2>{esc(g["name"])}<span class="ad">광고</span><a class="more" href="guide/{g["slug"]}/">고르는 법 먼저 보기 ›</a></h2>'
+            rows.append(f'<section class="row" id="{g["slug"]}" data-g="{g["slug"]}"><h2>{esc(g["name"])}<span class="ad">광고</span><a class="more" href="guide/{g["slug"]}/">고르는 법 먼저 보기 ›</a></h2>'
                         f'<div class="grid" data-sub="h-{g["slug"]}">{"".join(card(p) for p in items[:5])}</div></section>')
+    have = [g for g in guides if prods.get(g["slug"]) and any(f'id="{g["slug"]}"' in r for r in rows)]
+    opts = "".join(f'<button type="button" data-g="{g["slug"]}">{esc(CONCERN.get(g["slug"], g["name"]))}<small>{esc(g["name"])}</small></button>' for g in have)
+    home = ['<section class="qz" id="quiz"><h1>어떤 영양제를 찾으세요?</h1><p class="qs">세 가지만 고르시면 맞는 제품 목록으로 바로 보내 드립니다.</p>'
+            f'<div class="qq" data-step="1"><p><b>1</b> 어디가 신경 쓰이세요?</p><div class="qo">{opts}</div></div>'
+            '<div class="qq" data-step="2" hidden><p><b>2</b> 지금 드시는 약이 있나요?</p><div class="qo two"><button type="button" data-a="y">예</button><button type="button" data-a="n">아니요</button></div></div>'
+            '<div class="qq" data-step="3" hidden><p><b>3</b> 무엇을 먼저 보시나요?</p><div class="qo two"><button type="button" data-a="per">1알당 값이 낮은 순</button><button type="button" data-a="rk">로켓배송 먼저</button></div></div>'
+            '<div class="qr" hidden></div></section>']
     if rows:
-        home.append('<h2 class="sec">성분별 쿠팡 상품<small>쿠팡 검색 결과 · 추천·보증 아님</small></h2>' + chips + "".join(rows))
-    if best:
-        home.append(f'<h2>헬스·건강식품 베스트<span class="ad">광고</span><small>쿠팡 카테고리 베스트</small></h2><div class="grid" data-sub="best">{"".join(card(p) for p in best[:10])}</div><p><a href="best/">전체 보기 ›</a></p>')
+        home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>')
+    home.append(QUIZ_JS)
     w("index.html", page(c, cat, f"{c['name']} — {c['tagline']}", "".join(home), "", "오메가3·루테인·밀크씨슬·홍삼 등 영양제의 식약처 인정 기능성, 하루 섭취량, 섭취 시 주의사항을 성분별로 정리한 가이드.", "home",
-                         ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": c["name"], "url": base + "/", "inLanguage": "ko-KR", "publisher": org}]))
+                         ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": c["name"], "url": base + "/", "inLanguage": "ko-KR", "publisher": org}], ads=False))
     # 가이드 목록
     w("guide/index.html", page(c, cat, f"영양제 성분 가이드 | {c['name']}", '<p class="crumb"><a href="../">홈</a> › 성분 가이드</p><h1 class="t">영양제 성분 가이드</h1><p class="lead">성분마다 식약처 인정 기능성, 1일 섭취량 기준, 섭취 시 주의사항, 고를 때 확인할 것을 정리했습니다.</p>' + gl.replace("{up}", "../"),
                               "guide/", "영양제 성분별 식약처 인정 기능성·하루 섭취량·주의사항 가이드 모음.", "guide",
@@ -872,7 +912,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
                   {"@type": "ListItem", "position": 3, "name": g["name"], "item": base + "/" + p}]}]
         # 11-30 제미나이: og:title 은 짧게 클릭 명분(1알당 값 비교)부터, 검색용 <title> 은 그대로
         w(p + "index.html", page(c, cat, title, body, p, desc, g["slug"], ld=ld, og_title=f"{g['name']} 뒷면·1알당 값 비교 ({g['og_key']})" if g.get("og_key") else None,
-                                  og_img=g["slug"] if (Path(__file__).resolve().parent.parent / f"health/og/{g['slug']}.png").exists() else "home"))
+                                  og_img=g["slug"] if (Path(__file__).resolve().parent.parent / f"health/og/{g['slug']}.png").exists() else "home", ads=False))
         seen = [x.get("seen", "") for x in (cat.get("products") or {}).get(g["slug"]) or []]
         lastmod[p] = max([g["verified"]] + seen)
     research_pages(c, cat, res, base, org, w, lastmod)
