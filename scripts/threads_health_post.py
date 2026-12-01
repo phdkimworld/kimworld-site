@@ -120,6 +120,9 @@ def main():
         # 11-30 운영자 "각 타래가 각 파트가 되도록": story 는 원글(발단)+이어지는 글 4개(전개·위기·절정·결말), 결말 끝에 링크 필수
         # 11-30 Threads 25개 점검(제미나이): 3줄·100자 이하 원글 중앙값 136뷰 vs 그보다 긴 글 38뷰, 4~6단 자기 답글은 몰 링크 전 이탈 → 원글 110자·3줄, 답글 2개까지
         print(f"::error::{x.get('slug')} 형식 위반 — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); return 1
+    sys.path.insert(0, str(ROOT / "scripts")); from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
+    if bad_tone(x["text"] + "\n" + "\n".join(parts)):
+        print(f"::error::{x.get('slug')} 반말·~다체 {bad_tone(x['text'] + chr(10) + chr(10).join(parts))[:2]} — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{Q.relative_to(ROOT)}\n"); return 1
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
     img = x.get("image")

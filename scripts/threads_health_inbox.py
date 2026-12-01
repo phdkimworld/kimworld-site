@@ -68,6 +68,9 @@ def facts_for(text):
 def check(ans, facts):
     if not ans or len(ans) > 300 or BAD.search(ans) or secret_hits(ans):
         return "길이·링크·금지어"
+    from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
+    if bad_tone(ans):
+        return "반말·~다체"
     for n in re.findall(r"\d[\d,.]*", ans):
         if n.replace(",", "") not in facts.replace(",", "") and n not in ("1", "2", "3", "4"):
             return f"근거에 없는 숫자 {n}"

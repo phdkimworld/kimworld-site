@@ -33,7 +33,8 @@ def greet(log):
     if not left:
         print("::warning::인사 글이 모두 30일 안에 쓰임 — greetings.json 을 채울 것"); return None
     g = left[0] if os.environ.get("PICK_FIRST") else random.choice(left)
-    if "http" in g["text"] or len(g["text"]) > 300:
+    from tone_ko import bad_tone
+    if "http" in g["text"] or len(g["text"]) > 300 or bad_tone(g["text"]):
         print(f"::error::인사 글 {g['key']} 형식 위반"); return None
     mid = pub(g["text"], topic="영양제")
     return {"kind": "greet", "key": g["key"], "id": mid}

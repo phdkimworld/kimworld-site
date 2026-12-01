@@ -57,6 +57,9 @@ def problems(x):
         why.append(f"캡션 금지어 {BAD.search(cap).group(0)}")
     if cap.count("#") > 5:
         why.append("해시태그 5개 넘음")
+    sys.path.insert(0, str(ROOT / "scripts")); from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
+    if bad_tone(cap):
+        why.append(f"반말·~다체 {bad_tone(cap)[:2]}")
     return why
 
 

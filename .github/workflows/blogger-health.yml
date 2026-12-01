@@ -101,16 +101,19 @@ jobs:
                       print(f"::notice::초안으로 되돌림 {done}/{len(ids)}")
                   raise SystemExit(0)
               if os.environ.get("MODE") == "post":
-                  import re, datetime, pathlib, subprocess
+                  import re, datetime, pathlib, subprocess, sys
+                  sys.path.insert(0, "scripts"); from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
                   f = pathlib.Path(os.environ.get("FILE", ""))
                   if not os.environ.get("FILE"):  # 예약 실행: 대기열에서 가장 오래된(이름순 첫) 글
-                      q = sorted(pathlib.Path("social/blogger_health/queue").glob("*.html"))
+                      q = [p for p in sorted(pathlib.Path("social/blogger_health/queue").glob("*.html")) if not bad_tone(p.read_text(encoding="utf-8"))]  # 말투 걸린 글은 건너뜀
                       if not q:
                           print("::notice::블로그 대기열 비어 있음"); raise SystemExit(0)
                       f = q[0]
                   if not re.fullmatch(r"social/blogger_health/queue/[a-z0-9-]+\.html", str(f)) or not f.exists():
                       print("::error::file 은 social/blogger_health/queue/<slug>.html"); raise SystemExit(1)
                   html = f.read_text(encoding="utf-8")
+                  if bad_tone(html):
+                      print(f"::error::{f.name} 반말·~다체 {bad_tone(html)[:2]} — 게시 안 함(세션이 고쳐야 함)"); raise SystemExit(1)
                   m = re.match(r"<!--\s*title:\s*(.+?)\s*\|\s*labels:\s*(.*?)\s*-->\s*", html)
                   if not m:
                       print("::error::첫 줄은 <!-- title: … | labels: a,b -->"); raise SystemExit(1)
