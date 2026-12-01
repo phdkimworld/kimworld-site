@@ -18,6 +18,7 @@ def main() -> int:
     test_unit_price_and_dedupe()
     test_compare_box()
     test_og_image()
+    test_app_install()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -178,6 +179,15 @@ def test_og_image():
     for g in c["guides"]:
         assert g.get("og_key") and (ROOT / f"health/og/{g['slug']}.png").exists(), g["slug"]
     assert (ROOT / "health/og/home.png").exists()
+
+
+def test_app_install():
+    """11-30 앱 설치: 모든 페이지에 manifest 링크·설치 안내, 빌드에 manifest·sw·아이콘."""
+    h = hb.page({"name": "김박사 건강몰", "url": "https://h.example/", "tagline": "t"}, {}, "t", "", "", "d")
+    assert 'rel="manifest"' in h and 'id="hmapp"' in h and "serviceWorker" in h
+    for n in ("icon-192.png", "icon-512.png", "icon-maskable-512.png"):
+        assert (ROOT / "health/og" / n).exists(), n
+    assert "navigate" in hb.SW_JS and "offline" in hb.SW_JS
 
 
 if __name__ == "__main__":

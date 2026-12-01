@@ -451,6 +451,19 @@ def funnel(c: dict, *slots: str) -> str:
     return ""
 
 
+SW_JS = """// 김박사 건강몰 서비스 워커(11-30): 페이지는 항상 네트워크 먼저(가격·상품이 바뀌므로), 끊기면 오프라인 안내. 그림만 캐시.
+const C = 'hm-v1';
+self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/offline/', '/og/icon-192.png'])).then(() => self.skipWaiting())); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', e => {
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== 'GET' || u.origin !== location.origin) return;
+  if (r.mode === 'navigate') { e.respondWith(fetch(r).catch(() => caches.match('/offline/'))); return; }
+  if (u.pathname.startsWith('/og/')) { e.respondWith(caches.match(r).then(h => h || fetch(r).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(r, cp)); return res; }))); }
+});
+"""
+
+
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
          og_title: str | None = None, og_img: str = "home") -> str:
     depth = path.count("/")
@@ -474,7 +487,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}
+<meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/og/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강몰">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="{up}">{EMBLEM.format(px=30)}김박사 <span>건강몰</span></a><span class="tag">{esc(c['tagline'])}</span></div>
@@ -483,7 +496,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
 {body}</main>
 <footer><div class="wrap"><p>{esc(DISCLOSURE)} 성분 가이드는 식약처가 인정한 기능성 문구와 공개된 섭취 시 주의사항을 옮겨 정리한 일반 정보이며, 의학적 진단·상담을 대신하지 않습니다. 질환이 있거나 의약품을 복용 중이라면 의사·약사와 먼저 상담하세요.
 상품 목록은 쿠팡 검색·베스트 결과를 자동으로 가져온 것으로 추천·보증이 아니며, 건강기능식품 여부·함량·가격은 쿠팡 상품 페이지의 표시사항이 기준입니다{f" · 상품 갱신 {upd}(한국 시각)" if upd else ""}.</p>
-<p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}</body></html>"""
+<p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}{APP_JS}</body></html>"""
 
 
 def ad_slot(c: dict) -> str:
@@ -547,6 +560,25 @@ def profile_next(c: dict, g: dict) -> str:
                    f'<a href="../{nx}/" onclick="hmEv&&hmEv(\'pf-next2\')">{esc(gname(c, nx))} 고르는 법 ›</a></p>')
     return "".join(out)
 
+
+# 11-30 운영자 "건강몰 앱 설치 기능도 추가": 홈 화면 설치(웹앱). 안드로이드·데스크톱 크롬은 설치 창, 아이폰 사파리는 '공유 → 홈 화면에 추가' 안내.
+# 이미 설치해 연 화면(standalone)·한 번 닫은 사람(localStorage hm_app_x)에게는 버튼을 안 보인다. 서비스 워커는 오프라인 안내용(HTML 은 항상 새로).
+APP_JS = r"""<div id="hmapp" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:520px;margin:0 auto;background:#141414;color:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px">
+<img src="/og/icon-192.png" width="36" height="36" alt="" style="border-radius:8px"><span id="hmapp-t" style="flex:1">김박사 건강몰을 앱처럼 홈 화면에 두기</span>
+<button id="hmapp-b" type="button" style="background:#00704A;color:#fff;border:0;border-radius:10px;padding:8px 12px;font-weight:800;font-size:15px">설치</button>
+<button id="hmapp-x" type="button" aria-label="닫기" style="background:none;border:0;color:#bbb;font-size:20px;padding:0 4px">×</button></div>
+<script>(function(){try{
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(function(){});
+var S=window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(S)return;
+var ls=function(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};if(ls('hm_app_x'))return;
+var box=document.getElementById('hmapp'),b=document.getElementById('hmapp-b'),E=window.hmEv||function(){},ev=null;
+document.getElementById('hmapp-x').onclick=function(){box.hidden=true;ls('hm_app_x','1');E('app-close')};
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;box.hidden=false;E('app-show')});
+b.onclick=function(){if(ev){ev.prompt();ev.userChoice.then(function(r){E(r&&r.outcome==='accepted'?'app-install':'app-dismiss');box.hidden=true;ev=null})}
+else{document.getElementById('hmapp-t').textContent='아래 공유 버튼(□↑) → \'홈 화면에 추가\'를 누르세요';b.hidden=true;E('app-ios')}};
+var ua=navigator.userAgent||'';if(/iPhone|iPad|iPod/.test(ua)&&/Safari/.test(ua)&&!/CriOS|FxiOS|KAKAOTALK|Instagram|FBAN|NAVER/.test(ua)){setTimeout(function(){box.hidden=false;E('app-show-ios')},4000)}
+window.addEventListener('appinstalled',function(){box.hidden=true;E('app-installed')});
+}catch(e){}})();</script>"""
 
 PF_JS = r"""<script>(function(){try{var pf=document.documentElement.getAttribute('data-pf')||'-',E=window.hmEv||function(){};
 var bx=document.querySelectorAll('[data-pf]:not(html)'),has=0;bx.forEach(function(b){if(b.getAttribute('data-pf')===pf)has=1});
@@ -774,6 +806,17 @@ def build(c: dict, cat: dict, out: Path) -> int:
     base = c["url"].rstrip("/")
     today = dt.datetime.now(KST).date().isoformat()
     w = lambda rel, s: ((out / rel).parent.mkdir(parents=True, exist_ok=True), (out / rel).write_text(s, encoding="utf-8"))
+    # 웹앱 설치(11-30): 앱 정보 + 서비스 워커 + 오프라인 안내
+    (out / "manifest.webmanifest").write_text(json.dumps({
+        "id": "/", "name": c["name"], "short_name": "건강몰", "description": c.get("tagline", ""), "lang": "ko",
+        "start_url": "/?utm_source=pwa&utm_medium=app", "scope": "/", "display": "standalone",
+        "background_color": "#FFFFFF", "theme_color": "#141414", "categories": ["health", "shopping"],
+        "icons": [{"src": "/og/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                  {"src": "/og/icon-512.png", "sizes": "512x512", "type": "image/png"},
+                  {"src": "/og/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
+        "shortcuts": [{"name": "성분 가이드", "url": "/guide/?utm_source=pwa&utm_medium=shortcut"}]}, ensure_ascii=False), encoding="utf-8")
+    (out / "sw.js").write_text(SW_JS, encoding="utf-8")
+    w("offline/index.html", page(c, cat, f"연결이 끊겼습니다 | {c['name']}", '<h1 class="t">인터넷 연결이 끊겼습니다</h1><p>연결되면 다시 열어 주세요.</p>', "offline/", "오프라인", noindex=True))
     # 링크 미리보기 그림(scripts/health_og.py 가 만든 health/og/*.png)
     (out / "og").mkdir(parents=True, exist_ok=True)
     for png in (Path(__file__).resolve().parent.parent / "health/og").glob("*.png"):
