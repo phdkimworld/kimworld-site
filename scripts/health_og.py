@@ -47,7 +47,24 @@ def main():
     for g in c["guides"]:
         draw(g["name"], g["og_key"], "뒷면 기준표", od / f"{g['slug']}.png")
     draw("영양제 10종", "뒷면 기준표", "1알당 값 비교", od / "home.png")
+    for n, pad in ((192, 0), (512, 0), (512, 1)):
+        icon(n, od / (f"icon-maskable-{n}.png" if pad else f"icon-{n}.png"), pad)
     print("ok", len(c["guides"]) + 1)
+
+
+def icon(n, out, maskable=0):
+    """11-30 운영자 "건강몰 앱 설치 기능도 추가": 홈 화면 아이콘(검정 바탕 + 초록 고리 + 흰 '건'). maskable 은 가운데 80% 안에."""
+    im = Image.new("RGB", (n, n), (20, 20, 20))
+    d = ImageDraw.Draw(im)
+    k = 0.8 if maskable else 1.0
+    r = n * 0.40 * k
+    w = max(4, int(n * 0.06 * k))
+    d.ellipse((n / 2 - r, n / 2 - r, n / 2 + r, n / 2 + r), outline=(0, 112, 74), width=w)
+    fo = f("Black", int(n * 0.42 * k))
+    t = "건"
+    bb = d.textbbox((0, 0), t, font=fo)
+    d.text(((n - (bb[2] - bb[0])) / 2 - bb[0], (n - (bb[3] - bb[1])) / 2 - bb[1]), t, font=fo, fill=(255, 255, 255))
+    im.save(out, optimize=True)
 
 
 if __name__ == "__main__":
