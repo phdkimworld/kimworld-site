@@ -814,6 +814,32 @@ def shop_pages(c: dict, cat: dict, w, lastmod: dict, today: str) -> int:
     return n_all
 
 
+# ---------- 글 맞춤 제품(12-02 운영자 "딱 그 포스트에서 말한 맥락의 제품들이 나오면 좋겠어") ----------
+PICKS = Path(__file__).resolve().parent.parent / "health/post_picks.json"
+
+
+def post_pages(c: dict, cat: dict, w) -> int:
+    try:
+        picks = json.loads(PICKS.read_text(encoding="utf-8"))
+    except Exception:
+        return 0
+    n = 0
+    for slug, d in picks.items():
+        if not re.fullmatch(r"[a-z0-9-]{3,60}", slug) or not d.get("items"):
+            continue
+        checks = "".join(f"<li>{esc(x)}</li>" for x in d.get("checks") or [])
+        grid = "".join(card(p) if p.get("image") else shop_card(p) for p in d["items"])
+        more = f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>'
+        body = (f'<h1 class="t">{esc(d["title"])}<span class="ad">광고</span></h1>'
+                f'<div class="kbox"><p class="kk"><b>{esc(d["point"])}</b></p>{f"<ul class=ck>{checks}</ul>" if checks else ""}</div>'
+                '<p class="note">글에서 말씀드린 기준에 맞는 제품만 모았습니다. 쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량은 상품 페이지 표시사항에서 확인하세요.</p>'
+                f'<div class="grid" data-sub="p-{slug}">{grid}</div>{more}{SHOP_CSS}'
+                '<style>.kbox{padding:12px 14px;border-radius:14px;background:var(--soft);margin:0 0 12px}.kk b{font-size:18px;color:#00704A}.kbox .ck{margin:6px 0 0;padding-left:18px;font-size:14px}</style>')
+        w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True))
+        n += 1
+    return n
+
+
 def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[str, str]:
     others = '<h2>다른 성분 가이드</h2><nav class="chips">' + "".join(
         f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in c.get("guides") or [] if o["slug"] != g["slug"]) + "</nav>"
@@ -1085,6 +1111,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         lastmod[p] = max([g["verified"]] + seen)
     research_pages(c, cat, res, base, org, w, lastmod)
     n_shop = shop_pages(c, cat, w, lastmod, today)
+    n_post = post_pages(c, cat, w)
     naver_page(c, cat, w, Path(__file__).resolve().parent.parent)
     # 베스트(상품만 있는 페이지 — 검색 색인 제외)
     if best:
@@ -1108,7 +1135,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
     w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
-    print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} → {out}")
+    print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} · 글 맞춤 {n_post} → {out}")
     return 0
 
 
