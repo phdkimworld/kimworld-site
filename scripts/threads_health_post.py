@@ -109,9 +109,24 @@ def main():
         print("::notice::토큰 없음 — 건너뜀"); return 0
     if os.environ.get("DELETE_SLUG"):
         return delete(os.environ["DELETE_SLUG"].strip())
-    q = json.loads(Q.read_text()) if Q.exists() else []
+    # 12-01 운영자 "댓글 파생 주제는 일별 쿼터와 별개로 즉시 업로드 할것. 쓰레드에 한정": 입력 story_json 으로 받은 글은
+    # 대기열을 거치지 않고 바로 올린다(사이트 push·점검 20분 없이). 형식·말투·링크 검사는 정시 글과 똑같이. 기록은 posted.json(src=comment).
+    direct = os.environ.get("STORY_JSON", "").strip()
+    if direct:
+        try:
+            q = [dict(json.loads(direct), src="comment")]
+        except Exception:
+            print("::error::story_json 이 JSON 이 아님"); return 1
+        if not re.fullmatch(r"[a-z0-9-]{3,60}", q[0].get("slug", "")):
+            print("::error::story_json 에 slug(영문 소문자·숫자·-) 필요"); return 1
+    else:
+        q = json.loads(Q.read_text()) if Q.exists() else []
     if not q:
         print("::notice::대기열 비어 있음"); return 0
+
+    def qwrite(items):  # 즉시 글은 대기열 파일을 건드리지 않는다
+        if not direct:
+            Q.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n")
     x = q[0]
     parts = [p.strip() for p in (x.get("reply") or "").split("\n===\n") if p.strip()]
     if re.search(r"https?://", x["text"]) or any(re.search(r"https?://", p) for p in parts[:-1]) or \
@@ -119,10 +134,10 @@ def main():
        len(x["text"]) > 110 or len(x["text"].splitlines()) > 3 or len(parts) > (4 if x.get("kind") == "story" else 2) or (x.get("kind") == "story" and (len(parts) != 4 or not re.search(r"https?://", parts[-1]))) or SIG in x["text"]:
         # 11-30 운영자 "각 타래가 각 파트가 되도록": story 는 원글(발단)+이어지는 글 4개(전개·위기·절정·결말), 결말 끝에 링크 필수
         # 11-30 Threads 25개 점검(제미나이): 3줄·100자 이하 원글 중앙값 136뷰 vs 그보다 긴 글 38뷰, 4~6단 자기 답글은 몰 링크 전 이탈 → 원글 110자·3줄, 답글 2개까지
-        print(f"::error::{x.get('slug')} 형식 위반 — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); return 1
+        print(f"::error::{x.get('slug')} 형식 위반 — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); return 1
     sys.path.insert(0, str(ROOT / "scripts")); from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
     if bad_tone(x["text"] + "\n" + "\n".join(parts)):
-        print(f"::error::{x.get('slug')} 반말·~다체 {bad_tone(x['text'] + chr(10) + chr(10).join(parts))[:2]} — 대기열 맨 뒤로"); q.append(q.pop(0)); Q.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n"); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{Q.relative_to(ROOT)}\n"); return 1
+        print(f"::error::{x.get('slug')} 반말·~다체 {bad_tone(x['text'] + chr(10) + chr(10).join(parts))[:2]} — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text("" if direct else f"{Q.relative_to(ROOT)}\n"); return 1
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
     img = x.get("image")
@@ -146,11 +161,11 @@ def main():
     if x.get("first_comment"):
         time.sleep(4); fc = pub(x["first_comment"], reply_to=root)
     done = json.loads(P.read_text()) if P.exists() else []
-    done.append({"slug": x.get("slug"), "hook": x["text"].split("\n")[0][:60], "root": root, "parts": ids[1:], "first_comment": fc,
+    done.append({"slug": x.get("slug"), "src": x.get("src", "queue"), "hook": x["text"].split("\n")[0][:60], "root": root, "parts": ids[1:], "first_comment": fc,
                  "at": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     P.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
-    Q.write_text(json.dumps(q[1:], ensure_ascii=False, indent=1) + "\n")
-    Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{Q.relative_to(ROOT)}\n{P.relative_to(ROOT)}\n")
+    qwrite(q[1:])
+    Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(("" if direct else f"{Q.relative_to(ROOT)}\n") + f"{P.relative_to(ROOT)}\n")
     print(f"::notice::게시 {x.get('slug')} root={root} · 남은 대기 {len(q) - 1}")
     return 0
 

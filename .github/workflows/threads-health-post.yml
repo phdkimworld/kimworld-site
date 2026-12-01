@@ -10,6 +10,10 @@ on:
         description: "이 slug 글을 지움(11-30 '지우고 다시'). 비우면 평소처럼 게시"
         required: false
         default: ""
+      story_json:
+        description: "12-01 댓글 파생 글 즉시 게시(하루 10편과 별도, 대기열 안 거침): {slug,kind:story,text,reply,…} JSON"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -25,6 +29,7 @@ jobs:
     env:
       DRKIM_THREADS_ACCESS_TOKEN: ${{ secrets.DRKIM_THREADS_ACCESS_TOKEN }}
       DELETE_SLUG: ${{ github.event.inputs.delete_slug }}
+      STORY_JSON: ${{ github.event.inputs.story_json }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
