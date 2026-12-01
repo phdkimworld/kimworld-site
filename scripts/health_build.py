@@ -770,7 +770,7 @@ def shop_card(p: dict) -> str:
             f'<div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
 
 
-SHOP_CSS = ("<style>.sc .b{padding:12px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
+SHOP_CSS = ("<style>.row,h2.sec,section.ing{scroll-margin-top:160px}.sc .b{padding:12px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
             ".sg a{display:block;padding:14px;border-radius:14px;background:var(--soft);text-decoration:none;color:inherit}.sg b{display:block;font-size:16px}.sg small{color:var(--muted)}"
             ".ing h3{font-size:16px;margin:18px 0 6px}.ing h3 small{font-weight:500;color:var(--muted);font-size:12px;margin-left:6px}</style>")
 
@@ -1131,6 +1131,18 @@ def build(c: dict, cat: dict, out: Path) -> int:
         if items:
             rows.append(f'<section class="row" id="{g["slug"]}" data-g="{g["slug"]}"><h2>{esc(g["name"])}<span class="ad">광고</span><a class="more" href="guide/{g["slug"]}/">고르는 법 먼저 보기 ›</a></h2>'
                         f'<div class="grid" data-sub="h-{g["slug"]}">{"".join(card(p) for p in items[:5])}</div></section>')
+    # 12-02 운영자 "여긴 왜 업데이트 안 해"(홈 '성분별 제품'): 전체 제품 12개 분류도 같은 목록에 줄로(분류마다 6개 + 전체 보기)
+    _groups = load_shop().get("groups") or []
+    for gr in _groups:
+        its, seen_u = [], set()
+        for i in gr["ingredients"]:
+            for p_ in i["items"]:
+                if p_["url"] not in seen_u:
+                    seen_u.add(p_["url"]); its.append(p_)
+        if its:
+            rows.append(f'<section class="row" id="s-{gr["slug"]}"><h2>{esc(gr["name"])}<span class="ad">광고</span><a class="more" href="shop/{gr["slug"]}/">전체 {len(its)}개 보기 ›</a></h2>'
+                        f'<div class="grid" data-sub="hs-{gr["slug"]}">{"".join(shop_card(p_) for p_ in its[:6])}</div></section>')
+    chips = chips.replace("</nav>", "".join(f'<a href="#s-{gr["slug"]}">{esc(gr["name"])}</a>' for gr in _groups) + "</nav>")
     have = [g for g in guides if prods.get(g["slug"]) and any(f'id="{g["slug"]}"' in r for r in rows)]
     opts = "".join(f'<button type="button" data-g="{g["slug"]}">{esc(CONCERN.get(g["slug"], g["name"]))}<small>{esc(g["name"])}</small></button>' for g in have)
     home = ['<section class="qz" id="quiz"><h1>어떤 영양제를 찾으세요?</h1><p class="qs">세 가지만 고르시면 맞는 제품 목록으로 바로 보내 드립니다.</p>'
@@ -1148,7 +1160,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
                     + f'</div><p class="cta"><a class="btn" href="shop/">전체 제품 {n_shop}개 한눈에 보기 ›</a></p>{SHOP_CSS}')
     if rows:
         home.append('<div id="hm-trend" hidden></div>')
-        home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>')
+        home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과·김박사 목록 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>' + SHOP_CSS)
 
     home.append(cm_box("home"))
     home.append(QUIZ_JS)
