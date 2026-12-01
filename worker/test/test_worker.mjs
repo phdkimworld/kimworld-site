@@ -1098,7 +1098,7 @@ console.log("리포트에 질문하기");
   // 12-01 블로그·인스타 카드·덕담 정시: KST 06:47 = UTC 21:47 블로그, 07:07 = UTC 22:07 덕담, 07:29 = UTC 22:29 카드
   const j = (h, m) => slotJobs(at(h, m)).map((x) => x.wf + ":" + JSON.stringify(x.inputs)).join(",");
   if (j(21, 47) !== 'blogger-health.yml:{"mode":"post"}' || j(22, 7) !== 'threads-health-kicks.yml:{"kick":"greet"}' ||
-      j(22, 29) !== 'ig-health-cards.yml:{"mode":"post"}' || j(22, 30) !== "" || j(3, 5) !== "threads-health-inbox.yml:{}" || j(3, 15) !== 'health-comments.yml:{"mode":"run"}' || j(20, 31) !== "coupang-health-trends.yml:{}" || j(12, 27) !== 'threads-health-kicks.yml:{"kick":"repost"}') { console.error("slotJobs 틀림", j(21, 47)); process.exit(1); }
+      j(22, 29) !== 'ig-health-cards.yml:{"mode":"post"}' || j(22, 30) !== "" || j(3, 5) !== "threads-health-inbox.yml:{}" || j(3, 15) !== 'health-comments.yml:{"mode":"run"}' || j(20, 31) !== "coupang-health-trends.yml:{}" || j(3, 41) !== 'post-picks-fill.yml:{"searches":"1"}' || j(12, 27) !== 'threads-health-kicks.yml:{"kick":"repost"}') { console.error("slotJobs 틀림", j(21, 47)); process.exit(1); }
   console.log("slotJobs ok");
 }
 console.log(fails ? `\n실패 ${fails}개` : "\n모두 통과");

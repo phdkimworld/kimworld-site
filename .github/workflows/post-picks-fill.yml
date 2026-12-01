@@ -1,0 +1,42 @@
+name: Post picks fill (글 맞춤 제품 보충)
+
+# 12-02 운영자 "제품 적은건 우선적으로 채워": 제품이 적은 글 맞춤 페이지부터 쿠팡 검색으로 채운다. 워커가 매시 부름(검색 1회). 채우면 건강몰을 다시 배포한다.
+on:
+  workflow_dispatch:
+    inputs:
+      searches:
+        description: "이번 실행 검색 횟수(기본 1)"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: post-picks-fill
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+      COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      SEARCHES: ${{ inputs.searches || '1' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml
+      - run: CHANGED_FILE=/tmp/changed.txt python scripts/post_picks_fill.py
+      - name: Commit and redeploy mall
+        run: |
+          [ -s /tmp/changed.txt ] || { echo "바뀐 것 없음"; exit 0; }
+          python scripts/llm.py commit -m "글 맞춤 제품 보충 $(TZ=Asia/Seoul date '+%m-%d %H:%M') KST" $(cat /tmp/changed.txt)
+          gh workflow run health.yml -R "$GITHUB_REPOSITORY" -f fetch=0 || gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/health.yml/dispatches" -f ref=main -f "inputs[fetch]=0"

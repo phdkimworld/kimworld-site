@@ -23,7 +23,20 @@
     "src": "list:MSM"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {
+   "queries": [
+    "글루코사민 콘드로이틴",
+    "글루코사민 콘드로이친 MSM"
+   ],
+   "all": [
+    "글루코사민"
+   ],
+   "any": [
+    "콘드로이"
+   ],
+   "not": "강아지|반려|고양이|펫"
+  }
  },
  "curcumin-absorption-story": {
   "title": "흡수형 커큐민(피토솜·레시틴·흑후추) 제품",
@@ -48,7 +61,21 @@
     "src": "list:커큐민"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {
+   "queries": [
+    "커큐민 피페린",
+    "커큐민 흡수율",
+    "강황 커큐민 흑후추"
+   ],
+   "all": [
+    "커큐민|강황|curcu"
+   ],
+   "any": [
+    "피페린|흑후추|바이오페린|피토|phyto|레시틴|리포좀|흡수|meriva|롱비다|CurcuWIN"
+   ],
+   "not": "강아지|반려|고양이|분말 1kg"
+  }
  },
  "lutein-48weeks-story": {
   "title": "하루 루테인 10~20mg 제품",
@@ -82,7 +109,20 @@
     "src": "list:루테인"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {
+   "queries": [
+    "루테인 20mg",
+    "루테인 지아잔틴 20mg"
+   ],
+   "all": [
+    "루테인"
+   ],
+   "any": [
+    "20mg|10mg|지아잔틴"
+   ],
+   "not": "키즈|어린이|강아지"
+  }
  },
  "vitd-winter-story": {
   "title": "비타민D 함량이 분명한 제품",
@@ -157,7 +197,8 @@
     "src": "mall:vitamin-d"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {}
  },
  "vitd-skin-age-story": {
   "title": "비타민D 함량이 분명한 제품",
@@ -232,7 +273,8 @@
     "src": "mall:vitamin-d"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {}
  },
  "ca-fe-mg-story": {
   "title": "칼슘·마그네슘이 함께 든 제품",
@@ -250,7 +292,18 @@
     "src": "list:마그네슘"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {
+   "queries": [
+    "칼슘 마그네슘 영양제",
+    "칼슘 마그네슘 아연 비타민D"
+   ],
+   "all": [],
+   "any": [
+    "칼슘.*마그네슘|마그네슘.*칼슘|칼마"
+   ],
+   "not": "키즈|어린이"
+  }
  },
  "omega3-tg-dose-story": {
   "title": "EPA+DHA 함량이 높은 오메가3",
@@ -325,7 +378,8 @@
     "src": "mall:omega3"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {}
  },
  "omega3-index-story": {
   "title": "EPA·DHA 표기가 분명한 오메가3",
@@ -400,7 +454,8 @@
     "src": "mall:omega3"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {}
  },
  "coq10-bp-story": {
   "title": "코엔자임Q10 100mg 이상 제품",
@@ -475,7 +530,8 @@
     "src": "mall:coq10"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {}
  },
  "collagen-peptide-story": {
   "title": "콜라겐 펩타이드(가수분해) 파우더",
@@ -501,6 +557,19 @@
     "src": "list:콜라겐"
    }
   ],
-  "guide": null
+  "guide": null,
+  "rule": {
+   "queries": [
+    "저분자 콜라겐 펩타이드",
+    "콜라겐 펩타이드 분말"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [
+    "펩타이드|peptide|저분자|가수분해"
+   ],
+   "not": "젤리|마스크|크림|화장"
+  }
  }
 }

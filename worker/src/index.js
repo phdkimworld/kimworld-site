@@ -2181,6 +2181,8 @@ export const HEALTH_SLOTS_KST = {
   "health-comments.yml": { inputs: { mode: "run" }, every: [15, 35, 55] },
   // 12-02 운영자 "쿠팡 api로 제품군 꾸준히 업데이트 하여 주제 다각화": 건강식품 베스트·후보 성분 하루 2번
   "coupang-health-trends.yml": { inputs: {}, at: ["05:31", "17:31"] },
+  // 12-02 운영자 "제품 적은건 우선적으로 채워": 글 맞춤 제품 페이지 보충(매시 41분, 쿠팡 검색 1회)
+  "post-picks-fill.yml": { inputs: { searches: "1" }, every: [41] },
 };
 export function slotJobs(ms) {
   const d = new Date(ms + 9 * 3600 * 1000);
