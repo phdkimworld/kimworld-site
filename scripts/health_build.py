@@ -610,7 +610,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="{up}">{EMBLEM.format(px=30)}김박사 <span>건강몰</span></a><span class="tag">{esc(c['tagline'])}</span></div>
-<nav class="gn" aria-label="메뉴">{''.join(nav)}</nav></div></header>
+<nav class="gn" aria-label="메뉴">{''.join(nav)}</nav><form class="hs" action="{up}search/" role="search"><input name="q" type="search" placeholder="제품·성분·논문 검색" aria-label="검색"></form></div></header><style>.hs{{margin:6px 0 2px}}.hs input{{width:100%;box-sizing:border-box;font-size:15px;padding:9px 12px;border:1px solid #ccc;border-radius:12px;background:var(--soft)}}</style>
 <main class="wrap"><p class="disc">{esc(DISCLOSURE)}</p>
 {body}</main>
 <footer><div class="wrap"><p>{esc(DISCLOSURE)} 성분 가이드는 식약처가 인정한 기능성 문구와 공개된 섭취 시 주의사항을 옮겨 정리한 일반 정보이며, 의학적 진단·상담을 대신하지 않습니다. 질환이 있거나 의약품을 복용 중이라면 의사·약사와 먼저 상담하세요.
@@ -838,6 +838,68 @@ def post_pages(c: dict, cat: dict, w) -> int:
         w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True))
         n += 1
     return n
+
+
+# ---------- 통합 검색(12-02 운영자 "통합 검색창도 하나 만들어. 제품이나 논문이나 뭐든지 찾아볼 수 있게") ----------
+# 빌드 때 search.json(가이드·논문 질문·논문·성분·분류·글 맞춤·제품)을 만들고, /search/ 페이지가 브라우저에서 찾는다(서버 없음).
+SEARCH_JS = r"""<script>(function(){var q=new URLSearchParams(location.search).get('q')||'',inp=document.getElementById('sq'),out=document.getElementById('sr');if(inp)inp.value=q;
+function nz(s){return (s||'').toLowerCase().replace(/\s+/g,'')}
+var T={g:'성분 가이드',r:'논문 정리',pp:'논문',i:'성분',c:'분류',p:'글 맞춤 제품',x:'제품'},O=['g','i','r','p','c','pp','x'];
+function run(){var v=(inp&&inp.value||'').trim();if(!v){out.innerHTML='<p class=note>성분 이름, 제품 이름, 궁금한 질문(예: 마그네슘 흡수, 오메가3 심장, 루테인 20mg)을 넣어 보세요.</p>';return}
+var ws=v.toLowerCase().split(/\s+/).filter(Boolean);fetch('/search.json').then(function(r){return r.json()}).then(function(D){
+var hit=D.filter(function(e){var h=nz(e.n+' '+(e.s||'')+' '+(e.k||''));return ws.every(function(w){return h.indexOf(nz(w))>=0})});
+hit.sort(function(a,b){var an=nz(a.n).indexOf(nz(ws[0])),bn=nz(b.n).indexOf(nz(ws[0]));return (O.indexOf(a.t)-O.indexOf(b.t))||((an<0)-(bn<0))});
+if(!hit.length){out.innerHTML='<p class=note>찾는 결과가 없습니다. 성분 이름 하나로 다시 찾아보세요.</p>';return}
+var g={};hit.forEach(function(e){(g[e.t]=g[e.t]||[]).push(e)});var h='<p class=note>'+hit.length+'개 찾음</p>';
+O.forEach(function(t){if(!g[t])return;h+='<h2>'+T[t]+' <small>'+g[t].length+'</small></h2><ul class=srl>'+g[t].slice(0,t=='x'?40:20).map(function(e){
+var ext=/^https?:/.test(e.u);return '<li><a href="'+e.u+'"'+(ext?' rel="sponsored nofollow noopener" target="_blank"':'')+'><b>'+e.n.replace(/</g,'&lt;')+'</b>'+(e.s?'<small>'+e.s.replace(/</g,'&lt;')+'</small>':'')+(t=='x'?'<em>쿠팡에서 보기 ›</em>':'')+'</a></li>'}).join('')+'</ul>'});
+out.innerHTML=h})}
+if(inp){inp.addEventListener('input',function(){clearTimeout(window._st);window._st=setTimeout(run,200)})}run()})()</script>
+<style>.sbx{display:flex;gap:6px;margin:8px 0 14px}.sbx input{flex:1;font-size:16px;padding:11px 12px;border:2px solid #141414;border-radius:12px}.srl{list-style:none;padding:0;margin:0 0 10px}
+.srl li a{display:block;padding:10px 12px;border-bottom:1px solid #eee;text-decoration:none;color:inherit}.srl b{display:block;font-size:15px}.srl small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.srl em{font-style:normal;font-size:12px;color:#00704A}</style>"""
+
+
+def search_index(c: dict, cat: dict, res: dict) -> list[dict]:
+    E = []
+    for g in c.get("guides") or []:
+        E.append({"t": "g", "n": f"{g['name']} 고르는 법", "s": g.get("aka", ""), "u": f"/guide/{g['slug']}/", "k": " ".join([*(g.get("match") or []), *(g.get("keywords") or [])])})
+    eps = [e for v in (res or {}).values() if isinstance(v, list) for e in v]  # load_research: {성분: [에피소드]}
+    for e in eps:
+        E.append({"t": "r", "n": e["question"], "s": rfix(e.get("answer", ""))[:90], "u": f"/research/{e['ingredient']}/#{e['slug']}", "k": e.get("key", "") + " " + e.get("ingredient", "")})
+    try:
+        papers = json.loads(RES.read_text(encoding="utf-8")).get("papers", [])
+    except Exception:
+        papers = []
+    shown = {e["slug"]: e["ingredient"] for e in eps}
+    for pp in papers:
+        if not pp.get("pmid") and not any(x in shown for x in pp.get("episodes", [])):
+            continue
+        ep = next((x for x in pp.get("episodes", []) if x in shown), None)
+        u = f"/research/{shown[ep]}/#{ep}" if ep else f"https://pubmed.ncbi.nlm.nih.gov/{pp['pmid']}/"
+        E.append({"t": "pp", "n": pp["study"], "s": " · ".join(pp.get("results", []))[:90], "u": u, "k": pp.get("population", "")})
+    shop = load_shop()
+    for gr in shop.get("groups") or []:
+        E.append({"t": "c", "n": f"{gr['name']} 영양제", "s": f"성분 {len(gr['ingredients'])}종", "u": f"/shop/{gr['slug']}/", "k": " ".join(i["name"] for i in gr["ingredients"])})
+        for k, i in enumerate(gr["ingredients"]):
+            E.append({"t": "i", "n": i["name"], "s": f"{gr['name']} · 제품 {len(i['items'])}개", "u": f"/shop/{gr['slug']}/#i{k}", "k": " ".join(i.get("aliases", []))})
+    try:
+        picks = json.loads(PICKS.read_text(encoding="utf-8"))
+    except Exception:
+        picks = {}
+    for slug, d in picks.items():
+        if d.get("items"):
+            E.append({"t": "p", "n": d["title"], "s": d.get("point", ""), "u": f"/p/{slug}/", "k": " ".join(x["name"] for x in d["items"][:6])})
+    seen = set()
+    for g, items in (cat.get("products") or {}).items():
+        for p_ in items:
+            if p_["url"] not in seen:
+                seen.add(p_["url"]); E.append({"t": "x", "n": p_["name"], "s": f"{p_['price']:,}원" if p_.get("price") else "", "u": p_["url"], "k": g})
+    for gr in shop.get("groups") or []:
+        for i in gr["ingredients"]:
+            for p_ in i["items"]:
+                if p_["url"] not in seen:
+                    seen.add(p_["url"]); E.append({"t": "x", "n": p_["name"], "s": " · ".join(x for x in (p_.get("brand"), p_.get("form")) if x), "u": p_["url"], "k": i["name"] + " " + " ".join(i.get("aliases", []))})
+    return E
 
 
 def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[str, str]:
@@ -1076,12 +1138,18 @@ def build(c: dict, cat: dict, out: Path) -> int:
             '<div class="qq" data-step="2" hidden><p><b>2</b> 지금 드시는 약이 있나요?</p><div class="qo two"><button type="button" data-a="y">예</button><button type="button" data-a="n">아니요</button></div></div>'
             '<div class="qq" data-step="3" hidden><p><b>3</b> 무엇을 먼저 보시나요?</p><div class="qo q3"></div></div>'
             '<div class="qr" hidden></div></section>']
+    # 12-02 운영자 "홈 화면에 전체 제품 업데이트가 안됐어": 전체 제품(분류 12개) 칸을 설문 바로 아래, 첫 화면 가까이에
+    _sg = load_shop().get("groups") or []
+    if _sg:
+        n_shop = len({p["url"] for g_ in _sg for i in g_["ingredients"] for p in i["items"]})
+        home.append(f'<h2 class="sec" id="all">영양제 전체 제품 {n_shop}개<small>분류를 누르면 성분별로 모아 보여 드립니다</small></h2><div class="sg">'
+                    + "".join(f'<a href="shop/{g_["slug"]}/"><b>{esc(g_["name"])}</b><small>제품 {len({p["url"] for i in g_["ingredients"] for p in i["items"]})}개 · '
+                              f'{esc(", ".join(i["name"] for i in g_["ingredients"][:3]))}</small></a>' for g_ in _sg)
+                    + f'</div><p class="cta"><a class="btn" href="shop/">전체 제품 {n_shop}개 한눈에 보기 ›</a></p>{SHOP_CSS}')
     if rows:
         home.append('<div id="hm-trend" hidden></div>')
         home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>')
-        n_shop = len({p["url"] for g_ in load_shop().get("groups") or [] for i in g_["ingredients"] for p in i["items"]})
-        if n_shop:
-            home.append(f'<p class="cta"><a class="btn" href="shop/">영양제 전체 제품 {n_shop}개 보기 ›</a></p>')
+
     home.append(cm_box("home"))
     home.append(QUIZ_JS)
     w("index.html", page(c, cat, f"{c['name']} — {c['tagline']}", "".join(home), "", "오메가3·루테인·밀크씨슬·홍삼 등 영양제의 식약처 인정 기능성, 하루 섭취량, 섭취 시 주의사항을 성분별로 정리한 가이드.", "home",
@@ -1112,6 +1180,10 @@ def build(c: dict, cat: dict, out: Path) -> int:
     research_pages(c, cat, res, base, org, w, lastmod)
     n_shop = shop_pages(c, cat, w, lastmod, today)
     n_post = post_pages(c, cat, w)
+    sidx = search_index(c, cat, res)
+    (out / "search.json").write_text(json.dumps(sidx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    w("search/index.html", page(c, cat, f"검색 | {c['name']}", '<h1 class="t">통합 검색</h1><form class="sbx" action="./" role="search" onsubmit="return false"><input id="sq" name="q" type="search" placeholder="제품·성분·논문·질문" autofocus></form><div id="sr"></div>'
+                                + '<p class="note">제품 링크는 쿠팡 파트너스 링크이며 추천·보증이 아닙니다.</p>' + SEARCH_JS, "search/", "건강몰 제품·성분·논문 통합 검색", "", noindex=True))
     naver_page(c, cat, w, Path(__file__).resolve().parent.parent)
     # 베스트(상품만 있는 페이지 — 검색 색인 제외)
     if best:
@@ -1135,7 +1207,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
     w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
-    print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} · 글 맞춤 {n_post} → {out}")
+    print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} · 글 맞춤 {n_post} · 검색 {len(sidx)} → {out}")
     return 0
 
 

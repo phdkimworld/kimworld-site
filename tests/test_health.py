@@ -109,6 +109,10 @@ def main() -> int:
             _si = (_o / "shop/index.html").read_text(encoding="utf-8")
             _sp = (_o / f"shop/{hb.load_shop()['groups'][0]['slug']}/index.html").read_text(encoding="utf-8")
             assert "전체 제품" in _si and 'rel="sponsored nofollow noopener"' in _sp and "추천·보증이 아닙니다" in _sp
+        # 12-02 통합 검색: 색인·검색 페이지·머리말 검색창
+        _ix = json.loads((_o / "search.json").read_text(encoding="utf-8"))
+        assert {"g", "x"} <= {e["t"] for e in _ix} and all(e.get("n") and e.get("u") for e in _ix)
+        assert 'id="sq"' in (_o / "search/index.html").read_text(encoding="utf-8") and 'class="hs"' in (_o / "index.html").read_text(encoding="utf-8")
     print("health ok")
     return 0
 
