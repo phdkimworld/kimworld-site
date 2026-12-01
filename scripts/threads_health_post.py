@@ -37,6 +37,38 @@ def pub(text, reply_to=None, topic=None, image=None):
     return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
 
 
+def url_ok(text, wait=300):
+    """12-01 결말 글 링크 첨부 실패(HTTP 400 invalid link attachment, 사이트 배포 중으로 추정) → 링크가 열릴 때까지 최대 5분 기다림."""
+    m = re.search(r"https?://\S+", text)
+    if not m:
+        return True
+    end = time.time() + wait
+    while True:
+        try:
+            req = urllib.request.Request(m.group(0), headers={"User-Agent": "facebookexternalhit/1.1"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                if r.status == 200:
+                    return True
+        except Exception:
+            pass
+        if time.time() > end:
+            print("::warning::링크가 5분 동안 열리지 않음 — 그래도 시도"); return False
+        time.sleep(20)
+
+
+def pub_retry(text, **kw):
+    """링크 첨부 오류·일시 오류(400 subcode 4279047, 5xx)는 30초·90초·3분 뒤 다시 시도. 그래도 안 되면 예외를 그대로 올림."""
+    for i, wait in enumerate((30, 90, 180, None)):
+        try:
+            return pub(text, **kw)
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")[:300]
+            again = e.code >= 500 or "4279047" in body or "link attachment" in body.lower() or '"is_transient":true' in body
+            if not again or wait is None:
+                raise urllib.error.HTTPError(e.url, e.code, body, e.hdrs, None)
+            print(f"::warning::게시 일시 실패 HTTP {e.code} — {wait}초 뒤 다시({i + 1}/3)"); time.sleep(wait)
+
+
 def find_existing(text, parts):
     """최근 내 글 중 원글이 같은 것이 있으면 (원글 id, 이미 단 이어지는 글 id 목록[순서대로])."""
     r = call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 15})
@@ -103,9 +135,9 @@ def main():
             done_parts = []
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
-            time.sleep(6); prev = pub(p, reply_to=prev); ids.append(prev)
+            time.sleep(6); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
     except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", "replace")[:300]
+        body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
     fc = None
     if x.get("first_comment"):

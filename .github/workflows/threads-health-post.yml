@@ -21,7 +21,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     env:
       DRKIM_THREADS_ACCESS_TOKEN: ${{ secrets.DRKIM_THREADS_ACCESS_TOKEN }}
       DELETE_SLUG: ${{ github.event.inputs.delete_slug }}
@@ -32,7 +32,12 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
-      - run: CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_post.py
+      # 12-01 운영자 "쓰레드 짤렸어 … 이런 일 없게": 중간 실패면 5분 뒤 한 번 더(같은 원글이 있으면 빠진 이어지는 글만 단다)
+      - run: |
+          CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_post.py && exit 0
+          [ -n "$DELETE_SLUG" ] && exit 1
+          echo "::warning::게시 중간 실패 — 5분 뒤 이어 달기"; sleep 300
+          CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_post.py
       - name: Commit
         if: always()
         run: |
