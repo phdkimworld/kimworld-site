@@ -2179,6 +2179,8 @@ export const HEALTH_SLOTS_KST = {
   // 12-01 운영자 "모든 플랫폼 댓글 답변 맡아서 해": 20분마다 Threads·유튜브·인스타 댓글 확인(GitHub 예약은 하루 3번만 돌았음)
   "threads-health-inbox.yml": { inputs: {}, every: [5, 25, 45] },
   "health-comments.yml": { inputs: { mode: "run" }, every: [15, 35, 55] },
+  // 12-02 운영자 "쿠팡 api로 제품군 꾸준히 업데이트 하여 주제 다각화": 건강식품 베스트·후보 성분 하루 2번
+  "coupang-health-trends.yml": { inputs: {}, at: ["05:31", "17:31"] },
 };
 export function slotJobs(ms) {
   const d = new Date(ms + 9 * 3600 * 1000);

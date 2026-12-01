@@ -1,0 +1,35 @@
+name: Coupang health trends (건강식품 흐름 — 주제 다각화)
+
+# 12-02 운영자 "쿠팡 api로 제품군 꾸준히 업데이트 하여 주제 다각화 할 수 있도록". 정시 실행은 워커 1분 크론(worker/src/index.js HEALTH_SLOTS_KST).
+# 베스트 카테고리 1회 + 몰 밖 후보 성분 검색 1회(검색 API 시간당 10회 공용 상한). 키는 출력하지 않는다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coupang-health-trends
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+      COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml
+      - run: CHANGED_FILE=/tmp/changed.txt python scripts/coupang_health_trends.py
+      - name: Commit
+        if: always()
+        run: |
+          [ -s /tmp/changed.txt ] || { echo "바뀐 기록 없음"; exit 0; }
+          python scripts/llm.py commit -m "쿠팡 건강식품 흐름 $(TZ=Asia/Seoul date '+%m-%d %H:%M') KST" $(cat /tmp/changed.txt)
