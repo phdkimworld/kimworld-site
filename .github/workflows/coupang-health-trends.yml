@@ -4,6 +4,11 @@ name: Coupang health trends (건강식품 흐름 — 주제 다각화)
 # 베스트 카테고리 1회 + 몰 밖 후보 성분 검색 1회(검색 API 시간당 10회 공용 상한). 키는 출력하지 않는다.
 on:
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "1 이면 카테고리 번호 찾기만(게시·기록 없음)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -19,6 +24,7 @@ jobs:
     env:
       COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
       COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      PROBE: ${{ inputs.probe }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

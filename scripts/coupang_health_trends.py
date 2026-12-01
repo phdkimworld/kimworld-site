@@ -11,13 +11,14 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from coupang_sync import DOMAIN, authorization, parse, search  # noqa: E402
 
 OUT = ROOT / "social/health_trends"
-BEST = "/v2/providers/affiliate_open_api/apis/openapi/products/bestcategories/1024"
+BEST_BASE = "/v2/providers/affiliate_open_api/apis/openapi/products/bestcategories/"
+CAT = os.environ.get("COUPANG_HEALTH_CATEGORY", "")  # 12-02: 1024 는 신선식품이었음 → probe 로 건강식품 번호를 찾아 data/coupang_health.json 에 적는다
 # 성분 사전: 이름 → 상품명에서 찾을 말. mall 은 health.yaml 가이드 slug(있으면).
 ING = {
     "오메가3": (r"오메가\s?3|알티지|rTG|EPA|DHA", "omega3"), "크릴오일": (r"크릴", None), "루테인": (r"루테인|지아잔틴|마리골드", "lutein"),
     "밀크씨슬": (r"밀크\s?씨슬|실리마린", "milk-thistle"), "코엔자임Q10": (r"코엔자임|코큐텐|Q10|유비퀴놀", "coq10"),
     "쏘팔메토": (r"쏘팔메토|소팔메토|로르산", "saw-palmetto"), "홍삼": (r"홍삼|진세노|인삼", "red-ginseng"),
-    "유산균": (r"유산균|프로바이오|락토|비피더스|프리바이오", "probiotics"), "마그네슘": (r"마그네슘", "magnesium"),
+    "유산균": (r"유산균|프로바이오|락토바실|락토핏|비피더스|프리바이오", "probiotics"), "마그네슘": (r"마그네슘", "magnesium"),
     "비타민D": (r"비타민\s?D|비타민디", "vitamin-d"), "비타민C": (r"비타민\s?C|비타민씨", "vitamin-c"),
     "비타민B": (r"비타민\s?B|비타민비|활성비타민|벤포티아민", None), "종합비타민": (r"종합비타민|멀티비타민|멀티 비타민", None),
     "아연": (r"아연", None), "철분": (r"철분|헴철", None), "칼슘": (r"칼슘", None), "엽산": (r"엽산", None),
@@ -34,10 +35,12 @@ def ings(name):
     return [k for k, (rx, _) in ING.items() if re.search(rx, name, re.I)]
 
 
-def best(access, secret):
-    q = urllib.parse.urlencode({"limit": 100, "subId": "hmtrend"})
-    req = urllib.request.Request(f"{DOMAIN}{BEST}?{q}", headers={
-        "Authorization": authorization("GET", BEST, q, access, secret, dt.datetime.now(dt.timezone.utc)), "Content-Type": "application/json;charset=UTF-8"})
+def best(access, secret, cat=None, limit=100):
+    cat = cat or CAT or json.loads((ROOT / "data/coupang_health.json").read_text()).get("category", "")
+    path = BEST_BASE + str(cat)
+    q = urllib.parse.urlencode({"limit": limit, "subId": "hmtrend"})
+    req = urllib.request.Request(f"{DOMAIN}{path}?{q}", headers={
+        "Authorization": authorization("GET", path, q, access, secret, dt.datetime.now(dt.timezone.utc)), "Content-Type": "application/json;charset=UTF-8"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return parse(json.loads(r.read().decode("utf-8")))
 
@@ -46,6 +49,15 @@ def main():
     a, s = os.environ.get("COUPANG_ACCESS_KEY", ""), os.environ.get("COUPANG_SECRET_KEY", "")
     if not (a and s):
         print("::notice::쿠팡 키 없음 — 건너뜀"); return 0
+    if os.environ.get("PROBE"):  # 카테고리 번호마다 앞 5개 상품명과 영양제 성분 비율만 주석으로(키·서명 출력 없음)
+        for c in range(1001, 1036):
+            try:
+                xs = best(a, s, c, 20)
+                hit = sum(1 for x in xs if ings(x["name"]))
+                print(f"::notice::cat {c} 성분 {hit}/{len(xs)}: " + " / ".join(x["name"][:22] for x in xs[:5]))
+            except Exception as e:
+                print(f"cat {c} 실패 {type(e).__name__}")
+        return 0
     OUT.mkdir(parents=True, exist_ok=True)
     lp = OUT / "latest.json"; latest = json.loads(lp.read_text()) if lp.exists() else {}
     now = dt.datetime.now(dt.timezone.utc); kst = (now + dt.timedelta(hours=9)).strftime("%Y-%m-%d")
