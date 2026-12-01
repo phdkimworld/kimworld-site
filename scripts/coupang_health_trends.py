@@ -50,6 +50,24 @@ def best(access, secret, cat=None, limit=100):
         return parse(json.loads(r.read().decode("utf-8")))
 
 
+# 12-02 카테고리 점검(1001~1035) 결과 영양제 카테고리가 없음(식품 1012·1024 는 신선식품) → 일반 영양제 검색어를 돌아가며 2개씩
+GENERAL = ["영양제", "건강기능식품", "남성 영양제", "여성 영양제", "중년 영양제", "피로 영양제", "관절 영양제", "눈 영양제", "간 영양제",
+           "장 건강 영양제", "수면 영양제", "혈관 영양제", "뼈 영양제", "면역 영양제", "다이어트 영양제", "부모님 영양제 선물"]
+
+
+def general(access, secret, seen, n=2):
+    order = sorted(GENERAL, key=lambda q: seen.get(q, ""))[:n]
+    rows = []
+    for q in order:
+        try:
+            for i, x in enumerate(search(q, "hmtrend", 10, access, secret)):
+                rows.append({"q": q, "rank": i + 1, "name": x["name"][:80], "price": x["price"], "rocket": x["rocket"], "ings": ings(x["name"])})
+            seen[q] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+        except Exception as e:
+            print(f"::warning::검색 실패 {q} {type(e).__name__}")
+    return rows
+
+
 def main():
     a, s = os.environ.get("COUPANG_ACCESS_KEY", ""), os.environ.get("COUPANG_SECRET_KEY", "")
     if not (a and s):
@@ -66,12 +84,15 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     lp = OUT / "latest.json"; latest = json.loads(lp.read_text()) if lp.exists() else {}
     now = dt.datetime.now(dt.timezone.utc); kst = (now + dt.timedelta(hours=9)).strftime("%Y-%m-%d")
-    try:
-        items = best(a, s)
-    except Exception as e:
-        print(f"::warning::베스트 카테고리 실패 {type(e).__name__}"); items = []
-    if items:
-        rows = [{"rank": i + 1, "name": x["name"][:80], "price": x["price"], "rocket": x["rocket"], "ings": ings(x["name"])} for i, x in enumerate(items)]
+    gseen = latest.get("general_seen", {})
+    new = general(a, s, gseen)
+    latest["general_seen"] = gseen
+    if new:
+        # 최근 7일 검색 결과를 모아 표로(같은 검색어는 새 결과로 바꿈)
+        keep = [r for r in latest.get("best", []) if r.get("q") and r["q"] not in {x["q"] for x in new} and r.get("at", "") >= (now - dt.timedelta(days=7)).isoformat()]
+        for r in new:
+            r["at"] = now.isoformat(timespec="minutes")
+        rows = keep + new
         counts = {}
         for r in rows:
             for k in r["ings"]:
@@ -80,8 +101,9 @@ def main():
         hp = OUT / "history.json"; hist = json.loads(hp.read_text()) if hp.exists() else {}
         hist[kst] = latest["counts"]
         hist = dict(sorted(hist.items())[-90:]); hp.write_text(json.dumps(hist, ensure_ascii=False, indent=0) + "\n")
-        print(f"베스트 {len(rows)}개 · 성분 상위 {list(latest['counts'].items())[:6]}")
-    # 몰 밖 후보 성분 하나 검색(가장 오래전에 본 것부터)
+        print(f"검색 {[x['q'] for x in new[:1]] + [new[-1]['q']]} · 모은 상품 {len(rows)}개 · 성분 상위 {list(latest['counts'].items())[:6]}")
+    # 몰 밖 후보 성분 하나 검색(가장 오래전에 본 것부터) — 검색 3회/실행, 하루 2번
+
     seen = latest.get("search", {})
     cands = sorted([k for k, (_, m) in ING.items() if not m], key=lambda k: seen.get(k, {}).get("at", ""))
     if cands:
