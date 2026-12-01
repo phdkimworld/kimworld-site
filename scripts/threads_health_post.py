@@ -69,6 +69,28 @@ def pub_retry(text, **kw):
             print(f"::warning::게시 일시 실패 HTTP {e.code} — {wait}초 뒤 다시({i + 1}/3)"); time.sleep(wait)
 
 
+def preflight(parts, tries=5, wait=60):
+    """12-02 운영자 "링크 문제 올리기 전에 사전 점검해": 원글을 올리기 전에 링크가 든 글을 미리 점검한다.
+    ① 주소가 열리는지(최대 5분) ② Threads 에 게시하지 않는 컨테이너만 만들어 링크 첨부가 받아들여지는지 — 실패면 1분씩 기다려 다시(최대 5번).
+    그래도 안 되면 False → 원글을 올리지 않는다(타래가 중간에 끊기지 않게). 컨테이너는 게시하지 않으면 공개되지 않는다."""
+    for p in [p for p in parts if re.search(r"https?://", p)]:
+        if not url_ok(p):
+            return False
+        for i in range(tries):
+            try:
+                call("POST", "me/threads", {"media_type": "TEXT", "text": p})
+                break
+            except urllib.error.HTTPError as e:
+                body = e.read().decode("utf-8", "replace")[:300]
+                bad_link = "4279047" in body or "link attachment" in body.lower()
+                if not bad_link and e.code < 500:
+                    print(f"::warning::사전 점검 중 다른 오류 HTTP {e.code} — 링크 문제는 아님, 게시 진행: {body[:120]}"); break
+                print(f"::warning::사전 점검: 링크 첨부 거절(HTTP {e.code}) — {wait}초 뒤 다시({i + 1}/{tries})"); time.sleep(wait)
+        else:
+            print("::error::사전 점검: 링크 첨부가 계속 거절됨 — 원글을 올리지 않음"); return False
+    return True
+
+
 def find_existing(text, parts):
     """최근 내 글 중 원글이 같은 것이 있으면 (원글 id, 이미 단 이어지는 글 id 목록[순서대로])."""
     r = call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 15})
@@ -114,7 +136,7 @@ def main():
     direct = os.environ.get("STORY_JSON", "").strip()
     if direct:
         try:
-            q = [dict(json.loads(direct), src="comment")]
+            q = [dict({"src": "now"}, **json.loads(direct))]  # 댓글 후속은 story_json 에 src="comment"(hw_threads_story now 가 넣음)
         except Exception:
             print("::error::story_json 이 JSON 이 아님"); return 1
         if not re.fullmatch(r"[a-z0-9-]{3,60}", q[0].get("slug", "")):
@@ -146,6 +168,10 @@ def main():
     # 11-30: 이어지는 글 4개로 늘린 뒤 중간 실패(원글만 올라가고 기록 없음)가 나옴 → 같은 원글이 이미 있으면 이어서 단다, 실패하면 이유를 주석으로
     try:
         root, done_parts = find_existing(text, parts)
+        if not root and not preflight(parts):
+            if not direct:
+                q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{Q.relative_to(ROOT)}\n")
+            print(f"::error::{x.get('slug')} 링크 사전 점검 실패 — 이번 칸은 건너뜀" + ("" if direct else "(대기열 맨 뒤로)")); return 1
         if root:
             print(f"::warning::{x.get('slug')} 원글이 이미 있음({root}) — 빠진 이어지는 글 {len(parts) - len(done_parts)}개만 단다")
         else:
