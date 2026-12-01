@@ -1,39 +1,39 @@
 {
- "at": "2026-12-01T15:33+00:00",
+ "at": "2026-12-01T21:47+00:00",
  "posts": [
   {
    "id": "18115907549236049",
    "at": "2026-12-01T02:39",
    "hook": "노벨상을 두 번 받은 과학자가 비타민C를 매일 수천 mg씩 먹으라고 권했습니다.",
-   "views": 9034,
-   "likes": 16,
-   "replies": 6,
+   "views": 11313,
+   "likes": 20,
+   "replies": 17,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "slug": "pauling-story",
-   "their_replies": 4,
-   "score": 9474
+   "their_replies": 15,
+   "score": 12163
   },
   {
    "id": "18105505997542719",
    "at": "2026-12-01T06:43",
    "hook": "연구진이 건강한 어르신 50명에게 똑같은 비타민D를 똑같은 양만큼 드렸습니다.",
-   "views": 2917,
-   "likes": 3,
+   "views": 3225,
+   "likes": 4,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "slug": "vitd-story",
    "their_replies": 0,
-   "score": 2977
+   "score": 3305
   },
   {
    "id": "17914913757665126",
    "at": "2026-12-01T05:13",
    "hook": "미국에서만 200만 명 넘는 남성이 먹던 전립선 영양제가 있었습니다.",
-   "views": 2129,
+   "views": 2274,
    "likes": 4,
    "replies": 4,
    "reposts": 0,
@@ -41,27 +41,27 @@
    "shares": 0,
    "slug": "sawpalmetto-story",
    "their_replies": 0,
-   "score": 2209
+   "score": 2354
   },
   {
    "id": "18057435047748446",
    "at": "2026-12-01T08:21",
    "hook": "1990년대, 과학자들은 알약 하나로 폐암을 줄일 수 있다고 믿었습니다.",
-   "views": 1379,
+   "views": 1596,
    "likes": 2,
-   "replies": 5,
+   "replies": 7,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "slug": "betacarotene-story",
-   "their_replies": 1,
-   "score": 1449
+   "their_replies": 3,
+   "score": 1726
   },
   {
    "id": "18120805745324425",
    "at": "2026-12-01T10:04",
    "hook": "2001년, 눈 영양제 한 알이 노인 시력 질환의 진행 위험을 약 25% 낮췄습니다.",
-   "views": 1291,
+   "views": 1428,
    "likes": 2,
    "replies": 4,
    "reposts": 0,
@@ -69,27 +69,69 @@
    "shares": 1,
    "slug": "areds2-story",
    "their_replies": 0,
-   "score": 1381
+   "score": 1518
   },
   {
-   "id": "18396953812228983",
-   "at": "2026-11-27T11:34",
-   "hook": "코엔자임Q10은 나이가 들수록 줄어든다는 말이 있습니다.",
-   "views": 831,
-   "likes": 3,
+   "id": "18031287608698317",
+   "at": "2026-12-01T16:08",
+   "hook": "1996년, 미국 국립보건원 연구진은 건강한 자원자 7명을 넉 달 넘게 병원에 머물게 했습니다.",
+   "views": 1130,
+   "likes": 1,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitc-megadose-iv-story",
+   "their_replies": 0,
+   "score": 1150
+  },
+  {
+   "id": "18102885773427324",
+   "at": "2026-12-01T19:46",
+   "hook": "미국 연구진이 무릎이 아픈 사람 1,583명을 모았습니다.",
+   "views": 1129,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "glucosamine-gait-story",
+   "their_replies": 1,
+   "score": 1199
+  },
+  {
+   "id": "18129398824912096",
+   "at": "2026-12-01T20:39",
+   "hook": "먹은 콜라겐은 위에서 다 분해돼 아미노산이 될 뿐이라는 말이 있습니다.",
+   "views": 668,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "collagen-peptide-story",
+   "their_replies": 0,
+   "score": 668
+  },
+  {
+   "id": "17921050623544870",
+   "at": "2026-12-01T13:54",
+   "hook": "항생제를 먹을 때 유산균을 같이 먹으면 정말 탈이 덜 날까요.",
+   "views": 630,
+   "likes": 2,
    "replies": 6,
    "reposts": 0,
-   "quotes": 1,
+   "quotes": 0,
    "shares": 0,
-   "slug": null,
-   "their_replies": 6,
-   "score": 1121
+   "slug": "probiotics-antibiotic-story",
+   "their_replies": 2,
+   "score": 730
   },
   {
    "id": "18104937404183764",
    "at": "2026-12-01T12:56",
    "hook": "1970년대, 과학자 라이너스 폴링은 감기를 막겠다며 비타민C를 많이 먹으라고 권했습니다.",
-   "views": 494,
+   "views": 613,
    "likes": 1,
    "replies": 4,
    "reposts": 0,
@@ -97,27 +139,13 @@
    "shares": 0,
    "slug": "vitc-kidney-story",
    "their_replies": 0,
-   "score": 514
-  },
-  {
-   "id": "17921050623544870",
-   "at": "2026-12-01T13:54",
-   "hook": "항생제를 먹을 때 유산균을 같이 먹으면 정말 탈이 덜 날까요.",
-   "views": 490,
-   "likes": 2,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "probiotics-antibiotic-story",
-   "their_replies": 0,
-   "score": 530
+   "score": 633
   },
   {
    "id": "18343915363258928",
    "at": "2026-12-01T02:36",
    "hook": "비타민C 1,000mg 한 알을 아침에 한 번에 드신다면, 상당 부분은 소변으로 나갑니다.",
-   "views": 421,
+   "views": 517,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -125,7 +153,7 @@
    "shares": 0,
    "slug": "vitc-split-v2",
    "their_replies": 0,
-   "score": 421
+   "score": 517
   },
   {
    "id": "18134046895699377",
@@ -142,6 +170,20 @@
    "score": 621
   },
   {
+   "id": "18081306014769455",
+   "at": "2026-12-01T16:05",
+   "hook": "1981년, 영국의 리처드 피토 연구진은 채소를 많이 먹는 사람에게서 암이 적다는 숫자를 들여다보고 있었습니",
+   "views": 399,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "betacarotene-food-pill-story",
+   "their_replies": 0,
+   "score": 399
+  },
+  {
    "id": "18128718916915556",
    "at": "2026-11-27T15:11",
    "hook": "마그네슘 뒷면의 '산화마그네슘 ○○mg'.",
@@ -156,10 +198,24 @@
    "score": 576
   },
   {
+   "id": "18122078318052425",
+   "at": "2026-12-01T18:02",
+   "hook": "1998년, 인도 연구진은 건강한 자원자에게 강황의 노란 성분 커큐민 2g을 먹게 했습니다.",
+   "views": 362,
+   "likes": 0,
+   "replies": 6,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-absorption-story",
+   "their_replies": 2,
+   "score": 422
+  },
+  {
    "id": "18019467114003170",
    "at": "2026-11-29T13:55",
    "hook": "영양제, 이렇게 드시면 손해입니다.",
-   "views": 330,
+   "views": 343,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -167,13 +223,13 @@
    "shares": 0,
    "slug": null,
    "their_replies": 4,
-   "score": 450
+   "score": 463
   },
   {
    "id": "17995533954117772",
    "at": "2026-11-28T19:56",
    "hook": "비타민D는 많이 먹을수록 좋다고 생각하기 쉽습니다. 그러나 여러 제품을 함께 먹으면 총량이 늘어날 수 있습니",
-   "views": 304,
+   "views": 307,
    "likes": 0,
    "replies": 8,
    "reposts": 1,
@@ -181,13 +237,13 @@
    "shares": 0,
    "slug": "vitd-efficacy-search",
    "their_replies": 2,
-   "score": 414
+   "score": 417
   },
   {
    "id": "18444063598176930",
    "at": "2026-11-30T14:12",
    "hook": "오메가3를 하루 2,000mg 먹겠다고 1,000mg 캡슐을 두 알 먹으면, 실제로는 1,100mg쯤 먹는 ",
-   "views": 180,
+   "views": 182,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -195,27 +251,13 @@
    "shares": 0,
    "slug": "omega3-pick-v2",
    "their_replies": 0,
-   "score": 180
-  },
-  {
-   "id": "18059955266804148",
-   "at": "2026-11-26T18:09",
-   "hook": "오메가3 통 앞면의 '1,000mg'.",
-   "views": 170,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 5,
-   "score": 320
+   "score": 182
   },
   {
    "id": "18095552630230647",
    "at": "2026-12-01T03:55",
    "hook": "약국과 마트에서 가장 많이 팔리는 마그네슘은 값이 싸고 숫자도 큽니다.",
-   "views": 160,
+   "views": 179,
    "likes": 1,
    "replies": 4,
    "reposts": 0,
@@ -223,7 +265,21 @@
    "shares": 0,
    "slug": "mg-story",
    "their_replies": 0,
-   "score": 180
+   "score": 199
+  },
+  {
+   "id": "17894093334619265",
+   "at": "2026-12-01T03:24",
+   "hook": "1908년 노벨상을 받은 한 과학자가 불가리아 시골 노인들을 보고 한 가지를 확신했습니다.",
+   "views": 149,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "probiotics-story",
+   "their_replies": 0,
+   "score": 149
   },
   {
    "id": "18110536211369808",
@@ -238,20 +294,6 @@
    "slug": null,
    "their_replies": 6,
    "score": 329
-  },
-  {
-   "id": "17894093334619265",
-   "at": "2026-12-01T03:24",
-   "hook": "1908년 노벨상을 받은 한 과학자가 불가리아 시골 노인들을 보고 한 가지를 확신했습니다.",
-   "views": 147,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "probiotics-story",
-   "their_replies": 0,
-   "score": 147
   },
   {
    "id": "17904421182610453",
@@ -310,20 +352,6 @@
    "score": 136
   },
   {
-   "id": "18206624563332768",
-   "at": "2026-11-27T12:09",
-   "hook": "코엔자임Q10을 고를 때 가장 많이 놓치는 부분은 단위입니다.",
-   "views": 114,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 0,
-   "score": 114
-  },
-  {
    "id": "18378372832213067",
    "at": "2026-11-29T06:12",
    "hook": "마그네슘, 밥만 잘 먹으면 충분할까요?",
@@ -341,7 +369,7 @@
    "id": "18505404949097779",
    "at": "2026-11-29T03:34",
    "hook": "비타민C, 많이 드실수록 좋다고 생각하시나요?",
-   "views": 80,
+   "views": 81,
    "likes": 0,
    "replies": 7,
    "reposts": 0,
@@ -349,7 +377,7 @@
    "shares": 0,
    "slug": null,
    "their_replies": 7,
-   "score": 290
+   "score": 291
   },
   {
    "id": "18018751268966756",
@@ -394,6 +422,20 @@
    "score": 253
   },
   {
+   "id": "18005752004813712",
+   "at": "2026-11-30T23:14",
+   "hook": "부모님께 영양제를 선물하면, 이미 드시는 종합비타민과 같은 성분이 두 번 들어가기 쉽다.",
+   "views": 51,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "gift-3check",
+   "their_replies": 0,
+   "score": 51
+  },
+  {
    "id": "18110779880192999",
    "at": "2026-11-29T07:19",
    "hook": "겨울엔 햇볕만으로 비타민D가 충분할까요?",
@@ -422,20 +464,6 @@
    "score": 51
   },
   {
-   "id": "18005752004813712",
-   "at": "2026-11-30T23:14",
-   "hook": "부모님께 영양제를 선물하면, 이미 드시는 종합비타민과 같은 성분이 두 번 들어가기 쉽다.",
-   "views": 49,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "gift-3check",
-   "their_replies": 0,
-   "score": 49
-  },
-  {
    "id": "17995109453859614",
    "at": "2026-11-30T03:43",
    "hook": "오메가3 통에 크게 적힌 '1,000mg', 전부 오메가3가 아닙니다.",
@@ -453,7 +481,7 @@
    "id": "18084108047560104",
    "at": "2026-11-30T06:10",
    "hook": "철분제와 칼슘, 꼭 따로 드셔야 할까요?",
-   "views": 44,
+   "views": 45,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -461,7 +489,7 @@
    "shares": 0,
    "slug": "ca-fe-grow",
    "their_replies": 0,
-   "score": 44
+   "score": 45
   },
   {
    "id": "18340679335263498",
@@ -506,20 +534,6 @@
    "score": 33
   },
   {
-   "id": "17926344543448544",
-   "at": "2026-11-26T12:51",
-   "hook": "홍삼 선물 고를 때 다들 '6년근'부터 보시죠.",
-   "views": 31,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 1,
-   "score": 61
-  },
-  {
    "id": "18102672266677738",
    "at": "2026-11-27T15:16",
    "hook": "영양제를 고를 때 앞면과 뒷면 중 어디를 먼저 보십니까?",
@@ -532,20 +546,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 28
-  },
-  {
-   "id": "18478715917186820",
-   "at": "2026-11-26T13:14",
-   "hook": "밀크씨슬 살 때 앞면 숫자만 보고 샀다면 한 번 뒤집어 봐 🔍",
-   "views": 27,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 2,
-   "score": 87
   },
   {
    "id": "17912765541585267",
