@@ -479,23 +479,30 @@ QUIZ_JS = r"""<style>.qz{margin:14px 0 10px;padding:18px 16px;border-radius:16px
 .qo button small{display:block;font-weight:500;color:var(--muted);font-size:12px}.qo button.on{border-color:#00704A;background:#E8F5EE}
 .qr{margin-top:12px;padding:12px;border-radius:12px;background:#fff;font-size:14px;line-height:1.6}.row.hit{outline:3px solid #00704A;outline-offset:6px;border-radius:12px}
 @media(min-width:720px){.qo{grid-template-columns:repeat(5,1fr)}.qo.two{grid-template-columns:repeat(2,minmax(0,220px))}}</style>
-<script>(function(){var Z=document.getElementById('quiz');if(!Z)return;var A={},E=window.hmEv||function(){};
+<script>(function(){var Z=document.getElementById('quiz');if(!Z)return;var A={},E=window.hmEv||function(){},F={};
 function step(n){Z.querySelectorAll('.qq').forEach(function(q){if(+q.dataset.step===n)q.hidden=false})}
-Z.querySelectorAll('.qq').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.onclick=function(){
-q.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var s=+q.dataset.step;A[s]=b.dataset.g||b.dataset.a;E('quiz-home-'+s,A[s]);
-if(s<3){step(s+1);return}go()}})});
+function bind(q){q.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+q.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var s=+q.dataset.step;A[s]=b.dataset.g||b.dataset.a;if(s===3)A.f=b.dataset.f||'';E('quiz-home-'+s,A[s]);
+if(s===1){fill3(A[1])}if(s<3){step(s+1);return}go()}})}
+// 3번 보기는 1번에서 고른 성분마다 다르다(성분별 주안점 + 1알당 값·로켓배송)
+function fill3(g){F=window.HMF||{};var o=Z.querySelector('.q3'),L=(F[g]||[]);
+o.innerHTML=L.map(function(x,i){return '<button type="button" data-a="f'+i+'" data-f="'+i+'">'+x.l+'<small>'+x.d+'</small></button>'}).join('')+'<button type="button" data-a="per">1알당 값이 낮은 순<small>같은 성분이면 싼 것부터</small></button><button type="button" data-a="rk">로켓배송 먼저<small>빨리 받기</small></button>';
+o.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});bind(o.closest('.qq'))}
+Z.querySelectorAll('.qq').forEach(bind);
 function go(){var g=A[1],R=document.getElementById('rows'),sec=document.getElementById(g);if(!R||!sec)return;
 R.insertBefore(sec,R.firstChild);document.querySelectorAll('.row.hit').forEach(function(x){x.classList.remove('hit')});sec.classList.add('hit');
-var G=sec.querySelector('.grid'),cs=[].slice.call(G.children);
-cs.sort(function(a,b){if(A[3]==='rk')return(+b.dataset.rk)-(+a.dataset.rk);var x=+a.dataset.per||1e9,y=+b.dataset.per||1e9;return x-y}).forEach(function(c){G.appendChild(c)});
+var G=sec.querySelector('.grid'),how,hit=0;
+if(A[3]==='rk')how='로켓배송 먼저';else if(A[3]==='per')how='1알당 값이 낮은 순';else{var fx=(F[g]||[])[+A.f];how="'"+fx.l+"' 표기가 있는 제품 먼저";}
+hit=window.hmFocusSort?window.hmFocusSort(G,A[3]==='rk'?'rk':A[3]==='per'?'per':(F[g]||[])[+A.f].re):0;
 var r=Z.querySelector('.qr'),nm=sec.querySelector('h2').firstChild.textContent;
-r.innerHTML='<b>'+nm+'</b> 제품을 '+(A[3]==='rk'?'로켓배송 먼저':'1알당 값이 낮은 순')+'으로 맨 위에 모았습니다.'+(A[2]==='y'?'<br>드시는 약이 있다면 <a href="guide/'+g+'/#cautions">섭취 시 주의사항</a>을 먼저 확인하고, 필요하면 약사·의사와 상담하세요.':'')+'<br><a href="guide/'+g+'/">뒷면에서 볼 숫자 먼저 보기 ›</a>';
+r.innerHTML='<b>'+nm+'</b> 제품을 맨 위에 모았습니다 · 정렬 기준: '+how+'.'+(A[3]&&A[3][0]==='f'?(hit?' (이름에 표기된 제품 '+hit+'개, 그 안에서 1알당 값 순)':' 이름에 이 표기가 있는 제품은 아직 없어 1알당 값 순으로 보여 드립니다. 상품 페이지 표시사항에서 확인하세요.'):'')+(A[2]==='y'?'<br>드시는 약이 있다면 <a href="guide/'+g+'/#cautions">섭취 시 주의사항</a>을 먼저 확인하고, 필요하면 약사·의사와 상담하세요.':'')+'<br><a href="guide/'+g+'/">뒷면에서 볼 숫자 먼저 보기 ›</a>';
 r.hidden=false;E('quiz-home-done',g);setTimeout(function(){sec.scrollIntoView({behavior:'smooth',block:'start'})},250)}
 })();</script>"""
 
 
-UI_CSS = """<style>nav.gn{flex-wrap:wrap;row-gap:6px}a.card{position:relative}.card .im{position:relative}.sv{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:18px;border:0;background:rgba(255,255,255,.92);font-size:20px;line-height:36px;color:#d33;box-shadow:0 1px 4px rgba(0,0,0,.2);cursor:pointer;z-index:2}
-#hm-acct,#hm-login{margin-left:auto}#hm-login{background:#141414;color:#fff!important;border-radius:999px;padding:4px 10px}
+UI_CSS = """<style>header .top{display:flex;align-items:center;gap:8px}header .top .tag{display:none}#hm-acct,#hm-login,#hm-admin{flex:none;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;border:1.5px solid #141414;color:#141414;text-decoration:none;max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#hm-acct{margin-left:auto}#hm-admin{background:#00704A;border-color:#00704A;color:#fff!important}
+.card.fhit{outline:2px solid #00704A}.fnote{font-size:13px;color:var(--muted);margin:0 0 8px}.q3 button{font-size:14px}a.card{position:relative}.card .im{position:relative}.sv{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:18px;border:0;background:rgba(255,255,255,.92);font-size:20px;line-height:36px;color:#d33;box-shadow:0 1px 4px rgba(0,0,0,.2);cursor:pointer;z-index:2}
+#hm-login{background:#141414;color:#fff!important}
 .hmt{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:#141414;color:#fff;padding:10px 14px;border-radius:12px;font-size:14px;z-index:2147483646;transition:.2s;pointer-events:none}.hmt.on{opacity:1;transform:translateX(-50%)}
 .trd{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.trd a{display:block;padding:10px;border:1.5px solid #e2e2e2;border-radius:12px;text-decoration:none;color:inherit;font-weight:700}.trd b{color:#00704A;margin-right:6px}.trd small{display:block;font-weight:500;color:var(--muted);font-size:12px}
 section.cm{margin:26px 0}.cmf textarea{width:100%;box-sizing:border-box;border:1.5px solid #d6d6d6;border-radius:12px;padding:10px;font:inherit;font-size:15px}.cmf input[name=nick]{border:1.5px solid #d6d6d6;border-radius:10px;padding:8px;font-size:14px;width:150px;margin-bottom:6px}
@@ -509,6 +516,70 @@ UI_JS = "<script>" + (Path(__file__).resolve().parent / "health_ui.js").read_tex
 def cm_box(slug: str) -> str:
     """12-01 페이지 댓글 자리(익명·필명). slug 는 h-<페이지>."""
     return f'<section class="cm" data-slug="h-{esc(slug)}"></section>'
+
+
+# 12-01 운영자 "영양제마다 주안점이 다 달라야지 낮은순 하나만 띄워주면 뭐야": 성분별 '먼저 볼 것'.
+# l = 보기 이름, d = 설명(가이드 '고를 때 확인할 것'과 같은 축), re = 상품명에서 그 표시를 찾는 말(맞는 제품을 위로, 그 안에서 1알당 값 순).
+FOCUS = {
+    "omega3": [{"l": "rTG 형태", "d": "흡수 연구가 많은 재에스터화(rTG) 표기", "re": "rTG|알티지"},
+               {"l": "EPA+DHA 고함량", "d": "1일 EPA+DHA 합이 큰 제품(상품명 표기)", "re": "EPA.?DHA|고함량|[0-9,]{3,}\\s*mg"},
+               {"l": "식물성(조류) 오메가3", "d": "생선 대신 미세조류 원료", "re": "식물성|조류|알지|algae"}],
+    "lutein": [{"l": "지아잔틴 함께", "d": "AREDS2 조합(루테인 10mg+지아잔틴 2mg)", "re": "지아잔틴|zeaxanthin"},
+               {"l": "루테인 20mg", "d": "연구 용량 상단(하루 20mg)", "re": "20\\s*mg"},
+               {"l": "베타카로틴 없는 것", "d": "흡연 경험이 있다면", "re": "^(?!.*(베타카로틴|비타민A)).*"}],
+    "milk-thistle": [{"l": "실리마린 130mg", "d": "식약처 기능성 기준(하루 130mg)", "re": "실리마린|130\\s*mg"},
+                     {"l": "밀크씨슬 단일", "d": "다른 성분 섞이지 않은 것", "re": "^(?!.*(복합|비타민|아티초크|헛개)).*"}],
+    "coq10": [{"l": "하루 100mg", "d": "식약처 기준 90~100mg", "re": "100\\s*mg|90\\s*mg"},
+              {"l": "유비퀴놀(환원형)", "d": "환원형 코엔자임Q10 표기", "re": "유비퀴놀|ubiquinol|환원형"}],
+    "saw-palmetto": [{"l": "로르산 표기", "d": "기능성 지표성분 로르산 함량", "re": "로르산|lauric"},
+                     {"l": "쏘팔메토 단일", "d": "아연·호박씨 등 섞이지 않은 것", "re": "^(?!.*(아연|호박씨|복합|옥타코사놀)).*"}],
+    "red-ginseng": [{"l": "6년근", "d": "원료 연근 표기", "re": "6년근|육년근"},
+                    {"l": "스틱·포 타입", "d": "1포 = 1일 섭취량이라 비교가 쉬움", "re": "스틱|포\\b|파우치"},
+                    {"l": "진세노사이드 표기", "d": "1포당 진세노사이드 함량을 적은 제품", "re": "진세노사이드|Rg1|Rb1|Rg3"}],
+    "probiotics": [{"l": "보장균수 100억 이상", "d": "1일 보장균수(CFU)가 큰 제품", "re": "100억|[1-9][0-9]{2,}억|보장"},
+                   {"l": "실온 보관", "d": "냉장 없이 보관(소비기한 확인)", "re": "실온|상온"},
+                   {"l": "아연·비타민D 없는 단일", "d": "유산균만", "re": "^(?!.*(아연|비타민|복합|멀티)).*"}],
+    "magnesium": [{"l": "구연산(시트르산)", "d": "흡수 시험에서 산화보다 앞선 형태", "re": "구연산|시트르산|시트레이트|citrate"},
+                  {"l": "글리시네이트(킬레이트)", "d": "아미노산 결합형", "re": "글리시|비스글리시|킬레이트|glycinate"},
+                  {"l": "비타민B6 함께", "d": "B6 복합 표기", "re": "B6|b6"}],
+    "vitamin-d": [{"l": "1,000~2,000IU", "d": "하루 상한 4,000IU 안에서 흔한 용량", "re": "1[,]?000\\s*IU|2[,]?000\\s*IU|25\\s*(μg|mcg|ug)|50\\s*(μg|mcg|ug)"},
+                  {"l": "비타민K2 함께", "d": "D3+K2 복합 표기", "re": "K2|k2|메나퀴논"},
+                  {"l": "비타민D3", "d": "D3(콜레칼시페롤) 표기", "re": "D3|d3|콜레칼시페롤"}],
+    "vitamin-c": [{"l": "1,000mg 이하", "d": "합산 1일 30~1,000mg 범위", "re": "^(?!.*(2000|3000|2,000|3,000)).*"},
+                  {"l": "분말·스틱", "d": "나눠 먹기 쉬운 형태", "re": "분말|파우더|스틱"},
+                  {"l": "건강기능식품 표기", "d": "일반의약품과 구분", "re": "건강기능식품"}],
+}
+
+
+ADMIN_HTML = r"""<div id="hm-admin-page"><h1 class="t">건강몰 관리 · 트래픽</h1><p class="note">운영자 계정만 볼 수 있습니다. 합계만(개인 정보 없음).</p>
+<p class="per"><button data-d="7">7일</button><button data-d="14" class="on">14일</button><button data-d="30">30일</button><button data-d="90">90일</button></p><div id="adm">불러오는 중…</div></div>
+<style>.per button{border:1.5px solid #141414;background:#fff;border-radius:999px;padding:6px 12px;margin-right:6px;font-weight:700}.per button.on{background:#141414;color:#fff}
+.kp{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}.kp div{background:var(--soft);border-radius:12px;padding:10px}.kp b{display:block;font-size:22px}.kp small{color:var(--muted)}.up{color:#00704A}.dn{color:#b3261e}
+.at{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 14px}.at th,.at td{border-bottom:1px solid #eee;padding:5px 4px;text-align:right}.at th:first-child,.at td:first-child{text-align:left;max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bars{display:flex;align-items:flex-end;gap:2px;height:120px;margin:8px 0 2px}.bars i{flex:1;background:#00704A;min-height:1px;position:relative}.bars i b{position:absolute;bottom:0;left:0;right:0;background:#FFD400}.bl{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+@media(min-width:720px){.kp{grid-template-columns:repeat(4,1fr)}}</style>
+<script>(function(){var API='https://api.drkimworld.com',D=14,box=document.getElementById('adm');
+var f=function(n){return (n||0).toLocaleString()},pc=function(a,b){return b?Math.round(a*1000/b)/10+'%':'-'},esc=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+function tb(h,rows){return '<table class="at"><tr>'+h.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+r.map(function(x){return '<td>'+x+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
+var CH={search:'검색',ai:'AI',youtube:'유튜브',social:'SNS',messenger:'메신저',community:'커뮤니티',referral:'다른 사이트',email:'메일',direct:'직접·앱',internal:'내부'};
+function load(){box.textContent='불러오는 중…';fetch(API+'/v1/hm/admin?days='+D,{credentials:'include'}).then(function(r){return r.json().then(function(d){d._s=r.status;return d})}).then(function(d){
+if(d._s===403||d._s===401){box.innerHTML='<p>운영자 계정으로 로그인해야 볼 수 있습니다. <a href="/me/">로그인</a></p>';return}
+var H=function(a){return (a||[]).filter(function(x){return x.site==='health'})};
+var t=H(d.totals)[0]||{},pv=H(d.prev)[0]||{},dif=function(a,b){if(!b)return '';var r=Math.round((a-b)*100/b);return ' <small class="'+(r>=0?'up':'dn')+'">'+(r>=0?'▲':'▼')+Math.abs(r)+'%</small>'};
+var html='<div class="kp"><div><small>방문(세션)</small><b>'+f(t.sess)+dif(t.sess,pv.sess)+'</b></div><div><small>쿠팡 클릭</small><b>'+f(t.clicks)+dif(t.clicks,pv.clicks)+'</b></div><div><small>클릭률(클릭/방문)</small><b>'+pc(t.clicks,t.sess)+'</b></div><div><small>참여율·2쪽 이상</small><b>'+pc(t.engaged,t.sess)+' · '+pc(t.deep,t.sess)+'</b></div>'
++'<div><small>회원(내 목록 쓴 사람)</small><b>'+f(d.members&&d.members.n)+'</b></div><div><small>저장한 제품 합계</small><b>'+f(d.members&&d.members.saves)+'</b></div><div><small>댓글('+D+'일)</small><b>'+f((d.comments||[]).reduce(function(a,x){return a+x.n},0))+'</b></div><div><small>확인 대기 댓글</small><b>'+f(d.held)+'</b></div></div>';
+var dy={};H(d.daily).forEach(function(x){dy[x.day]=x});var days=Object.keys(dy).sort(),mx=Math.max.apply(null,days.map(function(k){return dy[k].sess}).concat([1]));
+html+='<h2>날짜별 방문 <small>초록 = 방문, 노랑 = 쿠팡 클릭</small></h2><div class="bars">'+days.map(function(k){var x=dy[k];return '<i title="'+k+' 방문 '+x.sess+' · 클릭 '+x.clicks+'" style="height:'+(x.sess*100/mx)+'%"><b style="height:'+(x.sess?Math.min(100,x.clicks*100/x.sess):0)+'%"></b></i>'}).join('')+'</div><div class="bl"><span>'+(days[0]||'')+'</span><span>'+(days[days.length-1]||'')+'</span></div>';
+html+='<h2>들어온 길(채널)</h2>'+tb(['채널','방문','참여','쿠팡 클릭','클릭률'],H(d.channels).map(function(x){return [CH[x.ch]||esc(x.ch),f(x.sess),pc(x.engaged,x.sess),f(x.clicks),pc(x.clicks,x.sess)]}));
+html+='<h2>출처</h2>'+tb(['출처','방문','쿠팡 클릭'],H(d.sources).slice(0,15).map(function(x){return [esc(x.src),f(x.sess),f(x.clicks)]}));
+html+='<h2>캠페인(utm)</h2>'+tb(['출처 · 캠페인','방문','쿠팡 클릭'],H(d.campaigns).slice(0,15).map(function(x){return [esc(x.src+' · '+x.camp),f(x.sess),f(x.clicks)]}));
+html+='<h2>첫 페이지(랜딩)</h2>'+tb(['페이지','방문','참여','쿠팡 클릭'],H(d.landings).slice(0,15).map(function(x){return [esc(x.lp),f(x.sess),pc(x.engaged,x.sess),f(x.clicks)]}));
+html+='<h2>페이지별</h2>'+tb(['페이지','조회','평균 체류','스크롤','쿠팡 클릭'],H(d.pages).slice(0,20).map(function(x){return [esc(x.path),f(x.pv),x.pv?Math.round(x.secs/x.pv)+'초':'-',x.scroll_n?Math.round(x.scroll/x.scroll_n)+'%':'-',f(x.coupang)]}));
+html+='<h2>클릭 자리</h2>'+tb(['종류 · 자리','클릭'],H(d.clicks).slice(0,20).map(function(x){return [esc(x.kind+' · '+x.sub),f(x.n)]}));
+html+='<h2>시청자 프로필별</h2>'+tb(['프로필','방문','쪽수','쿠팡 클릭'],H(d.profiles).slice(0,12).map(function(x){return [esc(x.prof),f(x.sess),f(x.pv),f(x.coupang)]}));
+html+='<h2>댓글 많은 페이지</h2>'+tb(['페이지','댓글','필명 댓글'],(d.comments||[]).map(function(x){return [esc(x.slug.replace(/^h-/,'')),f(x.n),f(x.named)]}));
+box.innerHTML=html}).catch(function(){box.textContent='불러오지 못했습니다.'})}
+document.querySelectorAll('.per button').forEach(function(b){b.onclick=function(){D=+b.dataset.d;document.querySelectorAll('.per button').forEach(function(x){x.classList.toggle('on',x===b)});load()}});load()})();</script>"""
 
 
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
@@ -543,7 +614,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
 {body}</main>
 <footer><div class="wrap"><p>{esc(DISCLOSURE)} 성분 가이드는 식약처가 인정한 기능성 문구와 공개된 섭취 시 주의사항을 옮겨 정리한 일반 정보이며, 의학적 진단·상담을 대신하지 않습니다. 질환이 있거나 의약품을 복용 중이라면 의사·약사와 먼저 상담하세요.
 상품 목록은 쿠팡 검색·베스트 결과를 자동으로 가져온 것으로 추천·보증이 아니며, 건강기능식품 여부·함량·가격은 쿠팡 상품 페이지의 표시사항이 기준입니다{f" · 상품 갱신 {upd}(한국 시각)" if upd else ""}.</p>
-<p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}{APP_JS}{UI_CSS}<script>window.HMG={json.dumps({g["slug"]: g["name"] for g in c.get("guides") or []}, ensure_ascii=False)}</script>{UI_JS}</body></html>"""
+<p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}{APP_JS}{UI_CSS}<script>window.HMG={json.dumps({g["slug"]: g["name"] for g in c.get("guides") or []}, ensure_ascii=False)};window.HMF={json.dumps(FOCUS, ensure_ascii=False)}</script>{UI_JS}</body></html>"""
 
 
 def ad_slot(c: dict) -> str:
@@ -879,6 +950,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
                   {"src": "/og/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
         "shortcuts": [{"name": "성분 가이드", "url": "/guide/?utm_source=pwa&utm_medium=shortcut"}]}, ensure_ascii=False), encoding="utf-8")
     (out / "sw.js").write_text(SW_JS, encoding="utf-8")
+    w("admin/index.html", page(c, cat, f"관리 | {c['name']}", ADMIN_HTML, "admin/", "운영자 화면", noindex=True))
     w("me/index.html", page(c, cat, f"내 목록 | {c['name']}", '<div id="hm-mepage"><h1 class="t">내 목록</h1><p>불러오는 중…</p></div>', "me/", "저장한 제품·최근 본 것", noindex=True))
     w("offline/index.html", page(c, cat, f"연결이 끊겼습니다 | {c['name']}", '<h1 class="t">인터넷 연결이 끊겼습니다</h1><p>연결되면 다시 열어 주세요.</p>', "offline/", "오프라인", noindex=True))
     # 링크 미리보기 그림(scripts/health_og.py 가 만든 health/og/*.png)
@@ -909,7 +981,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     home = ['<section class="qz" id="quiz"><h1>어떤 영양제를 찾으세요?</h1><p class="qs">세 가지만 고르시면 맞는 제품 목록으로 바로 보내 드립니다.</p>'
             f'<div class="qq" data-step="1"><p><b>1</b> 어디가 신경 쓰이세요?</p><div class="qo">{opts}</div></div>'
             '<div class="qq" data-step="2" hidden><p><b>2</b> 지금 드시는 약이 있나요?</p><div class="qo two"><button type="button" data-a="y">예</button><button type="button" data-a="n">아니요</button></div></div>'
-            '<div class="qq" data-step="3" hidden><p><b>3</b> 무엇을 먼저 보시나요?</p><div class="qo two"><button type="button" data-a="per">1알당 값이 낮은 순</button><button type="button" data-a="rk">로켓배송 먼저</button></div></div>'
+            '<div class="qq" data-step="3" hidden><p><b>3</b> 무엇을 먼저 보시나요?</p><div class="qo q3"></div></div>'
             '<div class="qr" hidden></div></section>']
     if rows:
         home.append('<div id="hm-trend" hidden></div>')
@@ -964,7 +1036,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         w(f"{c['indexnow_key']}.txt", c["indexnow_key"])
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
-    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
+    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
     print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} → {out}")
     return 0
 

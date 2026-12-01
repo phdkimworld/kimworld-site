@@ -1081,6 +1081,14 @@ console.log("리포트에 질문하기");
   check(r.data.saves.length === 1 && r.data.saves[0].p === 19900 && r.data.hist.length === 1, "저장·최근 본 것(다른 주소는 버림)");
   r = await call("POST", "/v1/comments", { ...H, body: { slug: "h-home", nick: "아무개", body: "로그인하면 필명으로", t: 8000 } });
   check(r.data.nick === "영양검산", "로그인하면 필명으로 댓글");
+  r = await call("GET", "/v1/hm/admin?days=7", H);
+  check(r.status === 403, "건강몰 관리는 운영자만");
+  const uid = (await DB.prepare("SELECT id FROM users WHERE nick = ?").bind("영양검산").first()).id;
+  await DB.prepare("INSERT INTO owners (uid) VALUES (?)").bind(uid).run();
+  r = await call("GET", "/v1/hm/admin?days=7", H);
+  check(r.status === 200 && r.data.members.n >= 1 && Array.isArray(r.data.channels) && r.data.comments.some((x) => x.slug === "h-home"), "운영자: 건강몰 트래픽·회원·댓글 요약");
+  r = await call("GET", "/v1/me", H);
+  check(r.data.user.owner === true, "내 정보에 운영자 표시");
 }
 // 11-30 Threads 정시 게시: KST 20:41 = UTC 11:41 에만 참
 {
