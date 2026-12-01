@@ -2,7 +2,7 @@
 // Cloudflare D1과 같은 모양(prepare/bind/first/all/run/batch)을 node 내장 SQLite로 흉내 내어 실제 코드를 돌린다.
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync } from "node:fs";
-import worker, { needsHold, threadsSlot } from "../src/index.js";
+import worker, { needsHold, threadsSlot, slotJobs } from "../src/index.js";
 
 const sqlite = new DatabaseSync(":memory:");
 import { readdirSync } from "node:fs";
@@ -1087,6 +1087,11 @@ console.log("리포트에 질문하기");
   const at = (h, m) => Date.UTC(2026, 11, 1, h, m, 20);
   if (!threadsSlot(at(11, 41)) || threadsSlot(at(11, 42)) || !threadsSlot(at(22, 43)) || threadsSlot(at(20, 41))) { console.error("threadsSlot 틀림"); process.exit(1); }
   console.log("threadsSlot ok");
+  // 12-01 블로그·인스타 카드·덕담 정시: KST 06:47 = UTC 21:47 블로그, 07:07 = UTC 22:07 덕담, 07:29 = UTC 22:29 카드
+  const j = (h, m) => slotJobs(at(h, m)).map((x) => x.wf + ":" + JSON.stringify(x.inputs)).join(",");
+  if (j(21, 47) !== 'blogger-health.yml:{"mode":"post"}' || j(22, 7) !== 'threads-health-kicks.yml:{"kick":"greet"}' ||
+      j(22, 29) !== 'ig-health-cards.yml:{"mode":"post"}' || j(22, 30) !== "" || j(12, 27) !== 'threads-health-kicks.yml:{"kick":"repost"}') { console.error("slotJobs 틀림", j(21, 47)); process.exit(1); }
+  console.log("slotJobs ok");
 }
 console.log(fails ? `\n실패 ${fails}개` : "\n모두 통과");
 process.exit(fails ? 1 : 0);

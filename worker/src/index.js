@@ -2141,6 +2141,8 @@ export default {
     ctx.waitUntil(drainPush(env.DB, Date.now()).catch(() => {}));
     // 11-30 운영자 "쓰레드는 하루 10개" + "알아서 고쳐": GitHub 예약 실행이 몇 시간씩 늦거나 건너뜀 → 이 1분 크론이 정시에 게시 작업을 부른다
     if (env.GH_DISPATCH_TOKEN && threadsSlot(Date.now())) ctx.waitUntil(dispatchThreads(env).catch(() => {}));
+    // 12-01 운영자 "블로거는 언제 올릴거야. 인스타 카드뉴스랑": GitHub 예약이 하루 몇 번만 돌아 블로그·카드가 하나도 안 나감 → 같은 1분 크론이 정시에 부른다
+    if (env.GH_DISPATCH_TOKEN) for (const j of slotJobs(Date.now())) ctx.waitUntil(dispatchWorkflow(env, j.wf, j.inputs).catch(() => {}));
   },
 };
 
@@ -2150,6 +2152,26 @@ export function threadsSlot(ms) {
   const d = new Date(ms + 9 * 3600 * 1000);
   const hm = String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
   return THREADS_SLOTS_KST.includes(hm);
+}
+// 12-01 건강월드 정시 작업(KST). 블로그 하루 10편(상한 10), 인스타 카드 10칸(계정 하루 10개면 쉼), Threads 덕담·셀프 리포스트.
+export const HEALTH_SLOTS_KST = {
+  "blogger-health.yml": { inputs: { mode: "post" }, at: ["06:47", "08:13", "09:43", "11:07", "12:51", "14:23", "16:19", "17:47", "19:37", "21:13"] },
+  "ig-health-cards.yml": { inputs: { mode: "post" }, at: ["07:29", "08:53", "10:23", "11:41", "13:17", "15:07", "16:33", "18:21", "20:07", "21:57"] },
+  "threads-health-kicks.yml#greet": { inputs: { kick: "greet" }, at: ["07:07"] },
+  "threads-health-kicks.yml#repost": { inputs: { kick: "repost" }, at: ["21:27"] },
+};
+export function slotJobs(ms) {
+  const d = new Date(ms + 9 * 3600 * 1000);
+  const hm = String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
+  return Object.entries(HEALTH_SLOTS_KST).filter(([, v]) => v.at.includes(hm)).map(([k, v]) => ({ wf: k.split("#")[0], inputs: v.inputs }));
+}
+async function dispatchWorkflow(env, wf, inputs) {
+  const r = await fetch(`https://api.github.com/repos/phdkimworld/kimworld-site/actions/workflows/${wf}/dispatches`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "kimworld-api", "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: "main", inputs }),
+  });
+  return r.status;
 }
 async function dispatchThreads(env) {
   const r = await fetch("https://api.github.com/repos/phdkimworld/kimworld-site/actions/workflows/threads-health-post.yml/dispatches", {

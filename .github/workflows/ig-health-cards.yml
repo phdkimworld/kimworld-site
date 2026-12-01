@@ -3,21 +3,7 @@ name: IG health card news (건강월드 카드뉴스 → @drkim_world)
 # 운영자 11-30 "인스타는 카드뉴스도 해야 돼": 대기열 social/ig_health/queue.json 맨 위를 캐러셀로 올린다(하루 1번, 점심 12:17 KST).
 # 그림은 static/social/health/ig/<slug>/ (사이트 배포 뒤 공개 주소). 값은 출력하지 않는다. 지침: 미디어 저장소 channel_access.md 7-2.
 on:
-  schedule:
-    # 12-01 운영자 "인스타도 다시 시작해. 하루 10개 타겟" → 카드뉴스 하루 3편(KST 08·12·20시대) + 릴스(쇼츠마다)
-    - cron: "29 22 * * *"
-    - cron: "29 23 * * *"
-    - cron: "13 0 * * *"
-    - cron: "23 1 * * *"
-    - cron: "41 2 * * *"
-    - cron: "17 3 * * *"
-    - cron: "37 4 * * *"
-    - cron: "7 6 * * *"
-    - cron: "33 7 * * *"
-    - cron: "53 8 * * *"
-    - cron: "21 10 * * *"
-    - cron: "47 11 * * *"
-    - cron: "23 13 * * *"
+  # 12-01: GitHub 예약이 하루 몇 번만 돌아 정시 실행은 워커(api.drkimworld.com) 1분 크론이 부른다(worker/src/index.js HEALTH_SLOTS_KST)
   workflow_dispatch:
     inputs:
       mode:

@@ -8,21 +8,7 @@ name: Blogger health (건강월드 블로그)
 
 on:
   # 12-01 운영자 "블로거와 인스타도 다시 시작해. 하루 10개 타겟" → 블로그 하루 5편: 대기열에서 가장 오래된 글 하나씩(KST 07·10·13·17·21시대)
-  schedule:
-    - cron: "13 21 * * *"
-    - cron: "13 22 * * *"
-    - cron: "43 23 * * *"
-    - cron: "47 0 * * *"
-    - cron: "17 1 * * *"
-    - cron: "43 2 * * *"
-    - cron: "51 3 * * *"
-    - cron: "23 4 * * *"
-    - cron: "51 5 * * *"
-    - cron: "19 7 * * *"
-    - cron: "37 8 * * *"
-    - cron: "49 9 * * *"
-    - cron: "7 10 * * *"
-    - cron: "11 12 * * *"
+  # 12-01: GitHub 예약이 하루 몇 번만 돌아 정시 실행은 워커(api.drkimworld.com) 1분 크론이 부른다(worker/src/index.js HEALTH_SLOTS_KST)
   workflow_dispatch:
     inputs:
       mode:

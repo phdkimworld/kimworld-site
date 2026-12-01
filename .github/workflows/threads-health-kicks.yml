@@ -4,9 +4,7 @@ name: Threads health kicks (건강월드 덕담·셀프 리포스트)
 # greet: 아침 인사 글 1개(링크·제품 없음). repost: 2~21일 지난 내 원글 중 조회수 최고 1개를 리포스트. 둘 다 하루 1번, 기록 social/threads_health/kicks.json.
 # 남의 글 자동 댓글·리포스트는 하지 않는다. 첫 댓글(내 글에 1분 안)은 정시 게시(threads-health-post.yml)가 이미 한다.
 on:
-  schedule:
-    - cron: "7 22 * * *"   # KST 07:07 덕담
-    - cron: "17 12 * * *"  # KST 21:17 셀프 리포스트(밤 피크)
+  # 12-01: GitHub 예약이 하루 몇 번만 돌아 정시 실행은 워커(api.drkimworld.com) 1분 크론이 부른다(worker/src/index.js HEALTH_SLOTS_KST)
   workflow_dispatch:
     inputs:
       kick:
