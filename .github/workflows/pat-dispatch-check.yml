@@ -1,0 +1,18 @@
+name: PAT dispatch check (워커 정시 게시 진단)
+# 11-30: 워커 1분 크론이 GH_SECRETS_PAT 로 threads-health-post 를 부르는데 첫 칸(14:07 KST)이 안 돌았음 → 같은 키로 dispatch 가 되는지 HTTP 코드만 본다(값 출력 금지).
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          T: ${{ secrets.GH_SECRETS_PAT }}
+        run: |
+          [ -n "$T" ] || { echo "::error::GH_SECRETS_PAT 없음"; exit 1; }
+          c=$(curl -s -o /tmp/o -w '%{http_code}' -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" -H "User-Agent: kimworld-api" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/threads-health-post.yml/dispatches -d '{"ref":"main","inputs":{"delete_slug":"__ping__"}}')
+          echo "::notice::dispatch HTTP $c $(head -c 200 /tmp/o | tr -d '\n')"
