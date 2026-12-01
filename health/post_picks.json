@@ -118,6 +118,14 @@
     "brand": "Allergy Research Group",
     "form": "베지 캡슐",
     "src": "list:커큐민"
+   },
+   {
+    "name": "뉴트리케이 강황 수용성 커큐민 1000 맥스 바이오페린 맥시멈 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9439641807&itemId=28074989090&vendorItemId=95336633431&traceid=V0-153-46c18df78ab453a8&requestid=20261202064222198156963584&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/bmMaWbAhVzZ-GZz6bgq78GndBqsOlVgkIQ2dc9hUf_i1VmKVMtZ49sx1ub8p4EACHQEkjcoc7cp8mk9xyh-5HtqkLLAZob2wQxfgeiSq4moazajNRCVHVufMIci6IxfhAX6czSEBwzaIDig1QLBUQ0rh8z0WpTcrxQLl3kgrniR1oT_6fggWl5AZP1TW2YVwRjuOvrHp8_9sbKrttbyR54kkCoOuNZ6exca2vA08tDQNj1KqHXsq_Ra9NKrSof49MqhT3QjLjyIvOxJWfttcQm_NYfR05DBG48LFh1qabSkYs7eOWpC_M7OwB9Hag4sXP5cQvekuBsN9Nnq0CdOQ-9ExXL49AwB4kGdt4uXb7A9lWXOaaE7d-3wZjzT8R-2tFkFjECPU1BJ-3TjDFo1R-_VAu-qnlJFJmPbBAPpmeUAJFnFI4VDxWC-RJRU-ut3cSu05EEbPUrym2xNu_vjYRglfY39oOaJ3zExJO2Iif2UVr7XVpc79ZfJ9prgiD9FM25SwAJd3OPzLgNWyxA_-evP1jauoZAzArjemF4DtSyh6U9fu-M8=",
+    "price": 14350,
+    "rocket": true,
+    "src": "search:커큐민 흡수율"
    }
   ],
   "guide": null,
@@ -135,7 +143,8 @@
    ],
    "not": "강아지|반려|고양이|분말 1kg",
    "done": [
-    "커큐민 피페린"
+    "커큐민 피페린",
+    "커큐민 흡수율"
    ]
   }
  },
