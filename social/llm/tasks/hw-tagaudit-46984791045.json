@@ -1,0 +1,11 @@
+{
+ "task": "hw-tagaudit",
+ "caller": "healthworld",
+ "run_id": "46984791045",
+ "at": "2026-12-02T22:26:27+00:00",
+ "status": "error",
+ "error": "prompt 16605자 > 4000(길면 llm-tasks/hw-tagaudit.md 로 커밋)",
+ "usd": 0.0,
+ "text": "",
+ "json": null
+}
