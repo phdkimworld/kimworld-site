@@ -554,7 +554,7 @@ ADMIN_HTML = r"""<div id="hm-admin-page"><h1 class="t">건강몰 관리 · 트�
 <style>.per button{border:1.5px solid #141414;background:#fff;border-radius:999px;padding:6px 12px;margin-right:6px;font-weight:700}.per button.on{background:#141414;color:#fff}
 .kp{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}.kp div{background:var(--soft);border-radius:12px;padding:10px}.kp b{display:block;font-size:22px}.kp small{color:var(--muted)}.up{color:#00704A}.dn{color:#b3261e}
 .at{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 14px}.at th,.at td{border-bottom:1px solid #eee;padding:5px 4px;text-align:right}.at th:first-child,.at td:first-child{text-align:left;max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bars{display:flex;align-items:flex-end;gap:2px;height:120px;margin:8px 0 2px}.bars i{flex:1;background:#00704A;min-height:1px;position:relative}.bars i b{position:absolute;bottom:0;left:0;right:0;background:#FFD400}.bl{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.cvb{display:inline-block;width:80px;height:8px;background:#eee;border-radius:4px;overflow:hidden;vertical-align:middle}.cvb i{display:block;height:100%;background:#FFD400}.bars{display:flex;align-items:flex-end;gap:2px;height:120px;margin:8px 0 2px}.bars i{flex:1;background:#00704A;min-height:1px;position:relative}.bars i b{position:absolute;bottom:0;left:0;right:0;background:#FFD400}.bl{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
 @media(min-width:720px){.kp{grid-template-columns:repeat(4,1fr)}}</style>
 <script>(function(){var API='https://api.drkimworld.com',D=14,box=document.getElementById('adm');
 var f=function(n){return (n||0).toLocaleString()},pc=function(a,b){return b?Math.round(a*1000/b)/10+'%':'-'},esc=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
@@ -568,11 +568,10 @@ var html='<div class="kp"><div><small>방문(세션)</small><b>'+f(t.sess)+dif(t
 +'<div><small>회원(내 목록 쓴 사람)</small><b>'+f(d.members&&d.members.n)+'</b></div><div><small>저장한 제품 합계</small><b>'+f(d.members&&d.members.saves)+'</b></div><div><small>댓글('+D+'일)</small><b>'+f((d.comments||[]).reduce(function(a,x){return a+x.n},0))+'</b></div><div><small>확인 대기 댓글</small><b>'+f(d.held)+'</b></div></div>';
 var dy={};H(d.daily).forEach(function(x){dy[x.day]=x});var days=Object.keys(dy).sort(),mx=Math.max.apply(null,days.map(function(k){return dy[k].sess}).concat([1]));
 html+='<h2>날짜별 방문 <small>초록 = 방문, 노랑 = 쿠팡 클릭</small></h2><div class="bars">'+days.map(function(k){var x=dy[k];return '<i title="'+k+' 방문 '+x.sess+' · 클릭 '+x.clicks+'" style="height:'+(x.sess*100/mx)+'%"><b style="height:'+(x.sess?Math.min(100,x.clicks*100/x.sess):0)+'%"></b></i>'}).join('')+'</div><div class="bl"><span>'+(days[0]||'')+'</span><span>'+(days[days.length-1]||'')+'</span></div>';
+html+='<h2>일별 전환율 <small>쿠팡 클릭 ÷ 방문, 최근 날짜가 위</small></h2>'+tb(['날짜','방문','쿠팡 클릭','클릭률',''],days.slice().reverse().map(function(k){var x=dy[k],r=x.sess?x.clicks*100/x.sess:0;return [k.slice(5),f(x.sess),f(x.clicks),pc(x.clicks,x.sess),'<span class="cvb"><i style="width:'+Math.min(100,r*2)+'%"></i></span>']}));
 html+='<h2>들어온 길(채널)</h2>'+tb(['채널','방문','참여','쿠팡 클릭','클릭률'],H(d.channels).map(function(x){return [CH[x.ch]||esc(x.ch),f(x.sess),pc(x.engaged,x.sess),f(x.clicks),pc(x.clicks,x.sess)]}));
 html+='<h2>출처</h2>'+tb(['출처','방문','쿠팡 클릭'],H(d.sources).slice(0,15).map(function(x){return [esc(x.src),f(x.sess),f(x.clicks)]}));
 html+='<h2>캠페인(utm)</h2>'+tb(['출처 · 캠페인','방문','쿠팡 클릭'],H(d.campaigns).slice(0,15).map(function(x){return [esc(x.src+' · '+x.camp),f(x.sess),f(x.clicks)]}));
-html+='<h2>첫 페이지(랜딩)</h2>'+tb(['페이지','방문','참여','쿠팡 클릭'],H(d.landings).slice(0,15).map(function(x){return [esc(x.lp),f(x.sess),pc(x.engaged,x.sess),f(x.clicks)]}));
-html+='<h2>페이지별</h2>'+tb(['페이지','조회','평균 체류','스크롤','쿠팡 클릭'],H(d.pages).slice(0,20).map(function(x){return [esc(x.path),f(x.pv),x.pv?Math.round(x.secs/x.pv)+'초':'-',x.scroll_n?Math.round(x.scroll/x.scroll_n)+'%':'-',f(x.coupang)]}));
 html+='<h2>클릭 자리</h2>'+tb(['종류 · 자리','클릭'],H(d.clicks).slice(0,20).map(function(x){return [esc(x.kind+' · '+x.sub),f(x.n)]}));
 html+='<h2>시청자 프로필별</h2>'+tb(['프로필','방문','쪽수','쿠팡 클릭'],H(d.profiles).slice(0,12).map(function(x){return [esc(x.prof),f(x.sess),f(x.pv),f(x.coupang)]}));
 html+='<h2>댓글 많은 페이지</h2>'+tb(['페이지','댓글','필명 댓글'],(d.comments||[]).map(function(x){return [esc(x.slug.replace(/^h-/,'')),f(x.n),f(x.named)]}));
@@ -942,15 +941,14 @@ var t=(document.querySelector('.sq')||document.querySelector('.pt')||{}).textCon
 document.querySelectorAll('.shr').forEach(function(b){var e=encodeURIComponent;
 b.querySelector('.s0').onclick=function(){E('share','native');if(navigator.share){navigator.share({title:t,text:t+' — 김박사 건강몰',url:u}).catch(function(){})}else{cp(this)}};
 b.querySelector('.s1').onclick=function(){E('share','copy');cp(this)};
-b.querySelector('.s2').href='https://www.threads.net/intent/post?text='+e(t+'\n'+u);b.querySelector('.s3').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);b.querySelector('.s4').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
-[['.s2','threads'],['.s3','facebook'],['.s4','x']].forEach(function(x){b.querySelector(x[0]).addEventListener('click',function(){E('share',x[1])})})});
+
+});
 function cp(el){var done=function(){var o=el.textContent;el.textContent='복사했습니다';el.classList.add('ok');setTimeout(function(){el.textContent=o;el.classList.remove('ok')},1800)};
 if(navigator.clipboard){navigator.clipboard.writeText(u).then(done,function(){prompt('이 주소를 복사하세요',u)})}else{prompt('이 주소를 복사하세요',u)}}})()</script>"""
 
 
 def share_bar() -> str:
-    return ('<div class="shr"><button type="button" class="s5">☆ 이 글 저장</button><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button>'
-            '<a class="s2" target="_blank" rel="noopener">Threads</a><a class="s3" target="_blank" rel="noopener">페이스북</a><a class="s4" target="_blank" rel="noopener">X</a></div>')
+    return ('<div class="shr"><button type="button" class="s5">☆ 이 글 저장</button><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button></div>')
 
 
 def post_pages(c: dict, cat: dict, w) -> int:
