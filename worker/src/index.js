@@ -373,7 +373,7 @@ async function mallStats(db, since, prevSince) {
     all("SELECT site, ch, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site, ch ORDER BY sess DESC", since),
     all("SELECT site, ch, src, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site, ch, src ORDER BY sess DESC LIMIT 40", since),
     all("SELECT site, lp, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site, lp ORDER BY sess DESC LIMIT 40", since),
-    all("SELECT site, src, camp, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? AND camp != '-' GROUP BY site, src, camp ORDER BY sess DESC LIMIT 40", since),
+    all("SELECT site, src, camp, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? AND camp != '-' GROUP BY site, src, camp ORDER BY sess DESC LIMIT 300  /* 12-02 글 키워드별 성적에 모든 글 캠페인 필요 */", since),
     all("SELECT site, kind, sub, SUM(n) AS n FROM hm_click WHERE day >= ? GROUP BY site, kind, sub ORDER BY n DESC LIMIT 60", since),
     all(`SELECT p.site, p.path, SUM(p.pv) AS pv, SUM(p.sess) AS sess, SUM(p.secs) AS secs, SUM(p.engaged) AS engaged, SUM(p.scroll) AS scroll, SUM(p.scroll_n) AS scroll_n,
            (SELECT COALESCE(SUM(c.n), 0) FROM hm_click c WHERE c.day >= ? AND c.site = p.site AND c.path = p.path AND c.kind = 'coupang') AS coupang
