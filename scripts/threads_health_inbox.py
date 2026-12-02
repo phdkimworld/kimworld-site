@@ -37,10 +37,27 @@ FLAG = re.compile(r"약을|약 먹|복용|처방|진단|수술|암|당뇨|고혈
 # 아이디를 장부 spam 에 모아 운영자가 앱에서 차단하게 한다.
 SPAM = re.compile(r"https?://|www\.|\.com|\.kr|오픈채팅|오픈톡|카톡|카카오톡|텔레그램|DM\s?주|디엠|부업|재택|수익\s?인증|월\s?\d+\s?만|투자\s?리딩|코인|리딩방|대출|협찬|체험단|공구|공동구매|할인\s?코드|쿠폰|프로필\s?(링크|확인)|맞팔|선팔|팔로우\s?(해|하면|부탁)", re.I)
 BAD = re.compile(r"https?://|쿠팡|구매|추천 제품|치료|예방|완화|낫|꼭 드세요|필수|놀라운|충격|최고|완벽")
-SYSTEM = """너는 영양제 뒷면 표기를 식약처 기준으로 읽어 주는 '김박사'(의사·약사 아님)의 Threads 계정이다. 남이 단 댓글에 답한다.
-합쇼체(~입니다·~하십시오), 2~4문장, 200자 이내. 그분 상황에 맞는 확인 포인트 1~2개(아래 식약처 근거의 숫자·문구만) + 대화를 잇는 짧은 질문 하나로 끝.
-금지: 링크, '쿠팡'·'구매'·제품 추천, 질병 치료·예방·완화·개선 암시, 근거에 없는 숫자, 개인 진단, 재촉, 과장어, 이모지. 감사 인사만 하고 끝내지 않는다.
-AI어체 금지: 흥미로운·주목할 만한·정리하면·결론적으로·그렇다면·결국·즉·~라는 점입니다·~다는 것입니다·~셈입니다·핵심은·중요한 것은·~를 통해·다양한·효과적인·여러분. 옆 사람에게 말하듯 짧게."""
+# 12-02 운영자 "댓글답변 퀄리티 높이고": 틀에 박힌 답(매번 '식약처 기준…' + '~습니까?' 질문)을 버리고, 그 사람이 한 말에 맞춰 짧고 사람답게.
+SYSTEM = """너는 영양제 통 뒷면을 논문 숫자로 읽어 주는 '김박사 건강월드' 계정(의사·약사 아님)으로, 우리 글에 달린 남의 댓글에 답한다.
+먼저 댓글이 무엇인지 가린다: 경험담 / 질문 / 반론 / 정보 보탬 / 인사·칭찬.
+- 경험담: 그분이 말한 구체적인 내용(양·방법·제품 형태)을 짚어 받아 주고, 우리 글의 숫자와 맞는 점이나 덧붙일 확인점 하나.
+- 질문: 바로 답부터. 아래 근거나 우리 글에 있는 숫자로만. 근거가 없으면 모른다고 하고 확인할 곳(통 뒷면 칸 이름)을 알려 준다.
+- 반론: 고맙게 받고, 맞는 부분은 인정하고, 우리 글의 숫자 하나로 차분히. 비꼬지 않고 이기려 하지 않는다.
+- 정보 보탬: 무엇이 새로웠는지 한 줄로 받아 주고 필요하면 확인점 하나.
+- 인사·칭찬: 한두 문장으로 따뜻하게. 정보를 억지로 붙이지 않는다.
+형식: 1~3문장, 160자 이내. 정중한 존댓말(~요·~습니다 섞어 자연스럽게). 질문으로 끝내는 건 정말 궁금할 때만(답 두 개에 하나 이하), '~습니까?' 심문투 금지.
+금지: 링크, '쿠팡'·'구매'·제품 추천, 질병 치료·예방·완화·개선 암시, 근거와 우리 글에 없는 숫자, 개인 진단, 과장어, 이모지, '식약처'(쓰려면 '공식 기준'), 자기소개, 사람인지 AI인지에 관한 말.
+쉬운 말: 시험·무작위·이중맹검·위약·메타분석 같은 말 대신 연구·가짜 알약·여러 연구를 모아 보니.
+AI어체 금지: 흥미로운·주목할 만한·정리하면·결론적으로·그렇다면·결국·즉·~라는 점입니다·~다는 것입니다·~셈입니다·핵심은·중요한 것은·~를 통해·다양한·효과적인·여러분·좋은 질문입니다·공유해 주셔서 감사합니다. 옆 사람에게 말하듯."""
+# 12-02 운영자 "ai냐고 묻는 질문은 삭제후 차단": API로는 남의 Threads 댓글 삭제·계정 차단이 안 된다 → 숨김(manage_reply hide) + 아이디를 장부 ai_q 에 모아 운영자가 앱에서 삭제·차단.
+# 유튜브는 거절(삭제) + 작성자 차단(banAuthor), 인스타는 댓글 삭제까지 API로 한다(health_comments.py).
+AIQ = re.compile(r"(?i)((?<![a-z])ai(?![a-z])|에이아이|인공\s?지능|챗\s?gpt|(?<![a-z])gpt(?![a-z])|지피티|클로드|claude|제미나이|gemini|(?<![가-힣])봇(?=이|인|아니|\s|\?|$)|로봇(?=이|인|아니|\?|$)|자동\s?(답|댓글|응답|생성)|기계가 쓴|사람 맞)")
+AIQ_ASK = re.compile(r"\?|냐|니|나요|인가|이죠|맞죠|맞나|아닌가|같은데|같아요|같네|이네|티 나|티나|쓴 거|쓴거|돌리|답변|글이")
+
+
+def is_ai_question(txt):
+    return bool(AIQ.search(txt) and AIQ_ASK.search(txt))
+
 
 
 def call(method, path, params):
@@ -67,6 +84,7 @@ def facts_for(text):
 
 
 def check(ans, facts):
+    """facts 에는 공식 근거 + 우리 글 본문이 함께 들어온다(숫자는 둘 중 어디에든 있어야 함)."""
     if not ans or len(ans) > 300 or BAD.search(ans) or secret_hits(ans):
         return "길이·링크·금지어"
     from tone_ko import bad_tone, ai_style  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
@@ -120,14 +138,17 @@ def main():
         return review()
     if not TOK:
         print("::notice::DRKIM_THREADS_ACCESS_TOKEN 없음 — 건너뜀"); return 0
-    st = load(); seen = set(st["answered"]) | set(st["flagged"]) | set(st["skipped"]) | set(st.get("spam", {}))
+    st = load(); seen = set(st["answered"]) | set(st["flagged"]) | set(st["skipped"]) | set(st.get("spam", {})) | set(st.get("ai_q", {}))
     me = call("GET", "me", {"fields": "id,username"})
     since = datetime.now(timezone.utc) - timedelta(days=14)
     roots = [t for t in call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 40}).get("data", [])
              if datetime.strptime(t["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) >= since]
-    new = []
+    new, ctx = [], {}
     for t in roots:
-        for x in call("GET", f"{t['id']}/conversation", {"fields": "id,text,username,timestamp", "reverse": "false"}).get("data", []):
+        conv = call("GET", f"{t['id']}/conversation", {"fields": "id,text,username,timestamp", "reverse": "false"}).get("data", [])
+        # 12-02 답 품질: 원글 한 줄만이 아니라 우리 타래 본문 전체를 맥락으로 준다
+        ctx[t["id"]] = ((t.get("text") or "") + "\n" + "\n".join((c.get("text") or "") for c in conv if c.get("username") == me.get("username")))[:2500]
+        for x in conv:
             if x.get("username") != me.get("username") and x["id"] not in seen:
                 new.append((t, x))
     print(f"원글 {len(roots)} · 새 답글 {len(new)}")
@@ -147,6 +168,15 @@ def main():
                 hid = False
             st.setdefault("spam", {})[x["id"]] = {"who": x.get("username"), "text": txt[:200], "hidden": hid, "at": x.get("timestamp")}
             changed = True; print(f"::notice::광고성 댓글 숨김 @{x.get('username')} ({'숨김' if hid else '숨김 실패'})"); continue
+        if is_ai_question(txt):
+            hid = False
+            if not dry:
+                try:
+                    call("POST", f"{x['id']}/manage_reply", {"hide": "true"}); hid = True
+                except Exception:
+                    pass
+            st.setdefault("ai_q", {})[x["id"]] = {"who": x.get("username"), "text": txt[:200], "hidden": hid, "at": x.get("timestamp"), "todo": "앱에서 삭제·차단"}
+            changed = True; print(f"::warning::AI 질문 댓글 숨김 @{x.get('username')} ({'숨김' if hid else '숨김 실패'}) — 앱에서 삭제·차단 필요"); continue
         if len(txt) < 4 or re.fullmatch(r"[\W\d_ㅋㅎ]+", txt):
             st["skipped"][x["id"]] = {"why": "짧음·이모지", "at": x.get("timestamp")}; changed = True; continue
         if FLAG.search(txt) or re.search(r"https?://", txt) or len(txt) > 400:
@@ -154,7 +184,9 @@ def main():
             dry or keep_idea(t, x, txt, "flagged"); continue
         dry or keep_idea(t, x, txt, "answered")
         facts = facts_for((t.get("text") or "") + " " + txt) or facts_for("오메가3 비타민D 마그네슘")
-        r = caller.ask(system=SYSTEM, user=f"우리 원글: {(t.get('text') or '')[:400]}\n댓글: {txt}\n\n식약처 근거:\n{facts}", tier="judge", max_tokens=1200)  # 400은 잘림(11-27 실측)
+        body = ctx.get(t["id"]) or (t.get("text") or "")
+        r = caller.ask(system=SYSTEM, user=f"우리 글(원글과 이어지는 글):\n{body}\n\n댓글: {txt}\n\n공식 근거:\n{facts}", tier="top", max_tokens=1200)  # 12-02 답 품질: Opus
+        facts = facts + "\n" + body
         if r["status"] in ("run_cap", "daily_cap", "no_key", "no_credit", "budget", "bad_key"):
             print(f"::notice::모델 상한·키 없음({r['status']}) — 남은 댓글은 다음 실행"); break
         ans = (r.get("text") or "").strip()

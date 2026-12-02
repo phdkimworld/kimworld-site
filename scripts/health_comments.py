@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from threads_health_inbox import SYSTEM, FLAG, SPAM, facts_for, check  # noqa: E402
+from threads_health_inbox import SYSTEM, FLAG, SPAM, facts_for, check, is_ai_question  # noqa: E402
 from llm_jobs import Caller  # noqa: E402
 
 STATE = ROOT / "social/llm/health_comments/state.json"
@@ -65,6 +65,12 @@ def yt_new(y, seen):
     return out
 
 
+def yt_remove(y, cid):
+    """12-02 운영자 "ai냐고 묻는 질문은 삭제후 차단": 유튜브는 댓글 거절(채널에서 사라짐) + 작성자 차단까지 API로 된다."""
+    y.comments().setModerationStatus(id=cid, moderationStatus="rejected", banAuthor=True).execute()
+    return "삭제·차단"
+
+
 def yt_reply(y, cid, text):
     return y.comments().insert(part="snippet", body={"snippet": {"parentId": cid, "textOriginal": text}}).execute()["id"]
 
@@ -96,13 +102,30 @@ def ig_new(seen):
     return out
 
 
+def ig_remove(cid):
+    """인스타는 내 게시물의 댓글 삭제까지 API로 된다(계정 차단은 앱에서)."""
+    p = urllib.parse.urlencode({"access_token": IGT})
+    with urllib.request.urlopen(urllib.request.Request(f"{G}/{cid}?{p}", method="DELETE"), timeout=60) as r:
+        r.read()
+    return "삭제(차단은 앱에서)"
+
+
 def ig_reply(cid, text):
     return ig("POST", f"{cid}/replies", message=text)["id"]
 
 
-def handle(platform, items, reply, caller, st, dry):
+def handle(platform, items, reply, caller, st, dry, remove=None):
     S = st[platform]
     for cid, where, txt in items[:8]:
+        if is_ai_question(txt):
+            how = "확인만(dry)"
+            if not dry and remove:
+                try:
+                    how = remove(cid)
+                except Exception as e:
+                    how = f"실패 {type(e).__name__}: {str(e)[:80]}"
+            S.setdefault("ai_q", {})[cid] = {"text": txt[:200], "how": how, "at": datetime.now(timezone.utc).isoformat(timespec="minutes")}; changed.add(STATE)
+            print(f"::warning::{platform} AI 질문 댓글 {cid} → {how}"); continue
         if SPAM.search(txt):
             S["skipped"][cid] = {"why": "광고성", "at": datetime.now(timezone.utc).isoformat(timespec="minutes")}; changed.add(STATE); continue
         if len(re.sub(r"[\W\dㅋㅎ_]", "", txt)) < 3:
@@ -111,7 +134,7 @@ def handle(platform, items, reply, caller, st, dry):
             S["flagged"][cid] = {"why": "의료 판단·링크·긴 글 — 세션 확인", "text": txt[:300], "where": where[:80]}; changed.add(STATE)
             idea(platform, cid, where, txt, "flagged"); continue
         facts = facts_for(where + " " + txt) or facts_for("오메가3 비타민D 마그네슘")
-        r = caller.ask(system=SYS, user=f"우리 글·영상: {where[:300]}\n댓글: {txt}\n\n공식 기준 근거:\n{facts}", tier="judge", max_tokens=1200)
+        r = caller.ask(system=SYS, user=f"우리 글·영상: {where[:300]}\n댓글: {txt}\n\n공식 기준 근거:\n{facts}", tier="top", max_tokens=1200)
         if r["status"] in ("run_cap", "daily_cap", "no_key", "no_credit", "budget", "bad_key"):
             print(f"::notice::모델 상한·키 없음({r['status']}) — 남은 댓글은 다음 실행"); break
         ans = (r.get("text") or "").strip()
@@ -141,17 +164,17 @@ def main():
         st[plat]["flagged"].pop(cid, None); changed.add(STATE)
     else:
         caller = Caller("hwcomments", mock=dry)
-        seen = lambda p: set(st[p]["answered"]) | set(st[p]["flagged"]) | set(st[p]["skipped"])
+        seen = lambda p: set(st[p]["answered"]) | set(st[p]["flagged"]) | set(st[p]["skipped"]) | set(st[p].get("ai_q", {}))
         try:
             y = yt()
             if y:
                 items = yt_new(y, seen("yt")); print(f"유튜브 새 댓글 {len(items)}")
-                handle("yt", items, lambda c, t: yt_reply(y, c, t), caller, st, dry)
+                handle("yt", items, lambda c, t: yt_reply(y, c, t), caller, st, dry, remove=lambda c: yt_remove(y, c))
         except Exception as e:
             print(f"::warning::유튜브 확인 실패 {type(e).__name__}: {str(e)[:160]}")
         try:
             items = ig_new(seen("ig")); print(f"인스타 새 댓글 {len(items)}")
-            handle("ig", items, ig_reply, caller, st, dry)
+            handle("ig", items, ig_reply, caller, st, dry, remove=ig_remove)
         except urllib.error.HTTPError as e:
             print(f"::warning::인스타 확인 실패 HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:200]}")
         except Exception as e:
