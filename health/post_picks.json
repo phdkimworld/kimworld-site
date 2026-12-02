@@ -1020,7 +1020,10 @@
    "any": [
     "실리마린|silymarin|130|240|80%"
    ],
-   "not": ""
+   "not": "",
+   "done": [
+    "밀크씨슬 실리마린 130mg"
+   ]
   }
  },
  "red-ginseng-ginsenoside": {
