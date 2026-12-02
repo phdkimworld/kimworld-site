@@ -73,6 +73,8 @@ def main() -> int:
         its = rs.findall("./channel/item")
         assert len(its) >= len(c["guides"]) and all(i.find("pubDate").text and i.find("link").text.startswith("http") for i in its)
         assert 'type="application/rss+xml"' in g
+        enc = "{http://purl.org/rss/1.0/modules/content/}encoded"
+        assert all("<img " in (i.find(enc).text or "") and i.find("enclosure") is not None for i in its)
         nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0)  # 12-02 전체 제품(/shop/)
         for f in out.rglob("*.html"):
             s = f.read_text(encoding="utf-8")

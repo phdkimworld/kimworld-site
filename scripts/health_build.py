@@ -590,8 +590,32 @@ K.querySelectorAll('.kwp button').forEach(function(b){b.onclick=function(){windo
 document.querySelectorAll('.per button').forEach(function(b){b.onclick=function(){D=+b.dataset.d;document.querySelectorAll('.per button').forEach(function(x){x.classList.toggle('on',x===b)});load()}});load()})();</script>"""
 
 
+def rss_img(base: str, slug: str) -> str:
+    og = slug if (Path(__file__).resolve().parent.parent / f"health/og/{slug}.png").exists() else "home"
+    return f"{base}/og/{og}.png?v=1"
+
+
+def rss_guide_html(base: str, g: dict, path: str) -> str:
+    """12-02 네이버 권장: 이미지가 든 본문 전체. 가이드의 소개·기능성·고르는 법·주의사항."""
+    li = lambda xs: "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in xs) + "</ul>"
+    fn = [f"{f['text']} — 하루 {f['dose']}" if f.get("dose") else f["text"] for f in g.get("functions") or []]
+    return (f'<p><img src="{esc(rss_img(base, g["slug"]))}" alt="{esc(g["name"])} 고르는 법" width="1200" height="630"></p>'
+            f'<p>{esc(g.get("intro", ""))}</p>'
+            + (f"<h3>식약처 인정 기능성·하루 섭취량</h3>{li(fn)}" if fn else "")
+            + (f"<h3>고를 때 확인할 것</h3>{li(g['choose'])}" if g.get("choose") else "")
+            + (f"<h3>섭취 시 주의사항</h3>{li(g['cautions'])}" if g.get("cautions") else "")
+            + f'<p><a href="{esc(base)}/{esc(path)}">{esc(g["name"])} 제품 1알당 값 비교 보기</a></p>')
+
+
+def rss_research_html(base: str, g: dict, eps: list) -> str:
+    qs = "".join(f"<h3>{esc(rfix(e['question']))}</h3><p>{esc(e.get('answer', ''))}</p>"
+                 + (f"<p>핵심 숫자: {esc(e['key'])}</p>" if e.get("key") else "") for e in eps)
+    return (f'<p><img src="{esc(rss_img(base, g["slug"]))}" alt="{esc(g["name"])} 논문 정리" width="1200" height="630"></p>' + qs
+            + f'<p><a href="{esc(base)}/research/{esc(g["slug"])}/">근거 논문 전체 보기</a></p>')
+
+
 def rss_xml(c: dict, base: str, items: list) -> str:
-    """RSS 2.0. items: (제목, 경로, 설명, YYYY-MM-DD). 최신순 50개."""
+    """RSS 2.0. items: (제목, 경로, 설명, YYYY-MM-DD[, 본문 HTML]). 최신순 50개. 본문은 content:encoded, 이미지는 enclosure."""
     from email.utils import format_datetime
     from datetime import datetime, timezone, timedelta
     def rfc(d: str) -> str:
@@ -600,10 +624,18 @@ def rss_xml(c: dict, base: str, items: list) -> str:
         except ValueError:
             return format_datetime(datetime.now(timezone.utc))
     items = sorted(items, key=lambda x: x[3], reverse=True)[:50]
-    body = "".join(f"<item><title>{esc(t)}</title><link>{esc(base)}/{esc(u)}</link><guid isPermaLink=\"true\">{esc(base)}/{esc(u)}</guid>"
-                   f"<description>{esc(d)}</description><pubDate>{rfc(dt)}</pubDate></item>" for t, u, d, dt in items)
+    def item(t, u, d, dt, html=""):
+        img = ""
+        if html:
+            m = re.search(r'<img src="([^"]+)"', html)
+            if m:
+                img = f'<enclosure url="{m.group(1)}" type="image/png" length="0"/>'
+        cont = f"<content:encoded><![CDATA[{html.replace(']]>', ']]&gt;')}]]></content:encoded>" if html else ""
+        return (f"<item><title>{esc(t)}</title><link>{esc(base)}/{esc(u)}</link><guid isPermaLink=\"true\">{esc(base)}/{esc(u)}</guid>"
+                f"<description>{esc(d)}</description>{cont}{img}<pubDate>{rfc(dt)}</pubDate></item>")
+    body = "".join(item(*x) for x in items)
     last = rfc(items[0][3]) if items else rfc("")
-    return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+    return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>'
             f"<title>{esc(c['name'])}</title><link>{esc(base)}/</link><description>영양제 성분별 식약처 기능성·섭취량·주의사항 가이드와 논문 정리</description>"
             f'<language>ko</language><lastBuildDate>{last}</lastBuildDate><atom:link href="{esc(base)}/rss.xml" rel="self" type="application/rss+xml"/>'
             + body + "</channel></rss>")
@@ -1361,12 +1393,12 @@ def build(c: dict, cat: dict, out: Path) -> int:
                                   og_img=g["slug"] if (Path(__file__).resolve().parent.parent / f"health/og/{g['slug']}.png").exists() else "home", ads=False))
         seen = [x.get("seen", "") for x in (cat.get("products") or {}).get(g["slug"]) or []]
         lastmod[p] = max([g["verified"]] + seen)
-        feed.append((f"{g['name']} 고르는 법: 식약처 기능성·하루 섭취량·주의사항", p, desc, lastmod[p]))
+        feed.append((f"{g['name']} 고르는 법: 식약처 기능성·하루 섭취량·주의사항", p, desc, lastmod[p], rss_guide_html(base, g, p)))
     for g in guides:  # 논문 정리(성분마다 최신 질문)
         eps = res.get(g["slug"]) or []
         if eps:
             feed.append((f"{g['name']} 논문 정리 — {rfix(eps[0]['question'])}", f"research/{g['slug']}/",
-                         f"{g['name']}: " + " · ".join(rfix(e["question"]) for e in eps[:4]), eps[0]["date"]))
+                         f"{g['name']}: " + " · ".join(rfix(e["question"]) for e in eps[:4]), eps[0]["date"], rss_research_html(base, g, eps)))
     research_pages(c, cat, res, base, org, w, lastmod)
     n_shop = shop_pages(c, cat, w, lastmod, today)
     n_post = post_pages(c, cat, w)
