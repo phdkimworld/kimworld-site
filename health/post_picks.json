@@ -2014,5 +2014,195 @@
    "any": [],
    "not": "강아지|반려|어린이|키즈|크릴|젤리"
   }
+ },
+ "magnesium-form-story": {
+  "title": "마그네슘, 형태와 원소 함량",
+  "point": "구연산염(시트레이트)·아미노산 킬레이트 형태, 원소 마그네슘 mg 표기",
+  "checks": [
+   "원재료명에 구연산마그네슘·시트레이트·킬레이트가 있는지",
+   "뒷면 mg이 원소 마그네슘 기준인지"
+  ],
+  "items": [
+   {
+    "name": "마그네슘 시트르산염 캡슐, 1회 제공량 400mg, 비건 제품, 순하고 흡수율이 뛰어납니다., 120정, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8310111121&itemId=25130509198&vendorItemId=94758192421&traceid=V0-153-c457b2c500a12109&clickBeacon=0a6658f0-ee50-11f1-bc04-0451cee90252%7E3&requestid=20261202215816338009761553&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/W0RpEnOpCY9jERAKW-aYxEletsk5M1sc89kNc5kFqA4feP_MHSJGWIkqfhgtSuAk8Y4nyxvmrY--K1PLAHW-yv_d6zV4jlyQkfhKIE5osevpVSQsXi_ZBpUPBLVvCWmwM_3QBElzRd56WiNkAlx5s9uUyEtONQ2_xzWdACxeM-mAT5UBCEJk0VgFBPpaLqsqRVJCyJQlMddCU7xqdNvzaaty1qlIeNU2zt5J-vwgcWWHLORGs17Un8QpGzd5yy4649RNRuHKQANS9Veu9W7Kf7R1JnHqDg1eBBWn5gPHjzww1xXkO4Ijdnw2-VHET4anfLV0p-ftYSIpxV6xnr3FxDzijnnDxiCYK_qKFXiX2n5ddEzc5KceN_nV2iKZOBj7q5-6KW0j2oiwJ2EHV4fMaeY1nxpyrcz9gNzkuHvHcjl-N_VIsivmvkq-OswG5CmrVreSn6oKilEfBPW3OWuzUos4tcJU2AYJXDkfJKAXTvD5syt5OaFXV8v3tCvbXmQnTrkzkgKXEGGVyWZSdCd2W6awfyOk8j5dwWNk",
+    "price": 65980,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "닥터스 베스트 마그네슘 리시네이트 글리시네이트 킬레이트 과일 펀치 X 3통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27079029142&vendorItemId=94047299418&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/HTwhRl-FnJQReghaHXdr2Pd2-qCdkTtLxDbweAmzdgMNkT4AWPhUGGHQdWU43Zx6ztq-Cc6mdtfITGmdrBedmt4lG1EqvAbdzQE6NdJ1wTJwtj1AlA7Q9y1lLT2l-VeLe0dDboV8crRn3qoHTiur_uUj5BVUYvY5lAEDsFnXspuvbhogL3U-sqtc9fEirVC7xRg5OtCgWnSIt02MEb9LimB-lULVeeEYtr-YQNpvcGCvzgMe8x-2mF9pn4JcASFrWuSR8oWxwFn20pIq6Y5Ls0tOeOBrKrwOHAUquRj4yUDfYoAXBjbl_g98tP4Z6HluVaAFcqT_bfEvZEdCG-vIcYMj5ub0AXsouESYvTLgzm4AyN6vhBt-DV5E1CbuG22nZF3VzxOoTmecMakR0hFQiaw6PnHaO7tQHCfhUbzuWSSgsVKgec3uTfxnucluYT75q0gsFlYQabK3w8PevtAlDxU9BVxq-qrRDWG9fQpdjzD0AMXW_PY4oFjgILL3drlOqhPiLNExJd64LzYQFv261J4ScBPJhVaZr5jDGO0dkLKfJ9Zx9Q==",
+    "price": 142800,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "고흡수 마그네슘 파우더 리시네이트 글리시네이트 킬레이트 12.1온스(340g) 1+1",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27462080861&vendorItemId=94803719521&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/X4PrrhXIeAK_061WXz88Hu7N8TQnKXawPZAEX_X6EGN_lnTc8yvkWTrZzJ1BhJJGGNVUuKZ_t-f3ItjVE8sMsmrFIA4fPmOZ4PyIWlAJ4NgBeRmmeVWbC-3XnePl64SxtUwdC9nsq20jUxBm8o5dyGL0xizBeOKJ3jdJK8RWBR9hDTDmh33hrIhdaDzTcGmm0myYf9ByqzvuHNMVM5ZXrGx527eInQ9Rlg7nZWDP86tVV1Pr576UaveAxAHVmRHw92f-g5VJYtwNzcfOTWGQcq7RR2GqVhBvB3y1u0kFVPusrVvD6bSP1RbjWrZlIIejn-3sR9ufhVYcYQ3LjTK-f0lOZCiYjgMIBjpBfLV8gUTW-0amVW6H07Rv-TUaN-0a2CGpsBUfiYsXcfRsRh6zWDSPRuorMJ21rQyXsPYkPreeceBcm-DMYH1atqvV09DY7EuJF0y3NRQHaQzURRt5IoU6gfk9e1qzfSz0mwQTrh1E7hVeSu97DykPf3TNM-Uiq5NjrOcRiaPGYXTIPZi2EMpuO3uCzcrCs-RIC18h1NeXABhMow==",
+    "price": 85900,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg, 최고의 수면 보조제. 마그네슘 글리시네이트는 흡수율이 높고, 유전자 변형 성분이 없으며, 글루텐 프리입니다., 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8725522212&itemId=28246126128&vendorItemId=95199593690&traceid=V0-153-d881bda7dad66972&clickBeacon=feb65fc0-e862-11f1-82c7-414ff344b7d3%7E3&requestid=20261125085850265269601383&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bvS3n_KksGAdpPF7bgy1m1fkESjUpMR1tJZBjxc5MYtmkCxr87s7_SA_hLVvZKEt1Nvracy2pYZFUp8ADMkjg6a5y7H6W7YOkrCKaPjpG9xt0aTdILKn4gqeE6RNx9niWBDsW-E5GSzBCUx8FvNNNkpjkE5TQzFncwbbaWzbbC_DikRm006LVNvk5GFcVGPV4DjBnbqkYNwQAGejR3d8xqyAIQkQISFSNP4n0SKcVFMgmCsukxOEJiFni3kbUuWg6vujsjNSHSgctjHHQ7faBs524SH5q1u32BLYVwGd-Wa5NUgfVhJFP8pT0DEjuIOwW0TNgDP6xyHzCCAI9EnjucHeRZbW5LFjexrDMRUy2f5S6-t2tTu6HFVsJfjtVk7fFaoRDjvrNq9jcVxSDTCu2XVatXVGkWjf_-no89E_ljwBmc3_LyTDjIah38yZOAJhid8Q5o-0ZyUqhtEedkbDYQuBbxni_h4ww_3NI0Z8lq-z2q62KIktLkLgOLK_E9BTXk_6-EwWL1k9AuLjm-WVs2-VCdENlTmYgAgrLF1-0Th6PCTJcFLEb-NRM9NPVIeyoci2BpSr4hXyBYpuKjoWakZrVg==",
+    "price": 45320,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg, 최고의 수면 보조제. 마그네슘 글리시네이트는 흡수율이 높고, 유전자 변형 성분이 없으며, 글루텐 프리입니다., 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8725522212&itemId=28246126116&vendorItemId=95199593687&traceid=V0-153-d881bda7dad66972&clickBeacon=feb686d0-e862-11f1-acbb-93b9d85913b6%7E3&requestid=20261125085850265269601383&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/CVTqWu-cCuQ3UiQDCZUX3XD7U6OvBiC6u2L5BuaMtYb_U1MzqYzgWC57oMCno89o2CmV1yLdMIpQPffKsbpWkI04hGZWb-ZsuDqPK_RM3QdDj_mCZ0qjzocmZc_5g56H8gLHA1Akj2ulNbQa5l3nNeSW3NCpgBnS8YIczEqTKafGxYfoAZc-Wq5OUk3r7WqzXGNS0GRtBIQzZ8Y04EuXZX28YUD7clRhU3nwJUWiHpKmzBkj8cX47zDd2Aj6ngb0HfXeAsl2DwbCgFy0zUg50EofNJ5196fr7rp2dU_z8aL5d2pgmCXpW8pgChFGNAexfyfVELUWy64ztWGe6Whf1oR-hqiMRUs7OIRyR7sn8iFS3qOGZsp2cSP65xHVpmWh0ErNHWC1jp9JOMlFDg2P9L3rMsvGfBDarVyCgP3CwR_c8a6zTX-K1LQYPlVZjo_8aknl2c81WhXkfgVU-5RF951ODZt9GovmYl7a5TWG5R--W05-KIW-oksZGuymurO2ZwXcatNPDSdTA6TmPZTFVR8AA2xpZXU2B-QiiH5s4QzxY9k4mYA-mKS1bRNPTE6WSkYoTKdIcCsSRVKmyxkIL1g=",
+    "price": 31720,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "구연산마그네슘 400mg - 근육, 뼈, 심장 건강을 지원하고 면역력을 향상시키며 흡수율과 생체이용률이 높은 필수 비건 미네랄입니다.",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8310111121&itemId=23978482863&vendorItemId=94758192425&traceid=V0-153-c457b2c500a12109&requestid=20261125065213509283515509&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/hTJ1kJbPHPyUhi-5hQ17s7mLy9ACkuRNAQ5pCnpXd6Wue_VI9cd6pf9uYnCTAxozT7zwmr1uzXcXiPsdN7zDSi6GQgFki0wotVfjTVXNZQ-8VOwZ3eWFlQCqqY2bMCEQPjBvDZvXVaJpc1TI-mEyuGBhECMZLZImgHa8J8sZeDOa9PtDdNy1TmeOERnQrFcslltDICDvHv2C8oQIgRk0XySCYKoBU6z28X0sAWl9Zg271gWVS6UJcwB21yfoqqkTNUe4h2FD4qGMUpV2c7rZLImgJAJwgr2y9krpDRYC1VvjxMyBTppuhUWo6-8jGwDShfWe_irKT384Om8eZpuTOyPwx2xyNg-MLP-8eYcxqvl7sCw65CFZVo-ngZSmkNxbq_Qx6Zxlu1H42rshLdFBaQ3bzoKKmD75A0dfqHY0dcd4CvDRmuKTfmXfpSbw2FLpMpCEPwaDrhrWZzkfvpq49miBBUA0kpkdZjtuk4ryqZZBYW_R23Fxr40fpBr89uw6ih356lehOTSiSZwmUuhThtARl52uvm5d6l1hnnw8sPlTlZx4mpo9YFOx7b0JtgR-PPXWYo-l6jUYKkrKm-czky-Uxd-dPXf-v4qhjiaPfAI=",
+    "price": 15820,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "쏜 리서치 마그네슘 글리시네이트 캡슐, 1개, 90정",
+    "url": "https://link.coupang.com/a/e8MJM90BEG",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:마그네슘"
+   },
+   {
+    "name": "메타제닉스 마그네슘 글리시네이트 타블렛, 1개, 240정",
+    "url": "https://link.coupang.com/a/fdVP84zVYW",
+    "brand": "메타제닉스",
+    "form": "타블렛",
+    "src": "list:마그네슘"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "마그네슘",
+   "형태 비교"
+  ],
+  "rule": {
+   "queries": [
+    "구연산 마그네슘"
+   ],
+   "all": [
+    "마그네슘|Magnesium"
+   ],
+   "any": [
+    "구연산마그네슘|시트르산염|시트레이트|Citrate|킬레이트|글리시네이트|리시네이트"
+   ],
+   "not": "칼슘|아연"
+  }
+ },
+ "calcium-carbonate-story": {
+  "title": "칼슘, 탄산과 구연산",
+  "point": "흡수가 같다면 원소 칼슘 1mg당 값으로 비교",
+  "checks": [
+   "뒷면의 원소 칼슘 mg",
+   "비타민D가 함께 들었는지"
+  ],
+  "items": [
+   {
+    "name": "퓨어인캡슐레이션 칼슘 K/D 캡슐, 180정, 1개",
+    "url": "https://link.coupang.com/a/e8OmO4ObKe",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "라이프익스텐션 칼슘 시트레이트 비타민 D 포함 캡슐, 200정, 1개",
+    "url": "https://link.coupang.com/a/e8YdDZ1rX2",
+    "brand": "라이프익스텐션",
+    "form": "캡슐",
+    "src": "list:칼슘"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "칼슘",
+   "탄산 vs 구연산"
+  ],
+  "rule": {
+   "queries": [
+    "탄산칼슘 비타민D"
+   ],
+   "all": [
+    "칼슘"
+   ],
+   "any": [],
+   "not": "리보스|글루카레이트|마그네슘 말레이트|미네랄 650"
+  }
+ },
+ "coq10-ubiquinol-story": {
+  "title": "코엔자임Q10, 유비퀴놀 형태",
+  "point": "유비퀴놀(환원형) 표기, 하루 양",
+  "checks": [
+   "원재료명에 유비퀴놀이 적혀 있는지"
+  ],
+  "items": [
+   {
+    "name": "라이프익스텐션 슈퍼 유비퀴놀 CoQ10 100mg 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8V0eGgdzw",
+    "brand": "라이프익스텐션",
+    "form": "소프트젤",
+    "src": "list:코엔자임Q10"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "코엔자임Q10",
+   "유비퀴놀"
+  ],
+  "rule": {
+   "queries": [
+    "유비퀴놀"
+   ],
+   "all": [
+    "유비퀴놀|Ubiquinol|ubiquinol"
+   ],
+   "any": [],
+   "not": ""
+  }
+ },
+ "astaxanthin-skin-story": {
+  "title": "아스타잔틴, 하루 몇 mg",
+  "point": "아스타잔틴 하루 3~6mg 표기",
+  "checks": [
+   "1알당 아스타잔틴 mg"
+  ],
+  "items": [
+   {
+    "name": "라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/a/fdOsVRWHFQ",
+    "brand": "라이프익스텐션",
+    "form": "소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "아스타잔틴",
+   "하루 4mg"
+  ],
+  "rule": {
+   "queries": [
+    "아스타잔틴 4mg"
+   ],
+   "all": [
+    "아스타잔틴|Astaxanthin"
+   ],
+   "any": [],
+   "not": "루테인|눈"
+  }
  }
 }
