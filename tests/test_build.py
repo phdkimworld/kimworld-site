@@ -846,6 +846,15 @@ check(_yd.DISC in _yd.unmall(_m, "원래 쿠팡 파트너스 문구"), "몰 줄 
 import blogger_post as _bp
 check(_bp.MALL_MARK in _bp.mall_line() and "/mall/?utm_source=blogger" in _bp.mall_line(), "블로거: 김박사 몰 한 줄")
 
+# 12-03 운영자 "쓰레드 마지막 링크 타래에도 마지막에 기준을 요약하고. 찾아보기 어려운 분들을 위해 이 페이지에 모아놨다고": 링크 글 = 맞춤 페이지 기준 + 안내 + 주소
+import threads_health_post as _thp
+_pp = json.loads((SRC / "health/post_picks.json").read_text(encoding="utf-8"))
+_sl = next(k for k, v in _pp.items() if v.get("crit"))
+_sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: https://health.drkimworld.com/p/" + _sl + "/?utm_source=threads&utm_campaign=x")
+check(len(_sp) == 2 and "https://" not in _sp[0] and "찾아보기 어려운 분들을 위해" in _sp[1] and _pp[_sl]["crit"][0]["v"] in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 500,
+      "Threads 링크 글: 그 글 맞춤 페이지 기준 요약 + 모아 둔 안내 + 주소(500자 이하)")
+check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
+
 print()
 if FAILS:
     print(f"실패 {len(FAILS)}개")

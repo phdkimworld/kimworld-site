@@ -424,13 +424,37 @@ def unit_price(p: dict) -> int | None:
     return round(p["price"] / total)
 
 
+# 12-03 운영자 "제품 브랜드 별로도 전환 트랙킹해": 카드마다 data-br(브랜드)을 달고 mall_track 이 노출(bs)·쿠팡 클릭(br)을 보낸다 → 워커 hm_brand.
+BRANDS = [("라이프익스텐션", r"라이프\s?익스텐션|life\s?extension"), ("쏜리서치", r"쏜\s?리서치|^쏜\b|thorne"), ("퓨어인캡슐레이션", r"퓨어\s?(인|엔)캡슐|pure\s?encap|^퓨어\b"),
+          ("나우푸드", r"나우\s?푸드|now\s?foods"), ("뉴트리코스트", r"뉴트리코스트|nutricost"), ("스포츠리서치", r"스포츠\s?리서치|sports\s?research"),
+          ("알러지리서치그룹", r"알러지\s?리서치|allergy\s?research"), ("닥터스베스트", r"닥터스\s?베스트|doctor'?s\s?best"), ("재로우", r"재로우|jarrow"),
+          ("가든오브라이프", r"가든\s?오브\s?라이프|garden\s?of\s?life"), ("스완슨", r"스완슨|swanson"), ("고려은단", r"고려은단"), ("솔가", r"솔가|solgar"),
+          ("노르딕내츄럴스", r"노르딕|nordic"), ("락토핏", r"락토핏"), ("네이쳐스웨이", r"네이(쳐|처)스\s?웨이|nature'?s\s?way"), ("메타제닉스", r"메타제닉스|metagenics"),
+          ("컬처렐", r"컬처렐|culturelle"), ("종근당건강", r"종근당"), ("정관장", r"정관장"), ("커클랜드", r"커클랜드|kirkland"), ("헬시오리진스", r"헬시\s?오리진|healthy\s?origins"),
+          ("뉴트리디데이", r"뉴트리디데이"), ("솔라레이", r"솔라레이|solaray"), ("닥터머콜라", r"머콜라|mercola"), ("자미에슨", r"자미에슨|jamieson"), ("유한양행", r"유한양행"),
+          ("동아제약", r"동아제약"), ("일양약품", r"일양약품"), ("경남제약", r"경남제약"), ("마이라이프", r"마이라이프"), ("내츄럴플러스", r"내츄럴플러스"), ("쉬프", r"쉬프|schiff"),
+          ("비타매틱", r"비타매틱"), ("아임비타", r"아임비타"), ("더블우드", r"더블우드|double\s?wood"), ("애터미", r"애터미"), ("뉴로하스", r"뉴로하스"), ("네이처벨", r"네이처벨"), ("건기남", r"건기남"), ("대웅제약", r"대웅제약"), ("피터앤존", r"피터앤존"),
+          ("노벨랩스", r"노벨랩스"), ("유니마트", r"유니마트"), ("세모", r"^세모\b"), ("캘리포니아골드", r"캘리포니아\s?골드|california\s?gold"), ("아이원", r"^아이원"),
+          ("뉴트리정", r"뉴트리정"), ("프리솔라", r"프리솔라"), ("헬스프랜드", r"헬스프랜드"), ("플로멘텀", r"flomentum"), ("웨일닥터", r"웨일닥터"), ("홍삼담은", r"홍삼담은")]
+_BRX = [(n, re.compile(rx, re.I)) for n, rx in BRANDS]
+
+
+def brand_of(p: dict) -> str:
+    nm = p.get("name", "")
+    for n, rx in _BRX:
+        if rx.search(nm) or rx.search(p.get("brand") or ""):
+            return n
+    b = (p.get("brand") or "").strip()
+    return b[:30] if b and "브랜드" not in b else "기타"
+
+
 def card(p: dict, low: bool = False) -> str:
     price = f'<div class="pr">{p["price"]:,}원</div>' if p.get("price") else ""
     u = unit_price(p)
     per = f'<div class="per">1{"포" if "포" in p.get("name", "") or "스틱" in p.get("name", "") else "알"}당 약 {u:,}원</div>' if u else ""
     tags = ("".join([('<span class="tg">로켓배송</span>' if p.get("rocket") else ""), ('<span class="tg lo">1알당 가장 낮음</span>' if low else "")]))
     img = f'<img src="{esc(p["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if p.get("image") else ""
-    return (f'<a class="card" data-per="{u or 0}" data-rk="{1 if p.get("rocket") else 0}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
+    return (f'<a class="card" data-br="{esc(brand_of(p))}" data-per="{u or 0}" data-rk="{1 if p.get("rocket") else 0}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
             f'<div class="im">{img}</div><div class="b">{("<div class=tgs>" + tags + "</div>") if tags else ""}<div class="n">{esc(p["name"])}</div>{price}{per}<div class="go">쿠팡에서 보기 ›</div></div></a>')
 
 
@@ -572,6 +596,7 @@ html+='<h2>일별 전환율 <small>쿠팡 클릭 ÷ 방문, 최근 날짜가 위
 html+='<h2>들어온 길(채널)</h2>'+tb(['채널','방문','참여','쿠팡 클릭','클릭률'],H(d.channels).map(function(x){return [CH[x.ch]||esc(x.ch),f(x.sess),pc(x.engaged,x.sess),f(x.clicks),pc(x.clicks,x.sess)]}));
 html+='<h2>출처</h2>'+tb(['출처','방문','쿠팡 클릭'],H(d.sources).slice(0,15).map(function(x){return [esc(x.src),f(x.sess),f(x.clicks)]}));
 html+='<h2>캠페인(utm)</h2>'+tb(['출처 · 캠페인','방문','쿠팡 클릭'],H(d.campaigns).slice(0,15).map(function(x){return [esc(x.src+' · '+x.camp),f(x.sess),f(x.clicks)]}));
+html+='<h2>브랜드별 전환 <small>노출 = 그 브랜드 제품이 보인 페이지뷰, 클릭률 = 쿠팡 클릭 ÷ 노출</small></h2>'+((H(d.brands).length)?tb(['브랜드','노출','쿠팡 클릭','클릭률'],H(d.brands).slice(0,30).map(function(x){return [esc(x.brand),f(x.seen),f(x.clicks),pc(x.clicks,x.seen)]})):'<p class="note">12-03부터 쌓입니다.</p>');
 html+='<h2>클릭 자리</h2>'+tb(['종류 · 자리','클릭'],H(d.clicks).slice(0,20).map(function(x){return [esc(x.kind+' · '+x.sub),f(x.n)]}));
 html+='<h2>시청자 프로필별</h2>'+tb(['프로필','방문','쪽수','쿠팡 클릭'],H(d.profiles).slice(0,12).map(function(x){return [esc(x.prof),f(x.sess),f(x.pv),f(x.coupang)]}));
 html+='<h2>댓글 많은 페이지</h2>'+tb(['페이지','댓글','필명 댓글'],(d.comments||[]).map(function(x){return [esc(x.slug.replace(/^h-/,'')),f(x.n),f(x.named)]}));
@@ -849,7 +874,7 @@ def shop_card(p: dict) -> str:
     if p.get("image"):
         return card(p)
     sub = " · ".join(x for x in (p.get("brand"), p.get("form")) if x)
-    return (f'<a class="card sc" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
+    return (f'<a class="card sc" data-br="{esc(brand_of(p))}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
             f'<div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
 
 

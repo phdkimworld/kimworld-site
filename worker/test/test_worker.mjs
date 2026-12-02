@@ -496,7 +496,7 @@ check(an.data.totals.pv === 3 && an.data.bots.quick === 2 && an.data.bots.quick_
 
 console.log("건강몰 방문·클릭(본 사이트 통계·김박사 몰 mall_ev 와 분리)");
 const pvBefore = (await call("GET", "/v1/admin/analytics?days=7", { auth: "Bearer adm" })).data.totals.pv;
-r = await call("POST", "/v1/mhit", { body: { site: "health", p: "/guide/omega3/", ch: "youtube", sd: "youtube", c: "omega3-long", pf: "blood", s: 1, a: 95, sc: 70, m: 1, en: 1, k: [{ k: "coupang", sub: "g-omega3" }, { k: "evil", sub: "x" }, { k: "ui", sub: "pf-next" }] }, ip: "93.0.0.1" });
+r = await call("POST", "/v1/mhit", { body: { site: "health", p: "/guide/omega3/", ch: "youtube", sd: "youtube", c: "omega3-long", pf: "blood", s: 1, a: 95, sc: 70, m: 1, en: 1, bs: ["쏜리서치", "나우푸드", "쏜리서치", "<b>x"], k: [{ k: "coupang", sub: "g-omega3", br: "쏜리서치" }, { k: "evil", sub: "x", br: "나우푸드" }, { k: "ui", sub: "pf-next" }] }, ip: "93.0.0.1" });
 check(r.data.ok, "건강몰 방문 받음");
 await call("POST", "/v1/mhit", { body: { site: "health", p: "/", lp: "/guide/omega3/", ch: "youtube", sd: "youtube", c: "omega3-long", pf: "blood", s: 2, a: 20, sc: 30, k: [{ k: "coupang", sub: "best" }] }, ip: "93.0.0.1" });
 await call("POST", "/v1/mhit", { body: { site: "health", p: "/guide/lutein/", ch: "search", sd: "naver", s: 1, a: 40, sc: 20, k: [] }, ip: "93.0.0.2" });
@@ -518,6 +518,9 @@ check(pb && pb.sess === 1 && pb.pv === 2 && pb.secs === 115 && pb.deep === 1 && 
   "시청자 프로필별 세션·쪽수·체류·깊이·쿠팡 클릭·화면 안 행동(모르는·이상한 프로필은 '-')");
 check(M.profile_events.some((x) => x.prof === "blood" && x.kind === "ui" && x.sub === "pf-next") && M.profile_events.some((x) => x.prof === "blood" && x.kind === "coupang" && x.sub === "best")
   && !M.clicks.some((x) => x.kind === "ui"), "프로필별 행동(ui·쿠팡 자리), 화면 안 행동은 바깥 클릭 표에 안 섞임");
+const bT = (n) => (M.brands || []).find((x) => x.brand === n) || {};
+check(bT("쏜리서치").seen === 1 && bT("쏜리서치").clicks === 1 && bT("나우푸드").seen === 1 && !bT("나우푸드").clicks && bT("bx").seen === 1 && !(M.brands || []).some((x) => /</.test(x.brand)),
+  "브랜드별 노출(페이지당 한 번)·쿠팡 클릭(쿠팡만), 이상한 글자는 지움");
 check(an.data.totals.pv === pvBefore && an.data.bots["hmall:idle"] === 1, "본 사이트 페이지뷰에는 안 섞임, 무반응 방문은 봇 합계 hmall:idle");
 await call("POST", "/v1/hit", { body: { p: "/r/rgti-2026-10/", r: "youtube", s: 1, a: 40, av: { adfit: 2, coupang: 1, hack: 5, adsense: 999 } }, ip: "91.0.0.7" });
 an = await call("GET", "/v1/admin/analytics?days=7", { auth: "Bearer adm" });

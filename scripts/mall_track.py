@@ -12,6 +12,7 @@
 - 시청자 프로필(pf, 2026-11-24): 세션 첫 페이지의 aud= 값(health.yaml profiles 코드), 없으면 utm_campaign 의 영상 slug(-long/-short 뗌)를
   profile_map 으로 바꾼 값, 모르면 '-'. 세션 동안 유지. <html data-pf> 로 화면(프로필 상자)에 알려 준다.
   쿠팡 링크를 누르는 순간 하위 ID 뒤에 p<코드>를 붙인다(hmomega → hmomegapblood): 쿠팡 실적에서 프로필별 주문을 본다.
+- 브랜드(12-03 운영자 "제품 브랜드 별로도 전환 트랙킹해"): 쿠팡 클릭에 제품 카드의 data-br, 페이지뷰마다 한 번 bs = 그 페이지에 보인 브랜드 목록 → 워커 hm_brand(노출·클릭)
 - 화면 안 행동(k=ui): window.hmEv('<이름>') — 프로필 상자·자가 점검·정렬 버튼(sub = 이름)
 채널에서 몰로 보내는 링크는 utm 규칙을 따른다: ?utm_source=<채널>&utm_medium=<자리>&utm_campaign=<주제>
   (예: youtube·pinned·omega3-long / threads·post·omega3 / telegram·report·nvda / site·footer·mall)
@@ -20,7 +21,7 @@ from __future__ import annotations
 
 API = "https://api.drkimworld.com/v1/mhit"
 
-_JS = r"""<script>(function(){try{try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('hm_nt','1');if(/[?&]notrack=0/.test(location.search))localStorage.removeItem('hm_nt');if(localStorage.getItem('hm_nt'))return}catch(e){}var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0;
+_JS = r"""<script>(function(){try{try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('hm_nt','1');if(/[?&]notrack=0/.test(location.search))localStorage.removeItem('hm_nt');if(localStorage.getItem('hm_nt'))return}catch(e){}var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0,BS=0;
 var PATH=location.pathname.replace(/index\.html$/,'');var n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n);
 function cls(h){h=(h||'').toLowerCase();if(!h)return 'direct';
 if(/(^|\.)(google|naver|daum|bing|yahoo|yandex|duckduckgo|zum|ecosia|nate)\./.test(h)&&!/mail\./.test(h))return 'search';
@@ -44,10 +45,10 @@ addEventListener('scroll',function(){var d=document.documentElement,h=d.scrollHe
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h;try{h=new URL(a.href,location.href)}catch(x){return}
 if(h.host===location.host)return;var k=/coupang\.com$/.test(h.hostname)||/coupa\.ng$/.test(h.hostname)?'coupang':/^health\.drkimworld\.com$/.test(h.hostname)&&/^\/guide\//.test(h.pathname)?'guide':/(youtube\.com|youtu\.be)$/.test(h.hostname)?'youtube':/^(www\.)?drkimworld\.com$/.test(h.hostname)?'site':/^(mall|health)\.drkimworld\.com$/.test(h.hostname)?'mall':'other';
 if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0-9]{1,20}$/.test(si)&&si.slice(-PFX.length-1)!=='p'+PFX){h.searchParams.set('subid',si+'p'+PFX);a.href=h.toString()}}
-var b=a.closest('[data-sub]');if(ks.length<10)ks.push({k:k,sub:b?b.getAttribute('data-sub'):'-'});if(k!=='coupang')send();},true);
+var b=a.closest('[data-sub]'),bre=k==='coupang'?a.closest('[data-br]'):null;if(ks.length<10)ks.push({k:k,sub:b?b.getAttribute('data-sub'):'-',br:bre?bre.getAttribute('data-br'):''});if(k!=='coupang')send();},true);
 function send(){if(sent)return;sent=1;var a=secs(),cum=+(ss.getItem('mk_t')||0)+a;ss.setItem('mk_t',cum);var en=0;
 if(!ss.getItem('mk_e')&&(cum>=15||sc>=50)){en=1;ss.setItem('mk_e','1')}
-var b={site:SITE,p:PATH,lp:S.lp,ch:S.ch,sd:S.sd,c:S.c,pf:PFX,s:n,a:a,sc:sc,m:/Mobi|Android/i.test(navigator.userAgent)?1:0,en:en,k:ks};
+var b={site:SITE,p:PATH,lp:S.lp,ch:S.ch,sd:S.sd,c:S.c,pf:PFX,s:n,a:a,sc:sc,m:/Mobi|Android/i.test(navigator.userAgent)?1:0,en:en,k:ks};if(!BS){BS=1;var bq={};document.querySelectorAll('[data-br]').forEach(function(e){bq[e.getAttribute('data-br')]=1});b.bs=Object.keys(bq).slice(0,40)}
 try{navigator.sendBeacon(API,new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(x){}}
 document.addEventListener('visibilitychange',function(){if(document.hidden){if(last){vis+=Date.now()-last;last=0}send()}else{last=Date.now();sent=0;ks=[];vis=0;n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n)}});
 addEventListener('pagehide',function(){if(last){vis+=Date.now()-last;last=0}send()});}catch(e){}})();</script>"""

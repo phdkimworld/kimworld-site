@@ -366,7 +366,7 @@ const SECS = ["top", "ans", "can", "news", "term", "p1", "p2", "p3", "p4", "p5",
 // 건강몰 방문·클릭 요약(hm_* 표). 운영 통계(analytics.json)의 hmall 칸 → digest 건강몰 줄. 합계만
 async function mallStats(db, since, prevSince) {
   const all = (sql, ...a) => db.prepare(sql).bind(...a).all().then((r) => r.results || []);
-  const [tot, prev, daily, byCh, bySrc, byLp, byCamp, clicks, pages, profs, profEv] = await Promise.all([
+  const [tot, prev, daily, byCh, bySrc, byLp, byCamp, clicks, pages, profs, profEv, brands] = await Promise.all([
     all("SELECT site, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site", since),
     all("SELECT site, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? AND day < ? GROUP BY site", prevSince, since),
     all("SELECT day, site, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY day, site ORDER BY day", since),
@@ -381,8 +381,10 @@ async function mallStats(db, since, prevSince) {
     // 시청자 프로필별(2026-11-24): 세션·쪽수·체류·참여·깊이·쿠팡 클릭·화면 안 행동
     all("SELECT site, prof, SUM(sess) AS sess, SUM(pv) AS pv, SUM(secs) AS secs, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(coupang) AS coupang, SUM(ui) AS ui FROM hm_prof WHERE day >= ? GROUP BY site, prof ORDER BY sess DESC", since),
     all("SELECT site, prof, kind, sub, SUM(n) AS n FROM hm_prof_ev WHERE day >= ? GROUP BY site, prof, kind, sub ORDER BY n DESC LIMIT 80", since),
+    // 12-03 브랜드별 노출·쿠팡 클릭
+    all("SELECT site, brand, SUM(seen) AS seen, SUM(clicks) AS clicks FROM hm_brand WHERE day >= ? GROUP BY site, brand ORDER BY clicks DESC, seen DESC LIMIT 80", since).catch(() => []),
   ]);
-  return { totals: tot, prev, daily, channels: byCh, sources: bySrc, landings: byLp, campaigns: byCamp, clicks, pages, profiles: profs, profile_events: profEv };
+  return { totals: tot, prev, daily, channels: byCh, sources: bySrc, landings: byLp, campaigns: byCamp, clicks, pages, profiles: profs, profile_events: profEv, brands };
 }
 
 async function analytics(db, now, daysIn) {
@@ -890,6 +892,16 @@ export default {
           .bind(today, site, ch, sd, camp, lp, s === 1 ? 1 : 0, eng, s === 2 ? 1 : 0, coup));
         for (const x of ks) if (x.k !== "ui") q.push(db.prepare(`INSERT INTO hm_click (day, site, path, kind, sub, ch, n) VALUES (?, ?, ?, ?, ?, ?, 1)
             ON CONFLICT(day, site, path, kind, sub, ch) DO UPDATE SET n = n + 1`).bind(today, site, path, x.k, x.sub, ch));
+        // 12-03 브랜드별 전환: bs = 이 페이지에 보인 브랜드(한 번씩), k[].br = 쿠팡 클릭한 제품의 브랜드
+        const brc = (x) => String(x || "").replace(/[^0-9A-Za-z가-힣 &'.-]/g, "").trim().slice(0, 30);
+        const seenB = [...new Set((Array.isArray(b.bs) ? b.bs.slice(0, 40) : []).map(brc).filter(Boolean))];
+        for (const br of seenB) q.push(db.prepare(`INSERT INTO hm_brand (day, site, brand, seen, clicks) VALUES (?, ?, ?, 1, 0)
+            ON CONFLICT(day, site, brand) DO UPDATE SET seen = seen + 1`).bind(today, site, br));
+        for (const x of (Array.isArray(b.k) ? b.k.slice(0, 10) : [])) {
+          const br = x?.k === "coupang" ? brc(x.br) : "";
+          if (br) q.push(db.prepare(`INSERT INTO hm_brand (day, site, brand, seen, clicks) VALUES (?, ?, ?, 0, 1)
+            ON CONFLICT(day, site, brand) DO UPDATE SET clicks = clicks + 1`).bind(today, site, br));
+        }
         q.push(db.prepare(`INSERT INTO hm_prof (day, site, prof, camp, sess, pv, secs, engaged, deep, coupang, ui) VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?, ?, ?)
             ON CONFLICT(day, site, prof, camp) DO UPDATE SET sess = sess + excluded.sess, pv = pv + 1, secs = secs + excluded.secs, engaged = engaged + excluded.engaged,
             deep = deep + excluded.deep, coupang = coupang + excluded.coupang, ui = ui + excluded.ui`).bind(today, site, prof, camp, s === 1 ? 1 : 0, a, eng, s === 2 ? 1 : 0, coup, uiN));
