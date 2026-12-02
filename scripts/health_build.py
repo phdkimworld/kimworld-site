@@ -473,30 +473,27 @@ CONCERN = {  # 홈 설문 1번 보기(식약처 기능성 분야 이름으로만
     "omega3": "혈중 중성지방·혈행", "lutein": "눈(황반색소)", "milk-thistle": "간 건강", "coq10": "항산화·혈압",
     "saw-palmetto": "전립선 건강", "red-ginseng": "피로·면역", "probiotics": "장 건강", "magnesium": "에너지·신경·근육",
     "vitamin-d": "뼈 건강", "vitamin-c": "항산화(비타민C)"}
-QUIZ_JS = r"""<style>.qz{margin:14px 0 10px;padding:18px 16px;border-radius:16px;background:var(--soft)}.qz h1{margin:0 0 4px;font-size:22px}.qs{margin:0 0 12px;color:var(--muted);font-size:14px}
-.qq p{margin:12px 0 8px;font-weight:800}.qq p b{display:inline-block;width:22px;height:22px;border-radius:11px;background:#141414;color:#fff;text-align:center;font-size:13px;line-height:22px;margin-right:6px}
-.qo{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.qo button{padding:11px 10px;border:1.5px solid #d6d6d6;border-radius:12px;background:#fff;font-size:15px;font-weight:700;text-align:left;cursor:pointer}
-.qo button small{display:block;font-weight:500;color:var(--muted);font-size:12px}.qo button.on{border-color:#00704A;background:#E8F5EE}
-.qr{margin-top:12px;padding:12px;border-radius:12px;background:#fff;font-size:14px;line-height:1.6}.row.hit{outline:3px solid #00704A;outline-offset:6px;border-radius:12px}
-@media(min-width:720px){.qo{grid-template-columns:repeat(5,1fr)}.qo.two{grid-template-columns:repeat(2,minmax(0,220px))}}</style>
-<script>(function(){var Z=document.getElementById('quiz');if(!Z)return;var A={},E=window.hmEv||function(){},F={};
-function step(n){Z.querySelectorAll('.qq').forEach(function(q){if(+q.dataset.step===n)q.hidden=false})}
-function bind(q){q.querySelectorAll('button').forEach(function(b){b.onclick=function(){
-q.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});var s=+q.dataset.step;A[s]=b.dataset.g||b.dataset.a;if(s===3)A.f=b.dataset.f||'';E('quiz-home-'+s,A[s]);
-if(s===1){fill3(A[1])}if(s<3){step(s+1);return}go()}})}
-// 3번 보기는 1번에서 고른 성분마다 다르다(성분별 주안점 + 1알당 값·로켓배송)
-function fill3(g){F=window.HMF||{};var o=Z.querySelector('.q3'),L=(F[g]||[]);
-o.innerHTML=L.map(function(x,i){return '<button type="button" data-a="f'+i+'" data-f="'+i+'">'+x.l+'<small>'+x.d+'</small></button>'}).join('')+'<button type="button" data-a="per">1알당 값이 낮은 순<small>같은 성분이면 싼 것부터</small></button><button type="button" data-a="rk">로켓배송 먼저<small>빨리 받기</small></button>';
-o.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});bind(o.closest('.qq'))}
-Z.querySelectorAll('.qq').forEach(bind);
-function go(){var g=A[1],R=document.getElementById('rows'),sec=document.getElementById(g);if(!R||!sec)return;
-R.insertBefore(sec,R.firstChild);document.querySelectorAll('.row.hit').forEach(function(x){x.classList.remove('hit')});sec.classList.add('hit');
-var G=sec.querySelector('.grid'),how,hit=0;
-if(A[3]==='rk')how='로켓배송 먼저';else if(A[3]==='per')how='1알당 값이 낮은 순';else{var fx=(F[g]||[])[+A.f];how="'"+fx.l+"' 표기가 있는 제품 먼저";}
-hit=window.hmFocusSort?window.hmFocusSort(G,A[3]==='rk'?'rk':A[3]==='per'?'per':(F[g]||[])[+A.f].re):0;
-var r=Z.querySelector('.qr'),nm=sec.querySelector('h2').firstChild.textContent;
-r.innerHTML='<b>'+nm+'</b> 제품을 맨 위에 모았습니다 · 정렬 기준: '+how+'.'+(A[3]&&A[3][0]==='f'?(hit?' (이름에 표기된 제품 '+hit+'개, 그 안에서 1알당 값 순)':' 이름에 이 표기가 있는 제품은 아직 없어 1알당 값 순으로 보여 드립니다. 상품 페이지 표시사항에서 확인하세요.'):'')+(A[2]==='y'?'<br>드시는 약이 있다면 <a href="guide/'+g+'/#cautions">섭취 시 주의사항</a>을 먼저 확인하고, 필요하면 약사·의사와 상담하세요.':'')+'<br><a href="guide/'+g+'/">뒷면에서 볼 숫자 먼저 보기 ›</a>';
-r.hidden=false;E('quiz-home-done',g);setTimeout(function(){sec.scrollIntoView({behavior:'smooth',block:'start'})},250)}
+QUIZ_JS = r"""<style>.qz{scroll-margin-top:72px;margin:14px 0 10px;padding:18px 16px;border-radius:16px;background:var(--soft)}.qz h1{margin:0 0 4px;font-size:22px}.qs{margin:0 0 12px;color:var(--muted);font-size:14px}
+.qo{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.qo button{padding:12px 10px;border:1.5px solid #d6d6d6;border-radius:12px;background:#fff;font-size:16px;font-weight:800;text-align:left;cursor:pointer;color:#141414}
+.qo button small{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:2px}.qo button.on{border-color:#00704A;background:#E8F5EE}
+.qz.picked .qo{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:none}.qz.picked .qo::-webkit-scrollbar{display:none}
+.qz.picked .qo button{flex:none;padding:8px 12px;border-radius:999px;font-size:14px}.qz.picked .qo button small{display:none}.qz.picked .qs{display:none}
+.qp{margin-top:12px;scroll-margin-top:84px}.qp h2{font-size:18px;margin:4px 0 8px}.qi{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.qi::-webkit-scrollbar{display:none}
+.qi button{flex:none;padding:7px 12px;border-radius:999px;border:1.5px solid #141414;background:#fff;font-size:14px;font-weight:700;cursor:pointer;color:#141414}.qi button.on{background:#141414;color:#fff}
+.qp .grid{margin-top:8px}.qn{font-size:13px;color:var(--muted);line-height:1.6;margin:10px 0 0}.qn a{font-weight:700}.qm{display:block;margin-top:10px;padding:12px;border-radius:12px;background:#141414;color:#fff!important;text-align:center;font-weight:800;text-decoration:none}
+@media(min-width:720px){.qo{grid-template-columns:repeat(4,1fr)}}</style>
+<script>(function(){var Z=document.getElementById('quiz');if(!Z)return;var E=window.hmEv||function(){},P=Z.querySelector('.qp'),T=null;
+function ing(t,k){var tp=Z.querySelector('template[data-k="'+t+'|'+k+'"]');P.querySelector('.grid').innerHTML=tp?tp.innerHTML:'';
+P.querySelectorAll('.qi button').forEach(function(b){b.classList.toggle('on',b.dataset.k===k)});
+var gd=tp&&tp.dataset.gd;P.querySelector('.qn').innerHTML=(gd?'<a href="guide/'+gd+'/">고르는 법(뒷면 숫자) 보기 ›</a> · <a href="guide/'+gd+'/#cautions">약 드시는 분 주의사항</a><br>':'드시는 약이 있다면 상품 페이지 표시사항을 확인하고, 필요하면 약사·의사와 상담하세요.<br>')+'쿠팡 파트너스 링크입니다. 추천·보증이 아닙니다.'}
+function pick(b){var t=b.dataset.t;Z.querySelectorAll('.qo button').forEach(function(x){x.classList.toggle('on',x===b)});Z.classList.add('picked');
+var ks=JSON.parse(b.dataset.ks);P.querySelector('h2').textContent=b.firstChild.textContent+' 제품';
+P.querySelector('.qi').innerHTML=ks.map(function(k){return '<button type="button" data-k="'+k+'">'+k+'</button>'}).join('');
+P.querySelectorAll('.qi button').forEach(function(x){x.onclick=function(){ing(t,x.dataset.k);E('quiz-ing',t+'|'+x.dataset.k)}});
+var m=P.querySelector('.qm');m.href=b.dataset.m;m.textContent=b.firstChild.textContent+' 전체 제품 보기 ›';
+ing(t,ks[0]);P.hidden=false;E('quiz-home-1',t);E('quiz-done',t);b.scrollIntoView({block:'nearest',inline:'center'});setTimeout(function(){Z.scrollIntoView({behavior:'smooth',block:'start'})},120)}
+Z.querySelectorAll('.qo button').forEach(function(b){b.onclick=function(){pick(b)}});
+var h=(location.hash||'').slice(1);if(h){var hb=Z.querySelector('.qo button[data-t="'+h+'"]');if(hb)pick(hb)}
 })();</script>"""
 
 
@@ -1175,18 +1172,40 @@ def build(c: dict, cat: dict, out: Path) -> int:
             rows.append(f'<section class="row" id="s-{gr["slug"]}"><h2>{esc(gr["name"])}<span class="ad">광고</span><a class="more" href="shop/{gr["slug"]}/">전체 {len(its)}개 보기 ›</a></h2>'
                         f'<div class="grid" data-sub="hs-{gr["slug"]}">{"".join(shop_card(p_) for p_ in its[:6])}</div></section>')
     chips = chips.replace("</nav>", "".join(f'<a href="#s-{gr["slug"]}">{esc(gr["name"])}</a>' for gr in _groups) + "</nav>")
-    have = [g for g in guides if prods.get(g["slug"]) and any(f'id="{g["slug"]}"' in r for r in rows)]
-    opts = "".join(f'<button type="button" data-g="{g["slug"]}">{esc(CONCERN.get(g["slug"], g["name"]))}<small>{esc(g["name"])}</small></button>' for g in have)
-    # 12-02 운영자 "이거도 전체 제품으로 업데이트": 설문 1번에 전체 제품 분류도(분류 이름 그대로, 효능 단정 없음). 고르면 그 분류 줄(#s-<slug>)이 맨 위로
-    GQ = {"vitamins": "비타민", "minerals": "미네랄", "gut": "장·소화", "eye": "눈 영양제 전체", "heart": "혈관·심장", "joint": "관절·뼈", "liver": "간·대사",
-          "brain": "수면·스트레스·집중", "men-women": "남성·여성", "aging": "노화·세포", "protein": "근육·운동", "other": "그 밖의 영양제"}
-    opts += "".join(f'<button type="button" data-g="s-{gr["slug"]}">{esc(GQ.get(gr["slug"], gr["name"]))}<small>{esc(", ".join(i["name"] for i in sorted(gr["ingredients"], key=lambda i: -len(i["items"]))[:2]))}</small></button>'
-                    for gr in _groups if any(f'id="s-{gr["slug"]}"' in r for r in rows))
-    home = ['<section class="qz" id="quiz"><h1>어떤 영양제를 찾으세요?</h1><p class="qs">세 가지만 고르시면 맞는 제품 목록으로 바로 보내 드립니다.</p>'
-            f'<div class="qq" data-step="1"><p><b>1</b> 어디가 신경 쓰이세요?</p><div class="qo">{opts}</div></div>'
-            '<div class="qq" data-step="2" hidden><p><b>2</b> 지금 드시는 약이 있나요?</p><div class="qo two"><button type="button" data-a="y">예</button><button type="button" data-a="n">아니요</button></div></div>'
-            '<div class="qq" data-step="3" hidden><p><b>3</b> 무엇을 먼저 보시나요?</p><div class="qo q3"></div></div>'
-            '<div class="qr" hidden></div></section>']
+    # 12-02 운영자 "이거 쓰기가 너무 어려워. 필요한 사람에게 필요한 제품이 이어지도록": 22개 보기·3단계를 없애고
+    # 고민 11개 중 하나만 누르면 바로 아래에 그 고민의 성분 칩 + 제품 카드가 열린다(약 복용 질문은 주의사항 링크로 대신).
+    # 보기 이름은 분류 이름 수준(효능 단정 없음). 가이드가 있는 성분은 1알당 값이 붙은 가이드 상품 목록을 먼저 보여 준다.
+    TILES = [("eye", "눈", "루테인·지아잔틴", ["lutein"]), ("heart", "혈관·혈행", "오메가3·코엔자임Q10", ["omega3", "coq10"]),
+             ("gut", "장·소화", "유산균·소화효소", ["probiotics"]), ("joint", "관절·뼈", "MSM·콜라겐·비타민D", ["vitamin-d"]),
+             ("liver", "간 건강", "밀크씨슬·글루타치온", ["milk-thistle"]), ("vitamins", "기본 비타민", "멀티·B·C", ["vitamin-c"]),
+             ("minerals", "미네랄·근육 경련", "마그네슘·아연", ["magnesium"]), ("brain", "수면·스트레스", "테아닌·가바", []),
+             ("men-women", "남성·여성", "쏘팔메토·아르기닌", ["saw-palmetto"]), ("aging", "피로·면역·노화", "홍삼·퀘르세틴", ["red-ginseng"]),
+             ("protein", "운동·단백질", "크레아틴·유청", [])]
+    gmap = {g["slug"]: g for g in guides}
+    sgrp = {gr["slug"]: gr for gr in _groups}
+    tiles, tpls = [], []
+    for t, lab, hint, gds in TILES:
+        ks = []
+        for gs in gds:
+            g = gmap.get(gs)
+            items = gclean(c, g, prods.get(gs) or []) if g else []
+            if items:
+                ks.append(g["name"]); tpls.append(f'<template data-k="{esc(t)}|{esc(g["name"])}" data-gd="{gs}">{cards(items[:6])}</template>')
+        gr = sgrp.get(t)
+        for i in sorted((gr or {}).get("ingredients") or [], key=lambda i: -len(i["items"])):
+            if len(ks) >= 7:
+                break
+            if i["name"] in ks or not i["items"]:
+                continue
+            gd = next((g["slug"] for g in guides if g["name"] == i["name"]), "")
+            ks.append(i["name"]); tpls.append(f'<template data-k="{esc(t)}|{esc(i["name"])}"{f" data-gd={gd}" if gd else ""}>{"".join(shop_card(p_) for p_ in i["items"][:6])}</template>')
+        if ks:
+            more = f"shop/{t}/" if gr else f"guide/{gds[0]}/"
+            tiles.append(f'<button type="button" data-t="{t}" data-m="{more}" data-ks="{esc(json.dumps(ks, ensure_ascii=False))}">{esc(lab)}<small>{esc(hint)}</small></button>')
+    home = ['<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
+            f'<div class="qo">{"".join(tiles)}</div>'
+            '<div class="qp" hidden><h2></h2><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
+            + "".join(tpls) + '</section>']
     # 12-02 운영자 "홈 화면에 전체 제품 업데이트가 안됐어": 전체 제품(분류 12개) 칸을 설문 바로 아래, 첫 화면 가까이에
     _sg = load_shop().get("groups") or []
     if _sg:
