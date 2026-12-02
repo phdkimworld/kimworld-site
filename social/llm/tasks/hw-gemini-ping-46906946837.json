@@ -1,0 +1,11 @@
+{
+ "task": "hw-gemini-ping",
+ "caller": "healthworld",
+ "run_id": "46906946837",
+ "at": "2026-12-02T14:49:24+00:00",
+ "status": "ok",
+ "error": "(Gemini error: Gemini HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please → top)",
+ "usd": 0.001472,
+ "text": "안녕하세요, 만나서 반갑습니다.",
+ "json": null
+}
