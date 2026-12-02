@@ -579,11 +579,14 @@ html+='<h2>댓글 많은 페이지</h2>'+tb(['페이지','댓글','필명 댓글
 box.innerHTML=html+'<div id="kw"></div>';kw(H(d.campaigns))}).catch(function(){box.textContent='불러오지 못했습니다.'})}
 // 12-02 운영자 "각 포스트를 다각도 키워드 별로도 트랙해서 애널리틱스에 넣고" + "애널리틱스 페이지에도 추가": 글 키워드(/post_tags.json) × 캠페인 방문·클릭
 function kw(camps){fetch('/post_tags.json').then(function(r){return r.json()}).then(function(T){var by={};camps.forEach(function(x){var k=String(x.camp||'').replace(/\.(reply|post|selflink)$/,'');var o=by[k]=by[k]||{s:0,c:0};o.s+=x.sess||0;o.c+=x.clicks||0});
-var A={};Object.keys(T).forEach(function(slug){var t=T[slug],m=by[slug]||{s:0,c:0};if(!t.views&&!m.s)return;Object.keys(t.tags||{}).forEach(function(dim){(t.tags[dim]||[]).forEach(function(v){var k=dim+'|'+v,a=A[k]=A[k]||{dim:dim,v:v,n:0,vw:0,s:0,c:0};a.n++;a.vw+=t.views||0;a.s+=m.s;a.c+=m.c})})});
-var h='<h2>글 키워드별 성적 <small>Threads 조회 + 몰 방문·쿠팡 클릭('+D+'일) · 글 3편 미만은 흐리게</small></h2>';
-['고민','대상','이야기 종류','발단 틀','근거 종류','성분','게시 경로'].forEach(function(dim){var rs=Object.keys(A).map(function(k){return A[k]}).filter(function(a){return a.dim===dim}).sort(function(a,b){return (b.c/b.n-a.c/a.n)||(b.vw/b.n-a.vw/a.n)}).slice(0,dim==='성분'?15:10);
+var PL=window._kwp||'',A={};Object.keys(T).forEach(function(slug){var t=T[slug],m={s:0,c:0};(t.camps||[slug]).forEach(function(c){var o=by[c];if(o){m.s+=o.s;m.c+=o.c}});
+if(PL&&((t.tags||{})['플랫폼']||['Threads']).indexOf(PL)<0)return;if(!t.views&&!m.s)return;Object.keys(t.tags||{}).forEach(function(dim){(t.tags[dim]||[]).forEach(function(v){var k=dim+'|'+v,a=A[k]=A[k]||{dim:dim,v:v,n:0,vw:0,s:0,c:0};a.n++;a.vw+=t.views||0;a.s+=m.s;a.c+=m.c})})});
+var ps=['','Threads','유튜브 쇼츠','유튜브 롱폼','블로그','인스타 릴스'];
+var h='<h2>글 키워드별 성적 <small>조회(Threads·유튜브) + 몰 방문·쿠팡 클릭('+D+'일) · 3편 미만은 흐리게</small></h2><p class="kwp">'+ps.map(function(p){return '<button type="button" data-p="'+p+'"'+(p===PL?' class="on"':'')+'>'+(p||'전체')+'</button>'}).join(' ')+'</p>';
+['플랫폼','고민','대상','이야기 종류','발단 틀','근거 종류','성분','게시 경로'].forEach(function(dim){var rs=Object.keys(A).map(function(k){return A[k]}).filter(function(a){return a.dim===dim}).sort(function(a,b){return (b.c/b.n-a.c/a.n)||(b.vw/b.n-a.vw/a.n)}).slice(0,dim==='성분'?15:10);
 if(!rs.length)return;h+='<h3>'+dim+'</h3>'+tb(['키워드','글','조회(평균)','방문','쿠팡 클릭','클릭률','글당 클릭'],rs.map(function(a){var g=a.n<3?' style="opacity:.5"':'';return ['<span'+g+'>'+esc(a.v)+'</span>',f(a.n),f(Math.round(a.vw/a.n)),f(a.s),f(a.c),pc(a.c,a.s),(Math.round(a.c*100/a.n)/100)]}))});
-document.getElementById('kw').innerHTML=h}).catch(function(){})}
+var K=document.getElementById('kw');K.innerHTML=h+'<style>.kwp button{padding:5px 10px;border-radius:999px;border:1.5px solid #141414;background:#fff;font-weight:700;margin:2px}.kwp button.on{background:#141414;color:#fff}</style>';
+K.querySelectorAll('.kwp button').forEach(function(b){b.onclick=function(){window._kwp=b.dataset.p;kw(camps)}})}).catch(function(){})}
 document.querySelectorAll('.per button').forEach(function(b){b.onclick=function(){D=+b.dataset.d;document.querySelectorAll('.per button').forEach(function(x){x.classList.toggle('on',x===b)});load()}});load()})();</script>"""
 
 
