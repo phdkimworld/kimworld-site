@@ -2164,7 +2164,9 @@ export default {
 };
 
 // 건강월드 Threads 정시 게시 시각(KST). 사이트 .github/workflows/threads-health-post.yml 을 부른다(대기열 맨 위 1편).
-export const THREADS_SLOTS_KST = ["07:43", "09:17", "11:13", "12:37", "14:07", "15:41", "17:19", "19:03", "20:41", "22:53"];
+// 12-02 운영자 "쓰레드는 2시간에 한번씩 새 글 … 댓글 체크는 2시간마다 … 한 시간마다 번갈아": 새 글 = KST 짝수 시 49분(하루 12칸),
+// 댓글 확인·후속 글 = 홀수 시 49분(세션 예약 작업). 하루 상한 24편은 threads_health_post.py DAY_CAP.
+export const THREADS_SLOTS_KST = ["00:49", "02:49", "04:49", "06:49", "08:49", "10:49", "12:49", "14:49", "16:49", "18:49", "20:49", "22:49"];
 export function threadsSlot(ms) {
   const d = new Date(ms + 9 * 3600 * 1000);
   const hm = String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");

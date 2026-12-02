@@ -5,7 +5,7 @@
 대기열 채우기는 세션(운영 저장소 tools/hw_threads_llm.py — 공용 API 초안 + 검사) 몫. 값·토큰은 출력하지 않는다.
 """
 import random, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -139,6 +139,9 @@ def delete(slug):
     print(f"::notice::지움 {slug}"); return 0
 
 
+DAY_CAP = 24
+
+
 def main():
     if not TOK:
         print("::notice::토큰 없음 — 건너뜀"); return 0
@@ -146,6 +149,12 @@ def main():
         return delete(os.environ["DELETE_SLUG"].strip())
     # 12-01 운영자 "댓글 파생 주제는 일별 쿼터와 별개로 즉시 업로드 할것. 쓰레드에 한정": 입력 story_json 으로 받은 글은
     # 대기열을 거치지 않고 바로 올린다(사이트 push·점검 20분 없이). 형식·말투·링크 검사는 정시 글과 똑같이. 기록은 posted.json(src=comment).
+    # 12-02 운영자 "쓰레드는 2시간에 한번씩 새 글 … 댓글 소재 나오면 바로 … 최대 하루 24개": 정시 글 + 댓글 파생 글을 합쳐 KST 하루 24편까지
+    done0 = json.loads(P.read_text()) if P.exists() else []
+    kst_today = (datetime.now(timezone.utc) + timedelta(hours=9)).strftime("%Y-%m-%d")
+    n_today = sum(1 for d in done0 if d.get("at") and (datetime.fromisoformat(d["at"].replace("Z", "+00:00")) + timedelta(hours=9)).strftime("%Y-%m-%d") == kst_today and not d.get("deleted"))
+    if n_today >= DAY_CAP:
+        print(f"::notice::오늘(KST) 이미 {n_today}편 — 하루 상한 {DAY_CAP}편, 건너뜀"); return 0
     direct = os.environ.get("STORY_JSON", "").strip()
     if direct:
         try:
