@@ -40,8 +40,8 @@ class A:  # argparse 대신
 
 
 # 예산
-check("새 예산 넷", llm.budget("extract") == 0 and llm.budget("sns") == 0 and llm.budget("blogger") == 0 and llm.budget("shared") == 100)  # 11-28 주식채널 토큰 중단 0, 12-01 shared 100
-check("전체 상한 그대로 120", llm.total_cap() == 120)
+check("새 예산 넷", llm.budget("extract") == 0 and llm.budget("sns") == 0 and llm.budget("blogger") == 0 and llm.budget("shared") == 130)  # 11-28 주식채널 토큰 중단 0, 12-01 shared 100
+check("전체 상한 160(12-02)", llm.total_cap() == 160)
 buf = io.StringIO()
 with redirect_stdout(buf):
     llm.status()

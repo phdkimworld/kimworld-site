@@ -47,8 +47,8 @@ FALLBACK_PRICE = {"in": 5.00, "out": 25.00}   # 모르는 모델(서버 대체 �
 # 2026-11-27 운영자 "다 옮겨. 다른 세션에서도 좀 쓰게": 세션이 하던 공시 표 뽑기(extract)·SNS 초안(sns)·블로거 초안(blogger)과
 # 다른 세션 공용 작업(shared, scripts/llm_jobs.py)을 더함. 기능별 합 125 > 전체 상한 120(그대로) — 먼저 닿는 쪽에서 멈춘다.
 # 2026-11-28 운영자 지시 "김박사 월드 주식채널에 한해 모든 토큰 사용을 잠정 중단" — 주식채널 항목 0(재개 때 원래 값 comments 40·judge 25·weekly 10·extract 15·sns 10·blogger 5)
-BUDGETS = {"comments": 0.0, "judge": 0.0, "weekly": 0.0, "extract": 0.0, "sns": 0.0, "blogger": 0.0, "shared": 100.0, "hwcomments": 15.0}  # 12-01 운영자 "Api는 너만 쓸거야" + 블로그·인스타 하루 10개씩(Opus 하루 약 25회)
-TOTAL_CAP = 120.0
+BUDGETS = {"comments": 0.0, "judge": 0.0, "weekly": 0.0, "extract": 0.0, "sns": 0.0, "blogger": 0.0, "shared": 130.0, "hwcomments": 30.0}  # 12-02 운영자 "사용량이 너무 저조한데 더 적극적으로 써"(콘솔 잔액 188달러, 지금까지 약 8달러)  # 12-01 운영자 "Api는 너만 쓸거야" + 블로그·인스타 하루 10개씩(Opus 하루 약 25회)
+TOTAL_CAP = 160.0  # 12-02 120 → 160(잔액 188 — 사이트 Q&A 몫 남김)
 
 
 def _env_float(name, default):
