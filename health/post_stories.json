@@ -4,28 +4,32 @@
   "q": "루테인을 먹으면 눈 한가운데(황반)에 노란 색소가 정말 쌓일까요?",
   "study": "2012년 Ma 연구진이 황반에 초기 노화 변화가 있는 108명에게 루테인 용량을 달리해 48주 동안 먹게 했습니다.",
   "result": "하루 20mg을 먹은 쪽은 색소 짙기가 0.076 올랐고, 처음 색소가 옅던 사람일수록 더 올랐습니다. 시력이 아닌 기계로 잰 값입니다.",
-  "so": "통 뒷면에서 1일 섭취량당 루테인이 몇 mg인지 보고, 1년 가까이 이어 먹을 수 있는 양인지 따져 보세요."
+  "so": "통 뒷면에서 1일 섭취량당 루테인이 몇 mg인지 보고, 1년 가까이 이어 먹을 수 있는 양인지 따져 보세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgbFPL1j7Ka"
  },
  "creatine-older-story": {
   "pick": "creatine-older-story",
   "q": "크레아틴은 보디빌더만 먹는 근육 보충제일까요?",
   "study": "2014년 캐나다 연구진이 평균 64세 어른 357명의 연구을 모았고, 모두 근력 운동을 평균 12.6주 했습니다.",
   "result": "크레아틴을 함께 먹은 쪽이 근육량과 미는 힘이 더 늘었지만, 무릎 펴기 등 일부 측정은 차이가 없었습니다.",
-  "so": "통 뒷면 원재료명이 '크레아틴 모노하이드레이트'인지, 1회 섭취량이 몇 g인지 확인하세요."
+  "so": "통 뒷면 원재료명이 '크레아틴 모노하이드레이트'인지, 1회 섭취량이 몇 g인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgbRqrKDtd5"
  },
  "collagen-peptide-story": {
   "pick": "collagen-peptide-story",
   "q": "먹은 콜라겐은 위에서 다 쪼개져 아미노산이 될 뿐일까요?",
   "study": "2014년 연구진이 35~55세 여성 69명에게 콜라겐 펩타이드 하루 2.5g, 5g, 가짜약을 8주 동안 먹게 했습니다.",
   "result": "두 용량 모두 피부 탄력이 가짜약보다 좋아졌지만, 피부 수분은 의미 있는 차이가 없었습니다.",
-  "so": "통 뒷면에 '콜라겐 펩타이드' 또는 '가수분해 콜라겐'이 적혔는지, 1회 섭취량이 몇 g인지 확인하세요."
+  "so": "통 뒷면에 '콜라겐 펩타이드' 또는 '가수분해 콜라겐'이 적혔는지, 1회 섭취량이 몇 g인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/Dga28sDH2WR"
  },
  "probiotics-antibiotic-story": {
   "pick": "probiotics-cfu",
   "q": "항생제를 먹을 때 유산균을 같이 먹으면 설사가 덜 생길까요?",
   "study": "2019년 Cochrane 연구진이 항생제를 먹은 아이 6,352명의 연구을 모아 설사가 생긴 비율을 비교했습니다.",
   "result": "유산균을 안 먹은 아이는 19%, 먹은 아이는 8%였지만, 65세 이상 2,981명 연구에서는 차이가 없었습니다.",
-  "so": "통 뒷면에서 처음 넣은 투입균수가 아니라 유통기한까지 살아 있는 '보장균수'를 확인하세요."
+  "so": "통 뒷면에서 처음 넣은 투입균수가 아니라 유통기한까지 살아 있는 '보장균수'를 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgaIjAjln6_"
  },
  "coq10-bp-story": {
   "pick": "coq10-bp-story",
@@ -39,7 +43,8 @@
   "q": "강황의 노란 성분 커큐민은 먹으면 몸에 잘 들어올까요?",
   "study": "1998년 인도 연구진이 건강한 자원자에게 커큐민 2g만, 또는 후추 성분 피페린 20mg과 함께 먹게 했습니다.",
   "result": "피페린을 더하자 몸에 들어온 양이 2000% 늘었지만, 피 속 농도는 실험실에서 효과를 보인 농도보다 낮았습니다.",
-  "so": "통 뒷면 원재료명에서 커큐민 추출물인지, 흑후추 추출물(피페린)이나 레시틴 같은 흡수형 표시가 있는지 확인하세요."
+  "so": "통 뒷면 원재료명에서 커큐민 추출물인지, 흑후추 추출물(피페린)이나 레시틴 같은 흡수형 표시가 있는지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/Dgak-xsCdVu"
  },
  "betacarotene-food-pill-story": {
   "pick": "lutein-48weeks-story",
@@ -49,42 +54,48 @@
   "so": "뒷면에 베타카로틴이 몇 mg 들었는지 보고, 흡연 경험이 있다면 루테인·지아잔틴을 쓴 제품인지 확인하세요.",
   "also": [
    "lutein-zeaxanthin-nobc"
-  ]
+  ],
+  "permalink": "https://www.threads.com/@drkimworld/post/DgaXm9HkarR"
  },
  "glucosamine-gait-story": {
   "pick": "glucosamine-gait-story",
   "q": "글루코사민을 먹으면 무릎 통증이 정말 줄어들까요?",
   "study": "미국 연구진이 무릎 통증이 있는 1,583명을 다섯 무리로 나눠 글루코사민 하루 1,500mg 등을 24주 동안 비교했습니다.",
   "result": "전체로는 가짜약과 의미 있는 차이가 없었고, 통증이 심했던 사람에게서만 가능성이 보였습니다.",
-  "so": "통 뒷면에서 1일 섭취량당 글루코사민 1,500mg, 콘드로이틴 1,200mg 가까이 되는지와 몇 알인지 확인하세요."
+  "so": "통 뒷면에서 1일 섭취량당 글루코사민 1,500mg, 콘드로이틴 1,200mg 가까이 되는지와 몇 알인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/Dgaw2OoGUn4"
  },
  "vitk2-bone-story": {
   "pick": "vitk2-bone-story",
   "q": "비타민K는 피가 굳는 데만 쓰일까요?",
   "study": "네덜란드 연구진이 폐경이 지난 건강한 여성 244명에게 MK-7 하루 180µg 또는 가짜약을 3년 동안 먹게 했습니다.",
   "result": "MK-7 쪽은 허리뼈와 대퇴골 목의 골밀도(뼈의 단단함)가 덜 줄었지만, 엉덩이뼈 전체는 차이가 없었습니다.",
-  "so": "통 뒷면 원재료명에 'MK-7'(메나퀴논-7)이 있는지, 1일 섭취량당 비타민K2가 몇 µg인지 확인하세요."
+  "so": "통 뒷면 원재료명에 'MK-7'(메나퀴논-7)이 있는지, 1일 섭취량당 비타민K2가 몇 µg인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgbrBlyjvjQ"
  },
  "omega3-tg-dose-story": {
   "pick": "omega3-tg-dose-story",
   "q": "같은 오메가3인데 연구마다 중성지방 결과가 다른 이유는 무엇일까요?",
   "study": "2025년 연구진이 연구 21개, 약 1,950명의 결과를 하루 먹은 양과 기간별로 나눠 다시 계산했습니다.",
   "result": "하루 2,000mg 넘게, 8주 이상 먹은 연구에서 중성지방(피 속 기름 수치)이 가장 많이 내려갔습니다.",
-  "so": "통 뒷면에서 EPA와 DHA 함량을 더하고, 하루에 먹는 알 수를 곱해 보세요."
+  "so": "통 뒷면에서 EPA와 DHA 함량을 더하고, 하루에 먹는 알 수를 곱해 보세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/Dgbm2kRkaG7"
  },
  "vitc-megadose-iv-story": {
   "pick": "vitamin-c-500",
   "q": "비타민C는 많이 먹을수록 몸에 더 많이 쌓일까요?",
   "study": "1996년 미국 국립보건원 연구진이 건강한 자원자 7명을 병원에 머물게 하며 하루 30mg부터 2,500mg까지 올려 쟀습니다.",
   "result": "피 속 농도는 하루 1,000mg에서 꽉 찼고, 한 번에 500mg 이상부터는 흡수되는 비율이 줄었습니다.",
-  "so": "통 뒷면에서 1알에 비타민C가 몇 mg인지 보고, 한 번에 몰기보다 나눠 드시는지 확인하세요."
+  "so": "통 뒷면에서 1알에 비타민C가 몇 mg인지 보고, 한 번에 몰기보다 나눠 드시는지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgaX6fLmylN"
  },
  "ca-fe-mg-story": {
   "pick": "ca-fe-mg-story",
   "q": "칼슘, 철, 마그네슘을 한 번에 먹으면 서로 흡수를 방해할까요?",
   "study": "2010년 연구진이 철 저장량이 적은 여성 13명의 한 끼 식사에 탄산칼슘 500mg을 더해 철 흡수율을 쟀습니다.",
   "result": "한 끼에서는 철 흡수율이 10.2%에서 4.8%로 줄었지만, 며칠 이어 먹은 연구에서는 차이가 없었습니다.",
-  "so": "통 뒷면 영양·기능정보에서 칼슘, 철, 마그네슘이 한 알에 함께 들었는지와 각각 몇 mg인지 확인하세요."
+  "so": "통 뒷면 영양·기능정보에서 칼슘, 철, 마그네슘이 한 알에 함께 들었는지와 각각 몇 mg인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgbdPoyDf-t"
  },
  "omega3-index-story": {
   "pick": "omega3-index-story",
@@ -98,14 +109,16 @@
   "q": "찻잎 성분은 잠을 깨우기만 할까요?",
   "study": "2019년 일본 연구진이 건강한 어른 30명에게 L-테아닌 하루 200mg과 가짜약을 4주씩 번갈아 먹게 했습니다.",
   "result": "잠들기까지 걸리는 시간과 자다 깨는 일이 줄었지만, 30명이 4주 먹은 작은 연구입니다.",
-  "so": "통 뒷면 원재료명에 'L-테아닌'이 있는지, 하루 200mg이 되려면 몇 알인지 확인하세요."
+  "so": "통 뒷면 원재료명에 'L-테아닌'이 있는지, 하루 200mg이 되려면 몇 알인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgbgkWfjZcc"
  },
  "vitd-winter-story": {
   "pick": "vitd-winter-story",
   "q": "해가 약한 겨울에 우리 몸은 비타민D를 어디서 채울까요?",
   "study": "2003년 헤이니 연구진이 건강한 남성들의 겨울철 비타민D 섭취량을 달리하며 피 속 비타민D 상태를 따라갔습니다.",
   "result": "겨울에 필요한 양의 80% 넘게를 여름 햇볕으로 피부에서 만들어 쌓아 둔 양으로 채우고 있었습니다.",
-  "so": "통 뒷면에서 비타민D가 몇 μg인지 보고, 40을 곱해 앞면 IU 표기와 맞춰 보세요."
+  "so": "통 뒷면에서 비타민D가 몇 μg인지 보고, 40을 곱해 앞면 IU 표기와 맞춰 보세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgbP9p9IzJo"
  },
  "vitd-skin-age-story": {
   "pick": "vitd-skin-age-story",
@@ -119,7 +132,8 @@
   "q": "비타민C를 많이 먹으면 콩팥에 결석이 생길까요?",
   "study": "하버드 연구진이 간호사 156,735명과 남성 보건 전문가 40,536명을 11년 넘게 지켜봤습니다.",
   "result": "남성이 알약으로 하루 1,000mg 이상 먹으면 결석 위험이 1.19배였고, 음식 속 비타민C는 관련이 없었습니다.",
-  "so": "통 뒷면에서 1알에 비타민C가 몇 mg인지, 하루 몇 알인지 보고 종합비타민 속 양도 더하세요."
+  "so": "통 뒷면에서 1알에 비타민C가 몇 mg인지, 하루 몇 알인지 보고 종합비타민 속 양도 더하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgaB9WdEZZ6"
  },
  "areds2-story": {
   "pick": "lutein-48weeks-story",
@@ -129,7 +143,8 @@
   "so": "눈 영양제 뒷면에 루테인 10mg·지아잔틴 2mg이 적혔는지, 흡연 경험이 있다면 베타카로틴이 빠졌는지 확인하세요.",
   "also": [
    "lutein-zeaxanthin-nobc"
-  ]
+  ],
+  "permalink": "https://www.threads.com/@drkimworld/post/DgZuR2zmxp_"
  },
  "betacarotene-story": {
   "pick": "lutein-48weeks-story",
@@ -139,76 +154,87 @@
   "so": "흡연 경험이 있다면 종합비타민이나 눈 영양제 뒷면에 베타카로틴이 들었는지 먼저 확인하세요.",
   "also": [
    "lutein-zeaxanthin-nobc"
-  ]
+  ],
+  "permalink": "https://www.threads.com/@drkimworld/post/DgZiZ-om-hQ"
  },
  "vitd-story": {
   "pick": "vitd-winter-story",
   "q": "비타민D는 함께 먹는 음식에 따라 흡수가 달라질까요?",
   "study": "연구진이 건강한 어르신 50명에게 지방이 거의 없는 아침 또는 열량의 30%가 지방인 아침 뒤 비타민D 50,000IU를 드렸습니다.",
   "result": "12시간 뒤 지방이 든 아침을 드신 쪽의 수치가 32% 더 높았고, 기름의 종류는 차이를 만들지 않았습니다.",
-  "so": "통 뒷면의 1일 섭취량당 비타민D를 보고, 종합비타민과 더해 하루 상한 100μg(4,000IU) 안인지 확인하세요."
+  "so": "통 뒷면의 1일 섭취량당 비타민D를 보고, 종합비타민과 더해 하루 상한 100μg(4,000IU) 안인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgZXL3um6GT"
  },
  "sawpalmetto-story": {
   "pick": "sawpalmetto-320",
   "q": "많이 팔리는 전립선 영양제 쏘팔메토는 소변 불편에 차이를 만들까요?",
   "study": "2006년 연구진이 50세 이상 남성 225명에게 쏘팔메토 하루 320mg 또는 가짜약을 1년 동안 먹게 했습니다.",
   "result": "소변 증상 점수 차이는 0.04점이었고, 2011년 용량을 세 배로 올린 연구에서도 차이가 없었습니다.",
-  "so": "통 뒷면의 1일 섭취량과 함량이 연구에서 쓴 하루 320mg과 비교해 어느 정도인지 확인하세요."
+  "so": "통 뒷면의 1일 섭취량과 함량이 연구에서 쓴 하루 320mg과 비교해 어느 정도인지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgZM6B2kahP"
  },
  "mg-story": {
   "pick": "magnesium-absorb",
   "q": "앞면 숫자가 큰 마그네슘은 몸에도 많이 들어올까요?",
   "study": "연구진이 건강한 남성 14명에게 같은 400mg을 산화마그네슘과 구연산마그네슘 두 가지로 먹였습니다.",
   "result": "구연산 쪽만 소변 속 마그네슘이 늘었고, 46명이 60일 동안 먹은 연구에서도 구연산 쪽이 더 많이 흡수됐습니다.",
-  "so": "통 뒷면 원재료명의 마그네슘 형태와 '마그네슘으로서 몇 mg'이라고 적힌 실제 양을 확인하세요."
+  "so": "통 뒷면 원재료명의 마그네슘 형태와 '마그네슘으로서 몇 mg'이라고 적힌 실제 양을 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgZEDMwHJV4"
  },
  "probiotics-story": {
   "pick": "probiotics-cfu",
   "q": "유산균은 통에 넣은 숫자만큼 드시는 날에도 살아 있을까요?",
   "study": "1908년 노벨상을 받은 메치니코프가 발효유 속 유산균이 장 속 나쁜 균을 누른다는 생각을 펼쳤습니다.",
   "result": "균은 살아 있는 생물이라 통 안에서도 시간이 지나면 줄어, 드시는 날에는 넣은 양보다 적을 수 있습니다.",
-  "so": "통 뒷면에서 '1일 섭취량당 보장균수'(유통기한까지 살아 있도록 보장하는 균 수)를 찾아보세요."
+  "so": "통 뒷면에서 '1일 섭취량당 보장균수'(유통기한까지 살아 있도록 보장하는 균 수)를 찾아보세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgZAa1Ols1Y"
  },
  "pauling-story": {
   "pick": "vitamin-c-500",
   "q": "비타민C를 매일 많이 먹으면 감기에 덜 걸릴까요?",
   "study": "노벨상을 두 번 받은 라이너스 폴링의 권유 뒤, 연구자들이 비타민C와 가짜 알약을 비교하는 연구를 수십 번 했습니다.",
   "result": "보통 사람은 감기에 걸리는 횟수가 줄지 않았고, 앓는 기간만 어른에서 약 8% 짧아졌습니다.",
-  "so": "통 뒷면에서 1알에 비타민C가 몇 mg인지부터 확인하세요."
+  "so": "통 뒷면에서 1알에 비타민C가 몇 mg인지부터 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgY7TMCm7iS"
  },
  "vitc-split-v2": {
   "pick": "vitamin-c-500",
   "q": "비타민C 1,000mg 한 알을 한 번에 먹으면 다 흡수될까요?",
   "study": "미국 국립보건원 연구진이 건강한 7명을 몇 달 병원에 머물게 하며 음식과 약을 통제하고 흡수량을 쟀습니다.",
   "result": "한 번에 200mg까지는 거의 다 흡수됐고, 500mg부터는 흡수되는 비율이 떨어졌습니다.",
-  "so": "통 뒷면에서 1알 함량을 보고, 같은 양이라도 아침·저녁으로 나눠 드시는지 확인하세요."
+  "so": "통 뒷면에서 1알 함량을 보고, 같은 양이라도 아침·저녁으로 나눠 드시는지 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgY67sCDMw2"
  },
  "omega3-pick-v2": {
   "pick": "omega3-tg-dose-story",
   "q": "오메가3 1,000mg 캡슐 두 알이면 하루 2,000mg을 먹는 것일까요?",
   "study": "2025년 분석이 중성지방 연구 21개, 약 1,950명의 결과를 모아 비교했습니다.",
   "result": "하루 EPA+DHA 2,000mg 넘게, 8주 이상 먹었을 때 중성지방(피 속 기름 수치)이 가장 크게 내려갔습니다.",
-  "so": "통 뒷면에서 한 알의 EPA+DHA 합을 보고, 하루 몇 알이면 2,000mg이 되는지 계산하세요."
+  "so": "통 뒷면에서 한 알의 EPA+DHA 합을 보고, 하루 몇 알이면 2,000mg이 되는지 계산하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgXlz4Rm61z"
  },
  "tg-red-number": {
   "pick": "omega3-tg-dose-story",
   "q": "건강검진표에 중성지방(피 속 기름 수치)이 빨간 글씨로 나오면 무엇을 봐야 할까요?",
   "study": "2025년 분석이 연구 21개, 약 1,950명의 오메가3 결과를 한데 모았습니다.",
   "result": "하루 2,000mg 넘게, 8주 이상 먹었을 때 중성지방이 평균 50mg/dL 넘게 내려가 가장 컸습니다.",
-  "so": "통 뒷면 EPA와 DHA 숫자를 더하고, 하루 알 수를 곱해 2,000mg을 넘는지 보세요."
+  "so": "통 뒷면 EPA와 DHA 숫자를 더하고, 하루 알 수를 곱해 2,000mg을 넘는지 보세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgUxeHMFt_3"
  },
  "omega3-front-1000": {
   "pick": "omega3-tg-dose-story",
   "q": "오메가3 통 앞면의 '1,000mg'은 정말 오메가3 양일까요?",
   "study": "한 편의 연구가 아니라 EPA와 DHA를 더해 하루 500mg 이상이라는 공식 기준을 살펴봅니다.",
   "result": "앞면 숫자는 캡슐 하나의 무게일 수 있어, 앞면으로 비교하면 엉뚱한 제품을 고르게 됩니다.",
-  "so": "통 뒷면 EPA와 DHA를 더하고 하루 알 수를 곱해 500~2,000mg 안인지 보세요."
+  "so": "통 뒷면 EPA와 DHA를 더하고 하루 알 수를 곱해 500~2,000mg 안인지 보세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgTpcrQjo0W"
  },
  "vitd-efficacy-search": {
   "pick": "vitd-winter-story",
   "q": "비타민D는 많이 먹을수록 좋을까요?",
   "study": "한 편의 연구가 아니라 여러 제품을 함께 먹을 때 비타민D 총량이 늘어나는 문제를 다룹니다.",
   "result": "뒷면 함량은 μg 단위와 기준치 대비 %로 적혀 있어 한눈에 비교하기 어렵습니다.",
-  "so": "통 뒷면에서 1일 섭취량당 비타민D가 몇 μg인지 보고, 종합비타민 등과 합친 총량을 확인하세요."
+  "so": "통 뒷면에서 1일 섭취량당 비타민D가 몇 μg인지 보고, 종합비타민 등과 합친 총량을 확인하세요.",
+  "permalink": "https://www.threads.com/@drkimworld/post/DgTDk62mqm6"
  }
 }
