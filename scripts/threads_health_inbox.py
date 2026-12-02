@@ -143,9 +143,10 @@ def main():
     since = datetime.now(timezone.utc) - timedelta(days=14)
     roots = [t for t in call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 40}).get("data", [])
              if datetime.strptime(t["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) >= since]
-    new, ctx = [], {}
+    new, ctx, byid = [], {}, {}
     for t in roots:
-        conv = call("GET", f"{t['id']}/conversation", {"fields": "id,text,username,timestamp", "reverse": "false"}).get("data", [])
+        conv = call("GET", f"{t['id']}/conversation", {"fields": "id,text,username,timestamp,replied_to", "reverse": "false"}).get("data", [])
+        byid.update({c["id"]: c for c in conv})
         # 12-02 답 품질: 원글 한 줄만이 아니라 우리 타래 본문 전체를 맥락으로 준다
         ctx[t["id"]] = ((t.get("text") or "") + "\n" + "\n".join((c.get("text") or "") for c in conv if c.get("username") == me.get("username")))[:2500]
         for x in conv:
@@ -182,15 +183,38 @@ def main():
         if FLAG.search(txt) or re.search(r"https?://", txt) or len(txt) > 400:
             st["flagged"][x["id"]] = {"why": "의료 판단·링크·긴 글 — 세션 확인", "who": x.get("username"), "text": txt[:300], "root": t["id"]}; changed = True
             dry or keep_idea(t, x, txt, "flagged"); continue
+        # 12-02 운영자 "댓글 퀄리티 높여"(@ninjabe_sunshine 한 분께 자동 답이 6번 연달아 같은 걸 물어 'AI신가요?'까지 나옴):
+        # 그분과 우리 사이에 이미 오간 대화를 거슬러 모아 맥락으로 주고, 같은 대화에서 자동 답은 2번까지만, 이어지는 답에서는 묻지 않는다.
+        hist, cur, mine_n = [], x, 0
+        while len(hist) < 8:
+            pid = (cur.get("replied_to") or {}).get("id")
+            if not pid or pid == t["id"] or pid not in byid:
+                break
+            par = byid[pid]
+            ours = par.get("username") == me.get("username")
+            if ours:
+                gp = (par.get("replied_to") or {}).get("id")
+                if gp == t["id"] or gp not in byid or byid[gp].get("username") == me.get("username"):
+                    break  # 우리 타래 본문(이어지는 글)에 단 댓글 — 대화 이력 아님
+                mine_n += 1
+            hist.append(("우리" if ours else "그분") + ": " + (par.get("text") or "")[:200])
+            cur = par
+        hist = hist[::-1]
+        if mine_n >= 2:
+            st["skipped"][x["id"]] = {"why": "같은 분과 자동 답 2번 넘음 — 세션이 필요하면 직접", "who": x.get("username"), "text": txt[:200], "at": x.get("timestamp")}
+            changed = True; dry or keep_idea(t, x, txt, "skipped"); continue
         dry or keep_idea(t, x, txt, "answered")
         facts = facts_for((t.get("text") or "") + " " + txt) or facts_for("오메가3 비타민D 마그네슘")
         body = ctx.get(t["id"]) or (t.get("text") or "")
-        r = caller.ask(system=SYSTEM, user=f"우리 글(원글과 이어지는 글):\n{body}\n\n댓글: {txt}\n\n공식 근거:\n{facts}", tier="top", max_tokens=1200)  # 12-02 답 품질: Opus
+        prev = ("\n\n이 분과 이미 나눈 대화(오래된 것부터):\n" + "\n".join(hist) + "\n→ 이어지는 답입니다. 그분이 이미 답한 것을 다시 묻지 말고, 이번 답은 질문 없이 1~2문장으로 받아 주세요.") if hist else ""
+        r = caller.ask(system=SYSTEM, user=f"우리 글(원글과 이어지는 글):\n{body}{prev}\n\n댓글: {txt}\n\n공식 근거:\n{facts}", tier="top", max_tokens=1200)  # 12-02 답 품질: Opus
         facts = facts + "\n" + body
         if r["status"] in ("run_cap", "daily_cap", "no_key", "no_credit", "budget", "bad_key"):
             print(f"::notice::모델 상한·키 없음({r['status']}) — 남은 댓글은 다음 실행"); break
         ans = (r.get("text") or "").strip()
         why = r["status"] if r["status"] != "ok" else check(ans, facts)
+        if not why and hist and "?" in ans:
+            why = "이어지는 답에 질문"
         if why:
             st["flagged"][x["id"]] = {"why": f"자동 답 실패: {why}", "who": x.get("username"), "text": txt[:300], "draft": ans[:300], "root": t["id"]}; changed = True; continue
         if dry:
