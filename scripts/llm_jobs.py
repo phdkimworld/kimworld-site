@@ -684,7 +684,7 @@ def main(argv):
     t.add_argument("--schema-path", default="")
     t.add_argument("--max-tokens", default="1500")
     t.add_argument("--caller", default="")
-    t.add_argument("--tier", default="cheap", choices=["cheap", "judge", "top"])
+    t.add_argument("--tier", default="cheap", choices=["cheap", "judge", "top", "gemini"])
     t.add_argument("--style-path", default="")  # 11-30: llm-tasks/ 아래 문체 지침을 프롬프트 앞에 붙임  # 11-29 건강월드 카드 품질
     a = ap.parse_args(argv)
     if a.cmd != "task" and not SLUG_RE.match(a.slug):

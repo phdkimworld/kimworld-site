@@ -31,7 +31,7 @@ on:
         required: false
         default: ""
       tier:
-        description: "모델 등급 cheap(기본)|judge|top(Opus, 11-30 건강월드 글)"
+        description: "모델 등급 cheap(기본)|judge|top(Opus, 11-30 건강월드 글)|gemini(12-02 무료 등급, 실패 시 top)"
         required: false
         default: "cheap"
       caller:
@@ -52,6 +52,7 @@ jobs:
     timeout-minutes: 10
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       TASK: ${{ github.event.inputs.task }}
       PROMPT_PATH: ${{ github.event.inputs.prompt_path }}
       PROMPT: ${{ github.event.inputs.prompt }}

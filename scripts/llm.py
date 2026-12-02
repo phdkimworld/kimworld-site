@@ -176,6 +176,47 @@ def _err_text(e):
         return ""
 
 
+# 12-02 운영자 "GEMINI_API_KEY 키 넣어놨어. 무료 쿼터만 써": tier="gemini" 는 Google Gemini API(무료 등급 키 — 결제 연결 안 한 프로젝트)로.
+# 무료 한도(429)·키 없음·오류면 GEMINI_FALLBACK(기본 top = Claude Opus)으로 한 번 넘긴다. 비용 0으로 기록(무료 등급).
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+
+
+def _ask_gemini(system, user, max_tokens, schema, timeout):
+    out = {"status": "", "text": "", "json": None, "usd": 0.0, "model": GEMINI_MODEL, "error": ""}
+    key = os.environ.get("GEMINI_API_KEY", "")
+    if not key:
+        out["status"] = "no_key"; return out
+    gc = {"maxOutputTokens": max_tokens}
+    if schema:
+        gc["responseMimeType"] = "application/json"
+    body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}], "generationConfig": gc}
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"x-goog-api-key": key, "content-type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            resp = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        msg = e.read().decode("utf-8", "replace")[:200]
+        out["status"] = "quota" if e.code == 429 else ("bad_key" if e.code in (401, 403) else "error")
+        out["error"] = f"Gemini HTTP {e.code} {msg}"; return out
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        out["status"], out["error"] = "error", f"Gemini 연결 실패 {type(e).__name__}"; return out
+    c = (resp.get("candidates") or [{}])[0]
+    out["text"] = "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []) if not p.get("thought")).strip()
+    fr = c.get("finishReason", "")
+    if fr == "MAX_TOKENS":
+        out["status"] = "truncated"; return out
+    if fr in ("SAFETY", "PROHIBITED_CONTENT", "BLOCKLIST") or not out["text"]:
+        out["status"], out["error"] = "refusal", f"Gemini {fr or '빈 답'}"; return out
+    if schema:
+        try:
+            out["json"] = json.loads(out["text"])
+        except ValueError:
+            out["status"], out["error"] = "error", "Gemini JSON 형식 아님"; return out
+    out["status"] = "ok"
+    return out
+
+
 def ask(feature, system, user, tier="cheap", max_tokens=1024, effort=None, schema=None, cache_system=False,
         user_blocks=None, timeout=300):
     """메시지 1회. 돌려주는 값: {status, text, json, usd, model, error}.
@@ -192,6 +233,15 @@ def ask(feature, system, user, tier="cheap", max_tokens=1024, effort=None, schem
                 return out
         out["status"] = "ok"
         return out
+    if tier == "gemini":
+        txt = user if user_blocks is None else "".join(b.get("text", "") for b in user_blocks if isinstance(b, dict))
+        g = _ask_gemini(system, txt, max_tokens, schema, timeout)
+        fb = os.environ.get("GEMINI_FALLBACK", "top")
+        if g["status"] in ("quota", "no_key", "bad_key", "error", "refusal", "truncated") and fb:
+            r2 = ask(feature, system, user, tier=fb, max_tokens=max_tokens, effort=effort, schema=schema, cache_system=cache_system, user_blocks=user_blocks, timeout=timeout)
+            r2["error"] = ((r2.get("error") or "") + f" (Gemini {g['status']} → {fb})").strip()
+            return r2
+        return g
     if not has_key():
         out["status"] = "no_key"
         return out
