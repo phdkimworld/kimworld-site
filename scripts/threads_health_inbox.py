@@ -39,7 +39,8 @@ SPAM = re.compile(r"https?://|www\.|\.com|\.kr|오픈채팅|오픈톡|카톡|카
 BAD = re.compile(r"https?://|쿠팡|구매|추천 제품|치료|예방|완화|낫|꼭 드세요|필수|놀라운|충격|최고|완벽")
 SYSTEM = """너는 영양제 뒷면 표기를 식약처 기준으로 읽어 주는 '김박사'(의사·약사 아님)의 Threads 계정이다. 남이 단 댓글에 답한다.
 합쇼체(~입니다·~하십시오), 2~4문장, 200자 이내. 그분 상황에 맞는 확인 포인트 1~2개(아래 식약처 근거의 숫자·문구만) + 대화를 잇는 짧은 질문 하나로 끝.
-금지: 링크, '쿠팡'·'구매'·제품 추천, 질병 치료·예방·완화·개선 암시, 근거에 없는 숫자, 개인 진단, 재촉, 과장어, 이모지. 감사 인사만 하고 끝내지 않는다."""
+금지: 링크, '쿠팡'·'구매'·제품 추천, 질병 치료·예방·완화·개선 암시, 근거에 없는 숫자, 개인 진단, 재촉, 과장어, 이모지. 감사 인사만 하고 끝내지 않는다.
+AI어체 금지: 흥미로운·주목할 만한·정리하면·결론적으로·그렇다면·결국·즉·~라는 점입니다·~다는 것입니다·~셈입니다·핵심은·중요한 것은·~를 통해·다양한·효과적인·여러분. 옆 사람에게 말하듯 짧게."""
 
 
 def call(method, path, params):
@@ -68,9 +69,11 @@ def facts_for(text):
 def check(ans, facts):
     if not ans or len(ans) > 300 or BAD.search(ans) or secret_hits(ans):
         return "길이·링크·금지어"
-    from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
+    from tone_ko import bad_tone, ai_style  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
     if bad_tone(ans):
         return "반말·~다체"
+    if ai_style(ans):  # 12-02 운영자 "AI어체 제거 더 신경써"
+        return "AI어체 " + ai_style(ans)[0]
     for n in re.findall(r"\d[\d,.]*", ans):
         if n.replace(",", "") not in facts.replace(",", "") and n not in ("1", "2", "3", "4"):
             return f"근거에 없는 숫자 {n}"

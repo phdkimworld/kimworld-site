@@ -1222,5 +1222,49 @@
     "L-테아닌 200mg"
    ]
   }
+ },
+ "vitk2-bone-story": {
+  "title": "비타민K2(MK-7) 표기 제품",
+  "point": "시험은 MK-7을 하루 180µg씩 3년 먹었습니다",
+  "checks": [
+   "원재료명에 'MK-7' 또는 '메나퀴논-7'",
+   "1일 섭취량당 비타민K2 몇 µg인지",
+   "와파린 등 피가 굳는 것을 막는 약을 드시면 먼저 상담"
+  ],
+  "items": [
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NVLBsJFY",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8OA1TP6c1",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/fn3RsvZEt2",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "비타민K2 MK-7",
+    "비타민D3 K2 MK-7"
+   ],
+   "all": [
+    "K2|MK-7|MK7|메나퀴논|menaquinone"
+   ],
+   "any": [],
+   "not": "K1만|필로퀴논"
+  }
  }
 }

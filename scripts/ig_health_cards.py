@@ -60,6 +60,9 @@ def problems(x):
     sys.path.insert(0, str(ROOT / "scripts")); from tone_ko import bad_tone  # 12-01 운영자 "반말 꺼드럭은 모든 채널에서 금지"
     if bad_tone(cap):
         why.append(f"반말·~다체 {bad_tone(cap)[:2]}")
+    from tone_ko import ai_style  # 12-02 운영자 "AI어체 제거 더 신경써"
+    if ai_style(cap):
+        why.append(f"AI어체 {ai_style(cap)[:2]}")
     return why
 
 
