@@ -590,6 +590,25 @@ K.querySelectorAll('.kwp button').forEach(function(b){b.onclick=function(){windo
 document.querySelectorAll('.per button').forEach(function(b){b.onclick=function(){D=+b.dataset.d;document.querySelectorAll('.per button').forEach(function(x){x.classList.toggle('on',x===b)});load()}});load()})();</script>"""
 
 
+def rss_xml(c: dict, base: str, items: list) -> str:
+    """RSS 2.0. items: (제목, 경로, 설명, YYYY-MM-DD). 최신순 50개."""
+    from email.utils import format_datetime
+    from datetime import datetime, timezone, timedelta
+    def rfc(d: str) -> str:
+        try:
+            return format_datetime(datetime.strptime(d[:10], "%Y-%m-%d").replace(hour=9, tzinfo=timezone(timedelta(hours=9))))
+        except ValueError:
+            return format_datetime(datetime.now(timezone.utc))
+    items = sorted(items, key=lambda x: x[3], reverse=True)[:50]
+    body = "".join(f"<item><title>{esc(t)}</title><link>{esc(base)}/{esc(u)}</link><guid isPermaLink=\"true\">{esc(base)}/{esc(u)}</guid>"
+                   f"<description>{esc(d)}</description><pubDate>{rfc(dt)}</pubDate></item>" for t, u, d, dt in items)
+    last = rfc(items[0][3]) if items else rfc("")
+    return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+            f"<title>{esc(c['name'])}</title><link>{esc(base)}/</link><description>영양제 성분별 식약처 기능성·섭취량·주의사항 가이드와 논문 정리</description>"
+            f'<language>ko</language><lastBuildDate>{last}</lastBuildDate><atom:link href="{esc(base)}/rss.xml" rel="self" type="application/rss+xml"/>'
+            + body + "</channel></rss>")
+
+
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
          og_title: str | None = None, og_img: str = "home", ads: bool = True) -> str:
     depth = path.count("/")
@@ -614,7 +633,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/og/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강몰">
+<meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}<link rel="alternate" type="application/rss+xml" title="김박사 건강몰" href="/rss.xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/og/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강몰">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="{up}">{EMBLEM.format(px=30)}김박사 <span>건강몰</span></a><span class="tag">{esc(c['tagline'])}</span></div>
@@ -1326,6 +1345,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
                                   {"@type": "ListItem", "position": 2, "name": "성분 가이드", "item": base + "/guide/"}]}]))
     # 가이드
     lastmod = {"": today, "guide/": today}
+    feed = []  # RSS(rss.xml): 가이드·논문 정리, 네이버 서치어드바이저 RSS 제출용
     for g in guides:
         body, desc = guide_body(c, cat, g, res)
         p = f"guide/{g['slug']}/"
@@ -1341,6 +1361,12 @@ def build(c: dict, cat: dict, out: Path) -> int:
                                   og_img=g["slug"] if (Path(__file__).resolve().parent.parent / f"health/og/{g['slug']}.png").exists() else "home", ads=False))
         seen = [x.get("seen", "") for x in (cat.get("products") or {}).get(g["slug"]) or []]
         lastmod[p] = max([g["verified"]] + seen)
+        feed.append((f"{g['name']} 고르는 법: 식약처 기능성·하루 섭취량·주의사항", p, desc, lastmod[p]))
+    for g in guides:  # 논문 정리(성분마다 최신 질문)
+        eps = res.get(g["slug"]) or []
+        if eps:
+            feed.append((f"{g['name']} 논문 정리 — {rfix(eps[0]['question'])}", f"research/{g['slug']}/",
+                         f"{g['name']}: " + " · ".join(rfix(e["question"]) for e in eps[:4]), eps[0]["date"]))
     research_pages(c, cat, res, base, org, w, lastmod)
     n_shop = shop_pages(c, cat, w, lastmod, today)
     n_post = post_pages(c, cat, w)
@@ -1377,6 +1403,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     lastmod["about/"] = today
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
       + "".join(f"<url><loc>{esc(base)}/{u}</loc><lastmod>{d}</lastmod></url>" for u, d in lastmod.items()) + "</urlset>")
+    w("rss.xml", rss_xml(c, base, feed))
     ad = c.get("adsense") or {}
     if ad.get("client", "").startswith("ca-pub-"):
         # 하위 도메인 ads.txt(IAB 허용). 본 도메인 ads.txt는 사이트 빌드가 만든다
