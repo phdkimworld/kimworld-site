@@ -1296,5 +1296,148 @@
     "비타민K2 MK-7"
    ]
   }
+ },
+ "multivitamin-memory-story": {
+  "title": "비타민·미네랄 종합 영양제",
+  "point": "비타민과 미네랄이 함께 든 종합 영양제를 매일 3년 동안 먹은 나이 든 어른의 기억력 점수가 가짜 알약보다 나았습니다",
+  "checks": [
+   "영양성분표에 비타민 B군·C·D와 아연·셀레늄 같은 미네랄이 함께 적혀 있는지",
+   "1일 섭취량이 몇 알인지"
+  ],
+  "items": [
+   {
+    "name": "퓨어인캡슐레이션 O.N.E. 멀티비타민 캡슐, 120정, 1개",
+    "url": "https://link.coupang.com/a/e8NoFcvj64",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:멀티비타민"
+   },
+   {
+    "name": "퓨어인캡슐레이션 남성용 멀티비타민 180캡슐 Pure encapsulations Men's Nutrients 맨 뉴트리언트, 180정, 1개, 180정",
+    "url": "https://link.coupang.com/a/e8OgxJERZA",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:멀티비타민"
+   },
+   {
+    "name": "마이카인드 가든오브라이프 유기농 남성 멀티비타민, 3개, 30정",
+    "url": "https://link.coupang.com/a/fhk4nvdVpk",
+    "brand": "가든오브라이프",
+    "form": "타블렛",
+    "src": "list:멀티비타민"
+   },
+   {
+    "name": "라이프익스텐션 투-퍼-데이 멀티비타민 캡슐, 120정, 1개",
+    "url": "https://link.coupang.com/a/e8VXZgGFdk",
+    "brand": "라이프익스텐션",
+    "form": "캡슐",
+    "src": "list:멀티비타민"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "멀티비타민 미네랄 50세 이상",
+    "종합비타민 미네랄 시니어"
+   ],
+   "all": [
+    "(종합|멀티)\\s*(비타민|미네랄)|멀티비타민|멀티 비타민"
+   ],
+   "any": [],
+   "not": "어린이|키즈|임산부|젤리|구미|강아지|반려"
+  }
+ },
+ "b12-oral-story": {
+  "title": "비타민B12 단일 제품",
+  "point": "B12가 부족한 65세 이상 어르신이 B12 1mg(1,000µg) 알약을 매일 먹은 8주 동안 주사와 비슷하게 피 속 수치가 정상으로 돌아왔습니다",
+  "checks": [
+   "한 알에 든 비타민B12가 1mg(1,000µg)인지",
+   "1일 섭취량이 하루 한 알인지"
+  ],
+  "items": [
+   {
+    "name": "쏜리서치 메틸코발라민 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/epcJn7Jwd2",
+    "brand": "쏜리서치",
+    "form": "베지 캡슐",
+    "src": "list:비타민B12"
+   },
+   {
+    "name": "쏜리서치 메틸코발라민 베지테리안 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/fmSCjvOCxo",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:비타민B12"
+   },
+   {
+    "name": "솔가 메틸코발라민 비타민 B12 5000mcg 너겟, 1개, 30개입, 30정",
+    "url": "https://link.coupang.com/a/fmSBxiHWdU",
+    "brand": "솔가",
+    "form": "너겟",
+    "src": "list:비타민B12"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 5000MCG 240캡슐, 240정, 1개",
+    "url": "https://link.coupang.com/a/fmSAZWgFgG",
+    "brand": "뉴트리코스트",
+    "form": "캡슐",
+    "src": "list:비타민B12"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [],
+   "all": [
+    "B12|비타민\\s*B\\s*12|코발라민|cobalamin"
+   ],
+   "any": [],
+   "not": "B컴플렉스|B-?complex|컴플렉스|어린이|키즈|젤리|구미|강아지|반려|멀티|엽산|효모|폴레이트|folate"
+  }
+ },
+ "astaxanthin-eye-story": {
+  "title": "아스타잔틴 함량이 적힌 제품",
+  "point": "화면을 오래 보는 40세 이상이 아스타잔틴을 하루 9mg씩 6주 먹었을 때 화면 작업 뒤 시력이 덜 떨어졌습니다",
+  "checks": [
+   "'아스타잔틴으로서' 하루 몇 mg인지",
+   "하루 몇 캡슐로 그 양이 되는지",
+   "루테인과 섞인 제품이면 아스타잔틴 함량이 따로 적혀 있는지"
+  ],
+  "items": [
+   {
+    "name": "뉴로하스 캐나다 아스타잔틴 루테인 눈 건강 영양제 루테인아스타잔틴",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=9237355946&itemId=24151985046&vendorItemId=90949729362&traceid=V0-153-f66c0bb71169f835&requestid=20261124001638617095006960&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/48RRL9gBP50Oe8hD46LwMz2LA0PVa5mMvx2kU_a1OiBGD35pP7L5HijWOap7NKe12Alwjnej_EyobrBDDfAHXpMqXzHCk2cyKKfmwlz5_GVsEx_nKwULFcFjw8jgOqgjBBC5rW0gpspTsVQUvtu4Eg1X89OkQmxNWBBymcVHuU4yl1bEXRBSwMHASBc2a3gFCka2yXYbVBQT4JWoyYX9fRjptsXn4XvszmIT-ec4XgnL67E4ve57FMlSdExiNaUkaOdkczFlG1jzDKQHavCBGMwgEqaqy1ZPnlSbXBpjcJ97p3vAuW6B8Nnu7UleJh30OdhGTtgSfVRkc7X-R_d-W-yz19UZDVGy4oLnKznxBdVRlGmb-NaaV8ZUHdZ0resim4sesY0GDWh0_GVU_T58KpJYhGUGO3M00JM7EiMPEFcPmLalwQoJ1mvYi8wagmxNFs7r2gh_nkTg_5MX6XbxQSt8L4ksbxigbpXcc371G5c1vjutS-obuYFmJClBRliYS5b1hIWN_hZhn74wd-TQOZLzQWF_dzVB0xBSm8e8nG8PQLoBSNpBqSU=",
+    "price": 19800,
+    "rocket": false,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "헤마토코쿠스 아스타잔틴 루테인 눈영양제 마리골드 꽃 추출물 눈건강 비타민A 베타카로틴 빌베리 비타민E 아연 눈노화 건강기능식품, 60정, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=8040782684&itemId=18072884187&vendorItemId=95805199598&traceid=V0-153-54986858c55d89a3&clickBeacon=e30ae8b0-e4e6-11f1-a9ed-cafdb7ca5f87%7E3&requestid=20261120223252623292634112&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/2p7eHmhotNFVtgB62uPbQK56tgkwEbNKHHS0jQvCdL4PfvIBtz_GEDfBTG-jFTqo1hFjdGUw-esMAn6Hbv43Yu_Q14LGce0mY1ZEyiGV2iLMakhfRmJx-sWWZWSO-4Nf8-Mp9-Mm_eIXjokbW_aRgwYssFSELsPlwfFrq1x6XRi6iS8-VBzHdtiZlgeLQvCGz--xcwKrhIwNDnvB8xFX76zS7K4JgVzZzXOMlw2pzJuiBojxEoUGPtd_IqhrhPcKdgbdwDG0h7ILfD09Sdgilo_ULUk6x1-5ARKM9imlt7VvTSUjIhw241s3WsQgji6UuJvb7YRQP1Bi_7O9dc7yimo2ONN9wd8PwFi0-MfM0WbNwzhLz2i1PN2eOE8sMcidVyEuBGeb7YOQdKefKo24anbRH725yZyr8xDiKAx58colDdSO0WF5gxRcjKtR92pKDyDCDMhehsIqIi-SV_B6Cxq9vL3T_964BkYmpWWy0hW_83d55jj67VUdX2d4h43W37QzOR_0wxh8ggC4un0OfShOgRauf-eKdNztJnmy_EY-NHKH_PEdL_DcLI-QRrKzjyhCY1tnXDEkO2bhhPzHFR0ObdAfib2IIZnN",
+    "price": 57000,
+    "rocket": false,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/a/fdOsVRWHFQ",
+    "brand": "라이프익스텐션",
+    "form": "소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "아스타잔틴 헤마토코쿠스 캡슐",
+    "아스타잔틴 눈 영양제"
+   ],
+   "all": [
+    "아스타잔틴|헤마토코쿠스"
+   ],
+   "any": [],
+   "not": "강아지|반려|크림|세럼|화장품|마스크팩"
+  }
  }
 }
