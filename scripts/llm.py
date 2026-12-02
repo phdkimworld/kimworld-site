@@ -192,15 +192,20 @@ def _ask_gemini(system, user, max_tokens, schema, timeout):
     body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}], "generationConfig": gc}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"x-goog-api-key": key, "content-type": "application/json"}, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            resp = json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        msg = e.read().decode("utf-8", "replace")[:200]
-        out["status"] = "quota" if e.code == 429 else ("bad_key" if e.code in (401, 403) else "error")
-        out["error"] = f"Gemini HTTP {e.code} {msg}"; return out
-    except (urllib.error.URLError, TimeoutError, OSError) as e:
-        out["status"], out["error"] = "error", f"Gemini 연결 실패 {type(e).__name__}"; return out
+    resp = None
+    for attempt in range(3):  # 12-02 첫 시험 HTTP 503(혼잡) → 20·60초 뒤 다시
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(body).encode(), headers={"x-goog-api-key": key, "content-type": "application/json"}, method="POST"), timeout=timeout) as r:
+                resp = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf-8", "replace")[:200]
+            if e.code in (500, 502, 503, 504) and attempt < 2:
+                time.sleep(20 * (attempt + 1) ** 2); continue
+            out["status"] = "quota" if e.code == 429 else ("bad_key" if e.code in (401, 403) else "error")
+            out["error"] = f"Gemini HTTP {e.code} {msg}"; return out
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            out["status"], out["error"] = "error", f"Gemini 연결 실패 {type(e).__name__}"; return out
     c = (resp.get("candidates") or [{}])[0]
     out["text"] = "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []) if not p.get("thought")).strip()
     fr = c.get("finishReason", "")
