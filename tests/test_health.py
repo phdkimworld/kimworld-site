@@ -67,6 +67,12 @@ def main() -> int:
             assert "api.drkimworld.com/v1/mhit" in f.read_text(encoding="utf-8") and "SITE='health'" in f.read_text(encoding="utf-8"), f
         assert 'data-sub="g-omega3"' in g
         sm = (out / "sitemap.xml").read_text(encoding="utf-8")
+        # 12-02 RSS(네이버 RSS 제출): 올바른 XML, 가이드마다 항목, 모든 페이지에 alternate 링크
+        import xml.etree.ElementTree as ET
+        rs = ET.fromstring((out / "rss.xml").read_text(encoding="utf-8"))
+        its = rs.findall("./channel/item")
+        assert len(its) >= len(c["guides"]) and all(i.find("pubDate").text and i.find("link").text.startswith("http") for i in its)
+        assert 'type="application/rss+xml"' in g
         nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0)  # 12-02 전체 제품(/shop/)
         for f in out.rglob("*.html"):
             s = f.read_text(encoding="utf-8")
