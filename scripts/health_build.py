@@ -940,7 +940,8 @@ def post_pages(c: dict, cat: dict, w) -> int:
                 '.ph{font-size:17px;margin:4px 0 10px}' + SHARE_CSS + '.sbox{padding:16px;border-radius:14px;border:2px solid #141414;margin:4px 0 16px;background:#fff}'
                 '.sq{margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.45}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}'
                 '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:block;margin-top:12px;padding:11px;border-radius:10px;background:#141414;color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
-        w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True))
+        _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
+        w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True, og_img=_og))
         n += 1
     return n
 

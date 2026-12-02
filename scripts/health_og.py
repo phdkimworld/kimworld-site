@@ -46,10 +46,24 @@ def main():
     od.mkdir(exist_ok=True)
     for g in c["guides"]:
         draw(g["name"], g["og_key"], "뒷면 기준표", od / f"{g['slug']}.png")
-    draw("영양제 10종", "뒷면 기준표", "1알당 값 비교", od / "home.png")
+    draw("김박사 건강몰", "영양제 뒷면 기준표", "1알당 값 비교", od / "home.png")  # 12-02 "10종이 아닌데" — 가이드 10종 → 전체 제품 300개 넘음
     for n, pad in ((192, 0), (512, 0), (512, 1)):
         icon(n, od / (f"icon-maskable-{n}.png" if pad else f"icon-{n}.png"), pad)
-    print("ok", len(c["guides"]) + 1)
+    # 12-02 운영자 "10종이 아닌데 썸네일이 달라": 글 맞춤 페이지(/p/<slug>/)마다 자기 미리보기 그림 — 성분 · 그 글의 기준 · '글에서 말한 제품'
+    n = post_og(od)
+    print("ok", len(c["guides"]) + 1, "글 맞춤", n)
+
+
+def post_og(od):
+    import json
+    picks = json.loads((ROOT / "health/post_picks.json").read_text(encoding="utf-8"))
+    n = 0
+    for slug, v in picks.items():
+        if not v.get("items"):
+            continue
+        top, key = (v.get("og") or [v.get("title", "").split(" ")[0], "글에서 말한 기준"])[:2]
+        draw(top, key, "글 기준 제품", od / f"p-{slug}.png"); n += 1
+    return n
 
 
 def icon(n, out, maskable=0):
@@ -68,4 +82,8 @@ def icon(n, out, maskable=0):
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--posts" in sys.argv:
+        print("글 맞춤", post_og(ROOT / "health/og"))
+    else:
+        main()
