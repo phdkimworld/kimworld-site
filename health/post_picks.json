@@ -1111,6 +1111,22 @@
     "brand": "쏜리서치",
     "form": "파우더",
     "src": "list:크레아틴"
+   },
+   {
+    "name": "Allmax 크레아틴",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=211526931&itemId=572646990&vendorItemId=4503588269&traceid=V0-153-4b91612774083229&requestid=20261202104224611219385865&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HXP2AoU6OWcGDSfCHS5v1ubEXJgrLU5NLrOEnCH3JucAK-q9-XmTogcR-3YsIjUcW1rQwYdGG1ww940jJbk8cbgcKDzvT0GpVDUxIeQmKhHj-xfT-O2glLnKeEE42LMPsQbcXDM8LPWlhK5AF4BtwguX2eeRKuIee0D4pgOpI7_mtt5-Norxf__8KMqltVrx8lxORHUQ06ZcjKMmH7znV0cMqbC7oy3Sip0kyZALCoWVpXznTSi7FEEdtqxPG6Rb59dQYM9tvmunrVPYBSqI9B1e6LsjhVtlNrkwKgaJl9O5t9z9aVWxOxZSf8tAwp9t-JSLwE77gszyypQSzmNqsOUeDgUMHcOsnz73ejdBmgE_3W-1E7uTVs7ddVo_C47wfrhS2OtRgsog-FxvfKOLvf2_dzg_uB6JMhlmNum73GXSBGKNb88Yj-GlKxB4SVJf_TJDSrH12hYxnHT8iBb8puPMdXB1D79UCjyiN0-PheA3Bf0cgXJ7iX3oKdJ-5OS8Yj_prLDixfeZqhhr07ZX2oOmFoyVDgKh-6wPUpvaJAz06yE=",
+    "price": 41570,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
+   },
+   {
+    "name": "옵티멈뉴트리션 미분화 크레아틴 2.5g 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=65105319&itemId=18840511862&vendorItemId=3531655111&traceid=V0-153-525a2d7fa9594f90&requestid=20261202104224611219385865&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/4a4s8LgPh6XVFQEk4V1u2eqelODSdtbHJhS2oSbPPMbsPByDrOIM9qeOCNkInRlIbbGTzFLCIWBDDuETKFqfi7_sxblMVbFtAFONTw-cS7qQb4RLUF8yG6Ujhq99Z4ht4UwVHFJo43ylh6LD7JpggNhuXOFdDs3TPwMZEjKeqbRdJpAakDR3_Je958sKVLN2mxP4VRYJ2JqydJQ1S6PoZvZg8lztGItTXC-SO8tvFT_GxF1XGEqRNgYmbWnJiO-GvAMbEoRXrqme6BduT4MDowZTPD6XhqK0k5IqzCNF1Vwt2vQLhvAstyainNAkqieiODOFe9UcdM5MP72LzBR3v7v3nARLxKxD8BTIq4B1R-sFgtlDFuMLCgl7ByqjicfZicxXlvc64VhIIFp6QNfP3DLYmKOzsdbGfsf64BBBY0gSpUfk46d2OwiRQQnx-gXl864K8lZucPYnrWnVN7FrSQ-yhqrqx53e_W_aAPEpfBBbzABbnZKsfDaz2qra-lLobXiPPYlRs6tyhypAEsICPWNDPRtb4U4i9hKYaGAsD9t2scU=",
+    "price": 32240,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
    }
   ],
   "guide": null,
@@ -1123,7 +1139,10 @@
     "크레아틴|creatine"
    ],
    "any": [],
-   "not": "키즈|강아지"
+   "not": "키즈|강아지",
+   "done": [
+    "크레아틴 모노하이드레이트"
+   ]
   }
  }
 }
