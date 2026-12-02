@@ -888,7 +888,7 @@ if(navigator.clipboard){navigator.clipboard.writeText(u).then(done,function(){pr
 
 
 def share_bar() -> str:
-    return ('<div class="shr"><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button>'
+    return ('<div class="shr"><button type="button" class="s5">☆ 이 글 저장</button><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button>'
             '<a class="s2" target="_blank" rel="noopener">Threads</a><a class="s3" target="_blank" rel="noopener">페이스북</a><a class="s4" target="_blank" rel="noopener">X</a></div>')
 
 
@@ -926,7 +926,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
             sbox = (f'<section class="sbox" id="sbox"><p class="pl">이 글의 요지</p>{_sb(sts[0][1])}</section>'
                     + '<script>(function(){var S=' + json.dumps({k: _sb(v) for k, v in sts}, ensure_ascii=False).replace("</", "<\\/")
                     + ',c=new URLSearchParams(location.search).get("utm_campaign");if(c&&S[c]){document.querySelector("#sbox").innerHTML=\'<p class="pl">이 글의 요지</p>\'+S[c]}})()</script>')
-        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>{share_bar()}'
+        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{share_bar()}{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
                 + (f'<p class="pl">통 뒷면에서 볼 것</p><ol class="pc">{checks}</ol>' if checks else "") + '</div>'
                 f'<h2 class="ph">기준에 맞는 제품 {len(d["items"])}개</h2>'

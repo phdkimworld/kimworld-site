@@ -57,6 +57,14 @@
   // 성분 가이드를 본 것도 최근 기록에(컬럼)
   var gm = /^\/guide\/([a-z0-9-]+)\/$/.exec(location.pathname);
   if (gm) { var h1 = document.querySelector('h1'); sync('hist', { k: location.origin + location.pathname, t: (h1 ? h1.firstChild.textContent.trim() : gm[1]) + ' 가이드', u: location.origin + location.pathname, i: '', p: 0, g: gm[1] }); }
+  // 12-02 운영자 "쓰레드 스토리 랜딩 페이지 자체 저거를 저장하고 공유하는 기능": 글 맞춤 페이지(/p/) 자체를 내 목록에 저장(제품 ♡와 같은 장부)
+  var pbs = document.querySelectorAll('.shr .s5');
+  if (pbs.length) {
+    var pit = { k: location.origin + location.pathname, t: ('글: ' + ((document.querySelector('.sq') || document.querySelector('.pt') || {}).textContent || document.title)).replace(/광고\s*$/, '').trim().slice(0, 110), u: location.origin + location.pathname, i: '', p: 0, g: '' };
+    var ppaint = function () { var on = isSaved(pit.k); pbs.forEach(function (b) { b.textContent = on ? '★ 저장됨' : '☆ 이 글 저장'; b.classList.toggle('ok', on); }); };
+    ppaint(); window.hmPagePaint = ppaint;
+    pbs.forEach(function (b) { b.onclick = function () { var on = isSaved(pit.k); sync(on ? 'unsave' : 'save', pit); ppaint(); E(on ? 'unsave-page' : 'save-page', location.pathname.split('/')[2] || ''); toast(on ? '저장을 뺐습니다' : '저장했습니다 · 내 목록에서 다시 볼 수 있어요'); }; });
+  }
   var tw = null;
   function toast(m) {
     if (!tw) { tw = document.createElement('div'); tw.className = 'hmt'; document.body.appendChild(tw); }
@@ -172,7 +180,7 @@
       return '<li><a href="' + esc(x.u) + '"' + (/coupang/.test(x.u) ? ' rel="sponsored nofollow noopener" target="_blank"' : '') + '>'
         + (x.i ? '<img src="' + esc(x.i) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<span class="ph"></span>')
         + '<span><b>' + esc(x.t) + '</b>' + (x.p ? '<small>' + x.p.toLocaleString() + '원(저장할 때)</small>' : '') + '</span></a>'
-        + (x.k && /coupang/.test(x.u) ? '<button type="button" class="rm" data-k="' + esc(x.k) + '">빼기</button>' : '') + '</li>';
+        + (x.k && (/coupang/.test(x.u) || /health\.drkimworld\.com\/p\//.test(x.u)) ? '<button type="button" class="rm" data-k="' + esc(x.k) + '">빼기</button>' : '') + '</li>';
     }).join('') + '</ul>';
   }
   function mepage() {
@@ -184,7 +192,7 @@
       : '<p>필명 <b>' + esc(ME.user.nick) + '</b> · <a href="https://drkimworld.com/settings/">필명 바꾸기</a> · <a href="#" class="lo">로그아웃</a></p>'
         + '<p><button type="button" class="btn pu">답글 알림 켜기</button> <small class="pum"></small></p>';
     box.innerHTML = '<h1 class="t">내 목록</h1><section class="me-a">' + acct + '</section>'
-      + '<h2>저장한 제품 <small>' + saves.length + '개</small></h2>' + list(saves, '제품 카드의 ♡를 누르면 여기에 모입니다.')
+      + '<h2>저장한 제품·글 <small>' + saves.length + '개</small></h2>' + list(saves, '제품 카드의 ♡나 글 페이지의 ☆ 이 글 저장을 누르면 여기에 모입니다.')
       + '<h2>최근 본 것 <small>' + hist.length + '개</small> <button type="button" class="clr">지우기</button></h2>' + list(hist, '본 제품과 성분 가이드가 여기에 남습니다.')
       + '<div id="hm-trend" data-all="1" hidden></div>';
     box.querySelectorAll('.lg').forEach(function (a) { a.addEventListener('click', function () { E('login-start', a.dataset.pv); }); });
@@ -225,7 +233,7 @@
         // 이 기기에만 있던 저장·기록을 계정으로 합친 뒤 계정 것을 쓴다
         var ops = saves.map(function (x) { return { op: 'save', item: x }; }).concat(hist.slice(0, 20).reverse().map(function (x) { return { op: 'hist', item: x }; }));
         api('POST', '/v1/hm/me', { ops: ops.slice(0, 60) }).then(function (r) {
-          if (r.saves) { saves = r.saves; hist = r.hist; ls('hm_saves', saves); ls('hm_hist', hist); document.querySelectorAll('a.card').forEach(function (a) { var b = a.querySelector('.sv'); if (b) { var on = isSaved(a.href); b.textContent = on ? '♥' : '♡'; b.classList.toggle('on', on); } }); }
+          if (r.saves) { saves = r.saves; hist = r.hist; ls('hm_saves', saves); ls('hm_hist', hist); document.querySelectorAll('a.card').forEach(function (a) { var b = a.querySelector('.sv'); if (b) { var on = isSaved(a.href); b.textContent = on ? '♥' : '♡'; b.classList.toggle('on', on); } }); if (window.hmPagePaint) window.hmPagePaint(); }
           mepage();
         });
       } else mepage();
