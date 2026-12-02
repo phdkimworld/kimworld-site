@@ -829,7 +829,10 @@
    "any": [
     "지아잔틴|zeaxanthin"
    ],
-   "not": "베타카로틴|비타민A|키즈"
+   "not": "베타카로틴|비타민A|키즈",
+   "done": [
+    "루테인 지아잔틴 10mg 2mg"
+   ]
   }
  },
  "probiotics-cfu": {
