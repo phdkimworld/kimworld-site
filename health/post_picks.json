@@ -1255,6 +1255,14 @@
     "brand": "스포츠리서치",
     "form": "소프트젤",
     "src": "list:비타민D"
+   },
+   {
+    "name": "닥터스베스트 닥터스 베스트 비타민 D3 125mcg + K2 MK-7 100mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9107394081&itemId=26777474968&vendorItemId=95181026314&traceid=V0-153-a6662efa90353eba&requestid=20261202144214239082116828&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/gS8klyUyoRDjiT8dgUIssU5E1h9cKcOTqwn3RCOVFtXPFIG1lpY_a1FtsdR7qYIolHwIjVrVVr5OybSOtRPp78ZM6Y6VTYyy9PLbQh8bWYJCwNVGpvYcS0W7O4-gDdvyvxx_95JnvTJYCn5hkIMSIMqZhv2a9o8Qs4KVoQLIS0QNVlP1EyEykzRtWTky_tSTBovrxH9MxdJo0cujZaqVJdgaF3xf21O9ZpQq287Amn2a_k1WNoyzFMTsri9g1nxQhuU3Ae0EDqFpEEwXGWY5hL8c6BSy7B_OMIOoreOSj5srKrPW0K7Mz-IojoyUQZKTi-ruwSHWVurdNiYDO37OxXq4_qJJ_yFeTxi0rRphrDHy-wQpYpUUqTF8odhIBycXRtKWj19BEF-qQom9acVFY3hFwvNdXZHSft8Y1CEQHeFjPcyayP1c_B0ejhPMWMg38pm9HWNBe12Qs-n4nUsLL6UcrfXALmK4vwg7yV3Y4pupkeF66Oqk1Z-RJvYellL-NyaCYnXf4h5Rr5I7EZxnoyAnYOEPh8e1_R-s-Gsg21QhS-rXpRQ=",
+    "price": 24420,
+    "rocket": false,
+    "src": "search:비타민D3 K2 MK-7"
    }
   ],
   "guide": null,
@@ -1269,6 +1277,7 @@
    "any": [],
    "not": "K1만|필로퀴논",
    "done": [
+    "비타민D3 K2 MK-7",
     "비타민K2 MK-7"
    ]
   }
