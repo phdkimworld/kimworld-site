@@ -4,7 +4,7 @@
 원글에 first_comment 를 단 뒤 대기열에서 빼고 social/threads_health/posted.json 에 기록. 대기열이 비면 아무것도 안 함.
 대기열 채우기는 세션(운영 저장소 tools/hw_threads_llm.py — 공용 API 초안 + 검사) 몫. 값·토큰은 출력하지 않는다.
 """
-import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import random, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -91,6 +91,19 @@ def preflight(parts, tries=5, wait=60):
     return True
 
 
+def split_link(last):
+    """12-02 운영자 "왜 링크 포스트가 한 타래로 안 엮이고 자꾸 댓글로 접혀 — 이러면 사람들이 안 읽잖아".
+    chain 진단(테아닌·칼슘철마그네슘·크레아틴·오메가3 4편): 모든 글이 앞 글에 바로 이어졌고 숨김(hide_status) 없음.
+    접힌 글만 링크 미리보기 카드(link_attachment)가 붙어 있었다 → 결말 본문은 링크 없이, 링크 줄(+대가성 문구)은 따로 짧은 글로."""
+    lines = last.split("\n")
+    li = [i for i, l in enumerate(lines) if re.search(r"https?://|쿠팡 파트너스", l)]
+    if not li:
+        return [last]
+    body = "\n".join(l for i, l in enumerate(lines) if i not in li).strip()
+    link = "\n".join(lines[i] for i in li).strip()
+    return [body, link] if body else [last]
+
+
 def find_existing(text, parts):
     """최근 내 글 중 원글이 같은 것이 있으면 (원글 id, 이미 단 이어지는 글 id 목록[순서대로])."""
     r = call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 15})
@@ -162,6 +175,8 @@ def main():
         print(f"::error::{x.get('slug')} AI어체 {ai_style(x['text'] + chr(10) + chr(10).join(parts))[:3]} — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text("" if direct else f"{Q.relative_to(ROOT)}\n"); return 1
     if bad_tone(x["text"] + "\n" + "\n".join(parts)):
         print(f"::error::{x.get('slug')} 반말·~다체 {bad_tone(x['text'] + chr(10) + chr(10).join(parts))[:2]} — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text("" if direct else f"{Q.relative_to(ROOT)}\n"); return 1
+    if x.get("kind") == "story":
+        parts = parts[:-1] + split_link(parts[-1])
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
     img = x.get("image")
@@ -181,7 +196,8 @@ def main():
             done_parts = []
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
-            time.sleep(6); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
+            # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
+            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
