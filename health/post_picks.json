@@ -143,6 +143,7 @@
    ],
    "not": "강아지|반려|고양이|분말 1kg",
    "done": [
+    "강황 커큐민 흑후추",
     "커큐민 피페린",
     "커큐민 흡수율"
    ]
@@ -192,7 +193,10 @@
    "any": [
     "20mg|10mg|지아잔틴"
    ],
-   "not": "키즈|어린이|강아지"
+   "not": "키즈|어린이|강아지",
+   "done": [
+    "루테인 20mg"
+   ]
   }
  },
  "vitd-winter-story": {
@@ -1160,6 +1164,46 @@
     "brand": "라이프익스텐션",
     "form": "베지 캡슐",
     "src": "list:L-테아닌"
+   },
+   {
+    "name": "나우푸드 L-테아닌 200mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9412547049&itemId=11431437027&vendorItemId=3272558772&traceid=V0-153-c1ef3e15a5361188&requestid=20261202114041227068410765&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/lfRs3FnfhjvKORR9lUle-U1LY9TimVQP-KgzcbMKpLak7B4FLcrGfMo8pdqI7EATI-OyNYej26ReAU3ORlETEVcImD4a0ilv6I9IdI_R6zHwmTkVON9Uu_VB_X0JStGG3H6JQ07LTIqUih3RSo6ms7TCN2o7Yk0dhej7nW2RQR0vPHiaN09xcVRsiM0w6ErTUSve4x6oyRGoQRWqrDv-Jrx_x5kWtXgqI4NAT7vcfcJ4tKM5yvAk5WmzIgSfUO1irEfiO2rfUKt4OcZcN-js7ITBHahf7IqwnwPrbfeoVRdFijDrWs7mkpHovxOoVW4x6OsGGa53W1GpmmM2JhClgXHacZsmDb5nA4TM8skpQVCh2khQJ1BjZXUKrs4kQtrsCo-NjfirhRBS00oKiDyO3rPwc9Khsm77RWvw9VdJQsepoJiH-1TT2Kg85PxDNpHDnr8pdTWFNLj6xoEL-X15kH7Hw_KDTNoI2dQlHSgLcavnTFvHsHoZuqP5crYxF_QozjuEOO_Vh36ilwj36A6-e3vfp71EHQ7L6qM7WkE4IAlX4aDhJA==",
+    "price": 24250,
+    "rocket": false,
+    "src": "search:L-테아닌 200mg"
+   },
+   {
+    "name": "비타민 L-테아닌 200mg + 카페인 100mg - 채식 정제 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9452921743&itemId=28122883004&vendorItemId=93608486224&traceid=V0-153-461b65b1cb961b5a&requestid=20261202114041227068410765&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Z6kGE8br1fiOt3KsZ31IdaHlz0BLGMN-l0Gmk-moX53db0NYpapqp9K7TrmFBp0HV0sPz-fIlOHiBtnEcw_BBgCkaL2oUoICM1UnYszGhC1rZxpCZFKFfYAuCN6B9CZLXOcckStXobOE3BEmuUUZFrZIL8O01aVtoLaGx2QFkYLKdo3wNXWn4sJcFiF8dtJBczZFNpvAOPXwTS_KXqh7M9aJIPK1lBR0cMJf2hTOc7kHme-Ms6p0FTtKWDRPNsSHfXataVZXXsbhLQEb2z9cmwQM3G745mLQB-q0TjJnVR2raqR57AEYctU7PcXPl4Eirr9h81i0Se-c0ZRY3yVMD5NWmk39rz1SpEtRCX7QF593t2OZmCcNwyuy1B45yKwjtHDwWVnBA97FexFr3TXpWPANp6XMNxmFz-twSEdMHYf1I0FHIm_wCzH4gIzHwKuLFAAlQ0_HwYzoyMEcI31F_WsDfVD2T_ULdVySUhtqvbDmd9SfavKsey-kD-i--2TPb_lkSyx03beg-vJJORkoPcaJwqrU_edd45bkHw-9QrM_2uiKjF4=",
+    "price": 22480,
+    "rocket": false,
+    "src": "search:L-테아닌 200mg"
+   },
+   {
+    "name": "CGN L 테아닌 알파웨이브 200mg 60캡슐 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8052034979&itemId=26481537484&vendorItemId=94357484705&traceid=V0-153-62f85cf2e9f99361&requestid=20261202114041227068410765&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/7k1ir_xmSfuFt6257hr34GjqG1WKXYwink-7uf2T7houM6VVgRi8wJVD9Q5742N9VRwtfvrn15ASkl97o6hgHBBMMjSRihFLbWIRSgWTJWbTcxK-djgVEVrikg92GigqHcAM4ZrZMD25vDvRJ6PEh0NHZRY5VLJzKz5iuG5jH2Xcf5_MTuzqVKQWA9mh5Va052ymXGM-Q7HhK8ajzUhGSGPf53B8Dzguxi1c1KjPjFc2V5XE0Z2uow6N7MIbzb6YqQsc4j0EVzSYClG4GHDe1LPykZti5rApozrkjxoPw2Zshw_bQCu0jCyHros0HoKcufhIVRj5F4rvx-ckCLlfe6sbE69TlEP6FpZn5VALmb_RPlE2dHtktx3jdJK8YGcomcUjBO7eGQv2Xuppl8lndMm5cQhwItJ9NTOcUxame1JtTmiwkIuoOlmXhANb4h9iyk7CdZFG2acHqUg_WuTS4iY1UCQr6RWLSwzNP67tQ5qTsDHXxD--ggOtUiam-VNbY8t9BGcgKkHxXmQIJk52T3k35e2W7PSkcBwjdJCIffMUXh4SUec=",
+    "price": 69940,
+    "rocket": false,
+    "src": "search:L-테아닌 200mg"
+   },
+   {
+    "name": "캘리포니아 골드 뉴트리션 테아닌 200 mg 베지캡슐 60정 녹차 아미노산 폴리페놀 카테킨 L테아닌 Relaxation 차나무 Supports 유리 아미노산 항산화성분 알파 웨이브",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8052034979&itemId=24596939342&vendorItemId=83235684158&traceid=V0-153-62f85cf2e9f99361&requestid=20261202114041227068410765&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/-Ha8Pw4pKL3xnudh-JvVvQZGIr66Yf5AZjm3p_bb21OREvxjdOmukKlOJVqenJUn84ZDJlckGtjB_vBbeziOdN2jnTdwpqtR_Dwt0RYLx7Ar_Kdt4Fx6ZuyQXsMUedofcTflz5NvcH-p1ymNY90-MhUxr6qFUQGA7aWPY89aRsF9-JSuFcsICaUnZjPSg0iJ_QLSQoI-xx-VqSOgrUNHVMsbfzuFcWf10DlCzqTRFe2PlppoeCjl0SpOC3j7-E2vqlEijz_Jb1AdsEoAZlc_RB2wOnKpySXld3WUN-gTsg1mldJ1zAV583trvvmsXx7JBr2p4T3cs-3puxygtRZOho2-VtKv2pQCw-UudlFP34qva1ah0zNX0SXDwsnrCrM5P0DuCWx7NyIYMnYPuvEaXW6FTTToe4Xp9QE8nl0rjwZ7wLPcSFrdKEUaYIgSzyyA0Vf4GdoFvHgJCDedoE38-JQvW6B_ZHmMGOF9I0WBbhCKddJm6ac0VlC7iAOfVH2O7KR-i3XNDZoft1MRCLabhK45CSyaRvcKm4FJWFXL4eziKmKQLzZC",
+    "price": 35980,
+    "rocket": false,
+    "src": "search:L-테아닌 200mg"
+   },
+   {
+    "name": "헬시오리진스 L-테아닌 200mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8573825456&itemId=26754629544&vendorItemId=93725621265&traceid=V0-153-96b67117db51463d&requestid=20261202114041227068410765&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/rOI6cwtaEFNjkqTlrJjIBgck-IWVi_xXEzyLgJNWmZ5D8dzlgO_ZAoitt8tGuk0jtTRjd42BFOJ8yMElKC9M_vTzJ4iI0HJUx49W5vU9D5jcDgkAYomKvcfPa-ar7nmYYQnt4ehtYzQ_YyPkfT7QiNSErXI25xdJy043_qOSQwEpk5EYxrp9fft-vbQTSqF6zHD_UA6tbRqYLALIdosUvBxGGyIwDKo5Gt20DEY0Xi7bsxoCjGvufJx8bYZfgsGRbetLOsRy9JalZTlvJt1I3mAEHZDXhbHQc0NiSDq2dZWxUhTBcQirnDXgXu4tzK__h0M5s3hvvkYcbebQSDG4AvmchhGZSvyhRO8Vqi7CTnlRdKQhrapEPlx6EgoNR-4oQqq0Ql7OYzy0DVPLktQw44jqJI_pQBFMXUWYSV9riPgqxfzUC6-YocxVWykqxCEVkRHYHVSDCf1b46uWK8eOPUnCkJRKrQhACXRkeDrL9i7IYDhSafEtu_1Z-LrR7ACy-iMs9uxPEu3R1POnsN2cBzn0pJ2J8daB7_eC4rc6M8tGPa0LWiT2",
+    "price": 38730,
+    "rocket": false,
+    "src": "search:L-테아닌 200mg"
    }
   ],
   "guide": null,
@@ -1172,7 +1216,10 @@
     "테아닌|theanine"
    ],
    "any": [],
-   "not": "5-HTP|트립토판|하이드록시|멜라토닌"
+   "not": "5-HTP|트립토판|하이드록시|멜라토닌",
+   "done": [
+    "L-테아닌 200mg"
+   ]
   }
  }
 }
