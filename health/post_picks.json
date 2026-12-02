@@ -2125,6 +2125,22 @@
     "brand": "라이프익스텐션",
     "form": "캡슐",
     "src": "list:칼슘"
+   },
+   {
+    "name": "[공식] 프롬바이오 프리미엄 칼슘 마그네슘 비타민D 아연, 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8925156205&itemId=29423283702&vendorItemId=96333301400&traceid=V0-153-457331b462e9acb6&clickBeacon=095b5eb0-eeaa-11f1-ba22-3454a37d7f1f%7E3&requestid=20261203084229327206505062&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Z1bDEQD3Cv79jBZ5ZxcikgTo0c4w2jzhuhKjp7R1uGcr34OLdgnOXqJsdgIgHpgT8v3OGZ2BtI31NUJoR-0eqfwizGL8Ec6lziPi1fhSRn6soj_dcyJo45udk3TplKlVLPgN3By6sxCWpleWuCk4RR6t_XwWyPzW5PTT6WHIx_ALQAxkji6yTY_WmPfS-gmJPMDOxkdyyl7AU65_UCV9iY-tbqClC5QNlVXGqrO9I5tVpIyzchF0G62OGvrxx-TPx_Ttx6b5XXQRuvMCFpV7O4BPi0fBdR16xD7T0HA5yJ4Kvcbk2MXGWW942acfIqgiNxqBg_-1owwb1fRTn9qEnVj07Drt4rlsOqIEkzInCfKq2l6mMbAWz1rjWv3WW7sKCTTqgkFzfrhK-Aq-5MBmPrNbf-Srau8WwHTY8XMINBMI-dq0ghGN5ddha1BJSkxRxV2hVMMG6zgQe42vsxBcfI77wW9ZZfzroTXVozbJjtEP8HoJ4JxUrW0imNua12Z--raz0Mh2brNVfZGu-5f10pZJqD7Kj4gcwKdqDcGwjx-P5vBH7zgXKtp1_yCk4owMKFqmCPiG9c7kwTRTBG825Bv_GvzHGQRMCfg=",
+    "price": 18900,
+    "rocket": false,
+    "src": "search:탄산칼슘 비타민D"
+   },
+   {
+    "name": "[로켓프레시] 서울우유 뼈에 쏙쏙 고칼슘우유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7921383196&itemId=21762785277&vendorItemId=88811728766&traceid=V0-153-60cb81ad34c20d87&requestid=20261203084229327206505062&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/PD9hA3jl9ac-qHzpPLvgnvFCI2vIr-Ej6kxolo03zeiUMLzE-nY85m9CI_MKDdTYl9AgkDWdZZgK-YbBLj7zHRSA9Hjt_dIgSl_upm8j3Bcu89C0obgyASZJiQjd0mcXyDwQ3oBbI4P-yqrBWNoDgprL_pd77QLjc1jykZNgMZdRteAn_chFRs-aDcRKgWQepLDFdL3bQ0xeclmJPIkpNkRNAqilH2xjA3HFq9gYLO67uQhB6AuuoeJhsgRBwr9cT_8UL7feKDuaDO-s_Pi-JeTRmZeRh62HEfzhGAIGoEx1FO3OHD67WvE-BzymNdGTJyYmZhIxDHVlQoPpB9ADFAQtdAJ1CUt5Zm04XPIuQE8s6roaEiNkWY9wrnetbiBZF8zOStP1zzmNgz9T95QeUxogESvdLTfTIWgOHcDk2DkJVoGhsm6hOpJciFL7CWor3_3E0A32k0GTct-KYNDYXu0AJATFKHQfTXoA_s_5hZaU4s3uqU21nv41_Dnov7Ps23nk9pnTe0SnX_iwsqI7iqFZGe2hfp3c2Hs4eqKauzEtAE1pfyu-piF0VnZR_zoW3eLKz_xeVkxeuMOqWKEYeJnPgOiUmA==",
+    "price": 5880,
+    "rocket": true,
+    "src": "search:탄산칼슘 비타민D"
    }
   ],
   "guide": null,
@@ -2140,7 +2156,10 @@
     "칼슘"
    ],
    "any": [],
-   "not": "리보스|글루카레이트|마그네슘 말레이트|미네랄 650"
+   "not": "리보스|글루카레이트|마그네슘 말레이트|미네랄 650",
+   "done": [
+    "탄산칼슘 비타민D"
+   ]
   }
  },
  "coq10-ubiquinol-story": {
