@@ -1738,7 +1738,16 @@
    "하루 몇 캡슐로 그 양이 되는지",
    "갑각류 알레르기가 있으면 피하기"
   ],
-  "items": [],
+  "items": [
+   {
+    "name": "커클랜드 크릴오일 500MG 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9729361110&itemId=29115098208&vendorItemId=95132543792&traceid=V0-153-ed2d5920060dfdc0&requestid=20261203004226779088872893&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/os3wQYXeb6naMDgNohqKaYJT8cHyfGUivaYCuQe91lx24uDESAcDoI285IiG04REJwc36fYZyxnTM6AD3HACHD_CcJAED-y-90_T3eZWQh_xdpA84pY5NVbBy0fstE8KQU64NM3HmrgVOXCKkfCqQWJLMaiYkLULqVaJ_8YfVv_XaEdFS2ByXupm2PFZrdvnBZSEZ-mN9kH7o4Kj_hgEkkIZ8u_XJE3m-6_TmUTZ0im8MgE4qVTtHaj1mvvzvYOOcZmQh3r9YTTYeSvs04Zcm1rR0jdE1On3TijKAx6DnIMyoYUhGKpzj843S406XCRXmAK4PbhVgtCeAZDE6FnGvHYoKH4ao45uvaRUqp1Sw-rlsEsTSFBVuYrYLVezl8HXu6HJ_Yi9DXlpAUWNMhA3b4QHnojJsIYtvvIEZkK5kylWi4aAmWj4p8EY7JibxSv5F0i7CIpUNdh_L2870pMUeaCdak5kYfa4X_KXBqZjU9UwN0atp2y5d1enc76RNLUH9ipGs_X0C61SCsps3Zj1bm8UtNJIH_dlvlkoCVKdbj55J9HeE5CB",
+    "price": 27230,
+    "rocket": false,
+    "src": "search:크릴오일"
+   }
+  ],
   "guide": null,
   "og": [
    "크릴오일",
@@ -1753,7 +1762,10 @@
     "크릴|krill"
    ],
    "any": [],
-   "not": "강아지|반려|고양이|펫|분말|가루|어묵"
+   "not": "강아지|반려|고양이|펫|분말|가루|어묵",
+   "done": [
+    "크릴오일"
+   ]
   }
  },
  "citrulline-exercise-story": {
