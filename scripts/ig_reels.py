@@ -68,6 +68,10 @@ def main():
     rel = json.loads(gh("api", f"repos/{REPO}/releases/tags/{TAG}").stdout or "{}")
     assets = {a["name"]: a for a in rel.get("assets", [])}
     meta = json.load(open("meta.json")) if os.path.exists("meta.json") else []
+    # 12-02 "쇼츠만 릴스로 다 올려": 지난 쇼츠 묶음(reels_meta.json — 맥에서 다시 렌더해 올린 것)도 함께 본다. 최신 편 먼저.
+    if os.path.exists("reels_meta.json"):
+        seen = {m.get("slug") for m in meta}
+        meta = meta + [m for m in json.load(open("reels_meta.json")) if m.get("slug") not in seen]
     log = json.load(open("ig_reels.json")) if os.path.exists("ig_reels.json") else {}
     todo = []
     for m in meta:

@@ -41,5 +41,5 @@ jobs:
           MODE: ${{ inputs.mode }}
           ONLY: ${{ inputs.only }}
         run: |
-          gh release download "$TAG" -p meta.json -p ig_reels.json --clobber -R "$GITHUB_REPOSITORY" || true
+          gh release download "$TAG" -p meta.json -p ig_reels.json -p reels_meta.json --clobber -R "$GITHUB_REPOSITORY" || true
           python3 scripts/ig_reels.py
