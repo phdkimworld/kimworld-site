@@ -1,17 +1,5 @@
 [
  {
-  "slug": "ginseng-label-cards",
-  "images": [
-   "static/social/health/ig/ginseng-label-cards/01.png",
-   "static/social/health/ig/ginseng-label-cards/02.png",
-   "static/social/health/ig/ginseng-label-cards/03.png",
-   "static/social/health/ig/ginseng-label-cards/04.png",
-   "static/social/health/ig/ginseng-label-cards/05.png",
-   "static/social/health/ig/ginseng-label-cards/06.png"
-  ],
-  "caption": "홍삼이면 다 같은 홍삼이라고 생각하기 쉽습니다. 하지만 공식 기준은 홍삼 양이 아니라 진세노사이드라는 성분의 mg으로 정해져 있습니다. 더 큰 함정은 '홍삼함유' 일반식품과 건강기능식품이 서로 다르다는 점입니다. 기준 숫자는 면역력 증진·피로개선이 진세노사이드로서 3~80mg, 혈액흐름·기억력·항산화가 2.4~80mg이고, 혈당 약이나 혈액 응고 관련 약을 먹는 분은 섭취에 주의해야 합니다. 지금 홍삼 통 뒷면에서 제품 구분, 진세노사이드 mg, 주의사항 세 칸을 확인해 보십시오. 뒷면 숫자를 댓글에 남기면 같이 봅니다. 제품별 1알당 값 비교는 프로필 링크(김박사 건강몰)에서. ※ 연구 결과 소개이며 김박사는 의사·약사가 아닙니다. #김박사건강월드 #홍삼 #진세노사이드 #영양제뒷면 #건강기능식품"
- },
- {
   "slug": "sawpalmetto-cards",
   "images": [
    "static/social/health/ig/sawpalmetto-cards/01.png",
@@ -106,5 +94,17 @@
    "static/social/health/ig/mg-form-story-cards/06.png"
   ],
   "caption": "마그네슘은 함량 숫자보다 앞에 붙은 형태 이름이 먼저입니다. 2003년 연구에서 건강한 성인 46명이 하루 300mg을 60일간 먹었고, 구연산·아미노산 킬레이트 같은 유기 형태가 산화마그네슘보다 24시간 소변 수치로 더 흡수됐습니다. 같은 산화마그네슘 450mg도 캡슐은 소변 증가 20%, 물에 녹인 발포정은 40%였습니다. 마그네슘이 충분한 남성 14명에게 400mg을 한 번 먹인 2019년 연구에서는 구연산만 혈액과 소변 수치가 올랐습니다. 지금 드시는 통 뒷면에서 마그네슘 앞 이름, 제형, 함량 표기 세 칸을 확인해 보세요. 뒷면 숫자를 댓글에 남기면 같이 봅니다. 제품별 1알당 값 비교는 프로필 링크(김박사 건강몰)에서. ※ 연구 결과 소개이며 김박사는 의사·약사가 아닙니다. #김박사건강월드 #마그네슘 #영양제뒷면 #구연산마그네슘 #영양제고르는법"
+ },
+ {
+  "slug": "ginseng-label-cards",
+  "images": [
+   "static/social/health/ig/ginseng-label-cards/01.png",
+   "static/social/health/ig/ginseng-label-cards/02.png",
+   "static/social/health/ig/ginseng-label-cards/03.png",
+   "static/social/health/ig/ginseng-label-cards/04.png",
+   "static/social/health/ig/ginseng-label-cards/05.png",
+   "static/social/health/ig/ginseng-label-cards/06.png"
+  ],
+  "caption": "홍삼이면 다 같은 홍삼이라고 생각하기 쉽습니다. 하지만 공식 기준은 홍삼 양이 아니라 진세노사이드라는 성분의 mg으로 정해져 있습니다. 더 큰 함정은 '홍삼함유' 일반식품과 건강기능식품이 서로 다르다는 점입니다. 기준 숫자는 면역력 증진·피로개선이 진세노사이드로서 3~80mg, 혈액흐름·기억력·항산화가 2.4~80mg이고, 혈당 약이나 혈액 응고 관련 약을 먹는 분은 섭취에 주의해야 합니다. 지금 홍삼 통 뒷면에서 제품 구분, 진세노사이드 mg, 주의사항 세 칸을 확인해 보십시오. 뒷면 숫자를 댓글에 남기면 같이 봅니다. 제품별 1알당 값 비교는 프로필 링크(김박사 건강몰)에서. ※ 연구 결과 소개이며 김박사는 의사·약사가 아닙니다. #김박사건강월드 #홍삼 #진세노사이드 #영양제뒷면 #건강기능식품"
  }
 ]
