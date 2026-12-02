@@ -1796,5 +1796,90 @@
     "시트룰린 말레이트"
    ]
   }
+ },
+ "vitd3-vs-d2-story": {
+  "title": "비타민D3(콜레칼시페롤) 표기 제품",
+  "point": "D2와 D3를 맞대 본 연구들을 모아 보니 피 속 비타민D를 올리는 힘은 D3가 더 컸습니다",
+  "checks": [
+   "원재료명이 콜레칼시페롤(D3)인지 에르고칼시페롤(D2)인지",
+   "1일 섭취량당 µg·IU",
+   "종합비타민 속 비타민D까지 더해서"
+  ],
+  "items": [
+   {
+    "name": "노르딕내츄럴스 프리네이탈 DHA 830mg 오메가-3 + 400IU D3 500mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=2314018&itemId=25376210737&vendorItemId=93320451797&traceid=V0-153-e6acd1056708f850&requestid=20261121125401605147310321&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/2g2BTryTXytlSmKu2pe0d4zcytvqUvvntiqTlSuO_PGR8L8OAlRVbbzadIcan0wCoJd6ufepWH-t-Lhy10Q92BKtNWXG_oxPSh9WyPrE8WvUUAJd29ryUOCq1FeIV2Hgg_1Iu6x8X0w2Z3zJmhE3B37Sx8x4vX5NmxmzLG6deObKndrbs-tys64jQVCMvUh7pHHrEcSMVfLpINvkqjVphQeERJgoT8qTBQ4ewFmZhz9KHbhsEZWkP6WC0XqgNp8KCspWDNfIL_xq8tgnTNyh6VocS5BfbT8G8MIZ2Ea0pZZ3ve6zVi1RMywi5895s7bHBuhd6W5vWPrx8ZyoI1rTg5l8N0uOZ3gFFZnTOgzmYpa0rZCdxct326ZxRnP0u0PyLKkIdWUsn6Imy2MRMO2iwaG_HHfSwOF54yVEN-zu0a9yRHtIX3ABeJS9AR3QVV1HQfGZhNS4VrUYdeUm-iGzI6QjjJKy7eSn3FbH8oXInPw-C-tcSO7anl0yfW1cF1E5OXdMOwomTDt_KFvHMnGeQOWjd9IlJvH8mtfK5_tLSG2qn-jQ5Dk=",
+    "price": 59500,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "닥터스베스트 비타민 D3 5000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2494588&itemId=25848938143&vendorItemId=3180739646&traceid=V0-153-ccb05049ffad912b&requestid=20261202113919511068417951&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ezR2ER6ZTT6WL6nAe2FJ5ozpDkzitnbZIhN3Cq07CwFzYN4M_AyhjRdIawnvN13r3N3FpokP5mMhoYVfeRvHJeZXKRySeu1-H9xUhmpeUbdC8zoyD_-oX0juD-buzEDDeZyniLDv8ffzP7zRpK3I5NFF1n3O8f9jUW6e3Z7G8s_lLhF7rmYRorcdhTikmal2gWBz5MXsibtWxPXMBka3PE18om3wSIom4Tr7xGrndEZfgOSaG4u1CL4hReMuihKXOO-sDvpPTTuGG7Ipv_DUu-yrUCto1EWqXfrPkrSYiWtwDmApdRPiOuxXp3How0m2MUvelPU21GGrsev8UfowUZrHrvyzBQRolmVqHCsHnbeO4ENCi2p18XqiigCXzz9FPJ5mxYi76fi8yoD7HoLj35Lc0KRf6sfxZWyj0AtavfxMaClNkdWYgL3zEKea-57OfhRLxs1TbXckT4JV-Vnh-LPus1lCEC_IpIqckEAmGtMldukmr7hDdQeEeFSj3_cc0VepLqbvcBRb3mPBXuokzZXUxTW0FarbTlJ8tc2bYdA6",
+    "price": 11990,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6731355502&itemId=15685725858&vendorItemId=3000274541&traceid=V0-153-8914dd760a1c9fe9&requestid=20261201001010549002557395&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/AdGqi5L1-npYcAlhAe0IJTUQIhYuUjHuzhW3NtgmO2J3pyIcm4e2LL8MZSNf5FMzRO-abqStEdUq9dZdMTOgmU7dkqT6TPeWAHqarffbnRkO2rMPkRkHEDygVFIi2FbYiGvOq27ADBRqkZFIC5zWWFYtlhRPi8bo9AKAFRtG5ZD_TsR891wbGshzHGfZfH7u_RFvTgooFrgJVCoeed0MGtlZajKUyuyRFrlSIpU4_WPb-1IbR1XOykzSOuRY_-6SIz8X2ViQnka6BS9aPUkgx4CWIIrd1v1YNr2ikYovZIu-AgI_5dFWHNYl9EkLF4V_jeG9HNG9aEziNBz--1HxLX-uVHPCeV9KUhZr0EZBGhf1bTIYlsZzqu1Q_xCboDO5kBlVrt9RQl-X7MZd8k8-acxf42P2A2ibo--Q4kcIiq3rLLNEKWXc2E5v59oZYhtcP4iaZvXUN1Xv1Eodl-pBpFY4iSTrLGV74eCqRrhxPbrHy4-BrKqEsSpAOzOUhEtgJpxTsCrDk3JbCagsTXhjaERw0PQ=",
+    "price": 11970,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261130230846589101573283&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/m7P24cpM77Nv0icCm0Q6vtw0y90suEdR4RF2OdaPIOK-TcUAadCwcG10kWdzEwbCVM2_BfOsKJu4J7KUW9FhIgS2IOr9OhC4irshGGdSGyY5qKn4MgArvShzLwfpN_gDn0yV8LpIni_-XbJqes3MLbIXC8QpyPSK308Emm3xSHNdgJqvFPJ6q-_blgalLFzPr6pZs-MGPIaZty1Pj-cLBbnbnWu8evOKwwoGny6lZDzD0t30skwrvXNdUf1YhRQvZKYAoop2cJA0tKBFFzkqXLGSky1QHbl1SAcWZC9zBDqy-z_TrF1lgUIPlA3CrhiTmlMzGVvt88i7JiQ57ZGtW3ntv303V1QFZDX4hYRaDTnYzH8uYfW28LPzX5tR4vcJM0uTJYHllv6trB7FdNalmx2O5OPEJhtYdoOiDer82egFi7flnTDA9dVQXej5hJnqSA0w4nuk-LZh1fWNmM0ufCscDGIh5RqheAY2-JmyhOwpA5GpJk7Gwv2vQm8yblvaRWtmhvCNkjqNwu_BzKnzFldxNOMwQpE-Uu9NdkBgPlD1mgUAHQ==",
+    "price": 12730,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스포츠리서치 비타민 D3 50mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=220719092&itemId=688523648&vendorItemId=4765824772&traceid=V0-153-95368a167719bac6&requestid=20261126065746344133102567&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/-jKdjoQLM0Gve5Dv-kDUGO5Wme-21Mc9LhwvXBhrfQj1PNTf1QIv4wHwQCoSddr3ZI41BMwnMQxAvHqCGinGSiTxVFtGYpzorIczn3WDG4qBB6H97i03XRaioMCr2bPjid8FF1iuf38OOzDgZwuLvza3j9G14f2KplOCI2Bb2PUrtayDDBRz9dEYRN5KN20JlfY-iNKxRB4WCvkqtqxb3YEuSRHP9Vf_dyrHU2e3E04Ao1Q3SDXVHiXB-CR5DI5dhms6QaDkQacNu7hWyywBrGf-LzbGv5w5yw5m7jsT9WyOe95pGu7iz4uPef-OfpY4uICYQVYeolbitsxgh_AT8oT1Z8BP6Lyevrg34kI1gsQTOyL7lLzeTAoXpNEZ8Yw8x9QPVXtcxuF4eUszsunq3fQNkG6gddzgMPyhdSAIiPVAk-R7oGXCeiSEVxIAZGQ8_Vrwbtwikd1nPEMhnc127pF-UEUXwBI3z2ikAZkpAwZHhO3HELt1uabYM2eQ_mVqh4f3XnPnp4USbz6W45JWdkJ9i49Q_LIsc1omIMjvuQTDeJl2",
+    "price": 23210,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "Pure Encapsulations 비타민 D3 1000 IU 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NQMPio2K",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 5000 IU 캡슐, 120정, 1개",
+    "url": "https://link.coupang.com/a/e8NRt4PflQ",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 5000IU 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8X4FsT348",
+    "brand": "라이프익스텐션",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민D3",
+   "D2 말고 D3"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "D3|콜레칼시페롤|cholecalciferol"
+   ],
+   "any": [],
+   "not": "K2|강아지|반려|어린이|키즈|드롭스 *베이비|젤리|구미|멀티"
+  }
  }
 }
