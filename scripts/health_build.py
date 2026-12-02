@@ -1177,6 +1177,11 @@ def build(c: dict, cat: dict, out: Path) -> int:
     chips = chips.replace("</nav>", "".join(f'<a href="#s-{gr["slug"]}">{esc(gr["name"])}</a>' for gr in _groups) + "</nav>")
     have = [g for g in guides if prods.get(g["slug"]) and any(f'id="{g["slug"]}"' in r for r in rows)]
     opts = "".join(f'<button type="button" data-g="{g["slug"]}">{esc(CONCERN.get(g["slug"], g["name"]))}<small>{esc(g["name"])}</small></button>' for g in have)
+    # 12-02 운영자 "이거도 전체 제품으로 업데이트": 설문 1번에 전체 제품 분류도(분류 이름 그대로, 효능 단정 없음). 고르면 그 분류 줄(#s-<slug>)이 맨 위로
+    GQ = {"vitamins": "비타민", "minerals": "미네랄", "gut": "장·소화", "eye": "눈 영양제 전체", "heart": "혈관·심장", "joint": "관절·뼈", "liver": "간·대사",
+          "brain": "수면·스트레스·집중", "men-women": "남성·여성", "aging": "노화·세포", "protein": "근육·운동", "other": "그 밖의 영양제"}
+    opts += "".join(f'<button type="button" data-g="s-{gr["slug"]}">{esc(GQ.get(gr["slug"], gr["name"]))}<small>{esc(", ".join(i["name"] for i in sorted(gr["ingredients"], key=lambda i: -len(i["items"]))[:2]))}</small></button>'
+                    for gr in _groups if any(f'id="s-{gr["slug"]}"' in r for r in rows))
     home = ['<section class="qz" id="quiz"><h1>어떤 영양제를 찾으세요?</h1><p class="qs">세 가지만 고르시면 맞는 제품 목록으로 바로 보내 드립니다.</p>'
             f'<div class="qq" data-step="1"><p><b>1</b> 어디가 신경 쓰이세요?</p><div class="qo">{opts}</div></div>'
             '<div class="qq" data-step="2" hidden><p><b>2</b> 지금 드시는 약이 있나요?</p><div class="qo two"><button type="button" data-a="y">예</button><button type="button" data-a="n">아니요</button></div></div>'
@@ -1188,7 +1193,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         n_shop = len({p["url"] for g_ in _sg for i in g_["ingredients"] for p in i["items"]})
         home.append(f'<h2 class="sec" id="all">영양제 전체 제품 {n_shop}개<small>분류를 누르면 성분별로 모아 보여 드립니다</small></h2><div class="sg">'
                     + "".join(f'<a href="shop/{g_["slug"]}/"><b>{esc(g_["name"])}</b><small>제품 {len({p["url"] for i in g_["ingredients"] for p in i["items"]})}개 · '
-                              f'{esc(", ".join(i["name"] for i in g_["ingredients"][:3]))}</small></a>' for g_ in _sg)
+                              f'{esc(", ".join(i["name"] for i in sorted(g_["ingredients"], key=lambda i: -len(i["items"]))[:3]))}</small></a>' for g_ in _sg)
                     + f'</div><p class="cta"><a class="btn" href="shop/">전체 제품 {n_shop}개 한눈에 보기 ›</a></p>{SHOP_CSS}')
     if rows:
         home.append('<div id="hm-trend" hidden></div>')
