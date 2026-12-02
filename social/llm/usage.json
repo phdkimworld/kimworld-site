@@ -66,10 +66,10 @@
     "hwcomments": {
      "cache_read": 0,
      "cache_write": 0,
-     "calls": 13,
-     "in": 13363,
-     "out": 9109,
-     "usd": 0.117816
+     "calls": 14,
+     "in": 16198,
+     "out": 9310,
+     "usd": 0.133176
     },
     "shared": {
      "cache_read": 0,
@@ -80,7 +80,7 @@
      "usd": 6.544623
     }
    },
-   "usd": 6.662439
+   "usd": 6.677799
   }
  }
 }
