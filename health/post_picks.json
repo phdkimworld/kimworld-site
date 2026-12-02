@@ -1332,6 +1332,22 @@
     "brand": "라이프익스텐션",
     "form": "캡슐",
     "src": "list:멀티비타민"
+   },
+   {
+    "name": "Centrum 센트럼 50세 이상 성인용 심장 뇌 뼈 눈 기억 인지력 관리 종합비타민 미네랄 보충제 220정 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7490083566&itemId=25279564918&vendorItemId=93096899481&traceid=V0-153-c1c8699297e2cb5f&requestid=20261202204218665239534240&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/rIQE1RsOnaNb3nbjrCreSu7JniR4XfeZ7hOYkoSML4GX7j1QJgustGcrH3K7cdHw3wcJsc9phWIQxzCY_G65EfVTuG5wSXNUiiHhnPqYVr-EEqFk_5dIm4_A44Ta_PZIuXL-SxGkJPH2F9sRpuDPdlAw2BZ3X74QFOoZUxL6xE_UgH7pWzt7Ep_7iksyhumhwV6Qet5HNiKf1RZV9s1NEQTo85SOPx5gX_2r27Vc38XqlcCDSNMIegScB2f7eMenz-RjjWtmFEKbILUW9dPV-IJ9MxDs6cg89KHHmuSlnmipCgMegOukWt5_BwOYUWTypF2EOT44W05sRY1IHSQdg0vT55R6x3tWPNb6qIXvN3jx1rym1kTrbtrwnTtBvJDmRt4M95KBpezF3vixMk7cXVm20jB450RNIL4d6Shtq9Oc9Y0zoT0EPaoL7LF43qmet_vN3f-ZYicK995Iab6ucZn5arrXDDnTre2d1vmckvsHKZlUYvM8dqktt1hRsnjicveP4VoExQWc8bx-9sG8yS-WyCoDG7EXL1YV2PmRVtqmeP-0py6d",
+    "price": 83500,
+    "rocket": false,
+    "src": "search:멀티비타민 미네랄 50세 이상"
+   },
+   {
+    "name": "Centrum 센트럼 50세 이상 여성용 심장 뇌 뼈 눈 기억 인지력 관리 종합비타민 미네랄 보충제 200정 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6825654590&itemId=26116388343&vendorItemId=93096900269&traceid=V0-153-d9b93f84d0111a53&requestid=20261202204218665239534240&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/rHKlA0RbnJPrpgv6rPYPDoYQ6FxVO_Taczj27xmdzyTwKJ8ToSCjIOunA3JQZQXwDfbFOrNRYu-CiATDXsqberfdReBuDvKQdG6bH4fZqCxKjnbV-5dVGOSUVGuD23LNLajm13edbvlnsIHPaRy_j9KE0gN4JFkH5-aE1xQ5aK4T13ydU1EbpKY7fHPXxQU3Qf8EQ6hj3sddNJyKTXY4t01egJ_82YCIFzO1Y9XlrZHmWM3jDcQUdkT8hfdPRmn3mejEBuTh2fcX553R_HhmijUM12g4hk6Z3bGlFAAgbALZOKruohSu8c52J7OrzgEqAHTDJtWDh5LfwvSWIwebD8NjBgnToFIVSw0Kq41qsOsGR0nRnAhbg3lZAfHYc--SFN8q6e56MbO10EN4sOfiVgC4r1y2KKmxYgJg6hWFR2uq_nfa3ENYdpJ1f0I4-8kFu7xgBANuveZPNaBF55j2m6Rf874lPcGf4pl9IUG2r5nv1khZsfgqESd4PjAXtm7TqAI0ISE30mqR_CPNM3ocLXAjLL_y1avJrv6RKeIeRzmtPk0MV_E=",
+    "price": 59200,
+    "rocket": false,
+    "src": "search:멀티비타민 미네랄 50세 이상"
    }
   ],
   "guide": null,
@@ -1344,7 +1360,10 @@
     "(종합|멀티)\\s*(비타민|미네랄)|멀티비타민|멀티 비타민"
    ],
    "any": [],
-   "not": "어린이|키즈|임산부|젤리|구미|강아지|반려"
+   "not": "어린이|키즈|임산부|젤리|구미|강아지|반려",
+   "done": [
+    "멀티비타민 미네랄 50세 이상"
+   ]
   }
  },
  "b12-oral-story": {
