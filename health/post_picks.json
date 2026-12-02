@@ -650,5 +650,477 @@
     "콜라겐 펩타이드 분말"
    ]
   }
+ },
+ "vitamin-c-500": {
+  "title": "1알 500mg 이하 비타민C",
+  "point": "먹는 비타민C는 하루 1,000mg 무렵 몸이 다 찹니다 — 나눠 드시기 좋은 500mg 이하",
+  "checks": [
+   "1알당 비타민C mg(500mg 이하인지)",
+   "하루 몇 번에 나눠 드시는지",
+   "종합비타민 속 비타민C까지 더해서"
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/0toER_JD-9vvNJJg0lEgjB85RaAnG9_LflWo-lBORTW4aOHjEhZAc3CtW6HijHv4z12Z5TBLy6pv38Fptso0A037cvBNdPAhKIZM1ysAFWRGclfykqP483gJxVhQwWBMGfTHqwovNnDBNMVg0ANY1_3DT8TQbtXBsVyakBv9bFuvtEeyqhSZxTF54tN7ulTo3gmxA4MsP06E9nYM5dNTHIZI3iCpvUqJIuqyKRLBdERdRmDD-wfL0j1lBJlGKMGW2Oxie8SBNhrUO6300VbhD2k0eoE42Gwmk1W6UX_okOy3dcZLLA24LLnCLmYjRnUMa5f_lWr_2CL_tcojaitMPA1HKU7iyNmml6qErzPcAGrvH0jLsQoSrV9JgGrYR67-IvAFUU4F_ZpaP9FclAiDPCp36F7QbIWuoplPMrADQELsyowQEEzbHoUt-lQ7bE0njkb7ZMOn1oZPI8-8N4JsLk6-DmPXQNEvKz2RvT1y8bkQ71RDOpLQGt5Kjiv70eYMiq5WgrtJqATT4munHyPPSpFDkYJ4sVkTEfFaokLcAHCa9S1w",
+    "price": 15780,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "프리미엄 큐텐 쎄쎄 500mg x 120캡슐 셀레늄 비타민C 여자영양제 4개월분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=9246000451&itemId=24263496233&vendorItemId=91289109928&traceid=V0-153-f4e4399e4b2cebf5&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ksj609D2rgZSmI4okhfHTrcwmwbvVKUiwHePdaWNvxRrz_7cDRjdEoxLs_rApqpRodTXExrintHT-FMgjGiPUI7llElTucvTyjU2whIxnB0foA9HwJOh0D_GEtMc56RbKhfz4EcEwQ6iNjPwL6G52FYmPDmp-etDFNE988sLM4d0plNpXTGNE6_tD_MtFvkrxRKNRZCABjGpb_h035kmXcXaa9J2ia_mOC7Y0nnM0mJSQstVZTIcEeJtU2iYD-oOCcEM_6-ma_r4pQ2Da30YNWeelECj_vV5GAVHocpOCCi4-rIMnRb8Kn0vDCmTc_R6JIrON1Dv1se923hJ1Avwvbz6PbUULnWrP-873_GJZDvkq-qQz_6WFDUH9IY8jyFhutncLybLJUoIBMDVpBUZ6wRwZ8UeqOIefeQ36dQrpwnqZZfAwhHtQ53e3y9Ug6TRgjkMB7feAyYUlmWiLj37XXq0zAYkq8k-bw-FOJAbHFtnblUMbU0HDe8EKiP8KEeN6KR6E_vD5hVWeGZGIOpxdpM1BEv-MQMeLVomqCQbprT3PTOy879O",
+    "price": 87900,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "자미에슨 비타민C 츄어블 500mg 120정+정품보증서 캐나다 직배송",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8378446168&itemId=11183319825&vendorItemId=71642571047&traceid=V0-153-17fd71e4a6615c54&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/gArcBjex-U8WS8ksgDI_xeLNwA5nx2w_w-uqHRV1G2MnYZj9Fyc2AfPHtYVNWcB1RF12Q6tir56Q_7G-Er7_icnlku36ig3VNGmV-XhPk01hxkQCvYGkDZTOldgqZRA39i9l6F8ueukeoi8B4C8z9d3kCvf-l1kmYPAeS3QCDdFOchyIR8Q8IG_hUDYPFhUdyBnZUPAXRPQOdknYjiKMSBWPUKQYA1f_COr5V84BR5Y4qiKBRZsW_xrvKfL2Hg4D7EWGwLAyc8S47iOg8E5LI6FOiEFD7OVsEeCi_nu3UbanW0H8ocyjc4Sq7BaaRlZB-hzV_86TohcsV3gxq6VMH3j6D88DDXfnhm6YAk8P0rvTnFksLoFAbqRGA4kohnfHK9uvOdZ61by6pb2gfz38KYu6KEitNMGUTg_29VvoiH-kkUsczy5wGpdeSpThqglyHCvaYryKjskfH0mE7lcuLIGpAZlllmfPQN_AT0eSrEcMU8JkKuEDfW-9uG8r-om0co6V7OMfjfC95iKzcizthApOzenkTMPUDV2JYFeE3rgpXwkrSg==",
+    "price": 35000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "비타매틱 크랜베리 500mg 100:1 추출물 비타민 C & E 함유 - 120 식물성 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=9736751145&itemId=29139831923&vendorItemId=95580981987&traceid=V0-153-c152dc627074f7a5&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/phMeQud74-WHnmKZphBlKmRFALzjvJ9UwAPwER2uxaKaIc6mdToWtwWJgPqsJ5P-NQYKyPsQVuRUm6qBvxG5WmCjn2FlBu3Lck3Aw-FSHYP-TRaVIUh0ZebXo6QjhYadDB8hqXAY7cIHYmeKU6qWPKZo40k71SAG70G_AC2nSR6EJzo_VSk6BzSPVGyYWc78gMnSfV0KclMZNzp16J0FFwr2xnxbcglji_TtbASxn56k6Bmy0KiK6ylPSWYu1NSpC5ND32co3EePgcn3wXFVLAHP5F-QZ8o6R_-Biee-0atbgXm1JfFkM-nj5-6zHJ73GNaYME_9JCjj9r_PFIAQyQ6OvLOMFF4dAWM3E7miMCNtgyYWxxMGQ3Gec5_1Y3jaO9te2MeWfO5HRU_ORfXfNhLH1V_f1qpZ-_MFL8V1j6-cK-WvYDD8D6it_guFaO8xrXlYaRPS-jcwBMflqjICqMEJCDiY8wCtDQxJKHgunsDVAxoqMTpPYae8MTgHuIMWaQLfrLh_PUUQdpCPzWw-u6AKm8XjHqZsge9UgzhAza2CNxPtVA==",
+    "price": 22890,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터스베스트 비타민 C with QC 500 mg 120 x 4 식물성 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=26749709930&vendorItemId=93720774546&traceid=V0-153-96657875e9f26782&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/Vhrr6iCpA8V3DScuVmQHu3NwyRQuAvS6A9iuNpiZEOHhx31p9iWVW-S85jOVM4orWN6x0sWg4m50XYlKtj7lN5nnMK6U_T9Gw8X7csge1X3R5c4dmjsqEAnwNsw0nAwz9UKJ415Q0bKaHpe4JSSQu7xDxnYM664KZAw2_JxwzhUhqiucXkXr9gwSm9syN9yAXIdl020JlPnz-V0rPXcjjCzmXbaSsDEumvrFTEbxY0g6V0adbVHOdc-IWbJfi_Kgoem1j1XAGeck94lCbHHWiukp8KhrmgLYYSkBLx7KIBqtwiCi0O2YS7bNqn81bZrdJBIz2LmL3ZwqdY0vVV6HdBzL56-NBcmIhzmL7MJQ0fsQNLlYxhtRrMZU1YfNcdp1dQvjf20aQ3dkbNViXpWSOBkUMrAIQIBZWKmFOwB95m503Hm5JuQZ9Co5vP2CkoWXuNpHjUZwTPLq7O19JIN8n1wae94dXllP4v0t_zHTvh4JtHz9_bWYV13byvQ4RS6PY4rmoVeq2N77Dh4qsolW-F-me5s9rZ2CBn9gmqHpooKJrL9E0A==",
+    "price": 84600,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "자미에슨 비타민C 츄어블 500mg 120정+정품보증서",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8378446168&itemId=24257980915&vendorItemId=76144164412&traceid=V0-153-17fd71e4a6615c54&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/5C-s95vemOFuA1Vv5JJ8Ngvlk00gk_nVY9rBcNjeWfcmPZzrQlDZT7c2sTKEZokKvvufur1BhK5DkJ_hEX68wTBaPJV0XQISh4GY1vSEVCCbztTGSKmTWfTCJOIm83D2qoLGoNyWGL4jcY_Ns2Oy__5we2ffkLDQ9TvU9FKM0TfKzPMv6fnMjRa1U9XG5luU_fB7Mx68snhWAdlV031MGncJ3RxuxRmBv3URS2gdHD0HhXpYclWAGrMlYW19OFbgy3kkWsPU2kEPKr6qjkC0JMKWx_FNC33YcnQ5w3MloUQW3PhM0Wnzfx185q-diWlQ5D8YBtotcdHeKH0XL4jS--Xo1Kjgtc8dH_-A4IZNGzCLJYlGt4ryw_Wy92NAwxX3qFavZGo6glKVGK_T7oyP3iUrSdxQpjPQRReubTez5fDy4zCk6HUUwolqnvXE7Hg8b58zd6yZumAXbo-41EhuTwZScJrTe5yPq77VBKrq2J2Ao91kzLCV-KAkXTjTx5wJo77XKpalFU4Mc6jKJ07D3ZmvY1307rIhRm9mbNdAsT-B3FZcAgU=",
+    "price": 45500,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "젠와이즈 리포소멀 비타민 C 1500mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=192148200&itemId=13665130835&vendorItemId=96383201769&traceid=V0-153-1ed9b46238870959&requestid=20261130130423070119803748&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/d4tpN1FRg-x0Rs-ed8x421n5tfsrJoM1DRPpo0bbwHGOY4SX5uYXW8oChmCYnNdS1ijCg_W66XVT26APdo3YnYW87-kafHtrIrSIqoVkaNJMej4rbgiJ8NxSLh7r9FclANhKkRVd5K6PDqWfOCr-Vv1mpWW0gWqSv2LuPQ-M6PbX5C6u40tHbRBKBQNnRWN2YDA4hlS5lWAHWNDz6nqcJu1_WrVG7KXuZGEYCHWxXQxldxQ41q_29RgSLU7W3JQQJ2mGnh-U-bwbAV5WNBZTamdZksIvqcr4g3aE9-6Zpp9CxDX3j5hfOJ-rXb0TITrvd1TRkTMh9bKqwWckPldj18jpy_SEMU50uf2-r5eayp9yOegmX1LAcHMKP5cJiT-0A2Dun0tmciCh_g29ZKOmdujbE_ul05BQC1fXW9rEbSYvjDKNjAk4CPysH2LuGMNQ1dgXAkS848m9ff73g8tcAXWyUqzFOf6dwEkoZGzcKaZ1Du5G1P_DMEFu_cCRZnqY3zZKvRluqRds-u9ynBipXPYAkGQHZQ-gHuXjHO5ZvpJ02ZcVbdlbmEyUsvak10zDqoBeV6eCEeVOgaULjvVEOqT_X-EcQDHSPICw9ef7klNyiw==",
+    "price": 46730,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "[동아오츠카(주)] [오란씨파인애플비타민C250ML * 60개입] 오란씨파인애플비타민C250ML 60개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=9448144560&itemId=25935806108&vendorItemId=96222591121&traceid=V0-153-a51ddf4521ac9c8d&requestid=20261123120313133060272483&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/b9wNU3AV-rccAM66bzTlEeDCMNTjVFh_sWtjmxpc3fJKyA2HGpiUXN9Eau3KPaFtD1Stjqk4N1EEicK71MK0mF08DGfEaJW_WJBAfdrIJZ0tnjGh8VxmP8hnWjXYaBNvYPZ3GvElk0b5czuCZOqYWr-ZQQsxwq8Q4Wvlqtfw24EcouSSiz7W4jm06lNLI5lNm6EVI5m7285M8oL1adZMZs0rzQjMI2qzZISBG_yRYaWK7LtTRXCklEOOZvNo6WomH3V5DdkLsUkm_d6-7dZDd6naTdJYBGm-1s1kmZK8Gzbl8CHahIOqVomccsjS-YZACywuaFr5p5n9Fo5NbGTV0XYt4Sq7HTx8eQmn0bAQiK_bdcQdD0UqJBlM19aSmRTH4zOAzayKNs1M85Xy7mYLtgwZ79bcq_oXPlFNCIZwjb1qbvsFtSZwcXlgdti0ynn17x50VYFzvQ_ewWwUEmS_ek22CnoTvNwyEgRxquSk3nDfRA53TYwT6g5khfijxGSFrIgpzdkPxs2uKzG_4999pzZ9OPeQAJnu1HNRBRsWdSxVJ7TIBJA=",
+    "price": 23900,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "비타민C 500mg",
+    "비타민C 500mg 120정"
+   ],
+   "all": [
+    "비타민\\s?C|비타민씨"
+   ],
+   "any": [
+    "500|250"
+   ],
+   "not": "3000|2000|키즈|어린이|젤리|세럼|분말 1kg"
+  }
+ },
+ "sawpalmetto-320": {
+  "title": "쏘팔메토 320mg·로르산 표기 제품",
+  "point": "연구에 쓰인 건 쏘팔메토 추출물 하루 320mg — 로르산 함량이 적힌 것",
+  "checks": [
+   "1일 섭취량당 쏘팔메토 추출물 320mg",
+   "로르산(지방산) 함량 표기"
+  ],
+  "items": [
+   {
+    "name": "Flomentum Saw Palmetto 320mg 남성용 남성건강 쏘팔메토 로르산 50대 남자 파워업 쏘팔매토",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmsaw&pageKey=8586980420&itemId=25371248114&vendorItemId=92476655278&traceid=V0-153-afd38ef20f4b2d62&requestid=20261129065221152262303040&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/CitreIo0CyJB1I4pCqD5eQ9nV3n6nXEBcbuyVoKgwpXg5RoVPz2k59wRhLZ2BtdNZsOEc_Jk-DcjAuKaXTRvA-W92tXbFRHXBcOWC2BneNZQboiW1-JHCUrScmnZkdpKEzcXTjV-ZD_Pcy-cnnUk3GyTV9fcdaiCYo3xD3K-Vidrl4NDqk0YjIUr7o9OsfRZaGQ8YSWiZUkIA9XxnXyW7NQKDcgmKmXK3hbC9-25rd-ifjNvsa4rVmR-c9meJdZvlAhayVoGzMk7Oot5BmfkswrSarEQUWOYJ9sWtSoUWeRR--mdEg_YXG9sAR4fDYcrQbi4f6iqMHv4wBRWRUHTKI1YxPXsXA9aunh60tJxaJJCWPKkGpISvU1rHn3hj4jSSFIduYWdGQnD7U5xl-nxEwQEC6o4_OEpQeyUZwVw_g7xLw6myrr8fq4jWR1wV-dncAay3E2mW9KaBabBRcJTtplEdcTmJQaanHKa2pg_GMcRlXjNMIrEgqRwKQKiK5dEx3v591b1LMlLTmSamDPYU7WN_3q_KAINyC2BMI6U_Gx-WbsB",
+    "price": 60000,
+    "rocket": false,
+    "src": "mall:saw-palmetto"
+   },
+   {
+    "name": "Flomentum Saw Palmetto 남성용 쏘팔메토320mg 로르산 50대 남자 파워 쏘팔매토",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmsaw&pageKey=8586980420&itemId=25043757257&vendorItemId=92476656486&traceid=V0-153-afd38ef20f4b2d62&requestid=20261129065221152262303040&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Tl4f_b4rqii_LkqKTl1PYgG0q98IKhi0aFX_l7fUEm3MJINYPNLXbVtEjkYWSS74iyxV-1OmyPbJjIqMF90cMtkJ8uyKJZQ3A047V5wI-Tfzz54zdBFPEbTyZhFAjQLL8yVMRRmDm_HBuc7nyvejW3WmdI1ZaMAqKMoAc3G03K-DofP1D8R_l9VY8xf88FQLh9i9lmEzWas88QqeUXy3u7w8-Jcmd5WwmzoaupQSJxv9PGN31PcM5wuHRQ46dU_LC5MCWILmla7DRtgFl3VkIJc7AIRPT8HwIy2SFONKJAcD-WvIJ_IJ03OWDHx8i3d3pKZDVwo_tTiQXy5mVp4Y8MVjvZO03OaPr-aHmvIB5DM48gVbO1Mey_qtrdkyB1WkKFnTmHr43QpvuNsqWXSqjYJIVK_1-Z04WkDYRDRmldLo6Sp4q93pfyINyzqoiv7ows7xSSkqyx8abVdEs36tUm41_nstyj_eBU-HfISG1bTjajNgUWRrMYI0zuwSQWd8TdQwTTZg_azYtNRW_8naCSC3QiVJGw4DlyYXnp3HvRAPHXKq",
+    "price": 152000,
+    "rocket": false,
+    "src": "mall:saw-palmetto"
+   },
+   {
+    "name": "1+1 쏘팔메토 맥스 옥타코사놀 로르산 절립선 쏘메토 6개월분+약케이스 655632",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmsaw&pageKey=9829999751&itemId=29442730982&vendorItemId=96352206785&traceid=V0-153-8dc21bd34088dd51&requestid=20261121031823371073197067&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/t0gmSPlWF1Rin547t3QU9zuVcxOED10VTiWMQmKdLaZI9Q1uOWEpdhvyBpsE-kx7kTNTJDmSAfMVFl9T8fR2FCbKmJn5PpHSpf0T8_dLMMhyIldhKb6sSS740MeNrAmBE_NXHaDA4ObOi5hCCaglS6xNBuS6oNNrrHJQeHGZRI-qc7lR7JYUJjQ7QcVx-pZl4SDrDr6IHdU5ZgjJHkVJblL9fwYERKNICA0nEXG0cUyMS5xzbEN7cZ9Xus9qSoK3CgfhSazefW_olWtZ0nqCSpChp5wmlqAwNm1jzmBipF-NmncY2NgQMTn3VYe3M92V5_P5F_UmwqIN3ABhUZ25VSDTG12jEuBzgeIE4EuNvsZnLnGitKStCqZ6GQw2HuaiWGFBA6u-NRnWSu8eaYp0Z4lZs3QoEl8UVZ0oUWctfh_Igfl28VnlO540XTEtAg7H6zo1q6PMdW0RTxdzR8vZ9B4b5QtIbH5C6Na5Xb6JoJ-9kQGSgTwF-Y84ZcdszjVmlzHBJ61Aiv6gEdNH7EZ2Ef91-q_EIkemQWJgLbqvl3fN1UVYwE0=",
+    "price": 96900,
+    "rocket": false,
+    "src": "mall:saw-palmetto"
+   },
+   {
+    "name": "나우푸드 쏘 팔메토 추출물 320mg 베지 소프트젤, 90정, 1개",
+    "url": "https://link.coupang.com/a/flXcwfVjB6",
+    "brand": "나우푸드",
+    "form": "소프트젤",
+    "src": "list:쏘팔메토"
+   },
+   {
+    "name": "순수식품 쏘팔메토 로르산 115 옥타코사놀, 60정, 3개",
+    "url": "https://link.coupang.com/a/flXc0HXYnk",
+    "brand": "순수식품",
+    "form": "캡슐",
+    "src": "list:쏘팔메토"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "쏘팔메토 320mg 로르산"
+   ],
+   "all": [
+    "쏘팔메토|소팔메토|쏘 팔메토"
+   ],
+   "any": [
+    "320|로르산"
+   ],
+   "not": ""
+  }
+ },
+ "lutein-zeaxanthin-nobc": {
+  "title": "베타카로틴 없는 루테인·지아잔틴",
+  "point": "흡연자 시험 뒤 눈 영양제 공식은 베타카로틴 대신 루테인 10mg + 지아잔틴 2mg",
+  "checks": [
+   "원재료에 베타카로틴이 없는지",
+   "루테인 10mg·지아잔틴 2mg 가까이"
+  ],
+  "items": [
+   {
+    "name": "아이원 루테인지아잔틴 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=1400327887&itemId=17400082128&vendorItemId=71619989603&traceid=V0-153-dd98e7646274beb8&requestid=20261201233348742051387599&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YXAWBupVzLUsfSBXYe7bMCAnRubX-Pc2FYP1ulh6juGWafDghnNUR0_wONl8euW3afJhMQxsTwn-TTAeaXTCezmJMKvXMzlCZ8G2Qr4GFnOIc4JbxLuFhFU0Wn1JLjzhc6z6XWiJ1aX0lde5r-Z0n7g4iDc-965niqS5lO7nkN_T_5WKb3bX7e3Puy5JRwRpgcsz-FfCZm6-W6EQtkFt-fXsQMTg8gfwUtRLuqQ3p8ODgOQCDClWjS4N_HpdsRUQbhwn6bZk1BUAt95aDP_3rF0tBzKPl1Oxi4veN7e-rEyYkoSYDZxPDFMJQn4yWrit2kHZzmtKvJv7GxXmDgMgVYZz1ve5iNIGolGHKgFBOn-Jlzu7ipyVsvfHOuDZ8J9h5J6OPSMJ9h8oP1CJzcAc4OUPNgUJaXz9TryhVi71KowIw-ah1-_8Wb1jthVjdewlGXksOLkFc0v-OYMypgrNX73LprZJ2AE7ficHotH3n4FrBAqJjtIS-AAZuVDtoYuanFpMKFTSYSTwv55mtktAPBvv0eWasFo=",
+    "price": 17450,
+    "rocket": true,
+    "src": "mall:lutein"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "루테인 지아잔틴 10mg 2mg"
+   ],
+   "all": [
+    "루테인"
+   ],
+   "any": [
+    "지아잔틴|zeaxanthin"
+   ],
+   "not": "베타카로틴|비타민A|키즈"
+  }
+ },
+ "probiotics-cfu": {
+  "title": "보장균수가 적힌 유산균",
+  "point": "중요한 건 앞면 투입균수가 아니라 끝까지 살아 있는 보장균수",
+  "checks": [
+   "뒷면 '보장균수'(유통기한까지)",
+   "1일 섭취량당 균 수"
+  ],
+  "items": [
+   {
+    "name": "비타매틱 애시도필루스 프로바이오틱스 100억 CFU -120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8323496408&itemId=26309211961&vendorItemId=93587509232&traceid=V0-153-be370f37ab899393&requestid=20261125065213056048438744&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Hd8ME2kn8oZ_BjQJHWbM1MNmE7PQAo3O8JhXXJh2Ohgnxjsi5WnE2OIWGSfYn_6RD7-BEYyuJFWfffwlKUuttO0SWv8o_cIylNz9V--aKc_CEzINRnfvGMKeUX5eWxjq668JOP7Akq3xso8epSNV3A6UifLR6UQNZbBnqKBJPg_5m3Xci-Ga4mUoWaiuMkMRt87axtj_LhBIuyfl8Vw42fekv_xEUgIKwXtE7odY2i4d0M6IJgo5wAod1lXDOGqxFrWnY8ZmM6mVidbEGcyvXIHJmzhPAX-h3bgaXlVFvGtgVLKx8AKGQeDR9sm03fywQl6KzIDYC37SBGBSt8oW2t0LXY63_X7DO53ApAqsHb1QGpSwgRyjkzr4utNv7cPdP0zMMd674OctIE-NYij8lFCzVnrhTl7-zCIpTMiMI_amQqJKo-qAppWvZYFd98y0IlkDeCEOAm2U9Quma1dTgYQEN6_tACfK4ipFvMk28CgBjM2WZQwLGHKJvRY6hy7NPKkzll8e5ZMXo7gh6b8ORexv1GzgdXAYx6AceCHLqeI34PXpGvkssg==",
+    "price": 22590,
+    "rocket": false,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "네이쳐스웨이 프리마도필러스 루테리 유산균 50억",
+    "url": "https://link.coupang.com/a/er5RuZPrDo",
+    "brand": "네이처스웨이",
+    "form": "캡슐/타블렛",
+    "src": "list:루테리 유산균"
+   },
+   {
+    "name": "쏜리서치 플로라스포츠 20B 멀티 스트레인 프로바이오틱",
+    "url": "https://link.coupang.com/a/epUF7rwf6G",
+    "brand": "쏜리서치",
+    "form": "캡슐/타블렛",
+    "src": "list:프로바이오틱스"
+   },
+   {
+    "name": "[Jarrow Formulas] 자로우 포뮬러스 도피러스 EPS 유산균 100억 CFU, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdWmq3P5d6",
+    "brand": "재로우 포뮬러스",
+    "form": "베지 캡슐",
+    "src": "list:프로바이오틱스"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "유산균 보장균수 100억"
+   ],
+   "all": [
+    "유산균|프로바이오|probiotic"
+   ],
+   "any": [
+    "억|CFU|cfu|보장|billion|20B|50억|100억"
+   ],
+   "not": "강아지|고양이|반려|키즈|어린이"
+  }
+ },
+ "magnesium-absorb": {
+  "title": "흡수형 마그네슘(구연산·글리시네이트 등)",
+  "point": "같은 mg이라도 구연산·아미노산 킬레이트 형태가 산화마그네슘보다 더 흡수됐습니다",
+  "checks": [
+   "원재료명이 산화마그네슘인지 구연산·글리시네이트인지",
+   "'마그네슘으로서 ○mg'(원소량)"
+  ],
+  "items": [
+   {
+    "name": "닥터스 베스트 마그네슘 리시네이트 글리시네이트 킬레이트 과일 펀치 X 3통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27079029142&vendorItemId=94047299418&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/HTwhRl-FnJQReghaHXdr2Pd2-qCdkTtLxDbweAmzdgMNkT4AWPhUGGHQdWU43Zx6ztq-Cc6mdtfITGmdrBedmt4lG1EqvAbdzQE6NdJ1wTJwtj1AlA7Q9y1lLT2l-VeLe0dDboV8crRn3qoHTiur_uUj5BVUYvY5lAEDsFnXspuvbhogL3U-sqtc9fEirVC7xRg5OtCgWnSIt02MEb9LimB-lULVeeEYtr-YQNpvcGCvzgMe8x-2mF9pn4JcASFrWuSR8oWxwFn20pIq6Y5Ls0tOeOBrKrwOHAUquRj4yUDfYoAXBjbl_g98tP4Z6HluVaAFcqT_bfEvZEdCG-vIcYMj5ub0AXsouESYvTLgzm4AyN6vhBt-DV5E1CbuG22nZF3VzxOoTmecMakR0hFQiaw6PnHaO7tQHCfhUbzuWSSgsVKgec3uTfxnucluYT75q0gsFlYQabK3w8PevtAlDxU9BVxq-qrRDWG9fQpdjzD0AMXW_PY4oFjgILL3drlOqhPiLNExJd64LzYQFv261J4ScBPJhVaZr5jDGO0dkLKfJ9Zx9Q==",
+    "price": 142800,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "고흡수 마그네슘 파우더 리시네이트 글리시네이트 킬레이트 12.1온스(340g) 1+1",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27462080861&vendorItemId=94803719521&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/X4PrrhXIeAK_061WXz88Hu7N8TQnKXawPZAEX_X6EGN_lnTc8yvkWTrZzJ1BhJJGGNVUuKZ_t-f3ItjVE8sMsmrFIA4fPmOZ4PyIWlAJ4NgBeRmmeVWbC-3XnePl64SxtUwdC9nsq20jUxBm8o5dyGL0xizBeOKJ3jdJK8RWBR9hDTDmh33hrIhdaDzTcGmm0myYf9ByqzvuHNMVM5ZXrGx527eInQ9Rlg7nZWDP86tVV1Pr576UaveAxAHVmRHw92f-g5VJYtwNzcfOTWGQcq7RR2GqVhBvB3y1u0kFVPusrVvD6bSP1RbjWrZlIIejn-3sR9ufhVYcYQ3LjTK-f0lOZCiYjgMIBjpBfLV8gUTW-0amVW6H07Rv-TUaN-0a2CGpsBUfiYsXcfRsRh6zWDSPRuorMJ21rQyXsPYkPreeceBcm-DMYH1atqvV09DY7EuJF0y3NRQHaQzURRt5IoU6gfk9e1qzfSz0mwQTrh1E7hVeSu97DykPf3TNM-Uiq5NjrOcRiaPGYXTIPZi2EMpuO3uCzcrCs-RIC18h1NeXABhMow==",
+    "price": 85900,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg, 최고의 수면 보조제. 마그네슘 글리시네이트는 흡수율이 높고, 유전자 변형 성분이 없으며, 글루텐 프리입니다., 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8725522212&itemId=28246126128&vendorItemId=95199593690&traceid=V0-153-d881bda7dad66972&clickBeacon=feb65fc0-e862-11f1-82c7-414ff344b7d3%7E3&requestid=20261125085850265269601383&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bvS3n_KksGAdpPF7bgy1m1fkESjUpMR1tJZBjxc5MYtmkCxr87s7_SA_hLVvZKEt1Nvracy2pYZFUp8ADMkjg6a5y7H6W7YOkrCKaPjpG9xt0aTdILKn4gqeE6RNx9niWBDsW-E5GSzBCUx8FvNNNkpjkE5TQzFncwbbaWzbbC_DikRm006LVNvk5GFcVGPV4DjBnbqkYNwQAGejR3d8xqyAIQkQISFSNP4n0SKcVFMgmCsukxOEJiFni3kbUuWg6vujsjNSHSgctjHHQ7faBs524SH5q1u32BLYVwGd-Wa5NUgfVhJFP8pT0DEjuIOwW0TNgDP6xyHzCCAI9EnjucHeRZbW5LFjexrDMRUy2f5S6-t2tTu6HFVsJfjtVk7fFaoRDjvrNq9jcVxSDTCu2XVatXVGkWjf_-no89E_ljwBmc3_LyTDjIah38yZOAJhid8Q5o-0ZyUqhtEedkbDYQuBbxni_h4ww_3NI0Z8lq-z2q62KIktLkLgOLK_E9BTXk_6-EwWL1k9AuLjm-WVs2-VCdENlTmYgAgrLF1-0Th6PCTJcFLEb-NRM9NPVIeyoci2BpSr4hXyBYpuKjoWakZrVg==",
+    "price": 45320,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg, 최고의 수면 보조제. 마그네슘 글리시네이트는 흡수율이 높고, 유전자 변형 성분이 없으며, 글루텐 프리입니다., 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8725522212&itemId=28246126116&vendorItemId=95199593687&traceid=V0-153-d881bda7dad66972&clickBeacon=feb686d0-e862-11f1-acbb-93b9d85913b6%7E3&requestid=20261125085850265269601383&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/CVTqWu-cCuQ3UiQDCZUX3XD7U6OvBiC6u2L5BuaMtYb_U1MzqYzgWC57oMCno89o2CmV1yLdMIpQPffKsbpWkI04hGZWb-ZsuDqPK_RM3QdDj_mCZ0qjzocmZc_5g56H8gLHA1Akj2ulNbQa5l3nNeSW3NCpgBnS8YIczEqTKafGxYfoAZc-Wq5OUk3r7WqzXGNS0GRtBIQzZ8Y04EuXZX28YUD7clRhU3nwJUWiHpKmzBkj8cX47zDd2Aj6ngb0HfXeAsl2DwbCgFy0zUg50EofNJ5196fr7rp2dU_z8aL5d2pgmCXpW8pgChFGNAexfyfVELUWy64ztWGe6Whf1oR-hqiMRUs7OIRyR7sn8iFS3qOGZsp2cSP65xHVpmWh0ErNHWC1jp9JOMlFDg2P9L3rMsvGfBDarVyCgP3CwR_c8a6zTX-K1LQYPlVZjo_8aknl2c81WhXkfgVU-5RF951ODZt9GovmYl7a5TWG5R--W05-KIW-oksZGuymurO2ZwXcatNPDSdTA6TmPZTFVR8AA2xpZXU2B-QiiH5s4QzxY9k4mYA-mKS1bRNPTE6WSkYoTKdIcCsSRVKmyxkIL1g=",
+    "price": 31720,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "구연산마그네슘 400mg - 근육, 뼈, 심장 건강을 지원하고 면역력을 향상시키며 흡수율과 생체이용률이 높은 필수 비건 미네랄입니다.",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8310111121&itemId=23978482863&vendorItemId=94758192425&traceid=V0-153-c457b2c500a12109&requestid=20261125065213509283515509&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/hTJ1kJbPHPyUhi-5hQ17s7mLy9ACkuRNAQ5pCnpXd6Wue_VI9cd6pf9uYnCTAxozT7zwmr1uzXcXiPsdN7zDSi6GQgFki0wotVfjTVXNZQ-8VOwZ3eWFlQCqqY2bMCEQPjBvDZvXVaJpc1TI-mEyuGBhECMZLZImgHa8J8sZeDOa9PtDdNy1TmeOERnQrFcslltDICDvHv2C8oQIgRk0XySCYKoBU6z28X0sAWl9Zg271gWVS6UJcwB21yfoqqkTNUe4h2FD4qGMUpV2c7rZLImgJAJwgr2y9krpDRYC1VvjxMyBTppuhUWo6-8jGwDShfWe_irKT384Om8eZpuTOyPwx2xyNg-MLP-8eYcxqvl7sCw65CFZVo-ngZSmkNxbq_Qx6Zxlu1H42rshLdFBaQ3bzoKKmD75A0dfqHY0dcd4CvDRmuKTfmXfpSbw2FLpMpCEPwaDrhrWZzkfvpq49miBBUA0kpkdZjtuk4ryqZZBYW_R23Fxr40fpBr89uw6ih356lehOTSiSZwmUuhThtARl52uvm5d6l1hnnw8sPlTlZx4mpo9YFOx7b0JtgR-PPXWYo-l6jUYKkrKm-czky-Uxd-dPXf-v4qhjiaPfAI=",
+    "price": 15820,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "쏜 리서치 마그네슘 글리시네이트 캡슐, 1개, 90정",
+    "url": "https://link.coupang.com/a/e8MJM90BEG",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:마그네슘"
+   },
+   {
+    "name": "메타제닉스 마그네슘 글리시네이트 타블렛, 1개, 240정",
+    "url": "https://link.coupang.com/a/fdVP84zVYW",
+    "brand": "메타제닉스",
+    "form": "타블렛",
+    "src": "list:마그네슘"
+   },
+   {
+    "name": "퓨어인캡슐레이션 마그네슘 글리시네이트 캡슐, 1개, 90정",
+    "url": "https://link.coupang.com/a/e8NrICBxYG",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:마그네슘"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "마그네슘 글리시네이트",
+    "구연산 마그네슘"
+   ],
+   "all": [
+    "마그네슘|magnesium"
+   ],
+   "any": [
+    "구연산|시트레이트|citrate|글리시네이트|glycinate|킬레이트|chelate|비스글리시|말레이트|트레오네이트|리시네이트"
+   ],
+   "not": "산화|키즈"
+  }
+ },
+ "milk-thistle-silymarin": {
+  "title": "실리마린 함량이 적힌 밀크씨슬",
+  "point": "공식 기준은 1일 섭취량당 실리마린 130mg — 추출물 무게 말고 실리마린 칸",
+  "checks": [
+   "뒷면 '실리마린 ○mg'",
+   "1일 섭취량으로 130mg이 되는지"
+  ],
+  "items": [
+   {
+    "name": "나우푸드 맥시멈 스트렝스 밀크 씨슬 추출물 750mg 실리마린 600mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmilk&pageKey=7950995555&itemId=22017365618&vendorItemId=88992899406&traceid=V0-153-bb834e916cd43e3d&requestid=20261202001505194140771374&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/w53JXQhIuDqa1lREw_jHoZbTelzX-W9s2GC-4F8FxhLoT7hr5gkzZeWQ_oRVO-IflIufDiGrGMOLo4_sA5wdR9uJaCuYJbqbevZx8AOnU0KZujIA435CPmev_1UcYeXALhraeuFwYHiErO_GJ69CrTQPCnEts8gDhlzm1o-UqaxiRuwTH0jS5YsVGKVtUdE1ebJ4hqNABeOgbTgW8Zu3yhSCCOr-HDen1xp_smT1iY5lHfzcTKtjXDxovvb8opEZk9C1pVbm6Ds-S73P934z0fSpP16hg251wU_s-y1FPx8_j8dTSTKXOuq6waMO4z46-E9AXRljokMJvSF6Cj8kVsDlW0Iudby2BNb7XBPz3oIfjD5dBCcisfJSvV5QmnUNvCk3sL5AXZ2T1aT6PmLmbGVk7QaZjDPcROsKb__T215HvXyflbQtBuO8uSgToOBzpO7zusol3fJjMepjpZinlVXEiVyCiO9LV8tXSd_jeo8Tbe8aqp0v7equLDbEyZUonbuw67GX-FTjIta_HxbStUUgBGjpn_m7ad5qXkpbbp7L2n5m-ZM=",
+    "price": 22850,
+    "rocket": false,
+    "src": "mall:milk-thistle"
+   },
+   {
+    "name": "나우푸드 실리마린 밀크 시슬 추출물 300mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmilk&pageKey=9334810162&itemId=13631129686&vendorItemId=3180741515&traceid=V0-153-9acd9c41445e1a86&requestid=20261202001505194140771374&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Fl7VPUHiQCPOg-oqFttnBdSZ3jh8biL5ouI1zE_v48GSm7_qgkRattmGRHmzv_WAcdaXwUFJHgMezipCIwtvgBc0D_6QARpZ4DuPeTnchG0S8Ixba0tCDYkU2T-WXEP_TfJrgzNZlGc-McS7RmtEsmwVhxtbgjwCFVRx4VKun5nngMg760S_SMMTMxZ-6-_PX8vXtppC1z0mII77Rc7oOPavQy6Xf5WixFn7eiyyvPQglfa7hRH6KmqS2sdZsHDSVVELS7zGabgNm60JzLWSrKyQE6phWWBlkWKLkFw19jyg2yzlqqvpBlZtqIZE-LkwoLLJG0_zZYEzHQkn16-h1pnPDuA13Uvp8y3-QdmTbfXzEByv1QyCJ7glsIZ-h8rBaPt3DOC_HXcJDhtrU6U5f14nW3zySRdrVVyt-M10HDTO7JwxNmxUQxl8rfe1nUoElEVxC8iDJbzgiEFR6KSoCaLJaTsLu3hGduPUxIxQGyPwTUfC7fCFNYiuFN1yUaOKDKi42jZTss5Lba5sbftBcfMX0SU9Gh_BPvg2uwLmPVni00yh",
+    "price": 17260,
+    "rocket": false,
+    "src": "mall:milk-thistle"
+   },
+   {
+    "name": "퓨어인캡슐레이션 실리마린 밀크 시슬 추출물 캡슐, 120정, 1개",
+    "url": "https://link.coupang.com/a/e8PQJxxQPs",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:밀크씨슬"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "밀크씨슬 실리마린 130mg"
+   ],
+   "all": [
+    "밀크씨슬|밀크 씨슬|실리마린|milk thistle|silymarin"
+   ],
+   "any": [
+    "실리마린|silymarin|130|240|80%"
+   ],
+   "not": ""
+  }
+ },
+ "red-ginseng-ginsenoside": {
+  "title": "진세노사이드 표기 홍삼(건강기능식품)",
+  "point": "홍삼 기능성은 원료 무게가 아니라 진세노사이드 mg으로 판정합니다",
+  "checks": [
+   "'건강기능식품' 표시",
+   "진세노사이드 Rg1+Rb1+Rg3 ○mg"
+  ],
+  "items": [
+   {
+    "name": "DA 국내산 6년근 홍삼 70ml x 30포 홍삼액기스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8755557065&itemId=25455076507&vendorItemId=96314882947&traceid=V0-153-ebf185f448a388d8&requestid=20261130230150409309611463&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/QAQIqRMVAbAQ2fGQQMN3aO3pQdwuOAdeIHq2ElqwB5czZcaO59GEe_YfYxQozwfztLzw7Sy0R9Z_XzQGffqx9Tj3g1OBivDGtFCXXzietERQAB3VlegP9tyj5BQDn2IYrkOQqN9H4Dk5lCLR_cx9pf3BIzBNKME_tT--23NleYJIJh0tCZFaoJv4IN2aYptxZMcehOulL1RMo1JTUmuo7WEeBolFRwUV5ayI1KqrQXzb1ps8aCNCjuaNuFdA1qLycWtUzTNHo3qK1wwix0iyMmbVnVUoWnuQPlt2RBjqf1LH3TGMb7iae9Q_wO3MCvzPdeMebBZKQv7Z-oiA8WIwnLW7mX9n71pb8lEesrZF0RUSw7mqvmtmfJDQS17gKo69iWxnvtUlwdleXnDvWMpm_DdwIPZrKQPUalBta75CJbtgLMvyLW9Yjh8bQM1M6D053xuxrw2x6fko2BNUOrQYogiwpsfSZx36VV8EU2GKVrwnnMXxoFm1TEmO875JzfTHByHeLIMG8tFHrbcAwIpo1ZItFt825bFNPKp7rPgAmTeoTlcQK57QqA==",
+    "price": 25000,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "고려홍삼중앙회 6년근 고려홍삼정 투데이 녹용홍삼 농축액 + 쇼핑백",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=274197161&itemId=865106928&vendorItemId=96214344383&traceid=V0-153-f8777f191dda59b4&requestid=20261130154021837162199200&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/WjdYi14xX8WxEXStWmXM7gfltbCDympefL6Zm3kpl0zda39lAXImxQNoXs-78hHVZsMnlt9NAKWpfS0ZKZ_qeTdXHlWekJ4HqVpg-0GwDvTFLYenMBaZ1reNsOnjV4aVgX8uV-0khXhf8_ZOG1NMk78jBYLIFRNP0I9or1xgfJ-pi7HH6n1KuMc2lV2YeVeGlx28xqCtC6HaDKS74piJTcgjrihSXBooNUFWlkqJREi_xG0uN_KL9uh8i0u6oEia6INHls64-IJhbV7BfjPZB0vn2K_qh_0fy5DtyDdT2tHHhkcQ_ItNEo9CmiTKV4rrJE0Kqx5zDS3smP-ikWZODdN4X2d0n11-_9PfnSzx7k4dGeiaBVWFqBEYnGC_ZuPVmn7RimLAqwj6IOXl09dKy1YANdNhHLoH35hoxH2Yjuv_-4HldXloyFkn984-z4f6YUC-pjLt1GMMi-uxPFC4VnvIRAb4ob0qbh96c-asHohYE3Xaj7TC5XbQaQJo8UgXggUqZg88-KlEP3IOjvhDpwaR8-SGWim5cY1ZqvkYJlTvyDcdfZtFIw==",
+    "price": 39900,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "한삼수 - 6년근 고려홍삼 진액고 500g x 2병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8203537638&itemId=17042769791&vendorItemId=84966554662&traceid=V0-153-cfaf7d02c63c1d6a&requestid=20261130154021837162199200&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/SJx3jnB1OkaDzYQgSCbhEzMyvQYpoL34InWi9yTgcY051alI47th1qY1pFRipFkJVvUQDXpLoHIY8bVbMYei2EsTGC9eHodhxCTQ66w5S2I7fOu3mrQPY0ycpF-twhtqUC906ScNyQlVgGX0PzO_03gcT3GyOngPAjiqrDm-ycDyxOJhsMkv0Q4zo3frOvg68K7-6lfmSKPRxba0q0-RPq5Q0spF0E7dReZ6ec7pe9e0QmaA0Y8e7rA7wXi2iPrzzVeieaU25kJfyf3NPjDStd7zL0LLQtsMkshiXrLIs8KykuKO4V83QfB_89nuV5E6VnAAcnoQ9PaOG2AjHrb_8BEcEEsZ9pgSfXFf9V6sZW5l5GXE16TAB_YEXo0AT-UJP-SAfn_NGh4CgrgyemyGaq0GGLKhG64HYCjui-kK6QzF2DFkGmUOpYtPLQjLvtcBA0a8Aa2BqXxFlwuEE1ma8aFTkMEWTZLC4jJ04Xz8RBd-YuczSzgb5QdoYYG29LhEbgdPimoip7mticYvW7mJXeX_9Q5wfXvPC45VPfAuI3SF80gi0fOKXg==",
+    "price": 42000,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "6년근 황제 홍삼정 250g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8392137155&itemId=20661660030&vendorItemId=87734369942&traceid=V0-153-bdd3d3242e93475b&requestid=20261128115628400044119693&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/KqNomJQ49Xn-fjo-Kl1kOTFfwEZ1DAUw7YwgfdT7QeuhoKixI2Tl8-8hvp-Uy40iKD9u_4dRA9nzOfRyFmLv-2eBa9BSRZc26WYVjwQWrSww0y7yk7k7F7ksRhpmpuxrZ45UOlmvjET5eg_UDp__nKIw2X5KhNEBWSNgdIbtxeRx-5mbABOnyJJxZQty0DoxvnpzPc0H4f9ecA1-V_jkBB4UE-rCW7Q9kOQJH2Lm7YrlWMCjkcvsVrXa9BoZAPvqaHd3tYujA7DxFHtC0qdDhRhWlQ-rfkRKyzvEZ9JNeghktZljyvMoWkn3x9S1k5t2Mbw3qa3hMpcZ4aJEWspsxJvEmeSCey-A82Jmw02rpO4wfx9Xv3q_w32RAghPKfa6EEJWPNNBIiothARv47pI70SafNfq8gVkPSbnXfTKl1SnnPGTjiczPOTxPlHgj92x2FJmBPR8HuTkGtiOHlVD1JPW9KikZlZ4woS0vQDgFKC0EygAVD16IuBaG0ZG8-_b6XhgFoTOeqp5MZPX2YuesCDjUpdkCvMj9LKMSt0tb_Zw1FDsiSwMPpo=",
+    "price": 9210,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "더좋은날 SAM 6년근 한삼수고려홍삼진액고 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8203537638&itemId=890642904&vendorItemId=92609403220&traceid=V0-153-cfaf7d02c63c1d6a&requestid=20261125100336009211790380&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/_waEcGSf7_iOJWF1_3bkd5NPgCxXF3XstBi6ebXllda9yVcuoKyT_T2IvHEARSHKTco8ywIL1AdC6JVi4epgXIEdTt-8j_BN17vhmYaWKyGkChWzLDqiyA5NeggG8Fp6LiI9WcM35SSFM5XwVd46fz1PzFG713o8juHIQMrrc0973gX5IXnJ8mBaIof86sBer5Qs6LTd7SRlBAjtq6GxXpTTvUreHfxNdPw6pZvryDV7O29EZn0USiVnDOgcM0VYzTKCGzQe0DrrVksKVG1sQavS5SXgto3iXcyaHQ9IxEinv2NqwdP5siPzzaaYxwkbgzjLZuiMFKTpWxvCQWLTNmkv3UGFSDQL5XKxjYs59bc7T8aZOgEIVLamMiCnZoTwX3DPK8mCoQd76--HmDnNpHpJbHVsx9FKXq7ynn_b87z7nKHE3GGDivkje32BpmVis2pEiU2m6kwcnxeRCAzTWjs2qg1D3HSmZfVdJeQsTck6eUKFrsIBXht5HwigU5Bp0jRUUsoxAghu_aeUUB0RLPE7rpfiXUEO2f7GtQOESLpZzhSHB8NZC2UI_BpYAAuHz4E=",
+    "price": 31500,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "ZN 6년근 홍삼 스틱 20g x 26포 홍삼추출액",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8904388169&itemId=27638325216&vendorItemId=96039682807&traceid=V0-153-9caca8c79ca595c6&requestid=20261125071307342109340024&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/0WeugrdE15lLMyQo0WCpo7SIMc839DM2l71S6-dbBgB_td1ptwK7LOzUvrRICX3pfqQZGMVtUrupBZbuIZDM02JgCOmiTPzCurzdBVm8fhvG0aqL8b5AFqiuzIt5dyrv_aTWkrKIq0lkEGwsMXuTo9NCcbeQlOQzsi5nvY44AL9KfsOhQA0f7y9RGQNm9Bn-FXDwtn3KN84-XrY30JMehZJpsWCxsUJkAmX-GmNVs8gM7hwSMDRlypkwtmcvT1_-ehnGr2-XA1mzxGKtSFKvC3zx0MjnsOZuo3JbFIOoefTHd0OL1za5jKMYwrl9W7bVouxnRlxwTcSscCegdLhMtf8GgYYgxaYcaV9lpOdepAjMlmUos2_Q-NS-Opk4W_nkUiPCeQ3A-GQ5bBcn31g0Wn595B5_W63Qj19Zxbigg-rWmtj4tpzLy9QuT3PebQURoKsf2gQzjUfWBSLUTcbtl2MQwScV9eFYjkKox_GV2BunBMqnQ8vuT__sY3HBT6QMiVcMjGP6Tx-eHUfbhziFOett-yinoZ5HJHKBR2pM5hj3bvQm8Mawd0tm",
+    "price": 20790,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "홍삼 진세노사이드 건강기능식품"
+   ],
+   "all": [
+    "홍삼"
+   ],
+   "any": [
+    "진세노|건강기능식품|정관장|6년근"
+   ],
+   "not": "캔디|사탕|음료 500|양갱"
+  }
+ },
+ "creatine-older-story": {
+  "title": "크레아틴 모노하이드레이트 제품",
+  "point": "시험에서 차이가 난 건 크레아틴을 근력 운동과 함께 했을 때였습니다",
+  "checks": [
+   "원재료명에 '크레아틴 모노하이드레이트'",
+   "1회 섭취량이 몇 g인지(연구는 5g 단위)",
+   "근력 운동 계획과 함께"
+  ],
+  "items": [
+   {
+    "name": "쏜 리서치 크레아틴 알파 GPC(워터멜론 레모네이드 맛) 231g, 2개",
+    "url": "https://link.coupang.com/a/fmI16Ga0jc",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:알파 GPC"
+   },
+   {
+    "name": "쏜리서치 크레아틴 글루텐 프리 450g (16 OZ) 90회분, 1개",
+    "url": "https://link.coupang.com/a/e8MH85vKGi",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:크레아틴"
+   }
+  ],
+  "guide": null,
+  "rule": {
+   "queries": [
+    "크레아틴 모노하이드레이트",
+    "크레아틴 분말 5g"
+   ],
+   "all": [
+    "크레아틴|creatine"
+   ],
+   "any": [],
+   "not": "키즈|강아지"
+  }
  }
 }
