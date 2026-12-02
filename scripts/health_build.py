@@ -877,6 +877,10 @@ def post_pages(c: dict, cat: dict, w) -> int:
         picks = json.loads(PICKS.read_text(encoding="utf-8"))
     except Exception:
         return 0
+    try:
+        stories = json.loads((PICKS.parent / "post_stories.json").read_text(encoding="utf-8"))
+    except Exception:
+        stories = {}
     n = 0
     for slug, d in picks.items():
         if not re.fullmatch(r"[a-z0-9-]{3,60}", slug) or not d.get("items"):
@@ -885,7 +889,19 @@ def post_pages(c: dict, cat: dict, w) -> int:
         _im = load_imgs(); d = {**d, "items": [with_img(p_, _im) for p_ in d["items"]]}
         grid = "".join(card(p) if p.get("image") else shop_card(p) for p in d["items"])
         more = (f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
-        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p><h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
+        # 12-02 운영자 "글 링크와 요지가 더 잘 드러나게, 지금은 뭔 소린지 모르겠어": 맨 위에 그 글의 요지(질문·연구·결과·그래서)와 Threads 원글 링크.
+        # 같은 페이지로 오는 글이 여럿이면(utm_campaign = 글 이름) 브라우저에서 그 글의 요지로 바꿔 보여 준다.
+        sts = sorted([(k, v) for k, v in stories.items() if v.get("pick") == slug], key=lambda kv: kv[0] != slug)
+        sbox = ""
+        if sts:
+            def _sb(v):
+                return (f'<p class="sq">{esc(v.get("q", ""))}</p><dl class="sd"><dt>무슨 연구</dt><dd>{esc(v.get("study", ""))}</dd>'
+                        f'<dt>무엇이 나왔나</dt><dd>{esc(v.get("result", ""))}</dd><dt>그래서 통 뒷면에서</dt><dd>{esc(v.get("so", ""))}</dd></dl>'
+                        + (f'<a class="sl" href="{esc(v["permalink"])}" target="_blank" rel="noopener">Threads에서 글 전체 읽기 ›</a>' if v.get("permalink") else ""))
+            sbox = (f'<section class="sbox" id="sbox"><p class="pl">이 글의 요지</p>{_sb(sts[0][1])}</section>'
+                    + '<script>(function(){var S=' + json.dumps({k: _sb(v) for k, v in sts}, ensure_ascii=False).replace("</", "<\\/")
+                    + ',c=new URLSearchParams(location.search).get("utm_campaign");if(c&&S[c]){document.querySelector("#sbox").innerHTML=\'<p class="pl">이 글의 요지</p>\'+S[c]}})()</script>')
+        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
                 + (f'<p class="pl">통 뒷면에서 볼 것</p><ol class="pc">{checks}</ol>' if checks else "") + '</div>'
                 f'<h2 class="ph">기준에 맞는 제품 {len(d["items"])}개</h2>'
@@ -895,7 +911,9 @@ def post_pages(c: dict, cat: dict, w) -> int:
                 '<style>.pk0{margin:10px 0 2px;font-size:13px;color:var(--muted)}.pt{font-size:21px;line-height:1.35;margin:0 0 10px}'
                 '.pbox{padding:14px 16px;border-radius:14px;background:var(--soft);margin:0 0 16px}.pl{margin:0 0 4px;font-size:12px;font-weight:800;color:var(--muted)}'
                 '.pp{margin:0 0 12px;font-size:16px;line-height:1.5;font-weight:700;color:#00704A}.pc{margin:0;padding-left:20px;font-size:15px;line-height:1.6}.pc li{margin:2px 0}'
-                '.ph{font-size:17px;margin:4px 0 10px}</style>')
+                '.ph{font-size:17px;margin:4px 0 10px}.sbox{padding:16px;border-radius:14px;border:2px solid #141414;margin:4px 0 16px;background:#fff}'
+                '.sq{margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.45}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}'
+                '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:block;margin-top:12px;padding:11px;border-radius:10px;background:#141414;color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
         w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True))
         n += 1
     return n

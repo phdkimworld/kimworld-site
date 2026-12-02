@@ -205,7 +205,11 @@ def main():
     if x.get("first_comment"):
         time.sleep(4); fc = pub(x["first_comment"], reply_to=root)
     done = json.loads(P.read_text()) if P.exists() else []
-    done.append({"slug": x.get("slug"), "src": x.get("src", "queue"), "hook": x["text"].split("\n")[0][:60], "root": root, "parts": ids[1:], "first_comment": fc,
+    try:  # 12-02 글 맞춤 페이지 'Threads 원글 보기' 링크용
+        plink = call("GET", root, {"fields": "permalink"}).get("permalink")
+    except Exception:
+        plink = None
+    done.append({"slug": x.get("slug"), "src": x.get("src", "queue"), "hook": x["text"].split("\n")[0][:60], "root": root, "permalink": plink, "parts": ids[1:], "first_comment": fc,
                  "at": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     P.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
     qwrite(q[1:])

@@ -177,6 +177,14 @@ jobs:
                       chunk.append(f"[{(x.get('timestamp') or '')[:10]} 조회{m.get('views')} 좋아요{m.get('likes')} 답글{m.get('replies')} 리포스트{m.get('reposts')} 공유{m.get('shares')} {x.get('media_type')}] {x.get('permalink')} {t}")
                   print(f"::notice title=상위 {k+1}~{k+len(chunk)}::" + "%0A%0A".join(chunk))
               sys.exit(0)
+          if mode == "permalink":
+              # 12-02 글 맞춤 페이지에 'Threads 원글 보기' 링크를 달려고: ids(쉼표, 최대 40)의 내 글 주소만 읽는다(읽기만)
+              rows = []
+              for pid in [x.strip() for x in os.environ.get("IDS", "").split(",") if x.strip().isdigit()][:40]:
+                  d = call("GET", pid, {"fields": "id,permalink,username"})
+                  if d.get("username") == me.get("username"):
+                      rows.append(f"{pid} {d.get('permalink')}")
+              print("::notice title=주소 " + str(len(rows)) + "개::" + "%0A".join(rows)); sys.exit(0)
           if mode == "chain":
               # 12-02 운영자 "왜 링크 포스트가 한 타래로 안 엮이고 자꾸 댓글로 접혀": 내 원글(ids, 쉼표)마다 내 이어지는 글의 연결·숨김 상태를 그대로 읽는다(읽기만)
               for pid in [x.strip() for x in os.environ.get("IDS", "").split(",") if x.strip().isdigit()][:10]:
@@ -208,7 +216,7 @@ jobs:
               print(f"::notice title=쿠팡 링크 든 글 {len(rows)}개::" + "%0A".join(rows[:300]))
               sys.exit(0)
           if mode not in ("post", "health", "preview"):
-              print("::error::mode 는 ping·post·health·preview·delete·replies·answer·quote·selflink·chain"); sys.exit(1)
+              print("::error::mode 는 ping·post·health·preview·delete·replies·answer·quote·selflink·chain·permalink"); sys.exit(1)
           text = (open(os.environ["TEXT_FILE"], encoding="utf-8").read() if mode in ("health", "preview") else os.environ.get("TEXT", "")).strip()
           if mode == "preview":
               print("::notice::" + text.replace("\n", "%0A")); sys.exit(0)
