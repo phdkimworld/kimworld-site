@@ -490,7 +490,7 @@ function pick(b){var t=b.dataset.t;Z.querySelectorAll('.qo button').forEach(func
 var ks=JSON.parse(b.dataset.ks);P.querySelector('h2').textContent=b.firstChild.textContent+' 제품';
 P.querySelector('.qi').innerHTML=ks.map(function(k){return '<button type="button" data-k="'+k+'">'+k+'</button>'}).join('');
 P.querySelectorAll('.qi button').forEach(function(x){x.onclick=function(){ing(t,x.dataset.k);E('quiz-ing',t+'|'+x.dataset.k)}});
-var m=P.querySelector('.qm');m.href=b.dataset.m;m.textContent=b.firstChild.textContent+' 전체 제품 보기 ›';
+var pt=Z.querySelector('template[data-p="'+t+'"]');P.querySelector('.qpp').innerHTML=pt?pt.innerHTML:'';var m=P.querySelector('.qm');m.href=b.dataset.m;m.textContent=b.firstChild.textContent+' 전체 제품 보기 ›';
 ing(t,ks[0]);P.hidden=false;E('quiz-home-1',t);E('quiz-done',t);b.scrollIntoView({block:'nearest',inline:'center'});setTimeout(function(){Z.scrollIntoView({behavior:'smooth',block:'start'})},120)}
 Z.querySelectorAll('.qo button').forEach(function(b){b.onclick=function(){pick(b)}});
 var h=(location.hash||'').slice(1);if(h){var hb=Z.querySelector('.qo button[data-t="'+h+'"]');if(hb)pick(hb)}
@@ -839,6 +839,37 @@ def shop_pages(c: dict, cat: dict, w, lastmod: dict, today: str) -> int:
 
 # ---------- 글 맞춤 제품(12-02 운영자 "딱 그 포스트에서 말한 맥락의 제품들이 나오면 좋겠어") ----------
 PICKS = Path(__file__).resolve().parent.parent / "health/post_picks.json"
+# 12-02 운영자 "그래도 포스트에서 얘기한 맥락과 기준들과 그에 맞는 제품들을 찾아볼 수 있게": 글 맞춤 페이지를 홈 고민 칸·홈 목록·/p/ 목록에서 찾게.
+POST_TILE = [(r"lutein|zeaxanthin|areds|eye", "eye"), (r"omega3|coq10|fish", "heart"), (r"probiotic|gut", "gut"),
+             (r"glucosamine|curcumin|collagen|vitd|ca-fe-mg|calcium|joint", "joint"), (r"milk-thistle|liver", "liver"),
+             (r"vitamin-c|vitc", "vitamins"), (r"magnesium|mg-", "minerals"), (r"theanine|sleep|gaba", "brain"),
+             (r"sawpalmetto|saw-palmetto", "men-women"), (r"ginseng|ginsenoside", "aging"), (r"creatine|protein|whey", "protein")]
+
+
+def post_list() -> list[tuple[str, dict, str]]:
+    """글 맞춤 페이지 목록(최신 먼저): (slug, 기록, 홈 고민 칸)."""
+    try:
+        picks = json.loads(PICKS.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out = []
+    for slug, d in picks.items():
+        if re.fullmatch(r"[a-z0-9-]{3,60}", slug) and d.get("items"):
+            out.append((slug, d, next((t for rx, t in POST_TILE if re.search(rx, slug)), "")))
+    return out[::-1]
+
+
+def post_link(slug: str, d: dict, up: str = "") -> str:
+    ck = (d.get("checks") or [])[:2]
+    return (f'<a class="pk" href="{up}p/{slug}/"><b>{esc(d["title"])}</b><span>{esc(d.get("point", ""))}</span>'
+            + (f'<ul>{"".join(f"<li>{esc(x)}</li>" for x in ck)}</ul>' if ck else "") + f'<em>기준에 맞는 제품 {len(d["items"])}개 보기 ›</em></a>')
+
+
+POST_CSS = ('<style>.pks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:6px 0 10px}'
+            'a.pk{display:block;padding:14px;border-radius:14px;border:1.5px solid #d6d6d6;background:#fff;text-decoration:none;color:inherit}'
+            'a.pk b{display:block;font-size:16px;line-height:1.35}a.pk span{display:block;margin-top:4px;font-size:14px;color:#00704A;font-weight:700;line-height:1.45}'
+            'a.pk ul{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--muted);line-height:1.5}a.pk em{display:block;margin-top:8px;font-style:normal;font-size:13px;font-weight:800}'
+            '.qpp:empty{display:none}.qpp>p{margin:10px 0 4px;font-size:13px;font-weight:800;color:var(--muted)}</style>')
 
 
 def post_pages(c: dict, cat: dict, w) -> int:
@@ -853,7 +884,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
         checks = "".join(f"<li>{esc(x)}</li>" for x in d.get("checks") or [])
         _im = load_imgs(); d = {**d, "items": [with_img(p_, _im) for p_ in d["items"]]}
         grid = "".join(card(p) if p.get("image") else shop_card(p) for p in d["items"])
-        more = f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>'
+        more = (f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
         body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p><h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
                 + (f'<p class="pl">통 뒷면에서 볼 것</p><ol class="pc">{checks}</ol>' if checks else "") + '</div>'
@@ -1185,6 +1216,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     gmap = {g["slug"]: g for g in guides}
     sgrp = {gr["slug"]: gr for gr in _groups}
     tiles, tpls = [], []
+    _posts = post_list()
     for t, lab, hint, gds in TILES:
         ks = []
         for gs in gds:
@@ -1200,12 +1232,15 @@ def build(c: dict, cat: dict, out: Path) -> int:
                 continue
             gd = next((g["slug"] for g in guides if g["name"] == i["name"]), "")
             ks.append(i["name"]); tpls.append(f'<template data-k="{esc(t)}|{esc(i["name"])}"{f" data-gd={gd}" if gd else ""}>{"".join(shop_card(p_) for p_ in i["items"][:6])}</template>')
+        _tp = [x for x in _posts if x[2] == t]
+        if _tp:
+            tpls.append(f'<template data-p="{t}"><p>김박사 글에서 말한 기준으로 고르기</p><div class="pks">{"".join(post_link(*x[:2]) for x in _tp)}</div></template>')
         if ks:
             more = f"shop/{t}/" if gr else f"guide/{gds[0]}/"
             tiles.append(f'<button type="button" data-t="{t}" data-m="{more}" data-ks="{esc(json.dumps(ks, ensure_ascii=False))}">{esc(lab)}<small>{esc(hint)}</small></button>')
     home = ['<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
             f'<div class="qo">{"".join(tiles)}</div>'
-            '<div class="qp" hidden><h2></h2><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
+            '<div class="qp" hidden><h2></h2><div class="qpp"></div><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
             + "".join(tpls) + '</section>']
     # 12-02 운영자 "홈 화면에 전체 제품 업데이트가 안됐어": 전체 제품(분류 12개) 칸을 설문 바로 아래, 첫 화면 가까이에
     _sg = load_shop().get("groups") or []
@@ -1215,6 +1250,11 @@ def build(c: dict, cat: dict, out: Path) -> int:
                     + "".join(f'<a href="shop/{g_["slug"]}/"><b>{esc(g_["name"])}</b><small>제품 {len({p["url"] for i in g_["ingredients"] for p in i["items"]})}개 · '
                               f'{esc(", ".join(i["name"] for i in sorted(g_["ingredients"], key=lambda i: -len(i["items"]))[:3]))}</small></a>' for g_ in _sg)
                     + f'</div><p class="cta"><a class="btn" href="shop/">전체 제품 {n_shop}개 한눈에 보기 ›</a></p>{SHOP_CSS}')
+    if _posts:
+        home.append('<h2 class="sec" id="posts">김박사 글 기준으로 고르기<small>Threads 글에서 말씀드린 조건과 그에 맞는 제품</small></h2>'
+                    f'<div class="pks">{"".join(post_link(*x[:2]) for x in _posts[:6])}</div>'
+                    f'<p class="cta"><a class="btn" href="p/">글 기준 {len(_posts)}개 모두 보기 ›</a></p>')
+    home.append(POST_CSS)
     if rows:
         home.append('<div id="hm-trend" hidden></div>')
         home.append('<h2 class="sec" id="list">성분별 제품<small>쿠팡 검색 결과·김박사 목록 · 추천·보증 아님</small></h2>' + chips + '<div id="rows">' + "".join(rows) + '</div>' + SHOP_CSS)
@@ -1249,6 +1289,18 @@ def build(c: dict, cat: dict, out: Path) -> int:
     research_pages(c, cat, res, base, org, w, lastmod)
     n_shop = shop_pages(c, cat, w, lastmod, today)
     n_post = post_pages(c, cat, w)
+    _pl = post_list()
+    if _pl:
+        _lab = {"eye": "눈", "heart": "혈관·혈행", "gut": "장·소화", "joint": "관절·뼈", "liver": "간 건강", "vitamins": "기본 비타민", "minerals": "미네랄",
+                "brain": "수면·스트레스", "men-women": "남성·여성", "aging": "피로·면역·노화", "protein": "운동·단백질", "": "그 밖의 글"}
+        _body = ('<p class="crumb"><a href="../">홈</a> › 글 기준으로 고르기</p><h1 class="t">김박사 글 기준으로 고르기</h1>'
+                 '<p class="lead">Threads 글에서 말씀드린 연구 조건(성분·하루 양·형태)과 통 뒷면에서 볼 것을 정리하고, 그 기준에 맞는 제품만 모았습니다.</p>')
+        for k, v in _lab.items():
+            xs = [x for x in _pl if x[2] == k]
+            if xs:
+                _body += f'<h2 class="sec">{esc(v)}</h2><div class="pks">{"".join(post_link(x[0], x[1], "../") for x in xs)}</div>'
+        _body += '<p class="note">쿠팡 파트너스 링크가 포함된 목록이며 추천·보증이 아닙니다.</p>' + POST_CSS
+        w("p/index.html", page(c, cat, f"글 기준으로 고르기 | {c['name']}", _body, "p/", "김박사 Threads 글에서 말한 기준과 그에 맞는 영양제 제품 목록.", "", noindex=True))
     sidx = search_index(c, cat, res)
     (out / "search.json").write_text(json.dumps(sidx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     w("search/index.html", page(c, cat, f"검색 | {c['name']}", '<h1 class="t">통합 검색</h1><form class="sbx" action="./" role="search" onsubmit="return false"><input id="sq" name="q" type="search" placeholder="제품·성분·논문·질문" autofocus></form><div id="sr"></div>'
