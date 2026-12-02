@@ -891,7 +891,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
         more = (f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
         # 12-02 운영자 "글 링크와 요지가 더 잘 드러나게, 지금은 뭔 소린지 모르겠어": 맨 위에 그 글의 요지(질문·연구·결과·그래서)와 Threads 원글 링크.
         # 같은 페이지로 오는 글이 여럿이면(utm_campaign = 글 이름) 브라우저에서 그 글의 요지로 바꿔 보여 준다.
-        sts = sorted([(k, v) for k, v in stories.items() if v.get("pick") == slug], key=lambda kv: kv[0] != slug)
+        sts = sorted([(k, v) for k, v in stories.items() if v.get("pick") == slug or slug in (v.get("also") or [])], key=lambda kv: kv[0] != slug)
         sbox = ""
         if sts:
             def _sb(v):
