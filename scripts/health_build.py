@@ -872,6 +872,26 @@ POST_CSS = ('<style>.pks{display:grid;grid-template-columns:repeat(auto-fill,min
             '.qpp:empty{display:none}.qpp>p{margin:10px 0 4px;font-size:13px;font-weight:800;color:var(--muted)}</style>')
 
 
+# 12-02 운영자 "공유버튼 만들어줘 외부": 글 맞춤 페이지 공유 — 휴대폰은 기본 공유창(카카오톡·문자·Threads 등), 아니면 링크 복사·Threads·페이스북·X.
+# 공유 주소는 utm 을 떼고 utm_source=share 를 붙여 몰 분석에서 공유로 들어온 방문을 따로 센다.
+SHARE_CSS = (".shr{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.shr button,.shr a{flex:none;padding:7px 10px;border-radius:999px;border:1.5px solid #141414;background:#fff;"
+             "font-size:13px;font-weight:700;color:#141414;text-decoration:none;cursor:pointer}.shr .s0{background:#141414;color:#fff}.shr .ok{border-color:#00704A;color:#00704A}")
+SHARE_JS = r"""<script>(function(){var E=window.hmEv||function(){};var u=location.origin+location.pathname+'?utm_source=share&utm_medium=web&utm_campaign='+encodeURIComponent((new URLSearchParams(location.search).get('utm_campaign'))||location.pathname.split('/')[2]||'p');
+var t=(document.querySelector('.sq')||document.querySelector('.pt')||{}).textContent||document.title;t=t.replace(/광고$/,'').trim();
+document.querySelectorAll('.shr').forEach(function(b){var e=encodeURIComponent;
+b.querySelector('.s0').onclick=function(){E('share','native');if(navigator.share){navigator.share({title:t,text:t+' — 김박사 건강몰',url:u}).catch(function(){})}else{cp(this)}};
+b.querySelector('.s1').onclick=function(){E('share','copy');cp(this)};
+b.querySelector('.s2').href='https://www.threads.net/intent/post?text='+e(t+'\n'+u);b.querySelector('.s3').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);b.querySelector('.s4').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+[['.s2','threads'],['.s3','facebook'],['.s4','x']].forEach(function(x){b.querySelector(x[0]).addEventListener('click',function(){E('share',x[1])})})});
+function cp(el){var done=function(){var o=el.textContent;el.textContent='복사했습니다';el.classList.add('ok');setTimeout(function(){el.textContent=o;el.classList.remove('ok')},1800)};
+if(navigator.clipboard){navigator.clipboard.writeText(u).then(done,function(){prompt('이 주소를 복사하세요',u)})}else{prompt('이 주소를 복사하세요',u)}}})()</script>"""
+
+
+def share_bar() -> str:
+    return ('<div class="shr"><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button>'
+            '<a class="s2" target="_blank" rel="noopener">Threads</a><a class="s3" target="_blank" rel="noopener">페이스북</a><a class="s4" target="_blank" rel="noopener">X</a></div>')
+
+
 def post_pages(c: dict, cat: dict, w) -> int:
     try:
         picks = json.loads(PICKS.read_text(encoding="utf-8"))
@@ -886,7 +906,12 @@ def post_pages(c: dict, cat: dict, w) -> int:
         if not re.fullmatch(r"[a-z0-9-]{3,60}", slug) or not d.get("items"):
             continue
         checks = "".join(f"<li>{esc(x)}</li>" for x in d.get("checks") or [])
-        _im = load_imgs(); d = {**d, "items": [with_img(p_, _im) for p_ in d["items"]]}
+        _im = load_imgs(); _seen = set(); _its = []
+        for p_ in d["items"]:  # 12-02 같은 제품이 판매처만 달라 두 번 나오던 것(쏜리서치 메틸코발라민) — 이름 앞부분이 같으면 하나만
+            k_ = re.sub(r"[\s,·]+", "", p_.get("name", "").split(",")[0]).lower()
+            if k_ not in _seen:
+                _seen.add(k_); _its.append(with_img(p_, _im))
+        d = {**d, "items": _its}
         grid = "".join(card(p) if p.get("image") else shop_card(p) for p in d["items"])
         more = (f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
         # 12-02 운영자 "글 링크와 요지가 더 잘 드러나게, 지금은 뭔 소린지 모르겠어": 맨 위에 그 글의 요지(질문·연구·결과·그래서)와 Threads 원글 링크.
@@ -901,17 +926,18 @@ def post_pages(c: dict, cat: dict, w) -> int:
             sbox = (f'<section class="sbox" id="sbox"><p class="pl">이 글의 요지</p>{_sb(sts[0][1])}</section>'
                     + '<script>(function(){var S=' + json.dumps({k: _sb(v) for k, v in sts}, ensure_ascii=False).replace("</", "<\\/")
                     + ',c=new URLSearchParams(location.search).get("utm_campaign");if(c&&S[c]){document.querySelector("#sbox").innerHTML=\'<p class="pl">이 글의 요지</p>\'+S[c]}})()</script>')
-        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
+        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>{share_bar()}'
                 f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
                 + (f'<p class="pl">통 뒷면에서 볼 것</p><ol class="pc">{checks}</ol>' if checks else "") + '</div>'
                 f'<h2 class="ph">기준에 맞는 제품 {len(d["items"])}개</h2>'
                 f'<div class="grid" data-sub="p-{slug}">{grid}</div>'
                 '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량은 상품 페이지 표시사항에서 확인하세요.</p>'
+                f'<p class="pl" style="margin-top:14px">이 기준이 필요한 분께 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 f'{more}{SHOP_CSS}'
                 '<style>.pk0{margin:10px 0 2px;font-size:13px;color:var(--muted)}.pt{font-size:21px;line-height:1.35;margin:0 0 10px}'
                 '.pbox{padding:14px 16px;border-radius:14px;background:var(--soft);margin:0 0 16px}.pl{margin:0 0 4px;font-size:12px;font-weight:800;color:var(--muted)}'
                 '.pp{margin:0 0 12px;font-size:16px;line-height:1.5;font-weight:700;color:#00704A}.pc{margin:0;padding-left:20px;font-size:15px;line-height:1.6}.pc li{margin:2px 0}'
-                '.ph{font-size:17px;margin:4px 0 10px}.sbox{padding:16px;border-radius:14px;border:2px solid #141414;margin:4px 0 16px;background:#fff}'
+                '.ph{font-size:17px;margin:4px 0 10px}' + SHARE_CSS + '.sbox{padding:16px;border-radius:14px;border:2px solid #141414;margin:4px 0 16px;background:#fff}'
                 '.sq{margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.45}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}'
                 '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:block;margin-top:12px;padding:11px;border-radius:10px;background:#141414;color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
         w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True))
