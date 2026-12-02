@@ -239,7 +239,8 @@ def ask(feature, system, user, tier="cheap", max_tokens=1024, effort=None, schem
         fb = os.environ.get("GEMINI_FALLBACK", "top")
         if g["status"] in ("quota", "no_key", "bad_key", "error", "refusal", "truncated") and fb:
             r2 = ask(feature, system, user, tier=fb, max_tokens=max_tokens, effort=effort, schema=schema, cache_system=cache_system, user_blocks=user_blocks, timeout=timeout)
-            r2["error"] = ((r2.get("error") or "") + f" (Gemini {g['status']} → {fb})").strip()
+            print(f"::warning::Gemini {g['status']}: {g.get('error', '')[:240]} → {fb}", file=sys.stderr)
+            r2["error"] = ((r2.get("error") or "") + f" (Gemini {g['status']}: {g.get('error', '')[:160]} → {fb})").strip()
             return r2
         return g
     if not has_key():
