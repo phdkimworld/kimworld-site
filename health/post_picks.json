@@ -1883,5 +1883,92 @@
    "any": [],
    "not": "K2|강아지|반려|어린이|키즈|드롭스 *베이비|젤리|구미|멀티"
   }
+ },
+ "omega3-rtg-form-story": {
+  "title": "rTG 형태 오메가3",
+  "point": "같은 양의 오메가3라도 rTG 형태는 피 속에 124%, 에틸에스테르는 73%가 들어갔습니다",
+  "checks": [
+   "원재료명이 rTG(재에스테르화 트리글리세리드)인지 EE(에틸에스테르)인지",
+   "1알당 EPA+DHA 합"
+  ],
+  "items": [
+   {
+    "name": "[국내배송] 커클랜드 슈퍼 오메가3 RTG 고함량 EPA DHA + 초미니 물티슈",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29177419862&vendorItemId=92946930404&traceid=V0-153-af8b258c75ad3bc6&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HcPJAtCQKOVcjJ0aHb2xcQ-m_mlL0se1rsh9R3oI86vEL_H87du7TOht-_0gpFnpnwtQIQNxhcwP3e0g95o47obKm4z16t9yCf-aNRdVWr0ISI7lvyjhSvQCt_WXnAi-KZqy7qW27UY3Ed67hUEhNGlm5CVl1etTG3AwJEy4JRLpHP002efNBEb254Cheu-kHD-aitQU0OQMR8fIkqcD2BUi92YzzVfmyQKoJsOMjv_xZCSpXf-WWq1ZMAMJ5RnKXQF-W1AbBCmXEW4y-sWWzZjhxwg973sdU68S3jH26D8pceXtfrUDCEg6yuHQ86KTCPkWDncXY9FBi74FuG92o98gfAPBi2lu3gbDIGNwCQXXLFLnCMHQLtRyo2NyXdI8rEKXjxyi0PeAkPIB4-VjSDaT_m0EfJ5G2tfhLadot3Joe-D_7er0mXl1vN83XIJqKzXtOsBOLi-E3m6vaj-CXfTXHbM0Du93JSUtCdP3HwcHAS8YhIL7EmLDWZl5A0MwCEpE26EuXDjdUSbcw3t51rZfzfeuSyMF0FJxRdgwDqBp-lZONsCL2Tqv-jenX-c63Ep6_yOaC1avdb-4HaoVdmVLkVY5qh50JAfBwTSasxtEyiSNn7Y=",
+    "price": 36900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노벨랩스 알래스카 알티지 오메가3 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9631966315&itemId=28771225085&vendorItemId=95768925601&traceid=V0-153-3eac8542f04f6b36&requestid=20261126181638476277161313&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/AQsmCBCXlOkWvpj_ARl5brTuv4wv4C6kI11R-s97Xr0rcF70bOka61KcU0h2F_SzKwyDhOstEAcvwUDcKxZBfFDR94RvwqZznoOEXPRJOYA-40VbLbfW5dORugzL-x5UeLiq3N-lhNlmsYUSPz01IQWV68vNAOaKGitfqyjfTZsNBmh-CdwZt5NLHPDcsdT8JNUotRVPOH43qt1ftH-0Q34IG4-gb93ku6uqiqK9_9MBDQMxJu4lyfG_ruLbc6VaYy3qFeTLKuTd-YaXoaDY07QwRT0_hqIxy0ygApUJVRR2tmExujHc3pgj4l6Hg37SI6kbtxEQGnZst42y73vQp6gIgX16yYxZ35E7nbcpJ53wgSX0SRVVvl9QiotwOjApo5zJ1UIZQ-l3ZIgxWc5-PWrQGsyfXbHeYQNDhZAAnpxyvxQwabrFEsDsC_4ooUX2LaSlMnXnLDY-GOUFcNWhZjnlVORilRcuqe44bB1vSFzNpYVFvNlg8iCByDJS4sPiJV0enkzj4YCUR-ctdktqHZb4Kfc5F-p1-Hm4e0MeEKHLvjHDD_Bj-Q==",
+    "price": 22900,
+    "rocket": true,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남 오메가3 알래스카 알티지 1000 360캡슐 12개월 12박스 EPA 720mg DHA 280mg 643605",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9808233629&itemId=29372761025&vendorItemId=96284810735&traceid=V0-153-cc8b6552fa7116f4&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/h5B7yqiqjcvfnCchh3XjJb2E_I6u9dJMfduPd77bPtE9bbOvEXcywQB58_lvK7W23gk2d1zo9ZxkBMT4ppK3ZpmAK10Uf-wrtEq9MptHIpf0Kte1uguU_1_rw4Qy2opqocwcpYRbgizIsdJAig6SbuwKK1LUgUsTQWtiu1dtuOoIAsP0WP6nFIOiMr4a2NQWzzAV5nn9frC8al8zV2m49vwVGT37b7rkMt6akRIFQ4KJddmLRRSf4Uv1VE0tSrgO8LSCcq0Pt44_psjqt2Qcw7R628WqzrxSckAh3gvDMLCWlZFG_uupW-cE7RyE0S2txfPU4EIhSq5PyCnswcfaRkU_34P7V6BJqWzuFnGucLJcyHMF86CDhT7JZgltdE8zHznDYXOc8INd-3KMmO6oQs4wtc5aXiYWkB-DO6huyX5h_STkpH_jomeYQ21-Ok6lj5Srdi7RFBXONZ4ySC61fPiObC3MVw1gCBn5t5bJSxUl7rz6HNV6n2sq5kdFtdhWrlOgsOTtZJy0LpzUvfjs1euwAHVmGgl2g6oALWMv8wGetKK0F3k=",
+    "price": 262600,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남 오메가3 알래스카 알티지 1000 180캡슐 6개월 6박스 EPA 720mg DHA 280mg 643606",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9808233594&itemId=29372760828&vendorItemId=96284810648&traceid=V0-153-8916770e760b0761&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/xNF0hM-rSCRcBLH0xLelGqZjSvIEMMDrVydUbCzxpUgBdlPzZnmawBNC8jbtorkAcYx9bWtDfBu4_PESAIeN26urlo9_Td7Gbwy4vSEPTPLYxePq_A8QwQRxdlAj03Lf78oshLML1zXZqMZjp6jqq_RGQyJcMNCJYXSAiRllZrNexC5bhKk0Jn-zueRtmfQJztfu7yFwZRnWK3p9hKMvoZ0xZ0M5s_2Q3fTy1P9r_e-wh5McYZFcPJ3qJZ6MjrRlbfD5ziZGTcpRwE9jtDUiKxenZo03k5a7P9WWqX84zLFZlMqlCWoQ9tp0Xtk7_d0X6yjBFVoUMUMWqlDmgiT_dEYAzftw1zgDtRQJjGhEcYUmYpTTz0nTSxElnf_REDfxuDtHlnQj7YpAdVa47xcTamBIFc7ct54gX74qfgHpxw3JqDjuu0QwCwdkG68h2txBEzPWyeRWQw_EE4WGm7nSSUqb8QKD0LKWfMc_7NpWRh_YyEld6_kHf0b7CSDxNNEnffVG_WnZ_tsFOrNnuJ2YWGahSwwxmgoj3pIYXs34bw7rxuFKbLZu",
+    "price": 140500,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "피터앤존 rTG 알티지 오메가3 데일리 피쉬오일 1000mg 고함량 200캡슐, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=7513980131&itemId=23519911822&vendorItemId=93494296456&traceid=V0-153-7a798b735b350325&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/C0vYhYX09V5HeFICC3qyCARVISg9b3C4VNiZGS3_n4Or6LWzjkiLdEA1EspSkHyWNrCqVWteDgv_p2EZ1zAJFnE3PGw2ZUpBuo7Z3Nzan8Ml4xNZQ-nbEIbiZy1DTYBi-P65Bky5Av_NHdc08ANOwiwYNbtPeWtb8QXQ9Enuk9TompDLfGL2R3mNN0C6ds3BNkfR1mNY8B6Kon6rlxyvypyGxnso26S9aDETWFyVqRF_xTFC1OJFdtn2ZwpuIYC1CDmD0cRa1I4LycYuaYccgN3G181kyHRppZMXwd_Ue9cmKV0IgP9g9efi7JBqWBAfmHapk7keZF7Lxe16dqs8QDraHKf_Rz9UFYHnaEGxCs_eO3y8_zvSWSKeoOnlAJ8w7BksOjH1P9v4zo-Z6PZjVsgGpjJ4hDuGKnE3gmj11P9wS0SJnm9_VtYBzcX2AZNyUk55ddsIMf-VAB3AjM7OrQUkgZpkFThnndiMBltx1skZp2zx4IzXiCP1w95CbfmlMjieqFY0QyQIyBpEbNZq2bOTO6UGLK8KxCI9p46UvpjLNKjws9srgA==",
+    "price": 172000,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남의 알래스카 알티지 오메가3 1000mg x 30캡슐 2박스 EPA 720mg DHA 280mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9732786488&itemId=29125458746&vendorItemId=96335514853&traceid=V0-153-564f6716ff807490&requestid=20261122011806717024746246&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/qDs-7BlPs-f2EsFGqJCZqwL6fEPsJ7EvKHZHYHX9IXanTeVvdBTDYBcH7oizppkLDAGQ20bvj0gZCdLN-YkyWYhDm9orvIVTr171yYDjZm-zbfa_NDPb6NIYXk7Tkpw1kqh9uyW_VXsjcNVxizKWTxThpNcVHDWj35Y67pECIqGojgUEU38xeT-PuVk_5PO2d0cwwlSudBzGp2Q03S7E_thOivvTEBBAfIhcSDLtrnjnS7jRd07-dW3rY2KZRI8uMz5S_Esc0x8mCh6woGLs96jWeRv4-ycEncv_ywoJMJosdrc3dmpGvFu9GLNQ9-qtXPyPELES3okiCEq-plnB8VWD51gVq7ra50pZOmbO8XKqEG4LvfVDx0232oEYyIYWDAhLuWZnO_4oVYy3R-jBjV7BhKKGmfIDSCNVW1sjAXHVdZ-W5ZG-HrhQTEDqfzeIauOFtIg88ElLcpA4GaOxvEEgCwEqelfBTP4TbvUTtPyvAYC65O4WWqdYLo4KADV6-lphbClBIRkYI4cKJuwvPwpXp9ZRojcaQ53FfFSZLfYC8PY1oz8Z_aoC9dya0OjBAiqOXrHP-ILk9Y9yrcKYDtjpdIU8j4htnU20IX3ejTAjWHM=",
+    "price": 36800,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "트루엔 알티지 RTG 오메가3 100캡슐, 100정, 2개",
+    "url": "https://link.coupang.com/a/fpywaCfvxc",
+    "brand": "트루엔",
+    "form": "캡슐",
+    "src": "list:rTG 오메가3"
+   },
+   {
+    "name": "종근당건강 프로메가 알티지 오메가3 듀얼, 60정, 4개",
+    "url": "https://link.coupang.com/a/fpyvfAXwd2",
+    "brand": "종근당건강",
+    "form": "캡슐",
+    "src": "list:rTG 오메가3"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "오메가3",
+   "rTG 형태"
+  ],
+  "rule": {
+   "queries": [
+    "rTG 오메가3"
+   ],
+   "all": [
+    "rTG|알티지|트리글리세리드|triglyceride"
+   ],
+   "any": [],
+   "not": "강아지|반려|어린이|키즈|크릴|젤리"
+  }
  }
 }
