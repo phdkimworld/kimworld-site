@@ -13,7 +13,15 @@
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { d._s = r.status; return d; }); });
   };
   var ME = { loggedIn: false, user: null }, saves = ls('hm_saves') || [], hist = ls('hm_hist') || [];
-  var loginUrl = function () { var u = new URL(location.href); u.searchParams.delete('login'); return API + '/v1/auth/google/start?return=' + encodeURIComponent(u.href); };
+  // 12-01 "네이버 카카오 로그인도 넣어": 로그인 버튼은 /me/ 로 모아 구글·카카오·네이버(서버가 켠 것만) 중 고르게, 끝나면 보던 페이지로
+  var here = function () { var u = new URL(location.href); u.searchParams.delete('login'); u.searchParams.delete('back'); return u.href; };
+  var loginUrl = function () { return '/me/?back=' + encodeURIComponent(here()); };
+  var provUrl = function (pv) {
+    var b = new URLSearchParams(location.search).get('back') || '';
+    var ret = /^https:\/\/health\.drkimworld\.com\//.test(b) ? b : location.origin + '/me/';
+    return API + '/v1/auth/' + pv + '/start?return=' + encodeURIComponent(ret);
+  };
+  var PV = { google: ['구글', '#fff', '#1f1f1f'], kakao: ['카카오', '#FEE500', '#191600'], naver: ['네이버', '#03C75A', '#fff'] };
   var pending = [];
   function sync(op, item) {
     if (op === 'save') saves = [item].concat(saves.filter(function (x) { return x.k !== item.k; })).slice(0, 100);
@@ -169,7 +177,9 @@
   }
   function mepage() {
     var box = document.getElementById('hm-mepage'); if (!box) return;
-    var acct = !ME.loggedIn ? '<p>로그인하면 저장한 제품과 최근 본 것이 다른 기기에서도 이어지고, 내 댓글에 답글이 달리면 알림을 받을 수 있어요.</p><a class="btn" href="' + loginUrl() + '">구글로 로그인</a>'
+    var pvs = (ME.providers && ME.providers.length ? ME.providers : ['google']);
+    var acct = !ME.loggedIn ? '<p>로그인하면 저장한 제품과 최근 본 것이 다른 기기에서도 이어지고, 내 댓글에 답글이 달리면 알림을 받을 수 있어요.</p><div class="lgb">'
+        + pvs.map(function (pv) { var x = PV[pv] || [pv, '#fff', '#111']; return '<a class="lg lg-' + pv + '" data-pv="' + pv + '" style="background:' + x[1] + ';color:' + x[2] + '" href="' + provUrl(pv) + '">' + x[0] + '로 로그인</a>'; }).join('') + '</div>'
       : !ME.user ? '<p>필명을 정하면 댓글에 그 이름으로 표시됩니다(14일에 한 번 바꿀 수 있어요).</p><form class="nk"><input name="nick" maxlength="12" placeholder="필명 2~12자"><button>정하기</button><button type="button" class="au">자동으로 정하기</button><p class="cmm"></p></form>'
       : '<p>필명 <b>' + esc(ME.user.nick) + '</b> · <a href="https://drkimworld.com/settings/">필명 바꾸기</a> · <a href="#" class="lo">로그아웃</a></p>'
         + '<p><button type="button" class="btn pu">답글 알림 켜기</button> <small class="pum"></small></p>';
@@ -177,11 +187,12 @@
       + '<h2>저장한 제품 <small>' + saves.length + '개</small></h2>' + list(saves, '제품 카드의 ♡를 누르면 여기에 모입니다.')
       + '<h2>최근 본 것 <small>' + hist.length + '개</small> <button type="button" class="clr">지우기</button></h2>' + list(hist, '본 제품과 성분 가이드가 여기에 남습니다.')
       + '<div id="hm-trend" data-all="1" hidden></div>';
+    box.querySelectorAll('.lg').forEach(function (a) { a.addEventListener('click', function () { E('login-start', a.dataset.pv); }); });
     box.querySelectorAll('.rm').forEach(function (b) { b.onclick = function () { var it = saves.filter(function (x) { return x.k === b.dataset.k; })[0]; if (it) sync('unsave', it); mepage(); }; });
     var clr = box.querySelector('.clr'); if (clr) clr.onclick = function () { hist = []; ls('hm_hist', hist); if (ME.user) api('POST', '/v1/hm/me', { clearHist: true }); mepage(); };
     var nk = box.querySelector('form.nk');
     if (nk) {
-      var setNick = function (b) { api('POST', '/v1/me', b).then(function (r) { if (r.error) { nk.querySelector('.cmm').textContent = r.message || '정하지 못했어요.'; return; } E('signup'); boot(); }); };
+      var setNick = function (b) { api('POST', '/v1/me', b).then(function (r) { if (r.error) { nk.querySelector('.cmm').textContent = r.message || '정하지 못했어요.'; return; } E('signup'); var bk = new URLSearchParams(location.search).get('back') || ''; if (/^https:\/\/health\.drkimworld\.com\//.test(bk)) { location.href = bk; return; } boot(); }); };
       nk.addEventListener('submit', function (e) { e.preventDefault(); setNick({ nick: nk.nick.value.trim() }); });
       nk.querySelector('.au').onclick = function () { setNick({ auto: true }); };
     }
@@ -204,11 +215,11 @@
   // ---------- 시작 ----------
   function boot() {
     api('GET', '/v1/me').then(function (d) {
-      ME = { loggedIn: !!d.loggedIn, user: d.user || null };
+      ME = { loggedIn: !!d.loggedIn, user: d.user || null, providers: d.providers || [] };
       var a = document.getElementById('hm-acct'); if (a) a.remove(); var l = document.getElementById('hm-login'); if (l) l.remove();
       head();
       document.querySelectorAll('section.cm').forEach(function (b) { if (b._who) b._who(); });
-      if (/[?&]login=ok/.test(location.search)) { E('login-ok'); if (ME.loggedIn && !ME.user && location.pathname !== '/me/') { location.href = '/me/?setup=1'; return; } }
+      if (/[?&]login=ok/.test(location.search)) { E('login-ok'); if (ME.loggedIn && !ME.user && location.pathname !== '/me/') { location.href = '/me/?setup=1&back=' + encodeURIComponent(here()); return; } }
       if (ME.user) {
         // 이 기기에만 있던 저장·기록을 계정으로 합친 뒤 계정 것을 쓴다
         var ops = saves.map(function (x) { return { op: 'save', item: x }; }).concat(hist.slice(0, 20).reverse().map(function (x) { return { op: 'hist', item: x }; }));
