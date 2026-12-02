@@ -1586,5 +1586,200 @@
    "아스타잔틴",
    "하루 9mg"
   ]
+ },
+ "protein-strength-story": {
+  "title": "단백질 함량이 적힌 단백질 파우더",
+  "point": "근력 운동을 6주 넘게 하면서 단백질을 보충한 사람들이 근육과 다리 힘이 더 늘었습니다",
+  "checks": [
+   "1회 섭취량에 단백질이 몇 g인지",
+   "원재료명이 유청인지 식물성 단백질인지",
+   "근력 운동과 함께"
+  ],
+  "items": [
+   {
+    "name": "가든오브라이프 유기농 프로틴 초콜릿맛, 600g, 1개",
+    "url": "https://link.coupang.com/a/fhkZjJcXJc",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   },
+   {
+    "name": "가든오브라이프 로우 프로틴 포뮬러, 560g, 1개",
+    "url": "https://link.coupang.com/a/fhk1AfFpbU",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   },
+   {
+    "name": "가든오브라이프 유기농 프로틴 오리지널, 480g, 1개",
+    "url": "https://link.coupang.com/a/fhk2oUZ3aC",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   },
+   {
+    "name": "쏜리서치 웨이 프로틴 아이솔레이트 초콜릿 맛 14.91온스, 422g, 2개",
+    "url": "https://link.coupang.com/a/e8IssRbIBg",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:유청 단백질"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "단백질 보충",
+   "근력 운동과 함께"
+  ],
+  "rule": {
+   "queries": [
+    "유청 단백질 파우더",
+    "식물성 단백질 파우더"
+   ],
+   "all": [
+    "프로틴|단백질|protein|whey"
+   ],
+   "any": [],
+   "not": "강아지|반려|바$| 바 |쿠키|음료|어린이|키즈|유산균|감초|허브|피버퓨|쿨라"
+  }
+ },
+ "magnesium-sleep-story": {
+  "title": "'마그네슘으로서' 함량이 적힌 마그네슘",
+  "point": "잠을 잘 못 이루는 노인이 마그네슘 500mg을 8주 먹었을 때 더 빨리 잠들고 깊게 잤습니다",
+  "checks": [
+   "'마그네슘으로서' 하루 몇 mg인지",
+   "원재료명에 적힌 형태(구연산·글리시네이트·산화)",
+   "콩팥 질환이 있으면 먼저 상담"
+  ],
+  "items": [
+   {
+    "name": "마그네슘 시트르산염 캡슐, 1회 제공량 400mg, 비건 제품, 순하고 흡수율이 뛰어납니다., 120정, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8310111121&itemId=25130509198&vendorItemId=94758192421&traceid=V0-153-c457b2c500a12109&clickBeacon=0a6658f0-ee50-11f1-bc04-0451cee90252%7E3&requestid=20261202215816338009761553&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/W0RpEnOpCY9jERAKW-aYxEletsk5M1sc89kNc5kFqA4feP_MHSJGWIkqfhgtSuAk8Y4nyxvmrY--K1PLAHW-yv_d6zV4jlyQkfhKIE5osevpVSQsXi_ZBpUPBLVvCWmwM_3QBElzRd56WiNkAlx5s9uUyEtONQ2_xzWdACxeM-mAT5UBCEJk0VgFBPpaLqsqRVJCyJQlMddCU7xqdNvzaaty1qlIeNU2zt5J-vwgcWWHLORGs17Un8QpGzd5yy4649RNRuHKQANS9Veu9W7Kf7R1JnHqDg1eBBWn5gPHjzww1xXkO4Ijdnw2-VHET4anfLV0p-ftYSIpxV6xnr3FxDzijnnDxiCYK_qKFXiX2n5ddEzc5KceN_nV2iKZOBj7q5-6KW0j2oiwJ2EHV4fMaeY1nxpyrcz9gNzkuHvHcjl-N_VIsivmvkq-OswG5CmrVreSn6oKilEfBPW3OWuzUos4tcJU2AYJXDkfJKAXTvD5syt5OaFXV8v3tCvbXmQnTrkzkgKXEGGVyWZSdCd2W6awfyOk8j5dwWNk",
+    "price": 65980,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "솔가 마그네슘 비타민 B6 포함 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=7263914074&itemId=18508736649&vendorItemId=90116185088&traceid=V0-153-f9154bd7245abaff&requestid=20261202140627108134680002&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HPWuJo40S6XRxgZeHISgLOnlmYHn3oVzkQ0BhlpPQ8uYidUZrd0Ep3AltuwUt473vZoTbYyaMUcptUHySLkIQM837F9V_l60xxhzFXOZ8ZaCCeNK5gKC-LwxV03FYuCmxppYQ54jzzWQpqgU5mvO9SHR_GgClGNWm8BpNUoyGA7z3xABQgl6Ywi10KedKlTQqomFiSi5KRtvr46PROPSyRc-BmndAqqALH1HWG54hHFfv3d23TNwRnnyHTEZN2aBGF3unNUtOnLmUjOvu-d8QftwLHE5Hpx2peQe058xB5tOBxsph_ktw61CMgfs6tXh80iiKHIyldlPW_cBgED1EwD0YZclJD7RrKoWOeVuDstfBbAcsky2dj7ij421yIPHb9hyyPDlTckqj_d0RAjL8wreHHZM2VSG2zddWc_P2XCBx7TTgCQrxWpG7y62874HClHhXU6wPAUCsL-PnWsgM8UQenREE-yqm79BTpNi-Qw77VuFBNJHe2yxkmsOR9vZLWnxhavPwvprBvNtjshRcuxJPzGb1z4AbelGtBvLMfMNd7-HJA==",
+    "price": 6400,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "닥터스베스트 하이 앱솔션 마그네슘 파우더 400mg 프루트 펀치 맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=25034825628&vendorItemId=92039509252&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/09bUthGRC2y-ReBs0zhumpIxXtb-nq-be-GEpQK-Xm3R8HlilZnsrDpvoxCTxhLwhneLX1L9un_RELwWqhkdBqeyrt3A5LH2maAjsRocbWnSk7l7d_PXarkduH5Eb9m1OLfKHWQl_ld0tgbINGuDP9w_phl3udOcQxRg-RO7ARjy_rlaGha_MvbJ5bWckWdBNLyltrKwSp2ZC4hUReRhh0qwqZ1AR1MEK64C3dnY3Rr2NpUsfvUWvgKNRVOVQ4J_Ss8b6dOAvZBv4V4BSR7H3lcFOBrMg7Mc2TNEyGjVZHgnyfSoRrsz8xN-uQl2eUiN_QvfrXj8VWIKULYEgOrAnI2XtLOD8blKT2XPWoKpQzCV3TV32dELfYtO5htQawlrePHUT5ljOxAY6h7LvT5xfiYGn8Dn7D9-hHk8MtJ9m18YbtAKu0YYaPcXs-vF1IIoROc2iuXQfK6V-XernOiQEWWLuxjwF7jOtqBNx3F4YaQdSaFooviufstzzJvZxMOJvCIbXi5zELxk168DeFdYqKzmsAdYtfwKyhAqe8_FRooxYmyH",
+    "price": 35650,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "2+2 닥터스 베스트 고흡수 마그네슘 분말 과일 펀치 340g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27079031675&vendorItemId=94047301422&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/cjIoiRJeOsVO0_EPcnhyptc_dOmftPy0H1bTmNCdbGMA1-YbaBDOlrCagmAHuTxCtKQmVV2tuzT93C7xiZ5XCXZaEg8VbkWj1O4NFr81Glbmon3DHqu9qGirPmoJXzZtaodsjuspjblrkDZDS5wfc19n-myQ-p8VdGHT3N1bLO7TqhiDNnu1CHOvfC44p3JejFW14ShlvbYaTwWqpRHcpW3_NT7OpYMoEMhlYLw1spUP27XmFLoJrhihhJlzQvcpHXVt7pDJQileB3DhQbPDUiMMrfjj5BBgWZfWFGJB-k9sIT6r_0LQURXZSUs-f_rz4HlXwKIgg4M-ELCBXpx0i31seWzylB8GJxiUC5d1ATKwnB4M9uKwYHzMSRr1zfuNEmmCdmvsVtAF_nwRSEU65PsF7KPUR7WfyPMRwqTRhWty7FI_3utmD1RI9UqyJzekv6EZY4gaIxqExzo7OfSvgAAJi5yU1cyuMvJTOTYOBgotLvLoO6FPtvgxueDyo_QaFZYqPHz4vJZtOyNQkK7-oQUU56lrggUwS_evCiyIafRur5Yf",
+    "price": 189280,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "닥터스 베스트 마그네슘 리시네이트 글리시네이트 킬레이트 과일 펀치 X 3통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27079029142&vendorItemId=94047299418&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/HTwhRl-FnJQReghaHXdr2Pd2-qCdkTtLxDbweAmzdgMNkT4AWPhUGGHQdWU43Zx6ztq-Cc6mdtfITGmdrBedmt4lG1EqvAbdzQE6NdJ1wTJwtj1AlA7Q9y1lLT2l-VeLe0dDboV8crRn3qoHTiur_uUj5BVUYvY5lAEDsFnXspuvbhogL3U-sqtc9fEirVC7xRg5OtCgWnSIt02MEb9LimB-lULVeeEYtr-YQNpvcGCvzgMe8x-2mF9pn4JcASFrWuSR8oWxwFn20pIq6Y5Ls0tOeOBrKrwOHAUquRj4yUDfYoAXBjbl_g98tP4Z6HluVaAFcqT_bfEvZEdCG-vIcYMj5ub0AXsouESYvTLgzm4AyN6vhBt-DV5E1CbuG22nZF3VzxOoTmecMakR0hFQiaw6PnHaO7tQHCfhUbzuWSSgsVKgec3uTfxnucluYT75q0gsFlYQabK3w8PevtAlDxU9BVxq-qrRDWG9fQpdjzD0AMXW_PY4oFjgILL3drlOqhPiLNExJd64LzYQFv261J4ScBPJhVaZr5jDGO0dkLKfJ9Zx9Q==",
+    "price": 142800,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "고흡수 마그네슘 파우더 리시네이트 글리시네이트 킬레이트 12.1온스(340g) 1+1",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=27462080861&vendorItemId=94803719521&traceid=V0-153-6c231a2a469bfadf&requestid=20261130135049775008801104&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/X4PrrhXIeAK_061WXz88Hu7N8TQnKXawPZAEX_X6EGN_lnTc8yvkWTrZzJ1BhJJGGNVUuKZ_t-f3ItjVE8sMsmrFIA4fPmOZ4PyIWlAJ4NgBeRmmeVWbC-3XnePl64SxtUwdC9nsq20jUxBm8o5dyGL0xizBeOKJ3jdJK8RWBR9hDTDmh33hrIhdaDzTcGmm0myYf9ByqzvuHNMVM5ZXrGx527eInQ9Rlg7nZWDP86tVV1Pr576UaveAxAHVmRHw92f-g5VJYtwNzcfOTWGQcq7RR2GqVhBvB3y1u0kFVPusrVvD6bSP1RbjWrZlIIejn-3sR9ufhVYcYQ3LjTK-f0lOZCiYjgMIBjpBfLV8gUTW-0amVW6H07Rv-TUaN-0a2CGpsBUfiYsXcfRsRh6zWDSPRuorMJ21rQyXsPYkPreeceBcm-DMYH1atqvV09DY7EuJF0y3NRQHaQzURRt5IoU6gfk9e1qzfSz0mwQTrh1E7hVeSu97DykPf3TNM-Uiq5NjrOcRiaPGYXTIPZi2EMpuO3uCzcrCs-RIC18h1NeXABhMow==",
+    "price": 85900,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg, 최고의 수면 보조제. 마그네슘 글리시네이트는 흡수율이 높고, 유전자 변형 성분이 없으며, 글루텐 프리입니다., 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8725522212&itemId=28246126128&vendorItemId=95199593690&traceid=V0-153-d881bda7dad66972&clickBeacon=feb65fc0-e862-11f1-82c7-414ff344b7d3%7E3&requestid=20261125085850265269601383&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bvS3n_KksGAdpPF7bgy1m1fkESjUpMR1tJZBjxc5MYtmkCxr87s7_SA_hLVvZKEt1Nvracy2pYZFUp8ADMkjg6a5y7H6W7YOkrCKaPjpG9xt0aTdILKn4gqeE6RNx9niWBDsW-E5GSzBCUx8FvNNNkpjkE5TQzFncwbbaWzbbC_DikRm006LVNvk5GFcVGPV4DjBnbqkYNwQAGejR3d8xqyAIQkQISFSNP4n0SKcVFMgmCsukxOEJiFni3kbUuWg6vujsjNSHSgctjHHQ7faBs524SH5q1u32BLYVwGd-Wa5NUgfVhJFP8pT0DEjuIOwW0TNgDP6xyHzCCAI9EnjucHeRZbW5LFjexrDMRUy2f5S6-t2tTu6HFVsJfjtVk7fFaoRDjvrNq9jcVxSDTCu2XVatXVGkWjf_-no89E_ljwBmc3_LyTDjIah38yZOAJhid8Q5o-0ZyUqhtEedkbDYQuBbxni_h4ww_3NI0Z8lq-z2q62KIktLkLgOLK_E9BTXk_6-EwWL1k9AuLjm-WVs2-VCdENlTmYgAgrLF1-0Th6PCTJcFLEb-NRM9NPVIeyoci2BpSr4hXyBYpuKjoWakZrVg==",
+    "price": 45320,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg, 최고의 수면 보조제. 마그네슘 글리시네이트는 흡수율이 높고, 유전자 변형 성분이 없으며, 글루텐 프리입니다., 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8725522212&itemId=28246126116&vendorItemId=95199593687&traceid=V0-153-d881bda7dad66972&clickBeacon=feb686d0-e862-11f1-acbb-93b9d85913b6%7E3&requestid=20261125085850265269601383&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/CVTqWu-cCuQ3UiQDCZUX3XD7U6OvBiC6u2L5BuaMtYb_U1MzqYzgWC57oMCno89o2CmV1yLdMIpQPffKsbpWkI04hGZWb-ZsuDqPK_RM3QdDj_mCZ0qjzocmZc_5g56H8gLHA1Akj2ulNbQa5l3nNeSW3NCpgBnS8YIczEqTKafGxYfoAZc-Wq5OUk3r7WqzXGNS0GRtBIQzZ8Y04EuXZX28YUD7clRhU3nwJUWiHpKmzBkj8cX47zDd2Aj6ngb0HfXeAsl2DwbCgFy0zUg50EofNJ5196fr7rp2dU_z8aL5d2pgmCXpW8pgChFGNAexfyfVELUWy64ztWGe6Whf1oR-hqiMRUs7OIRyR7sn8iFS3qOGZsp2cSP65xHVpmWh0ErNHWC1jp9JOMlFDg2P9L3rMsvGfBDarVyCgP3CwR_c8a6zTX-K1LQYPlVZjo_8aknl2c81WhXkfgVU-5RF951ODZt9GovmYl7a5TWG5R--W05-KIW-oksZGuymurO2ZwXcatNPDSdTA6TmPZTFVR8AA2xpZXU2B-QiiH5s4QzxY9k4mYA-mKS1bRNPTE6WSkYoTKdIcCsSRVKmyxkIL1g=",
+    "price": 31720,
+    "rocket": false,
+    "src": "mall:magnesium"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "마그네슘",
+   "하루 500mg·8주"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "마그네슘|magnesium"
+   ],
+   "any": [],
+   "not": "강아지|반려|크림|스프레이|오일|젤|어린이|키즈|칼슘"
+  }
+ },
+ "krill-omega3-story": {
+  "title": "EPA·DHA 함량이 적힌 크릴오일 제품",
+  "point": "같은 오메가3 1.1g을 크릴오일로 먹었을 때 피 속 EPA·DHA가 생선기름보다 약 1.5배 더 올랐습니다",
+  "checks": [
+   "크릴오일 총량 말고 EPA+DHA 합이 몇 mg인지",
+   "하루 몇 캡슐로 그 양이 되는지",
+   "갑각류 알레르기가 있으면 피하기"
+  ],
+  "items": [],
+  "guide": null,
+  "og": [
+   "크릴오일",
+   "EPA·DHA 합 보기"
+  ],
+  "rule": {
+   "queries": [
+    "크릴오일",
+    "남극 크릴오일 인지질"
+   ],
+   "all": [
+    "크릴|krill"
+   ],
+   "any": [],
+   "not": "강아지|반려|고양이|펫|분말|가루|어묵"
+  }
+ },
+ "citrulline-exercise-story": {
+  "title": "시트룰린 말레이트 제품",
+  "point": "운동하는 날 시트룰린 말레이트 8g을 한 번 먹은 남성들이 벤치프레스 마지막 세트를 52.92% 더 들었습니다",
+  "checks": [
+   "원재료명이 시트룰린 말레이트(말산염)인지 L-시트룰린인지",
+   "1회 분량에 몇 g이 들었는지",
+   "카페인 등 다른 성분이 섞였는지"
+  ],
+  "items": [],
+  "guide": null,
+  "og": [
+   "시트룰린",
+   "운동 전 8g"
+  ],
+  "rule": {
+   "queries": [
+    "시트룰린 말레이트",
+    "L-시트룰린"
+   ],
+   "all": [
+    "시트룰린|citrulline"
+   ],
+   "any": [],
+   "not": "강아지|반려|크림|화장품|젤리|주스"
+  }
  }
 }
