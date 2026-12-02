@@ -214,7 +214,8 @@
   }
   // ---------- 시작 ----------
   function boot() {
-    api('GET', '/v1/me').then(function (d) {
+    // 12-01 운영자 "네이버 안나와. 해결해": 서버는 NAVER_LIVE 가 아니면 네이버를 숨김 → 건강몰은 nt=1 로 네이버 버튼도 받는다(네이버 앱 검수 전이면 등록된 계정만 로그인됨)
+    api('GET', '/v1/me?nt=1').then(function (d) {
       ME = { loggedIn: !!d.loggedIn, user: d.user || null, providers: d.providers || [] };
       var a = document.getElementById('hm-acct'); if (a) a.remove(); var l = document.getElementById('hm-login'); if (l) l.remove();
       head();
