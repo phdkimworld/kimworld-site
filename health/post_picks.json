@@ -3096,6 +3096,14 @@
     "brand": "Allergy Research Group",
     "form": "캡슐",
     "src": "list:비타민B9"
+   },
+   {
+    "name": "뉴트리돔 캐나다 활성 엽산 메틸 폴레이트 1000mcg 90베지캡슐 5MTHF 임산부 필수템 활성형엽산 캐나다 직구, 6개, 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8925376347&itemId=27380050486&vendorItemId=94345899160&traceid=V0-153-142fb6dc67af1c45&clickBeacon=8b1b7400-eecb-11f1-b238-bc83923bd289%7E3&requestid=20261203124220328099611900&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/fk8tHkfwkWBTN33VftETZUekDCLbvYN9WA-zwkGbGPQW4uw-FX0CEwvOKVeCR2208ISlcY4lTWe2c8OBY48MoSQsgg8Xd9PYboewgSCx1UULiI9bgJgXc1HBn2W0aRFpRAapCPSlvQm-66j99Hs6PNQmuOWHKJzRmpFeUXwIOCrv96UlGpQPHtLaFNr3fGTch4qwxXVHi4-jejtaA8bF8-DigzPgiADaZUQVfo2RQNI2S1sHuzuoO0EUQtDbeJBqTQaNKl0fy2Q3rSvKPlJjiMl5Kx9114P61bGo31x2Ci0MEOjSgo0zg-bxZDNciwi0-KgIFX4pxHbZyBWld83wwe-AhdOH5z9nZsW4Mw5o-9WQaNzFqnxDcbGgxt2LP4PsK3eyxf9vQZgS1HriO4QCXfDO64aNdoY_PXktUIl-W5_huN6_LyutR3hNPUCVfiKvDiGCjeQg2wg7X8iPsAMfrj99aAjxPNJHbga2UgEwVXsy1cv0k-jHGiaLERqj5-qElkmfjRVwEl_KO1BH4h4OvFvq_p0ZMpVR",
+    "price": 159990,
+    "rocket": false,
+    "src": "search:활성 엽산 5-MTHF"
    }
   ],
   "guide": null,
@@ -3111,7 +3119,10 @@
    "any": [
     "활성 엽산|5-MTHF|메틸폴레이트"
    ],
-   "not": "5mg|이노시톨"
+   "not": "5mg|이노시톨",
+   "done": [
+    "활성 엽산 5-MTHF"
+   ]
   }
  },
  "holybasil-stress-test-story": {
