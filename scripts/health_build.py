@@ -925,7 +925,7 @@ def shop_pages(c: dict, cat: dict, w, lastmod: dict, today: str) -> int:
 # ---------- 글 맞춤 제품(12-02 운영자 "딱 그 포스트에서 말한 맥락의 제품들이 나오면 좋겠어") ----------
 PICKS = Path(__file__).resolve().parent.parent / "health/post_picks.json"
 # 12-02 운영자 "그래도 포스트에서 얘기한 맥락과 기준들과 그에 맞는 제품들을 찾아볼 수 있게": 글 맞춤 페이지를 홈 고민 칸·홈 목록·/p/ 목록에서 찾게.
-# 12-03 운영자 "괜찮은거 같으면 몰에 추가하고 알아서 올려": 운동 도구(튜빙밴드 등, kind=tool) 칸 — 영양제 고민 칸과 따로.
+# 12-03 운영자 "괜찮은거 같으면 몰에 추가하고 알아서 올려" + "운동기구 건강보조기구 의료보조기구 등등도 정규 제작에": 기구 글(post_picks kind=tool)은 '운동·건강 도구' 칸 — 영양제 고민 칸과 따로.
 POST_TILE = [(r"^band-|pedometer|foam-?roll", "exercise"), (r"lutein|zeaxanthin|areds|eye", "eye"), (r"omega3|coq10|fish", "heart"), (r"probiotic|gut", "gut"),
              (r"glucosamine|curcumin|collagen|vitd|ca-fe-mg|calcium|joint", "joint"), (r"milk-thistle|liver", "liver"),
              (r"vitamin-c|vitc", "vitamins"), (r"magnesium|mg-", "minerals"), (r"theanine|sleep|gaba", "brain"),
@@ -941,7 +941,7 @@ def post_list() -> list[tuple[str, dict, str]]:
     out = []
     for slug, d in picks.items():
         if re.fullmatch(r"[a-z0-9-]{3,60}", slug) and d.get("items"):
-            out.append((slug, d, next((t for rx, t in POST_TILE if re.search(rx, slug)), "")))
+            out.append((slug, d, "exercise" if d.get("kind") == "tool" else next((t for rx, t in POST_TILE if re.search(rx, slug)), "")))
     return out[::-1]
 
 
@@ -1015,7 +1015,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
             return h.replace('<div class="n">', '<div class="cb">' + "".join(f"<span>✓ {esc(k)}</span>" for k in ok) + '</div><div class="n">', 1) if ok else h
         grid = "".join(_badged(p) for p in d["items"])
         more = (f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else
-                '<p class="cta"><a href="../#t-exercise">운동 도구 전체 보기 ›</a></p>' if d.get("kind") == "tool" else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
+                '<p class="cta"><a href="../#t-exercise">운동·건강 도구 전체 보기 ›</a></p>' if d.get("kind") == "tool" else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
         # 12-02 운영자 "글 링크와 요지가 더 잘 드러나게, 지금은 뭔 소린지 모르겠어": 맨 위에 그 글의 요지(질문·연구·결과·그래서)와 Threads 원글 링크.
         # 같은 페이지로 오는 글이 여럿이면(utm_campaign = 글 이름) 브라우저에서 그 글의 요지로 바꿔 보여 준다.
         sts = sorted([(k, v) for k, v in stories.items() if v.get("pick") == slug or slug in (v.get("also") or [])], key=lambda kv: kv[0] != slug)
@@ -1360,7 +1360,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
              ("liver", "간 건강", "밀크씨슬·글루타치온", ["milk-thistle"]), ("vitamins", "기본 비타민", "멀티·B·C", ["vitamin-c"]),
              ("minerals", "미네랄·근육 경련", "마그네슘·아연", ["magnesium"]), ("brain", "수면·스트레스", "테아닌·가바", []),
              ("men-women", "남성·여성", "쏘팔메토·아르기닌", ["saw-palmetto"]), ("aging", "피로·면역·노화", "홍삼·퀘르세틴", ["red-ginseng"]),
-             ("protein", "운동·단백질", "크레아틴·유청", []), ("exercise", "운동 도구", "튜빙밴드", [])]
+             ("protein", "운동·단백질", "크레아틴·유청", []), ("exercise", "운동·건강 도구", "밴드·만보기·혈압계", [])]
     gmap = {g["slug"]: g for g in guides}
     sgrp = {gr["slug"]: gr for gr in _groups}
     tiles, tpls = [], []
@@ -1385,7 +1385,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
             for _s, _d, _ in _tp:
                 k_ = _d.get("kw") or _d["title"]
                 if k_ not in ks:
-                    ks.append(k_); tpls.append(f'<template data-k="{esc(t)}|{esc(k_)}" data-nt="아픈 곳이 있거나 병원에 다니신다면 운동 전에 의사와 상의하세요. &lt;a href=&quot;p/{_s}/&quot;&gt;글에서 말한 기준 보기 ›&lt;/a&gt;">{cards(_d["items"][:6])}</template>')
+                    ks.append(k_); tpls.append(f'<template data-k="{esc(t)}|{esc(k_)}" data-nt="{esc(_d.get("tile_note") or "아픈 곳이 있거나 병원에 다니신다면 운동 전에 의사와 상의하세요.")} &lt;a href=&quot;p/{_s}/&quot;&gt;글에서 말한 기준 보기 ›&lt;/a&gt;">{cards(_d["items"][:6])}</template>')
         if _tp:
             tpls.append(f'<template data-p="{t}"><p>김박사 글에서 말한 기준으로 고르기</p><div class="pks">{"".join(post_link(*x[:2]) for x in _tp)}</div></template>')
         if ks:
@@ -1452,7 +1452,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     _pl = post_list()
     if _pl:
         _lab = {"eye": "눈", "heart": "혈관·혈행", "gut": "장·소화", "joint": "관절·뼈", "liver": "간 건강", "vitamins": "기본 비타민", "minerals": "미네랄",
-                "brain": "수면·스트레스", "men-women": "남성·여성", "aging": "피로·면역·노화", "protein": "운동·단백질", "exercise": "운동 도구", "": "그 밖의 글"}
+                "brain": "수면·스트레스", "men-women": "남성·여성", "aging": "피로·면역·노화", "protein": "운동·단백질", "exercise": "운동·건강 도구", "": "그 밖의 글"}
         _body = ('<p class="crumb"><a href="../">홈</a> › 글 기준으로 고르기</p><h1 class="t">김박사 글 기준으로 고르기</h1>'
                  '<p class="lead">Threads 글에서 말씀드린 연구 조건(성분·하루 양·형태)을 기준으로 정리하고, 그 기준에 맞는 제품만 모았습니다.</p>')
         for k, v in _lab.items():

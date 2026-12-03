@@ -3567,5 +3567,92 @@
     "루테인 지아잔틴 20mg"
    ]
   }
+ },
+ "pedometer-goal-story": {
+  "title": "만보기, 목표 걸음을 정하면",
+  "point": "걸음 수가 바로 보이는 만보기",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "걸음 수가 숫자로 보이는 디지털 만보기",
+    "rx": "디지털"
+   },
+   {
+    "k": "연구 조건",
+    "v": "26편 2,767명(평균 49세, 85% 여성), 평균 18주",
+    "rx": ""
+   },
+   {
+    "k": "연구에서 갈린 것",
+    "v": "하루 목표 걸음(예: 10,000보)을 정했는지",
+    "rx": ""
+   }
+  ],
+  "note": "폰을 흔들어 걸음 수를 올리는 기계는 넣지 않았습니다.",
+  "items": [
+   {
+    "name": "[29g 초경량]비라미 디지털 방수 만보기 손목 시계, 1개, 시크 블랙",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9678644602&itemId=28941210517&vendorItemId=95900592828&traceid=V0-153-179926abd9f524e4&clickBeacon=d5f7f910-eedc-11f1-876c-642bdae7ca8b%7E3&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/v5s8SsQa4-ODSqDbv_hGSAt0na3iwjHBYzqcgRBYy22u0dY0Ae_tHjF4BvL9pztvdYcWAF3TFNE3E9mnGVF-G4u5LBcHrSV3WkTweM5kgclNtfFpelXgHlcuOF3buECW9tfXmK8kxbKH1rLSjtKbgaj25AKB5wgtKe0HMWxktcCQx3OuQhom7nLNrLZv4Y140Z3BVMkA6E4YnSXVTjRTz5XoKuC1AihAPEQCnFOpw2sEOCWKviDjvuEAB-38XtJ4plWlw5Lipn3jxOpk8R3QTv7VJr4CppN347urV7cLbPdnQ9Lk2HQUr_BPmv7unafGGpRo0jakPFTq36ch2e3oE3ZfhZ99wt-qa814LSFs3jIaqAodpdxBCx5jleZqtsNB6rWCQ5iyc-YEdWevPcnEmB5m6HUB5FhGjOSB5vO8J47bnDHNTTXEIj9U-Ys5H9Z9uEEZxF9lQcbhpI7Qhsy1bMvERiGqWYpPJnnsTmUhyp_LoX--Eun6CYUnxlxzrUln8gSSe7d7JGLkBpXN73C5_Pz1D44AE-r5SZ2VUklr51UzYvUejwLDN5smp_wmWW9B-qBneQcZVIaf9nBh3KK4gfsYxgsVdUtPaqBZ6g==",
+    "price": 12800,
+    "rocket": true,
+    "src": "device:만보기"
+   },
+   {
+    "name": "하네르 디지털 클립 만보기, 노블화이트, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8719292118&itemId=25796547423&vendorItemId=95182655047&traceid=V0-153-1b645e7649e377e6&clickBeacon=d5f7f910-eedc-11f1-8031-7d359ad76fc7%7E3&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Q5qGk3cZnH9lKOfQQyoFOp-XSy-wK70CimS8UrE5lFN0htVUdHs3V_FkkBTZ_wsiIFGObdIJJ29SN1wbko3XhiQbhgjGYy0mahmXJUqLFf0rjxlrkczgABMvq0o8WAG32gipFm6skeI24Lf0GoCOQJDM5ue0X3xDkOMC7SYz6szomgsoY7ajEN4NOvKPuIbDCcH-szUAXfWH05a-H3jqb43FeRitucMmGFCmSI1sF5PTPJIcpX4ze__PlaM1EftfNfg4NQFlprcLsLS2FoWGgQ5782z3-x6uslskVmfAiYpK7PYFpvNOzZTo6sJpOXNQff4_4VHEOGWExgSOjiqOFUp-2V0CYOpux1UknuXsisvhcLP2hBoLyvzRZSWQ0RQ2wLB1TT_HZKc55CyASKOsQLOaEbutuBTPRXs1-AH_k3_L_MmFkW4iUfbW4R94Mi2De7-ZYxd-TM1Vkr2DmUMwX-q-H_k4ZsyNzpKyGxTcl8Q8CQzLBHxUyzrnJSYWqdxU4OxKVVvQk0nKttHZfHpBnWYnLaPX4Uk7a6yEDkII4NpputT0exLOqqR91_mU43frwGMIR7aXiY5Tb1o30e9-75ME98d_D3qoQr12j6XPsCMFI4I4vKGKhl4-Pvjw7QawJQM71jcz_daBCKSPlQ==",
+    "price": 5000,
+    "rocket": true,
+    "src": "device:만보기"
+   },
+   {
+    "name": "클립형 디지털 만보기 운동용품 미니 만보계",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6322507761&itemId=21142889855&vendorItemId=96432360993&traceid=V0-153-fdef76ac4c6f5ed9&requestid=20261203144607437088874513&token=31850C%7CMIXED&tcsa-1&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/krzSlS8enOxA5v0zkrGq_QSF27q3d-xBH5KyKQNlA7kcnEGWkuSlWZkfEDGP2fjfM4nT-PtU-nuZ1KhCtZDEKvOAQ0nthmxx_QGzUZfzSMzEUMRub7IxuWErwXA9oCEozyxCejG03UaYBOy5NZfjgsz36-nfMEUBRcEValzntd0svVXt0bI9eMzc_-2PwAkxRy021H0d5IJzCrTVJ5s4YpUxXnu-t4SPORyp2gNShoMIB84W1LuLZZ_LBebS5CTsr1jLPxJz6JI4KPKwqjykUSFYQVnsmg8EWpDIiNKTdus8Qo1ZvJeK3a_YHcSqwH1-1y3mnK-dj6na2UDRUnFkLdOyhOsZUTtrMBjVMpJkMo6qssoNw5LsQRVw2zJtNTolx1TDD1wQCvUXC5AwPLcT_AvkNMgOx-WRWgKV_VRpaa-pNqoYiLermGNi0BHYhqWIBMaS-A88AFZZrgJw8_SUOIge1C3p8A7PPjTpLYIlPZAlPvwxfoxJIQO1m0FpdOsxYdoo_2lQcUxO0929_g3W1_QTe8oQHfm5JBDCeog9Eucce_7GxWLlWXiIOlH5k_bzi6gK6IiAoq-aEXvZz5rhMTDrK3OuZQgbHMfn7ye_0mzIttTB8Qy7",
+    "price": 1840,
+    "rocket": false,
+    "src": "device:만보기"
+   },
+   {
+    "name": "야마사 센서타일 TH-110 만보계 블랙, 단일상품, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8502816959&itemId=5212588380&vendorItemId=87019544155&traceid=V0-153-fb16deb4f80e042b&clickBeacon=d5f7f910-eedc-11f1-9679-fa7e4a3799cc%7E3&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Pl2xrZmhKFrB2OmfPvNcqg0AjPfB-_AN2Uc34I1h2RBdBSMBKpFzawn0YUYrvWyu6cJpQaCZgPvTJLXjMuX37YHEwCbJQ36srphvAuKLxIJ1QSXVqu3knRTIWL1xr72XK-4LPBInEYEKKrgtKNttoJsIqtrMAEAKZ7gUJbmt8w6ddT2Xy9AgHDqtndRn1ggBU_Wmye4WP7_rkTc0PaoLi5_fA3bzUX8imtZFthw2W2rPL-XY0kvak79JQ088L7YStFYTk5-6eRcGwBZURNddgQTc-CG0aEizojqCxTAsOeVy4HtahXaOEdPeJkUoY9hpDBu2NTQcx2LxmH5zz9ayV-E-my8dvWabZEqtPESym9lMYiYhAFAOMnIL5tmCEAyNw-lzooHtwU_hcmfBoYrCxE7bZfyIMGU06Hr88Yv7ADADVhu8UnsCUQ8tRWXcHLw_lWE_Y_IT19f9zgSqKDha_7UmuOm7wS4KAdauZVdOqmiG5tl6esYyDt-GmrrFePxhl_fYyakka_wkmM9HU7DmmacO0ExurNHQJqa4Z4SM_HzRx9loW2DmPOci8aN4OnPOJegDUEMVEyOdEpqpIvsCwgMVvFbDRJyvqG2K9Vk=",
+    "price": 11470,
+    "rocket": false,
+    "src": "device:만보기"
+   },
+   {
+    "name": "하네르 디지털 클립 만보기",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7654594024&itemId=21606861126&vendorItemId=90012154118&traceid=V0-153-00c688822cb6e824&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/2LaavnwcnAXDd9m72O5WEeG1-YD9n9IOetbSRsKOTTMAhS4SYwIXqejxDzSAN96jIZx1Xde9_04rWL_rMrCf7bRx1RoHCR31kFb-g8XOwR0N6xzlxzQiUfX78h55vAiijdmLo41t6yaQf5It0uQ0giQxyt4r9CZC3D7y3OQ17IO8vGXg7O3jXgohAJAY8_BkcY544w_oxBbwrD0zYKtR2vxiiSUXHZnDKh2tivvE5TYnfNtG2IrnPpLj8Od4x8PTJpLQNe0lJ8ZnAAzdHwUy4VvrPGzavb59m5p5qWtFRkEu874bN5H77T38gaWVBLhQWZI0DlcN_m8ikTTAAOdsILM38Hh6Do_U_aqn2-ax7xLvyXM90z3tB7WFFyxuULLDp-s2_BNIAUecjzA9Og_PGt31af_dI7x9uUP7RYo_pebheUanN41ny80cakmMwC2n5am5ShVSQkzqAmy2lxSuAIJlAVH-dZRAdluvjPMx0DbbcVcZm95ahPe3PuZGP8d-HqeqsZruE-Y08x6hDXJyQu5oiIeJSPkvyNl2KD80jNFHmHW_IgaW3pkdvxXREq4JItfnUdSzUPNRFydPGF5SE9IYTVPsJPK7Lx4dt3SGiwNaYpNwI5s4UA==",
+    "price": 5950,
+    "rocket": true,
+    "src": "device:만보기"
+   },
+   {
+    "name": "하네르 디지털 클립 만보기",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7654594024&itemId=24659370557&vendorItemId=90290052922&traceid=V0-153-00c688822cb6e824&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/sevCjpw6afw9Cv_QsY-YbtvI5H5chFynP-UrttMRaRbeQ5Rl5rVMJgwP3C3ESFkZBKjdOmVqACwBRjpE36tns6g9mMppp0WAbFWyhvuy6IIym74jKGVXrQZUQOCBOt2IQYVV-QUHrEMslhAVq9we6SiScbU2P-HF5YLXI-gnXnhR60OPTaHAofW0j3NRhHMvQVEozDFB3Gi6vAaINohKJ61349C0i4rle5YjUURqrpm1SAU1J_aD32jgW1Ig_h7jYZzwgizXSNwP327e6uAe2G_pl1oxNz-9uDYGkg5fKxa42_m8C85LtvjdROxAHd7Yl5qQoSMU0eBJQCZY75D9UBLDtjZAlNfjHP0wDuyHZiZCnB_n9mpLWZ2C7CsY1UIti4IqOUWG7UMPW-CEq-PqsFCLYtnhOWDETAwHMqFuiffic4MOeKd9A4i2iYhI72_j5qvlN68cQNx29d668cQS9x2mUaYAxhmSIs6XQUpLpNuIyUXXKT8e95e81aL2eh5DiD0rCUaotriSZRYEUnrwOpe2fe5hNc0rueC16RX0FVWCUb0Z-2lF8n0CUw51TBImy0eKdYVSxbxrn6T7mjmUpheRhagpxYfusvAbW-PRlgvIqE-EJxa-",
+    "price": 5950,
+    "rocket": true,
+    "src": "device:만보기"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "만보기",
+   "하루 2,491보"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "만보기|만보계"
+   ],
+   "any": [],
+   "not": "위시|1840"
+  },
+  "kind": "tool",
+  "kw": "만보기"
  }
 }

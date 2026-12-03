@@ -855,6 +855,13 @@ check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
 
+# 12-03 운영자 "운동기구 건강보조기구 의료보조기구 등등도 정규 제작에": 기구 글(kind=tool)은 슬러그와 상관없이 '운동·건강 도구' 칸
+import health_build as _hb
+_tl = {s_: t_ for s_, d_, t_ in _hb.post_list()}
+check(all(_tl.get(k) == "exercise" for k, v in _pp.items() if v.get("kind") == "tool" and v.get("items")) and any(v.get("kind") == "tool" for v in _pp.values()),
+      "기구 맞춤 페이지는 '운동·건강 도구' 칸")
+check(all(_tl.get(k) != "exercise" for k, v in _pp.items() if v.get("kind") != "tool" and v.get("items")), "영양제 맞춤 페이지는 기구 칸에 섞이지 않음")
+
 print()
 if FAILS:
     print(f"실패 {len(FAILS)}개")
