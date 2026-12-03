@@ -1,0 +1,49 @@
+name: Coupang orders (구매 실적 → 관리 화면)
+
+# 12-03 운영자 "실제 들어간 후 뭘 샀는지도 중요해. 쿠팡api로 카테고리별 구매 횟수및 액수를 트랙해서 관리탭에 넣어".
+# 지난 30일 주문·취소를 날짜 × 하위 ID × 쿠팡 카테고리 합계로 D1 hm_orders 에 다시 쓴다(scripts/coupang_orders.py).
+# 공개 로그에는 줄 수만. 금액·카테고리는 D1에만 있고 건강몰 관리 화면(운영자 계정)에서만 보인다.
+on:
+  schedule:
+    - cron: "41 19 * * *"   # KST 04:41(배포가 드문 시간, 쿠팡 호출 시간당 10회 공용)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: coupang-orders
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+      COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - run: pip install -q pyyaml
+      - name: Fetch Coupang reports
+        run: OUT=.cache/orders.sql python scripts/coupang_orders.py
+      - name: Write D1
+        working-directory: worker
+        run: |
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || { echo "::error title=D1::Cloudflare 비밀값 없음"; exit 1; }
+          W="npx --yes wrangler@3.99.0"
+          ID=$($W d1 list --json | jq -r '.[] | select(.name=="kimworld") | .uuid' | head -1)
+          test -n "$ID"
+          sed -i "s/__D1_ID__/$ID/" wrangler.toml
+          $W d1 execute kimworld --remote --file ../.cache/orders.sql > /dev/null 2> ../.cache/e.txt || { echo "::error title=D1::쓰기 실패: $(head -c 200 ../.cache/e.txt | tr '\n' ' ')"; exit 1; }
+          echo "::notice title=D1::hm_orders 다시 씀"

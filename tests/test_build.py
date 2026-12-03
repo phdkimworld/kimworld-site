@@ -873,6 +873,24 @@ check('id="fdq"' in _fb and len(_ix) == len(_hb.post_list()), "홈 찾기 상자
 _miss = [s_ for s_, d_, _ in _hb.post_list() if not any(x["u"] == f"p/{s_}/" and all(_nz(t) in _nz(x["t"] + " " + x["w"]) for t in _hb.find_q(d_).split()) for x in _ix)]
 check(not _miss, f"영상에서 안내할 찾는 말(find_q)로 자기 페이지가 찾아짐 {_miss[:3]}")
 
+# 12-03 운영자 "4번은 전환율이 높은 브랜드가 있으면 먼저 올리고 정보가 없을땐 가격 낮은순 노출"
+_oi = [{"name": "나우푸드 A", "price": 30000}, {"name": "솔가 B", "price": 50000}, {"name": "C", "price": 10000}, {"name": "D", "price": 0}]
+check([p["name"] for p in _hb.order_items(_oi, [])] == ["C", "나우푸드 A", "솔가 B", "D"], "맞춤 페이지: 브랜드 정보 없으면 가격 낮은 순(가격 없는 것 맨 뒤)")
+check([p["name"] for p in _hb.order_items(_oi, ["솔가"])] == ["솔가 B", "C", "나우푸드 A", "D"], "맞춤 페이지: 전환율 높은 브랜드 먼저")
+# 12-03 운영자 "쿠팡api로 카테고리별 구매 횟수및 액수를 트랙해서 관리탭에 넣어"
+import coupang_orders as _co
+_ag = _co.aggregate([{"date": "20261201", "subId": "HMomega", "categoryName": "건강식품", "quantity": 2, "gmv": 30000, "commission": 900},
+                     {"date": "20261201", "subId": "hmomega", "categoryName": "건강식품", "gmv": 10000, "commission": 300}],
+                    [{"date": "20261201", "subId": "hmomega", "categoryName": "건강식품", "gmv": -10000}])
+_v = _ag.get(("2026-12-01", "hmomega", "건강식품"), {})
+check(_v.get("orders") == 2 and _v.get("qty") == 3 and _v.get("gmv") == 40000 and _v.get("cancels") == 1 and _v.get("cancel_gmv") == 10000, "쿠팡 구매 실적: 날짜·하위 ID·카테고리별 합계")
+_sq = _co.to_sql({("2026-12-01", "x'y", "a"): {**_v}}, "2026-11-03")
+check(_sq.startswith("DELETE FROM hm_orders WHERE day >= '2026-11-03';") and "'x''y'" in _sq and "productName" not in _sq, "쿠팡 구매 실적: 30일 칸 다시 쓰기, 따옴표 막음")
+_mt = (SRC / "scripts/health_build.py").read_text(encoding="utf-8")
+check("localStorage.setItem('hm_nt','1')" in _mt and "구매(쿠팡 실적" in _mt, "관리 화면: 연 브라우저는 집계 제외 + 구매 실적 칸")
+_wk = (SRC / "worker/src/index.js").read_text(encoding="utf-8")
+check('"hmall:operator"' in _wk and "FROM hm_orders" in _wk, "워커: 운영자 방문 제외, 관리 화면에 구매 실적")
+
 print()
 if FAILS:
     print(f"실패 {len(FAILS)}개")

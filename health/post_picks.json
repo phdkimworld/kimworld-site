@@ -3825,5 +3825,99 @@
   },
   "kind": "food",
   "kw": "플레인 요거트"
+ },
+ "menopause-weights-story": {
+  "title": "손에 드는 아령, 한 쌍으로",
+  "point": "12주 근력 운동(주 3번, 동작 5가지)을 한 폐경 후 여성은 근육이 1.2~1.4kg 늘었습니다. 시작은 두 개 한 쌍, 무게가 kg으로 적힌 아령입니다.",
+  "crit": [
+   {
+    "k": "개수",
+    "v": "두 개 한 쌍",
+    "rx": "2개|2p"
+   },
+   {
+    "k": "무게 표시",
+    "v": "kg으로 적힌 것",
+    "rx": "\\d(\\.\\d)? ?kg"
+   },
+   {
+    "k": "손잡이",
+    "v": "미끄럼 방지",
+    "rx": "논슬립|네오프렌|그립"
+   },
+   {
+    "k": "연구 조건",
+    "v": "주 3번 근력 운동과 함께",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "아리프 네오프렌 선인장 아령, 1kg, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6465787707&itemId=14486405295&vendorItemId=81729611548&traceid=V0-153-a7deef0152428974&clickBeacon=53a436d0-eedd-11f1-ba6c-51468e281139%7E3&requestid=20261203144938289172084987&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/f-TcR45sePC72vt7f8o4GA70wEaibojNYBV867bolTMJg64SnaNjpNz7iad2m_YjzrmKWCRiq6LpWTneVy8cyyLtJuyC3aqxLn4XuB2A9JcoSjYdZGAUIYxciE_jKboFrj4CwSFMFgkJrA59yI4h7meFEjTMBHoLkEGDRunfqvPrf4r9YzRlsTTdraKNbOR3FeFuhL5ASknQW3QLKuM84PEwgVXI0N2oYRRmp0RWTUyR6-zSbQLNQbVYmS321vhC9vIuHowTvbPIu9UGhzYKO_OqJzJNVBARkZQWUYJaruDdA3dYJ8vnO_tnvqhfcFyYXJJ-DU3Mk-FY0b1PkBFdatFW1OMUcdApklYLT3wutp5rK5ulyHGuo5-Hx3mzxf5lDFRo-DhEZoT2LNX8-aivgAk5h2XK3F5uKFM69rWqfh1PLp-SVUXE5V6ERb0xn_f75gOAsJ-4-tAm6mbgw5erNaMIXEJU0z95LpNZaiK5JG0b7ft5l4Vq3wvKFdXSAfzcZ4EEfSN40cAH8M1IIA0EMu_5rG5_ST5AfQqX8baTUORG2wfo_c-gVDrwRf1wACkqX0fOrfaE7JqAo-1c",
+    "price": 8400,
+    "rocket": true,
+    "src": "device:아령 1kg"
+   },
+   {
+    "name": "아리프 네오프렌 선인장 아령, 1.5kg, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6465787707&itemId=14092714472&vendorItemId=81339893121&traceid=V0-153-a7deef0152428974&clickBeacon=53a436d0-eedd-11f1-a444-7dd8e9cafc66%7E3&requestid=20261203144938289172084987&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/TLeUxnB34cuuJ6dfTFVTFjfhEQPdaC2E011TEezNvd2vIYuRqC-APQTtGOW5OPzfFvUt77BDw6hyCfhDwoRPNFuvx-ab_wghKdIBUj80Jf5FHebM8uIDVu0WKqfjHkXWtvOMsp6y3zIkCqEsoc40jijnBgo-2roWQGLKaqlILQxLaThLkhnyjjwI_Vc3gKtQRpdNO9hM9kc0k1-PIRtdxp01oxxHX0Ks3xu_bjUpQ_wH4UKlQ_a1KRfq2BGu7pF3EG4d0qhTJtYZh6noGRnFonKwlcSsZIP0L4StYkaNJ62KQeck1QE01Zeh8sspYaJB52dKjyrGsvuHfEXsNN2qcRgtDQrR5u6M5hEHB0QJb4PsyzEhJ6hEk6qUPvWrhPjRQf_l19NYmI6nCkis2SuBhckU_wIbVB1lHB_olHYx6xqmpB-1BwPF6eXM4UUd3PaXZjBqe0aj2_57B5dZCb2PK1-Qw-0xpA20pRjrNQ_HwdD3iTFAxqN11Jm-HAmDjxK1k0CRLyHzz2wFc8FDku60EVTTvw-A8QBaE76tcNHiYTyGJa2I8tFnyn9uuHXewGAzj_4u6tYfWV3Zkg==",
+    "price": 11800,
+    "rocket": true,
+    "src": "device:아령 1kg"
+   },
+   {
+    "name": "피테코 플로우 덤벨 네오프렌 논슬립 아령, 2개, 1kg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9322834177&itemId=27634016969&vendorItemId=95389812982&traceid=V0-153-c04f40de63a0341a&clickBeacon=53a436d0-eedd-11f1-bb31-2dfb61ef4f97%7E3&requestid=20261203144938289172084987&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/VjkPa6Lr3zE5zhCVVrcb79KGYVLTFCJYDEJFXZvBEWgREcJCIyVfjNOnZ0Od5L3mzwI78Z4Jjw2D0OXIVTDxquIcIH9WgX-rESYS7M3CYPJTWn_VSRLwuFhdk-dXi-ft2cP_7p_Ul7HYvZTFVxd2vuL9mhlUmctUJpR6VXVkLSFVULL7Y4tBh5XyYnwGHc8kYelOo0ymnNUv7rl5F8UgAGy71otIIH_-qM5ZedxqetX1R6vFcEGnsoJ-l3cYThRQJDQpE3noHgM8Hy_KWiYYCiXqHXAycOy10yeL03bOprIz3f9-edcfoff8E4x8a_5SDm0EDHQdaFaLP06rH7ODrjMeqgaKWwhOuUzC1mVz1iAtrk7vwNLpIoySbxdpO7dUhn3tCGpWfVQvi32Erp6ggxAXzlTHvcmAGzT1Na3H2aJQ30DhxF3SF8Fe9Bu8ay4y15mlf2B7aW2p_rPJ5eEv9YrDakozz3DziiQRaKLhDHcV77N1AwuQinPOM3UIoIMXnl-K6kRk6aL1mC2c9Uh_OdvipKAbkvJ__3aJmFrfiAgIUxm3Pj6aQoqKNDhtsGxYCCBpLDwHZrSLSi2pHMlhi7cWlY3Fkgb0L8nZ",
+    "price": 11900,
+    "rocket": false,
+    "src": "device:아령 1kg"
+   },
+   {
+    "name": "홈트러브 네오프렌 그립형 덤벨, 2개, 1kg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9637232259&itemId=28792684954&vendorItemId=96009243282&traceid=V0-153-949c9a7d8e28f067&clickBeacon=53a436d0-eedd-11f1-8dc5-f9c4150381be%7E3&requestid=20261203144938289172084987&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/5OkJFn0bfa3rzJ6k5JaQm3WfJfXdc6n-LceiEWJ3Ija5lXLANMvCnBU3JyRf-kNBTeiqL9RlyVP0TNUsdXN7V9doOvzmkgzOp-3f1Cl_v166X3Ne8nYgCBT3tK0hKVbjHav4417JSsIn2A0DkyxXzBDK_gw7I_bMXTDDNaWie1L-KnwQGkX-23XBaeiX_th6YT915IgC5RN__-mgE06VYlg-D-Gjos2fgB4yX3V90t7wvF8LZTG-3VjwNG1EiSUFTouX53856EGjAFG_wrWRk5IR0ZLj39o3TpQ5HOhk-Kftwe_wdyRP9ZGRtw8WQiYEaLYDDNE2ejXHIJe6P1J_QFs1JfLMRAFe82jnFDOrwnU5x7Rjw98dkHfnwQa_exLNI4ss_M5vvH87XQl8V1j7XlqjTwECxuMuAvMwdNXTeQllAO7_fZyCRRCyxEiVszXcKGonMgRqOYnh3pmB6VD_TXm1JnsBa9WhKcQeWIqSEVncuf9G6x2GvLh2iSvKvVA_BMFPZ3suJH42ceNeQ052qzkWIoew6_TkaB744KhsJtXnV9yGqkr0-HxmbTWaJovJOVvruC98Uss5hX0FaKsnKafHTfdFGyGhr9E1LIY=",
+    "price": 14800,
+    "rocket": false,
+    "src": "device:아령 1kg"
+   },
+   {
+    "name": "아리프 냄새없는 PEV 헥사곤 덤벨, 1kg, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7487750539&itemId=19573686125&vendorItemId=86681418290&traceid=V0-153-89a1f2bbe3fa4f4e&clickBeacon=53a45de0-eedd-11f1-af82-80d61ed854e0%7E3&requestid=20261203144938289172084987&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/0sTZA5FXpiloxxgN0uvciQ63-6MG8KUvu4K4TY1jvJGMhdnK4Gvejg6fYL1Dmy_b4JCWbrOTX-NfwfhsNZ1cXrAb4mPJCOJKXEjI1_CDKPspt5d0MGxxktWg8hsl9V1gLLsJuhL3e0UWXWU54a3W9uDBPW398vZ6-wjKpPZM2l7LDkePHjufiStvo45EOnd1FriBv29tosRvJoJG95Vqc6LCrFNrjZVJqQECVP9iNX838CFjFA_sTl0UBRPVevfCW4Aa5YYfG2qfQezytT1wGPqjK43a0ih2KZKZfYfAzw-7-lCy8sFPEKXICwsyJ2Q8EmwkX795yvERHqjonZwEFzeYH8EHX5PIUtMToWptpLYCAd1G1zSof7lFhSHh6CfhI1SMloLKwsrCtmRRXCX0T9pAKd_ckq9gsny8T_PbLW1QWAdJCGfinXw2tlV2zWMw0zS-DPO1VZU6UHPcj_GZ46HmUvWZryOb753Z0shB0UoiSRP7KH4_RPAXyzlk9MY6EWxsnKWQIJdTjTJubki4IlGddggdkLS8uN-LOWKws2T9lpVxsKPJ4vBtohvmAmeV7gxEcOUH46ZJWe3yIQ==",
+    "price": 9000,
+    "rocket": true,
+    "src": "device:아령 1kg"
+   },
+   {
+    "name": "1kg 아령 2p1 세트 덤벨 무료배송",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8522579625&itemId=16407697840&vendorItemId=83598780870&traceid=V0-153-ed0e09e899d6482d&requestid=20261203144938289172084987&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/Ww9KgUVJaHEYukPjW8fU8LWitWoLximC3tfJ_M-JUnwKPV5Xgz9GkHigMq0hDj0JI_jg54FBGF5Us2mU_37d0VH6t8LEsHTItE4wJMaJkLNdI0fjpMSRpxJPBTCw1nIRhJgwrPozygmHdQL3SfMQIsBpqX6rKPYT5ST5jqM94ff-CpiKoHZ5lTf-3QFq6TJ09CKHi3nLoc96lf6KWSPWFO1p681wTp_MIJ8DoFKYQzILBdTTe99-QALZvmpHMDp5XRLHNpDJM_2fP2OnwrFy-JPMg2gZmTxfGufdyOF91kKuGm_AzTlRd4hqZmnRBXRdUcio2Co7pczg2xouyBWLeP6SdQ5HKjj_D6r8hm9BQVILC1Wd-7x1p20yaBoe0i2RMFFABehrHLv45f6eTFiKJBdCaYvn3naElxTRAAYU3RLOVj8zcE4nLMIXZpPEE1wvsBPiQoDljnVxkQctK13iY87Rztm_9tZwr2JiG_2xZNGBzvGmUxiAVwhZFPzBtKwQDV2EcvtkhonG43LTQQW7q9cJ69JqQOpEzI2VJy8tepZO5IRGBYlDnI69TMAtOXHlM621OwLKvhEVDa5iXC3ya8WWJbIohN3IHuZ89uX-FedAAX-sEQs=",
+    "price": 7800,
+    "rocket": false,
+    "src": "device:아령 1kg"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "아령",
+   "한 쌍부터"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "\\d(\\.\\d)? ?kg",
+    "2개|2p"
+   ],
+   "any": [
+    "아령|덤벨"
+   ],
+   "not": ""
+  },
+  "kind": "tool",
+  "kw": "아령 1kg"
  }
 }

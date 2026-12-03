@@ -356,6 +356,13 @@ function quickSrc(src) {
   if (src === "direct") return "direct";
   return "other";
 }
+// 12-03 운영자 "운영자 트래픽 제외": 운영자 계정이 확인된 그날의 IP 해시(ih)를 표시해 두고, 그 IP의 건강몰 방문은 집계하지 않는다(ih 가 날마다 바뀌어 하루만 통함)
+function markOp(db, ih, now) {
+  return db.prepare("INSERT INTO rate (k, n, exp) VALUES (?, 1, ?) ON CONFLICT(k) DO UPDATE SET exp = excluded.exp").bind(`opip|${ih}`, now + 864e5).run().catch(() => {});
+}
+async function isOp(db, ih, now) {
+  return !!(await db.prepare("SELECT 1 AS y FROM rate WHERE k = ? AND exp > ?").bind(`opip|${ih}`, now).first());
+}
 function countBot(db, today, why) {
   return db.prepare("INSERT INTO an_bot (day, why, n) VALUES (?, ?, 1) ON CONFLICT(day, why) DO UPDATE SET n = n + 1").bind(today, why).run().catch(() => {});
 }
@@ -824,15 +831,26 @@ export default {
         const me = session ? await userByActor(db, actor) : null;
         const own = !!me && !!(await db.prepare("SELECT 1 AS y FROM owners WHERE uid = ?").bind(me.id).first());
         if (!own) return json(req, { error: "owner" }, 403, { "Cache-Control": "no-store" });
+        await markOp(db, ih, now);
         const days = Math.max(1, Math.min(90, parseInt(url.searchParams.get("days"), 10) || 14));
         const since = kstDay(now - (days - 1) * 864e5), prevSince = kstDay(now - (2 * days - 1) * 864e5);
+        // 12-03 쿠팡 구매 실적(coupang-orders.yml → hm_orders): 쿠팡 카테고리별·하위 ID별·날짜별 주문·금액. 실적은 하루 늦게 채워진다
+        const oq = (sql) => db.prepare(sql).bind(since).all().then((r) => r.results || []).catch(() => []);
+        const ordP = Promise.all([
+          oq("SELECT cat, SUM(orders) AS orders, SUM(qty) AS qty, SUM(gmv) AS gmv, SUM(commission) AS commission, SUM(cancels) AS cancels, SUM(cancel_gmv) AS cancel_gmv, SUM(CASE WHEN sub LIKE 'hm%' THEN orders ELSE 0 END) AS hm_orders, SUM(CASE WHEN sub LIKE 'hm%' THEN gmv ELSE 0 END) AS hm_gmv FROM hm_orders WHERE day >= ? GROUP BY cat ORDER BY gmv DESC LIMIT 40"),
+          oq("SELECT sub, SUM(orders) AS orders, SUM(gmv) AS gmv, SUM(commission) AS commission FROM hm_orders WHERE day >= ? GROUP BY sub ORDER BY gmv DESC LIMIT 40"),
+          oq("SELECT day, SUM(orders) AS orders, SUM(gmv) AS gmv, SUM(commission) AS commission FROM hm_orders WHERE day >= ? GROUP BY day ORDER BY day"),
+          oq("SELECT MAX(day) AS last FROM hm_orders WHERE day >= ?"),
+        ]);
         const [st, mem, cm, cmd] = await Promise.all([
           mallStats(db, since, prevSince),
           db.prepare("SELECT COUNT(*) AS n, SUM(json_array_length(saves)) AS saves FROM hm_user").first(),
           db.prepare("SELECT slug, COUNT(*) AS n, SUM(uid IS NOT NULL) AS named FROM comments WHERE slug LIKE 'h-%' AND status = 'ok' AND created > ? GROUP BY slug ORDER BY n DESC LIMIT 20").bind(now - days * 864e5).all(),
           db.prepare("SELECT COUNT(*) AS n FROM comments WHERE slug LIKE 'h-%' AND status = 'held'").first(),
         ]);
-        return json(req, { days, since, ...st, members: { n: mem?.n || 0, saves: mem?.saves || 0 }, comments: cm.results || [], held: cmd?.n || 0 }, 200, { "Cache-Control": "no-store" });
+        const [oc, os_, od, ol] = await ordP;
+        const orders = { byCat: oc, bySub: os_, byDay: od, last: ol[0]?.last || "" };
+        return json(req, { days, since, ...st, orders, members: { n: mem?.n || 0, saves: mem?.saves || 0 }, comments: cm.results || [], held: cmd?.n || 0 }, 200, { "Cache-Control": "no-store" });
       }
       // ---------- 건강몰 내 기록(저장한 제품·최근 본 것) — 로그인 회원 본인만 ----------
       if (p === "/v1/hm/me" && (req.method === "GET" || req.method === "POST")) {
@@ -879,6 +897,11 @@ export default {
         const KIND = new Set(["coupang", "guide", "youtube", "site", "mall", "other", "ui"]);  // ui = 화면 안 행동(프로필 상자·자가 점검·정렬, 2026-11-24)
         const ks = (Array.isArray(b.k) ? b.k.slice(0, 10) : []).map((x) => ({ k: KIND.has(x?.k) ? x.k : "", sub: /^[a-z0-9_-]{1,30}$/.test(String(x?.sub || "")) ? String(x.sub) : "-" })).filter((x) => x.k);
         if (bot || (a < 2 && !sc && !ks.length)) { if (await allow(db, `bot|${ih}`, 3000, 864e5, now)) await countBot(db, today, `hmall:${bot || "idle"}`); return json(req, { ok: true }); }
+        // 운영자 방문 제외: 화면 표시(op, 관리 화면을 연 브라우저) · 운영자 로그인 · 그날 운영자가 쓴 IP. 합계에는 안 넣고 '제외 수'만 센다
+        let op = b.op === 1;
+        if (!op && session) { const me = await userByActor(db, actor); op = !!me && !!(await db.prepare("SELECT 1 AS y FROM owners WHERE uid = ?").bind(me.id).first()); if (op) await markOp(db, ih, now); }
+        if (!op) op = await isOp(db, ih, now);
+        if (op) { await countBot(db, today, "hmall:operator"); return json(req, { ok: true }); }
         if (!(await allow(db, `mhit|${ih}`, 1500, 864e5, now))) return json(req, { ok: false });
         const eng = b.en ? 1 : 0, coup = ks.filter((x) => x.k === "coupang").length, uiN = ks.filter((x) => x.k === "ui").length;
         // 시청자 프로필(영상의 관심 분야 코드, 사람 정보 아님): 링크 aud= 또는 영상 slug → profile_map. 모르면 '-'
@@ -2016,6 +2039,7 @@ export default {
       if (p === "/v1/admin/whoami" && req.method === "GET") { // 화면이 운영자 여부만 묻는다
         const me = session ? await userByActor(db, actor) : null;
         const own = me ? !!(await db.prepare("SELECT 1 AS y FROM owners WHERE uid = ?").bind(me.id).first()) : false;
+        if (own) await markOp(db, ih, now);
         return json(req, { loggedIn: !!session, user: me ? { id: me.id, nick: me.nick } : null, owner: own }, 200, { "Cache-Control": "no-store" });
       }
 

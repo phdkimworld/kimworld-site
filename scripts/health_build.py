@@ -586,11 +586,16 @@ function tb(h,rows){return '<table class="at"><tr>'+h.map(function(x){return '<t
 var CH={search:'검색',ai:'AI',youtube:'유튜브',social:'SNS',messenger:'메신저',community:'커뮤니티',referral:'다른 사이트',email:'메일',direct:'직접·앱',internal:'내부'};
 function load(){box.textContent='불러오는 중…';fetch(API+'/v1/hm/admin?days='+D,{credentials:'include'}).then(function(r){return r.json().then(function(d){d._s=r.status;return d})}).then(function(d){
 if(d._s===403||d._s===401){box.innerHTML='<p>운영자 계정으로 로그인해야 볼 수 있습니다. <a href="/me/">로그인</a></p>';return}
+try{localStorage.setItem('hm_nt','1')}catch(e){}  // 12-03 운영자 "운영자 트래픽 제외": 관리 화면을 연 브라우저는 몰 집계에서 뺀다(워커도 운영자 로그인·그날 IP를 뺌)
 var H=function(a){return (a||[]).filter(function(x){return x.site==='health'})};
 var t=H(d.totals)[0]||{},pv=H(d.prev)[0]||{},dif=function(a,b){if(!b)return '';var r=Math.round((a-b)*100/b);return ' <small class="'+(r>=0?'up':'dn')+'">'+(r>=0?'▲':'▼')+Math.abs(r)+'%</small>'};
 var html='<div class="kp"><div><small>방문(세션)</small><b>'+f(t.sess)+dif(t.sess,pv.sess)+'</b></div><div><small>쿠팡 클릭</small><b>'+f(t.clicks)+dif(t.clicks,pv.clicks)+'</b></div><div><small>클릭률(클릭/방문)</small><b>'+pc(t.clicks,t.sess)+'</b></div><div><small>참여율·2쪽 이상</small><b>'+pc(t.engaged,t.sess)+' · '+pc(t.deep,t.sess)+'</b></div>'
 +'<div><small>회원(내 목록 쓴 사람)</small><b>'+f(d.members&&d.members.n)+'</b></div><div><small>저장한 제품 합계</small><b>'+f(d.members&&d.members.saves)+'</b></div><div><small>댓글('+D+'일)</small><b>'+f((d.comments||[]).reduce(function(a,x){return a+x.n},0))+'</b></div><div><small>확인 대기 댓글</small><b>'+f(d.held)+'</b></div></div>';
 var dy={};H(d.daily).forEach(function(x){dy[x.day]=x});var days=Object.keys(dy).sort(),mx=Math.max.apply(null,days.map(function(k){return dy[k].sess}).concat([1]));
+var O=d.orders||{},oc=O.byCat||[],os=O.bySub||[],ot=oc.reduce(function(a,x){a.o+=x.orders||0;a.g+=x.gmv||0;a.c+=x.commission||0;a.x+=x.cancels||0;a.ho+=x.hm_orders||0;return a},{o:0,g:0,c:0,x:0,ho:0});
+html+='<h2>구매(쿠팡 실적, 하루 늦게 채워짐'+(O.last?' · 마지막 '+esc(O.last):'')+') <small>모든 채널 합계, 건강몰 = 하위 ID hm…</small></h2>'+(oc.length?'<div class="kp"><div><small>주문</small><b>'+f(ot.o)+'</b></div><div><small>구매액</small><b>'+f(ot.g)+'원</b></div><div><small>수수료</small><b>'+f(ot.c)+'원</b></div><div><small>건강몰 주문 · 클릭당 주문</small><b>'+f(ot.ho)+' · '+pc(ot.ho,t.clicks)+'</b></div></div>'
++tb(['쿠팡 카테고리','주문','수량','구매액','수수료','건강몰 주문','취소'],oc.map(function(x){return [esc(x.cat),f(x.orders),f(x.qty),f(x.gmv),f(x.commission),f(x.hm_orders),f(x.cancels)]}))
++tb(['하위 ID(어디서 샀나)','주문','구매액','수수료'],os.slice(0,20).map(function(x){return [esc(x.sub),f(x.orders),f(x.gmv),f(x.commission)]})):'<p class="note">12-04 새벽부터 쌓입니다(쿠팡 실적은 하루 늦게).</p>');
 html+='<h2>날짜별 방문 <small>초록 = 방문, 노랑 = 쿠팡 클릭</small></h2><div class="bars">'+days.map(function(k){var x=dy[k];return '<i title="'+k+' 방문 '+x.sess+' · 클릭 '+x.clicks+'" style="height:'+(x.sess*100/mx)+'%"><b style="height:'+(x.sess?Math.min(100,x.clicks*100/x.sess):0)+'%"></b></i>'}).join('')+'</div><div class="bl"><span>'+(days[0]||'')+'</span><span>'+(days[days.length-1]||'')+'</span></div>';
 html+='<h2>일별 전환율 <small>쿠팡 클릭 ÷ 방문, 최근 날짜가 위</small></h2>'+tb(['날짜','방문','쿠팡 클릭','클릭률',''],days.slice().reverse().map(function(k){var x=dy[k],r=x.sess?x.clicks*100/x.sess:0;return [k.slice(5),f(x.sess),f(x.clicks),pc(x.clicks,x.sess),'<span class="cvb"><i style="width:'+Math.min(100,r*2)+'%"></i></span>']}));
 html+='<h2>들어온 길(채널)</h2>'+tb(['채널','방문','참여','쿠팡 클릭','클릭률'],H(d.channels).map(function(x){return [CH[x.ch]||esc(x.ch),f(x.sess),pc(x.engaged,x.sess),f(x.clicks),pc(x.clicks,x.sess)]}));
@@ -1019,6 +1024,20 @@ def share_bar() -> str:
     return ('<div class="shr"><button type="button" class="s5">☆ 이 글 저장</button><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button></div>')
 
 
+def brand_rank() -> list[str]:
+    """ops tools/hw_brand_rank.py 가 쓰는 전환율 높은 브랜드 순서(이름만)."""
+    try:
+        return [str(b) for b in json.loads((PICKS.parent / "brand_rank.json").read_text(encoding="utf-8")).get("brands") or []]
+    except Exception:
+        return []
+
+
+def order_items(items: list, rank: list | None = None) -> list:
+    """12-03 운영자 "전환율이 높은 브랜드가 있으면 먼저 올리고 정보가 없을땐 가격 낮은순 노출": 순위 브랜드 → 가격 낮은 순(가격 없는 것 맨 뒤)."""
+    pos = {b: i for i, b in enumerate(brand_rank() if rank is None else rank)}
+    return sorted(items, key=lambda p: (pos.get(brand_of(p), len(pos)), not (p.get("price") or 0) > 0, p.get("price") or 0))
+
+
 def post_pages(c: dict, cat: dict, w) -> int:
     try:
         picks = json.loads(PICKS.read_text(encoding="utf-8"))
@@ -1049,7 +1068,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
             k_ = re.sub(r"[\s,·]+", "", p_.get("name", "").split(",")[0]).lower()
             if k_ not in _seen:
                 _seen.add(k_); _its.append(with_img(p_, _im))
-        _its = sorted(_its, key=lambda p_: -len(_ok(p_)))
+        _its = order_items(_its)  # 12-03: 기준 맞는 수 순 → 전환율 브랜드 먼저, 나머지 가격 낮은 순
         d = {**d, "items": _its}
         def _badged(p_):
             h = card(p_) if p_.get("image") else shop_card(p_)
