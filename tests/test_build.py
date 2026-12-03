@@ -854,6 +854,10 @@ _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말�
 check(len(_sp) == 2 and "https://" not in _sp[0] and "찾아보기 어려운 분들을 위해" in _sp[1] and _pp[_sl]["crit"][0]["v"] in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 500,
       "Threads 링크 글: 그 글 맞춤 페이지 기준 요약 + 모아 둔 안내 + 주소(500자 이하)")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
+# 12-03 운영자 "또 접힌다": 링크 카드가 붙은 글이 접힘 → 맞춤 페이지 링크 글은 그 페이지 공유 그림을 붙인 이미지 글로
+_og = next((k for k in _pp if (SRC / f"health/og/p-{k}.png").exists()), None)
+check(_og is None or _thp.link_img("모아 두었습니다.\nhttps://health.drkimworld.com/p/" + _og + "/?utm_source=threads") == f"https://health.drkimworld.com/og/p-{_og}.png", "Threads 링크 글: 맞춤 페이지 공유 그림을 이미지로")
+check(_thp.link_img("https://link.coupang.com/a/x") is None, "맞춤 페이지가 아닌 링크 글은 글만")
 
 print()
 if FAILS:

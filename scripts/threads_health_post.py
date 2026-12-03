@@ -28,7 +28,7 @@ def call(method, path, params):
 
 def pub(text, reply_to=None, topic=None, image=None):
     # 11-30: 비교표·성분표 이미지형(저장·리포스트가 가장 많은 포맷) — static/social/health/ 아래 그림을 첫 글에 한 장
-    p = {"media_type": "IMAGE", "image_url": "https://drkimworld.com/" + image, "text": text} if image else {"media_type": "TEXT", "text": text}
+    p = {"media_type": "IMAGE", "image_url": image if image.startswith("https://") else "https://drkimworld.com/" + image, "text": text} if image else {"media_type": "TEXT", "text": text}
     if reply_to:
         p["reply_to_id"] = reply_to
     if topic:
@@ -123,6 +123,16 @@ def crit_link(link):
     extra = "\n".join(l for l in link.split("\n") if "쿠팡 파트너스" in l)
     out = head + "\n\n" + tail + ("\n" + extra if extra else "")
     return out if len(out) <= 500 else "이 글의 기준에 맞는 제품을 찾아보기 어려운 분들을 위해 한 페이지에 모아 두었습니다.\n" + m.group(0)
+
+
+def link_img(text):
+    """12-03 운영자 "또 접힌다"(글루타치온 링크 글): 짧은 링크 글로 나눠도 링크 미리보기 카드가 붙은 글은 여전히 댓글로 접힘.
+    → 맞춤 페이지 링크 글은 그 페이지 공유 그림(health/og/p-<slug>.png)을 붙인 이미지 글로 올린다(이미지 글에는 링크 카드가 생기지 않음).
+    그림이 없거나 맞춤 페이지가 아니면 None(기존처럼 글만)."""
+    m = re.search(r"https://health\.drkimworld\.com/p/([a-z0-9-]+)/", text)
+    if not m or not (ROOT / f"health/og/p-{m.group(1)}.png").exists():
+        return None
+    return f"https://health.drkimworld.com/og/p-{m.group(1)}.png"
 
 
 def find_existing(text, parts):
@@ -227,7 +237,7 @@ def main():
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
             # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
-            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
+            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); url_ok(p); prev = pub_retry(p, reply_to=prev, image=link_img(p)); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
