@@ -1,0 +1,42 @@
+name: Coupang search (private)
+# 12-03 운영자 "영양제 이외에 건강보조기구나 운동기구로 확장할 수 있을지 제품 찾고 … 아직 어디 올리거나 페이지 바꾸진 말고":
+# 검색어(쉼표, 최대 5개)로 쿠팡 파트너스 검색 API를 불러 결과를 비공개 저장소(ops-data stats/query/<name>.json)에만 남긴다.
+# 사이트·페이지·대기열은 바꾸지 않는다. 검색 API는 시간당 10회 공용 상한이라 한 번에 5개까지.
+
+on:
+  workflow_dispatch:
+    inputs:
+      keywords:
+        description: "검색어(쉼표로 최대 5개)"
+        required: true
+      name:
+        description: "결과 이름(영문·숫자·-)"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: coupang-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+      COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      OPS_PUSH_TOKEN: ${{ secrets.OPS_PUSH_TOKEN }}
+      KEYWORDS: ${{ github.event.inputs.keywords }}
+      NAME: ${{ github.event.inputs.name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Search
+        run: |
+          [ -n "$OPS_PUSH_TOKEN" ] || { echo "::error::OPS_PUSH_TOKEN 없음(결과를 공개 로그에 남기지 않으므로 중단)"; exit 1; }
+          echo "$NAME" | grep -Eq '^[A-Za-z0-9-]{1,40}$' || { echo "::error::이름은 영문·숫자·- 만"; exit 1; }
+          mkdir -p .cache
+          python3 scripts/coupang_search_private.py > .cache/s_out.json
+      - name: Publish (private)
+        run: scripts/ops_publish.sh .cache/s_out.json "query/${NAME}.json"
