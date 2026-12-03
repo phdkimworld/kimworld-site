@@ -3919,5 +3919,91 @@
   },
   "kind": "tool",
   "kw": "아령 1kg"
+ },
+ "hygrometer-mites-story": {
+  "title": "실내 습도, 숫자로 보기",
+  "point": "실내 습도를 51% 밑으로 지킨 집은 17개월 뒤 먼지 1g당 진드기가 401마리에서 8마리로 줄었습니다. 가습기를 틀기 전에 지금 몇 %인지부터 봅니다.",
+  "crit": [
+   {
+    "k": "표시",
+    "v": "습도 %가 숫자로",
+    "rx": "습도|%"
+   },
+   {
+    "k": "놓는 곳",
+    "v": "침실에 하나",
+    "rx": ""
+   },
+   {
+    "k": "연구 기준",
+    "v": "51% 미만(여름 제습 연구)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "브루마 온습도계 BT11 + 건전지, 화이트, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9018761962&itemId=24045880201&vendorItemId=91435373482&traceid=V0-153-8b50981c657ca527&clickBeacon=858e2620-ef4a-11f1-9e2b-f12ba5abbf6b%7E3&requestid=20261204035117177251000768&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/9vHFb0L_h5_ree4f9kuHKG7cF38qvz24UT5jBshastSxaMOpB1Lvmhdn2_yulHpP8yqZqf6SVb-kJgqTZqZJZhkGz45f48u7ZNuuFBOyrZgLnybdP7yf6NwYcrVe1D71MmquqZd-JfofgLNkUPYPx2edrrcOe83xgCIr0vjDq7fPP3wXrELJquTCD2Ul2qcEzsXT_pg5w4drLi56YVRTG0TLh9IsmNlKmyKDfe0e-5CRQgmIS7Q8V_8pjmLSqFkyTDqPBLuxuB7VXC_E6SWH9H-mzDCOOtK89VK59CgG7KVO5bqCte0sHIZjwA0I850XEXFPipER8KUKEn3H_cGetHTe2WdW_cIhmh6-a2jM2kYvvi2bugO38y7KQM2Unl1rCTu35y-s4j3inbTxLIx8m7H9JDuW7XytohXAYBwyswEOvYhI1V2I6fhLi_1701xpnrBJ3knp3O_MEa7afhz33AlNIsheLa-93f1AQ0sqTDgyriwvRfBUq8X7GL6_6CkS4Z8LyWAcZ18yyaZpYQaQBSQ=",
+    "price": 7110,
+    "rocket": true,
+    "src": "device:디지털 온습도계"
+   },
+   {
+    "name": "오토림 디지털 온습도계 LCD 대화면 알람기능 거치대+벽걸이,초정밀탁상형, 1개, GRO-9297-KO (건전지 미포함)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9006988005&itemId=26398399535&vendorItemId=93374631419&traceid=V0-153-321adf316af738a2&clickBeacon=858e2620-ef4a-11f1-95c6-1039979a994f%7E3&requestid=20261204035117177251000768&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/hoJMwZGu4JQK8QNuhuHDV_LEHQgPPn6-yTUeeBev-hbvVoVSeGc6o1rFhpv6gm5PPtcHF2AXgfy64Pj1C6ZB8EP7OSULtxHAFP_gOqds6FREqNzQH9ne-L6tfjJCWpQEP-hF9dn1prp6vv7Iyuo7ZmoPaCe9U_ZC69qDKMkxX-rDAh4jtqrC1oc5gkBq_GdVC3j35Aox9MKYmosAiEt_47Hnk7kkGI8Y-6lpvSFRkrLXq1WGsEz7inbEhp7LWUMUihHykonIqhMguSxZ_i5xmN_iS4Ai0Itq1lL8_epn6B3bEXjOMMHjkNe7P6Lejg1UiQJRl0XXq0-aFmfxg1RjuXjDt5mrJAYo9Kn8_yykLE3Z9i80FSOZ46iFOFmEptRrPurMtuDUkwOaXZML446up9ZneQFjyND6QBTY6vEkVX4Pdab5v_28x6tgmuz6nJJOoGDR-8mtx7zUHKnE2_-6PkT3g2nUNn7VhnQ1D8JtnU0Yv6Zy0bmPDujwDacIiTAkybvwZi3adui0Bvhi4lnpFE0Ojq5akj0lMaBDzdmQliDCsp_X00A4sYGcMnfOF8OeEdpU6X0xlDMqeV_R8Z3gpCac",
+    "price": 9900,
+    "rocket": true,
+    "src": "device:디지털 온습도계"
+   },
+   {
+    "name": "LCD 디지털 온습도계 일반형, 혼합색상, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5624149414&itemId=9127405242&vendorItemId=76413448501&traceid=V0-153-29e42c234d936471&clickBeacon=858e2620-ef4a-11f1-bb02-312fa8bc5a23%7E3&requestid=20261204035117177251000768&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/kZw05WSxfq-Ge944kciDLN8nWdHZ7aHuPiyl1GcP_BVvnOgpgmBh6lHqfxx-t1ClhOxf4F8-Soh-n6Y6L-45EDhgd_orphnwBm5kzyA4pH9WyzodXuI_ZItiaInXQC0OwbSkYO-5r265ebINhQH91cUyFv7UqRi-IGXe7s7IRbnWfBZlJkP5LsjjRx4HJEmI1svDRWS_6H1wz8zRhxUaK889vTTiNosUwTamPy-BeoI0Jpl1UYFnRzI-JUOHwErKdEnMt_W6c7R2DcGjQfW-KROcseiZur0INlIcsvyoO0OoaHThwzNTz4Hu8H2UznomLtl7qBXIHsVpKNnrwKnJvQbq_0ki33ZO9XAbb-J4iHdq8_fMkrBrC-9MdaC3Gp3qJi7M65XD4X63OCQMMBJ8bpENxXgeXF_LKem-iog3ntg5pS-DMckJSe0F4YtNi7-spRGq4H7B9b5aVQIeb0dnWhb51hoizdAJpCPr74lx3QyaN0tuY7Zxafs-6X8E4DwmDY1iUbv05PCD1R5KKtl66hncCOUlVdytD4x8K8keaw==",
+    "price": 5900,
+    "rocket": true,
+    "src": "device:디지털 온습도계"
+   },
+   {
+    "name": "카스 디지털 온습도계 T037, 1개, 블랙",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8365173203&itemId=24168386567&vendorItemId=91186653848&traceid=V0-153-8d07309ad366f7b2&clickBeacon=858e2620-ef4a-11f1-be9c-5d310ddfadbb%7E3&requestid=20261204035117177251000768&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/nlL0lB1xUeIauCHMnoyOAtbaotBqU91qZ6TYeGiME_CBUnwZ-QKAIysGF0OmKkn7K66gtFRLU5rqd_Xa8EhNyF_bW0NR0LLh2vjwIHR6WJaisrMfLn6Zq78ALJwwAiC1prcpUxt958V7nOMFFIM6DmLqdkWQ86J5DbNWfLPLcDEja-d0izUdOtVFXSj2Xbuz5E-R5shXxwswoCXguGnA3Xopgm6NdXvaqdCwu664Yuw543k8eQpSxrc7ABube6Aio1-dS1nTbSWZX1gdNwLsa-67WN8i6WrWUK79qaEhOqDbSSmIwbBvuQZscnm_UJBrNnqTQ30fTm4GNpFi-gS1bJrLpRLh5cjr4z5tCOT5luMOImHb7mgI-_R-AvEwDcxWNHxsfsK4WPbLGtuyiZa0_OIL10SFQD28KUUtlbjNuhMmA31sdyZryNQqcl6J_9mRbF3dge42syGL7UB8K444qVUAOC4rF4BT8sUw1lTknGnFlms2JF2IAYjZbY9khW92sPlvXUCeqZ9v9_gtTMJQ",
+    "price": 10900,
+    "rocket": true,
+    "src": "device:디지털 온습도계"
+   },
+   {
+    "name": "브루마 디지털 온습도계 BT10, 1개, 화이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8328568791&itemId=24044524090&vendorItemId=91435080063&traceid=V0-153-f88d5a014de7128c&clickBeacon=858e2620-ef4a-11f1-b0fa-5f509ec0b2ee%7E3&requestid=20261204035117177251000768&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/I0SZLoMdftBSEgMNI7BYjy1VOFNFZNCLvGkVSOQ8NPyLxcRrU--pmSPvgJjhHiG-oo-I8h8YjyQI7JPGF9K5eA85twIdAiuLV_FeEbz4cjZPsGu04KEJVxt0isfPQcdt2bHsKAddK9CuAvpjWZjAXUUQpHr0S3VTeCYOoIf8mY8gbFYWAW9Ui-IAHDY3UMhRLFhqo7kflFHxMNa7Je59CJNvSll-jtti5KhcuBflphZYh3-R-fLUXnUTcbCjQfIu6pECko5p5IsOKnkKylCJ3sLgJsKdOxbTa2OB50CcA9CDayvOxUNzfo1Z_8R3zhiLC_OYRORB5adAzEX-A1sOKzBxFVkggxjAzd3vnYubn-mbG6z2JO_lATVC8hUcz7c6CAFmOcLz176mE0pFoAN1uXoY4-qwGUwNqw79634fetS34v8YJ-SKnZla3lIsxtxdtjWOSqTCJfVO4taZtQBlmo1X0AN86VCG2oANuqc76IrIz9vrh9r6QY0dOhijPpkhy5fz-7Bs1Jf3fKc7lRjcjw==",
+    "price": 7400,
+    "rocket": true,
+    "src": "device:디지털 온습도계"
+   },
+   {
+    "name": "카스 디지털 온습도계 T023",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=72986941&itemId=243287302&vendorItemId=71474316987&traceid=V0-153-5b904fae4ec5962b&requestid=20261204035117177251000768&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/wAxrIyTyXzT3kG-awHpxLUfMbhKd23FPJsOZr4TCEB6q57_S16Fi1cjU1cn5IjasVJRu8AA1_XttuPuEA0DBQmkLG2Q8QIfu0Z2u-ElZhuKdMhLmUnCfsYETavdyBoNvR4Rp0TK6-Qip-IAAzoHlQkruMAHvvNj-0CKngtM5bsHkooj1BNa7WMRfJS08_c9PSw4ykEuI7ArhHmT7CfcEano6j8fqyvH_qqhUe5m8MnKIrF1xZnT_Ruyi7mSFqLy8R0TENa2nWJeA0sv9fGGCJCF6X-t_QYbmnpgZZzfwKeQ_jUgOLdKrQF_J4eiJDsv5FTlvohxSlwJRaBdlIZkibfweS0MDPgC6m8mkta1134rt4f5nGf70Sz7ifuB7D8ji5UCY1kasFKlLfQJqGYAQZQSeoOTPce-pYzvncGjKjictqL_13FoYuvQol4FQbZDLde0xYimZcfoEClYUFNkWOGQ-S_u-3VgwTzZkKjaHk3Nipnw7xu7NO0aIrexYOJBNz0PinVanLKHnMLg9FKA5FoVDhZsxcV47",
+    "price": 9890,
+    "rocket": true,
+    "src": "device:디지털 온습도계"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "온습도계",
+   "습도계"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "습도"
+   ],
+   "not": "허브|센서|스마트"
+  },
+  "kind": "life",
+  "kw": "온습도계"
  }
 }
