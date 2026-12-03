@@ -36,7 +36,7 @@ def greet(log):
     from tone_ko import bad_tone, ai_style  # 12-02 AI어체도 막음
     if "http" in g["text"] or len(g["text"]) > 300 or bad_tone(g["text"]) or ai_style(g["text"]):
         print(f"::error::인사 글 {g['key']} 형식 위반"); return None
-    mid = pub(g["text"], topic="영양제")
+    mid = pub(g["text"])  # 12-04 운영자 "아침인사는 영양제 커뮤에 올리지 마" — 주제 태그 없이
     return {"kind": "greet", "key": g["key"], "id": mid}
 
 
