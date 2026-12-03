@@ -861,6 +861,9 @@ _tl = {s_: t_ for s_, d_, t_ in _hb.post_list()}
 check(all(_tl.get(k) == "exercise" for k, v in _pp.items() if v.get("kind") == "tool" and v.get("items")) and any(v.get("kind") == "tool" for v in _pp.values()),
       "기구 맞춤 페이지는 '운동·건강 도구' 칸")
 check(all(_tl.get(k) != "exercise" for k, v in _pp.items() if v.get("kind") != "tool" and v.get("items")), "영양제 맞춤 페이지는 기구 칸에 섞이지 않음")
+check(all(_tl.get(k) == _hb.KIND_TILE[v["kind"]] for k, v in _pp.items() if v.get("kind") in _hb.KIND_TILE and v.get("items"))
+      and all(_tl.get(k) not in ("beauty", "toy") for k, v in _pp.items() if v.get("kind") not in ("beauty", "toy")),
+      "화장품(kind=beauty)은 '피부·화장품', 교구(kind=toy)는 '놀이·교구' 칸에만")
 
 print()
 if FAILS:
