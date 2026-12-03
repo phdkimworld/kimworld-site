@@ -3075,5 +3075,65 @@
    ],
    "not": "5mg|이노시톨"
   }
+ },
+ "holybasil-stress-test-story": {
+  "title": "홀리바질, 스트레스 시험대에 서다",
+  "point": "홀리바질(툴시) 잎 추출물, 1알당 mg",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "홀리바질(툴시) 잎",
+    "rx": "홀리 ?바질|툴시"
+   },
+   {
+    "k": "연구 양",
+    "v": "추출물 125mg씩 하루 2번, 8주",
+    "rx": "^$"
+   },
+   {
+    "k": "연구 조건",
+    "v": "스트레스를 겪는 18~65세 성인 100명",
+    "rx": "^$"
+   }
+  ],
+  "note": "연구에 쓴 것은 표준화 추출물 125mg이고, 여기 제품은 잎 캡슐(1알 400~500mg)입니다.",
+  "items": [
+   {
+    "name": "네이쳐스웨이 홀리 바질 450mg 비건 캡슐 글루텐 프리 무설탕, 60정, 1개",
+    "url": "https://link.coupang.com/a/fnCBgaMlC8",
+    "brand": "네이처스웨이",
+    "form": "캡슐",
+    "src": "list:홀리바질"
+   },
+   {
+    "name": "스완슨 홀리 바질 리프 400mg 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/fnCywj7M3E",
+    "brand": "스완슨",
+    "form": "캡슐",
+    "src": "list:홀리바질"
+   },
+   {
+    "name": "아이허브 홀리 바질 500mg 베지 캡슐 120정, 1개",
+    "url": "https://link.coupang.com/a/fnCz16QGBg",
+    "brand": "안심 품질 브랜드",
+    "form": "캡슐",
+    "src": "list:홀리바질"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "홀리바질",
+   "8주 스트레스 시험"
+  ],
+  "rule": {
+   "queries": [
+    "홀리바질"
+   ],
+   "all": [],
+   "any": [
+    "홀리 ?바질|툴시|Tulsi|Holy Basil"
+   ],
+   "not": ""
+  }
  }
 }
