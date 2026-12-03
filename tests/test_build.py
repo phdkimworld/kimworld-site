@@ -851,7 +851,7 @@ import threads_health_post as _thp
 _pp = json.loads((SRC / "health/post_picks.json").read_text(encoding="utf-8"))
 _sl = next(k for k, v in _pp.items() if v.get("crit"))
 _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: https://health.drkimworld.com/p/" + _sl + "/?utm_source=threads&utm_campaign=x")
-check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "찾아보기 어려운 분들을 위해" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
+check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "찾기 어려운 분들을 위해" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
 
