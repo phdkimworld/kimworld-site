@@ -2918,5 +2918,162 @@
     "rx": "\\b(25\\d|[3-9]\\d\\d) ?mg"
    }
   ]
+ },
+ "ashwagandha-stress-story": {
+  "title": "아슈와간다, 기분 탓일까",
+  "point": "표준화 추출물, 1알당 mg",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "뿌리 추출물(표준화)",
+    "rx": "추출물|Extract|KSM|Sensoril|Shoden"
+   },
+   {
+    "k": "연구 양",
+    "v": "하루 240mg, 60일",
+    "rx": "240 ?mg"
+   },
+   {
+    "k": "연구 조건",
+    "v": "스트레스가 높다고 답한 건강한 성인 60명",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "쏜리서치 아슈와간다 캡슐",
+    "url": "https://link.coupang.com/a/ervFWMNhca",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:아슈와간다"
+   },
+   {
+    "name": "퓨어인캡슐레이션 아슈와간다 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8OKGO7Cuq",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:아슈와간다"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "아슈와간다",
+   "하루 240mg"
+  ],
+  "rule": {
+   "queries": [
+    "아슈와간다 추출물"
+   ],
+   "all": [],
+   "any": [
+    "아슈와간다|Ashwagandha"
+   ],
+   "not": ""
+  }
+ },
+ "bcomplex-stress-story": {
+  "title": "비타민B, 오줌으로 다 나갈까",
+  "point": "B1~B12가 함께 든 복합제, 1알당 mg",
+  "crit": [
+   {
+    "k": "구성",
+    "v": "비타민B 여러 종을 한 알에(B 컴플렉스)",
+    "rx": "B ?컴플렉스|complex"
+   },
+   {
+    "k": "연구 기간",
+    "v": "33일 매일",
+    "rx": "^$"
+   },
+   {
+    "k": "연구 조건",
+    "v": "직장에 다니는 30~55세 건강한 남성 215명",
+    "rx": "^$"
+   }
+  ],
+  "note": "연구 제품에는 비타민C와 미네랄도 함께 들어 있었습니다.",
+  "items": [
+   {
+    "name": "쏜리서치 베이직 B 컴플렉스 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8FBuPwhjw",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:비타민B1"
+   },
+   {
+    "name": "쏜리서치 스트레스 B 컴플렉스 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8IQKYwpfE",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:비타민B1"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민B",
+   "33일 매일"
+  ],
+  "rule": {
+   "queries": [
+    "비타민B 컴플렉스"
+   ],
+   "all": [],
+   "any": [
+    "B ?컴플렉스|B-?complex"
+   ],
+   "not": ""
+  }
+ },
+ "methylfolate-women-story": {
+  "title": "엽산은 다 같은 엽산일까",
+  "point": "활성 엽산(5-MTHF), 1알당 μg",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "활성 엽산(5-MTHF)",
+    "rx": "활성 엽산|5-MTHF|메틸폴"
+   },
+   {
+    "k": "연구 양",
+    "v": "하루 416μg, 24주",
+    "rx": "^$"
+   },
+   {
+    "k": "연구 조건",
+    "v": "19~33세 건강한 여성 144명",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "솔가 활성 엽산 680 위드 비타민 B12, 60정, 1개",
+    "url": "https://link.coupang.com/a/fmVqhthrLU",
+    "brand": "솔가",
+    "form": "정제",
+    "src": "list:비타민B12"
+   },
+   {
+    "name": "알러지리서치그룹- 4세대 5-MTHF 활성 엽산 베지 90캡슐, 1개",
+    "url": "https://link.coupang.com/a/faiWdHR3lI",
+    "brand": "Allergy Research Group",
+    "form": "캡슐",
+    "src": "list:비타민B9"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "활성 엽산",
+   "일반 엽산과 비교"
+  ],
+  "rule": {
+   "queries": [
+    "활성 엽산 5-MTHF"
+   ],
+   "all": [],
+   "any": [
+    "활성 엽산|5-MTHF|메틸폴레이트"
+   ],
+   "not": "5mg|이노시톨"
+  }
  }
 }
