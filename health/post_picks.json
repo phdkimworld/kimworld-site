@@ -3742,5 +3742,88 @@
   },
   "kind": "beauty",
   "kw": "선크림"
+ },
+ "ferment-diversity-story": {
+  "title": "매일 먹기 좋은 플레인 발효유",
+  "point": "설탕을 넣지 않은 플레인 요거트·케피어",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "플레인",
+    "rx": "플레인"
+   },
+   {
+    "k": "당",
+    "v": "설탕 넣지 않음",
+    "rx": "무가당|순수|무설탕"
+   }
+  ],
+  "items": [
+   {
+    "name": "서울우유 더 진한 순수 플레인 요거트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=296352196&itemId=934419020&vendorItemId=5315055138&traceid=V0-153-57ae171bca7ac78f&requestid=20261203220700831321549477&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/jY_wp0uz7PnYx8gZjbQYP-FGMZRtdkw6t7kfajw3E6FF5IZtwzy103UmnpH9j5ES1iK262dQh_IkRHAGMrKZHOgPJD-RHV1MtO1AS_z2iUMeVqNg0hpzlYRHXikXddvZ6d_vpwGPUgZ_WhT0uRj7_OGzx-qcbZ8ytu0cw1fCCYC7tNNzw56ojkDp5u3zeRkY0JBJ99phbfVmorLDvaL5B5PNlOfEIkY58h0MM-mmmOww1BILMck3iuU0DWKCjBnsQ12f45Jg7cEHGUmCOQ1G_Q-R_OMqqkIwvw-ky6xhwsmg-fq7K_ZwAV2NK1PYL1FISkzZO13Ee6404OqF7rTUlCKHuSPaI_h3Sr_aAHUDvPF9j2UeXvQn4m_0hPDMnGxv3ennnu5jc9p6QkEJe6Ul2kKGqAZ2Rla0moIIG-osPB1apOXsVdxPNWZZNublLrvoERrJvsblu09N6MsAl_amEZlnLSvVYRxFV5zAmADTUMcWZtpRm8lI-q1oqt2bn8-nlkppZvuXPWICHRF-RS-Fo20At2cUCbxI2w==",
+    "price": 7480,
+    "rocket": true,
+    "src": "device:무가당 플레인 요거트"
+   },
+   {
+    "name": "무지방 그릭요거트 코스트코 커클랜드 플레인 대용량 907G (아이스박스,아이스팩무료), 907g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=249357928&itemId=26300364127&vendorItemId=96303348579&traceid=V0-153-b08e143aa086ed2b&clickBeacon=6d72e330-ef1a-11f1-8d68-9d592b25c183%7E3&requestid=20261203220700831321549477&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/xjqgTDzcP3YbYzUZxmgMAG8NAJ9ozpftmuxalhWSJbVbgpfRUJHKTjoDvsoIct_Rey-ccrXOepwzkaJ2-CxyVQUf5vTcxnDREXoKQ_LCRnR5GprnuBAqnDl460OB0q-eaq_OZdmapNySlG56zvs6tY2KMeyOogLPMz4Dm-typqyU8G6uBBRviBFGjehSH1PEOu_WVrd0tdZERZg7KMTmHiSHgLI5RafYKnvcfw5yCGIorRgsUvDfS-Bh3TW6c4hlAyHqwB9ZYQVxhWwvaxX1OlLyZ3MvPGJaI6acBr-Qclo1Mc3cYaG80_lahv8fPK2EIqwxRAq7mupKu1wEbCTjGtB1eIbAasbPoT762_PT6wKqlOySpEe6sphQnDmZvEcfwil9-HU0dRkD2JdjfXND8Qj0Auu4D8KzumXrkgmB9QdMnKtHYdSbbCiODLptUAOHF5Sv-dbW4cIG2ZwL_YqyWrlnwW5zafmMDIeLckZgWRgepM3jSlOp-CDqARHEvyPwuiJUb9BaKNkuXGR4-7JVWrPr3rE5CawFUiOzF7ZdMA==",
+    "price": 12900,
+    "rocket": false,
+    "src": "device:무가당 플레인 요거트"
+   },
+   {
+    "name": "서울우유 더진한 순수 플레인 요거트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=296352196&itemId=9541396741&vendorItemId=76826126943&traceid=V0-153-57ae171bca7ac78f&requestid=20261203220700831321549477&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/jLJfbihQrXpDH7u5jAfakD9FvRxna1WU43jn4FIebSCVbREnJyF3xFktbfOjIKH1Pwtt-sEsEofNc4ibR7bByVYPdGRk3Qr6k_gxKX1cuM3GAkCCmnq9El15Yf9a7R-5SXEeQZM0NNGbM9B5MDtRQHrjluxreoDt7fv8AcbroWW9skfoiLX3n5fnCKYc0nczKtD1EkzzSJDmLwE4PrSVEVkH6nxgseMhuGRBcLDHgK8-gQddqOwQ19JViSVzxCRjq-AG2gU7B2XY5DMj8TJZGrDtUmUJPi01hiqhVNbstK7NnpKxR9HA1czUYUf_e_9RHty7ZC66zNAFuxXew600xOOCEVYlfh8ZqYRkmxfzedAoxdwPd53wZoyFO-8OYoaNDisrYeg0grikxnKsbNqhc94eIkKF8YxO8gegJLo48_TrV4A-EXCm1zw_L2bb0XodTM8bWD_8INhDxghmSI8eV65kH-YdMbrPbXbtZXrKBr1uFD33y-KrDWDtzYuRhQWNMURSzSXbaSBGoCtfrgl7wWSVtLnwN_Fyp29U",
+    "price": 9230,
+    "rocket": true,
+    "src": "device:무가당 플레인 요거트"
+   },
+   {
+    "name": "요밍 고소한 대용량 수제 그릭요거트 플레인, 1kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9846852711&itemId=29495842950&vendorItemId=96403482297&traceid=V0-153-f414e3b22018d0b5&clickBeacon=6d730a40-ef1a-11f1-9b53-9786b8301f9c%7E3&requestid=20261203220700831321549477&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/daBprAg2bqcyOGmIdXrck1_c-BbPlUq8C7gqpL62PmwMG5qsRkgQahmQafl1p5TKbdJyb2xVSW_tgOrr9DjkVZtJIAMrdIFIvc4gvYH5u7p8lxzI2_86mRWz6y9QpuSbvUhxGniIoKODxw6Q5loTxyRlsSZlcdYJ12oXt6-8Ix4h1pP16VaPNyPYs1RHbIuELuBi7wlkIgz57xsmAC5jFH4INp4pc_KpOLSwlF4N5zGfTaqPdFklVQzjqUGzUyCqk3rdqg2a1isRt9PVeDRe7Odi9BjU5bd4xO7twi8iRXDdhW_-XK_35bB8lTgfvW3Uo15yyL3UVG-DsW3H7pGkow_hNZrmV7QXj3N5TyrOT3ZK-Rvs8CKzyBCTaiR9LVq2Db7-w9nC-3o84pWvlgpnGlYwpTKn_6S0nYKU5LwiBO9vjGr0yE7ypx80wph3PjRxjBCmqmz5jHyzUKCOT9YPvjbT3g31-Jro0ud_muHqlhe7VLP0gKjrJgV2rQNZbKlnbqeDmzgFFv9Fx_2DZznv-zxPAzQhtRfUNntZ96NFag==",
+    "price": 21800,
+    "rocket": false,
+    "src": "device:무가당 플레인 요거트"
+   },
+   {
+    "name": "서울우유 더진한 순수 플레인 요거트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=296352196&itemId=19225412069&vendorItemId=86342060272&traceid=V0-153-57ae171bca7ac78f&requestid=20261203220700831321549477&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/JTGnIUcDxQ2WZrT7Jc0hgfEOU537dRG7YrWna4vIkxyKBfveLA2Tjxj8Q0mY8ImQh2MjeIu4WTgWttsfaBnsIar3voNVSDCRjPToJ9AASwHfw8SxpDJaBwO4xIGqxBWjmCR_-dVmNBE1EjF73NL6V3tTdPY-jrosoV13slTA5QZ1RqdDv7zPdrpK2ZoJ-Qpsdea81giPtTxXu6w78di0qlHufCgJYbQTpRy9M76CkyaCHYaUOipa14kr2H09rtno5-H78c6SATzR4jvvpecjFR799H6BD6W5o6ZaBgl4m63zeWGIko9X4peYsJPppaHrZeCro15i_Q1QjzZJcxj6PWMzBGo2ukKeMIQyuvS_Fiq_VRNZgr4uSEMDougZVRfq6UBdH_LXnWKCqOMR-xZIb5Qc8Amy5AeXAIHE-34N7m0SQ1QUaWL-3Cf08FDgyOAcQxTAkMoE-bX4lrhlqciKso2SfFsM-9TVA6sTl-701mLfzz65bz4E2Fc2V2Maqf5RS7NlaMqaCNkcZ6Rn77nIRJkAZ_2Okyw7Vrw=",
+    "price": 16100,
+    "rocket": true,
+    "src": "device:무가당 플레인 요거트"
+   },
+   {
+    "name": "매일바이오 무가당 플레인 요거트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1477952039&itemId=16443663226&vendorItemId=83634366694&traceid=V0-153-a56e9849ee3451a1&requestid=20261203220700831321549477&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/vfFo9bg96eUbBW0YvUO_EwmFoHzS7jglE3TPEvgomPox6qptfpgSP4urDF5aD5QDt3jaMQozI051ZKjHcDwBEku7ctOm2qJjmmjD-KvqT4YguSHYkfJPJ6hI3zHGsR4NNsU_3YBA3K3CMXfJNRDq3EfjfOIeVOuU3LOVFX5ACYdUTJHxhMTZnLeaHDUqKMVewd8FQRoabL3dJE3hw7NwSep3CnBtSvpq-DujsMSBrREmzLTU60r4eIK64Joyju6wgpMh6y5fAmifl9AgJfoB_siD9YIuD-G28T1dytiCEzv8zLhBetbz38vmQuKr0P5WVlxFPhHGJxYt31DbvFqEDwZyGjayKY3LctxiNMTwtrKx3tfaX9m_9h7lyfCd8gWr9byIWE0YEt01Fq3xyVUdkZ8ABzdJ41BHFPzUWfonVrduHnGmBqs6MqIsR42Wn_js1bSLE9nAV4LY4dmcoT1Dpvtcl1-oloQVPdPB8zP-59RN31mw7143CRDQOPfy9_a-wMVEIo-IhManIQyKF7qRI0ksKL3AHgPjkhI=",
+    "price": 12700,
+    "rocket": true,
+    "src": "device:무가당 플레인 요거트"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "발효식품",
+   "17주 비교"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "플레인"
+   ],
+   "any": [
+    "요거트|요구르트|케피어|케피르"
+   ],
+   "not": "치즈|베이비|아기|블루베리|딸기"
+  },
+  "kind": "food",
+  "kw": "플레인 요거트"
  }
 }
