@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """건강월드 Threads 운영 킥(12-01 운영자 "셀프 리포, 일일 덕담 등. 쓰레드 킥들도 다시 해. 이건 10개 외로 치는거야").
 하루 10개 목표(유튜브·블로그·인스타)와 별도. 값·토큰은 출력하지 않는다.
-  KICK=greet  : social/threads_health/greetings.json 에서 30일 안 안 쓴 인사 글 하나(링크·제품·숫자 없음, 질문으로 끝) — 하루 1번
+  KICK=greet  : social/threads_health/greetings.json 에서 30일 안 안 쓴 인사 글 하나(링크·제품·숫자·팁 없음, 덕담만 — 12-04 운영자 "팁 같은건 빼고 그냥 진짜 덕담으로") — 하루 1번
   KICK=repost : posted.json 원글 중 2~21일 지난 것, 조회수 가장 높은 것 하나를 내 계정으로 리포스트(같은 글 두 번 안 함, 풀었다 다시 하기 없음) — 하루 1번
 남의 글에는 손대지 않는다(댓글·리포스트 자동화 금지 유지)."""
 import json, os, random, sys, time, urllib.error
