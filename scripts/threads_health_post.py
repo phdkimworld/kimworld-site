@@ -101,38 +101,28 @@ def split_link(last):
         return [last]
     body = "\n".join(l for i, l in enumerate(lines) if i not in li).strip()
     link = "\n".join(lines[i] for i in li).strip()
-    link = crit_link(link)
+    summ, link = crit_link(link)
+    if body and summ and len(body) + 2 + len(summ) <= 500:
+        body = body + "\n\n" + summ
     return [body, link] if body else [last]
 
 
 def crit_link(link):
-    """12-03 운영자 "쓰레드 마지막 링크 타래에도 마지막에 기준을 요약하고. 찾아보기 어려운 분들을 위해서 이 페이지에 해당 제품들을 모아놨다고 하 아예":
-    링크 글 = 그 글 맞춤 페이지(/p/<slug>/)의 기준(health/post_picks.json crit) 요약 + 모아 둔 안내 + 주소. 맞춤 페이지가 아니면 그대로."""
+    """12-03 운영자 "쓰레드 마지막 링크 타래에도 마지막에 기준을 요약하고. 찾아보기 어려운 분들을 위해서 이 페이지에 해당 제품들을 모아놨다고 하 아예".
+    12-03 운영자 "링크가 있는 포스트가 길어지면 접는거 같아"(오메가3 짧은 링크 글은 타래로 이어짐, 글루타치온 긴 링크 글은 댓글로 접힘):
+    → (기준 요약, 짧은 링크 글). 요약은 결말 본문 끝에 붙이고, 링크 글은 한 줄 안내 + 주소(+대가성 문구)만. 맞춤 페이지가 아니면 ("", 그대로)."""
     m = re.search(r"https://health\.drkimworld\.com/p/([a-z0-9-]+)/\S*", link)
     if not m:
-        return link
+        return "", link
     try:
         d = json.loads((Path(__file__).resolve().parent.parent / "health/post_picks.json").read_text(encoding="utf-8")).get(m.group(1)) or {}
     except Exception:
         d = {}
     crit = [c for c in d.get("crit") or [] if c.get("k") and c.get("v")]
-    if not crit:
-        return link
-    head = "이 글의 기준을 정리하면 이렇습니다.\n" + "\n".join(f"· {c['k']}: {c['v']}" for c in crit[:4])
-    tail = "통 뒷면을 일일이 찾아보기 어려운 분들을 위해 이 기준에 맞는 제품을 한 페이지에 모아 두었습니다.\n" + m.group(0)
+    summ = ("이 글의 기준을 정리하면 이렇습니다.\n" + "\n".join(f"· {c['k']}: {c['v']}" for c in crit[:4])) if crit else ""
     extra = "\n".join(l for l in link.split("\n") if "쿠팡 파트너스" in l)
-    out = head + "\n\n" + tail + ("\n" + extra if extra else "")
-    return out if len(out) <= 500 else "이 글의 기준에 맞는 제품을 찾아보기 어려운 분들을 위해 한 페이지에 모아 두었습니다.\n" + m.group(0)
-
-
-def link_img(text):
-    """12-03 운영자 "또 접힌다"(글루타치온 링크 글): 짧은 링크 글로 나눠도 링크 미리보기 카드가 붙은 글은 여전히 댓글로 접힘.
-    → 맞춤 페이지 링크 글은 그 페이지 공유 그림(health/og/p-<slug>.png)을 붙인 이미지 글로 올린다(이미지 글에는 링크 카드가 생기지 않음).
-    그림이 없거나 맞춤 페이지가 아니면 None(기존처럼 글만)."""
-    m = re.search(r"https://health\.drkimworld\.com/p/([a-z0-9-]+)/", text)
-    if not m or not (ROOT / f"health/og/p-{m.group(1)}.png").exists():
-        return None
-    return f"https://health.drkimworld.com/og/p-{m.group(1)}.png"
+    short = "찾아보기 어려운 분들을 위해 이 기준에 맞는 제품을 한 페이지에 모아 두었습니다.\n" + m.group(0) + ("\n" + extra if extra else "")
+    return summ, short
 
 
 def find_existing(text, parts):
@@ -237,7 +227,7 @@ def main():
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
             # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
-            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); url_ok(p); prev = pub_retry(p, reply_to=prev, image=link_img(p)); ids.append(prev)
+            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
