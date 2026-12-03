@@ -3427,5 +3427,67 @@
    "any": [],
    "not": "다이어트|보호대"
   }
+ },
+ "tartcherry-recovery-story": {
+  "title": "운동 뒤 빠진 힘, 타르트체리",
+  "point": "몽모랑시 타르트체리(신맛 체리) 제품",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "타르트체리(신맛 나는 몽모랑시 체리)",
+    "rx": "타르트|타트|Tart"
+   },
+   {
+    "k": "연구 양",
+    "v": "주스 약 355mL 하루 두 번, 운동 4일 전부터 8일",
+    "rx": "^$"
+   },
+   {
+    "k": "연구 조건",
+    "v": "남자 대학생 14명, 팔 근육을 버티며 늘이는 운동 뒤",
+    "rx": "^$"
+   }
+  ],
+  "note": "연구에서 마신 것은 주스이고, 여기 제품은 추출물 캡슐입니다.",
+  "items": [
+   {
+    "name": "솔가 타트 체리 추출물 1000mg 베지터블 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7975589639&itemId=9358289&vendorItemId=96377431292&traceid=V0-153-3bb439f9e4b5996f&requestid=20261203155418764277367504&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/LQZJbDfuKuahEZYaLQOBFZ_ax2h8V61Sb56qkUyben9Pcu19xckfiWK8xmtyISW9SGk1zlvF6bAZNKfy9agARG0b_ugqRYG431whA0eJkMltc08iN8pyY-fkq0cvlHxL0-931v3pPVNWOK1Evs8qV8RAZ4iE2FYS8RpjZ8ZOJJqCpcW8s8HtAYFuQgnvgK6lMKRawPd4hah-9k-JV_vhuPr5S2N7YOJbzn3U4nkylJBx2nOhSI3Ujzq-5JcpXTbelpCFAd1708SZ0o0fubx26w6qA3xvL2zitK1wDil8az6w2RLRTdZhGmqulL2B65nSQFHRaAyWD8oPSHYh639O63D33lQsbjw7eCvPMzBg0Ahq1bUpA_1qVU-O1B52CRcGW98LPiFGu66sEStVfCAm6-qXpcvYhwl7hgSHWDLUoHuqZufyYqB1zWaiVZLXdTVlGD1nNYbookDz9kzU4AFbjlToWQJ4k6i_NOpeNNAU7IGleaWhR45B625lYAyvrV-vJ4T5iTikTQ36gvPlNo3SjL1TboKkTzcwpwuhNBLGZjsrctkMDOJC1Zjh",
+    "price": 36000,
+    "rocket": false,
+    "src": "search:타르트체리 캡슐"
+   },
+   {
+    "name": "뉴트리돔 타트 체리 Tart Cherry 120베지캡슐 1-2개월분, 1개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6437547583&itemId=25223712305&vendorItemId=93686255201&traceid=V0-153-fbf9296d2a1d8060&clickBeacon=5ca25fb0-eee6-11f1-b0d1-1a7b65bba99f%7E3&requestid=20261203155418764277367504&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/jMCkOGr_zmV-6p70jNef7vuyePeHOSVIS0C8ZzZ0NWWrXnnPVGYTaC7KhQHqmtjdAKrZxcqIJq9y3SH0iDmfKmoUwPGf040qUywERyeqmBfy9RihuaVOWIhM9iQgQ650llQjQ6hOYNb8h7HLmbuFsRYMLkVtu3DK1xCwOZQ3Q5IxV2iucEjbmrpKd0c2QnZ-8cuCvW3DmoGexIliUzfODHu4x0VufUeX89j2WuABolkfjZyKtTT246Hltse8POihFohg3Ru9xbmhcskytXgQxEaD7HJryuMMIwBF-ngAfU2Toe2MQi_NvNlinUxfBZsMht-8I2OBdCzWyhKylHHcDfv6DY9C80rlLKpDQYFG_sBazsO5R_qhbnpWQBwnoYZZDOmGm3S578Q9bh-xljEFIl0dM_AQ5rlNVtAC-7WQ9Mmlg0O3YRKuN61_WaxPjG8RZIFVleo1LTHnNDRFvdnLv1rbw5md9K3fQHRL8mstxFVnQHdoRNBUb8INjsEMz-1qDUxwXnQtAUYPQaNUVzkcLfzy9qrIpSCyWCACZHWBoA==",
+    "price": 35200,
+    "rocket": false,
+    "src": "search:타르트체리 캡슐"
+   },
+   {
+    "name": "라이프익스텐션 타르트 체리 퓨어 베지테리안 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8YrFkBPa0",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:타르트 체리"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "타르트체리",
+   "운동 뒤 근력"
+  ],
+  "rule": {
+   "queries": [
+    "타르트체리 캡슐"
+   ],
+   "all": [
+    "타르트|타트"
+   ],
+   "any": [],
+   "not": "멜라토닌|수면|요산|통풍|관절"
+  }
  }
 }
