@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T15:46+00:00",
+ "at": "2026-12-03T21:46+00:00",
  "posts": [
   {
    "id": "18123621055977531",
@@ -44,38 +44,10 @@
    "score": 1513
   },
   {
-   "id": "18420001324089502",
-   "at": "2026-12-02T16:04",
-   "hook": "콜라겐 드시는 분이라면 '먹은 게 눈가까지 가겠어' 싶으셨을 겁니다.",
-   "views": 1394,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 4,
-   "slug": "collagen-wrinkle-story",
-   "their_replies": 0,
-   "score": 1614
-  },
-  {
-   "id": "18121525814063658",
-   "at": "2026-12-01T22:44",
-   "hook": "2012년, Ma 연구진은 루테인을 먹으면 눈 한가운데에 노란 색소가 정말 차오르는지 확인하기로 했습니다.",
-   "views": 1351,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "lutein-48weeks-story",
-   "their_replies": 0,
-   "score": 1351
-  },
-  {
    "id": "18347975863256796",
    "at": "2026-12-03T07:50",
    "hook": "비타민D를 몇 달째 드시는데 피검사 수치가 제자리라면, 양부터 늘릴 생각을 하시기 쉽습니다.",
-   "views": 1231,
+   "views": 1427,
    "likes": 4,
    "replies": 5,
    "reposts": 0,
@@ -83,13 +55,27 @@
    "shares": 0,
    "slug": "vitd-meal-story",
    "their_replies": 0,
-   "score": 1311
+   "score": 1507
+  },
+  {
+   "id": "18420001324089502",
+   "at": "2026-12-02T16:04",
+   "hook": "콜라겐 드시는 분이라면 '먹은 게 눈가까지 가겠어' 싶으셨을 겁니다.",
+   "views": 1403,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 4,
+   "slug": "collagen-wrinkle-story",
+   "their_replies": 0,
+   "score": 1623
   },
   {
    "id": "17999449551027025",
    "at": "2026-12-03T00:34",
    "hook": "글루타치온은 삼키면 위에서 다 분해돼 몸에 남지 않는다고 흔히 말합니다.",
-   "views": 1218,
+   "views": 1248,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
@@ -97,27 +83,13 @@
    "shares": 0,
    "slug": "glutathione-oral-story",
    "their_replies": 0,
-   "score": 1278
-  },
-  {
-   "id": "18085067936369341",
-   "at": "2026-12-03T13:06",
-   "hook": "피부 노화는 먹는 항산화 영양제로 늦출 수 있다는 말을 자주 듣습니다.",
-   "views": 739,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "sunscreen-daily-story",
-   "their_replies": 0,
-   "score": 779
+   "score": 1308
   },
   {
    "id": "18122339782778170",
    "at": "2026-12-03T02:00",
    "hook": "마그네슘 300mg이면 어떤 형태로 먹어도 몸에 남는 양이 같을까요?",
-   "views": 729,
+   "views": 770,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -125,7 +97,21 @@
    "shares": 0,
    "slug": "magnesium-form-story",
    "their_replies": 0,
-   "score": 749
+   "score": 790
+  },
+  {
+   "id": "18085067936369341",
+   "at": "2026-12-03T13:06",
+   "hook": "피부 노화는 먹는 항산화 영양제로 늦출 수 있다는 말을 자주 듣습니다.",
+   "views": 751,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "sunscreen-daily-story",
+   "their_replies": 0,
+   "score": 791
   },
   {
    "id": "18091604276305607",
@@ -140,6 +126,20 @@
    "slug": "vitd-winter-story",
    "their_replies": 0,
    "score": 731
+  },
+  {
+   "id": "18115941422624039",
+   "at": "2026-12-03T17:50",
+   "hook": "엽산 통 앞면은 다 '엽산'인데, 뒷면 원재료명은 두 가지로 갈립니다.",
+   "views": 667,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "methylfolate-women-story",
+   "their_replies": 0,
+   "score": 667
   },
   {
    "id": "17872566432661698",
@@ -159,7 +159,7 @@
    "id": "18084562265546194",
    "at": "2026-12-02T16:00",
    "hook": "근력 운동에 단백질 보충은 쓸데없다는 말이 있습니다.",
-   "views": 603,
+   "views": 605,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -167,7 +167,7 @@
    "shares": 0,
    "slug": "protein-strength-story",
    "their_replies": 0,
-   "score": 603
+   "score": 605
   },
   {
    "id": "18138605908756825",
@@ -184,18 +184,18 @@
    "score": 554
   },
   {
-   "id": "18122347976328516",
-   "at": "2026-12-01T22:08",
-   "hook": "좋은 아침입니다. 영양제 뒷면 읽어 주는 김박사입니다.",
-   "views": 512,
-   "likes": 0,
-   "replies": 0,
+   "id": "18199792027396233",
+   "at": "2026-12-03T02:18",
+   "hook": "2022년, 호주 머독대 연구진은 '옛 전통 이야기일 뿐'이라던 홀리바질을 실험실로 가져왔습니다.",
+   "views": 477,
+   "likes": 2,
+   "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": null,
+   "slug": "holybasil-stress-test-story",
    "their_replies": 0,
-   "score": 512
+   "score": 517
   },
   {
    "id": "18063550496549598",
@@ -210,20 +210,6 @@
    "slug": "vitc-megadose-dose-story",
    "their_replies": 7,
    "score": 697
-  },
-  {
-   "id": "18199792027396233",
-   "at": "2026-12-03T02:18",
-   "hook": "2022년, 호주 머독대 연구진은 '옛 전통 이야기일 뿐'이라던 홀리바질을 실험실로 가져왔습니다.",
-   "views": 453,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "holybasil-stress-test-story",
-   "their_replies": 0,
-   "score": 493
   },
   {
    "id": "17916723399557925",
@@ -257,7 +243,7 @@
    "id": "18123402085766943",
    "at": "2026-12-02T16:54",
    "hook": "근육 키우는 분들이 먹는 크레아틴, 머리 쓰는 데에도 쓸모가 있을까요?",
-   "views": 372,
+   "views": 376,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -265,7 +251,49 @@
    "shares": 0,
    "slug": "creatine-memory-story",
    "their_replies": 0,
-   "score": 372
+   "score": 376
+  },
+  {
+   "id": "18127289665937416",
+   "at": "2026-12-03T11:50",
+   "hook": "아침에 물 한 컵과 오메가3 한 알을 빈속에 삼키는 분이 많습니다.",
+   "views": 366,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-meal-story",
+   "their_replies": 0,
+   "score": 386
+  },
+  {
+   "id": "18123219257470219",
+   "at": "2026-12-03T05:16",
+   "hook": "엘카르니틴은 흔히 '지방 태우는 다이어트 보조제'로 통합니다.",
+   "views": 349,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "carnitine-soreness-story",
+   "their_replies": 0,
+   "score": 349
+  },
+  {
+   "id": "18027321728714866",
+   "at": "2026-12-03T05:50",
+   "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고 흔히 말합니다.",
+   "views": 338,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "coq10-ubiquinol-story",
+   "their_replies": 0,
+   "score": 358
   },
   {
    "id": "17875466694643876",
@@ -282,34 +310,6 @@
    "score": 335
   },
   {
-   "id": "18123219257470219",
-   "at": "2026-12-03T05:16",
-   "hook": "엘카르니틴은 흔히 '지방 태우는 다이어트 보조제'로 통합니다.",
-   "views": 334,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "carnitine-soreness-story",
-   "their_replies": 0,
-   "score": 334
-  },
-  {
-   "id": "18127289665937416",
-   "at": "2026-12-03T11:50",
-   "hook": "아침에 물 한 컵과 오메가3 한 알을 빈속에 삼키는 분이 많습니다.",
-   "views": 329,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-meal-story",
-   "their_replies": 0,
-   "score": 349
-  },
-  {
    "id": "18138934190506509",
    "at": "2026-12-02T21:51",
    "hook": "앞면에는 '비타민D' 한 줄뿐인데, 뒷면 원재료명에는 서로 다른 이름이 적혀 있습니다.",
@@ -324,6 +324,20 @@
    "score": 324
   },
   {
+   "id": "17987739701901101",
+   "at": "2026-12-03T15:50",
+   "hook": "장 건강에는 섬유질이 가장 좋다는 말을 자주 듣습니다.",
+   "views": 302,
+   "likes": 2,
+   "replies": 11,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "ferment-diversity-story",
+   "their_replies": 6,
+   "score": 522
+  },
+  {
    "id": "17915664342567715",
    "at": "2026-12-02T05:18",
    "hook": "2007년, Rosenfeldt 연구진은 코엔자임Q10과 혈압을 다룬 연구 12개를 한데 모아 보기로 했습니",
@@ -336,20 +350,6 @@
    "slug": "coq10-bp-story",
    "their_replies": 0,
    "score": 289
-  },
-  {
-   "id": "18027321728714866",
-   "at": "2026-12-03T05:50",
-   "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고 흔히 말합니다.",
-   "views": 256,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "coq10-ubiquinol-story",
-   "their_replies": 0,
-   "score": 276
   },
   {
    "id": "18381018268213820",
@@ -383,7 +383,7 @@
    "id": "18135798860498169",
    "at": "2026-12-02T20:56",
    "hook": "강황 영양제 드시는 분이라면 같은 500mg이면 다 비슷하게 들어간다고 여기기 쉽습니다.",
-   "views": 218,
+   "views": 223,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -391,27 +391,13 @@
    "shares": 0,
    "slug": "curcumin-micelle-story",
    "their_replies": 0,
-   "score": 238
-  },
-  {
-   "id": "18108814565322540",
-   "at": "2026-12-01T23:47",
-   "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 195,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "pinned-topic-request",
-   "their_replies": 0,
-   "score": 195
+   "score": 243
   },
   {
    "id": "17969616284983583",
    "at": "2026-12-03T06:17",
    "hook": "근력운동은 헬스장 기구가 있어야 하고, 나이 드신 분께는 무리라고들 합니다.",
-   "views": 173,
+   "views": 183,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -419,7 +405,7 @@
    "shares": 0,
    "slug": "band-home-strength-story",
    "their_replies": 0,
-   "score": 213
+   "score": 223
   },
   {
    "id": "17935231155422010",
@@ -436,10 +422,24 @@
    "score": 172
   },
   {
+   "id": "18379839823214565",
+   "at": "2026-12-03T19:50",
+   "hook": "비타민B는 오줌으로 다 빠져나가 '비싼 오줌'만 만든다고 흔히 말합니다.",
+   "views": 167,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bcomplex-stress-story",
+   "their_replies": 0,
+   "score": 167
+  },
+  {
    "id": "18082957796413973",
    "at": "2026-12-02T17:50",
    "hook": "나이 들면 잠이 줄어드는 건 어쩔 수 없다는 말이 있습니다.",
-   "views": 138,
+   "views": 149,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -447,7 +447,7 @@
    "shares": 0,
    "slug": "magnesium-sleep-story",
    "their_replies": 0,
-   "score": 138
+   "score": 149
   },
   {
    "id": "18147951787585377",
@@ -481,7 +481,7 @@
    "id": "18103700201434200",
    "at": "2026-12-03T09:50",
    "hook": "먹는 영양제로 햇볕에 덜 붉어지는 피부가 될 수 있을까요?",
-   "views": 121,
+   "views": 124,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -489,13 +489,13 @@
    "shares": 0,
    "slug": "astaxanthin-skin-story",
    "their_replies": 0,
-   "score": 121
+   "score": 124
   },
   {
    "id": "18161969104523427",
    "at": "2026-12-02T18:54",
    "hook": "종합비타민이 기억에 도움이 됐다는 연구에는 의심이 하나 붙었습니다. 집에서 인터넷으로 푼 검사였거든요.",
-   "views": 105,
+   "views": 107,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -503,13 +503,13 @@
    "shares": 0,
    "slug": "multivitamin-memory2-story",
    "their_replies": 0,
-   "score": 105
+   "score": 107
   },
   {
    "id": "18115347656234840",
    "at": "2026-12-02T23:50",
    "hook": "오메가3 두 통의 앞면 함량이 똑같아도 뒷면 원재료명은 서로 다를 수 있습니다.",
-   "views": 92,
+   "views": 94,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -517,7 +517,7 @@
    "shares": 0,
    "slug": "omega3-rtg-form-story",
    "their_replies": 0,
-   "score": 112
+   "score": 114
   },
   {
    "id": "17996261049076337",
@@ -537,7 +537,7 @@
    "id": "18028830680933796",
    "at": "2026-12-03T13:50",
    "hook": "아슈와간다를 먹고 마음이 편해졌다는 말, 기분 탓일까요?",
-   "views": 48,
+   "views": 52,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -545,7 +545,7 @@
    "shares": 0,
    "slug": "ashwagandha-stress-story",
    "their_replies": 0,
-   "score": 48
+   "score": 52
   },
   {
    "id": "18086452694729668",
