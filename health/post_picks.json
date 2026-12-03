@@ -3338,5 +3338,94 @@
     "엘카르니틴 타르트레이트"
    ]
   }
+ },
+ "band-home-strength-story": {
+  "title": "75세 넘어 집에서 한 근력운동, 고무줄 밴드",
+  "point": "강도가 여러 단계로 나뉜 튜빙밴드 세트",
+  "crit": [
+   {
+    "k": "강도",
+    "v": "여러 단계로 나뉜 세트(쉬워지면 한 단계 올림)",
+    "rx": "세트|5종"
+   },
+   {
+    "k": "형태",
+    "v": "고무 튜브형(튜빙밴드)",
+    "rx": "튜빙"
+   },
+   {
+    "k": "연구 조건",
+    "v": "혼자 생활하는 75세 이상 건강한 여성 40명, 주 3회 12주, 동작마다 4~8번씩 3세트",
+    "rx": "^$"
+   }
+  ],
+  "note": "연구에서는 1~1.5kg 쌀주머니와 탄력 튜브를 썼습니다. 아픈 곳이 있거나 병원에 다니신다면 운동 전에 의사와 상의하세요.",
+  "items": [
+   {
+    "name": "코멧 스포츠 멀티 튜빙밴드 세트 68 kg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4745518805&itemId=6034553306&vendorItemId=73332126132&traceid=V0-153-9b26015c978685d4&requestid=20261203144605239255263737&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/I4pq-D65etT6fzzmI5spm7oYESsKRdyf2Sq6gzaJ7uwFHXqB96fTZIVIqgd8corYqXE81MSKPShJUh2ThlvMekOyWX2jY_SjTld0OX_axep9R4F7SXiInmpSLATxl3JwLiFSsXXgRnE7lKsiP1paXMf8khQVtkwlHVF-gqPAMxxkIqJ2ZKZZOdbAVdm3OJsDs7HW_qNWSjETeeKlYCeJpkOuoERB8m7Yme1hcgnFVs-Rdotpr51Xbt3wCu_XkYJfcTRmCRMtADqC9aSYX0ekCQFkcVk-M5dN3m_yxZV0buJralzNX4SeWwiDY_ra5e_TmLcPQfjjJBl8GU0q-V-MPZc3QA3p3rX9djUN7pK2Vj9lUVu_9cMSPt1Yvc_oJORcESy3RGdYJQe1P5jVabmf4SwFqxLQV5roR_dYp6CTKf9s768Ozf04FQn9kCAzngC3wAquuV63ub_Yea3B12SOdLzNXgX2rzlQXKHgU8yzSdCYGPiqh3BlMjWjbsXlcZ9Z_0emMvStteuYb1cEwjNKW0bsHNY4ofs=",
+    "price": 17200,
+    "rocket": true,
+    "src": "search:튜빙밴드 세트"
+   },
+   {
+    "name": "이고진 멀티 튜빙밴드 세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9296337159&itemId=27536080745&vendorItemId=94500614000&traceid=V0-153-dcb35c3c6bf366c5&requestid=20261203144605239255263737&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/emZAnxdGJ_1llYDAesK7R3RwB8esv9YLEOCM2yO0NfgkLf2mEoJRmskVWGjquKFc8oapx60ey3DdWlPwLQOabGxzVtVnrOP7NodVyr_E060KGj2cyb1NdeDh_U3YeExPT9HZyDkuCo8Ic2fhv2JWgvsbH8wQAW0eCQ0ImQyxS-AOVTr9Gt4S1fD4-1RwM5V2jxv3Iyim2X57mEJsWMEJ99u9FOpPSpULlONvLEI5Z5oUhrfd9QZ0vPRzqBUW4r6Zr6SZgtvqYI-00vcQ95w8JQYLEOG5bjgDhi5r70iKaNftUx86c9ip-qTThYuPRSGPRGdBTbsUXakuQkIrjlGEjWYW0X5uXscCey5ASf-raw2g7qPfu1swrYpgm1H4IBfkp0vPW0TTmfSxgcNPn5ZWLVkkTKxyywtLZivI6esJz29sYlcBfu-QQltpjWDbBfjRNA1dHJ6cv0j55z727NiSEJre0tz169lgUMb6pHav7oAWZWOTDFOQndnhGse6mX_QHg5ztTACLKniXxLHU-xhDJnch1W44cE=",
+    "price": 16100,
+    "rocket": true,
+    "src": "search:튜빙밴드 세트"
+   },
+   {
+    "name": "에코리즈 멀티 튜빙밴드 5종 풀세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9192502706&itemId=15654780807&vendorItemId=83188651037&traceid=V0-153-aacdc1f69eff7280&requestid=20261203144605239255263737&token=31850C%7CGM&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/-Qt9SS1Kew8ZE1Pd-d-kynZthOfeGgnxaYM4KGFVJgN_Sf77Ej8TqtjNF81-pQGxME5lVr_cHW-NCaNu1Mqp1b7sqBL9gnF5RG04GNrMDt8JSnZ0lInNkyGR7o03XZGN-y3QcgvfqlzqFRLeyvAW1pyCh8v1Ea7f2PTLHB8gFdbUwZXdFIwAa64Dtw3Rjjq2q9DTCIaxasCC3llD_CdZ7mSVWTfoEcIHv74ycNgKT2M8VSGjLdZ5vRkLOInA8SY0ZiVSFTKxkwqGhNDsfvekSYiyNhRrEqVJQSSWze8zfK5DXGsVWXpcBKDNxrjhe3lvCGPU9-2XP3ldLlJcbUWsmV-Zmv2kAuIC938r-UupTXGMm7YmqOkBXsqMyktGva8yno0OjqgWBT6Clr2_vMrTBMp594LgCJvon_QnXhZY2DxEsuYIEzhpC65u0yCD5uMDh4UNdKxlC7wO4-fIZK0gY_lxLo-f2O65au0B0jOgn-nCd4TJLbXca4bdgnXAI6XQWvPlmFg0AKEuSn8ViCMA4qq50nVE5QlmBDXzvQ50Bto6hXNliGe03A==",
+    "price": 12800,
+    "rocket": true,
+    "src": "search:튜빙밴드 세트"
+   },
+   {
+    "name": "STAM 라텍스 튜빙밴드 5세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9838125161&itemId=29469047247&vendorItemId=95570816161&traceid=V0-153-86e653c3b9c45e6b&requestid=20261203144605239255263737&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/GqvO2gLRNITUba0hGis_EyJ9TF47_jNLfSyi2WgDnMwH2usiqlcXvQ5oOaFe2eCKaqVUDEMf0_RXFr13jmwfCOyGT5qezLIqYEf6H2j-doHrLxwDycWojEnsstzM3c5QV-lU0TnDjo_Jd30a8kJhkc7dApiJ5jxWo9iQk-uOw1N9PZZIMl86dgM1E3bt9_U-dZHr7bo4WUNJ6jsVp_5W7c6cq8kRSx0RQRhWI30jMqRriQbPCxi-c_1Rii7ST8TpPuM62rgcjCcUtmejQ_QUsAZYWIXm77cYvqoUsECm8Fi8xlhX3-S_p_KsClbJQIQzcDKW5kkok2hIqkvdtsLPinkmbF_0Q2l_HNPPfbsCBwjIciEzvXt2URx_947WA6Ms1cAjgvBEAanKrJbFYvvuktcFPhODuNkq17KBKshSNTTn8VdsdQyfpuAjdAuMApP5cWNBsuCEV9d0778G-L0Mp1cyQ4jG6tn9hFGj6K1V3FaQcv1CnilteY8ScDNPQhCganT2JzCg_dP2TS-UfEu5yKgwUfWCw5MCL9lO3dlTwMlus5wDZ11p",
+    "price": 15340,
+    "rocket": true,
+    "src": "search:튜빙밴드 세트"
+   },
+   {
+    "name": "튜빙밴드 5종세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9728375960&itemId=29112190682&vendorItemId=96177485541&traceid=V0-153-fc6a3d00e6ae395e&requestid=20261203144605239255263737&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/C8PqfFlGGqoNXU3JC75VvMHajdnNvzTlC9bqk2YsZ58gsECuzloiK9ZY8tf4SvdRMBgdESth1mk2jNFeog1H3j_JmOI03jxuisOwwR1xVfs3bBVpQY0XYByde5LUSg3LyzM0KVZ2q17I0xL77QVenP1eQAh39M4Stm1H-QJG2I8QS5yCuXAyNsK0wZAB7mns7QBGtBSfsPkY8lZvxrxiAMSLSQX_GLM25ruEvWqlNjDVGJs0Nawjb1qJuO25NSGG5zpMOyyuMFYGDsBikOI-u6apF97reEKJI1bIiYqJSv3NiPSSbB6tjdeh_tzrJRlHtxWZv6zjNKZOsgVD_WLb9QJpwxny3q_ZQLynQN-igeR0kPGFMi_LcaTwz7g7NNsvNgIznIfeASA-coZW5s63SjuGCPiDH26Czdr-L2EDmxR2tRJsY6pTtNomFRMJLdr9pzGOEtVC39JGodo3RsoPMEvoQYs0i_zEUDQz3u-TAyP02O2HJr9Ju2Lm7V2889LjBHY6TWS0ZVZJhdCWYROc1Abyi-puf6t3ZikmECA36Rih6UjnhG-Tlg==",
+    "price": 6100,
+    "rocket": true,
+    "src": "search:튜빙밴드 세트"
+   },
+   {
+    "name": "이노이 라텍스 튜빙밴드세트 150LB",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6975838544&itemId=17026700236&vendorItemId=84202065098&traceid=V0-153-f1035dd558dd2600&requestid=20261203144605239255263737&token=31850C%7CGM&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/Db7uppeLqUDgdTLqDS_9e36ViF71DV2h-OTC3knObyfEU_wvpblW2Ud2zny-6W8oJKLFXYl-rycb9SS2vR9CbBd1toMwTPQrC3TBX8Ib1BG4EWWXDqcNIPaCjZmWnRX6zbp6wOTFd0_KjBfjyWHMYG6JplWArUCYwmbdszgqWalWUbfv_w5reQE-VrrPLVmXw5CuqTFW9kEPKDOyE0odWpGhnqrI7ySCS19xpfLW-M4uaK-HYtHuliHZgJCn8FmhdPTaRYOogSXyRb4XgkD92HWfQ4FvYKJothCe-0jMe8Ptutxxs0Z731T76Wxjh7XhIk7hK6kkSJR9tOyWvozap0e-KaPSlxiLJaIJjdJ3XYS89s2Wj7jFviJhWMkxkKxFY-lQ-QdSRK1BVaNUIedJZTVnuYw6g32pIf-GVy7XwuZz9HOaYYENbKOaVBM07bw6AVJfkolNS2bxUbCPOzNcYFUzGRXMM-QE0NK7X3SVV50EoY2UInfhIPXoH9tIt6a2SjqQd4jZgpSS_bDINFqIkQJpHau9UZ1URw==",
+    "price": 17160,
+    "rocket": true,
+    "src": "search:튜빙밴드 세트"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "튜빙밴드",
+   "주 3회·12주"
+  ],
+  "kind": "tool",
+  "kw": "튜빙밴드",
+  "rule": {
+   "queries": [
+    "튜빙밴드 세트"
+   ],
+   "all": [
+    "튜빙"
+   ],
+   "any": [],
+   "not": "다이어트|보호대"
+  }
  }
 }
