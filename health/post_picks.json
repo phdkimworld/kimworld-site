@@ -3492,5 +3492,61 @@
     "타르트체리 캡슐"
    ]
   }
+ },
+ "lutein-screen-story": {
+  "title": "화면 오래 보는 사람의 루테인",
+  "point": "루테인과 지아잔틴이 함께 든 제품",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "루테인 + 지아잔틴(함께)",
+    "rx": "지아잔틴|제아잔틴"
+   },
+   {
+    "k": "연구 양",
+    "v": "합 하루 24mg, 6개월(다른 연구 12mg, 1년)",
+    "rx": "20 ?mg|24 ?mg"
+   },
+   {
+    "k": "연구 조건",
+    "v": "하루 6시간 넘게 화면을 보는 건강한 젊은 성인 48명",
+    "rx": ""
+   }
+  ],
+  "note": "첫 연구에는 메소지아잔틴도 함께 들어 있었습니다.",
+  "items": [
+   {
+    "name": "아이원 루테인지아잔틴 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=1400327887&itemId=17400082128&vendorItemId=71619989603&traceid=V0-153-dd98e7646274beb8&requestid=20261201233348742051387599&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YXAWBupVzLUsfSBXYe7bMCAnRubX-Pc2FYP1ulh6juGWafDghnNUR0_wONl8euW3afJhMQxsTwn-TTAeaXTCezmJMKvXMzlCZ8G2Qr4GFnOIc4JbxLuFhFU0Wn1JLjzhc6z6XWiJ1aX0lde5r-Z0n7g4iDc-965niqS5lO7nkN_T_5WKb3bX7e3Puy5JRwRpgcsz-FfCZm6-W6EQtkFt-fXsQMTg8gfwUtRLuqQ3p8ODgOQCDClWjS4N_HpdsRUQbhwn6bZk1BUAt95aDP_3rF0tBzKPl1Oxi4veN7e-rEyYkoSYDZxPDFMJQn4yWrit2kHZzmtKvJv7GxXmDgMgVYZz1ve5iNIGolGHKgFBOn-Jlzu7ipyVsvfHOuDZ8J9h5J6OPSMJ9h8oP1CJzcAc4OUPNgUJaXz9TryhVi71KowIw-ah1-_8Wb1jthVjdewlGXksOLkFc0v-OYMypgrNX73LprZJ2AE7ficHotH3n4FrBAqJjtIS-AAZuVDtoYuanFpMKFTSYSTwv55mtktAPBvv0eWasFo=",
+    "price": 17450,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdOp6AYZk4",
+    "brand": "스포츠리서치",
+    "form": "베지 소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "루테인",
+   "화면 6시간"
+  ],
+  "rule": {
+   "queries": [
+    "루테인 지아잔틴 20mg"
+   ],
+   "all": [
+    "루테인"
+   ],
+   "any": [
+    "지아잔틴|제아잔틴"
+   ],
+   "not": ""
+  }
  }
 }
