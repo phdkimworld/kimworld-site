@@ -47,7 +47,7 @@ def aggregate(orders: list[dict], cancels: list[dict]) -> dict:
     """(day, sub, cat) → 합계. 하위 ID 없으면 '-', 카테고리 없으면 '(기타)'."""
     agg: dict = {}
     def key(x):
-        return (_day(x.get("date") or x.get("orderDate")), (str(x.get("subId") or x.get("subid") or "").strip().lower() or "-")[:40],
+        return (_day(x.get("date") or x.get("orderDate")), (str(x.get("subId") or x.get("subid") or x.get("sub_id") or x.get("subParam") or "").strip().lower() or "-")[:40],
                 (str(x.get("categoryName") or "").strip() or "(기타)")[:40])
     def slot(k):
         return agg.setdefault(k, {"orders": 0, "qty": 0, "gmv": 0, "commission": 0, "cancels": 0, "cancel_gmv": 0})
@@ -103,7 +103,10 @@ def main() -> int:
     agg = aggregate(orders, cancels)
     Path(os.environ.get("OUT", ".cache/orders.sql")).parent.mkdir(parents=True, exist_ok=True)
     Path(os.environ.get("OUT", ".cache/orders.sql")).write_text(to_sql(agg, start.isoformat()), encoding="utf-8")
-    print(f"::notice title=쿠팡 실적::주문 {len(orders)}줄·취소 {len(cancels)}줄 → 칸 {len(agg)}개")  # 금액·카테고리는 공개 로그에 남기지 않음
+    print(f"::notice title=쿠팡 실적::주문 {len(orders)}줄·취소 {len(cancels)}줄 → 칸 {len(agg)}개")
+    # 하위 ID가 비어 오는지 원인 찾기: 값은 남기지 않고 '그런 이름의 칸이 있는 줄 수'만(공개 로그)
+    names = ("subId", "subid", "sub_id", "subParam", "trackingCode", "addtag", "ctag")
+    print("칸 있는 줄 수: " + ", ".join(f"{k} {sum(1 for x in orders if str(x.get(k) or '').strip())}" for k in names))  # 금액·카테고리는 공개 로그에 남기지 않음
     return 0
 
 
