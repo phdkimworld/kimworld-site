@@ -3529,6 +3529,22 @@
     "brand": "스포츠리서치",
     "form": "베지 소프트젤",
     "src": "list:루테인"
+   },
+   {
+    "name": "눈에좋은영양제 아스타잔틴 4mg 지아잔틴 루테인 20mg 눈건강영양제 LUTEIN 루테인아스타잔틴 황반변성영양제 천연루테인 루테인오메가3 어린이루테인 눈영양제 눈건강비타민a 루테인지아잔틴 눈비타민 루테인영양제 오메가루테인 노안영양제",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8040782684&itemId=13545267393&vendorItemId=91871332847&traceid=V0-153-54986858c55d89a3&requestid=20261203184218026229385332&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/22S_m1fMRQB-7fOr2w1yHGLb7DRF3j-8VzK-l4qALIOY9ykQePW_aa1yYr17fI3u7LP6fstwVoSPwQGXkAdmcT3UhMl11I1mLyWr5VCwiy-9g1dQwmG36Nbc3wn3DsHA42tWXc48mzT0RrzsKdTOM8efLosxQ3m90AcnXS1zdfIy6X5svXlATBKR0sxkXayrWu8mBZLhTi4Lgn1Ol4119G2BxxMcOMH-RPRz2vsks2VyLhUy85uZrQu6Kq8EjvAUrCPZxEnz_eO5ML4YMoieFwSil4DKHmfs4-5rIMzLffSQl0YKoFOPcI8zuB3i0e59IZp1QHkwB1wnXYIWs6w4j6-KUBCQ1wsy6c3WHb8rssiItZDYlAh1LyaKSGfVMHhYcCPppQ1E49EN_RILd1sPc1iLKSZGAHsLyzpUBLQ0or2vzQdzAibJisKHRD4NiWm6cqaE3M5HX4wR8rgy72XZqtiF8y7th6bz6x6oxCqjuOLspsE961s6Awxvvv_bX-s1zZORWOCXvpJ5cMi_5b1htE9mLMDolDLsNK_2bpj2PC2JQRLijsOrkmDo2Oh2x4gCg-T12esr-vCUvfN8NG6RY72grW7f966Z0AclvZ-PxCrmgNnkMA==",
+    "price": 72200,
+    "rocket": false,
+    "src": "search:루테인 지아잔틴 20mg"
+   },
+   {
+    "name": "[미국번개배송] 신제품 착한명품 마이라이프 내추럴스 루테인 & 지아잔틴 + 빌베리, 2개, 240정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7958959646&itemId=26796741183&vendorItemId=93744993780&traceid=V0-153-e638cbcd3f9c7a9e&clickBeacon=d44c68f0-eefd-11f1-8b72-2d4fd369ba5b%7E3&requestid=20261203184218026229385332&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/c2vqz1OisW7KqCTAczi__fRJtkXPPTCyZEZ5hEGJ19FYQ0ZnKGQwNRYG3krnjrUN2NvQAAvOiOalwDpEZRa5U9muH31fdrnm5yJf07GZT-x_wLAYaWllYhhshd1UlMi5-wInQuoozJSbrl9To40B-SU984ZIteFQ2KRiWuqoeDXFjkHcbrl-o--tzejfjhRCKXSxCMOttUJM3Z0I1gTWLuNL7XAKznQRS7AAZy5ArTmVIuI4qNrEz4vHDpsW6B5NqhuSrdtSgwudkIWbu7T5NPKLcCnYLxqXn-VHBkl-GwPrJWpdWnpdZXVWPHY9zJT5rQ58a8WBdu7x1_Oyqb_ez6PJefyF7uVaHjsjLMovHe0P-C4h_HNERi1q43xE7gUnxfpNmtDYLpKRMB-dAFE2B4euvWHtsu2QcWWeqYHb61WoOsvvMIivA2vEcePvrM4CfN64PNKlTtJhOi1tFLDxhRgKchuHHIY81h4pg6zgU3uOKfVBn8vtTN_Vr3CgrmqyNGMsTfezUa8d66nskydxLf8U_EpEDPs0Ia9IBf_Rcy6IucWKsWaWIVixtWGw8TKE7mswEsys0_MrKFjdw-JagxarjFqc5-wMs7I=",
+    "price": 56900,
+    "rocket": false,
+    "src": "search:루테인 지아잔틴 20mg"
    }
   ],
   "guide": null,
@@ -3546,7 +3562,10 @@
    "any": [
     "지아잔틴|제아잔틴"
    ],
-   "not": ""
+   "not": "",
+   "done": [
+    "루테인 지아잔틴 20mg"
+   ]
   }
  }
 }
