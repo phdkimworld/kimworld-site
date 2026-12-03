@@ -52,7 +52,13 @@ def caption(m):
         t = re.sub(r"[^0-9A-Za-z가-힣]", "", t)
         if t and t not in tags:
             tags.append(t)
-    lines = [title, "", "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
+    # 12-03 운영자 "쇼츠나 릴스처럼 링크 안 눌리는 경우엔 바이오 링크로 유도하고 거기서 뭘 검색해야 방금 본 케이스를 찾을 수 있는지 안내":
+    # meta 의 find(찾는 말)·find_title(그 맞춤 페이지 제목) → '프로필 링크 → 맨 위 찾기에 ○○ → △△'
+    if m.get("find"):
+        lines = [title, "", f"영상에서 말씀드린 기준에 맞는 제품: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색"
+                 + (f" → '{m['find_title']}'" if m.get("find_title") else ""), "찾기 어려우신 분들을 위해 기준에 맞는 제품만 한 페이지에 정리해 두었습니다."]
+    else:
+        lines = [title, "", "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
     if notes:
         lines += [""] + notes
     lines += ["", " ".join("#" + t for t in tags[:5])]

@@ -927,11 +927,14 @@ PICKS = Path(__file__).resolve().parent.parent / "health/post_picks.json"
 # 12-02 운영자 "그래도 포스트에서 얘기한 맥락과 기준들과 그에 맞는 제품들을 찾아볼 수 있게": 글 맞춤 페이지를 홈 고민 칸·홈 목록·/p/ 목록에서 찾게.
 # 12-03 운영자 "괜찮은거 같으면 몰에 추가하고 알아서 올려" + "운동기구 건강보조기구 의료보조기구 등등도 정규 제작에": 기구 글(post_picks kind=tool)은 '운동·건강 도구' 칸 — 영양제 고민 칸과 따로.
 # 12-03 운영자 "화장품류 유아및 성인용 두뇌발달 장난감 및 교구 등 건강과 관련된 모든 제품군으로 확정": 영양제 밖 제품 글은 kind 로 칸을 정함
-KIND_TILE = {"tool": "exercise", "beauty": "beauty", "toy": "toy"}
+KIND_TILE = {"tool": "exercise", "beauty": "beauty", "toy": "toy", "food": "food", "life": "life", "study": "study"}  # 12-03 "식품류로도 확장": food
 KIND_NOTE = {"exercise": "아픈 곳이 있거나 병원에 다니신다면 운동 전에 의사와 상의하세요.",
              "beauty": "피부에 이상이 생기면 쓰지 마시고, 피부에 병이 있으시면 전문가와 상의하세요.",
+             "food": "일반 식품입니다. 드시는 약이 있거나 식사 조절 중이시면 의사와 상의하세요.",
+             "life": "생활 속 도구입니다. 아픈 곳이 있거나 병원에 다니신다면 의사와 상의하세요.",
+             "study": "공부 방법을 다룬 연구 결과입니다. 결과는 사람마다 다를 수 있습니다.",
              "toy": "아이 나이에 맞는 사용 연령과 KC 인증 표시가 있는 제품을 고르시고, 36개월 미만 아이에게는 작은 부품이 없는 것을 고르세요."}
-KIND_LAB = {"tool": ("exercise", "운동·건강 도구"), "beauty": ("beauty", "피부·화장품"), "toy": ("toy", "놀이·교구")}
+KIND_LAB = {"tool": ("exercise", "운동·건강 도구"), "beauty": ("beauty", "피부·화장품"), "toy": ("toy", "놀이·교구"), "food": ("food", "식품·먹거리"), "life": ("life", "생활용품·습관"), "study": ("study", "교육·학습")}
 POST_TILE = [(r"^band-|pedometer|foam-?roll", "exercise"), (r"lutein|zeaxanthin|areds|eye", "eye"), (r"omega3|coq10|fish", "heart"), (r"probiotic|gut", "gut"),
              (r"glucosamine|curcumin|collagen|vitd|ca-fe-mg|calcium|joint", "joint"), (r"milk-thistle|liver", "liver"),
              (r"vitamin-c|vitc", "vitamins"), (r"magnesium|mg-", "minerals"), (r"theanine|sleep|gaba", "brain"),
@@ -949,6 +952,39 @@ def post_list() -> list[tuple[str, dict, str]]:
         if re.fullmatch(r"[a-z0-9-]{3,60}", slug) and d.get("items"):
             out.append((slug, d, KIND_TILE.get(d.get("kind")) or next((t for rx, t in POST_TILE if re.search(rx, slug)), "")))
     return out[::-1]
+
+
+def find_words(slug: str, d: dict) -> str:
+    """찾기 상자가 맞춰 볼 말: 제목·찾는 말(q)·kw·미리보기 그림 두 줄·기준·한 줄 기준."""
+    ws = [d.get("title", ""), d.get("q", ""), d.get("kw", ""), d.get("point", ""), *(d.get("og") or []),
+          *(f'{c.get("k", "")} {c.get("v", "")}' for c in d.get("crit") or [])]
+    return " ".join(w for w in ws if w)
+
+
+def find_q(d: dict) -> str:
+    """영상·릴스에서 '프로필 링크 → 김박사 몰에서 ○○ 검색'으로 안내할 말(post_picks q, 없으면 미리보기 그림 첫 줄·kw)."""
+    return d.get("q") or (d.get("og") or [""])[0] or d.get("kw") or d.get("title", "").split(",")[0]
+
+
+# 12-03 운영자 "쇼츠나 릴스처럼 링크 안 눌리는 경우엔 바이오 링크로 유도하고 거기서 뭘 검색해야 방금 본 케이스를 찾을 수 있는지 안내":
+# 홈 맨 위 찾기 상자 — 글 맞춤 페이지·성분 가이드를 단어로 찾음(띄어쓰기·대소문자 무시, ?q= 로 바로 찾기)
+def find_box(posts, guides) -> str:
+    ix = [{"t": d["title"], "w": find_words(s_, d), "u": f"p/{s_}/", "n": len(d["items"])} for s_, d, _ in posts]
+    ix += [{"t": f'{g["name"]} 성분 가이드', "w": g["name"] + " " + str(g.get("aka") or ""), "u": f'guide/{g["slug"]}/', "n": 0} for g in guides if g.get("slug") and g.get("name")]
+    return ('<section class="fd" id="find"><h2>영상·글에서 보신 제품 찾기</h2><p class="fs">영상에서 말씀드린 단어를 넣으시면 그 기준대로 정리한 페이지가 나옵니다.</p>'
+            '<form class="fdf" role="search" onsubmit="return false"><input id="fdq" type="search" placeholder="예: 글루타치온, 만보기, 선크림" aria-label="찾을 단어" enterkeyhint="search" autocomplete="off"></form>'
+            '<ol class="fdr" id="fdr" aria-live="polite"></ol>'
+            f'<script type="application/json" id="fdix">{json.dumps(ix, ensure_ascii=False).replace("</", "<\\/")}</script>'
+            '<style>.fd{margin:14px 0 6px;padding:14px 16px;border-radius:16px;border:1.5px solid #d6d6d6;background:#fff}.fd h2{margin:0 0 2px;font-size:19px}'
+            '.fs{margin:0 0 8px;color:var(--muted);font-size:13px}.fdf input{width:100%;box-sizing:border-box;font-size:17px;padding:11px 12px;border-radius:10px;border:1.5px solid #888}'
+            '.fdr{list-style:none;margin:8px 0 0;padding:0}.fdr li{margin:6px 0}.fdr a{display:block;padding:10px 12px;border-radius:10px;background:var(--soft);text-decoration:none;color:inherit;font-weight:700}'
+            '.fdr small{display:block;font-weight:400;color:var(--muted)}</style>'
+            '<script>(function(){var ix=JSON.parse(document.getElementById("fdix").textContent),q=document.getElementById("fdq"),r=document.getElementById("fdr");'
+            'function n(x){return(x||"").toLowerCase().replace(/[\\s·,()\\-]/g,"")}'
+            'function go(){var v=q.value.trim();r.innerHTML="";if(!v)return;var ts=v.split(/\\s+/).map(n).filter(Boolean),hit=ix.filter(function(x){var h=n(x.t+" "+x.w);return ts.every(function(t){return h.indexOf(t)>=0})});'
+            'if(!hit.length){r.innerHTML="<li>찾는 페이지가 없습니다. 다른 단어로 넣어 보시거나 아래 고민 칸을 눌러 보세요.</li>";return}'
+            'hit.slice(0,8).forEach(function(x){var li=document.createElement("li"),a=document.createElement("a");a.href=x.u;a.textContent=x.t;if(x.n){var s=document.createElement("small");s.textContent="기준에 맞는 제품 "+x.n+"개";a.appendChild(s)}li.appendChild(a);r.appendChild(li)})}'
+            'q.addEventListener("input",go);try{var u=new URLSearchParams(location.search).get("q");if(u){q.value=u;go();document.getElementById("find").scrollIntoView()}}catch(e){}})();</script></section>')
 
 
 def post_link(slug: str, d: dict, up: str = "") -> str:
@@ -1367,7 +1403,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
              ("minerals", "미네랄·근육 경련", "마그네슘·아연", ["magnesium"]), ("brain", "수면·스트레스", "테아닌·가바", []),
              ("men-women", "남성·여성", "쏘팔메토·아르기닌", ["saw-palmetto"]), ("aging", "피로·면역·노화", "홍삼·퀘르세틴", ["red-ginseng"]),
              ("protein", "운동·단백질", "크레아틴·유청", []), ("exercise", "운동·건강 도구", "밴드·만보기·혈압계", []),
-             ("beauty", "피부·화장품", "선크림·보습제", []), ("toy", "놀이·교구", "블록·그림책·퍼즐", [])]
+             ("beauty", "피부·화장품", "선크림·보습제", []), ("toy", "놀이·교구", "블록·그림책·퍼즐", []),
+             ("food", "식품·먹거리", "요거트·견과·귀리", []),
+             ("life", "생활용품·습관", "치실·물병·타이머", []), ("study", "교육·학습", "노트·단어 카드", [])]
     gmap = {g["slug"]: g for g in guides}
     sgrp = {gr["slug"]: gr for gr in _groups}
     tiles, tpls = [], []
@@ -1398,7 +1436,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         if ks:
             more = f"shop/{t}/" if gr else (f"guide/{gds[0]}/" if gds else f"p/#t-{t}")
             tiles.append(f'<button type="button" data-t="{t}" data-m="{more}" data-ks="{esc(json.dumps(ks, ensure_ascii=False))}">{esc(lab)}<small>{esc(hint)}</small></button>')
-    home = ['<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
+    home = [find_box(_posts, guides), '<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
             f'<div class="qo">{"".join(tiles)}</div>'
             '<div class="qp" hidden><h2></h2><div class="qpp"></div><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
             + "".join(tpls) + '</section>']
@@ -1459,7 +1497,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
     _pl = post_list()
     if _pl:
         _lab = {"eye": "눈", "heart": "혈관·혈행", "gut": "장·소화", "joint": "관절·뼈", "liver": "간 건강", "vitamins": "기본 비타민", "minerals": "미네랄",
-                "brain": "수면·스트레스", "men-women": "남성·여성", "aging": "피로·면역·노화", "protein": "운동·단백질", "exercise": "운동·건강 도구", "beauty": "피부·화장품", "toy": "놀이·교구", "": "그 밖의 글"}
+                "brain": "수면·스트레스", "men-women": "남성·여성", "aging": "피로·면역·노화", "protein": "운동·단백질", "exercise": "운동·건강 도구", "beauty": "피부·화장품", "toy": "놀이·교구", "food": "식품·먹거리", "life": "생활용품·습관", "study": "교육·학습", "": "그 밖의 글"}
         _body = ('<p class="crumb"><a href="../">홈</a> › 글 기준으로 고르기</p><h1 class="t">김박사 글 기준으로 고르기</h1>'
                  '<p class="lead">Threads 글에서 말씀드린 연구 조건(성분·하루 양·형태)을 기준으로 정리하고, 그 기준에 맞는 제품만 모았습니다.</p>')
         for k, v in _lab.items():

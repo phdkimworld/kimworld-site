@@ -862,8 +862,16 @@ check(all(_tl.get(k) == "exercise" for k, v in _pp.items() if v.get("kind") == "
       "기구 맞춤 페이지는 '운동·건강 도구' 칸")
 check(all(_tl.get(k) != "exercise" for k, v in _pp.items() if v.get("kind") != "tool" and v.get("items")), "영양제 맞춤 페이지는 기구 칸에 섞이지 않음")
 check(all(_tl.get(k) == _hb.KIND_TILE[v["kind"]] for k, v in _pp.items() if v.get("kind") in _hb.KIND_TILE and v.get("items"))
-      and all(_tl.get(k) not in ("beauty", "toy") for k, v in _pp.items() if v.get("kind") not in ("beauty", "toy")),
-      "화장품(kind=beauty)은 '피부·화장품', 교구(kind=toy)는 '놀이·교구' 칸에만")
+      and all(_tl.get(k) not in ("beauty", "toy", "food", "life", "study") for k, v in _pp.items() if v.get("kind") not in ("beauty", "toy", "food", "life", "study")),
+      "화장품·교구·식품·생활용품·학습(kind beauty·toy·food·life·study)은 각자 칸에만")
+# 12-03 운영자 "쇼츠나 릴스처럼 링크 안 눌리는 경우엔 바이오 링크로 유도하고 거기서 뭘 검색해야 방금 본 케이스를 찾을 수 있는지 안내"
+import json as _js, re as _re
+_fb = _hb.find_box(_hb.post_list(), [])
+_ix = _js.loads(_re.search(r'id="fdix">(.*?)</script>', _fb).group(1))
+_nz = lambda x: _re.sub(r"[\s·,()\-]", "", (x or "").lower())
+check('id="fdq"' in _fb and len(_ix) == len(_hb.post_list()), "홈 찾기 상자: 글 맞춤 페이지가 모두 색인에")
+_miss = [s_ for s_, d_, _ in _hb.post_list() if not any(x["u"] == f"p/{s_}/" and all(_nz(t) in _nz(x["t"] + " " + x["w"]) for t in _hb.find_q(d_).split()) for x in _ix)]
+check(not _miss, f"영상에서 안내할 찾는 말(find_q)로 자기 페이지가 찾아짐 {_miss[:3]}")
 
 print()
 if FAILS:
