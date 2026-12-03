@@ -4005,5 +4005,78 @@
   },
   "kind": "life",
   "kw": "온습도계"
+ },
+ "standing-desk-work-story": {
+  "title": "높이 조절 책상, 목표와 함께",
+  "point": "높이 조절 책상과 함께 앉기·서기 목표, 기록, 코칭을 받은 사무직은 12개월 뒤 일하는 날 83분 덜 앉았습니다. 책상은 높이가 조절되는지부터 봅니다.",
+  "crit": [
+   {
+    "k": "높이 조절",
+    "v": "되는 것",
+    "rx": "높이 ?조절|모션|리프트"
+   },
+   {
+    "k": "쓰는 법",
+    "v": "앉기·서기 목표를 정하고 기록",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "Surkat 높이조절 책상 이동식 사무용 컴퓨터 책상 다용도 멀티 데스크, 화이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9690931360&itemId=28983857715&vendorItemId=95947729425&traceid=V0-153-50b6c04e2910dfee&clickBeacon=4b1473d0-ef5b-11f1-a661-fde706e93626%7E3&requestid=20261204055120429024720284&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/X4yn3ITqEoBB6XzAX3lJJsq3CZGIU5TGpTT94Q91faytQmEWuI5uIv0bvD7g1GGMP9VFe_TiiXSWzQavYUsywjVlKIqGaz5DjOm7m_2gF107dmkFsU6ReSgry1rCX3ss8WamYXXwNvH8XDvwGmPfUxIUB-5tS5R8WGSVoLN-ThDYjwNUunB40WSsdG6Oxy99fUWYFMN4XGy033ANcZeLx-ZPEvIVCFqgd21q2aaqJEOFplrpLLgXw-71oUtgt86Rt9WvCR-T8ONJw8sKg86pioUrPHxsSN_dXGx4T4U0y6SStqr3NVtD8lInNEmR306aWaZTQlk0MAF7vBODlkueZSYrG6A3YoS--eVKWlALZnVD62w-1VL0ibQ6oSpSV3SCcpHnUCjjonEE4U4_O42iepdp0Hu_E2c6l1alIjyoIktyqjDDJ3g02lxg71bJXpwDBEcQ1LdnkKZJhIg2_kT7GJhwVj00imn09M2kkT768smJ2SMXevLiGFm1IZ6Wt8LceYzMWTIWsCsPPajsIpAm86nSFQfuBWldj4COFnzcWaeh",
+    "price": 62000,
+    "rocket": true,
+    "src": "device:책상 위 스탠딩 데스크"
+   },
+   {
+    "name": "모션 데스크 에어 리프트 높이조절 테이블 스탠딩 책상 컴퓨터 책상, 하얀색",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9411946012&itemId=27966464608&vendorItemId=94924428703&traceid=V0-153-019abf3138821a70&clickBeacon=4b1473d0-ef5b-11f1-8ecd-c4ce302712eb%7E3&requestid=20261204055120429024720284&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/h-KcVo84sTj0_i__h6b62QMu5pDH2SZrfcWOmVUq34E9ljvwnNCcskx-l4xuf8XxhtZxMM0e7il-XV4oCNXnOQ6uBCXyZ186qSv36KKYGzz_W2KqtV-F0h0GmrBUeKb_u5TvH7gVyl8Kyb1tteTvEWx-JNAOEvbhDrfrbnd0WUDh9DoULZB2T1PtninxP-awJW4wpk-itNHQsPYDGj_6JAAFyofbOQQ_BjRnTTnpyUcgsnrTYVcsHOX1bQmvVIvF_F_WJHjf8dDvqzZ2Uf6glO-6mpUr9iw1EnCyEjlF1pdxwSrcxQBkgWBbBUT6JnELDEK9e1r9DSm3gFx5pua0fH4QrSAEJ_lHmdnN6OHJhHr1utG8YwkTIms-7752iiWwuVPtp21l8UlR9SNDe7u_Somi9PRSUNxMojC7YP5D2eIXsvv012guNZ-RVVDXHEFRnbpY1SictY5mvPo8N6_rXrj3cWnQp4mIcN9vigtYpmYZAMWLzmhnlriNgCquEwrz4qQ1nfsKawUX_CDb5hA5itgTVKtMzN2NLoEzfUKFKSQ=",
+    "price": 98900,
+    "rocket": true,
+    "src": "device:책상 위 스탠딩 데스크"
+   },
+   {
+    "name": "히트그램 모션데스크 높이조절 스탠딩 컴퓨터 책상",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8887934887&itemId=25949059716&vendorItemId=92932332802&traceid=V0-153-b95d16ead963c3b6&requestid=20261204055120429024720284&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/w5_qczC0mkY7uUK5w5ClkpujEGW0tQQXQaYP-2flsf70qqE-saD42KjgJedMVIyQcZT2pj8Mpza4RJ8DzROMOuIF466PqSf1fR7VQ-iyxR0G46Q97-_XDmnW4Fu4apoh05xMfGBQybV_rIQ6HYP4ZXZZ6X0vz-p-jPvwpIo2No_kUv6tHQj38jxGcC90QtrAnA7yoVAqI23jC8LiltmCeIB7zcbcZoAyZX5-7kMUfmlKIbkc3uogaSIDmTXwRcPXYiSrBq6Batd24n2269_14pPKTft66000Vm_K5IMMiEEyKAnRxu4lLif8M_dh2-lYFWmd6CLMpWmLA0OguWiOqj-1PPPn2MeR-iqkALLx_n7-nB6Q0ScwBSXLopwZrY--lIXPP90MEF87J-IVboSqQxKtPrQ6plCzNCkk2NGxlUbkbnI20n_GinBqgE0mPMxMzIjyqTcXQ9kjMkM3kvMQMAV5Z_i8518xwLynhRUYSvMPs9oou5ftYuQoACTFUckPya9BRyWVGrvU_H7Im-e6JuSX2QWgkG9U5D0wGjNLibOWUdpkREruUYsBzrY=",
+    "price": 38900,
+    "rocket": true,
+    "src": "device:책상 위 스탠딩 데스크"
+   },
+   {
+    "name": "가구느낌 퓨 높이 조절 스탠딩 모션 테이블 600 x 340 mm",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8692865946&itemId=26523500022&vendorItemId=93526289683&traceid=V0-153-aa00dbf16e8509a5&requestid=20261204055120429024720284&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/aQf3Sbn3vpGL74R9aYW2zpAWqy6qM4YCYC6ekD75PtB3CBkgQKUIWecOSZ67ESDz-Js9VuDlzrbgtCTV0hMO9t32ACLWt81l72Q8iJGzne0Rx1DI8IRxs86XpjGFnFNItxc-U4Jtm-LhT_SC0wnBwDuG2Syb-c6VilvWcoAaH-NMIw3T1yvqSKOk8TReS-z8wtZJl66boGBCK4Ch4INMiTH3N-FUtZXaiLqXm7s0DELALiapZkeZaFclCtc7zhjgsyjL-0qAPMGdK9Zaea5ss6qMKmOcQKL0WYC1Sc9EDOaO6kKhZ5EL8FHPKJZ9kL9-X6_SYFOsPbcsr9FRbzE2h3EdVNnFIgZderClfj8oFCdemzLcUrX35w0gRqhH9eipIEm6JoOlwoy9KVpzJqbJmOcB1SyMGFTTKPADCLizSZeHMeN9-rXxsEsxGJTAMq156byBBRiNVPgFFVtCjJ0i-k8lPJrcvKkUlWnyoRvf4y07uD9a7GtpGYqbznMf85CJk1qwZU-mglPqFzVdqYkO3MxW",
+    "price": 29900,
+    "rocket": true,
+    "src": "device:책상 위 스탠딩 데스크"
+   },
+   {
+    "name": "가구느낌 퓨 스탠딩 모션 높이조절 책상 600 x 340 mm",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8692865946&itemId=25239050947&vendorItemId=92235143895&traceid=V0-153-aa00dbf16e8509a5&requestid=20261204055120429024720284&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/zmnD5vX021yC_WWAzrnpFBSXWzCSxNHpFLalRLigZfLvITdnSZBrC9dcHKs_WRXrb8NZbqa8K2LRzM1q4xvLifMjdb-KGvsIPryvsmD-naeJ2fMVhi1jmSGA5jsSgFnh1Kurcf3MJjKpffPYmGF6kXhFfpwEUycC3N39mxHbfsLN7rZqhQlWAGQvatiz_i_zA3Cr48YN9s_DX5XNoXanX0_fw5At_CWNZL8zjFEq0_ORogq04Ujm28hIKzpMOuOjN1gYxg1lcLxuaH10lbhU3os7qUyV9QH4A1w2SqYMX3TH3obrfyVp2WV2w88ZlCGG9vS25etZyvBLpvwhKjZEHX6Bsa9noXNb8ZTd2vIbldkNfQp737TK0dEfYOHfjF60NbFjWS0r3casd8tC22Nld6ocbEZIpzaYvFDryhpvcqJSQPGf48-_y-h79ZP0LdQm3V27Rvkba5soRmGPGa-DFYimBd9Vz9RWq-mbhnviMXr7z2V4g0VV0nFE4JCtCiVHCTtMnf6uN1EuVUvytxRB8Min2w==",
+    "price": 29900,
+    "rocket": true,
+    "src": "device:책상 위 스탠딩 데스크"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "스탠딩 책상",
+   "높이 조절"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "높이|모션|리프트"
+   ],
+   "not": "게이밍|의자"
+  },
+  "kind": "tool",
+  "kw": "스탠딩 책상"
  }
 }
