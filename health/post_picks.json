@@ -3654,5 +3654,93 @@
   },
   "kind": "tool",
   "kw": "만보기"
+ },
+ "sunscreen-daily-story": {
+  "title": "매일 바르기 좋은 자외선 차단제",
+  "point": "SPF와 PA가 함께 적힌 차단제를 매일 바를 만큼 넉넉하게",
+  "crit": [
+   {
+    "k": "차단 범위",
+    "v": "자외선 B(SPF)·A(PA) 모두",
+    "rx": "SPF.*PA|PA.*SPF"
+   },
+   {
+    "k": "차단 지수",
+    "v": "SPF50 이상",
+    "rx": "SPF ?\\+?50"
+   },
+   {
+    "k": "매일 쓸 양",
+    "v": "100ml 이상",
+    "rx": "\\b([1-9]\\d{2,}) ?(ml|g)\\b"
+   }
+  ],
+  "items": [
+   {
+    "name": "썸머홀릭 울트라 스포츠 선크림 SPF50+ PA++++, 1개, 200ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9374138042&itemId=28369919078&vendorItemId=95322318105&traceid=V0-153-8183c66081e7aa4a&clickBeacon=62501bb0-ef08-11f1-9897-aabcb22af5e6%7E3&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/T4xJ2e-H68Jx3BkAT2qZfPlTtq7MJQs3_v4wwtoDwxuFv5SsNfFkWlY6N3DrSgvR5uRrcBIiRVH1KHFFDGgpzlpk1TDmU8sxm9l_uWKKFdS7Ml4_vehypDeDMLNc-FeKE1W82Yoo6y-f0Ofoi_AhTaKIOCg1HLQNAFJBaFX5OW58bTqxzAa4VqQ-B1SGY3zC__M8VEyMaz8FK7Bl8NnyjexoJm3diFlGt33IMvfIcwHt0YQtPjs1Uvo9f0pAw8MM9Zn4B26Y-f5y2rX_X0k8ZpyiIFJNJ-uDADO3CECToHA28K3ngI3IuBGT0wsVVNNTSaUEHWQTnHnjcPrMGKmpxYqysAxXDe88t804Z4v8nxM9i8bLVkVnyqJxzVk3lEYKKf_rmge2FJWp-t_D_0jiirrIYER8zt6GVWC0KHaCRU9hjY3990uB2JPx-KkG8WiCizZnXXp3kwnrscG-oC70-_351Dcsq1y5gOL8SFL_e39hhgVanAJ2ppJaYRgBQ-QEzXqo5q0r8ZRm34Hcplho",
+    "price": 35620,
+    "rocket": true,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "본트리 베리 에센스 선블럭 SPF50+ PA++++, 50ml, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4583248357&itemId=5620780687&vendorItemId=4498803481&traceid=V0-153-f2c54a3b2bfa9fa5&clickBeacon=62501bb0-ef08-11f1-a872-e03ae09a004b%7E3&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/U0KgXZHWwYZWH13mUwgrWdbuayzg_IAU9iM9VaA4wnqPuFJHZuxPU2HhDPlmmze-2hujc3EQTB1X8FgZ9I6oZN9bBBeuahRkdFVSki6ieEA5gXduL_TuZ0jGN6LNLsu1ttUkcH3XW4Qseox78lV23ojvZqIP6NNFeu1qILzMJT6NihmTMimZdKgcVKNJtynd3zOs4OJYruImxTV6C5RXrN0ltjbKEAgLhNIyCQ-icc1jT1U_KY_YaMke9hIixRIy2dV_9cv5vty0lvH_RFcSb1D0wpszYtoM3-_X97KhAwBJurvPE23_l6m-7_7yt-j9Uxzuii2weMTL3TI3t1ntlmLO--AnJDFictZztQsMG5wz9iNNHR4zuywo4TSnsxRuAUuAScVJaUnbtufEgN04eTI3OJizZhl6i73kGnWROzzZ1lqf4bwaKrjMaNUzo_0pwN6EqMP-AXXnwBOxWOJACo1fucrRU9da2UMINL2aTnT69tkDDC6qQwBTeEz18zm1E413_0J7074Spwi_K80=",
+    "price": 13680,
+    "rocket": true,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "썸머홀릭 울트라 스포츠 선크림 SPF50+ PA++++, 1개, 50ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9374138042&itemId=28347342879&vendorItemId=95299500924&traceid=V0-153-8183c66081e7aa4a&clickBeacon=62501bb0-ef08-11f1-8a0e-018b98c30c5d%7E3&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/LUsyXat6lKLbFPfqLU23PfaUsZqEotnAIvqu_ZgCPIu_BXh18R-BqlNIh9S-s3z7x-n8q4H9x_RrbQl8jfiYf0jZITn6Hj3Nj8DEFQ6RqyuoygQE5vOGN9PVgKmW8k0LbyueE68t9Oq8QxJqEp1KLHWC6VQCxp4ntg_X29f9Yj5AtRyH-SdO3pkBY96hiPrZMwAo-yvZBwdFtI1s8ojoZFRsHDjMemLVVOq2pS7k8F5FClDX4-OyS1jMXSASK6LI_zFPghqGsnpk0cmHBP9KGgXWzwy5BwgP58NfaW_A4Y5BjiPXIDRa7Zy3Q0rLAnB7qfcHvDQ4PveDUNNWbq0SeqMGDFITdSTJhYxQjP8qqeM5x1o3YbE6376QOkmnDor6sUMSCADAWy8uQ6p44sNcTX3HEiz-4PA_zGAE7MMEPuleUwhRSR-eBz8utpvT4PHEoDAT2Ic57oiLrWk74gzeT_vtYwHHPH3OyOA_KyEUe43bAKItHepjBITQCFh9_VsZ4jTcBckUYVJ5syMxnDYX",
+    "price": 15040,
+    "rocket": true,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "터치미 대용량 선크림 500ml SPF50+ PA++++ 선로션 자외선 차단, 500ml, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5696916840&itemId=22443562587&vendorItemId=91772663022&traceid=V0-153-0ead30834f98217c&clickBeacon=62501bb0-ef08-11f1-8f62-acf110adeb34%7E3&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/zVhMsUtT6qsZLNQazeeCt8X7w2DlEx8NdIigvu_s9RSPAhiKIammi4pSDb11LNn5F96PhflhFWpoalYP1p_Ips6OH6oWpk4Tj3hv1sQM_a08Ia5N1GeRwcMQNE_oZDd6uNsNg8EIUJ95B9wez_YsG_c7SSEBel0oOgllEge0rYxaNrCQ3wbwMwh1eSJaIt2VztsUhW97D6P4-nqfXJNV-jP5CuUHniAYz5sXqNSbGuAPY4RR2pgaJU9y0cVsxqNX-nrFNqHCcCm3ysamATSIh0zf5xKjVMDuRKCmrP849ZG9amLYqaa3dW8q7edj5lTj-zEKiZkosD4dOgZovIr_AvL2RTRsI9utpB3sx2Ig6XfmDpgW-5wS_4FT-3AMKGAvALjuG8XD_JdmTm9xg6s_7SczySpG4llUHM8ekDbi0W7mW67gqSXOpAmX8UvRnj0F-j_h50c4JZEVmpZygUlYea7GL2w6iYJaM0RFOhrJgvRVxGA9QStihQTCpOSq0-oBluSsRH9gqIPfoNbs7ncerOjKHVhcjKulDXuCGZKXJg==",
+    "price": 17900,
+    "rocket": false,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "리꼼 비건 라이스 백탁없는 데일리  수분 선크림 저자극 눈시림없는 끈적임없는 여성 남성 SPF50+ PA++++",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8987685756&itemId=26322957393&vendorItemId=93300313057&traceid=V0-153-14344ba2f69c7419&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/GhWfH9Rw-USTNsbmGgeNOKKJ3jmu8Xck19mn4H1Vbb_gQs3zlTSN7RrE1AVAUfOV_p78K97dbximP9COfzvcbNW-p-b_R-0dkXbLN9M4Bej6ZTZKMoRoFNKV16rfAkfmv_wP3NosQ7-EIqm6V5bxP5_ZbQevt3nAoJyy9kQbYzRZqIoWKMd-Kk2fQ_tLVXBfqjC1enbQiEPHuoVtXlMPF5NGR5hDqIvGPNa5hzUtu1dPiTFsuqOyhBxyYeUW8nq1hnm4XrYGQwUqvpvndezcw0W99jKLhX4xG8X8tHf7BYXNFhqQQIKHoyhVkDeDyNo9yrAYsrhFrcJiYWNrdHeZOiPvGOTphdpCi6YxlFCopWgtAsBi6crog81Ygw0JQdKBLpOhotWqi1cz-lUoaFgKdiYUUC_CHOqyEL7MRYG50rIlgxB4Dp9SrjJW2EzRZzaPCypGqkuis_knJ0-yoo62iiaBO2tQfi0P-emXhxxKXxtwkXqXk2jJkiZGFWZkqgdO1xm3HF8rTeqH4otSMMXnMX2IZxUpx4ldXVZ0DwZgV9jDqOvJr9lMSg5joqU=",
+    "price": 13990,
+    "rocket": true,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "퓨어린 블루쉴드 선크림 SPF50+ PA++++ 3중기능성",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9858479654&itemId=29527429527&vendorItemId=96433869593&traceid=V0-153-f7ef515797e6cc7f&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/wgMcmfhpkJHFhS92wuwmUGqaMhaluvi8mh2OxQJqgRE02yCGuueOpE00Ft48x4LutqDssDeduw4h8IIVtUAJBgbDn7nhu87Q9iB9oa3xQ5hT6z2RbNEOG9COlzaIiioJviIQQtn6A3P2Ws6NHmkW6wBkNQg195-wwF7L0987eSI8yysQLHqvfUmjwj6j1oCITfadO0Sr83TtPxqiJ9R-LXrN51hLXHt_fZZ3DmM50GuIHBJPCEIAUKXyr7L29zV1jS9VTUqz5gDhlrP8zE-MBv9XMWoMu0sPmREj1eXJX7mNznb6uS0FB-PZlW_EvXzw8iMzYNuKMP4izUX9zWPtPIKyZuqA88OYiKymmh9ZwKdxSyIUtNqOdDYVfvr_uctMINVZ4oIZFGBXwXPaigt6ObJGvKN9zBVz6bZArqfd66K1gzwcMCS7bbVBCdlBXualdrJ1cbTdbEhLaSs9yQgjLuQC1Eij1cwnMA69dh_Y1WIamilQl957CelXD9LxkjHflm2W4sYuN1ggFCkxeBm75eyaO1heo7byVYbRjlfws8BGvfbauhGr7-jkvVKL",
+    "price": 18000,
+    "rocket": false,
+    "src": "device:선크림 SPF50 PA++++"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "자외선 차단제",
+   "매일 바르기"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "SPF"
+   ],
+   "any": [
+    "선크림|선블럭|선블록|썬크림|선로션|선세럼"
+   ],
+   "not": "15개|10개"
+  },
+  "kind": "beauty",
+  "kw": "선크림"
  }
 }
