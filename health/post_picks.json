@@ -4235,5 +4235,90 @@
   },
   "kind": "tool",
   "kw": "발목 모래주머니"
+ },
+ "liposomal-vitc-story": {
+  "title": "리포조말 비타민C, 함량과 하루 값으로",
+  "point": "같은 500mg을 한 번 먹었을 때 리포조말 비타민C는 혈중 최고치가 27%, 24시간 총량이 21% 높았습니다. 다만 몸에 좋은 효과가 더 큰지는 아직 확인되지 않았습니다. 뒷면에서 한 번 먹는 양의 비타민C mg부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "리포조말(리포좀) 표기",
+    "rx": "리포|리포좀|liposom"
+   },
+   {
+    "k": "비타민C 함량",
+    "v": "한 번 500mg 안팎",
+    "rx": "\\d{3,4} ?mg"
+   },
+   {
+    "k": "연구 조건",
+    "v": "한 번 500mg 먹은 뒤 24시간",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "젠와이즈 리포소멀 비타민 C 1500mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=192148200&itemId=549695035&vendorItemId=4442407649&traceid=V0-153-1ed9b46238870959&requestid=20261203032909529171066295&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/7L-GFKD6qC9wEVmA7Bvg7_iRonk6108lV8n2_Kvft2mxMLbCz_YYTW0qovGphqHEmNrG60-2_RDI8wisyToGmMDKFKrz5VGntqDOGA07Wc5wpSvlSQ6qS8b30DNws_LS7bL6xb_6Cy6qh2HTR3kJeZoShimN4YSNRHzZ2V_nILAaND4u09fQlU6fMtxvpYbJ65r5OvqWobm_vs92aIHqIMpTQBStqFDIALSiboqaai-rnGhL5L2aVyW3YGtZBZRz7hWXlDLX-r3IcnzUSQzn_vHlF3H5Wis2E2iIL4VlPz_H4nYMNBRbIGTf36y91KqUS9r5jaUmJbBHv5_OAcV5VB9wDHUq6GFibWd7Eiy93sOC11Mcqk5JdUJHrVarLbM7-dTji0NMRjfvnDl0ACyn1rSWR-9lkBuZMKwnX3kwSuHlftroSht2BketH_4GHdj0MX0LxgvE8ZUtTNN0suLZVxnlPZqD919JlJAfWwCpZYvZbf1TthKJq0E28b6d2eTDzmejxZA-P6yIZD-d2zb_3-AT1k5iNn84PBcx8mbiUSRmzIE=",
+    "price": 34030,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "오스틴제약 리포좀 비타민C파워 1000mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8584967666&itemId=25165465519&vendorItemId=96360929767&traceid=V0-153-8b6bd308acec468e&requestid=20261130130423070119803748&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/8TkqvthIYktmUFwZ8Qb108IS3CqQsUN_cyzs8vAmJM9Ik9kIBsfVwGK8Ybn1nw1Pm19FZXyqNgAYLidkJqTlBDSYwjVIE9B1uSKI6Qa-MOUgWv5lF7K1kprTynnnR_B5lRQMHQKTOytV_k4v3zZcntRehYPO7ltXU5Wq-_joX5lFj056tNBgrLVfiAwgcG9j7ks7KNEkKDBcnxF8KkXlt-W7hNhg5NYZiJMv4OjA9GPIisEp7hghJ9Scg9UMjxljkYks_ybxXkiAOJH88PEoMk0q2TMxkEvlxxRdY5vOAIoD5vc1pRH9KJXnIewzOSi0xIJdxu18p0yfKdkmEt3GOL1FIEXHvRm4KML3MiI-_lGyS6oMg8SYq9Xl-iiPqU6Z44hSx5ctGNFpUdlx1rR9Hdpqyb79Gv378WE6KLSZMDBZOjD6m2dDFtPph0Ws_WlNEeqQoWR_OWfYsQvjz9_m9hrjiL2Ro5LJ7jUWxjMiQBwxw_qvry2-4vm5yIYxsahENmlJog1nCOAllBX8GZNbzUOu12bnxK5KydyOR8rXzVcKphuMGyHfXFM7ykfRr7or55wI_P7uqTqqyvxLctpaQs4BFjOBcxqGeSOIbVVNDC6jig==",
+    "price": 22850,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "리포좀 비타민C 파워 80정, 6개, 180정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8584967666&itemId=29304044012&vendorItemId=96219552750&traceid=V0-153-8b6bd308acec468e&clickBeacon=fdc49930-e8c4-11f1-9b07-3879e9bd9568%7E3&requestid=20261125204019270133640815&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/FDs1jhj2yj4vRmZ1FBe2bi9IjnEFGNI6bxvfMLG3Q4lHefiYFANvXxxZr0i9R-0oGufeZWnTBifjP37gaJwSl8NJM9RVFPJhD2aitysm4ldns8uK3x-eilor_72tjh4MJ21GokoRsLiKUeCmK2T2h8WUcCnqCuMivwPP9n0SxpaOIRVv_5hwQLV_ezeX3unMWUg8mQbN-ffKGFQm3KOQaeE0OGEYnu_6YCeigybt2MjM1aCJMHvwnKedyltLBD2ka0ewrZr29cZuyMCjHfiwSO1MBiZzUl4kljtv7X2KhooaQk_L2XI7ORk2x136aHFRo9UnXkTa29pFuzsV1zNuUVB0Rg17D4lMCGMC1th4Yc21Vkz6NJwxL19Onf-cDPj_BDSb8-00sPpNfbBxdqxZ24gY_VmJlLkdtlrj6YAY37rvPHyw-REa_0uXf478GgY92gIcwteUS0HRquPafgDRrKQxena8KpyLzXzPvCFZgUs8HtE1nF75ViALlOZW3LPCkpflqbk0dD75AWTpBw5PU5YDp2XtHjscxGV3cmGj",
+    "price": 210000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터머콜라 리포솜 비타민 C 1000mg 캡슐, 180정, 1개",
+    "url": "https://link.coupang.com/a/fpGyiKY8Q0",
+    "brand": "닥터머콜라",
+    "form": "캡슐",
+    "src": "list:리포솜 비타민C"
+   },
+   {
+    "name": "스포츠리서치 리포소멀 비타민 C 하이 포텐시 1000mg 리퀴드 베지 캡슐, 1개, 180정",
+    "url": "https://link.coupang.com/a/fpGz2gFSj6",
+    "brand": "스포츠리서치",
+    "form": "캡슐",
+    "src": "list:리포솜 비타민C"
+   },
+   {
+    "name": "고려은단 리포좀 비타민C 54g, 60정, 1개",
+    "url": "https://link.coupang.com/a/fpGzjk8baC",
+    "brand": "고려은단",
+    "form": "정제",
+    "src": "list:리포솜 비타민C"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "리포조말 비타민C",
+   "혈중 +21%"
+  ],
+  "rule": {
+   "queries": [
+    "리포조말 비타민C"
+   ],
+   "all": [
+    "비타민 ?C|비타민씨"
+   ],
+   "any": [
+    "리포|리포좀|liposom"
+   ],
+   "not": "키즈|어린이|강아지|글루타치온"
+  }
  }
 }
