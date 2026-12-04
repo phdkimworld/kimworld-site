@@ -1,20 +1,6 @@
 {
- "at": "2026-12-03T21:46+00:00",
+ "at": "2026-12-04T00:45+00:00",
  "posts": [
-  {
-   "id": "18123621055977531",
-   "at": "2026-12-02T00:33",
-   "hook": "크레아틴은 보디빌더들이나 먹는 근육 보충제라는 말이 있습니다.",
-   "views": 11427,
-   "likes": 6,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 2,
-   "slug": "creatine-older-story",
-   "their_replies": 0,
-   "score": 11647
-  },
   {
    "id": "18185117644436747",
    "at": "2026-12-02T11:42",
@@ -30,6 +16,20 @@
    "score": 1869
   },
   {
+   "id": "18347975863256796",
+   "at": "2026-12-03T07:50",
+   "hook": "비타민D를 몇 달째 드시는데 피검사 수치가 제자리라면, 양부터 늘릴 생각을 하시기 쉽습니다.",
+   "views": 1502,
+   "likes": 4,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitd-meal-story",
+   "their_replies": 0,
+   "score": 1582
+  },
+  {
    "id": "18120672041325038",
    "at": "2026-12-02T10:14",
    "hook": "종합비타민은 비싼 소변만 만든다는 말이 있습니다.",
@@ -42,20 +42,6 @@
    "slug": "multivitamin-memory-story",
    "their_replies": 0,
    "score": 1513
-  },
-  {
-   "id": "18347975863256796",
-   "at": "2026-12-03T07:50",
-   "hook": "비타민D를 몇 달째 드시는데 피검사 수치가 제자리라면, 양부터 늘릴 생각을 하시기 쉽습니다.",
-   "views": 1427,
-   "likes": 4,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd-meal-story",
-   "their_replies": 0,
-   "score": 1507
   },
   {
    "id": "18420001324089502",
@@ -75,7 +61,7 @@
    "id": "17999449551027025",
    "at": "2026-12-03T00:34",
    "hook": "글루타치온은 삼키면 위에서 다 분해돼 몸에 남지 않는다고 흔히 말합니다.",
-   "views": 1248,
+   "views": 1249,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
@@ -83,13 +69,13 @@
    "shares": 0,
    "slug": "glutathione-oral-story",
    "their_replies": 0,
-   "score": 1308
+   "score": 1309
   },
   {
    "id": "18122339782778170",
    "at": "2026-12-03T02:00",
    "hook": "마그네슘 300mg이면 어떤 형태로 먹어도 몸에 남는 양이 같을까요?",
-   "views": 770,
+   "views": 797,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -97,13 +83,13 @@
    "shares": 0,
    "slug": "magnesium-form-story",
    "their_replies": 0,
-   "score": 790
+   "score": 817
   },
   {
    "id": "18085067936369341",
    "at": "2026-12-03T13:06",
    "hook": "피부 노화는 먹는 항산화 영양제로 늦출 수 있다는 말을 자주 듣습니다.",
-   "views": 751,
+   "views": 760,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -111,27 +97,13 @@
    "shares": 0,
    "slug": "sunscreen-daily-story",
    "their_replies": 0,
-   "score": 791
-  },
-  {
-   "id": "18091604276305607",
-   "at": "2026-12-02T00:18",
-   "hook": "2003년, 헤이니 연구진은 겨울을 나는 건강한 남성들의 비타민D가 어디서 오는지 계산해 보기로 했습니다.",
-   "views": 711,
-   "likes": 1,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd-winter-story",
-   "their_replies": 0,
-   "score": 731
+   "score": 800
   },
   {
    "id": "18115941422624039",
    "at": "2026-12-03T17:50",
    "hook": "엽산 통 앞면은 다 '엽산'인데, 뒷면 원재료명은 두 가지로 갈립니다.",
-   "views": 667,
+   "views": 669,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -139,7 +111,7 @@
    "shares": 0,
    "slug": "methylfolate-women-story",
    "their_replies": 0,
-   "score": 667
+   "score": 669
   },
   {
    "id": "17872566432661698",
@@ -187,7 +159,7 @@
    "id": "18199792027396233",
    "at": "2026-12-03T02:18",
    "hook": "2022년, 호주 머독대 연구진은 '옛 전통 이야기일 뿐'이라던 홀리바질을 실험실로 가져왔습니다.",
-   "views": 477,
+   "views": 498,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -195,7 +167,7 @@
    "shares": 0,
    "slug": "holybasil-stress-test-story",
    "their_replies": 0,
-   "score": 517
+   "score": 538
   },
   {
    "id": "18063550496549598",
@@ -210,6 +182,20 @@
    "slug": "vitc-megadose-dose-story",
    "their_replies": 7,
    "score": 697
+  },
+  {
+   "id": "17987739701901101",
+   "at": "2026-12-03T15:50",
+   "hook": "장 건강에는 섬유질이 가장 좋다는 말을 자주 듣습니다.",
+   "views": 410,
+   "likes": 2,
+   "replies": 11,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "ferment-diversity-story",
+   "their_replies": 6,
+   "score": 630
   },
   {
    "id": "17916723399557925",
@@ -240,6 +226,20 @@
    "score": 412
   },
   {
+   "id": "18027321728714866",
+   "at": "2026-12-03T05:50",
+   "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고 흔히 말합니다.",
+   "views": 385,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "coq10-ubiquinol-story",
+   "their_replies": 0,
+   "score": 425
+  },
+  {
    "id": "18123402085766943",
    "at": "2026-12-02T16:54",
    "hook": "근육 키우는 분들이 먹는 크레아틴, 머리 쓰는 데에도 쓸모가 있을까요?",
@@ -257,7 +257,7 @@
    "id": "18127289665937416",
    "at": "2026-12-03T11:50",
    "hook": "아침에 물 한 컵과 오메가3 한 알을 빈속에 삼키는 분이 많습니다.",
-   "views": 366,
+   "views": 372,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -265,13 +265,13 @@
    "shares": 0,
    "slug": "omega3-meal-story",
    "their_replies": 0,
-   "score": 386
+   "score": 392
   },
   {
    "id": "18123219257470219",
    "at": "2026-12-03T05:16",
    "hook": "엘카르니틴은 흔히 '지방 태우는 다이어트 보조제'로 통합니다.",
-   "views": 349,
+   "views": 355,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -279,21 +279,7 @@
    "shares": 0,
    "slug": "carnitine-soreness-story",
    "their_replies": 0,
-   "score": 349
-  },
-  {
-   "id": "18027321728714866",
-   "at": "2026-12-03T05:50",
-   "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고 흔히 말합니다.",
-   "views": 338,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "coq10-ubiquinol-story",
-   "their_replies": 0,
-   "score": 358
+   "score": 355
   },
   {
    "id": "17875466694643876",
@@ -322,20 +308,6 @@
    "slug": "vitd3-vs-d2-story",
    "their_replies": 0,
    "score": 324
-  },
-  {
-   "id": "17987739701901101",
-   "at": "2026-12-03T15:50",
-   "hook": "장 건강에는 섬유질이 가장 좋다는 말을 자주 듣습니다.",
-   "views": 302,
-   "likes": 2,
-   "replies": 11,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "ferment-diversity-story",
-   "their_replies": 6,
-   "score": 522
   },
   {
    "id": "17915664342567715",
@@ -394,10 +366,24 @@
    "score": 243
   },
   {
+   "id": "18005369600811704",
+   "at": "2026-12-03T22:00",
+   "hook": "루테인은 나이 들어 눈이 걱정될 때 먹는 것이라고들 합니다.",
+   "views": 189,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "lutein-screen-story",
+   "their_replies": 0,
+   "score": 189
+  },
+  {
    "id": "17969616284983583",
    "at": "2026-12-03T06:17",
    "hook": "근력운동은 헬스장 기구가 있어야 하고, 나이 드신 분께는 무리라고들 합니다.",
-   "views": 183,
+   "views": 186,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -405,7 +391,21 @@
    "shares": 0,
    "slug": "band-home-strength-story",
    "their_replies": 0,
-   "score": 223
+   "score": 226
+  },
+  {
+   "id": "18379839823214565",
+   "at": "2026-12-03T19:50",
+   "hook": "비타민B는 오줌으로 다 빠져나가 '비싼 오줌'만 만든다고 흔히 말합니다.",
+   "views": 180,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bcomplex-stress-story",
+   "their_replies": 0,
+   "score": 180
   },
   {
    "id": "17935231155422010",
@@ -420,20 +420,6 @@
    "slug": "ca-fe-mg-story",
    "their_replies": 0,
    "score": 172
-  },
-  {
-   "id": "18379839823214565",
-   "at": "2026-12-03T19:50",
-   "hook": "비타민B는 오줌으로 다 빠져나가 '비싼 오줌'만 만든다고 흔히 말합니다.",
-   "views": 167,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bcomplex-stress-story",
-   "their_replies": 0,
-   "score": 167
   },
   {
    "id": "18082957796413973",
@@ -481,7 +467,7 @@
    "id": "18103700201434200",
    "at": "2026-12-03T09:50",
    "hook": "먹는 영양제로 햇볕에 덜 붉어지는 피부가 될 수 있을까요?",
-   "views": 124,
+   "views": 125,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -489,7 +475,7 @@
    "shares": 0,
    "slug": "astaxanthin-skin-story",
    "their_replies": 0,
-   "score": 124
+   "score": 125
   },
   {
    "id": "18161969104523427",
@@ -546,6 +532,20 @@
    "slug": "ashwagandha-stress-story",
    "their_replies": 0,
    "score": 52
+  },
+  {
+   "id": "18668000743044023",
+   "at": "2026-12-03T23:50",
+   "hook": "갱년기 뒤로 몸이 달라져 단백질부터 챙기고 계신다면,",
+   "views": 36,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "menopause-weights-story",
+   "their_replies": 0,
+   "score": 36
   },
   {
    "id": "18086452694729668",
