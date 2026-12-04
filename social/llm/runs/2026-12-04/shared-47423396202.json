@@ -1,0 +1,11 @@
+{
+ "feature": "shared",
+ "run_id": "47423396202",
+ "at": "2026-12-04T20:56:07+00:00",
+ "calls": 1,
+ "usd": 0.193124,
+ "status": "ok",
+ "out": "/home/runner/work/kimworld-site/kimworld-site/social/llm/tasks/hw-tagaudit-47423396202.json",
+ "task": "hw-tagaudit",
+ "caller": "healthworld"
+}
