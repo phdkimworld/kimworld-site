@@ -4989,5 +4989,54 @@
   },
   "kind": "tool",
   "kw": "근력 운동하는 날"
+ },
+ "folate-food-vs-pill-story": {
+  "title": "엽산, 음식으로 얼마나 채우나",
+  "point": "1알 엽산 μg 표기, 식단과 합쳐 계산",
+  "crit": [
+   {
+    "k": "1알 엽산",
+    "v": "μg 표기",
+    "rx": "엽산"
+   }
+  ],
+  "items": [
+   {
+    "name": "라이프익스텐션 액티브 폴레이트 & 비타민 B12 베지테리안 캡슐, 1개, 90정",
+    "url": "https://link.coupang.com/a/e8Ygxbr6K4",
+    "brand": "라이프익스텐션",
+    "form": "베지 캡슐",
+    "src": "list:비타민B12"
+   },
+   {
+    "name": "솔가 활성 엽산 680 위드 비타민 B12, 60정, 1개",
+    "url": "https://link.coupang.com/a/fmVqhthrLU",
+    "brand": "솔가",
+    "form": "정제",
+    "src": "list:비타민B12"
+   },
+   {
+    "name": "알러지리서치그룹- 4세대 5-MTHF 활성 엽산 베지 90캡슐, 1개",
+    "url": "https://link.coupang.com/a/faiWdHR3lI",
+    "brand": "Allergy Research Group",
+    "form": "캡슐",
+    "src": "list:비타민B9"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "엽산",
+   "음식 vs 알약"
+  ],
+  "rule": {
+   "queries": [
+    "엽산 400"
+   ],
+   "all": [],
+   "any": [
+    "엽산|폴산|폴레이트"
+   ],
+   "not": "오메가|유산균|철분|종합|임산부 종합|DHA"
+  }
  }
 }
