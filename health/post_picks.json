@@ -4320,5 +4320,387 @@
    ],
    "not": "키즈|어린이|강아지|글루타치온"
   }
+ },
+ "iron-alternate-story": {
+  "title": "철분제, 한 알 함량으로",
+  "point": "철분이 줄어든 젊은 여성 연구에서 60mg을 하루걸러 먹은 쪽이 매일 먹은 쪽보다 흡수 비율이 높았습니다. 뒷면에서 한 알 철분 mg부터 봅니다.",
+  "crit": [
+   {
+    "k": "한 알 철분",
+    "v": "mg 표기(연구는 60mg)",
+    "rx": "\\d+ ?mg"
+   },
+   {
+    "k": "먹는 법",
+    "v": "하루 한 번 몰아서, 하루걸러",
+    "rx": ""
+   }
+  ],
+  "note": "빈혈 진단·치료 중이라면 먹는 방법은 진료에서 정합니다.",
+  "items": [
+   {
+    "name": "쏜리서치 철분 비스글리시네이트 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8MFW242Kq",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:철분"
+   },
+   {
+    "name": "퓨어인캡슐레이션 철분-C 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8ORKXBp24",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:철분"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "철분제",
+   "하루걸러"
+  ],
+  "rule": {
+   "queries": [
+    "철분제",
+    "철분 영양제"
+   ],
+   "all": [],
+   "any": [
+    "철분|헴철"
+   ],
+   "not": "칼슘|종합|멀티|볼|악력|운동"
+  }
+ },
+ "collagen-nails-story": {
+  "title": "콜라겐 펩타이드, 하루 2.5g",
+  "point": "손톱이 잘 깨지는 25명이 콜라겐 펩타이드 2.5g을 24주 먹은 연구에서 손톱 자라는 속도와 깨지는 횟수를 쟀습니다. 뒷면에서 '펩타이드'와 한 번 양 g을 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드(가수분해)",
+    "rx": "펩타이드|저분자|가수분해"
+   },
+   {
+    "k": "하루 양",
+    "v": "2.5g",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "A.H.C 바이탈 골든 콜라겐 로션",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6145023313&itemId=19922304670&vendorItemId=79092179858&traceid=V0-153-f52ad31a1b0125e4&requestid=20261203144605788112932186&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/-b7mwyySPC69JWgn-Xfple5npNy1i6FBTuD-SKNa7BHGv41DdR21dojpgXqVOmFvKGBrkXNsxxx8fBtLms4BpJW3rqVE6u-8D5zZqksebgs8tQaheQASGSXTBDruByHmjBkh3-jeftpLmhqYN5HPfuFX6T6xzNYjRo4sMX6jzS8vNn4qSYpd8owGJoAtE2EGQcX_lKwuJhvbIcflrUD209uHDcG9G3NtZNy46bBBNz5YCMQI3O4Dk-vHIWmXZnaPIaBoAruO6rOXOsnaDZJPpgT2HfwkrXnGEYmDrJhTHp0u0tXnjL2Je_iuuXWIZYwNHZvw63zDyHPhs1yfctcoMyHcJGRke4KXnpn0ZSD7i08iNJFHZvjDk07zVgGzA-TgJUCIW2rNUWSIuEnvirKlmgY7DZ-6WpqFiTDpUD91yQqAr6V7V5ey_mkkvXnI2NXWPXC8GWgnapjgz1007wZ7pFCtc_NbcPy3fqNdGyN-9Sl5nhxNQUUkZDtDpZDBeWQ1xuTA3edsY8yp4dregwZ9ptoIOCvXAVlf8Qstuwz7N2FX2mp63Ngfh6JMT7CuX0PNVSafgGRnKuT2Nh759B2XHmDKh7D8dQ==",
+    "price": 9000,
+    "rocket": true,
+    "src": "device:탄력밴드 노인"
+   },
+   {
+    "name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8ZWvuaZLE",
+    "brand": "라이프익스텐션",
+    "form": "타블렛",
+    "src": "list:실리콘"
+   },
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 멀티 콜라겐 180정 x2통, 1개",
+    "url": "https://link.coupang.com/a/fdXpx9XNWC",
+    "brand": "스포츠리서치",
+    "form": "타블렛",
+    "src": "list:콜라겐"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "손톱"
+  ],
+  "rule": {
+   "queries": [
+    "콜라겐 펩타이드",
+    "저분자 콜라겐"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [],
+   "not": "크림|마스크|팩|앰플|세럼|샴푸"
+  },
+  "kind": "tool",
+  "kw": "콜라겐 펩타이드"
+ },
+ "collagen-bone-story": {
+  "title": "콜라겐 펩타이드, 하루 5g",
+  "point": "폐경 뒤 뼈 밀도가 낮은 여성 131명이 콜라겐 펩타이드 5g을 12개월 먹은 연구에서 척추·넓적다리뼈 밀도를 쟀습니다. 뒷면에서 '펩타이드'와 하루 양 g을 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드(가수분해)",
+    "rx": "펩타이드|저분자|가수분해"
+   },
+   {
+    "k": "하루 양",
+    "v": "5g",
+    "rx": ""
+   }
+  ],
+  "note": "골다공증 진단·치료 중이라면 진료가 먼저입니다.",
+  "items": [
+   {
+    "name": "A.H.C 바이탈 골든 콜라겐 로션",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6145023313&itemId=19922304670&vendorItemId=79092179858&traceid=V0-153-f52ad31a1b0125e4&requestid=20261203144605788112932186&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/-b7mwyySPC69JWgn-Xfple5npNy1i6FBTuD-SKNa7BHGv41DdR21dojpgXqVOmFvKGBrkXNsxxx8fBtLms4BpJW3rqVE6u-8D5zZqksebgs8tQaheQASGSXTBDruByHmjBkh3-jeftpLmhqYN5HPfuFX6T6xzNYjRo4sMX6jzS8vNn4qSYpd8owGJoAtE2EGQcX_lKwuJhvbIcflrUD209uHDcG9G3NtZNy46bBBNz5YCMQI3O4Dk-vHIWmXZnaPIaBoAruO6rOXOsnaDZJPpgT2HfwkrXnGEYmDrJhTHp0u0tXnjL2Je_iuuXWIZYwNHZvw63zDyHPhs1yfctcoMyHcJGRke4KXnpn0ZSD7i08iNJFHZvjDk07zVgGzA-TgJUCIW2rNUWSIuEnvirKlmgY7DZ-6WpqFiTDpUD91yQqAr6V7V5ey_mkkvXnI2NXWPXC8GWgnapjgz1007wZ7pFCtc_NbcPy3fqNdGyN-9Sl5nhxNQUUkZDtDpZDBeWQ1xuTA3edsY8yp4dregwZ9ptoIOCvXAVlf8Qstuwz7N2FX2mp63Ngfh6JMT7CuX0PNVSafgGRnKuT2Nh759B2XHmDKh7D8dQ==",
+    "price": 9000,
+    "rocket": true,
+    "src": "device:탄력밴드 노인"
+   },
+   {
+    "name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8ZWvuaZLE",
+    "brand": "라이프익스텐션",
+    "form": "타블렛",
+    "src": "list:실리콘"
+   },
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 멀티 콜라겐 180정 x2통, 1개",
+    "url": "https://link.coupang.com/a/fdXpx9XNWC",
+    "brand": "스포츠리서치",
+    "form": "타블렛",
+    "src": "list:콜라겐"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "하루 5g"
+  ],
+  "rule": {
+   "queries": [
+    "콜라겐 펩타이드"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [],
+   "not": "크림|마스크|팩|앰플|세럼|샴푸"
+  },
+  "kind": "tool",
+  "kw": "콜라겐 펩타이드"
+ },
+ "omega3-muscle-older-story": {
+  "title": "오메가3, EPA·DHA 표기로",
+  "point": "60~85세 건강한 어른 60명이 6개월 동안 생선 기름 오메가3를 먹은 연구에서 허벅지 근육 부피와 악력을 쟀습니다. 뒷면에서 1알 EPA+DHA 합부터 봅니다.",
+  "crit": [
+   {
+    "k": "표기",
+    "v": "1알 EPA·DHA 각각 mg",
+    "rx": "EPA|DHA"
+   },
+   {
+    "k": "연구 조건",
+    "v": "6개월, 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261204043126146081304983&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/qvNdDwd78iWe4t-wqnTth8ViQa782Pgn1bC5unTPGYI1A2-i-wSoS5XiFK93YCda9JhBcpIbPqvKliZjavaJOrEa2tnXxpXXNG2P4cSdftpqCpKTUXJ9Rt1K4fYg6n1fIFjWPiBkP4IHjhpaF36hwmvB67vpmVrECwEgZFyjmXEr_5Wgbb3_osrGULgFdZ3puq_MWH3fEXr4eyOyWRHtmAK9JXD46LjwYsJBuX_X4TzRFYz-MFrpohyS8jTfBXI8YFS9Nol-a5z8TuxdR6JUqTMy6gHz2ml01d0W5i_U8y5lMS8lSCAglxuHz4WQGw0tf_praKWTy0kcWN0jYeUa4Riiz0gqIm5pfeqv9wHGBM0uPvc_9i3W849Y2nlymMEU8eGP2RR1hOeL18TswcO9fumu4VZZDEuqt198VhoMgCjxjKgxX7gxZQ-3HHQYmNbOB2b9FjWzvEe-7rUixOc9XKihAM9uspwBIJXGlAOjGU5PuEy1HLsORxVF9B1cgVJprtlIOdigSTz5l0wH1tSj4v0V3HOn7ooGXyYKG0ju8EGr97hnrBd6aEzrudlld93EuV8ekcHjG3YiGp5HK6PD9HE-Xd1RHJiyPsBbalc0t6-DmKXB",
+    "price": 40500,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96439130665&traceid=V0-153-af8b258c75ad3bc6&requestid=20261203194114234020935724&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/WbyOQiYGuW7l1_EpWSaQV1E46pAf91Km9dEPeBsBcr1q6etiZVYqzvL9GmuH0URClvBnnFio_IZHrboPrhulQJcJhyL3sfq4MILtBPNoQQRNA9zrijCRvRdWSNawXATrvUdTpBj26q2hzWVAvdh9H_Nldb3GldXdbIwAGYVp-d_B_NN9jyOFM4cGEPOWQBcvBDNzhksncK9P2ZBJJsmxNybrWNxhnfRZ3fLpejDPUyGqmZs3_B0ASv9GYWy-7iHNfuyFki8Mtuu2LKZn6eZ6DsvQKDu1NvWv0ksO_ej4OOs2DTNn-eARVOd0UMVxxrFdo2Zg9mLEvqxCI3iTXOAVzZKLi109HPTan0GtWT5k8ymubK45qyRsvLABhwd5pJlfsKAjkg8-WZsztuFfKp6J8EJfX0TGyQZwn7RM_UJ_cS_vkxUqYQA9eElaYGqVHei4Jq1elgquWRR-rrqVZGlZZ7P5xPDxnLFCxTx3M_qAhgb_0hXKf8Its7FIkj43Fnq-bfN9xQb7gTzhNL6BhY9tyvxqnVW3O8mEUYPbOIPvwQTNkh_RRohe",
+    "price": 22360,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "오메가 3 피쉬 오일 캡슐 1250mg, EPA와 DHA 3배 농축으로 최대 효능 제공, 3개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=8489193745&itemId=29084224720&vendorItemId=96009951274&traceid=V0-153-14dad9817a749908&clickBeacon=01a8f1c0-edc7-11f1-9cfe-c8fc4f0696ee%7E3&requestid=20261202053720655079507796&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Wt89TiI8hL2b-ePyWoLJ2bjiEw0hgkUKrF_gBInR_rKAVGtQD8V3zyk8ERa7EdydBwD5sXJld0OjuIPFeDCooWroNu5uCdnt1rQz6xNtnRFICiVGoMAXalGiMN-gx92XCsH2wTFfbELcM2nVt2XS2DGPAFLao54iGgwZTHwJybS5Kx67wbfB-7zmwh9AB5FRUqROeXKHJ93qp5IuZ_9sS52hK4qdY4UUWy88s5BzKnP7DOcD2UIsD1vFeehKVap9d4gNW5bCJGvczECPJYSHhm4OiF-5DXhbUcWwJpLgchVYwEkvFeWP6nAoSyBgYkN62VYDLSXNKfMYrh9SEiUQ2i3cII4DciCxNuJWCl5lyAlQtmRMflVOIJPIGvy1xJe8ZQSptVwPm0SELOzhmBxcQeh2DH-NVFLKtcv-KSQWyQql9_R4w1ui2QLOG-8QfI7VJd5TOgeEjo_pKysIt-he6TqFn5RblKFbBV3Nn-Z6eslDpurerXnmSxIAvXEtv_gqS-yumEfXI8BGuMO6UbFvtjDPcvqR0d7XFWHUj2CZblidtF1RfKYO3tI5M-W4PVqiGq4d8v7aC-rMzW5rtiXxbCe0cSlBQ3RMcIDK",
+    "price": 45980,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[국내배송] 커클랜드 슈퍼 오메가3 RTG 고함량 EPA DHA + 초미니 물티슈",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29177419862&vendorItemId=92946930404&traceid=V0-153-af8b258c75ad3bc6&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HcPJAtCQKOVcjJ0aHb2xcQ-m_mlL0se1rsh9R3oI86vEL_H87du7TOht-_0gpFnpnwtQIQNxhcwP3e0g95o47obKm4z16t9yCf-aNRdVWr0ISI7lvyjhSvQCt_WXnAi-KZqy7qW27UY3Ed67hUEhNGlm5CVl1etTG3AwJEy4JRLpHP002efNBEb254Cheu-kHD-aitQU0OQMR8fIkqcD2BUi92YzzVfmyQKoJsOMjv_xZCSpXf-WWq1ZMAMJ5RnKXQF-W1AbBCmXEW4y-sWWzZjhxwg973sdU68S3jH26D8pceXtfrUDCEg6yuHQ86KTCPkWDncXY9FBi74FuG92o98gfAPBi2lu3gbDIGNwCQXXLFLnCMHQLtRyo2NyXdI8rEKXjxyi0PeAkPIB4-VjSDaT_m0EfJ5G2tfhLadot3Joe-D_7er0mXl1vN83XIJqKzXtOsBOLi-E3m6vaj-CXfTXHbM0Du93JSUtCdP3HwcHAS8YhIL7EmLDWZl5A0MwCEpE26EuXDjdUSbcw3t51rZfzfeuSyMF0FJxRdgwDqBp-lZONsCL2Tqv-jenX-c63Ep6_yOaC1avdb-4HaoVdmVLkVY5qh50JAfBwTSasxtEyiSNn7Y=",
+    "price": 36900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&clickBeacon=242f0340-ea9a-11f1-ae3f-a95bfef81a28%7E3&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/36Dw48NVlfSmh-0b39bjQNx0UB-DnX5n8xx6UpL5xjvJ6YUhrd1jIwhX_JiIuat99LSdg9ykwnD7QLP8LYyrQBoiJJAoWvRIKxtn2GeFL4KPXaid9Pg6ljvA_yWjurUTlq8zDHAOiEfs7mbjeXTUSV_9tSFIjTWLSI0vM--I-VEXYfq2ZUMVlq_B5gj9k53-gYxbuVplBAdGJRbLDVc8TU4yCRSXhbxLu3SpG_NX84po_YY4CTDXOOpFPhZ1fPKNbj7t3sIGqxAOGjOoqwpwOPYwjOaf6Y6aN61LeyGKN-JBMGL14asz631WrovMFiZuqSpoTneouRIcL4R_XdWLYwnqtVs-st8EWzTKWI5MSJiKRqCxGfI85JTMcBBG6mBFvAmk1vC5E9uXFZ7z84ZKaUyhy4iKgv4OgjqlE0xiB3WVeUb9ogxMw3tggcwkoK_BwrtQov_rc5H9FYlA1VZ_p3PGarasVWIX_6D2X7u95CfYajyDCsQjJTUEihfAA2V4J1aMhjDhsjuJAVEdg4CZHoxtrEsZsv37yfGcQ9sqPrL6LB7oz05X6H70Nk-6Gh26VJKfNaEaJu8gOEn9GP3L8rY22w9GEt0DeE0=",
+    "price": 42640,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "유니마트 DHA & EPA 오메가3 1000 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9161987630&itemId=26398783032&vendorItemId=93375005306&traceid=V0-153-25ca63eb15c30dd8&requestid=20261127113303367173775335&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/aTxYT4kpjj0hBI5JabvHVD-i_22OWmQFGaX2fCTvIdo_TwEaqtdInmgHeKTfM4bhP650KMOSgt_Gk9BveGe9qhu4Nsu4U1YpAuU-cRVF_l6ogqw-y0ljipT7k2dWvNfTXIONtkx5K_yNUS1FGBG07PkKHLajdH-cMLLaT3mZHKNOwT9dCyUBmxqEztcEzaLomaZiyNnHV-GPU4r57OxF5mMWPVXz1t5pMriAHGt4lDsA8gMLc629cwaQ3dyJZgeIhnRTF92ogS3PgsqYN9E9PLZ904SEqEoA982Icl60c_2kWn6f-uLxKc8_Np3CS13jN3loStzmzOHU7OvlRPllT1Sy7Ctqi3WF3mcPoV34LtK4vhazdKCnf4u5srBiuaknyruL7FksBmeZXIeN2jEZ3cpKgZ41RQoVOrsZNCDs03ts0YHg9ABmyrAOdWh_DLyUmgARF0B7RFG17mCuIt_i5sc47U53Ji_xeVkbzzVhuqcb4V8D6VRRMRxWLtfKWGP_ko9FNHxgzh7SurcR4x2MwV9MleyWrde27YKuRyDtsM0RYhQN_eajcJxxYSiOFX9jB50w7CFhLjMkmBWxFccYjeB4kzQoJWxlNHNAZPtvVZWqn5Ap",
+    "price": 21070,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노벨랩스 알래스카 알티지 오메가3 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9631966315&itemId=28771225085&vendorItemId=95768925601&traceid=V0-153-3eac8542f04f6b36&requestid=20261126181638476277161313&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/AQsmCBCXlOkWvpj_ARl5brTuv4wv4C6kI11R-s97Xr0rcF70bOka61KcU0h2F_SzKwyDhOstEAcvwUDcKxZBfFDR94RvwqZznoOEXPRJOYA-40VbLbfW5dORugzL-x5UeLiq3N-lhNlmsYUSPz01IQWV68vNAOaKGitfqyjfTZsNBmh-CdwZt5NLHPDcsdT8JNUotRVPOH43qt1ftH-0Q34IG4-gb93ku6uqiqK9_9MBDQMxJu4lyfG_ruLbc6VaYy3qFeTLKuTd-YaXoaDY07QwRT0_hqIxy0ygApUJVRR2tmExujHc3pgj4l6Hg37SI6kbtxEQGnZst42y73vQp6gIgX16yYxZ35E7nbcpJ53wgSX0SRVVvl9QiotwOjApo5zJ1UIZQ-l3ZIgxWc5-PWrQGsyfXbHeYQNDhZAAnpxyvxQwabrFEsDsC_4ooUX2LaSlMnXnLDY-GOUFcNWhZjnlVORilRcuqe44bB1vSFzNpYVFvNlg8iCByDJS4sPiJV0enkzj4YCUR-ctdktqHZb4Kfc5F-p1-Hm4e0MeEKHLvjHDD_Bj-Q==",
+    "price": 22900,
+    "rocket": true,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남 오메가3 알래스카 알티지 1000 360캡슐 12개월 12박스 EPA 720mg DHA 280mg 643605",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9808233629&itemId=29372761025&vendorItemId=96284810735&traceid=V0-153-cc8b6552fa7116f4&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/h5B7yqiqjcvfnCchh3XjJb2E_I6u9dJMfduPd77bPtE9bbOvEXcywQB58_lvK7W23gk2d1zo9ZxkBMT4ppK3ZpmAK10Uf-wrtEq9MptHIpf0Kte1uguU_1_rw4Qy2opqocwcpYRbgizIsdJAig6SbuwKK1LUgUsTQWtiu1dtuOoIAsP0WP6nFIOiMr4a2NQWzzAV5nn9frC8al8zV2m49vwVGT37b7rkMt6akRIFQ4KJddmLRRSf4Uv1VE0tSrgO8LSCcq0Pt44_psjqt2Qcw7R628WqzrxSckAh3gvDMLCWlZFG_uupW-cE7RyE0S2txfPU4EIhSq5PyCnswcfaRkU_34P7V6BJqWzuFnGucLJcyHMF86CDhT7JZgltdE8zHznDYXOc8INd-3KMmO6oQs4wtc5aXiYWkB-DO6huyX5h_STkpH_jomeYQ21-Ok6lj5Srdi7RFBXONZ4ySC61fPiObC3MVw1gCBn5t5bJSxUl7rz6HNV6n2sq5kdFtdhWrlOgsOTtZJy0LpzUvfjs1euwAHVmGgl2g6oALWMv8wGetKK0F3k=",
+    "price": 262600,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "오메가3",
+   "근육"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "오메가|omega|피쉬오일"
+   ],
+   "not": "크릴|키즈|어린이|강아지|반려"
+  }
+ },
+ "protein-even-story": {
+  "title": "단백질 파우더, 1회 단백질 g으로",
+  "point": "건강한 어른 8명이 단백질을 세 끼에 30g씩 나눠 먹었을 때와 저녁에 몰아 먹었을 때, 하루 근육 단백질 합성을 쟀습니다. 뒷면에서 1회 단백질 g부터 봅니다.",
+  "crit": [
+   {
+    "k": "1회 단백질",
+    "v": "20~30g 안팎",
+    "rx": ""
+   },
+   {
+    "k": "먹는 법",
+    "v": "아침에 모자란 몫 채우기",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "운동용품 중량밴드 손목발목모래주머니 근력운동 웨이트밴드 0점5kg 2개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9509277086&itemId=28336977408&vendorItemId=95289263035&traceid=V0-153-41365037929a2191&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/cyWPuYD0lWT-gb6nc6OEHqAi-V52P8YSiRopVBBITNTbLxCJveunids1K-n7b-OMddRNIj7A-wyJBuIniEY_hgOe7OV1LlFPkYMj9Xe22Cp9AuSHOr0blTs45RwbbkZ5cfMXc1Cv2ci3Kn6Em02RISY6vyxqPTkKvI6jbXihftdz9k2C0rwFWzzmgNpQ45rwmcxfV0MtjH-7Tn0aTAZnABOEqqGb_7RiFJFDkKuKllxz4jS4JfAuyge2LYBxAgKWy0yU1Wpt0NfkY-RSfnVkHaifPP57ZqsiPAxVdqQBXhx-H9Ed5YwNcHXd4OYNDJ2HswiZ0xlj7byWQtN6Hfc4RT2PEcJAnlUr5kvdbBqhy96XJ-05s71SWZhY8NXbABfzuAKw5Co4obzYPZKn3-B9FmOYmX_AUPWmNHRdNBOd1I_0zobG4N4kGyknS9_u7_xQW68ddcFQkcvdmpGiC-VRqSQCsNgaKnA42qfaUi9U2Winltd2Xi8b1ZL2ZwAf7Op0BuMSXrtVqVWVH6jnRtIBi8rAbIxBu7swHhZZKJIS6EXTiNtG-mzSPsys-TytPq4hEdmFiGNdthVLF_IhPrhCH7g6YdoGmIWbYlcqhAcrfR0AOoE=",
+    "price": 10480,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "베스타 웨이트 손목 발목 중량밴드 5Kg (2.5kgx2개)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1554227758&itemId=2658421047&vendorItemId=81352354758&traceid=V0-153-e0b2b65779c7b753&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/BlTOHyBdwmP53IQXBqRblJzOGWqOrN-CZKBklNb6PrIllNmHGddaCPsbjQokH9RCHmCLhUJ-o5n-O4gwJuhnV9ePa3vU4csqpGkFKe9YJoj6MjpAS_IRLFuPROJRHyyrKqJResXSUbLhzBtwFL2MoikUWifZN4MjSyd7s62AXeBKBoyXAl9GqZzgbjaQZczayVHai2eTRn5b9RwedFTjn6T_9_cu826Y8anOuE5Xt4iU8tIT2FLuMbaxSMKeBxfb-yuLt6IXb8nJi7Z_6ucwOVSQCbqgmc2Fnwgq7AiGVWqGjQ1eEd6yTip6IAOh5y_b5IBW-mrhvYQKVUD9PMMnT0pnOoNzMJbgN5L5aVkplhK9sh0bHD-393IQ4XHUSOzcp9ssx0ouhseNIoUWKJyEsMUM3ZARX32NlFMSeBXJIQS1d3z4GzzVwNWXAl2dBmqdHpeMEQZGsJ8mCjIhI7SASCzKRM7nx_E9YUiwdpC74RtAbrroy63iXpIbcR-YtMwFlKnpducERFiq4dT_oLsaXlFJobZQyBH8n2SSuo3JzoNwtvT_cnCwQQ8hPddKeLmClv0YU48KVqt3H9ArTXIlICeNsSAnG4DYRV8IxixmGOmuug2z",
+    "price": 21420,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "손목 발목 겸용 운동 웨이트 모래주머니 중량 밴드 한쪽 1kg 한 쌍 세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9485450761&itemId=28245849913&vendorItemId=95199323240&traceid=V0-153-0e9448bd5af5667d&requestid=20261204115203234016584977&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/2gs74G_dhhQ_DBE22mxsm4tEuOqaCbqgkRpIZJg3TsJ7IJ3jpT7Fsmaluv3C5PptZkgK0Yh8aMrdMOfrvm4Fkf60USpJIIAnITb3q3Ze6xW3UleW_POhT4R7o2FzbOi3SEI4Em1Lkn0u8OzCB47KXHD7wEDxg9-0B6Nv0_dxWMUPRaZ8VPGrTrDjFeNEkuH9zb091mZqdUZJ5S1SFqr6lBUziqm0Z9fcrnqSUmxLongs0nxuNr7yFk8HWnp6cJmNxuHgLyYDJQO7uMz0OBmp7SjWQLueTyYw_JzxVm7KQW_dLMzjXpxQ2V4CR7Hz_vONGZKKXkXC8-kFbhacbg6ow1vzHdS5tQG94dOjs3Ftc5ejKB56l60MxlK93mcOZYy0_lH4D1PJ75wkBRUt_6zMpWbPV2vwuPmCyFIkyg0Xm-LmxdxgpGOCvbP24FEht4L14AD1fHqUnpWCsqlrIJQTKAcRpVn1IIrqB3EQtqsT98c0IKdHFg8AZJK8rXBMhpuKutg4wKjRXBjoGdW-8Iweqa2xnv7AuK36Rt6LXpvXauRZHu2KSPRRkx5-dc6Lr1UtHcVgtzuC-Z6rMHZKSrBgHMO2PS3E52IIluii8HXbK1CvvwRm",
+    "price": 9900,
+    "rocket": true,
+    "src": "device:발목 중량밴드 1kg"
+   },
+   {
+    "name": "네이쳐스웨이 프리마도필러스 루테리 유산균 50억",
+    "url": "https://link.coupang.com/a/er5RuZPrDo",
+    "brand": "네이처스웨이",
+    "form": "캡슐/타블렛",
+    "src": "list:루테리 유산균"
+   },
+   {
+    "name": "네이처스 웨이 감초 뿌리 베지 캡슐 100정, 1개",
+    "url": "https://link.coupang.com/a/fpAVoF6lSm",
+    "brand": "네이처스웨이",
+    "form": "캡슐",
+    "src": "list:감초 뿌리"
+   },
+   {
+    "name": "네이쳐스웨이 피버퓨 리프 허브 380mg 베지테리안 캡슐, 1개, 180정",
+    "url": "https://link.coupang.com/a/fkYtzeG2Mu",
+    "brand": "네이처스웨이",
+    "form": "캡슐",
+    "src": "list:피버퓨"
+   },
+   {
+    "name": "가든오브라이프 유기농 프로틴 초콜릿맛, 600g, 1개",
+    "url": "https://link.coupang.com/a/fhkZjJcXJc",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   },
+   {
+    "name": "가든오브라이프 로우 프로틴 포뮬러, 560g, 1개",
+    "url": "https://link.coupang.com/a/fhk1AfFpbU",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "단백질",
+   "세 끼 30g"
+  ],
+  "rule": {
+   "queries": [
+    "단백질 파우더"
+   ],
+   "all": [],
+   "any": [
+    "프로틴|단백질|유청|웨이"
+   ],
+   "not": "바|과자|쿠키|강아지|반려|키즈"
+  },
+  "kind": "tool",
+  "kw": "단백질 파우더"
  }
 }
