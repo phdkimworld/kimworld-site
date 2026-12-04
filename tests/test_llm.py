@@ -47,7 +47,7 @@ book = {}
 llm.add_usage(book, "2026-11", "comments", {"calls": 1, "in": 5, "out": 1, "usd": 1.5})
 llm.add_usage(book, "2026-11", "judge", {"calls": 1, "in": 5, "out": 1, "usd": 2.0})
 check("기능별·전체 합", llm.spent(book, "2026-11", "comments") == 1.5 and llm.spent(book, "2026-11") == 3.5)
-check("기본 예산", llm.budget("comments") == 40 and llm.budget("judge") == 25 and llm.budget("weekly") == 10 and llm.total_cap() == 120)
+check("기본 예산", llm.budget("comments") == 0 and llm.budget("judge") == 0 and llm.budget("weekly") == 0)  # 11-28 주식 토큰 중단(재개 때 40·25·10)
 
 # 예산 넘으면 부르지 않음(키가 있어도 네트워크 전에 멈춤)
 llm.save_usage({"months": {llm.month_key(): {"usd": 39.999, "features": {"comments": {"usd": 39.999}}}}})

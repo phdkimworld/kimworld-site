@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 20
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_FALLBACK: ""   # 12-04 무료 Gemini만(주식 Claude 예산 0)
       BEFORE: ${{ github.event.before }}
       SLUG: ${{ github.event.inputs.slug }}
     steps:
@@ -50,7 +52,7 @@ jobs:
       - name: Judge
         run: |
           [ -s /tmp/todo.txt ] || exit 0
-          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::warning::STATUS=no_key — 심사 건너뜀(발행은 막지 않음)"; exit 0; fi
+          if [ -z "$GEMINI_API_KEY" ] && [ -z "$ANTHROPIC_API_KEY" ]; then echo "::warning::STATUS=no_key — 심사 건너뜀(발행은 막지 않음)"; exit 0; fi
           : > /tmp/changed.txt
           while read -r f; do
             s=$(basename "$f" .md)

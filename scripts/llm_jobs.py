@@ -278,7 +278,7 @@ def extract(args):
     focus = PRESETS[args.preset] + (f"\n추가로 볼 것: {args.focus[:300]}" if args.focus else "")
     user = focus + "\n\n" + "\n\n".join(f"=== {d} | {u} ===\n{t}" for d, u, t in docs)
     caller = Caller("extract", mock=args.mock)
-    r = caller.ask(system=system, user=user, tier="cheap", max_tokens=12000, schema=EXTRACT_SCHEMA)  # 11-28 4000에서 truncated
+    r = caller.ask(system=system, user=user, tier="gemini", max_tokens=12000, schema=EXTRACT_SCHEMA)  # 11-28 4000에서 truncated
     res["status"], res["error"], res["usd"] = r["status"], r.get("error", ""), round(caller.usd, 6)
     if r["status"] == "ok" and r.get("json"):
         by_doc = {d: (u, t) for d, u, t in docs}

@@ -39,6 +39,8 @@ jobs:
     timeout-minutes: 15
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_FALLBACK: ""   # 12-04 무료 Gemini만(주식 Claude 예산 0)
       SLUG: ${{ github.event.inputs.slug }}
       URLS: ${{ github.event.inputs.urls }}
       PRESET: ${{ github.event.inputs.preset }}

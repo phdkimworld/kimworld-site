@@ -59,7 +59,8 @@ def judge(path):
     """돌려주는 값: (status, markdown 또는 None)."""
     p = Path(path)
     text = p.read_text(encoding="utf-8")
-    r = llm.ask("judge", SYSTEM, f"리포트 파일: {p.name}\n\n{text}", tier="judge", max_tokens=8000, effort="medium", schema=SCHEMA)
+    # 12-04 운영자 "제메나이 키 깃헙에 넣어놨우니까 이것도 써": 무료 등급 Gemini로(주식 예산 0이라 Claude 대체는 막힘)
+    r = llm.ask("judge", SYSTEM, f"리포트 파일: {p.name}\n\n{text}", tier="gemini", max_tokens=8000, effort="medium", schema=SCHEMA)
     if r["status"] != "ok":
         return r["status"], None
     flat = _squash(text)
