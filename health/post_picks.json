@@ -4509,6 +4509,14 @@
     "brand": "스포츠리서치",
     "form": "타블렛",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7911428833&itemId=21708275840&vendorItemId=88757691544&traceid=V0-153-0fd9ee54e12ac828&requestid=20261205034157911042547968&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/teTPHcPtlAQ8jvkktTbaTn0YvBcXHJPsprMZXSHb38jcqzAgD3LCpzzWXC4482UlHiHgCj09VJR9SMhC3k9bqz3xC722uDBJfwJNbhHBWxBG6jN8ERcf57P2lNU1qdyfeoBW-caA5poPFgiksNJPp21xqNsEkE5SKsyuvbJOkoYNRNwkDWEW_j1mFZeUIakgLzMkpr7nbTNRP-GRBCX6efUG0C2RUyyXtCihfDJcA3KsjgvBt6wk2AtwOkqFhwS30C9x4cWs-B3wwixQGN4UpDKk1KvzjGWjBBLhjrUMbkf1exNCc1WP-IQjYrsNjuGCN1pczuKZnGW0tC-uQ9kQUmMGZMjDrlIjtqSY8Oc68fduDWG8-wamP9eV8WO_MtHIhAonIQhwftnW5j6hRdUp11-YlWMIn3RO_Qn_oVdVB19kOMLghGFCPKVGzZVNYZfQ3i6Ibo8Qg1vXYthrb3Fl3ET3PV0nNc7zvwR5vb_DDhgXESnT2pv2Ap6M5VDx1Fmzmw-hYNe_Ji7qFhRdV7F30lVgncfxY1KLGaWe4jF-YDu47L6AZCs=",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드"
    }
   ],
   "guide": null,
@@ -4524,7 +4532,10 @@
     "콜라겐"
    ],
    "any": [],
-   "not": "크림|마스크|팩|앰플|세럼|샴푸"
+   "not": "크림|마스크|팩|앰플|세럼|샴푸",
+   "done": [
+    "콜라겐 펩타이드"
+   ]
   },
   "kind": "tool",
   "kw": "콜라겐 펩타이드"
