@@ -1,11 +1,11 @@
 {
- "at": "2026-12-04T11:06+00:00",
+ "at": "2026-12-04T17:06+00:00",
  "posts": [
   {
    "id": "18347975863256796",
    "at": "2026-12-03T07:50",
    "hook": "비타민D를 몇 달째 드시는데 피검사 수치가 제자리라면, 양부터 늘릴 생각을 하시기 쉽습니다.",
-   "views": 1770,
+   "views": 1787,
    "likes": 4,
    "replies": 5,
    "reposts": 0,
@@ -13,7 +13,7 @@
    "shares": 0,
    "slug": "vitd-meal-story",
    "their_replies": 0,
-   "score": 1850
+   "score": 1867
   },
   {
    "id": "18185117644436747",
@@ -61,7 +61,7 @@
    "id": "17999449551027025",
    "at": "2026-12-03T00:34",
    "hook": "글루타치온은 삼키면 위에서 다 분해돼 몸에 남지 않는다고 흔히 말합니다.",
-   "views": 1249,
+   "views": 1250,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
@@ -69,55 +69,13 @@
    "shares": 0,
    "slug": "glutathione-oral-story",
    "their_replies": 0,
-   "score": 1309
-  },
-  {
-   "id": "18122339782778170",
-   "at": "2026-12-03T02:00",
-   "hook": "마그네슘 300mg이면 어떤 형태로 먹어도 몸에 남는 양이 같을까요?",
-   "views": 810,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "magnesium-form-story",
-   "their_replies": 0,
-   "score": 830
-  },
-  {
-   "id": "18085067936369341",
-   "at": "2026-12-03T13:06",
-   "hook": "피부 노화는 먹는 항산화 영양제로 늦출 수 있다는 말을 자주 듣습니다.",
-   "views": 783,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "sunscreen-daily-story",
-   "their_replies": 0,
-   "score": 823
-  },
-  {
-   "id": "18115941422624039",
-   "at": "2026-12-03T17:50",
-   "hook": "엽산 통 앞면은 다 '엽산'인데, 뒷면 원재료명은 두 가지로 갈립니다.",
-   "views": 681,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "methylfolate-women-story",
-   "their_replies": 0,
-   "score": 681
+   "score": 1310
   },
   {
    "id": "17987739701901101",
    "at": "2026-12-03T15:50",
    "hook": "장 건강에는 섬유질이 가장 좋다는 말을 자주 듣습니다.",
-   "views": 651,
+   "views": 924,
    "likes": 2,
    "replies": 11,
    "reposts": 0,
@@ -125,7 +83,63 @@
    "shares": 0,
    "slug": "ferment-diversity-story",
    "their_replies": 6,
-   "score": 871
+   "score": 1144
+  },
+  {
+   "id": "18058994573805219",
+   "at": "2026-12-04T15:50",
+   "hook": "오메가3는 혈관에 먹는 영양제로 통합니다.",
+   "views": 830,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-muscle-older-story",
+   "their_replies": 0,
+   "score": 850
+  },
+  {
+   "id": "18122339782778170",
+   "at": "2026-12-03T02:00",
+   "hook": "마그네슘 300mg이면 어떤 형태로 먹어도 몸에 남는 양이 같을까요?",
+   "views": 811,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "magnesium-form-story",
+   "their_replies": 0,
+   "score": 831
+  },
+  {
+   "id": "18085067936369341",
+   "at": "2026-12-03T13:06",
+   "hook": "피부 노화는 먹는 항산화 영양제로 늦출 수 있다는 말을 자주 듣습니다.",
+   "views": 785,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "sunscreen-daily-story",
+   "their_replies": 0,
+   "score": 825
+  },
+  {
+   "id": "18115941422624039",
+   "at": "2026-12-03T17:50",
+   "hook": "엽산 통 앞면은 다 '엽산'인데, 뒷면 원재료명은 두 가지로 갈립니다.",
+   "views": 682,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "methylfolate-women-story",
+   "their_replies": 0,
+   "score": 682
   },
   {
    "id": "18084562265546194",
@@ -159,7 +173,7 @@
    "id": "18027321728714866",
    "at": "2026-12-03T05:50",
    "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고 흔히 말합니다.",
-   "views": 497,
+   "views": 501,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -167,13 +181,13 @@
    "shares": 0,
    "slug": "coq10-ubiquinol-story",
    "their_replies": 0,
-   "score": 537
+   "score": 541
   },
   {
    "id": "18127289665937416",
    "at": "2026-12-03T11:50",
    "hook": "아침에 물 한 컵과 오메가3 한 알을 빈속에 삼키는 분이 많습니다.",
-   "views": 412,
+   "views": 424,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -181,27 +195,13 @@
    "shares": 0,
    "slug": "omega3-meal-story",
    "their_replies": 0,
-   "score": 432
-  },
-  {
-   "id": "17916723399557925",
-   "at": "2026-12-02T08:20",
-   "hook": "2013년, Flock 연구진이 건강한 어른들에게 오메가3를 용량별로 나눠 먹여 보기로 했습니다.",
-   "views": 409,
-   "likes": 2,
-   "replies": 7,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-index-story",
-   "their_replies": 2,
-   "score": 509
+   "score": 444
   },
   {
    "id": "18123402085766943",
    "at": "2026-12-02T16:54",
    "hook": "근육 키우는 분들이 먹는 크레아틴, 머리 쓰는 데에도 쓸모가 있을까요?",
-   "views": 376,
+   "views": 377,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -209,7 +209,7 @@
    "shares": 0,
    "slug": "creatine-memory-story",
    "their_replies": 0,
-   "score": 376
+   "score": 377
   },
   {
    "id": "18123219257470219",
@@ -254,6 +254,34 @@
    "score": 324
   },
   {
+   "id": "18138661234789064",
+   "at": "2026-12-04T09:50",
+   "hook": "생선을 챙겨 먹는 것과 오메가3 캡슐, 어느 쪽이 나을까요?",
+   "views": 289,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "fish-vs-omega3-story",
+   "their_replies": 0,
+   "score": 289
+  },
+  {
+   "id": "18175640710461019",
+   "at": "2026-12-04T03:50",
+   "hook": "콜라겐, 먹다가 끊으면 피부도 바로 원래대로 돌아갈까요?",
+   "views": 279,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "collagen-stop-story",
+   "their_replies": 0,
+   "score": 279
+  },
+  {
    "id": "18381018268213820",
    "at": "2026-12-02T13:54",
    "hook": "화면을 오래 보면 눈이 침침해지는 건 나이 탓이라 어쩔 수 없다는 말이 있습니다.",
@@ -268,80 +296,10 @@
    "score": 286
   },
   {
-   "id": "18138661234789064",
-   "at": "2026-12-04T09:50",
-   "hook": "생선을 챙겨 먹는 것과 오메가3 캡슐, 어느 쪽이 나을까요?",
-   "views": 234,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "fish-vs-omega3-story",
-   "their_replies": 0,
-   "score": 234
-  },
-  {
-   "id": "18644419249036227",
-   "at": "2026-12-02T06:42",
-   "hook": "1985년, 매클로플린과 홀릭 연구진은 8세부터 92세까지 여러 사람의 피부를 모았습니다.",
-   "views": 234,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd-skin-age-story",
-   "their_replies": 0,
-   "score": 254
-  },
-  {
-   "id": "18175640710461019",
-   "at": "2026-12-04T03:50",
-   "hook": "콜라겐, 먹다가 끊으면 피부도 바로 원래대로 돌아갈까요?",
-   "views": 233,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "collagen-stop-story",
-   "their_replies": 0,
-   "score": 233
-  },
-  {
-   "id": "18135798860498169",
-   "at": "2026-12-02T20:56",
-   "hook": "강황 영양제 드시는 분이라면 같은 500mg이면 다 비슷하게 들어간다고 여기기 쉽습니다.",
-   "views": 223,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-micelle-story",
-   "their_replies": 0,
-   "score": 243
-  },
-  {
-   "id": "18007569836991831",
-   "at": "2026-12-04T05:50",
-   "hook": "겨울이면 가습기를 밤새 켜 두는 집이 많습니다.",
-   "views": 214,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "hygrometer-mites-story",
-   "their_replies": 0,
-   "score": 214
-  },
-  {
    "id": "18379839823214565",
    "at": "2026-12-03T19:50",
    "hook": "비타민B는 오줌으로 다 빠져나가 '비싼 오줌'만 만든다고 흔히 말합니다.",
-   "views": 212,
+   "views": 229,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -349,27 +307,69 @@
    "shares": 0,
    "slug": "bcomplex-stress-story",
    "their_replies": 0,
-   "score": 212
+   "score": 229
   },
   {
-   "id": "18005369600811704",
-   "at": "2026-12-03T22:00",
-   "hook": "루테인은 나이 들어 눈이 걱정될 때 먹는 것이라고들 합니다.",
-   "views": 207,
+   "id": "18007569836991831",
+   "at": "2026-12-04T05:50",
+   "hook": "겨울이면 가습기를 밤새 켜 두는 집이 많습니다.",
+   "views": 226,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
+   "slug": "hygrometer-mites-story",
+   "their_replies": 0,
+   "score": 226
+  },
+  {
+   "id": "18135798860498169",
+   "at": "2026-12-02T20:56",
+   "hook": "강황 영양제 드시는 분이라면 같은 500mg이면 다 비슷하게 들어간다고 여기기 쉽습니다.",
+   "views": 224,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-micelle-story",
+   "their_replies": 0,
+   "score": 244
+  },
+  {
+   "id": "18005369600811704",
+   "at": "2026-12-03T22:00",
+   "hook": "루테인은 나이 들어 눈이 걱정될 때 먹는 것이라고들 합니다.",
+   "views": 218,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 1,
    "slug": "lutein-screen-story",
    "their_replies": 0,
-   "score": 207
+   "score": 268
+  },
+  {
+   "id": "18103028096102664",
+   "at": "2026-12-04T11:50",
+   "hook": "부모님이 '이 나이에 무슨 근력 운동이냐' 하신다면 꼭 들려드리고 싶은 연구가 있습니다.",
+   "views": 208,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "strength-at-90-story",
+   "their_replies": 0,
+   "score": 208
   },
   {
    "id": "17969616284983583",
    "at": "2026-12-03T06:17",
    "hook": "근력운동은 헬스장 기구가 있어야 하고, 나이 드신 분께는 무리라고들 합니다.",
-   "views": 189,
+   "views": 191,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -377,7 +377,7 @@
    "shares": 0,
    "slug": "band-home-strength-story",
    "their_replies": 0,
-   "score": 229
+   "score": 231
   },
   {
    "id": "18082957796413973",
@@ -392,6 +392,20 @@
    "slug": "magnesium-sleep-story",
    "their_replies": 0,
    "score": 149
+  },
+  {
+   "id": "18224018140347499",
+   "at": "2026-12-04T04:46",
+   "hook": "리포조말(지방 막으로 감싼) 비타민C 드시는 분이라면 일반 제품보다 값이 꽤 나간다는 걸 아실 겁니다.",
+   "views": 143,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "liposomal-vitc-story",
+   "their_replies": 0,
+   "score": 163
   },
   {
    "id": "18147951787585377",
@@ -420,20 +434,6 @@
    "slug": "red-ginseng-label-story",
    "their_replies": 0,
    "score": 150
-  },
-  {
-   "id": "18224018140347499",
-   "at": "2026-12-04T04:46",
-   "hook": "리포조말(지방 막으로 감싼) 비타민C 드시는 분이라면 일반 제품보다 값이 꽤 나간다는 걸 아실 겁니다.",
-   "views": 129,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "liposomal-vitc-story",
-   "their_replies": 0,
-   "score": 149
   },
   {
    "id": "18103700201434200",
@@ -467,7 +467,7 @@
    "id": "18121749371099505",
    "at": "2026-12-04T07:50",
    "hook": "하루 대부분 책상 앞에 앉아서 일하시는 분이 많습니다.",
-   "views": 99,
+   "views": 101,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -475,7 +475,7 @@
    "shares": 0,
    "slug": "standing-desk-work-story",
    "their_replies": 0,
-   "score": 99
+   "score": 101
   },
   {
    "id": "18115347656234840",
@@ -509,7 +509,7 @@
    "id": "18668000743044023",
    "at": "2026-12-03T23:50",
    "hook": "갱년기 뒤로 몸이 달라져 단백질부터 챙기고 계신다면,",
-   "views": 67,
+   "views": 79,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -517,7 +517,7 @@
    "shares": 0,
    "slug": "menopause-weights-story",
    "their_replies": 0,
-   "score": 67
+   "score": 79
   },
   {
    "id": "18028830680933796",
