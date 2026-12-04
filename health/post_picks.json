@@ -4705,5 +4705,277 @@
   },
   "kind": "tool",
   "kw": "단백질 파우더"
+ },
+ "vitd-fat-meal-story": {
+  "title": "비타민D, 무엇과 같이 먹나",
+  "point": "지방이 든 끼니와 함께, 1알당 IU 표기",
+  "crit": [
+   {
+    "k": "1알 함량",
+    "v": "IU 표기",
+    "rx": "IU"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 비타민 D3 5000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2494588&itemId=25848938143&vendorItemId=3180739646&traceid=V0-153-ccb05049ffad912b&requestid=20261203182250514283786916&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/oemrMC2_R2ggN1N9ofKsCKiWwxE6OCPDScgA5RWKhhS1iz4N-tO0FjHq7rNi1ZvaJcT93Lg24qU5rL9lNKJh8Z1gMjs3l0RevISPznFJUOm2vUdSXax9FdAjkzkO9QKopb2uYapsdZbDJIRz-MYJSUDM8A321kzHRKwjy3IZ4-5gXXaC_RzeVODb-4rDL-JHOraLwQTNNqi92o5CUboM7MIq9tElaP9jEBNY-aZLMHVRrm9BiPnFTNcn-eB8MfBabkvx9n6mDGnqvsQ6Wkvk5Lk3K0MJoTOk5X47tEmQCgf81ENILLafRagxMuaWLfEHsrfQGC9vrqnMsUifuANyoxwPY67rG2x9827cyE6zWH2PFa4aWZQ-hedO4w5UFdae00T9wje4yPRfLWVTjsNRfSPY8fcKzfsFcsbMiHIlMOG26EovaixQdN49_txsz9va41sY0gSCYt6QnA4MurroWatNgMaCUdH1c73FYp0_8_dixK7i866e1af8Q1afX2pwL6BRXqek6Z1udwWdWhK0gF7XJnJFOkniQO5_aFbA0V23GQ==",
+    "price": 12060,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6731355502&itemId=15685725858&vendorItemId=3000274541&traceid=V0-153-8914dd760a1c9fe9&requestid=20261203182250514283786916&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/sgd4VQw73Olq-28Fsv_ccCncFXCtub_cZcEJPBm_aPMV-qxE6AIflIuu3UrTpbabCOzOcupcZOzYWD9I1SlDHavqbIMSqesArPQ9y6L8X3Ov8Sh3wSmoI1kICeClVHFslzAszYSO-wSvpFsxV3hk25xIeM0m9W6ma8mWoZs1rLzdo0RQOnXU3hh3iz6sY3Ii0pQCPBx8072EetDOvTg4jDDM5olrbYNrOJysiN5istDxX-P_sDO1xSjB6XiivVcqs37obtckeF-E9YO4cctbaQ6rgruvlk3P7R0an-IYKlflksVjAWeP40vbo2Cat3SOKt9w2MdEMm8Sv_CC44DEQ9vGFtEryfOPU5y6gikT-5gIwchcHlbx-oIjAICrLjqPSfPX8rXBF01qJxYYI8erkFQ_T5WuqIh9nndmaFAD451yOdtHloFmKLWcM8kA2qdOnwV4bJ64TdENt8SlbQ0sasi8BNmZnUc8XZ6X3LElDv2MojweQ6Rk9yZFBJzx2lVF9y80c4d0fE5qP3B_cySr40P0D8A=",
+    "price": 11680,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261203105625799016455380&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/NaGN9jMU_o9XuPTJNQMde6Lm1vzaboM6bDT9MynaTavoFYK3o8Gic7exp3Hn40iAH2OeNoh7NnOA3tSB3XnOZjz7arzwRgBGJGylqppSNT6WlNj8-vLh4mosH_PupoWKy5S9ctVznyoF9FN663-gtqtgZFc6oE2DyPcQNvlABvJ5gw-A1lPy3G7MZJpRwvKdAy3R-dsk63Eas9XgDyceWw5rnWt7SIRGc8Cp44H9O0DU15-APsh0eiQHgZThP6upOBD53IY5ytILBPCZJdxp37KoCmpgdv7D9wj4W8ZpR40zJYuV4VIn1XiIS2mGVWQUKVI9Af75FHfLyykujtlkIRWARf4TwqkAFCNzSF22SUQtwe03fUHJggYrFFaP1mRziA8CTjSR-NrEoaIBhevhMrY94s68FaeRRweSHhQ-00XldYqz_Exf_fXHMYYoCVbNwFMuEHBApN85X7Vmv_OrOh6AqI133eLsW8eiYyr5Xe4DXVlL3vyloC1-n87gw5-GBs0VNbmrZt-sOHalu4vfdU2fea75m5EFHZPP8TMKUdWK4Gd4",
+    "price": 13130,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "나우푸드 비타민 D-3 & K-2 1000IU / 45mcg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=28205&itemId=68400&vendorItemId=3086571660&traceid=V0-153-35ac2eb395db05f0&requestid=20261203105625799016455380&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/12VsCIfpYlvvL9f-1_MqXkNkd7Wq7IGMbepOf915jrn2aVkoNZbGA4kx1gs0GCwKtswiRxuhpsVGnDmsVw6VqPqUqEYEyg9XELdmkka4TQq6KjOK98ZgaQZbuOO4KClWp79c6Bp1KUbyn3I2L3tcGQLv4boe2SQiuYZQfq04gof5tYAUvjzg1z7cyAermNK2SoKl3lH4YmIKe7qo4wEC-7FQm39xAEHtw_szWkiXHiYm4KdatAo3Uzz-tsm6HC2gMfXN_tdOUeB9KbGtbh4QqYyqQGl8l7f_4oVj4z2L_IajR4wNmazKMLg4UuV9hwlNUEsp6H0YLRtsaQ4PtDXD7S_xiYzLB9D2SNqBg9vVpYIYZn9O_Pt785HaZAhdtNZSLoDfle48dPaQzFzzO2oxFyd24pis794uamsNkq-I0pA16vdscFiSGcWe7cAyOE0hbzfBceAib-zUvlxZlkxPt0C77GjNOy3Bn4cdrE8v7vun8xZD5d5XIT18Any9GH_UhJUwc0-EDx46PguXJ1BxxiFg_0v47Joee7WATHbEcG6__g==",
+    "price": 11300,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "닥터브라이언 써니업 비타민 D 파인애플맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=8204080154&itemId=19270349721&vendorItemId=86385562683&traceid=V0-153-5fff4aa05d0d6657&requestid=20261128223213493170925759&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/ZSfCYJQ8RsgHBLh_ZfpvI2tEY9Ch6ga3htgpxUBS3AY5qlGW-Gb70FCR60MewW1kNBmHzoW6lJkzT31_CZn1EKllPd9jySNAFB6v4OQRLI4bJQmTqzbKugTLjQsM3fbdsWtsqLpNW0Kj-Unhl7340WZ7JKB5RUbcsJnltU-jlPDDCP4KNbL2Av_QywvDYoFf4duIOCZrCxbu3suYyMlMgR3Sr8x7dxoUCj7MeTn23_Ic0StH2UHIDQsQPLy1Zvn8wK5A6RbdejVXmSvdBmRHGFHgb3sb3QcVAB_xBnfmJ4u6QxV2Q1pnV8sK-dHXbLXSCciKGOs7Er5K0ZKLr6pNr2YaeN_SeHmVRgby3oWT2y1DAiQv-z7tdnNwK5mP-4Mc7756gpHDn_WDsucqwrUfJWG4cgG7OnD9pP04owRvqaMQyeongubV75Gwe3YrqIf8IacKw2mFBEybij3MtYVLGoahZSLRoO8Uj7XAwuIg7-m_X-v1cdlEbJ5fOCKj5o_SD-ZILXmVdn9jR-iA0FCQZp92cKWThw==",
+    "price": 11610,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스포츠리서치 비타민 D3 50mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=220719092&itemId=688523648&vendorItemId=4765824772&traceid=V0-153-95368a167719bac6&requestid=20261126065746344133102567&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/-jKdjoQLM0Gve5Dv-kDUGO5Wme-21Mc9LhwvXBhrfQj1PNTf1QIv4wHwQCoSddr3ZI41BMwnMQxAvHqCGinGSiTxVFtGYpzorIczn3WDG4qBB6H97i03XRaioMCr2bPjid8FF1iuf38OOzDgZwuLvza3j9G14f2KplOCI2Bb2PUrtayDDBRz9dEYRN5KN20JlfY-iNKxRB4WCvkqtqxb3YEuSRHP9Vf_dyrHU2e3E04Ao1Q3SDXVHiXB-CR5DI5dhms6QaDkQacNu7hWyywBrGf-LzbGv5w5yw5m7jsT9WyOe95pGu7iz4uPef-OfpY4uICYQVYeolbitsxgh_AT8oT1Z8BP6Lyevrg34kI1gsQTOyL7lLzeTAoXpNEZ8Yw8x9QPVXtcxuF4eUszsunq3fQNkG6gddzgMPyhdSAIiPVAk-R7oGXCeiSEVxIAZGQ8_Vrwbtwikd1nPEMhnc127pF-UEUXwBI3z2ikAZkpAwZHhO3HELt1uabYM2eQ_mVqh4f3XnPnp4USbz6W45JWdkJ9i49Q_LIsc1omIMjvuQTDeJl2",
+    "price": 23210,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=13411800&vendorItemId=3272323354&traceid=V0-153-097d713493af97bc&requestid=20261125204020335076938796&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/o0bqT1ubwkEb-5k_o3pCB_4CkvBuIBPT6g3ZNFloJOPZ9ukCvmA4GtT1yS5chPQm2uUkDqMVEYvMLtPXo--EK2zvukhDIO3ET8Pwfjjd1MIV3XuOHbp4KBREgiIw2rFJ9fcw_4Qjticg7Ytvny9vrmjkx-_vTcEWkdoqxk30mJsAxlo99Lwf4flRVw_jQMO16OG1cszrB4F2FBEO5EzLRHL5b0HwWKFb2qcJczsyt7k4toqDtLoc6ECqGeq8w9iGI5lcacc51y3A_jve3HVFwyX5wvM81ClRmBiJhVJhDXkdUFeDxPVJJ-QuZu7v9Dfs5hzFnPJgB2pZcijrOZY8fG1Decdr9u3uaoYq5lJqNcssRR7_cV23FHVM_k8WYERi19sOE5CbJzBBitUnnP45F0dOPypTPCD3wKmpIQDFY8kjigcrmRkWa-VVTp3II4XMZXsdb1WWvfEyIes48sGzF0fCkVVfL89lvjjhCAhAVogdHguxCPWfZwZHg60PmzPeczz1CtTKAc1LeF65IC-0eztBwm46Sx8FXyXPT0tgXFtTj5PrndHdEQapO4Ct6rkYw-jHg7AMf4P3BwUruSCnju6bh6w-M6uO",
+    "price": 13890,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "쏜리서치 비타민 D-5000 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/epWIyqu7Ma",
+    "brand": "쏜리서치",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민D",
+   "지방 든 끼니와"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 1000IU"
+   ],
+   "all": [],
+   "any": [
+    "비타민D|비타민 D|D3"
+   ],
+   "not": "오메가|유산균|프로바이오|크릴|칼슘|마그네슘|아연|종합"
+  }
+ },
+ "vitc-kiwi-tablet-story": {
+  "title": "비타민C, 합성이면 덜 흡수될까",
+  "point": "원료보다 1알 함량(mg)과 하루 먹는 횟수",
+  "crit": [
+   {
+    "k": "1알 함량",
+    "v": "mg 표기",
+    "rx": "mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "[식품첨가물] 비타민c 분말 (아스코르브산) 100g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8915674294&itemId=26049067784&vendorItemId=93030507733&traceid=V0-153-9ec557b33fb4cf30&requestid=20261203154358749108005389&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/6z_pjapQJQ3BEL0j6zWYet7Ed27qKLMC8IM1qEy-hqNhWZSMUUj7pDsfpdbTeokQVdEzpdAbAzoaHnyffxbo7K6AxugFHkwgrTC93bTDCMsLL4NGX2nJYn-tPwFP-Pu_31AQ8hPAoSIHybEclg58ebl0sEDMaFaY70XkdT_fx01C25LLMgmOi-buLilDAy-EaQIyH5mkqD1xJULkCtJH15xn-Z_gKpJTUFcmu9g_LDQQieZUyvvHdoNTLW6zhvEm04QYTdn4P8K3gbosi062azS8XaSSST3SByC5RWapv79Ss0Q8HOidx4CEHyYUHsviMMBzDCcG8xSzABYVFfqOCQYd-TQSIdhGlS6gQWJGt7x-nqEKll2nRe3I25vBs6tokw62sctJFOT5oYMo4BH6LjUSic0-q2fG-qa047ni-7Ejtsr8apR9rYMOIqaNIRFiLdYy2UzQlvbAiD8NuBV_RDZW0x3dyDW-O_1pzMGLsYeRxspkiyStjAaqGsvrKgrvROnGCujDlCpQxCjwDMHDwcgICu68adyZxFcFug5fMoeVO5HjhA==",
+    "price": 2910,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261203105625303068288782&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/j2AYOM3YEUE7znSPj9hyjFtOCGKFBfrr5OKYnDqLN8ALXoEt-N5VltpcfEhYUzARdJcsTBmKwQAjoTIlFNtViJIszwxqzbX-WNi118IQ7pFg2q3C1EiQoAu0Nir6tS4fsUm1YYdn5Tzeclm_Za_Yf0aEoHT4nrzVYxwgR-qsPf5GUOgp7kRoW3iBPaCETo_RSkab-7gvUl4kqGhbbYWKRMw1IxeeksXqtDEHUEiYEUMVmiIGMGz5LZ5I9R5ji7M0UANEWYM6oD4wSH24A8e9lqhfD8ISnXOYHh5wbyikTwIeFlnrlAdeVjJFxfKQCzjQ05RQpTWcV6hGWMdFaKb_LBpvkYRz17ImB63jNvpeMXM03qeelw_qafkH_K5-OAv4z81b6IrViIRQ8b2jSnKJ_jE6UeprEULfqWIIFSXPFtg--aREOHwfBK8ctf5zxY5WyA-vu1yL2hJYTAv_rB9wIbaBZjtWKhsL7JNSxvIMdwFMm7yh6STqIi-9EVnh-8Wxjopcu0Rvc3FBwZUmN4N4iOZhOSrlmoCknwbjJVMZ2XWG5-XQVs7_iGVqzyUOuA94LCgaMm1WDikcHrwq2LiaGnH6hIg0avgv-zdtUVkNGKY_1g==",
+    "price": 15950,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "자미에슨 비타민C 츄어블 500mg 120정+정품보증서 캐나다 직배송",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8378446168&itemId=11183319825&vendorItemId=71642571047&traceid=V0-153-17fd71e4a6615c54&requestid=20261203105625303068288782&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/16Bu9t1pxROU9hWx17HtgGjYlOHqPnh1QQVkp-fUzfIEQElBQ0_X3P2UfOMBpYC3ewl6oFTi2CBhNseKRUo5b0bej5oU6UF0dAr8IDGTG6HrHiah6TySw1Oo8lzXuknhddwk9z9eeynlmb3rIaxK2tn-DBHofe_NBC8XJEinCLJnuxuZk52-maJjstMNVTaZuT5-RpLhCd-Z49_9X4PuftI8zQrtWNPlnN744JVTuVM0OpnfIBebf215RN9Vd_555NtMbf8_kHFA0qQtywWR5tdejeTXgwyfwfFihywlCrgOn4JJ8tCvkXeE9L4MdWHfWrVCNov7bQToarKfjNKwcySV0tYmQth8sS5O9uq-aUUcACCUvFvwE62LF4C9GywcuP1WhkKBcBr6tuT9DGrHPEi8zKPVUKWxcSXORFwV0bZmSs1wUaPBQ-74yPvgpKggtARQ4oDRr_cKAmEvzB1NzOojItvsfu0bB60HReM8m_3WSmelsmeey3TKUYUHZkkEsX8p88hGEMf6oDXzFgnycp0lJk0MGWdJMLBunKRCdV_dVNkT5O0gNxojQb4Kkye9VCMfBhXlvqtr23djymDCNYIJZXfB6tV3lX2IoYwI0_iS",
+    "price": 35000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "아임비타 면역비타민C 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=6971128439&itemId=18606771044&vendorItemId=85742659322&traceid=V0-153-9137bf2f4c3aecf6&requestid=20261203092309649263947526&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/usLBnMjAAu7x4wd5ukqrH7cZeWy63Bhlf4kTUZajaRWXhh-KPaDn9IyPqgCTQRxlMQLtLXJ3DYz4tksoYMI0N7TFTDJOWQq607vAJGaBMrdcuU8mEiiai96AlGZhGp3DbI0g6e_S8uTbBcRgzh1rILo075Ou865EOfWc0w9QSKvtrl14xu559dkmIXNAGaI_b0nF7FXX0OuNkrx4zpG7iaQNzW0fsbKykzaYqK4x_RhUCttC2ZZea1KtAjDLrn7f1-ZLnXfel10yyPTPBEbPP1dISvo-fjSLC_hrGjA7PxJeElDjOQLpZAIIqbV47n2RRraHFWBa8ckU6L66-MPHtxtVGXykZde1MFDc19F2TZBZ5Dg2N4l4xZ6SR9xZB0rWEncTUn4THwV1Vyc5T1qarvUdbgFAczxbRmUn4DMTZjJvoiSGwa8mkp-tqHkF0B7PhtvOsq_kuotK5yUVDoCvMJbQvt-V_V8AkOYQtcuoQUdwWdseyc-pVqHpXy3UURA4fUe44CXNspWcwph8HGeIKTnWLl1f",
+    "price": 38780,
+    "rocket": true,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "젠와이즈 리포소멀 비타민 C 1500mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=192148200&itemId=549695035&vendorItemId=4442407649&traceid=V0-153-1ed9b46238870959&requestid=20261203032909529171066295&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/7L-GFKD6qC9wEVmA7Bvg7_iRonk6108lV8n2_Kvft2mxMLbCz_YYTW0qovGphqHEmNrG60-2_RDI8wisyToGmMDKFKrz5VGntqDOGA07Wc5wpSvlSQ6qS8b30DNws_LS7bL6xb_6Cy6qh2HTR3kJeZoShimN4YSNRHzZ2V_nILAaND4u09fQlU6fMtxvpYbJ65r5OvqWobm_vs92aIHqIMpTQBStqFDIALSiboqaai-rnGhL5L2aVyW3YGtZBZRz7hWXlDLX-r3IcnzUSQzn_vHlF3H5Wis2E2iIL4VlPz_H4nYMNBRbIGTf36y91KqUS9r5jaUmJbBHv5_OAcV5VB9wDHUq6GFibWd7Eiy93sOC11Mcqk5JdUJHrVarLbM7-dTji0NMRjfvnDl0ACyn1rSWR-9lkBuZMKwnX3kwSuHlftroSht2BketH_4GHdj0MX0LxgvE8ZUtTNN0suLZVxnlPZqD919JlJAfWwCpZYvZbf1TthKJq0E28b6d2eTDzmejxZA-P6yIZD-d2zb_3-AT1k5iNn84PBcx8mbiUSRmzIE=",
+    "price": 34030,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "고려은단 비타민C 1000 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8157279876&itemId=19470034049&vendorItemId=85321987632&traceid=V0-153-45d1564dad0526b5&requestid=20261202140628114172024828&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/nBTJrsPd0n6UC-yonAZ1oBk-W2muOBd4FmnN3QA0wwe6chJFFusdC3tOewNMqJUZ52_KOBzoYlCE8YCwzr03FwvTvtX4x_5_Y7qiYy2ZywTz75WFDpUA4D0z86jOI4sK-RzZ4dB7LD_RZlwhn-0VDUiSCvPE6hHtrScMqaXITMbk9kQKe61KvGnTVk4CiU_0RXhnoDPw5M0HqlDsbN514wbpwyDGAoyuwcZAlnQr-w9yf0K4IdwWr6Yvzf3-RZ3CqCJeYVObIu9Ii3EptvbPQUGwINSnnw1iENpaxLIj6xzmJs4ROAHBtzUt9KfhlPxaMwjNh1yRJjQNy84ZRl-FTAA0ywk4sAswZBMebEIIs7VFssycp9kmEE6upgU0hOlZpgEIiyGay3n2P7TMDwa1PBfMNz8WYrsFVvyp0-n4M2tW2m-RZqvjjBCkNB_wHZ55nmOq6THjY2wdfddoPqEIswespZAKS-ZhnaJRIbWjVvZXzElUfvJFbJzCNH0zqMl9hQc1EEERjHwKnHrf34RIfFvBJlg=",
+    "price": 34450,
+    "rocket": true,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "[다인] 비타민 C 분말(Vitamin C powder), 1개, 50g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=9308727410&itemId=27528224954&vendorItemId=94492875815&traceid=V0-153-048c727766454be1&clickBeacon=d17474b0-ecd7-11f1-b130-766621146c8c%7E3&requestid=20261201010510055285377139&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Qke_Om24LW5TIAibQtffp7W_HcULCTT5e4OXF2ey9K8ctHMsFM3ORgqunxnKmW5t7ugpcu5ulmpFEH0NTxlIwUMk7_QFucj8Uwwc3aw-TRYJHL35j1Upbqff5fdIiIBH_uCCsWozCIpe_p9GH4LDFOJcw3ySlPgysedKfPst94jWEBON5xUnmPpV3EdG8LrbaqM_kUttXKsJl2_RhOJJ9rc-P4SUd3MtBEiJvtaCVLx_k7Ghcv5fDLyhzbOuxIPBYq2HvDBPWY1tAvx1K_XkfYyalpqqgj53HbDKlxPAxnzqrR3xGR_Ziv2ugMqPDFKGAOAbOtFsh9rO7GTrcsfyWQwoMSRMw7R-ZIMJA_vY63OhRPHqa_G6CV5HgoKZYICAH5sxQoxu9MyYydlxYrDglgQV-xaqXQ7jfkn4UXSCvTtSttIYzyjPZE-A76qmHHKrspZ1ulwMOHghXZCRsjo7UzbnwU4p1IzrIh-ornEfI8jrCnbCzUem2uNyevTQMxKzSqPqDqlUKghdLMaAqOYU-1YIiY4EXq3D0A_TPgWC",
+    "price": 2800,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "프리미엄 큐텐 쎄쎄 500mg x 120캡슐 셀레늄 비타민C 여자영양제 4개월분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=9246000451&itemId=24263496233&vendorItemId=91289109928&traceid=V0-153-f4e4399e4b2cebf5&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ksj609D2rgZSmI4okhfHTrcwmwbvVKUiwHePdaWNvxRrz_7cDRjdEoxLs_rApqpRodTXExrintHT-FMgjGiPUI7llElTucvTyjU2whIxnB0foA9HwJOh0D_GEtMc56RbKhfz4EcEwQ6iNjPwL6G52FYmPDmp-etDFNE988sLM4d0plNpXTGNE6_tD_MtFvkrxRKNRZCABjGpb_h035kmXcXaa9J2ia_mOC7Y0nnM0mJSQstVZTIcEeJtU2iYD-oOCcEM_6-ma_r4pQ2Da30YNWeelECj_vV5GAVHocpOCCi4-rIMnRb8Kn0vDCmTc_R6JIrON1Dv1se923hJ1Avwvbz6PbUULnWrP-873_GJZDvkq-qQz_6WFDUH9IY8jyFhutncLybLJUoIBMDVpBUZ6wRwZ8UeqOIefeQ36dQrpwnqZZfAwhHtQ53e3y9Ug6TRgjkMB7feAyYUlmWiLj37XXq0zAYkq8k-bw-FOJAbHFtnblUMbU0HDe8EKiP8KEeN6KR6E_vD5hVWeGZGIOpxdpM1BEv-MQMeLVomqCQbprT3PTOy879O",
+    "price": 87900,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민C",
+   "합성 vs 키위"
+  ],
+  "rule": {
+   "queries": [
+    "비타민C 500mg"
+   ],
+   "all": [],
+   "any": [
+    "비타민C|비타민 C"
+   ],
+   "not": "메가도스|리포좀|오메가|유산균|종합|콜라겐|아연|D3"
+  }
+ },
+ "protein-frail-training-story": {
+  "title": "근력 운동하는 날, 단백질 15g",
+  "point": "1회 단백질 15g 안팎, 하루 두 번",
+  "crit": [
+   {
+    "k": "1회 단백질",
+    "v": "15g 안팎",
+    "rx": "단백질"
+   }
+  ],
+  "items": [
+   {
+    "name": "운동용품 중량밴드 손목발목모래주머니 근력운동 웨이트밴드 0점5kg 2개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9509277086&itemId=28336977408&vendorItemId=95289263035&traceid=V0-153-41365037929a2191&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/cyWPuYD0lWT-gb6nc6OEHqAi-V52P8YSiRopVBBITNTbLxCJveunids1K-n7b-OMddRNIj7A-wyJBuIniEY_hgOe7OV1LlFPkYMj9Xe22Cp9AuSHOr0blTs45RwbbkZ5cfMXc1Cv2ci3Kn6Em02RISY6vyxqPTkKvI6jbXihftdz9k2C0rwFWzzmgNpQ45rwmcxfV0MtjH-7Tn0aTAZnABOEqqGb_7RiFJFDkKuKllxz4jS4JfAuyge2LYBxAgKWy0yU1Wpt0NfkY-RSfnVkHaifPP57ZqsiPAxVdqQBXhx-H9Ed5YwNcHXd4OYNDJ2HswiZ0xlj7byWQtN6Hfc4RT2PEcJAnlUr5kvdbBqhy96XJ-05s71SWZhY8NXbABfzuAKw5Co4obzYPZKn3-B9FmOYmX_AUPWmNHRdNBOd1I_0zobG4N4kGyknS9_u7_xQW68ddcFQkcvdmpGiC-VRqSQCsNgaKnA42qfaUi9U2Winltd2Xi8b1ZL2ZwAf7Op0BuMSXrtVqVWVH6jnRtIBi8rAbIxBu7swHhZZKJIS6EXTiNtG-mzSPsys-TytPq4hEdmFiGNdthVLF_IhPrhCH7g6YdoGmIWbYlcqhAcrfR0AOoE=",
+    "price": 10480,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "베스타 웨이트 손목 발목 중량밴드 5Kg (2.5kgx2개)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1554227758&itemId=2658421047&vendorItemId=81352354758&traceid=V0-153-e0b2b65779c7b753&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/BlTOHyBdwmP53IQXBqRblJzOGWqOrN-CZKBklNb6PrIllNmHGddaCPsbjQokH9RCHmCLhUJ-o5n-O4gwJuhnV9ePa3vU4csqpGkFKe9YJoj6MjpAS_IRLFuPROJRHyyrKqJResXSUbLhzBtwFL2MoikUWifZN4MjSyd7s62AXeBKBoyXAl9GqZzgbjaQZczayVHai2eTRn5b9RwedFTjn6T_9_cu826Y8anOuE5Xt4iU8tIT2FLuMbaxSMKeBxfb-yuLt6IXb8nJi7Z_6ucwOVSQCbqgmc2Fnwgq7AiGVWqGjQ1eEd6yTip6IAOh5y_b5IBW-mrhvYQKVUD9PMMnT0pnOoNzMJbgN5L5aVkplhK9sh0bHD-393IQ4XHUSOzcp9ssx0ouhseNIoUWKJyEsMUM3ZARX32NlFMSeBXJIQS1d3z4GzzVwNWXAl2dBmqdHpeMEQZGsJ8mCjIhI7SASCzKRM7nx_E9YUiwdpC74RtAbrroy63iXpIbcR-YtMwFlKnpducERFiq4dT_oLsaXlFJobZQyBH8n2SSuo3JzoNwtvT_cnCwQQ8hPddKeLmClv0YU48KVqt3H9ArTXIlICeNsSAnG4DYRV8IxixmGOmuug2z",
+    "price": 21420,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "손목 발목 겸용 운동 웨이트 모래주머니 중량 밴드 한쪽 1kg 한 쌍 세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9485450761&itemId=28245849913&vendorItemId=95199323240&traceid=V0-153-0e9448bd5af5667d&requestid=20261204115203234016584977&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/2gs74G_dhhQ_DBE22mxsm4tEuOqaCbqgkRpIZJg3TsJ7IJ3jpT7Fsmaluv3C5PptZkgK0Yh8aMrdMOfrvm4Fkf60USpJIIAnITb3q3Ze6xW3UleW_POhT4R7o2FzbOi3SEI4Em1Lkn0u8OzCB47KXHD7wEDxg9-0B6Nv0_dxWMUPRaZ8VPGrTrDjFeNEkuH9zb091mZqdUZJ5S1SFqr6lBUziqm0Z9fcrnqSUmxLongs0nxuNr7yFk8HWnp6cJmNxuHgLyYDJQO7uMz0OBmp7SjWQLueTyYw_JzxVm7KQW_dLMzjXpxQ2V4CR7Hz_vONGZKKXkXC8-kFbhacbg6ow1vzHdS5tQG94dOjs3Ftc5ejKB56l60MxlK93mcOZYy0_lH4D1PJ75wkBRUt_6zMpWbPV2vwuPmCyFIkyg0Xm-LmxdxgpGOCvbP24FEht4L14AD1fHqUnpWCsqlrIJQTKAcRpVn1IIrqB3EQtqsT98c0IKdHFg8AZJK8rXBMhpuKutg4wKjRXBjoGdW-8Iweqa2xnv7AuK36Rt6LXpvXauRZHu2KSPRRkx5-dc6Lr1UtHcVgtzuC-Z6rMHZKSrBgHMO2PS3E52IIluii8HXbK1CvvwRm",
+    "price": 9900,
+    "rocket": true,
+    "src": "device:발목 중량밴드 1kg"
+   },
+   {
+    "name": "네이쳐스웨이 프리마도필러스 루테리 유산균 50억",
+    "url": "https://link.coupang.com/a/er5RuZPrDo",
+    "brand": "네이처스웨이",
+    "form": "캡슐/타블렛",
+    "src": "list:루테리 유산균"
+   },
+   {
+    "name": "네이처스 웨이 감초 뿌리 베지 캡슐 100정, 1개",
+    "url": "https://link.coupang.com/a/fpAVoF6lSm",
+    "brand": "네이처스웨이",
+    "form": "캡슐",
+    "src": "list:감초 뿌리"
+   },
+   {
+    "name": "네이쳐스웨이 피버퓨 리프 허브 380mg 베지테리안 캡슐, 1개, 180정",
+    "url": "https://link.coupang.com/a/fkYtzeG2Mu",
+    "brand": "네이처스웨이",
+    "form": "캡슐",
+    "src": "list:피버퓨"
+   },
+   {
+    "name": "가든오브라이프 유기농 프로틴 초콜릿맛, 600g, 1개",
+    "url": "https://link.coupang.com/a/fhkZjJcXJc",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   },
+   {
+    "name": "가든오브라이프 로우 프로틴 포뮬러, 560g, 1개",
+    "url": "https://link.coupang.com/a/fhk1AfFpbU",
+    "brand": "가든오브라이프",
+    "form": "파우더",
+    "src": "list:식물성 단백질"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "단백질",
+   "운동 + 하루 2번"
+  ],
+  "rule": {
+   "queries": [
+    "단백질 쉐이크 시니어"
+   ],
+   "all": [],
+   "any": [
+    "단백질|프로틴|웨이"
+   ],
+   "not": "바|과자|쿠키|칩|시리얼|셰이커|보틀"
+  },
+  "kind": "tool",
+  "kw": "근력 운동하는 날"
  }
 }
