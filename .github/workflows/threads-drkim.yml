@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "ping(토큰 확인) / post(글 게시) / health(건강몰 오늘 글 게시) / preview(health 글 미리보기) / links(쿠팡 링크 든 글 목록)"
+        description: "ping(토큰 확인) / thread(내 타래 전체 id) / post(글 게시) / health(건강몰 오늘 글 게시) / preview(health 글 미리보기) / links(쿠팡 링크 든 글 목록)"
         required: true
         default: ping
       text:
@@ -112,6 +112,16 @@ jobs:
                   t = (x.get("text") or "").replace("\n", " ")[:300]
                   print(f"::notice::답글 {x.get('id')} @{x.get('username')} {x.get('timestamp')}: {t}")
               print(f"::notice::남이 단 답글 {n}개"); sys.exit(0)
+          if mode == "thread":
+              # 12-05 운영자 "뭐야 이거. 똑바로 해"(중간 실패 뒤 이어 달기가 2편을 겹쳐 닮): 내 원글(ids 첫 번째) 타래 전체 — 내 글 포함, id·누구에게 단 답인지·앞 40자
+              pid = (os.environ.get("IDS", "").split(",") or [""])[0].strip()
+              if not pid.isdigit():
+                  print("::error::ids 에 내 원글 id 하나"); sys.exit(1)
+              r = call("GET", f"{pid}/conversation", {"fields": "id,text,username,timestamp,replied_to", "reverse": "false"})
+              for x in r.get("data", []):
+                  t = (x.get("text") or "").replace("\n", " ")[:40]
+                  print(f"::notice::{x.get('id')} ← {(x.get('replied_to') or {}).get('id')} @{x.get('username')} {x.get('timestamp')}: {t}")
+              sys.exit(0)
           if mode == "selflink":
               # 12-02 운영자 "커큐민 링크 상품이 안 나오는데": 이 계정 글(ids)에만 제품 링크 답글. 쿠팡 /a/·건강몰 링크만, 쿠팡이면 대가성 문구 필수, 말투 검사.
               tid = (os.environ.get("IDS", "").split(",") or [""])[0].strip()

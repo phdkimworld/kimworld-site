@@ -133,14 +133,18 @@ def find_existing(text, parts):
     if not root:
         return None, []
     me = call("GET", "me", {"fields": "username"}).get("username")
-    conv = call("GET", f"{root}/conversation", {"fields": "id,text,username", "reverse": "false"}).get("data", [])
-    mine = {(c.get("text") or "").strip(): c["id"] for c in conv if c.get("username") == me}
-    out = []
+    conv = call("GET", f"{root}/conversation", {"fields": "id,text,username,replied_to", "reverse": "false"}).get("data", [])
+    # 12-05 운영자 "뭐야 이거. 똑바로 해": 글자 그대로 비교하면 Threads 가 바꾼 공백·줄바꿈 때문에 이미 단 2편을 못 알아보고 겹쳐 달았다
+    # → 공백을 뺀 앞 40자로 비교하고, 앞 글에 바로 달린 답만 다음 조각으로 인정한다.
+    def key(t):
+        return re.sub(r"\s+", "", t or "")[:40]
+    mine = [c for c in conv if c.get("username") == me]
+    out, prev = [], root
     for p in parts:
-        if p.strip() in mine:
-            out.append(mine[p.strip()])
-        else:
+        hit = next((c["id"] for c in mine if key(c.get("text")) == key(p) and (c.get("replied_to") or {}).get("id") in (prev, None)), None)
+        if not hit:
             break
+        out.append(hit); prev = hit
     return root, out
 
 
