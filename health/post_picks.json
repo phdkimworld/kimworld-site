@@ -5052,5 +5052,47 @@
     "엽산 400"
    ]
   }
+ },
+ "creatine-timing-older-story": {
+  "title": "크레아틴, 운동 전? 후?",
+  "point": "운동 직후, 체중 1kg당 0.1g",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크레아틴 모노하이드레이트",
+    "rx": "모노하이드레이트|크레아틴"
+   }
+  ],
+  "items": [
+   {
+    "name": "쏜 리서치 크레아틴 알파 GPC(워터멜론 레모네이드 맛) 231g, 2개",
+    "url": "https://link.coupang.com/a/fmI16Ga0jc",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:알파 GPC"
+   },
+   {
+    "name": "쏜리서치 크레아틴 글루텐 프리 450g (16 OZ) 90회분, 1개",
+    "url": "https://link.coupang.com/a/e8MH85vKGi",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:크레아틴"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "크레아틴",
+   "운동 직후에"
+  ],
+  "rule": {
+   "queries": [
+    "크레아틴 모노하이드레이트"
+   ],
+   "all": [],
+   "any": [
+    "크레아틴"
+   ],
+   "not": "음료|바|게이너|부스터|프리워크|카페인"
+  }
  }
 }
