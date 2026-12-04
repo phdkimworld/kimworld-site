@@ -63,9 +63,15 @@ def judge(path):
     r = llm.ask("judge", SYSTEM, f"리포트 파일: {p.name}\n\n{text}", tier="gemini", max_tokens=8000, effort="medium", schema=SCHEMA)
     if r["status"] != "ok":
         return r["status"], None
+    js = r["json"]
+    if isinstance(js, list):  # Gemini가 객체 대신 목록으로 줄 때(12-04 LAES)
+        js = js[0] if len(js) == 1 and isinstance(js[0], dict) and "items" in js[0] else {"items": js, "overall": ""}
+    r["json"] = js if isinstance(js, dict) else {"items": [], "overall": ""}
     flat = _squash(text)
     items, dropped = [], 0
     for it in (r["json"].get("items") or []):
+        if not isinstance(it, dict):
+            continue
         q = _squash(it.get("quote", "")).strip("'\"“”‘’ ")
         if len(q) < 4 or q not in flat:
             dropped += 1
