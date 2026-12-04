@@ -4157,5 +4157,83 @@
    "any": [],
    "not": "크릴|키즈|어린이|강아지|고양이"
   }
+ },
+ "strength-at-90-story": {
+  "title": "발목 모래주머니, 가벼운 무게부터",
+  "point": "평균 90세 요양원 어르신 9명이 8주 근력 운동 뒤 근력이 174% 늘었습니다. 집에서는 무게가 적힌 가벼운 것(0.5~1kg)부터, 두 개 한 쌍을 봅니다.",
+  "crit": [
+   {
+    "k": "무게 표시",
+    "v": "0.5~1kg부터",
+    "rx": "\\d(\\.\\d)? ?kg"
+   },
+   {
+    "k": "개수",
+    "v": "두 개 한 쌍",
+    "rx": "2개|2p|2입"
+   },
+   {
+    "k": "연구 조건",
+    "v": "감독 아래 8주, 처음엔 상의",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "운동용품 중량밴드 손목발목모래주머니 근력운동 웨이트밴드 0점5kg 2개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9509277086&itemId=28336977408&vendorItemId=95289263035&traceid=V0-153-41365037929a2191&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/cyWPuYD0lWT-gb6nc6OEHqAi-V52P8YSiRopVBBITNTbLxCJveunids1K-n7b-OMddRNIj7A-wyJBuIniEY_hgOe7OV1LlFPkYMj9Xe22Cp9AuSHOr0blTs45RwbbkZ5cfMXc1Cv2ci3Kn6Em02RISY6vyxqPTkKvI6jbXihftdz9k2C0rwFWzzmgNpQ45rwmcxfV0MtjH-7Tn0aTAZnABOEqqGb_7RiFJFDkKuKllxz4jS4JfAuyge2LYBxAgKWy0yU1Wpt0NfkY-RSfnVkHaifPP57ZqsiPAxVdqQBXhx-H9Ed5YwNcHXd4OYNDJ2HswiZ0xlj7byWQtN6Hfc4RT2PEcJAnlUr5kvdbBqhy96XJ-05s71SWZhY8NXbABfzuAKw5Co4obzYPZKn3-B9FmOYmX_AUPWmNHRdNBOd1I_0zobG4N4kGyknS9_u7_xQW68ddcFQkcvdmpGiC-VRqSQCsNgaKnA42qfaUi9U2Winltd2Xi8b1ZL2ZwAf7Op0BuMSXrtVqVWVH6jnRtIBi8rAbIxBu7swHhZZKJIS6EXTiNtG-mzSPsys-TytPq4hEdmFiGNdthVLF_IhPrhCH7g6YdoGmIWbYlcqhAcrfR0AOoE=",
+    "price": 10480,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "스타스포츠 이지 중량밴드 2개 1세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=151991895&itemId=18410846050&vendorItemId=96139588060&traceid=V0-153-8e31ef753e39165f&requestid=20261204115202455251005106&token=31850C%7CGM&tcsa-1&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/ooWvhTcxW_RsKCqUol3AiCKe9fH0aczrQH30DoBW9vUer9P13Dus3q10yC_Ok-Z8BmDGUfw3b7f_YNguA5PMHRVdFv0jXKEF8UFccIdLhNzkIVgWeakdm-nBw7SAyKvkzYcSrWWMZF1V3s17ybiBPK0Tjk3rSK0Uk-REySP8YqzOoKSgniVlAPo8ib9iDdNC6wTW2XDJOpK7lkgC3JlVwvL1SbyWv0M2_4k6JGlUHebRi3dsq6T5By4zKNPyRWaLRtCQn7So1F5DBvgbGSA45ATCjdWIDZZu3n2xascDSAnbwJoQyO0vtI6oMptyGMzBjVka9_Qvhh-XZirpSxnC6-qRlOACYPxmc-lBin1rq9Z9V8iSJFV74RUSynYR8upqzl60k5DMtSzQL0jHCaC7cuJkxMYj30z_w-fbjYFCfAdFhpPjICTRxq2ayaRvKSuVw3Ai5-pOwLzGs5GzlCuFHvwLGn2sIQaKK-Yi3RznJDAGMxGZW8baoeCNOaW45ObfgUEh-UtGWm_By6IMWPppDhmwverp7l4BBd2tidYQPq-jtHWQEzx_PjASkNzFQHYetSBDWgvXFOEkYsuGpPvjeQLFmaNwu4jyNfFJb5TPTCjYPg==",
+    "price": 20400,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "포엘마켓 STAR 이지 중량밴드 1kg~5kg 모래주머니",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=151991895&itemId=8199950564&vendorItemId=79666488213&traceid=V0-153-8e31ef753e39165f&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/_WcROrYhmElFJ9N5_ahlk4-wReN06Bu3SqFYYSnZx1YmJcLM_6AcYnmGCTX-2Tqr4G2n3P0lgW6SlzUvErmHVXXZVzfk-ECgQKCkOydNEbzUSj-bCVDNVpw5M1CSREZXEu4SH4QjC6_KG77vZWoipOF9Lpcqw277BmetgC6KqwxqdtZdl2sT7Mqib8ZChxfcVtgUE-WhCTAEzrT-hA_jayT0ehUQ1ah5Syz7XC3AMfWRYQ1omwh_UtcrYyOUhPI9ANYwcn7xOjWpxoWN6y3nozmI1KqffBP6779zSXj0d5vZlETD2eKtaidnhlzrpJAy_wRYLHp372mRVHc2lKayXdyygnU3QWcIe009JKb4lq9ARwC88pXZ0Cg4rFZFUgRin5kv3mOQk7vfkdf_FzHW6CjmaDPj7zZeWx6sUSG6-D334o2LDIEC64DXGSf1KlGCJXBiX4dg4k3PgTDuMyfBKIzQMxxH5j8mThk3ITENllwnuwJW9YjAe9alwp_bnno57taeF5gAG3eD3rERphgULigvQysCGVBPs-E5yNfD_Zx5NIVVSG2QPaRor71JeU8f5QLVFdopfywo5nGKDRo4dz8upWvo-5cj7iqaZB_IfMuaHA==",
+    "price": 20900,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "헬스용 손목 발목 중량밴드 모래주머니 0 5kg 2개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9836363868&itemId=29463580077&vendorItemId=96372514955&traceid=V0-153-cb24f769fdd3a782&requestid=20261204115202455251005106&token=31850C%7CGM&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/tjgL_DMH0EaW5vdYti10W8tr2ymrAGi4QzXGWos8iI54Lw1da-HjkB_5OPqkc0n61clMpVBtrr0IaD1FqLT08tRRlExRlmzQGXw9-VDwQXlvt2OwmhUeybpMmKJKAiHZyZI5EC4qXEMsVCLMHqcFmMWvEfxcRFeCbXqzYqtXg0lIwrc-92GbVEROx1lz7TsjqQ_J0n5Eckx9K2VFtZO4hUNJAelPPUH9t-ae5mcC52AcO9sXw9Ovt7dIAPMAEp1IjdPUaOWxZgntLwdx5QaodoRCSrkGYWI0_K6kvD-wT4L61oNr5D4oI-ebNUL5knknUTrZycNgGFS_LbGGvEt_hHe_G6Ek305GzWTHBo47Tt8ZFJ0KNzfIjF1LHjWciMWGLTDD21_K8Ty5fzJXX-GIbQAod9VUSWdk4Q3Fnxe-5v36USdekeY4fEoNP8G5tI1_JLQSNJPDZtGLf5PaB8ei9H9ftvL7wKJeFyFGnNOnt7P6JQzMeZcHLrGG9fEK-F0cZCAw7aGwHo0npqomcRUgGpnzaS1BVx6MIbAg6SCnd1Joyo3Lg-2AiCNSRHqBZQ7B6u2LuY87cGQoojA0nXsQjCljjfbAxv3Fav93N-mJqDYU5BcAmg==",
+    "price": 8620,
+    "rocket": false,
+    "src": "device:발목 모래주머니 0.5kg"
+   },
+   {
+    "name": "아르토 모래주머니 2개 손목 발목",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9437006219&itemId=28064485364&vendorItemId=95193863915&traceid=V0-153-c04e9576e539aa78&requestid=20261204115203234016584977&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Yhf2lGW7cltq3asMYjR-g9YReMV8CwEbxtDTsE6rUGUqVDyFbdg9FRC5oDolSa8OonFi2BhSN0SnXoc1E1-SOhcDWgHMVn9cf6tFY9qmt3bFuqZZzbRlI18cZ-3MULJev0nMg2mRPn4HQ90kL7orcVa5AoIbMZ3APYHClnGk4uTntAZZWHRLUn6D2QUmGInWJjODvQcdhVqjk_rqeCLepFP2z3k7Sm1vFWH25fDaJwXu-5bWcinOa-RXPcoGsyuuHvSRP8-ptDzBWxWtlDC_vCGqbzzKTLo2SAOwplPH7DvZAhF92LCwpgFxGef7fLVeixYgRcsGEU-SpwIDbkHrIxFoiZYex5JnJugyqaErTc2teolYIQa16rVijj5OG1qhXkGn3qBw92Ophp4lJBZ2VNmGg7FmOm4OPZcAD6h8UfR-t3Gi3i45Kptyb_kzXT3hGY5kFRIYm36hCkTbxtWkQyMYJJYHVEiyfIoLIsceMH6Ok3iSBKejLxaMmq-pqOtqtQxC112_W5GnIc0uEt6nqkmqCKkVJebK2-fKrc6NuEp6NICM7rLCj0-Krmfh3iWDqElgxDs0IGpY8nR4_CU_J7u0Vl8Z8dhv7FDICp1pxOwmqR--9GfGbycTpEoBMXVSeyxh4u7xSHUwaGfCWULa1apR1Voh",
+    "price": 12700,
+    "rocket": true,
+    "src": "device:발목 중량밴드 1kg"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "발목 모래주머니",
+   "가벼운 무게부터"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "모래주머니|중량 ?밴드"
+   ],
+   "not": "허리|유아|다이어트"
+  },
+  "kind": "tool",
+  "kw": "발목 모래주머니"
  }
 }
