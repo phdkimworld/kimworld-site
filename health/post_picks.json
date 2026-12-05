@@ -5605,6 +5605,14 @@
     "brand": "스포츠리서치",
     "form": "베지 소프트젤",
     "src": "list:루테인"
+   },
+   {
+    "name": "비타민 루테인 40mg (제아잔틴 함유) 10mg - 240 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9599580675&itemId=28657224312&vendorItemId=95732132965&traceid=V0-153-2201439e500e7e81&requestid=20261205174152674042541934&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/gW-bUeu1WDPsFEgXgRTLinadzVFAHOBxqi_uPwq2PQdduaQYttQWTrMX8OYpmyn6Tyn-ECMtrN-KVvqsEy6lN3lw-8tJO4clWmCkYYvv9wQOIAPf-BEWumAwyIQQqbEZyUhW0pOtqkOjDS0QaS1hnTWg-r2qyhDkBCk2XIkway9fUX8UNAVMzYA5aHfbQ2KuZjhNa60Udhkk3tRREXzs0M58HPiUsBq_ixOTWeIS0jXXwu66GTT8PoMtKGLlkyquo6DLD8uBTqba7YEQvae53JYEWCzNQ51yTE-RUix8HUV9W6sl4r40dTccJXHEXFCVVRUIslBbkDiqVg5TgCsynV1S4WrrB6X0gMXtsd7HEjJXP7diMf5jYryxEhqpa6pK24lyixe1N-OV-k4WcJLIs1s31wBA6j9G71BhwnBd0PRlyVpJFtL5VdGdveIRukFsnN-Ni0M1TfwGh_yH0bJ3TJUtlnZpC_GSHRjBxiry94Xi6aXrwY1QBLu8hLODvM-xaEzFCZ1aRILzlQUey15fCHJQTw4LIHrG8m4fCZ3OOCfBEFBSlDg=",
+    "price": 36600,
+    "rocket": false,
+    "src": "search:루테인 지아잔틴 10mg"
    }
   ],
   "guide": null,
@@ -5625,7 +5633,8 @@
    ],
    "not": "",
    "done": [
-    "루테인 오메가3"
+    "루테인 오메가3",
+    "루테인 지아잔틴 10mg"
    ]
   }
  }
