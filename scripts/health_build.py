@@ -1038,7 +1038,40 @@ def order_items(items: list, rank: list | None = None) -> list:
     return sorted(items, key=lambda p: (pos.get(brand_of(p), len(pos)), not (p.get("price") or 0) > 0, p.get("price") or 0))
 
 
-def post_pages(c: dict, cat: dict, w) -> int:
+DISC_RX = re.compile(r"쿠팡\s?파트너스|수수료를 제공|일정액의 수수료|https?://")
+
+
+def post_texts(picks: dict, stories: dict) -> dict:
+    """12-05 운영자 "쓰레드 랜딩 페이지가 개별 포스트처럼 검색엔진에서 노출되도록 조치해 줘":
+    올린 Threads 글(social/threads_health/posted.json 의 body = 원글 + 이어지는 글)을 그 글이 링크한 맞춤 페이지별로 모은다.
+    반환 {pick slug: [{"slug", "at", "permalink", "paras": [...]}, ...]} — 링크·대가성 문구 줄은 빼고, 최신 글이 앞."""
+    try:
+        posted = json.loads((ROOT / "social/threads_health/posted.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out: dict = {}
+    for e in posted:
+        body = e.get("body") or []
+        if not body:
+            continue
+        m = re.search(r"/p/([a-z0-9-]{3,60})/", "\n".join(body))
+        pick = m.group(1) if m else ((stories.get(e.get("slug")) or {}).get("pick") or (e.get("slug") if e.get("slug") in picks else None))
+        if pick not in picks:
+            continue
+        paras = []
+        for part in body:
+            for ln in part.split("\n"):
+                ln = re.sub(r"\s*https?://\S+", "", ln).strip().rstrip(":").strip()
+                if ln and not DISC_RX.search(ln) and not re.fullmatch(r"[\W\d]*", ln) and not re.search(r"모아 둔 곳|모아 뒀습니다|모아 두었습니다", ln):
+                    paras.append(ln)
+        if len("".join(paras)) >= 200:
+            out.setdefault(pick, []).append({"slug": e.get("slug"), "at": (e.get("at") or "")[:10], "permalink": e.get("permalink"), "paras": paras})
+    for v in out.values():
+        v.sort(key=lambda x: x["at"], reverse=True)
+    return out
+
+
+def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
     try:
         picks = json.loads(PICKS.read_text(encoding="utf-8"))
     except Exception:
@@ -1047,6 +1080,10 @@ def post_pages(c: dict, cat: dict, w) -> int:
         stories = json.loads((PICKS.parent / "post_stories.json").read_text(encoding="utf-8"))
     except Exception:
         stories = {}
+    texts = post_texts(picks, stories)
+    base = c["url"].rstrip("/")
+    org = {"@type": "Organization", "name": c["name"], "url": base + "/"}
+    today = dt.datetime.now(KST).date().isoformat()
     n = 0
     for slug, d in picks.items():
         if not re.fullmatch(r"[a-z0-9-]{3,60}", slug) or not d.get("items"):
@@ -1089,6 +1126,36 @@ def post_pages(c: dict, cat: dict, w) -> int:
             sbox = (f'<section class="sbox" id="sbox"><p class="pl">이 글의 요지</p>{_sb(sts[0][1])}</section>'
                     + '<script>(function(){var S=' + json.dumps({k: _sb(v) for k, v in sts}, ensure_ascii=False).replace("</", "<\\/")
                     + ',c=new URLSearchParams(location.search).get("utm_campaign");if(c&&S[c]){document.querySelector("#sbox").innerHTML=\'<p class="pl">이 글의 요지</p>\'+S[c]}})()</script>')
+        tx = texts.get(slug) or []
+        tx = sorted(tx, key=lambda t: t["slug"] != slug)  # 이 페이지 이름과 같은 글이 있으면 그 글이 먼저
+        ptxt = ""
+        if tx:
+            t0 = tx[0]
+            ptxt = (f'<article class="ptxt"><h2 class="ph">글 전문</h2>'
+                    + (f'<p class="pd">{esc(t0["at"])} Threads에 올린 글</p>' if t0["at"] else "")
+                    + "".join(f"<p>{esc(x)}</p>" for x in t0["paras"])
+                    + (f'<p><a href="{esc(t0["permalink"])}" target="_blank" rel="noopener">Threads에서 원글 보기 ›</a></p>' if t0.get("permalink") else "")
+                    + '</article><style>.ptxt{margin:22px 0 6px;padding:16px;border-radius:14px;background:var(--soft)}.ptxt p{margin:0 0 10px;font-size:15px;line-height:1.7}.ptxt .pd{font-size:12px;color:var(--muted)}</style>')
+        sv = sts[0][1] if sts else {}
+        first = tx[0]["paras"] if tx else []
+        hl = (sv.get("q") or (first[0] if first else "") or d["title"]).strip().rstrip(".")
+        lead = " ".join(x.strip().rstrip(".") + "." for x in [(first[1] if len(first) > 1 else sv.get("study", "")), d.get("point", "")] if x)
+        desc = (lead[:150] + "…") if len(lead) > 152 else (lead or d["point"])
+        title = f"{hl} | {d['title']}"
+        if len(title) > 72:
+            title = f"{hl} | {c['name']}"
+        indexable = bool(tx or sts)
+        pub = (tx[-1]["at"] if tx else "") or today
+        mod = (tx[0]["at"] if tx else "") or today
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": hl[:110], "description": desc, "inLanguage": "ko-KR",
+               "datePublished": pub, "dateModified": max(mod, pub), "author": org, "publisher": org,
+               "image": f"{base}/og/{'p-' + slug if (PICKS.parent / f'og/p-{slug}.png').exists() else 'home'}.png", "mainEntityOfPage": f"{base}/p/{slug}/"},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": "홈", "item": base + "/"},
+                  {"@type": "ListItem", "position": 2, "name": "글 기준으로 고르기", "item": base + "/p/"},
+                  {"@type": "ListItem", "position": 3, "name": d["title"], "item": f"{base}/p/{slug}/"}]}] if indexable else None
+        if indexable and lastmod is not None:
+            lastmod[f"p/{slug}/"] = max(mod, pub)
         body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{share_bar()}{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
                 + (f'<dl class="pc">{crows}</dl>' if crows else "")
@@ -1096,6 +1163,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
                 f'<h2 class="ph">이 기준으로 고른 제품 {len(d["items"])}개 <small>✓ = 제품명에 적힌 기준</small></h2>'
                 f'<div class="grid" data-sub="p-{slug}">{grid}</div>'
                 '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p>'
+                + ptxt +
                 f'<p class="pl" style="margin-top:14px">이 기준이 필요한 분께 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 f'{more}{SHOP_CSS}'
                 '<style>.pk0{margin:10px 0 2px;font-size:13px;color:var(--muted)}.pt{font-size:21px;line-height:1.35;margin:0 0 10px}'
@@ -1105,7 +1173,7 @@ def post_pages(c: dict, cat: dict, w) -> int:
                 '.sq{margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.45}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}'
                 '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:block;margin-top:12px;padding:11px;border-radius:10px;background:#141414;color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
         _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
-        w(f"p/{slug}/index.html", page(c, cat, f"{d['title']} | {c['name']}", body, f"p/{slug}/", d["point"], "", noindex=True, og_img=_og))
+        w(f"p/{slug}/index.html", page(c, cat, title, body, f"p/{slug}/", desc, "", noindex=not indexable, ld=ld, og_img=_og, og_title=f"{d['title']} | {c['name']}"))
         n += 1
     return n
 
@@ -1512,7 +1580,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
                          f"{g['name']}: " + " · ".join(rfix(e["question"]) for e in eps[:4]), eps[0]["date"], rss_research_html(base, g, eps)))
     research_pages(c, cat, res, base, org, w, lastmod)
     n_shop = shop_pages(c, cat, w, lastmod, today)
-    n_post = post_pages(c, cat, w)
+    n_post = post_pages(c, cat, w, lastmod)
     _pl = post_list()
     if _pl:
         _lab = {"eye": "눈", "heart": "혈관·혈행", "gut": "장·소화", "joint": "관절·뼈", "liver": "간 건강", "vitamins": "기본 비타민", "minerals": "미네랄",
@@ -1524,7 +1592,8 @@ def build(c: dict, cat: dict, out: Path) -> int:
             if xs:
                 _body += f'<h2 class="sec" id="t-{k or "etc"}">{esc(v)}</h2><div class="pks">{"".join(post_link(x[0], x[1], "../") for x in xs)}</div>'
         _body += '<p class="note">쿠팡 파트너스 링크가 포함된 목록이며 추천·보증이 아닙니다.</p>' + POST_CSS
-        w("p/index.html", page(c, cat, f"글 기준으로 고르기 | {c['name']}", _body, "p/", "김박사 Threads 글에서 말한 기준과 그에 맞는 영양제·운동 도구 제품 목록.", "", noindex=True))
+        w("p/index.html", page(c, cat, f"글 기준으로 고르기 | {c['name']}", _body, "p/", "김박사 Threads 글에서 말한 기준과 그에 맞는 영양제·운동 도구 제품 목록.", ""))
+        lastmod["p/"] = max([v for k, v in lastmod.items() if k.startswith("p/")] or [today])
     sidx = search_index(c, cat, res)
     (out / "search.json").write_text(json.dumps(sidx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     _pt = ROOT / "health/post_tags.json"  # 12-02 관리 화면 '글 키워드별 성적'(운영 저장소 hw_post_tags.py 가 씀 — 키워드·Threads 조회만, 매출 없음)

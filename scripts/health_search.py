@@ -66,6 +66,14 @@ def main() -> int:
             print("::error title=IndexNow::health.yaml indexnow_key 없음"); return 1
         # 사이트맵을 받지 않고 설정에서 주소를 만든다(워커가 기본 UA를 막을 수 있음). sitemap.xml 과 같은 목록
         urls = [SITE, SITE + "guide/", SITE + "about/"] + [f"{SITE}guide/{g['slug']}/" for g in CFG.get("guides") or []]
+        try:  # 12-05 글 맞춤 페이지(/p/<글>/)도 색인 대상 — 글 전문이 붙는 올라간 글만(사이트맵과 같은 기준)
+            import re as _re
+            _pk = json.loads((Path(__file__).resolve().parent.parent / "health/post_picks.json").read_text(encoding="utf-8"))
+            _po = json.loads((Path(__file__).resolve().parent.parent / "social/threads_health/posted.json").read_text(encoding="utf-8"))
+            _hit = {m for e in _po for m in _re.findall(r"/p/([a-z0-9-]{3,60})/", "\n".join(e.get("body") or []))}
+            urls += [SITE + "p/"] + [f"{SITE}p/{k}/" for k in _pk if k in _hit and _pk[k].get("items")]
+        except Exception:
+            pass
         host = urllib.parse.urlparse(SITE).netloc
         body = {"host": host, "key": key, "keyLocation": f"{SITE}{key}.txt", "urlList": urls}
         for ep in ("https://api.indexnow.org/indexnow", "https://searchadvisor.naver.com/indexnow"):

@@ -245,6 +245,7 @@ def main():
     except Exception:
         plink = None
     done.append({"slug": x.get("slug"), "src": x.get("src", "queue"), "hook": x["text"].split("\n")[0][:60], "root": root, "permalink": plink, "parts": ids[1:], "first_comment": fc,
+                 "body": [text] + parts,  # 12-05 운영자 "쓰레드 랜딩 페이지가 개별 포스트처럼 검색엔진에서 노출되도록": 글 맞춤 페이지에 글 전문을 싣는다
                  "at": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     P.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
     qwrite(q[1:])

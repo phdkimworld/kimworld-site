@@ -75,7 +75,9 @@ def main() -> int:
         assert 'type="application/rss+xml"' in g
         enc = "{http://purl.org/rss/1.0/modules/content/}encoded"
         assert all("<img " in (i.find(enc).text or "") and i.find("enclosure") is not None for i in its)
-        nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0)  # 12-02 전체 제품(/shop/)
+        nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0) + sm.count("/p/</loc>") + len([f for f in (out / "p").glob("*/index.html") if 'content="index' in f.read_text(encoding="utf-8")])  # 12-02 전체 제품(/shop/), 12-05 글 맞춤 페이지 색인(글 전문 있는 것)
+        _pi = [f for f in (out / "p").glob("*/index.html") if 'content="index' in f.read_text(encoding="utf-8")]
+        assert all('<article class="ptxt">' in f.read_text(encoding="utf-8") or 'id="sbox"' in f.read_text(encoding="utf-8") for f in _pi) and all(f"/p/{f.parent.name}/</loc>" in sm for f in _pi)  # 12-05 색인 페이지 = 글 전문·요지 있고 사이트맵에 있음
         for f in out.rglob("*.html"):
             s = f.read_text(encoding="utf-8")
             assert hb.DISCLOSURE in s, f
