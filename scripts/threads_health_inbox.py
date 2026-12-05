@@ -107,6 +107,41 @@ def check(ans, facts):
     return ""
 
 
+def my_roots(days=14):
+    """12-05 운영자 "고정글 댓글에 답해. 댓글 모니터 강화": 예전엔 me/threads 최신 40개만 봐서(하루 12편↑ → 약 3일치)
+    12-02 고정글 댓글을 8시간 놓쳤다. 이제 14일 안 원글을 모두(100개씩 넘겨 가며) + 고정글(posted.json slug 'pinned-…')은 날짜와 상관없이 늘 본다."""
+    since = datetime.now(timezone.utc) - timedelta(days=days)
+    out, seen, after = [], set(), None
+    for _ in range(6):
+        prm = {"fields": "id,text,timestamp", "limit": 100}
+        if after:
+            prm["after"] = after
+        r = call("GET", "me/threads", prm)
+        old = False
+        for t in r.get("data", []):
+            if datetime.strptime(t["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) < since:
+                old = True; continue
+            if t["id"] not in seen:
+                seen.add(t["id"]); out.append(t)
+        after = ((r.get("paging") or {}).get("cursors") or {}).get("after")
+        if old or not after or not r.get("data"):
+            break
+    try:
+        posted = json.loads((ROOT / "social/threads_health/posted.json").read_text())
+    except Exception:
+        posted = []
+    for d in posted:
+        rid = d.get("root")
+        if rid and str(d.get("slug", "")).startswith("pinned") and rid not in seen:
+            try:
+                t = call("GET", rid, {"fields": "id,text,timestamp"})
+                if t.get("id"):
+                    seen.add(t["id"]); out.append(t)
+            except Exception as e:
+                print(f"::warning::고정글 {rid} 못 읽음: {e}")
+    return out
+
+
 def load():
     return json.loads(STATE.read_text()) if STATE.exists() else {"answered": {}, "flagged": {}, "skipped": {}}
 
@@ -114,7 +149,7 @@ def load():
 def review():
     """복기(운영자 11-27 '30일 루틴' — 전날 성과 매일 10분 복기·잘된 훅 모아두기): 최근 14일 원글 지표를 표로. 모델 안 부름."""
     rows = []
-    for t in call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 40}).get("data", []):
+    for t in my_roots(14):
         try:
             m = {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value", 0))
                  for d in call("GET", f"{t['id']}/insights", {"metric": "views,likes,replies,reposts,quotes,shares"}).get("data", [])}
@@ -149,9 +184,7 @@ def main():
         print("::notice::DRKIM_THREADS_ACCESS_TOKEN 없음 — 건너뜀"); return 0
     st = load(); seen = set(st["answered"]) | set(st["flagged"]) | set(st["skipped"]) | set(st.get("spam", {})) | set(st.get("ai_q", {}))
     me = call("GET", "me", {"fields": "id,username"})
-    since = datetime.now(timezone.utc) - timedelta(days=14)
-    roots = [t for t in call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 40}).get("data", [])
-             if datetime.strptime(t["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) >= since]
+    roots = my_roots(14)
     new, ctx, byid = [], {}, {}
     for t in roots:
         conv = call("GET", f"{t['id']}/conversation", {"fields": "id,text,username,timestamp,replied_to", "reverse": "false"}).get("data", [])
