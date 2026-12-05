@@ -236,6 +236,11 @@ profile_map:
   vitd-winter-search: bone
   magnesium-type-search2: energy
   omega3-noeffect-search2: blood
+  creatine-postmeno-short: bone   # 12-05 하루 운영 쇼츠(Threads 상위 글)
+  collagen-bone-short: bone
+  creatine-lowdose-short: energy
+  protein-even-short: energy
+  omega3-muscle-short: bone
   # 첫 주(11-20~21) 성분 이름 slug 편 = 성분 기본 프로필
   omega3: blood
   coq10: blood
