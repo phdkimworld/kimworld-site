@@ -5121,5 +5121,105 @@
     "크레아틴 모노하이드레이트"
    ]
   }
+ },
+ "hmb-bedrest-older-story": {
+  "title": "HMB 하루 3g",
+  "point": "연구에서 근육량을 지킨 건 HMB를 하루 두 번 나눠 모두 3g 먹었을 때입니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "HMB",
+    "rx": "HMB"
+   },
+   {
+    "k": "하루 양",
+    "v": "모두 3g(1,000mg 알이면 하루 3알)",
+    "rx": "1000 ?mg|1,000 ?mg"
+   },
+   {
+    "k": "연구 조건",
+    "v": "60~76세 건강한 노인, 열흘 누워 지낸 동안",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 HMB 1000mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6834095671&itemId=14018527478&vendorItemId=81267058230&traceid=V0-153-3cc48ead15734540&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/tEGqC3DrDxgRw0AytEpuk6-dw-tlR-SOFCgE27z33czGc40IbzQVLVCw2wkWJAW_1qc96i8akcCH0PSKx1XPZ-ozh-ZsxiL5sAZoCh8XsnQpbxbdrvH6cP-oLCKiZyn3ju_jwEmqifW6gw0vtKT1nY715JmtAU_GTCCREF-a0W8If5bnHaSiH3ZSYG9uPCNqdH-FqODC875qobmTSoixmEpO3r2abqS1sollWsRz4KJgpuuw3SnafGtdGIBT-QD0agw_5ecbKnqc2Bptr3PKH1mI5tUcc5GCYo6FgTdLLYllgnHXIeWc_zHWJWMUD6OFyRryNO2KQJRJqmecyElh2fDY_x8RNZ0BMARm9to6Vuo4ExtwIXtzSyLDaagxErrU_ZGW6cS02RXUZdG7LWdMctNiT2kkDxho7U6aShx0wmXGcAB1DiaW8L-kPf2lAtIjVShPbljpOjq5rmZWqeQXhmPKQxpkaOW3BLdk9WFNotjZtrbCLHGvCWGyuGrHzwetJcVTao324HZ_-nX410-ORNtO4US9vLkFOJxqcL3PZejKGmSOwIeXl8U=",
+    "price": 14420,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "뉴트리코스트 HMB 1000mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6834095671&itemId=18772870437&vendorItemId=89320233467&traceid=V0-153-3cc48ead15734540&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/mHqM-j5KeJeF9agsmHfgfUn2hXRn06AbLW4rJZspWFjlAHMp4TNWRKbGbJUQ_IfBPMIE448EVPg19aH0fqVPaz4c65Qm3rXZja_4Ot2FscBGcvpJ_XC4MNCRuFGE0mtAUwk-OsZJu7vFagUv4fyYw7i-L_dC6boiqEoqQxoHga-T8E-oa7jkIJkvyfetMNzPEfvYfSG0uotDuYR5_y-Id_mV7N2bC_42kzasRb5R-73YWV2S9e1y2nmZ91K9QkAEThcjU0RbbYROgV-BMJkyTa3nxmNQ8hWIUa03Kt4nKAd1sSU6gyOuEjMbR8FErveBGP-OXLQuIb4hPyjNpGBr-5t7WcXmip-MA-Jtlk_65THJOI3esCOgPj6cGS0zsZMGQAmrnBWLcus_GrJOnO-ECWmY_YWwkI5hC0-u5wHzpPqom2RmHfM7yp5t1ycViZZKHehPLBJd7jg_-Ne3HYMHz8UYWxkM3lRa0ZPtbyRl_HbF9KrJRmqko1_E3zOrrwKE8Bp6BMdhSnt6X7fa6ANGZGJpla7jhWgwxQFzLk0J_7nImC71JhvsiZdEWQ==",
+    "price": 53700,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "나우푸드 HMB 1000mg 스포츠 리커버리 타블렛 비건",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=198312390&itemId=572661028&vendorItemId=4503615074&traceid=V0-153-c6b87d8f3bcdba03&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/JjgvhJPdFfLSrEPEJs4EFhkrrt9iV3dR8GQiqIo8OrqZBEy0PxXe7TDqn0SNftPOwL7FLWGZQj-gANoo0gjAqK-jWMHAmuz938swGRWFjyqHdYjvpoqeYBqcHK-9s7owY4NKZmVQolzJc1bcTXg2te6tW2lPNG_hB5EDMgRUuthFGeSz-Fu9H-Rey57gwH00Uf6xab15dnYRceuLPKVeTmQae_jM7EPHg7rhD11BWtuFOsonfSQoYut-_YDI3aHU_-DYUCNboR5NV9dARmo0YvgHKy24YiTPpnEoyaPWctIfil9sGw5YRw8l1iIsMb7d09nyWG7mg6MUg9-K-eLABLRU07gUUCNgiHQPMNUFAV_ZqBqTsRLOkttQKJtpWEdwVCeCl5UTghhtb5nfoYYWavAdVL5GdhlyYBgZUalxBwZ_s8vXPJ6w9_1etMb4rntnTBnNQ_v2EY2fkmQ50H5A1WHes6uc2ypyuV8SPkTtn5vlu60ujnPeMTvdghYWqulMxzrUBliW7gBOypdn-zdv7b6_v4Fe-A7CRqAEBGWTZks2rA==",
+    "price": 35970,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "머슬테크 클리어 머슬 HMB 프리 애시드 베타 TOR 1000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5320279993&itemId=7736111227&vendorItemId=75026259978&traceid=V0-153-5cfaf6f96181320e&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/mf4qpZEuwDtejBchmWtxtMFTQuY67z3w_B5U37Uwjw_zmyv0vku2RCaZ5PR8fqle8SG_nDWZHWWLiCBbflkMhAGa3XS3SldJRgrCJX2F4XsFYqOgeUHdaoT-wM176zavh_WREQgTkN9I3wU52u5ytGcevd-N7_JdWVzelgvnIGNghUNYZ9fQkEa4Sdx8eLhNESxy3JNN9uhtVSVDRFPsDlAthIxyFX6ArFaURnt5lBn1e2IC1Wlls6rLvgMTOgaMLp75Cky-lr4aiKCxJnDA4wxY6uaafiNLIh0mYs_CcZwe5-SB9TfvRtc_KYVszhW8vit6ex35x8bjPFfjZX3w-C4LVEZmqLpD9hLHMdW4k9At1Vt-qa1Vg1osiHdBU5wdtAxsKnC5TRKzLsTqAc4EeX1jbGENx4RyVi09UlHnw__9d7Kwklm1ADUGJVnpQouPYjuL57VDxMLUUDIq-ilRJeupgK5Z1fyD8TrymSDBlGJIzNTagFg5hXhIvkA3njweKELnaPcaUU14K9j26nfdsntnTKlPKRcC23ZqCfakIjXDhcFcupOJ1kTJB3M=",
+    "price": 48790,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "뉴트리코스트 HMB 1000mg 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6834095671&itemId=16934078508&vendorItemId=85608797203&traceid=V0-153-3cc48ead15734540&clickBeacon=3a902c20-f046-11f1-b7c4-fe3882db8d22%7E3&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/02wYdUBvaj-U-3KP0xcI9Bu9k8bUoBoSZ_IMcGPA7xhQA3yMfz4r61HhJS6yf0wD9eWqudDD3s1QxU-xehcgAobqyA4do1RigbrW4G4nMAoBifdxlQWWWkopGqqE_ue3KcZRSLbezTfsRzH6Us9xM_oAkU3Tnqf4NWfPYJ2gTGAJ9FIrMITh3d0AfU73vl7sPLTBFnbDSDsrBsm2b6EDTYvXtbqCfGXK2SFAzqJiYdpi_7ptqXScHUuWokQmqO9RULe4SKbOwdowoNbFMh5z29Wgv-14wkFmv6OIhE_U2A-IF437eoM8XLTEVOZASok5nVz_-lvyx46yoRcO1ZISf5Re3WEyGksFVNUU_9iTfp8uOBtj6UROAMzZOjEQdb6AywWwRBbUEY-HKDayRZ0w2NZzCWlJFmZubRcAJst77yWiRJ3d2qhCiDDVqmZLFPIiPBvzx3AydgSFnhGr-LqmIIQ-L5KgQgZvFQfhcZD7vHOapMdrmt_DO9G4_jdDjZKnl9k1zIXIv90pxl9CiWMCLK4nEeE-17HaMSSoJgNT8RvY",
+    "price": 20400,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "뉴트리코스트 HMB 1000mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6834095671&itemId=18756056178&vendorItemId=89320295670&traceid=V0-153-3cc48ead15734540&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/qO7yBWMYS4YUA6t5qKTV4AlY-T-C1SG9_6ZFoNzw7O4FXgILz6y2iVCWF_9iOxzYiIyX3m2X2bD0ByMNNIoHeAZm3OZS3QfrqKYOEEb2XsqXcvTMFDWPR8kJIho-KpgzKXgn94xmGbUa4iXczCYXtK5sv-Jr5ifiH2joUnfjiNqyYXPL0akSk8bs6q0ohR6-kBz6HsTh7eRca-JJG8Xz5KHdue8FQNlA_U9OM38n2wcBuUhXNB84YjjYBQjy8xcgpb8RVBtIDo-lrZmAv-hsdM8NI2yUtiI0hZOQ4etAQNjRIT8t4BkSjXy-YBiq0aZXWRkgjpVJiOic3aTZXUgu1qGdBlDRFAaRJ3fBXczBfh9OBB7gIr9roI1fH2TtF5mUn80dTUdm-1bhdsdcKS9h_sVyPwGHwnAGvvG0TgDfUBC4S4phwlcLNptd6mQGQAauvCPy6vFYgBCGLm7bpVh4JFtjs5v5ST_hX5Km1JqjyOgV0IJCL-OM1GEBZSqlvPRqvgNv2_cK-oZKn7kB693LZhVNh6yusOIhcFTrh-ec4F15mwCNXn6Zi3OW",
+    "price": 37800,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "머슬테크 클리어 머슬 HMB 프리 애시드 베타 TOR 1000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5320279993&itemId=23318950203&vendorItemId=75026259961&traceid=V0-153-5cfaf6f96181320e&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/cMqBXQiAnoKyVpGpcPOpIGirYw-ctCrjKQ60GtnvQu4RnuFfpYAMSJqSuEBnm-9I84MDgOWppJkXAGej8w9G3XNsXECg08qsjpB0wMYqIriFu_jzZqBky-rcZBsd4h0-R1x5Givx9vW5IucgRmQJvD7XHCMPbgjP9GWvjsYojd5FZaBg-B4JUHCXAHR-0Xui5Q3PWXbvqPEWjYUwzd58Ez25xT64EriE_ETDLjFFbWDOgeyMfUVnFskGNVf8FYb54Hf7E1jj2YZ_OT68Rk4ysce7HETp3AR8HQsxoQW9JOP3AsQZGhJuirVmnTFG0417OdB-1HLzJSUlI_z8ngzARPZ_XtTMV0W8fnwTQ7nlW5CMLBHrypvtqPE3PmM0rjcxDfZL9hqGdCFF7ZkgQvGCHNVnuxU4U9iOULir-M7oFVwxKTxKSMIy1D55aSXFa6BDU8IsJvl8c-krenXh2RJoe52q3O5h-HMXbyxEHChQav7vtj0JLszlgrcAl96RiIrBVTH2Sb6r1cUYrUvt_x5fl785kU_vrkMVJX9pk4lXgN8TpPoqO33y-kTr",
+    "price": 28610,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   },
+   {
+    "name": "머슬테크 클리어 머슬 HMB 프리 애시드 베타 TOR 1000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5320279993&itemId=14767018049&vendorItemId=82007217135&traceid=V0-153-5cfaf6f96181320e&requestid=20261205095304485003476203&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/yFCJDyfTBmkPdVkIyDCTurHj6WEQWCQ7jSGOW8zMnWVX1cl2YAdMzWTJIm2R7X_EVwKjMCFnevzCiNcNzpcD2Yo-wkFyJ5J-fUJh6kohAyvhiEM85c_Ui3B8reJJ7WpWU5ostcdxWg01c1eNOSHnezxcFDIKtEZfG2dydyQqlVrDDpeIxgCGFgTUKxbfyIXGlOkeY7D5Se3oKO0QXLs2Q9p-wOm-XjVFad241Ugy-vRtWSghAiBAZo29T3ogAlFFF2EoV_mWk-cVrNXfBjaQGgqC9Jicw5JTGLAgZ9t6L3Tqohiw-qdDtlGhmb7D8IXRlr-PDGtEpI229y4udWE0NRpvemRB70QM2tZK34SLO7E9z5Kko6hfhVV3ie_eL-wIQ01MvhaluNQE54Mv-Ql7KtQ5MiixIzJcbWJTyQ-oi4gstkF5nLkoUyRe_lZ_dCXpPNukj97ZLUn0M6t91uJA2OczakinFu6AhssN6GKsFrJnvWavCcVICD4pUdnYOaarQPnmacstK2v13jjWjsMCtRau4Xuqw2z7OFrc1tRXukXcnmV-Lvtk9YBk",
+    "price": 56930,
+    "rocket": false,
+    "src": "device:HMB 보충제"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "하루 3g"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "HMB"
+   ],
+   "any": [],
+   "not": "강아지|반려|고양이|펫"
+  },
+  "kw": "HMB 하루 3g"
  }
 }
