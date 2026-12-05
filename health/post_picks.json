@@ -5569,5 +5569,61 @@
    ],
    "not": "바\\b|프로틴바|음료|드링크|쉐이크 컵|쿠키|과자|어린이|강아지"
   }
+ },
+ "lutein-omega3-memory-older-story": {
+  "title": "루테인 10mg + 오메가3 함께 먹는 제품",
+  "point": "연구에서 어르신들은 루테인 10mg·지아잔틴과 생선기름 1g을 2년 동안 함께 먹었습니다",
+  "crit": [
+   {
+    "k": "루테인",
+    "v": "하루 10mg",
+    "rx": "\\b10 ?mg|루테인"
+   },
+   {
+    "k": "함께 든 것",
+    "v": "지아잔틴·오메가3",
+    "rx": "지아잔틴|제아잔틴|오메가"
+   },
+   {
+    "k": "연구 기간",
+    "v": "2년(24개월)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "아이원 루테인지아잔틴 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=1400327887&itemId=17400082128&vendorItemId=71619989603&traceid=V0-153-dd98e7646274beb8&requestid=20261204121423624225192830&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/qHB-zePIlTfqyYhYqK5UA93abJLACXOyJLxubyuICNRHcFvApjJnrlEmI6FWuUw2vSMjHRo1ItMl-boaUeE_TqIPbmyu6sLgwjOHGX157-4GuXRgJKuVxhM1meB4VO7ng1UWeedbfzvaaG4OwaG9xuBnRohLalQIssUM9XISNJDYWApqRd9zLV2dvSbri7W78qYbje-mKqmY5DsTPlaXch1qcVNaBv19NKdcnUVltZoVLQ0_Iy0IYv3H2x6pt9rTb7EJq4ZINHHxEDeB9rsPbohud9-FzYF7tlIuIzQs5o7eWChAug2Z9XRQNsehZFDELrlzN1idxoYwwmx76iDvO8FxQnnxG1QPGoOS4Xih2KI7iroE2B7pi8So8EjA9EYi1Rta1kPeY2PKa64nDxVqj56-pJOpYnkC3QjsttHgqTrYMl2EBE01n2bmCwbY0d0PLMtBRFgdpUKrgiHq9Ke0Jj220ucedLDEmlf7TccBnzYfM8oFv1fbFjUqrogFM4BxUDqvDh2kUkdvJJ0tROoD2iukpOMQMdpWadNUP_upM70jMQ-RpqBPSZSprZ-B6_ivJakKx95HqTvJ9-zGHFr1mYoN-PJH8oDB4hG5n0xtYnmk7WkDqhqX78aEW0FA0sIX0AutTZeBgsznlGPG1gTi",
+    "price": 18990,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdOp6AYZk4",
+    "brand": "스포츠리서치",
+    "form": "베지 소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "루테인",
+   "10mg + 오메가3 1g"
+  ],
+  "rule": {
+   "queries": [
+    "루테인 오메가3",
+    "루테인 지아잔틴 10mg"
+   ],
+   "all": [
+    "루테인"
+   ],
+   "any": [
+    "오메가|지아잔틴|제아잔틴"
+   ],
+   "not": ""
+  }
  }
 }
