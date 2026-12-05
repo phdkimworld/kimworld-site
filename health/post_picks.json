@@ -5323,5 +5323,208 @@
    "not": "강아지|반려|고양이|펫|크림|세럼|앰플|토너|마스크|필러"
   },
   "kw": "먹는 히알루론산 하루 120mg"
+ },
+ "collagen-strength-older-story": {
+  "title": "콜라겐 펩타이드, 운동 뒤 하루 15g",
+  "point": "근감소증이 있는 평균 72세 남성 53명이 12주 근력 운동 뒤 콜라겐 펩타이드 15g을 먹은 연구입니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드(가수분해)",
+    "rx": "펩타이드|저분자|가수분해"
+   },
+   {
+    "k": "하루 양",
+    "v": "15g",
+    "rx": ""
+   },
+   {
+    "k": "연구 조건",
+    "v": "근력 운동과 함께",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "운동 뒤 15g"
+  ],
+  "rule": {
+   "queries": [
+    "콜라겐 펩타이드 분말",
+    "저분자 콜라겐 펩타이드"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [],
+   "not": "크림|마스크|팩|앰플|세럼|샴푸|젤리|캔디|로션|정\\b|[0-9]+정|타블렛|캡슐"
+  }
+ },
+ "red-ginseng-postmeno-fatigue-story": {
+  "title": "홍삼, 진세노사이드 하루 3~80mg",
+  "point": "폐경 여성 63명이 홍삼과 가짜 약을 나눠 먹은 연구에서 피로 점수를 쟀습니다. 고를 때는 피로 개선 기능성 기준인 진세노사이드 하루 3~80mg을 씁니다.",
+  "crit": [
+   {
+    "k": "구분",
+    "v": "건강기능식품 홍삼",
+    "rx": ""
+   },
+   {
+    "k": "하루 진세노사이드",
+    "v": "3~80mg",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "더 진한 6년근 고려홍삼스틱",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8491257140&itemId=28993848415&vendorItemId=95922479028&traceid=V0-153-330305d2319072c1&requestid=20261205111300778127023815&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/53itgHBnxE5am7qS5xYYSVLSRM1h_M6cqsy2wsuHMFhBmYOvIQUcsXLWdlnNIAuFz74QKZmCnNGF6hf9ziZ7Ik0lZdXbA2g3wOSF7qTFAfro95fQBRUiAsClDQ6GfU-Cm9iEgKVgWMBdtA4ltfRcQe7_VxfyCrDq7Kn3Ks8zFOWZcgcva5sc7_C01YJvhv0FxTSTOAdOtY4DJJQgvJD4_uXq9c2LRwzA1vkEZBz7qrpp8srlbI-Z-MerwCgdOiugDIqhkngw2RK1QSMb0NIEnGqhmiCM8plGL9Lyt7i34nCZqZscY617RJFgrG6mYiOvbviduNi6stqkec3Wx8nkb3ylcjybsOkCro5j2LRFhIu-IUM4flJACH9kbEoe6vmsz1Lacb17M9JAmfFnM7FfByS5iYerqSagD4oPq9RC8jmvsy7jGm2CDD5C4rN3JLornqBUslFBn_gu2-7PskqwTVfI7ZNV2QomUlVli1zs227TWcPmCsRlzknMvYiwApDGsovZt87JJGwazbipmdFsJu3hrmaMCliNWP8Vhu9FCsSlpEVysrBf3jjo",
+    "price": 9900,
+    "rocket": true,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "포천홍삼 아이홍삼스틱(6년근)10ml x 30포",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=7937464316&itemId=21851558341&vendorItemId=88899811197&traceid=V0-153-4694d57765ff6965&requestid=20261205091323012264956045&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/y2qi5oQnL5dSlP9Wy3R3qT_3r_OsH1GsTP2v4_u0bs8vg7O_WqDmUJcMeDcvpxmHKNIpxF8qcPr_f2t5rOHJ0kaquwp5QGOqTEuafnNmtod_Nh4ElRkt4udQ4i6uDJy0Boe7zHruxpdLbnE5jrr0qN2o1n6sQzi4NH41m3vj2KQBcP1F6mF-JUz5dlk37ogi04HPJnHC3mMdZKNT1kEWyH5-3EHunPrxlrrbN9eokrYWEiNALsPO8g3dwYemy7Z06ZQYaDvyf4TTzCA76nOmqCeTm2i-kOwCyhsbhohAFchchCAzPrx7-NfDNda73x2tUYV1uykWCaYSG-W6vZU1BRiYtSH1RP4jWmkpwyLA64VPDVJfgpgSakC0cRoHj-5JBPCwRQ_jMPUlrAvbov2uXQMZx6NdQKCW-15Dj_9hCXIpONl2z0WrqSp6mfY7hSD2udrRjI9FX-1DNkjyIRaHAGEjNLPl-WQddEqf_2UA8hG0LIF_MPJwSLUclJF6c8ZNdZpALqTxBkzTT0Sx9-Cbzirq9OXEiMtKcFPTTGBXlOuNSDYvaUt3ag==",
+    "price": 11900,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "홍삼스틱",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=9352600928&itemId=27746150718&vendorItemId=94707130573&traceid=V0-153-63d10d2457924bf4&requestid=20261130135049256309280863&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/4dyi4Z5v0t8UFzd94VWkN9O0FZkb6X-qgrfZeVyEW-VSyq9j1m_mQU_SX5DVqeN4AtCTl0t4RS-b2NrRklpBIMe8awoHDm1r73J65UPAaCd57eea10iuOXC7PkanSAKVzy_H_uD8YGXNcFjmKXkfOuyD_xnV-gG4i7Vlh5PuSC6OaRSFQJJLLRc7Gq15xa8OUt7PU2F4BCQSdlIFrsSuCq2ocCPKJK1qbzmtsZIblrNMdCGULxXQl-9sSyNaDYDP0yNbU1AFgwW3N91GSWqjCiRoANJcBveN-5ibQy9yZgio0uP1DL8nifnJlH2cVR6e86mLz7Fd8Hjkvt6x05bmanGlN7PThzgFam3o_569LdQOA3jTy8tr2Hxr7gNNmqnh1MQ4tkrY62Q16hfNuGRTMYQjve2lwJSWsCjK8U0gExl89vkYaIuLHcrQEpkknJoQ6XcIysTS2WnWf_OLdRnYG_SIVpBgn7U_wrVsUPTEpueYEaZM4pl7WBbbC2sBJaed_n-RqR0yNocgN1tFHDnjty7HtEibCpvli4_6dVFuCT45moC--xsmsXw=",
+    "price": 150000,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "홍삼진고 데일리스틱 10g x 30포 x 3박스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=9727895008&itemId=29110787430&vendorItemId=96049747530&traceid=V0-153-450766f7ff98330f&requestid=20261129121337820323545749&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/tPdYpAT8_osDGx_FtO9DKxFTlTOzZ6yQsbR0UfUq0C8Wkp9UMZRIm5e_QTedJuZrLRYtobPagbHMOjQ6SJJKqJntl1e2T6OH7TtqP2w6NDEr-tqcH23exMblNSKzkc3xQmo4QTE7idtXo1EKERJKiMMg7HGPW6yJcq3gcw1P2Wq8paXHk6ddkTrsYedIbnqIwVLPq51es0Lx_fHbt9cpAIua4QhYJ45PZIVCq_qHBwyq7Y7JJzfcBtGqzeNaugvImNz_rTv2q18HDqIv8YFjnNBevQFCx3ghnOAYGOxDssDnrC1ylRfBl2XyZ1KtYa9Zx-JAgwBG4ynydhVcU_gBedYtWJQ0v86lKyC1toK-K7fcBQzlB93aCbr5zJBD8ubiVVDoMf57C5BnTHNOZbseWCwF0BBztBeSt0POjUOVKmscvoQu8EKA6PQlhPZMwEP6IHKVugQypjy7CgP5-JJVH4fh6yn2Gwi5AChSnXSiK_JVn1giGtYnkgGc_CuWyz5wogf4G5JWUD-HvXd_-dgTNqm2whEgGO_oZCw3YtaeGauQmhhHukdb_Go=",
+    "price": 132100,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "6년근 황제 홍삼정 250g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8392137155&itemId=20661660030&vendorItemId=87734369942&traceid=V0-153-bdd3d3242e93475b&requestid=20261128115628400044119693&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/KqNomJQ49Xn-fjo-Kl1kOTFfwEZ1DAUw7YwgfdT7QeuhoKixI2Tl8-8hvp-Uy40iKD9u_4dRA9nzOfRyFmLv-2eBa9BSRZc26WYVjwQWrSww0y7yk7k7F7ksRhpmpuxrZ45UOlmvjET5eg_UDp__nKIw2X5KhNEBWSNgdIbtxeRx-5mbABOnyJJxZQty0DoxvnpzPc0H4f9ecA1-V_jkBB4UE-rCW7Q9kOQJH2Lm7YrlWMCjkcvsVrXa9BoZAPvqaHd3tYujA7DxFHtC0qdDhRhWlQ-rfkRKyzvEZ9JNeghktZljyvMoWkn3x9S1k5t2Mbw3qa3hMpcZ4aJEWspsxJvEmeSCey-A82Jmw02rpO4wfx9Xv3q_w32RAghPKfa6EEJWPNNBIiothARv47pI70SafNfq8gVkPSbnXfTKl1SnnPGTjiczPOTxPlHgj92x2FJmBPR8HuTkGtiOHlVD1JPW9KikZlZ4woS0vQDgFKC0EygAVD16IuBaG0ZG8-_b6XhgFoTOeqp5MZPX2YuesCDjUpdkCvMj9LKMSt0tb_Zw1FDsiSwMPpo=",
+    "price": 9210,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "고려백년 데일리 발효 홍삼 진액 스틱",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8115647770&itemId=28696062680&vendorItemId=95462867547&traceid=V0-153-b6f482de3d339bb2&requestid=20261125075517989257779032&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/59GwAZNwwpn5U9kH5xQKgzlGe2rYqA2EcAeetXQ69O69ipSGlz4isLMM7WSh3XNMNRidJPppK546pP3otl2pxQhUpYLWf3o_qCnm7j6qThN8PGjAIITAYwTjylGHTC_9CRyt8DO7ei7GYPZ6WskPAf5kf0aL-OaszZvrHVTX5fqM_xz2c82iz0NG8KGEW8QCJR0SHMp-wqKAgH_qtW6ifVVkiCANfZVqGzxU5wRByvQsKKluG78eOjMijnDFdmn6jDWn981mEz94o5Y6OU6NYq5esovg1kiM5L_omcYY9kD3jGokkFUHGosoYBfrkWC994fybNhbo7u0Ej-3zT59TYa7Hn106cxLjhpznP0wx5hf-DKrlanAG6dAlY2-B_wkIamsrKDpe4r8hvOhrPSGIVK99ltElgBkvoKQPtHVpdgVCLc562lc2wC-4L_K5QtK7RDwFkk4Myb51mDNw6XOJeXGJZ8EKmf36G2anbDcv8GohMS5EhD3SZ6R6zfFso42f5DHZRsiXJM6xEU9GnU-431KUJcQCLyJkP0E-JcDVZB3NdOgZyBZNpAgfLOc8pdAA9KDnKu49lT17nZ9xwFXo4la3fAONtm9uVVjsLBL9bC3pexy1b4=",
+    "price": 17880,
+    "rocket": true,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "ZN 6년근 홍삼 스틱 20g x 26포 홍삼추출액",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8904388169&itemId=27638325216&vendorItemId=96039682807&traceid=V0-153-9caca8c79ca595c6&requestid=20261125071307342109340024&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/0WeugrdE15lLMyQo0WCpo7SIMc839DM2l71S6-dbBgB_td1ptwK7LOzUvrRICX3pfqQZGMVtUrupBZbuIZDM02JgCOmiTPzCurzdBVm8fhvG0aqL8b5AFqiuzIt5dyrv_aTWkrKIq0lkEGwsMXuTo9NCcbeQlOQzsi5nvY44AL9KfsOhQA0f7y9RGQNm9Bn-FXDwtn3KN84-XrY30JMehZJpsWCxsUJkAmX-GmNVs8gM7hwSMDRlypkwtmcvT1_-ehnGr2-XA1mzxGKtSFKvC3zx0MjnsOZuo3JbFIOoefTHd0OL1za5jKMYwrl9W7bVouxnRlxwTcSscCegdLhMtf8GgYYgxaYcaV9lpOdepAjMlmUos2_Q-NS-Opk4W_nkUiPCeQ3A-GQ5bBcn31g0Wn595B5_W63Qj19Zxbigg-rWmtj4tpzLy9QuT3PebQURoKsf2gQzjUfWBSLUTcbtl2MQwScV9eFYjkKox_GV2BunBMqnQ8vuT__sY3HBT6QMiVcMjGP6Tx-eHUfbhziFOett-yinoZ5HJHKBR2pM5hj3bvQm8Mawd0tm",
+    "price": 20790,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "홍삼",
+   "진세노사이드 3~80mg"
+  ],
+  "rule": {
+   "queries": [
+    "홍삼정 에브리타임",
+    "6년근 홍삼 스틱"
+   ],
+   "all": [
+    "홍삼"
+   ],
+   "any": [
+    "홍삼정|스틱|에브리타임"
+   ],
+   "not": "석류|사탕|캔디|젤리|화장|크림|샴푸|음료|청\\b|홍삼청|엑기스|액기스|녹용"
+  }
+ },
+ "probiotic-postmeno-bone-story": {
+  "title": "유산균, 파라카세이·플란타룸 100억 CFU",
+  "point": "폐경을 갓 지난 여성 249명이 1년 동안 유산균(파라카세이·플란타룸, 한 알 100억 CFU)이나 가짜 약을 먹은 연구에서 허리뼈 밀도를 쟀습니다. 균 이름이 맞는 제품을 맨 앞에 뒀습니다.",
+  "crit": [
+   {
+    "k": "균 이름",
+    "v": "락토바실러스 파라카세이·플란타룸",
+    "rx": "파라카세이|플란타룸|paracasei|plantarum"
+   },
+   {
+    "k": "균 수",
+    "v": "한 알 100억 CFU",
+    "rx": "100억"
+   }
+  ],
+  "items": [
+   {
+    "name": "락토바실러스 플란타룸 프리바이오틱스 마이크로 바이옴 특허균주 장용성 알약 캡슐 식약처 인정 인증 건강기능식품",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9246016528&itemId=20196387213&vendorItemId=93163054620&traceid=V0-153-8b242366e519043c&requestid=20261205125933578126103561&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/RU2OXlSml53mqLuARdXIKO1NGJa5yPoxc7XncmjrYO-CWSYciVIwMZ2hUi9MKzKqg3UMNmKEAtj-DRVRsMovquRV8zRHfAgNFja0WWdEv4v0CXp4i9OBhICQOWhIwxeeXFFjHQdfqT6iyqH5oLW1mmKDj_MRLtyDeI2sh4s3_YybIBjJ1ONI-uUKYX-k7sKXeCmwQ18y1LlZqHmJ-5xbGxrIgt98F6_bRxjKsKUtMq42RsBgkuiTq0yvGQkH2J6puBI-YyEbw16uOs0AlNt2DTqE_V2DrRtY8E5p2XPrFPE5nyqV2UIvNNzVBvsyK6Uy5qxzM2JC5d2ApNvoH4HsbBqXGwzfqCVJ-dEuwU0OdwUpqkrUnSMpSdO-7eTRewniZKDx9gkTTtVFi1HDfcaXdd7dhFU4eU0NNzAZ4dbX3ypgtx_2g5k9ECEUak-HrTE-Me5imnRgMEYO7PTOKPp9A-9jBXW0sY6awRdaSDUZwZsCkr8mwNCJWBqKE1TYHtoxRbiyOj1ZyvshbEA45jVUsOrI1uKmcfNaYbF9JN2os8-PSN_JrKuYmg==",
+    "price": 30000,
+    "rocket": false,
+    "src": "device:플란타룸 유산균"
+   },
+   {
+    "name": "비타매틱 애시도필루스 프로바이오틱스 100억 CFU -120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8323496408&itemId=26309211961&vendorItemId=93587509232&traceid=V0-153-be370f37ab899393&requestid=20261125065213056048438744&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Hd8ME2kn8oZ_BjQJHWbM1MNmE7PQAo3O8JhXXJh2Ohgnxjsi5WnE2OIWGSfYn_6RD7-BEYyuJFWfffwlKUuttO0SWv8o_cIylNz9V--aKc_CEzINRnfvGMKeUX5eWxjq668JOP7Akq3xso8epSNV3A6UifLR6UQNZbBnqKBJPg_5m3Xci-Ga4mUoWaiuMkMRt87axtj_LhBIuyfl8Vw42fekv_xEUgIKwXtE7odY2i4d0M6IJgo5wAod1lXDOGqxFrWnY8ZmM6mVidbEGcyvXIHJmzhPAX-h3bgaXlVFvGtgVLKx8AKGQeDR9sm03fywQl6KzIDYC37SBGBSt8oW2t0LXY63_X7DO53ApAqsHb1QGpSwgRyjkzr4utNv7cPdP0zMMd674OctIE-NYij8lFCzVnrhTl7-zCIpTMiMI_amQqJKo-qAppWvZYFd98y0IlkDeCEOAm2U9Quma1dTgYQEN6_tACfK4ipFvMk28CgBjM2WZQwLGHKJvRY6hy7NPKkzll8e5ZMXo7gh6b8ORexv1GzgdXAYx6AceCHLqeI34PXpGvkssg==",
+    "price": 22590,
+    "rocket": false,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "[Jarrow Formulas] 자로우 포뮬러스 도피러스 EPS 유산균 100억 CFU, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdWmq3P5d6",
+    "brand": "재로우 포뮬러스",
+    "form": "베지 캡슐",
+    "src": "list:프로바이오틱스"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "유산균",
+   "100억 CFU"
+  ],
+  "rule": {
+   "queries": [
+    "플란타룸 유산균",
+    "파라카세이 유산균"
+   ],
+   "all": [],
+   "any": [
+    "플란타룸|파라카세이|plantarum|paracasei|100억"
+   ],
+   "not": "어린이|키즈|유아|베이비|강아지|고양이|반려|화장|크림|롤리팝|간식|구강"
+  },
+  "kw": "유산균"
  }
 }
