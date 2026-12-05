@@ -1,0 +1,66 @@
+# 배포된 공개 페이지를 GitHub 러너에서 직접 열어 확인한다(12-04 운영자 "접근권한 해결").
+# 세션 셸은 프록시 허용 목록 때문에 drkimworld.com·health.drkimworld.com·api.drkimworld.com 에 닿지 않는다(403).
+# 세션은 이 워크플로를 REST로 dispatch 하고, 결과는 실행 주석(annotations)으로 읽는다. 공개 페이지만 열고 쿠키·키는 쓰지 않는다.
+#   gh api -X POST repos/phdkimworld/kimworld-site/actions/workflows/live-check.yml/dispatches -f ref=main \
+#     -f "inputs[urls]=https://health.drkimworld.com/p/x/ https://health.drkimworld.com/robots.txt" -f "inputs[find]=글 전문|noindex"
+name: Live page check
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "열어 볼 주소(공백으로 구분, 최대 20개, drkimworld.com 계열만)"
+        required: true
+      find:
+        description: "페이지에 들어 있는지 볼 글자(| 로 구분, 선택)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch
+        env:
+          URLS: ${{ inputs.urls }}
+          FIND: ${{ inputs.find }}
+        run: |
+          python3 - <<'PY'
+          import os, re, urllib.request, urllib.parse, time
+          urls = os.environ["URLS"].split()[:20]
+          finds = [f for f in os.environ.get("FIND", "").split("|") if f.strip()]
+          ok_host = re.compile(r"^([a-z0-9-]+\.)*drkimworld\.com$")
+          bad = 0
+          for u in urls:
+              h = urllib.parse.urlsplit(u).hostname or ""
+              if not u.startswith("https://") or not ok_host.match(h):
+                  print(f"::warning title=건너뜀::{u} (drkimworld.com 계열 https 주소만)"); continue
+              sep = "&" if "?" in u else "?"
+              req = urllib.request.Request(u + f"{sep}lc={int(time.time())}", headers={"User-Agent": "Mozilla/5.0 (kimworld live-check)"})
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      code, body, ctype = r.status, r.read(3_000_000).decode("utf-8", "replace"), r.headers.get("content-type", "")
+              except urllib.error.HTTPError as e:
+                  code, body, ctype = e.code, "", ""
+              except Exception as e:
+                  print(f"::error title=✗ {u}::{type(e).__name__}: {str(e)[:150]}"); bad += 1; continue
+              t = re.search(r"<title>(.*?)</title>", body, re.S)
+              rb = re.search(r'<meta name="robots" content="([^"]+)"', body)
+              can = re.search(r'<link rel="canonical" href="([^"]+)"', body)
+              ld = len(re.findall(r'application/ld\+json', body))
+              found = " · ".join(f"{'✔' if f in body else '✗'}{f}" for f in finds)
+              msg = (f"HTTP {code} · {ctype.split(';')[0]} · {len(body)}자 · robots={rb.group(1) if rb else '없음(색인 허용)'}"
+                     f" · ld+json {ld}개 · canonical={can.group(1) if can else '-'} · title={(t.group(1).strip()[:90] if t else '-')}"
+                     + (f" · {found}" if found else ""))
+              if not t and code == 200:
+                  msg += " · 앞부분=" + re.sub(r"\s+", " ", body[:200]).replace("::", ":")
+              level = "notice" if code == 200 else "error"
+              bad += code != 200
+              print(f"::{level} title={'✔' if code == 200 else '✗'} {u}::{msg}")
+          if bad:
+              raise SystemExit(1)
+          PY
