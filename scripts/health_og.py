@@ -61,8 +61,16 @@ def post_og(od):
     for slug, v in picks.items():
         if not v.get("items"):
             continue
-        top, key = (v.get("og") or [v.get("title", "").split(" ")[0], "글에서 말한 기준"])[:2]
-        draw(top, key, "글 기준 제품", od / f"p-{slug}.png"); n += 1
+        # 12-05 운영자 "왜 또 10종 타령이야": og 가 한 줄만 들어 있으면 여기서 멈춰 그 뒤 글 전부 그림이 안 생기고 기본 그림(영양제 10종)이 붙었음
+        #   → 모자란 줄은 채우고, 한 글이 실패해도 나머지는 계속 그린다
+        og = [x for x in (v.get("og") or []) if x][:2]
+        if len(og) == 1:
+            og = [v.get("title", "").split(" ")[0], og[0]] if og[0] != v.get("title", "").split(" ")[0] else [og[0], "글에서 말한 기준"]
+        top, key = og or [v.get("title", "").split(" ")[0], "글에서 말한 기준"]
+        try:
+            draw(top, key, "글 기준 제품", od / f"p-{slug}.png"); n += 1
+        except Exception as e:
+            print(f"✗ p-{slug}.png: {e}")
     return n
 
 
