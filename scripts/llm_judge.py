@@ -89,7 +89,7 @@ def judge(path):
     if not items:
         lines.append("지적할 문장 없음.")
     for i, it in enumerate(items, 1):
-        lines += [f"{i}. **{it['principle']}** — “{it['quote']}”", f"   - 이유: {_squash(it['why'])}", f"   - 고칠 방향: {_squash(it['fix'])}", ""]
+        lines += [f"{i}. **{it.get('principle') or '지적'}** — “{it['quote']}”", f"   - 이유: {_squash(str(it.get('why') or '-'))}", f"   - 고칠 방향: {_squash(str(it.get('fix') or '-'))}", ""]  # Gemini가 항목을 빼먹어도(12-05 BTQ KeyError)
     return "ok", "\n".join(lines).rstrip() + "\n"
 
 
