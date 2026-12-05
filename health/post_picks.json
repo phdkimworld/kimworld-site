@@ -5769,6 +5769,22 @@
     "brand": "쏜리서치",
     "form": "캡슐",
     "src": "list:커큐민"
+   },
+   {
+    "name": "쏜리서치 커큐민 피토섬 500mg (2캡슐 당 500mg), 120정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7730741425&itemId=16798203948&vendorItemId=92660220694&traceid=V0-153-9d53107643ff2e10&clickBeacon=1b193630-f090-11f1-b96c-4545b620147f%7E3&requestid=20261205184154514280971885&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/298Do2GXZ1x-LcJf2wFgAdXZmXdK5L369pNlNlOWH33SPDDN_MmirpT35jSjeQ6QOKWp6nCjmQLAOwpE5NQeQr47Qmlo47rYXN7frXbQX2DzDXjvqLOL49L80wioFKDLaDn3efqvZgVqr18NEmw-tfbp7psCseqDozhul4eRPsf5_JNKIeSOtVHk4U4195BKscwIoGRg6xl6Htksa6BhsgkRELHes5JEKlJPKTSXs5xIy1cYn1sDJnnjbJPtBibKhM2ocXTBwBhztXP3uLIcbC9ZFCYaDM83Jh_yFBaIakVZJr81Vr8NUNfV1VMfnqdNQ8bG_5MfSC1Si6w1JjQ6ZTAFLyNzw2ckmZlAfC6rKTPfaJIpd5bQP5nvW9nowroNgU9Ml89ZS0kbj8r_GLJVHC-7scr4ULvFW0qy73CswgHnGekb3CqcvmPnrTloU8EiyECijoLqT-NiKpATT3ULgUc7iyBs1RAsxfZETB5vO5wNn8s0fs-chdEpTnyA7Hk4IlnqEQS1thrlRwVOmB1moCGXIJuzDubsPYwCZ0Jq",
+    "price": 127550,
+    "rocket": false,
+    "src": "search:커큐민 500mg"
+   },
+   {
+    "name": "재로우 커큐민 피토솜 메리바 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=416201&itemId=19631820678&vendorItemId=3212246447&traceid=V0-153-e6d16e13e1c4b2cf&requestid=20261205184154514280971885&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Bizg_PiFROg2RBVFBisA2WbSrSA3bA8t_IkKJuMUPtxodmWpuR2dkqM6xqz-NOcMJhwVKmDLXtS4msiwx5nIGpX-6k-LJZVGaLbADiXRmh18dcLDP480xcb517itxo_zZ7CLCBQq9lVrLyZrLykUxPBLjYUKMvTJwlSv4SJaeO24bU6-T4NsncN2rVDKkYYGc3eKrrNDiaAllkxEIR9AEq7XdWMpcYDp44bvrxc_3sHdcurXycJdfAAicfaOOY8M9POs-WxPSHr1l6k-Gk-b0meFV9RzXgQcPh9huCAsNI1PT7anj5kC4ZziJ1Pu1Zrm0XYGlSaVP0SuZoSpD2998ooswMhfyhjF3yOr0CQ2T_byfWMLtsZdSQOVm-5S9FY7T71rpIsOOvUDt27pibys9a0OpH4-luu0EFzjFwwON5jDClqwbTamm8cW5R8OG5YgHX0Ke32SYysHnu1lCkTbebEptIaD3TVARsqkrkkjyMzPQNslK-YzgMlfSQk-bpVzZzq-0OuM_Ezo11-eUynMayJOdu5YIz3zabm6dAKFVvM8Ksg=",
+    "price": 37450,
+    "rocket": false,
+    "src": "search:커큐민 500mg"
    }
   ],
   "guide": null,
@@ -5784,7 +5800,10 @@
    "any": [
     "커큐민|curcumin|강황|터메릭|turmeric"
    ],
-   "not": "카레|가루 ?분말|차\\b|티백"
+   "not": "카레|가루 ?분말|차\\b|티백",
+   "done": [
+    "커큐민 500mg"
+   ]
   }
  }
 }
