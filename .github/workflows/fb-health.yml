@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "read(읽기) / rebrand(소개·사진·커버) / hide(예전 글 모두 숨김) / unhide(되돌림) / cross(Threads 글 올리기)"
+        description: "read(읽기) / rebrand(소개·사진·커버) / hide(예전 글 모두 숨김) / unhide(되돌림) / cross(Threads 글 올리기) / refresh(올린 글 본문 고쳐 쓰기)"
         required: false
         default: "read"
 

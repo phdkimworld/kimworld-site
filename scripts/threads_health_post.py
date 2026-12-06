@@ -101,13 +101,24 @@ def split_link(last):
         return [last]
     body = "\n".join(l for i, l in enumerate(lines) if i not in li).strip()
     link = "\n".join(lines[i] for i in li).strip()
-    summ, link = crit_link(link)
+    summ, link = crit_link(link, body)
     if body and summ and len(body) + 2 + len(summ) <= 500:
         body = body + "\n\n" + summ
     return [body, link] if body else [last]
 
 
-def crit_link(link):
+def crit_ok(c, story):
+    """12-06 크레아틴 글(본문 하루 3g·운동 없이)에 페이지 기준 '1회 양: 5g 안팎 · 연구 조건: 근력 운동과 함께'가 붙고,
+    다이어트 글에 초록에 없는 '연구 조건: 주 3번'이 붙었다. 기준 칸은 페이지(다른 연구로 만든 것) 몫이라
+    → '연구 조건' 줄은 빼고, 숫자가 든 줄은 그 숫자가 이 글 본문에 있을 때만 붙인다."""
+    if c.get("k") == "연구 조건":
+        return False
+    if story is None:
+        return True
+    return all(n in story for n in re.findall(r"\d+(?:\.\d+)?", c.get("v", "")))
+
+
+def crit_link(link, story=None):
     """12-03 운영자 "쓰레드 마지막 링크 타래에도 마지막에 기준을 요약하고. 찾아보기 어려운 분들을 위해서 이 페이지에 해당 제품들을 모아놨다고 하 아예".
     12-03 운영자 "링크가 있는 포스트가 길어지면 접는거 같아"(오메가3 짧은 링크 글은 타래로 이어짐, 글루타치온 긴 링크 글은 댓글로 접힘):
     → (기준 요약, 짧은 링크 글). 요약은 결말 본문 끝에 붙이고, 링크 글은 한 줄 안내 + 주소(+대가성 문구)만. 맞춤 페이지가 아니면 ("", 그대로)."""
@@ -118,7 +129,7 @@ def crit_link(link):
         d = json.loads((Path(__file__).resolve().parent.parent / "health/post_picks.json").read_text(encoding="utf-8")).get(m.group(1)) or {}
     except Exception:
         d = {}
-    crit = [c for c in d.get("crit") or [] if c.get("k") and c.get("v")]
+    crit = [c for c in d.get("crit") or [] if c.get("k") and c.get("v") and crit_ok(c, story)]
     summ = ("이 글의 기준을 정리하면 이렇습니다.\n" + "\n".join(f"· {c['k']}: {c['v']}" for c in crit[:4])) if crit else ""
     extra = "\n".join(l for l in link.split("\n") if "쿠팡 파트너스" in l)
     # 12-03 운영자 "저기는 딱 저 길이로": 타래로 잘 이어졌던 오메가3 링크 글('이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: 주소')과 같은 한 줄 길이

@@ -5,6 +5,7 @@
   python scripts/fb_health.py rebrand         소개·웹사이트·프로필 사진·커버를 건강월드로(이름은 API가 막으면 운영자가 앱에서)
   python scripts/fb_health.py hide            예전 게시물을 모두 숨김(지우지 않음). 기록 social/facebook_health/hidden.json
   python scripts/fb_health.py unhide          hide 로 숨긴 글을 되돌림
+  python scripts/fb_health.py refresh         이미 올린 글 본문을 지금 규칙(기준 칸 어긋난 줄 빼기)으로 고쳐 씀
   python scripts/fb_health.py cross           건강월드 Threads 글(social/threads_health/posted.json)을 본문 그대로 페이지에 올림
                                               (START 이후 글만, 한 번에 3편까지, 기록 social/facebook_health/posted.json)
 
@@ -12,6 +13,7 @@
 """
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -101,7 +103,7 @@ def save(p, v):
 
 
 def all_posts(tok, pid):
-    out, params, path = [], {"fields": "id,created_time,is_hidden", "limit": 100}, f"{pid}/posts"
+    out, params, path = [], {"fields": "id,created_time,is_hidden,is_published", "limit": 100}, f"{pid}/posts"
     while path and len(out) < 5000:
         r = call("GET", path, params, tok)
         out += r.get("data", [])
@@ -125,7 +127,7 @@ def read(tok, pid):
             res["page_error"] = str(e)
     try:
         ps = all_posts(tok, pid)
-        res["posts"] = {"all": len(ps), "hidden": sum(1 for p in ps if p.get("is_hidden")), "oldest": min((p["created_time"] for p in ps), default=""), "newest": max((p["created_time"] for p in ps), default="")}
+        res["posts"] = {"all": len(ps), "hidden": sum(1 for p in ps if p.get("is_hidden") or p.get("is_published") is False), "oldest": min((p["created_time"] for p in ps), default=""), "newest": max((p["created_time"] for p in ps), default="")}
     except FbError as e:
         res["posts_error"] = str(e)
     print("FBH:" + json.dumps(res, ensure_ascii=False))
@@ -173,18 +175,27 @@ def hide(tok, pid, undo=False):
     if undo:
         for i in list(hidden):
             try:
-                call("POST", i, {"is_hidden": "false"}, tok)
+                how = hidden[i].get("how", "is_hidden") if isinstance(hidden[i], dict) else "is_hidden"
+                call("POST", i, {how: "true" if how == "is_published" else "false"}, tok)
                 hidden.pop(i)
                 done += 1
             except FbError as e:
                 fail.append(f"{i}: {e}")
     else:
         for p in all_posts(tok, pid):
-            if p["id"] in mine or p.get("is_hidden") or p["id"] in hidden:
+            if p["id"] in mine or p.get("is_hidden") or p.get("is_published") is False or p["id"] in hidden:
                 continue
+            # 페이지가 직접 올린 글은 is_hidden 이 막힘(#100 Cannot hide story posted by page itself) → 게시 취소(is_published=false)로 숨김. 지우지 않으며 unhide 로 되돌림.
             try:
-                call("POST", p["id"], {"is_hidden": "true"}, tok)
-                hidden[p["id"]] = p.get("created_time", "")
+                try:
+                    call("POST", p["id"], {"is_hidden": "true"}, tok)
+                    how = "is_hidden"
+                except FbError as e1:
+                    if "posted by page itself" not in str(e1):
+                        raise
+                    call("POST", p["id"], {"is_published": "false"}, tok)
+                    how = "is_published"
+                hidden[p["id"]] = {"at": p.get("created_time", ""), "how": how}
                 done += 1
             except FbError as e:
                 fail.append(f"{p['id']}: {e}")
@@ -206,7 +217,16 @@ def fb_text(entry):
         except ValueError:
             body = [body]
     parts = [str(b).strip() for b in (body or []) if str(b).strip()]
-    return "\n\n".join(parts).replace("utm_source=threads", "utm_source=facebook")
+    text = "\n\n".join(parts)
+    # 12-06 이미 Threads 에 올라간 글의 기준 칸에 본문과 어긋난 줄(연구 조건·본문에 없는 숫자)이 있으면 페이스북에는 빼고 올린다(threads_health_post.crit_ok 와 같은 규칙).
+    story = "\n".join(l for l in text.split("\n") if not l.startswith("· "))
+    keep = []
+    for l in text.split("\n"):
+        m = re.match(r"· ([^:]+): (.+)$", l)
+        if m and (m.group(1) == "연구 조건" or not all(n in story for n in re.findall(r"\d+(?:\.\d+)?", m.group(2)))):
+            continue
+        keep.append(l)
+    return "\n".join(keep).replace("utm_source=threads", "utm_source=facebook")
 
 
 def cross(tok, pid):
@@ -235,6 +255,28 @@ def cross(tok, pid):
     return 0 if not fail else 1
 
 
+def refresh(tok, pid):
+    """12-06 이미 페이스북에 올린 글의 본문을 지금 fb_text 규칙으로 고쳐 쓴다(기준 칸의 어긋난 줄 빼기). 글 id 는 그대로."""
+    th = load(TH_POSTED, [])
+    th = {e.get("slug"): e for e in (th if isinstance(th, list) else th.values())}
+    done = load(FB_POSTED, {})
+    n, fail = 0, []
+    for slug, v in done.items():
+        e = th.get(slug)
+        if not e or not v.get("fb_id"):
+            continue
+        try:
+            call("POST", v["fb_id"], {"message": fb_text(e)}, tok)
+            n += 1
+        except FbError as ex:
+            fail.append(f"{slug}: {ex}")
+    print("FBH:" + json.dumps({"mode": "refresh", "edited": n, "fail": fail[:5]}, ensure_ascii=False))
+    print(f"::notice::페이스북 글 본문 고침 {n}편 · 실패 {len(fail)}")
+    if fail:
+        print(f"::warning::{fail[0]}")
+    return 0 if not fail else 1
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "read"
     tok, pid = env()
@@ -248,6 +290,8 @@ def main():
         return hide(tok, pid, undo=True)
     if mode == "cross":
         return cross(tok, pid)
+    if mode == "refresh":
+        return refresh(tok, pid)
     print(f"::error::모르는 mode {mode}")
     return 2
 
