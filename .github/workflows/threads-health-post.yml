@@ -43,6 +43,14 @@ jobs:
           [ -n "$DELETE_SLUG" ] && exit 1
           echo "::warning::게시 중간 실패 — 5분 뒤 이어 달기"; sleep 300
           CHANGED_FILE=/tmp/changed.txt python scripts/threads_health_post.py
+      # 12-06 운영자 "쓰레드글 그대로 포스팅 해": Threads 에 올라간 건강월드 글을 페이스북 페이지에도 본문 그대로(실패해도 Threads 기록은 커밋)
+      - name: Facebook
+        if: always()
+        continue-on-error: true
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: CHANGED_FILE=/tmp/changed.txt python scripts/fb_health.py cross
       - name: Commit
         if: always()
         run: |

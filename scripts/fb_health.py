@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""페이스북 페이지를 '김박사 건강월드'로 쓰기(12-06 운영자 "김박사 건강월드 페이지로 싹 바꾼뒤 쓰레드글 그대로 포스팅 해. 이전 게시물은 다 숨김").
+
+  python scripts/fb_health.py read            페이지 이름·소개·웹사이트·게시물 수(숨김/보임)
+  python scripts/fb_health.py rebrand         소개·웹사이트·프로필 사진·커버를 건강월드로(이름은 API가 막으면 운영자가 앱에서)
+  python scripts/fb_health.py hide            예전 게시물을 모두 숨김(지우지 않음). 기록 social/facebook_health/hidden.json
+  python scripts/fb_health.py unhide          hide 로 숨긴 글을 되돌림
+  python scripts/fb_health.py cross           건강월드 Threads 글(social/threads_health/posted.json)을 본문 그대로 페이지에 올림
+                                              (START 이후 글만, 한 번에 3편까지, 기록 social/facebook_health/posted.json)
+
+비밀값 FB_PAGE_ID·FB_PAGE_TOKEN(값 출력 금지). 결과는 'FBH:' 한 줄 JSON과 ::notice:: 주석.
+"""
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import uuid
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+API = "https://graph.facebook.com/v26.0"
+D = ROOT / "social" / "facebook_health"
+TH_POSTED = ROOT / "social" / "threads_health" / "posted.json"
+FB_POSTED = D / "posted.json"
+HIDDEN = D / "hidden.json"
+# 이 시각(UTC) 이후 Threads 에 올라간 건강월드 글부터 페이스북에도 올린다(12-06 운영자 지시 직후 글부터).
+START = "2026-12-06T01:00"
+PER_RUN = 3
+SITE = "https://health.drkimworld.com"
+PROFILE = {
+    "about": "영양제, 고르기 전에 확인할 것만. 연구 숫자와 통 뒷면 기준으로 고르는 법을 전합니다.",
+    "website": SITE,
+}
+NAME = "김박사 건강월드"
+PICTURE = ROOT / "health" / "og" / "icon-512.png"
+COVER = D / "cover.png"
+
+
+class FbError(RuntimeError):
+    pass
+
+
+def env():
+    tok, pid = os.environ.get("FB_PAGE_TOKEN"), os.environ.get("FB_PAGE_ID")
+    if not tok or not pid:
+        print("::error::FB_PAGE_ID 또는 FB_PAGE_TOKEN 비밀값 없음")
+        sys.exit(1)
+    print(f"::add-mask::{tok}")
+    return tok, pid
+
+
+def call(method, path, params, tok, body=None, ctype=None):
+    url = f"{API}/{path}"
+    data = None
+    if method == "GET":
+        url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = body if body is not None else urllib.parse.urlencode(params).encode()
+    h = {"Authorization": f"OAuth {tok}"}
+    if ctype:
+        h["Content-Type"] = ctype
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        b = e.read().decode(errors="replace").replace(tok, "***")
+        try:
+            err = json.loads(b).get("error", {})
+        except ValueError:
+            err = {}
+        raise FbError(f"HTTP {e.code} code={err.get('code')}: {err.get('message', b)[:200]}") from None
+
+
+def multipart(fields, fname, path):
+    b = uuid.uuid4().hex
+    out = b""
+    for k, v in fields.items():
+        out += f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+    out += (f"--{b}\r\nContent-Disposition: form-data; name=\"{fname}\"; filename=\"{path.name}\"\r\n"
+            f"Content-Type: image/png\r\n\r\n").encode() + path.read_bytes() + f"\r\n--{b}--\r\n".encode()
+    return out, f"multipart/form-data; boundary={b}"
+
+
+def load(p, default):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def save(p, v):
+    D.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(v, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    ch = os.environ.get("CHANGED_FILE")
+    if ch:
+        with open(ch, "a") as f:
+            f.write(str(p.relative_to(ROOT)) + "\n")
+
+
+def all_posts(tok, pid):
+    out, params, path = [], {"fields": "id,created_time,is_hidden", "limit": 100}, f"{pid}/posts"
+    while path and len(out) < 5000:
+        r = call("GET", path, params, tok)
+        out += r.get("data", [])
+        nxt = (r.get("paging") or {}).get("next")
+        if not nxt:
+            break
+        q = urllib.parse.urlparse(nxt)
+        path = q.path.split("/", 2)[2]  # /v26.0/<path>
+        params = dict(urllib.parse.parse_qsl(q.query))
+        params.pop("access_token", None)
+    return out
+
+
+def read(tok, pid):
+    res = {}
+    for fields in ("name,about,website,category,followers_count,fan_count,link", "name,about,website,category,link", "name"):
+        try:
+            res["page"] = call("GET", pid, {"fields": fields}, tok)
+            break
+        except FbError as e:
+            res["page_error"] = str(e)
+    try:
+        ps = all_posts(tok, pid)
+        res["posts"] = {"all": len(ps), "hidden": sum(1 for p in ps if p.get("is_hidden")), "oldest": min((p["created_time"] for p in ps), default=""), "newest": max((p["created_time"] for p in ps), default="")}
+    except FbError as e:
+        res["posts_error"] = str(e)
+    print("FBH:" + json.dumps(res, ensure_ascii=False))
+    pg = res.get("page", {})
+    print(f"::notice::페이지 이름 '{pg.get('name')}' · 웹사이트 {pg.get('website')} · 게시물 {res.get('posts')}")
+    return 0
+
+
+def rebrand(tok, pid):
+    res = {}
+    for k, v in PROFILE.items():
+        try:
+            call("POST", pid, {k: v}, tok)
+            res[k] = "ok"
+        except FbError as e:
+            res[k] = str(e)
+    try:
+        call("POST", pid, {"name": NAME}, tok)
+        res["name"] = "ok"
+    except FbError as e:
+        res["name"] = "API로 못 바꿈 — 운영자가 페이스북 앱에서: " + str(e)
+    try:
+        body, ct = multipart({}, "source", PICTURE)
+        call("POST", f"{pid}/picture", {}, tok, body=body, ctype=ct)
+        res["picture"] = "ok"
+    except FbError as e:
+        res["picture"] = str(e)
+    try:
+        body, ct = multipart({"published": "false"}, "source", COVER)
+        ph = call("POST", f"{pid}/photos", {}, tok, body=body, ctype=ct)
+        call("POST", pid, {"cover": ph["id"], "offset_y": "0"}, tok)
+        res["cover"] = "ok"
+    except (FbError, KeyError) as e:
+        res["cover"] = str(e)
+    print("FBH:" + json.dumps(res, ensure_ascii=False))
+    for k, v in res.items():
+        print(f"::{'notice' if v == 'ok' else 'warning'}::{k}: {v}")
+    return 0 if all(v == "ok" for k, v in res.items() if k != "name") else 1
+
+
+def hide(tok, pid, undo=False):
+    hidden = load(HIDDEN, {})
+    mine = {v.get("fb_id") for v in load(FB_POSTED, {}).values()}
+    done, fail = 0, []
+    if undo:
+        for i in list(hidden):
+            try:
+                call("POST", i, {"is_hidden": "false"}, tok)
+                hidden.pop(i)
+                done += 1
+            except FbError as e:
+                fail.append(f"{i}: {e}")
+    else:
+        for p in all_posts(tok, pid):
+            if p["id"] in mine or p.get("is_hidden") or p["id"] in hidden:
+                continue
+            try:
+                call("POST", p["id"], {"is_hidden": "true"}, tok)
+                hidden[p["id"]] = p.get("created_time", "")
+                done += 1
+            except FbError as e:
+                fail.append(f"{p['id']}: {e}")
+                if len(fail) >= 5:
+                    break
+    save(HIDDEN, hidden)
+    print("FBH:" + json.dumps({"mode": "unhide" if undo else "hide", "done": done, "total_hidden": len(hidden), "fail": fail[:5]}, ensure_ascii=False))
+    print(f"::notice::{'되돌림' if undo else '숨김'} {done}개 · 지금 숨긴 글 {len(hidden)}개 · 실패 {len(fail)}")
+    if fail:
+        print(f"::warning::{fail[0]}")
+    return 0 if not fail else 1
+
+
+def fb_text(entry):
+    body = entry.get("body")
+    if isinstance(body, str):
+        try:
+            body = json.loads(body)
+        except ValueError:
+            body = [body]
+    parts = [str(b).strip() for b in (body or []) if str(b).strip()]
+    return "\n\n".join(parts).replace("utm_source=threads", "utm_source=facebook")
+
+
+def cross(tok, pid):
+    th = load(TH_POSTED, [])
+    th = th if isinstance(th, list) else list(th.values())
+    done = load(FB_POSTED, {})
+    todo = [e for e in th if e.get("slug") and e.get("at", "") >= START and e["slug"] not in done and e.get("body")]
+    n, fail = 0, []
+    for e in todo[:PER_RUN]:
+        msg = fb_text(e)
+        if not msg:
+            continue
+        try:
+            r = call("POST", f"{pid}/feed", {"message": msg}, tok)
+            done[e["slug"]] = {"fb_id": r.get("id"), "at": e.get("at")}
+            n += 1
+            print(f"::notice::페이스북 게시 {e['slug']}")
+        except FbError as ex:
+            fail.append(f"{e['slug']}: {ex}")
+            break
+    if n:
+        save(FB_POSTED, done)
+    print("FBH:" + json.dumps({"mode": "cross", "posted": n, "left": max(0, len(todo) - n), "fail": fail}, ensure_ascii=False))
+    if fail:
+        print(f"::warning::페이스북 게시 실패 {fail[0]}")
+    return 0 if not fail else 1
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "read"
+    tok, pid = env()
+    if mode == "read":
+        return read(tok, pid)
+    if mode == "rebrand":
+        return rebrand(tok, pid)
+    if mode == "hide":
+        return hide(tok, pid)
+    if mode == "unhide":
+        return hide(tok, pid, undo=True)
+    if mode == "cross":
+        return cross(tok, pid)
+    print(f"::error::모르는 mode {mode}")
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

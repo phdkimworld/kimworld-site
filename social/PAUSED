@@ -3,4 +3,5 @@
 instagram
 # 2026-12-04 운영자 "Sns채널들은 이제 됐고. 김박사 월드 페이지만" — 주식 Threads·페이스북도 멈춤
 threads
+# 2026-12-06 운영자 "김박사 건강월드 페이지로 싹 바꾼뒤 쓰레드글 그대로 포스팅": 페이스북 페이지는 건강월드 글만 scripts/fb_health.py(threads-health-post.yml·fb-health.yml)로 올림. 주식 글(social_publish.py)은 계속 멈춤.
 facebook
