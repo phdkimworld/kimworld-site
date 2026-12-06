@@ -1,6 +1,7 @@
 # 건강월드 쇼츠 → 인스타 @drkim_world 릴스 (2026-11-29 운영자 "진행해") — scripts/ig_reels.py
 # health-yt-run.yml upload 가 끝나면 mode=post 로 부른다(새 쇼츠 mp4 자산이 릴리스에 있을 때).
-# check: 컨테이너만 만들어 주소 시험(게시 안 함). post: 안 올린 쇼츠 최대 1편 게시(11-30 하루 1편), 기록은 릴리스 자산 ig_reels.json.
+# check: 컨테이너만 만들어 주소 시험(게시 안 함). post: 이번 묶음 새 쇼츠 모두(최대 5편, 12-06 하루 5편) 게시, 기록은 릴리스 자산 ig_reels.json.
+# post 뒤 같은 쇼츠를 페이스북 페이지 릴스로(scripts/fb_reels.py, 기록 fb_reels.json).
 name: IG reels (건강월드 쇼츠 → @drkim_world)
 
 on:
@@ -43,3 +44,16 @@ jobs:
         run: |
           gh release download "$TAG" -p meta.json -p ig_reels.json -p reels_meta.json --clobber -R "$GITHUB_REPOSITORY" || true
           python3 scripts/ig_reels.py
+      # 12-06 운영자 "페북페이지에는 포스트와 릴스 둘다 올려." — 같은 쇼츠를 페이스북 페이지 릴스로(이번 묶음만)
+      - name: Facebook reels
+        if: always() && inputs.mode == 'post'
+        continue-on-error: true
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          gh release download "$TAG" -p fb_reels.json --clobber -R "$GITHUB_REPOSITORY" || true
+          python3 scripts/fb_reels.py

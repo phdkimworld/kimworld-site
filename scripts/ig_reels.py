@@ -7,7 +7,7 @@ health-yt-run.yml 이 부른다. 릴리스(TAG)의 `<slug>__short.mp4` 자산 �
 
 모드:
   check  — 첫 대상 하나로 컨테이너만 만들고 FINISHED 까지 확인(게시 안 함). 주소를 인스타가 받아 가는지 시험.
-  post   — 아직 안 올린 쇼츠를 최대 MAX(기본 2)편 게시.
+  post   — 이번 묶음(meta.json)의 새 쇼츠는 모두(최대 5편), 없으면 지난 쇼츠 MAX(기본 1)편 게시.
 환경: HEALTH_IG_ACCESS_TOKEN, HEALTH_IG_USER_ID, GH_TOKEN, TAG, GITHUB_REPOSITORY, MODE, ONLY(선택: slug 하나)
 """
 import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
@@ -74,6 +74,7 @@ def main():
     rel = json.loads(gh("api", f"repos/{REPO}/releases/tags/{TAG}").stdout or "{}")
     assets = {a["name"]: a for a in rel.get("assets", [])}
     meta = json.load(open("meta.json")) if os.path.exists("meta.json") else []
+    batch = {m.get("slug") for m in meta if m.get("kind") == "short"}  # 이번에 유튜브에 올린 쇼츠 묶음
     # 12-02 "쇼츠만 릴스로 다 올려": 지난 쇼츠 묶음(reels_meta.json — 맥에서 다시 렌더해 올린 것)도 함께 본다. 최신 편 먼저.
     if os.path.exists("reels_meta.json"):
         seen = {m.get("slug") for m in meta}
@@ -95,8 +96,11 @@ def main():
             todo.append((f"{ONLY}/short", {"title": ONLY}, a["browser_download_url"]))
     if not todo:
         print("::notice::올릴 쇼츠 없음(이미 올렸거나 mp4 자산 없음)"); return 0
+    # 12-06 운영자 "컷툰으로 5개씩 만들어 매일 … 쇼츠는 릴스화해서 인스타에도 올리고": 이번 묶음의 새 쇼츠는 모두(최대 5편) 올린다.
+    # 지난 쇼츠(reels_meta.json) 몰아 올리기는 여전히 한 번에 MAX(기본 1)편.
+    new = sum(1 for k, m, _ in todo if m.get("slug") in batch)
     done = 0
-    for key, m, url in todo[: (1 if MODE == "check" else MAX)]:
+    for key, m, url in todo[: (1 if MODE == "check" else max(MAX, min(new, 5)))]:
         st, c = call("POST", f"{UID}/media", media_type="REELS", video_url=url, caption=caption(m), share_to_feed="true")
         cid = c.get("id")
         if st != 200 or not cid:

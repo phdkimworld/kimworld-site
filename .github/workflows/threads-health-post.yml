@@ -51,6 +51,21 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: CHANGED_FILE=/tmp/changed.txt python scripts/fb_health.py cross
+      # 12-06 운영자 "블로거는 쓰레드 포스트 그대로 올리고 썸네일도 만들어서 올려." — 건강 블로그에 같은 글 + 썸네일
+      - name: Blogger
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GOOGLE_CLIENT_ID: "385980026755-sdef5j26m2kk509tuiec56s3099jc8av.apps.googleusercontent.com"
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          HEALTH_BLOGGER_REFRESH_TOKEN: ${{ secrets.HEALTH_BLOGGER_REFRESH_TOKEN }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: |
+          [ -f /usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc ] || { sudo apt-get install -y -q fonts-noto-cjk-extra fonts-noto-cjk >/dev/null 2>&1 || { sudo apt-get update -q >/dev/null; sudo apt-get install -y -q fonts-noto-cjk-extra fonts-noto-cjk >/dev/null 2>&1; } || true; }
+          pip install -q pillow
+          CHANGED_FILE=/tmp/changed.txt python scripts/blogger_threads.py
       - name: Commit
         if: always()
         run: |

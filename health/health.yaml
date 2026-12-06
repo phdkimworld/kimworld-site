@@ -226,6 +226,10 @@ profile_map:
   vitd-efficacy-search: bone   # 2026-11-27 운영자 "두개 더"(검색어 '비타민d 효능')
   vitd-fat-meal-cut: bone   # 2026-12-06 운영자 "컷툰쇼츠 다되면 바로 올려"(첫 컷툰 쇼츠)
   vitd-fat-story-short: bone
+  glucosamine-gait-cut: bone   # 2026-12-06 운영자 "컷툰으로 5개씩 만들어 매일. 오늘 4개 더"
+  curcumin-fatigue-cut: energy
+  protein-older-cut: energy
+  vitc-kiwi-cut: immune
   antibiotic-probiotics-search: gut   # 2026-11-27 운영자 "두개 더"(검색어 '항생제 유산균')
   magnesium-type-search: energy   # 2026-11-28 하루 운영 쇼츠(검색어 '마그네슘 종류')
   omega3-noeffect-search: blood   # 2026-11-28 하루 운영 쇼츠(검색어 '오메가3 효과')
