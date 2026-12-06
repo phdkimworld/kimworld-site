@@ -1096,7 +1096,8 @@ console.log("리포트에 질문하기");
 // 12-02 Threads 정시 게시: KST 짝수 시 49분(하루 12칸) — KST 20:49 = UTC 11:49, KST 00:49 = UTC 15:49 참 / 홀수 시(댓글 확인 시간)·다른 분 거짓
 {
   const at = (h, m) => Date.UTC(2026, 11, 1, h, m, 20);
-  if (!threadsSlot(at(11, 49)) || threadsSlot(at(11, 48)) || !threadsSlot(at(15, 49)) || threadsSlot(at(22, 49)) || threadsSlot(at(11, 41))) { console.error("threadsSlot 틀림"); process.exit(1); }
+  // 12-06: 매시 49분(하루 24칸) — 홀수 시(KST 07:49 = UTC 22:49)도 참
+  if (!threadsSlot(at(11, 49)) || threadsSlot(at(11, 48)) || !threadsSlot(at(15, 49)) || !threadsSlot(at(22, 49)) || threadsSlot(at(11, 41))) { console.error("threadsSlot 틀림"); process.exit(1); }
   console.log("threadsSlot ok");
   // 12-01 블로그·인스타 카드·덕담 정시: KST 06:47 = UTC 21:47 블로그, 07:07 = UTC 22:07 덕담, 07:29 = UTC 22:29 카드
   const j = (h, m) => slotJobs(at(h, m)).map((x) => x.wf + ":" + JSON.stringify(x.inputs)).join(",");
