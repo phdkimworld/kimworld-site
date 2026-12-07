@@ -19,6 +19,7 @@ def main() -> int:
     test_compare_box()
     test_og_image()
     test_app_install()
+    test_go_short_links()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -64,6 +65,8 @@ def main() -> int:
         assert (out / "ads.txt").read_text().startswith("google.com, pub-")
         # 몰 유입 추적: 모든 페이지에 건강몰 추적(site='health'), 진열 줄에 자리 이름(data-sub)
         for f in out.rglob("*.html"):
+            if 'http-equiv="refresh"' in f.read_text(encoding="utf-8"):
+                continue  # 12-08 쇼츠 짧은 주소(/<번호>/) — 바로 맞춤 페이지로 넘어감, 추적은 도착 페이지(utm_medium=typed)
             assert "api.drkimworld.com/v1/mhit" in f.read_text(encoding="utf-8") and "SITE='health'" in f.read_text(encoding="utf-8"), f
         assert 'data-sub="g-omega3"' in g
         sm = (out / "sitemap.xml").read_text(encoding="utf-8")
@@ -80,6 +83,8 @@ def main() -> int:
         assert all('<article class="ptxt">' in f.read_text(encoding="utf-8") or 'id="sbox"' in f.read_text(encoding="utf-8") for f in _pi) and all(f"/p/{f.parent.name}/</loc>" in sm for f in _pi)  # 12-05 색인 페이지 = 글 전문·요지 있고 사이트맵에 있음
         for f in out.rglob("*.html"):
             s = f.read_text(encoding="utf-8")
+            if 'http-equiv="refresh"' in s:
+                continue
             assert hb.DISCLOSURE in s, f
             for w in ("완치", "특효", "효과 보장"):
                 assert w not in s, (f, w)
@@ -215,6 +220,16 @@ def test_app_install():
         assert (ROOT / "health/og" / n).exists(), n
     assert "navigate" in hb.SW_JS and "offline" in hb.SW_JS
 
+
+
+def test_go_short_links():
+    """12-08 쇼츠 화면 짧은 주소: health/go.json 숫자 → 맞춤 페이지로 바로 이동(utm_medium=typed)."""
+    g = hb.go_links()
+    assert g and all(k.isdigit() for k in g)
+    for k, to in g.items():
+        assert to.startswith("/p/") and "utm_medium=typed" in to, (k, to)
+    h = hb.GO_HTML.format(to="/p/x/?a=1&amp;b=2", js='"/p/x/?a=1&b=2"')
+    assert 'http-equiv="refresh"' in h and "location.replace" in h and "noindex" in h
 
 if __name__ == "__main__":
     sys.exit(main())

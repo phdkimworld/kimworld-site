@@ -1,0 +1,8 @@
+{
+ "_": "12-08 운영자 \"쇼츠 화면안에 몰 주소를 넣어놔서 직접 치고도 들어올수 있도록. 주소는 최대한 간결하게\": health.drkimworld.com/<숫자> → 맞춤 페이지(/p/<to>/). c = 쇼츠 slug(utm_campaign). 숫자는 다시 쓰지 않음(옛 영상 화면에 남아 있음).",
+ "1": {"to": "vitd3-vs-d2-story", "c": "vitd-1000iu-leg-cut"},
+ "2": {"to": "omega3-muscle-older-story", "c": "omega3-4g-cut"},
+ "3": {"to": "prune-postmeno-hip-story", "c": "prune-50g-cut"},
+ "4": {"to": "red-ginseng-postmeno-fatigue-story", "c": "red-ginseng-hormone-cut"},
+ "5": {"to": "coq10-ubiquinol-story", "c": "ubiquinol-200-cut"}
+}

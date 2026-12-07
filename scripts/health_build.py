@@ -1425,6 +1425,30 @@ def naver_page(c: dict, cat: dict, w, root: Path) -> int:
     w("n/index.html", page(c, cat, "네이버 블로그 보내기", body, "n/", "운영자용", noindex=True))
     return len(items)
 
+GO = Path(__file__).resolve().parent.parent / "health/go.json"
+GO_HTML = ('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+           '<meta http-equiv="refresh" content="0;url={to}"><link rel="canonical" href="{to}"><title>김박사 건강몰</title>'
+           '<script>location.replace({js})</script></head><body><a href="{to}">김박사 건강몰로 이동</a></body></html>')
+
+
+def go_links() -> dict:
+    """짧은 주소 표(health/go.json): 숫자 → /p/<to>/?utm_source=youtube&utm_medium=typed&utm_campaign=<c>-short. 맞춤 페이지가 없거나 숫자가 아니면 오류."""
+    if not GO.exists():
+        return {}
+    g = json.loads(GO.read_text(encoding="utf-8"))
+    picks = json.loads(PICKS.read_text(encoding="utf-8"))
+    out = {}
+    for k, v in g.items():
+        if k == "_":
+            continue
+        if not k.isdigit():
+            raise SystemExit(f"go.json: 짧은 주소는 숫자만 ({k})")
+        if not (picks.get(v["to"]) or {}).get("items"):
+            raise SystemExit(f"go.json {k}: 맞춤 페이지 없음 ({v['to']})")
+        out[k] = f"/p/{v['to']}/?utm_source=youtube&utm_medium=typed&utm_campaign={v['c']}-short"
+    return out
+
+
 def build(c: dict, cat: dict, out: Path) -> int:
     errs = check(c)
     if errs:
@@ -1445,6 +1469,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
                   {"src": "/og/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
         "shortcuts": [{"name": "성분 가이드", "url": "/guide/?utm_source=pwa&utm_medium=shortcut"}]}, ensure_ascii=False), encoding="utf-8")
     (out / "sw.js").write_text(SW_JS, encoding="utf-8")
+    # 12-08 운영자 "쇼츠 화면안에 몰 주소를 넣어놔서 직접 치고도 들어올수 있도록. 주소는 최대한 간결하게": /<숫자>/ → 맞춤 페이지
+    for code, to in go_links().items():
+        w(f"{code}/index.html", GO_HTML.format(to=html.escape(to), js=json.dumps(to)))
     w("admin/index.html", page(c, cat, f"관리 | {c['name']}", ADMIN_HTML, "admin/", "운영자 화면", noindex=True))
     w("me/index.html", page(c, cat, f"내 목록 | {c['name']}", '<div id="hm-mepage"><h1 class="t">내 목록</h1><p>불러오는 중…</p></div>', "me/", "저장한 제품·최근 본 것", noindex=True))
     w("offline/index.html", page(c, cat, f"연결이 끊겼습니다 | {c['name']}", '<h1 class="t">인터넷 연결이 끊겼습니다</h1><p>연결되면 다시 열어 주세요.</p>', "offline/", "오프라인", noindex=True))
