@@ -6720,5 +6720,57 @@
    ],
    "not": "크림|세럼|밤\\b|비누|강아지|사료|올리브|얼굴|피부|립|캡슐|보습"
   }
+ },
+ "beta-alanine-2-4g-90d-older-story": {
+  "title": "베타알라닌 제품 · 평균 72.8세 26명 90일 연구",
+  "point": "하루 2.4g을 800mg씩 나눠 먹은 무리에서 지치기 전까지 버틴 일의 양이 늘었습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "베타알라닌",
+    "rx": "베타-?\\s?알라닌|beta-?\\s?alanine"
+   },
+   {
+    "k": "하루 양",
+    "v": "2.4g(800mg씩 나눠서)",
+    "rx": "800\\s?mg|2\\.4\\s?g"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 베타-알라닌, 1개, 300g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731290&itemId=26368302913&vendorItemId=85608818031&traceid=V0-153-bc42033feeb1297d&clickBeacon=5b88fec0-f27b-11f1-9bdb-78e23776da7d%7E3&requestid=20261208051825518009751510&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/FX1IxkVegNhA8TwIFe2ciElhuo884dnfRrMxeuVG_4tU17HMk6qEH7rxNvhfr2ZJ7qfnlMPFFO8nxVBN8RuL1B6NOE8VHpc-9qkqVEAtcpIXirpmsK7WrexRki2894VkmtGg7QttqHWJzCMP96JLRFEFOZeXFTBsezjonsHhY9RpeGvfxbeu5kcolfyt28XWomeKgTuUe54d4Hh9n_s5TO2NjJZzezDeOavpugq9gO_1lyfo4_2ruBouuQunIWD9yGOax3tpv9DlwyYMxSGrxMxi9j9U5Zlh9a3JjZG4Ao_RfRrZNcsxfQjsIwPbvHgcCFEsTZ8o-RnrZdJHO46VV6lkezCYjN1Y3k4_XsV3Sbwxo6EQn_LUEvttfSdUMZowpayqNWW3_MIeZ5qIeHSaxlUj9Q8O4kkONw8qGXNE3Xm-8xfMKMxd3WVA2_GBvASHiFy6peUiBwodgUwH5BVCcyU_xs6imlU9lVwpWcha7ejOsHovdNpKpC6xd6f7yAqNCcTheczYOCAM6xWskkllHJLVld3yeKg4ta9K2vQ0UixAD_fJTZfYyM4wbGmKxIk4sHvAslyvT30jRv7Bd9dqVfN3X7oyDiMxLgsd",
+    "price": 21210,
+    "rocket": false,
+    "src": "device:베타 알라닌 파우더"
+   },
+   {
+    "name": "뉴트리코스트 베타-알라닌 파우더 500g 무맛, 3개, 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731290&itemId=25402093981&vendorItemId=89270320478&traceid=V0-153-bc42033feeb1297d&clickBeacon=5b88fec0-f27b-11f1-abc1-21cd04ca34c5%7E3&requestid=20261208051825518009751510&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/5tZgEmWEzBgoF4Ti5pww5t9960Opx4rvpy0kRofCbvH_Rrm2bXwAgKgLKW_3c69Ffw9rGVFSb4V9sEgWsjj6cqNrEXb3rXe5LX461vwEZg1HcEpjQlo5V9wFa2VizpjKXtZULSdCQB_CEHacoEQZ-p64NIFXc7t4e7MsKud7r7sb9MTemJOp8_mGe6nNSpg_EvXp4VRNlqc2ZUeGcN8FQ4ckxvu5yiTr4ZZ8iJDaygmIz7iwpFbHqGfDABdt3nDRxzkJI_vWTGOPJ3Z7AIp31qqSOFR3-8wfVAaSKdeTXbYT38GPmk1HKhIqvSjweuGZrPA0MIwQyOPk4NbkFiC3noXLITYiSZYga33P2TEPYu_DHcNbldXVzfCMYViLJvqLojnLVCRKqH64ZFubZ9UaOzbXmbnOzekWHhQV1zDmiohbz8ZjN4C6w_hPCA1WDx-SabRqB63i5M7eeN4Ril71Dlie9gbznhTpnEQkkfNer7JJc0FJls2s23PGpOKzv4Y7yvzFidZ4X03RqiMxFNn01l1wv8AjYqkwQEOJn_AlqUdmnh0OTMNAu7168iqt8kBMeGLqKJ-im_sNsDvxLCP2_zba7RPIHYV_B5W86g==",
+    "price": 83700,
+    "rocket": false,
+    "src": "device:베타 알라닌 파우더"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "베타알라닌",
+   "하루 2.4g"
+  ],
+  "rule": {
+   "queries": [
+    "베타알라닌",
+    "베타알라닌 캡슐",
+    "베타 알라닌 파우더"
+   ],
+   "all": [],
+   "any": [
+    "베타-?\\s?알라닌|beta-?\\s?alanine"
+   ],
+   "not": "쉐이커|헤어|스프레이|부스터|프리워크|카페인"
+  },
+  "kw": "베타알라닌 제품 · 평균 72.8세 26명 90일 연구"
  }
 }
