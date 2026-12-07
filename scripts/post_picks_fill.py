@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from coupang_sync import search  # noqa: E402
 PP = ROOT / "health/post_picks.json"
-BAD = re.compile(r"혈압|감소|예방|치료|개선|완화|낫|특효|당뇨|암\b|면역력 강화")
+BAD = re.compile(r"혈압|감소|예방|치료|개선|완화|낫|특효|당뇨|암\b|면역력|기억|인지력|최고의|수면 ?보조")  # 12-08 "방문 많은데 전환 적은 페이지 고쳐": 센트럼 '기억 인지력 관리'·'면역력을 향상'·'최고의 수면 보조제' 상품명이 진열됐던 일
 TARGET = 6
 
 
@@ -47,6 +47,7 @@ def main():
                 continue
             if r.get("not") and re.search(r["not"], n, re.I):
                 continue
+            have |= {key(n), p["url"]}  # 12-08: 한 검색 결과 안의 같은 상품이 2~3번 진열됐던 일(만보기·요거트·HMB·히알루론산)
             add.append({"name": n, "url": p["url"], "image": p.get("image", ""), "price": p.get("price", 0), "rocket": p.get("rocket", False), "src": f"search:{q}"})
             have.add(key(n))
         v["items"] = v["items"] + add[: max(0, 10 - len(v["items"]))]
