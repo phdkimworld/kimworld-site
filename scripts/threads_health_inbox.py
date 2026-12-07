@@ -85,7 +85,24 @@ def facts_for(text):
         if any(n and n.strip() and n.strip() in text for n in names):
             f = "; ".join(f"{x['text']} — {x['dose']}" for x in g.get("functions", []))
             out.append(f"[{g.get('name')}] 식약처 기능: {f} / 고를 때: {' '.join(g.get('choose', []))} / 주의: {' '.join(g.get('cautions', []))}")
-    return "\n".join(out[:4])
+    out = out[:4]
+    # 12-07 운영자 "지식 아카이브를 만들어서 … 질문이 들어오면 그 범위내에서 좀더 깊은 답변": 우리가 읽고 쓴 연구 카드(ops hw_archive.py export)
+    #   에서 같은 성분 카드를 붙인다. 카드 줄은 PubMed 초록 숫자만 정리한 것 — 답의 숫자 검사(check)도 이 줄을 근거로 인정한다.
+    cp = ROOT / "health/evidence_cards.json"
+    if cp.exists():
+        cards = json.loads(cp.read_text()).get("cards", [])
+        words = set(re.findall(r"[가-힣A-Za-z0-9]{2,}", text))
+        scored = []
+        for c in cards:
+            hit = [i for i in c.get("ings", []) if i and i in text]
+            if not hit:
+                continue
+            body = " ".join(c.get("notes", []))
+            scored.append((len(hit) * 5 + sum(1 for w in words if w in body), c))
+        scored.sort(key=lambda x: -x[0])
+        for _, c in scored[:3]:
+            out.append(f"[연구 {c.get('cite', '')} PMID {c['pmid']}] " + " / ".join(c.get("notes", []))[:700])
+    return "\n".join(out)
 
 
 def check(ans, facts):
