@@ -250,6 +250,7 @@ profile_map:
   collagen-nails-short: bone
   calcium-elemental-short: bone
   collagen-all-long: bone
+  creatine-all-cut: bone   # 12-07 컷툰 롱폼(크레아틴 키워드 모음)
   # 첫 주(11-20~21) 성분 이름 slug 편 = 성분 기본 프로필
   omega3: blood
   coq10: blood
