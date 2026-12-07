@@ -6519,6 +6519,14 @@
     "price": 5440,
     "rocket": true,
     "src": "search:비타민D3 칼슘"
+   },
+   {
+    "name": "완전두유 검은콩 17곡 고칼슘, 190ml, 24개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7925691039&itemId=24127410124&vendorItemId=91146454507&traceid=V0-153-1c3806267e2b391c&pt=0&requestid=20261208024158427082108861&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/HxGU_W7PcQId-cekH04L2eId-NvJ_nwHatzykGDzJh9tweBBDZ2YnBe7t7ygRmabnp1pV7j1T2VMPw2iOpEm1J7vhi9zUy0LqKXCNyDIG3vC0nEk_dW3MowLkFJY0S1fEYVJuUUr7mWnBwfDqzLxR5S9VV0ftE1IMA1iRL911tQqkvcUZ_SIL1Ziikr9S5s5KDkhs87u9aAws4BVW0JSGf-zl566bFJpQ5GBwBr67aBZ8K-TfoP7wYtBXIcf7ZDwioTb7EAPoAjbClyrkSuBzx5AkD6GMHVwZaBqGjfLuobRIGi7nWCcn8LmDx-cxfMIMTtWJCSNP6TWghjBuqZxe3Vihur4Y3QvOBTDmbu4syFsIkQEu-G92VwoYPSXZl8N_752smaIfnGTXm3ha05gjfRmh-b7OLCevlwggcQYOfBBnMr80vNWFXB1FHgZozf5n0eipkJPXvhvIs9bmuOL41RlmzZSxg4yYpaMlrQ8jYSukENDrzcKOnETo3bp4zrrhqNCbmHNceHJeaPJYLCNSph-2pFCBlySL3ARfGggDjJyGPKYzD245qmx_lNEQxj_AEhJIJZwQmqRIi-RQaSlAJmIeXcl",
+    "price": 7900,
+    "rocket": true,
+    "src": "search:칼슘 비타민D"
    }
   ],
   "guide": null,
@@ -6537,7 +6545,8 @@
    ],
    "not": "어린이|키즈|아기|K2|메나퀴논|글루카레이트|리보스",
    "done": [
-    "비타민D3 칼슘"
+    "비타민D3 칼슘",
+    "칼슘 비타민D"
    ]
   }
  },
