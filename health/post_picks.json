@@ -6510,6 +6510,14 @@
     "price": 13890,
     "rocket": false,
     "src": "mall:vitamin-d"
+   },
+   {
+    "name": "덴마크 짜지않은 치즈 고칼슘&비타민",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=1395522260&itemId=348450471&vendorItemId=3850609374&traceid=V0-153-250a8a76f868be8a&requestid=20261208004154214082101797&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/omYoUcycogjALB1bos5WbWGY1M7uP-FErpUlS-nmfDZD6QXSkw90HuTZdhXt16ceiTJYT7h-eKkTaaHPN1WxoJX8RID-hlsI5iKlOcOG6dK_gzv8rI14Baz_0cyNpatVXjCLmWLPt0ScgqtDvoESfMQ0J6DAPVWNF90MyZqDLrKvzDOc8WbZr1HSQos--xXA5hrkcQ2KS2DcwUMYClme8gnaUQvyubg3OW42q7AQeHhz4IxgWbRInILDXvFtZGAd7c_uXEAeie72locZPu3oe9iNeQ2-TzpJUCUNw10lWH3dKPb0_8k8zE6WVoMRUYbLf_h3YKaWjI7iPUEFch4OirR0gX2HldBkqk2O1m1Ccxc_1_2LiKG9a2oRcrzASpjkFLmF-Pb2XxzG-kF2ogpp6ts9esHfZEtjZJsXutQavgWvQ4TdA8LyeYsAf97Y6kTZgTGFG9agZaApmK-BR5meM4fAmUE-DpiqxNOOcTtWlVWoHzg_1IECCKi7nRvRMoqo1M_e4iRC5N-d1Dyefyg1_d8yFWAz",
+    "price": 5440,
+    "rocket": true,
+    "src": "search:비타민D3 칼슘"
    }
   ],
   "guide": null,
@@ -6526,7 +6534,10 @@
    "any": [
     "비타민 ?D|칼슘"
    ],
-   "not": "어린이|키즈|아기|K2|메나퀴논|글루카레이트|리보스"
+   "not": "어린이|키즈|아기|K2|메나퀴논|글루카레이트|리보스",
+   "done": [
+    "비타민D3 칼슘"
+   ]
   }
  },
  "keto-mct-c8-ketone-older-story": {
