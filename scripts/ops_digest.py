@@ -93,9 +93,9 @@ def guard_lines(a: dict, today) -> list:
 def main() -> int:
     a = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     c = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8")) if len(sys.argv) > 2 and Path(sys.argv[2]).exists() else {}
-    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date()
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()  # 12-08 운영자 "방문수 일별 집계 한국시간으로": D1 day 가 한국 날짜라 기준일도 한국
     t = a.get("totals", {})
-    out = [f"# 운영 요약 {today} (ET) · 기간 {a.get('since')}부터 {a.get('days')}일", ""]
+    out = [f"# 운영 요약 {today} (한국) · 기간 {a.get('since')}부터 {a.get('days')}일", ""]
     s_now, s_prev = g(t, "sess", "now"), g(t, "sess", "prev")
     out.append(f"- 세션 {s_now} {pct(s_now, s_prev)} · 하루 {s_now / max(1, a.get('days', 7)):.0f} · 방문자 {g(t, 'uv', 'now')} {pct(g(t, 'uv', 'now'), g(t, 'uv', 'prev'))} · PV {g(t, 'pv', 'now')} · 신규 {g(t, 'newv', 'now')}")
     act = a.get("active", {})
