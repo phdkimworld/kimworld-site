@@ -288,7 +288,7 @@ ul.ck{padding-left:20px}ul.ck li{margin:4px 0}.box{background:var(--card);border
 .btn.jump{display:inline-block;margin:4px 0 8px}
 .card .b{padding:9px 10px 11px;display:flex;flex-direction:column;gap:4px;flex:1}.card .n{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
 .pr{font-weight:800;font-size:15px}.go{margin-top:auto;font-size:12px;color:var(--muted)}
-.ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:middle}
+.ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:middle;display:inline-block;white-space:nowrap}
 .fnl{margin:22px 0;padding:16px;border-radius:14px;border:2px solid var(--accent);background:var(--card)}.fnl h3{margin:0 0 4px;font-size:17px}.fnl p{margin:0 0 10px;color:var(--muted);font-size:14px}
 .btn{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none}
 .kicker{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent)}.hero .btn{margin-top:14px}
@@ -693,7 +693,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     upd = esc(cat.get("updated") or "")
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}<link rel="alternate" type="application/rss+xml" title="김박사 건강몰" href="/rss.xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/og/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강몰">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
@@ -1010,9 +1010,9 @@ POST_CSS = ('<style>.pks{display:grid;grid-template-columns:repeat(auto-fill,min
 SHARE_CSS = (".shr{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.shr button,.shr a{flex:none;padding:7px 10px;border-radius:999px;border:1.5px solid #141414;background:#fff;"
              "font-size:13px;font-weight:700;color:#141414;text-decoration:none;cursor:pointer}.shr .s0{background:#141414;color:#fff}.shr .ok{border-color:#00704A;color:#00704A}")
 SHARE_JS = r"""<script>(function(){var E=window.hmEv||function(){};var u=location.origin+location.pathname+'?utm_source=share&utm_medium=web&utm_campaign='+encodeURIComponent((new URLSearchParams(location.search).get('utm_campaign'))||location.pathname.split('/')[2]||'p');
-var t=(document.querySelector('.sq')||document.querySelector('.pt')||{}).textContent||document.title;t=t.replace(/광고$/,'').trim();
+var t=((document.querySelector('.pt')||{}).textContent||document.title).replace(/광고\s*$/,'').trim(),pp=((document.querySelector('.pp')||{}).textContent||'').trim();
 document.querySelectorAll('.shr').forEach(function(b){var e=encodeURIComponent;
-b.querySelector('.s0').onclick=function(){E('share','native');if(navigator.share){navigator.share({title:t,text:t+' — 김박사 건강몰',url:u}).catch(function(){})}else{cp(this)}};
+b.querySelector('.s0').onclick=function(){E('share','native');if(navigator.share){navigator.share({title:t,text:(pp||t)+' — 김박사 건강몰',url:u}).catch(function(){})}else{cp(this)}};
 b.querySelector('.s1').onclick=function(){E('share','copy');cp(this)};
 
 });
@@ -1136,13 +1136,15 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                     + "".join(f"<p>{esc(x)}</p>" for x in t0["paras"])
                     + (f'<p><a href="{esc(t0["permalink"])}" target="_blank" rel="noopener">Threads에서 원글 보기 ›</a></p>' if t0.get("permalink") else "")
                     + '</article><style>.ptxt{margin:22px 0 6px;padding:16px;border-radius:14px;background:var(--soft)}.ptxt p{margin:0 0 10px;font-size:15px;line-height:1.7}.ptxt .pd{font-size:12px;color:var(--muted)}</style>')
-        sv = sts[0][1] if sts else {}
-        first = tx[0]["paras"] if tx else []
+        # 12-08 운영자 "공유 됐을때는 처음 본 사람도 이해할수 있게 맥락이 잘 설명돼야": 여러 글이 같은 페이지를 쓰면 다른 글 첫 줄이
+        #   제목·설명에 붙었음(MCT 페이지에 저탄고지 LDL 글) → 이 페이지 이름과 같은 글만 쓰고, 없으면 페이지 기준(point)으로
+        sv = dict(sts).get(slug, {}) if sts else {}
+        first = tx[0]["paras"] if tx and tx[0]["slug"] == slug else []
         hl = (sv.get("q") or (first[0] if first else "") or d["title"]).strip().rstrip(".")
         lead = " ".join(x.strip().rstrip(".") + "." for x in [(first[1] if len(first) > 1 else sv.get("study", "")), d.get("point", "")] if x)
         desc = (lead[:150] + "…") if len(lead) > 152 else (lead or d["point"])
         title = f"{hl} | {d['title']}"
-        if len(title) > 72:
+        if len(title) > 72 or hl == d["title"]:  # 12-08 같은 말 두 번(제목 | 제목) 막기
             title = f"{hl} | {c['name']}"
         indexable = bool(tx or sts)
         pub = (tx[-1]["at"] if tx else "") or today

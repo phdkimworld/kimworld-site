@@ -68,7 +68,10 @@ def post_og(od):
             og = [v.get("title", "").split(" ")[0], og[0]] if og[0] != v.get("title", "").split(" ")[0] else [og[0], "글에서 말한 기준"]
         top, key = og or [v.get("title", "").split(" ")[0], "글에서 말한 기준"]
         try:
-            draw(top, key, "글 기준 제품", od / f"p-{slug}.png"); n += 1
+            # 12-08 운영자 "공유 됐을때는 처음 본 사람도 이해할수 있게": 셋째 줄 '글 기준 제품' → 제목의 연구 설명(예: 65~73세 15명 케톤 비교)
+            t = v.get("title", "")
+            tag = t.split(" · ", 1)[1].strip() if " · " in t else "연구 기준으로 고른 제품"
+            draw(top, key, tag, od / f"p-{slug}.png"); n += 1
         except Exception as e:
             print(f"✗ p-{slug}.png: {e}")
     return n

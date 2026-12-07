@@ -199,7 +199,7 @@ def test_og_image():
     """11-30 링크 미리보기: 모든 페이지에 og:image(1200x630), 성분 가이드는 짧은 og:title·성분별 그림."""
     h = hb.page({"name": "김박사 건강몰", "url": "https://h.example/", "tagline": "t"}, {}, "긴 제목", "", "guide/milk-thistle/", "d",
                 og_title="밀크씨슬 뒷면·1알당 값 비교 (실리마린 130mg)", og_img="milk-thistle")
-    assert 'og:image" content="https://h.example/og/milk-thistle.png?v=1"' in h and 'og:title" content="밀크씨슬 뒷면' in h and "<title>긴 제목</title>" in h
+    assert 'og:image" content="https://h.example/og/milk-thistle.png?v=2"' in h and 'og:title" content="밀크씨슬 뒷면' in h and "<title>긴 제목</title>" in h
     import yaml
     c = yaml.safe_load((ROOT / "health/health.yaml").read_text(encoding="utf-8"))
     for g in c["guides"]:
