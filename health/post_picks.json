@@ -6632,5 +6632,98 @@
    ],
    "not": "어린이|키즈|아기|분유"
   }
+ },
+ "grassfed-beef-omega3-ratio-story": {
+  "title": "목초사육우 · 소고기 337점 지방 비교",
+  "point": "목초 소고기는 곡물 소고기보다 오메가6:오메가3 비율이 낮았습니다(2.14 vs 8.28). 다만 목초 소고기끼리도 0.62~11.45로 차이가 컸습니다",
+  "crit": [
+   {
+    "k": "표시",
+    "v": "목초 비육(그래스피니시드)",
+    "rx": "목초|그래스|grass"
+   }
+  ],
+  "items": [
+   {
+    "name": "행복미트 호주산 목초육 청정우 소고기 사태살",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7410636554&itemId=19200231472&vendorItemId=86294578691&traceid=V0-153-65186ad8da87d00b&requestid=20261208011048197301427938&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/VvubDFavAQ25qL4BVl-_LHWoFWOctr9v24eVjBFQEvNbReTcaNdBLrszy8nogIqNwLLd8JlAWdRSs7kwZmFLZ0U3hNSx2I7nwrQG8VROA-uKrWWVteFGmF3Bh3-PB5E9uLZ40Wrnl0xu3sA2fDN3vpOmRIlKFq_7M6adMMjZtGe0tf1Di5NpE-hwV2pDWG3XBmOz24T_0IXS-lEz_rJIBD2oJgyO5ACzdkV-lRTi0gtANUgHLWZwV0dHYn5sJL0sNm-xCXSO8Sp3GYIl23wePq_cMCrTaE0SteRJ-wwWEJHU4rFBqpZc7suZGnblmYWsK35CBQSbvmmr0ZHDiwX36CBhf4KlW-cQAd3m-auqnjZYb8BvkbAjjKEodiwKUhBo405qARUx1NpLd31RTIHVbEW_D-tfP6-nNZl1zsiNGcWyqyLP87ZkMMUcEQzzLERuZx9h3qqsi2h2rsRE81yU5A1e-Q71zMOcJPWdVozTYirnB8oIBKPaw7GdNvfwxrEG72XSHUjyLVzFGsN_HTlICzQpP5vTSVVp6GZIy45BhlZIxzU-weRo",
+    "price": 28390,
+    "rocket": false,
+    "src": "search:목초 소고기"
+   },
+   {
+    "name": "엉파 자연방목 호주산 목초 소고기(냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9033797068&itemId=28519477840&vendorItemId=95467408265&traceid=V0-153-080f52616e8c178a&requestid=20261208011048197301427938&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/C9qXsbRhSifka8edCyUXO94bNM51XQAqyR0I0qM5d6bsT-VicG51h0sJDu9OVEMYDqLrVNzP7RFtEC244v6ZdKadgWiRQxLpCdolX2_NGfmVaj-Ea-OUqgsamkIC8wCpbQ3M2YvlWhTrDqo6xEGUVTI5Y1PC23oyULoIDKbwDSRIE12kXjuthqLV0YL-aDwMDbKcVqt1zkrkgOZ-awOaWVWbyaX8nNBYf5yceQCSFsPEFUhKocT2oNW28J63rOCjujWmcMcZPl2EUbYEA3FzfevE6rkA_l4ID4BUNyBenzzqSWuSs1p4jw5TesGy2IpdbcgvTJ9oNHo-VbPLzH3d_B83J5uX6WqyV1EmZpgTo-cv66Xd2piLEMp6P4If1fppddUexc1MPvDd8vQalnSEGBxSDOvurG1Lqj_orMoqAWPpW8yvvrrZUQYU-qqwmESPuHZ0lRX0KF-hZfocUnrtlBuUUyBCyYluPInvmcTZByXJ6x_bo2-0UJLdP5NxICvLyzVpm5WdE0LtVUwNZ3RwNT40vWolPR4jryzeVzM-1FBtuiaiRNTZ4_Y=",
+    "price": 12500,
+    "rocket": false,
+    "src": "search:목초 소고기"
+   },
+   {
+    "name": "우둔살 S등급 호주산 목초육 슬라이스 소고기 (지방제거) 식단 헬스 다이어트 고기",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8447198555&itemId=24645800101&vendorItemId=91656513037&traceid=V0-153-1042cdbe0978fef7&requestid=20261208011048197301427938&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/tXwVBM9EOvBcOKNItRgUzV_wt63YA7xV-UbQUX4QT4pBEfGveLuCEyTuC1GBlvREO5wlWY8niXgd9-SryMrS5wO0VmxqDPW0H-Fiu2iYf36_2qnck-J0IHd3Opef4O-Iq3U95tgkjyU3sPVcsIdSGd8VhRwy8NBliz0wqrw0Q8UDYf22N0YskaMqN-gOEGom9jqpJqPVFMP3korkJS16sd1fzUPqkiIKMKFcfwzgx9pEwLgdHPZeh1Ij_f8sw2hZz4LJjEagakLJkDwgJ6uhg6ybYpK4Z5sUeC4Gvxpff0Z4eRqTO-71916eGxlUmT8bbbqUd6K9L2lFhXZU8H0EqGa94Tix4nw5qRNk4UxYJR5t2KjUeYnOErCGHwf5VinQg3T50llAtOPiNnsVhN4LibSHUdtBExCcBezac03_1mS0tYN8sQclVjR-X3rVY2xa2IEmWf935iR3_mcDpr-jWHpphyPgyZgASz_5JW3ZZd1ZEIy85kjjUXrGpfgzhwsFizVrXjn_advJE9D-XFFU8qpzalUUdUxY6rubGdr0j_FLmMgrXCLbLg==",
+    "price": 19800,
+    "rocket": false,
+    "src": "search:목초 소고기"
+   },
+   {
+    "name": "저탄고지 목초우 (무염)다짐육",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8966537957&itemId=26241138169&vendorItemId=93219801787&traceid=V0-153-fedf07b36f4e4d8c&requestid=20261208011048197301427938&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/cVQlefs-nJvbVvTxcTLbnk8F-nK7kgjEKgM4ICCijEA5PCEQWEbUypjhvCe-fVmrRThWPvZjIxB9CnBj6humGq8-IQpNL24RnRQ9U2cA0HYo4NF3dtHd78_OJL_DoW1HVHA8_zvEliUeCAXf8vjpvoJ3oMn7k0ql6nCLeZ7ura7e-cTaVNWQLQFK0FOtErP8VoCKJxSL6EQFnqzWdBWK-0660KszXtQE7Nokr-PevAa2bpZtDi-0lbFIdGRmLHKfapjKxIm0P17E-74-fSWmW2TN8ODGI3i93FXCJYCs5a_VaRIXXRD5qNjKxh7QKcXIhVejWp0tnkVJcZgRdQOUa0wOys7d_XkxTfovUAIQ_mIyaE4WQ4GA2szfe3KZaRn0trahudCXAcrg2g_O6CyHrs7So4pdDvufzou4f2BUFtcKUZviPIAlPVsQJuAt-iG-LbHCnsRseMjVWTtvpkq58xf_rymN4b95MLa-ORDtdKfIKiTeYwl9zPcAwD_LCbKLDXNDxVCIkF1aGwJ_MHp5J5SfXSzY7V3xitx5ak1zEibqbIEbHZGJ",
+    "price": 14500,
+    "rocket": false,
+    "src": "search:목초 소고기"
+   },
+   {
+    "name": "고기생각 호주산 목초우 차돌양지 목초육 샤브샤브용 소고기 자연방목 청정우",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9616008110&itemId=28712251310&vendorItemId=95653002937&traceid=V0-153-990f4170e8399a42&requestid=20261208011048197301427938&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/01YEWizBMTay2NUb0xOUzqEAfQqNXvdkkuJMyVpGwphJi4YiWEoHPBDwg0QMEf8ZGQGDcT84kPculnyE5Fqwe4uf2q_YBJukLuTFfg4wMn-zjIprrOF2_k4M6nbdlaOcRs6fXKM0J9H8CwpLagMi6nVd7bydrOyx-YI4Frm0UTAjveRQc_-AN7EyJ06aGBg5xc4psX78ZKPJO6UUTV5tEXGxNx08y5dBuUaHJsVSafUP8DD1PQ2tI3KxWX0EOIxYk9FAlCLEf4ouPX7_jCBft6uXW_HyPpV4nhLeXjOuNn1MMQ9yWFoBdtdGqNyNgrGmMOzzT527_9czuQ68TG3edvkMuXM20GB8XUMgXyAi-eNetpRJcGnxbIeqvOW05M4kpi2j7kClYWRs__CjKuxVgS4Ec1oWeN-TIRAx58qEKyinS57HDc4siBaNf0Rul0PiZS2HoBtvbgxWEoeRUy9yQLaPWrDqNUspyPPU5c4VoDzg8K0cmeLPGRe0Q_ZfH2T-1URtWq7ROpyvsNYyg0UuFmz8YYdXCirYsQ3CvXyo9UfLz8J2O_CwSI4=",
+    "price": 28400,
+    "rocket": false,
+    "src": "search:목초 소고기"
+   },
+   {
+    "name": "호주청정우 목초사육 토시살500g 저지방 소고기/특수부위/호주산소고기/로스/구이",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6454393167&itemId=14023451703&vendorItemId=81271918475&traceid=V0-153-0301c26b76569b2b&requestid=20261208011048197301427938&token=31850C%7CGM&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/ikLj593_UPEE0m_Vis-JLeJsqFTc2uH1CVRcu1RFJYBp1KxJy9u1NtHvgRRxNCcQZKttzPOfM8YJjrXFH_cS0IgCdjFhqk83-sHyDxQSdFadWXOwVcsiim6upcVlj9OycHJ07Uz0VPKuh5NJh85sJfq3OtuuXdreM4bcgvFcyU1czf10rRXl7ri61tZZ8B8QDX00mk8hLma1lcpC8BogsHz9G6N4GLwufng66VP5JGlB1oeXhABSiYHcQaewolKdEw-MzxAQ9sfNzkan2QbqFhCMeVFrM0GsaPEWLtDLultdOEidx97grLDCHuNgEV5wjsnVcnS8WZpOjOANgtDXhasThVWOZhEJsOZfTTpPXMpleCTUoWTk7nnh6mV84Evq7VNRVYnOMRTick5s1-0VMChxYl61g-vDpZ6_Xe8VOEc197l8s11v84tL5efZLAYfwpsNkp0-7YmL3NNIL13ZtiPRRfXPR3NqL7GsDKhFABHwp8g-rc6rg-rstOMvurgVSyEylEakT1sjUbVWugvuRjRFQ-XJ0BXX7B2KFKGqfXDZIOI7r2P_AZaXhJaygs-kYZpd",
+    "price": 11900,
+    "rocket": false,
+    "src": "search:목초 소고기"
+   },
+   {
+    "name": "행복미트 호주산 목초육 청정우 소고기 사태살, 1kg, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7410636554&itemId=19176589672&vendorItemId=86317543563&traceid=V0-153-65186ad8da87d00b&clickBeacon=c4a3d0b0-f258-11f1-828b-72fe4033d9d0%7E3&requestid=20261208011049462301428255&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/LLfl6PErrByREm1dLFQCMOzPe5gN6GwYQOtRXXiXbQ5OsoiO4o86fGmxrN11hUE9AlsJ_93h90bigdXqTT1kJEEyaSgyEuN4P4sVGemCRS0Wer7kd-hl0L2GSTIoeerj8GQ1J-hanaGqeXnyyeVA7DYKN27DUsMWA4PhRY1Nar2Pn7inNUDyZzm3sfV705vwtYX07nGJsHxOz9Fjx-rnTNCGia8Pcd242BSECxWO7Itg1hX3otlxjPPyKTxpyRkhyWVsnor8DfxWGqBQk4EQdTV8zLbJK7iwSqVfpxmZ4cZfzFasnZqQSUSl62EJjf7zH63qb7cfKX9J64DhuUjzmACMjui2_vUsyDnmhcD0FdNPq60T7NzvBnASlRlVg0TjomNJ9ztLmWB8oPUrSmbTT9y5R5Soxw1t44GLFacNLcxh-VxssXQFyv1hWJhsYW_e7OmSREkPcHYy0tSGCJgMfIco7xB0w__WAMicxZ_b0AVAnWkNVSQ0b56oh9O24kx8be52xxeh1qr3c9jPB6tMi_RB7pCK4eV6pILdbDb8KQ==",
+    "price": 55720,
+    "rocket": false,
+    "src": "search:그래스페드 소고기"
+   },
+   {
+    "name": "[행복미트] 호주산 청정우 설도살 목초육 소고기 덩어리 근육꼬기 헬스 다이어트 체육 스포츠 식단 [무료발송], 1kg, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8243649081&itemId=24182131668&vendorItemId=88867502226&traceid=V0-153-b07c74ee726b90be&clickBeacon=c4a3d0b0-f258-11f1-b594-68aa11d383c0%7E3&requestid=20261208011049462301428255&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/SQ--iUwC09YmKwrKSR70TyhzqoDpiPRKelRQjEEzQSyeT876Q2_u2r0K6GBypRStWP78W5hJCUhkvjqLyfg2xD5NcRHDF-FbKr_DPN0We3AxH_mvgXp3Z1YLWlac-zgUimXr_TYtMaQe4iW9jo8rAP0J7lETnVqs1U1U24tjiF2TNAhhF9tRVEn2t3xeXmhjc3di_4WPBUNeySwNGe-wI8ta7COxfbhdWU2Pa8CA417O480v9iuCmUymR3zkrEBhFaM273zz0ZArCF66Q4yPX7HxZb_tsoLy1PwIPrr77tDspMLpiOtszx0zxpoHoDK0GF5-N6n5ZxV_N3OjuQxeDONNMA1VkCOptl22J4FDCRJ15L1T_2OdjOevEO30HthhwpotyhEIm7Jub9q3ZwC3BmPjmmfMvOlTc8hqhQ9dbs_y7eYgsAwR7hOQ1cYG9ug2-ltLl3mP-n_PaWF6KuJznSiQBVQGkLFEe2SKnIOoKi5gaVJBrUDSuXL18Mf2ASllGPSgsSH0ATlNLP7xSIF6GDzsAeVx2chxblm7V1o-tns_",
+    "price": 51900,
+    "rocket": false,
+    "src": "search:그래스페드 소고기"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "목초사육우",
+   "오메가 비율 2.14"
+  ],
+  "rule": {
+   "queries": [
+    "목초 소고기",
+    "그래스페드 소고기"
+   ],
+   "all": [],
+   "any": [
+    "목초|그래스 ?페드|그래스페드|grass"
+   ],
+   "not": "버터|우유|분유|유청|프로틴|단백질|콜라겐|간 ?캡슐|어린이"
+  }
  }
 }
