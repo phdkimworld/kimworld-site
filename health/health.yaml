@@ -252,6 +252,7 @@ profile_map:
   collagen-all-long: bone
   creatine-all-cut: bone   # 12-07 컷툰 롱폼(크레아틴 키워드 모음)
   creatine-all-cut-v2: bone   # 12-07 운영자 "웅웅거리는 소리" → 배경음 없이 다시 올린 편
+  omega3-all-cut: bone   # 12-07 컷툰 롱폼 2호(오메가3 키워드 모음)
   # 첫 주(11-20~21) 성분 이름 slug 편 = 성분 기본 프로필
   omega3: blood
   coq10: blood

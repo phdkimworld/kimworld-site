@@ -6207,5 +6207,100 @@
    ],
    "not": "알파 ?GPC|HMB|부스터"
   }
+ },
+ "omega3-all-long": {
+  "title": "오메가3 · 연구 9개 모음",
+  "point": "근력 숫자는 하루 1.2~4g을 6개월 안팎, 근력 운동과 함께 먹었을 때 나왔습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "rTG(재에스테르화 트리글리세리드)",
+    "rx": "rTG|알티지"
+   },
+   {
+    "k": "EPA+DHA 합",
+    "v": "하루 1.2g 이상",
+    "rx": ""
+   },
+   {
+    "k": "먹는 때",
+    "v": "지방 있는 식사 직후",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261207141954932090356089&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/RYXASAfFWx9TyJv3RVqZeQT1CCVm6dWX_8EgYXHxGRcyz6m6aYo2zzj0Pg_a2vzQ6Hmje8uKtKQbqT8DMrDCpmgAZAxcYelJh6_miRpwXD8NnHxFaN6ccTtag3Oy0SWePxKt14IEhoOWs6ayhd_CkCmFnK8Fzu4DlxIS69gmPDc6gx4ewXln0kNAIXWKo9rvshYDVXT3Tr91qsh5SDlRLr9i3ZEY1nBeCdWSTrzDCzKZUiU5JNR18uzQynIxhaRlKpgK2YHTwpWsvSmrPQRAJxGsQhBMSAHoYdWYuTGiACBsV2QogBYkcsbFy7i4u3RuoJCqlV1upVqn8lsBuGz_kTQKHDsHA6YQCT2jESzTiWFKA5I-v6grGnvqbnuL9Wr9tTYt5oTdXN8YEfezTzy4VweScYOHEWSRqqj63w0_g-XOmxO6pLm_o6iPSKnK-qzWrTTBqSd63hmLF3kg5RxmH6HluRVH8uwc4lEyFRcLSa5_yXPxnD9PIvnVng_Ginb6lNQ9W--Nm6WalivBAs8KMh7eUJs5Y-MzKGTWqH7X025KOOhzULntcWA=",
+    "price": 38370,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96439130665&traceid=V0-153-af8b258c75ad3bc6&requestid=20261207141954932090356089&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/QzZXvWW43BYYY792Q59fETF5YhV3Fivi1aKjkTWJkOhoB2sltSQRipZRxrVLRDSoGsY7QlS9b0Gvwzpbp2sh1kBbdua4ytf8rAamHeWo8Fnw9uktc4HCW1lfmU2RtabnrddZpjxHenbn_6O2-rKqRz5t8AFNtlj5JVcQZgvD2EUcgIX8UocHikaAdXoty1zNOt4fhgrbsDq3m9hO6HOtxLDdKHPbQkSNLbVINhE6WLTNk2_x8bIVgqrOrckcdSIOmrg-9GvY_GX2VnyPwUVnUAWFTdhThugXUen7m71nFkTmrYXB4C6js9DhwEnjsZ-Wz2BTz-GDzU_QCdWUFXh2Wa8Rf5uI4yL6eemL5xEg_8cf28QuddePJ4f4M4vDj7Tul8rNzEh66iAnkW2S-C-1Zzc303gvhbKmo2JVwnhNjomVZ3ZKZbahn0_zBnFqq1xs1QC-N8OHRFhgpTh3qXtEC0BqDe9R6kFIRnSdK4mgb--5aPG5v9CxYoxF6nRZIJPy-IcCIEhMsZ4qU8x7a4phxLf6grh_rkgs24plaQ1iEghyMr68VJ5IMoxF",
+    "price": 25820,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[국내배송] 커클랜드 슈퍼 오메가3 RTG 고함량 EPA DHA + 초미니 물티슈",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29177419862&vendorItemId=92946930404&traceid=V0-153-af8b258c75ad3bc6&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HcPJAtCQKOVcjJ0aHb2xcQ-m_mlL0se1rsh9R3oI86vEL_H87du7TOht-_0gpFnpnwtQIQNxhcwP3e0g95o47obKm4z16t9yCf-aNRdVWr0ISI7lvyjhSvQCt_WXnAi-KZqy7qW27UY3Ed67hUEhNGlm5CVl1etTG3AwJEy4JRLpHP002efNBEb254Cheu-kHD-aitQU0OQMR8fIkqcD2BUi92YzzVfmyQKoJsOMjv_xZCSpXf-WWq1ZMAMJ5RnKXQF-W1AbBCmXEW4y-sWWzZjhxwg973sdU68S3jH26D8pceXtfrUDCEg6yuHQ86KTCPkWDncXY9FBi74FuG92o98gfAPBi2lu3gbDIGNwCQXXLFLnCMHQLtRyo2NyXdI8rEKXjxyi0PeAkPIB4-VjSDaT_m0EfJ5G2tfhLadot3Joe-D_7er0mXl1vN83XIJqKzXtOsBOLi-E3m6vaj-CXfTXHbM0Du93JSUtCdP3HwcHAS8YhIL7EmLDWZl5A0MwCEpE26EuXDjdUSbcw3t51rZfzfeuSyMF0FJxRdgwDqBp-lZONsCL2Tqv-jenX-c63Ep6_yOaC1avdb-4HaoVdmVLkVY5qh50JAfBwTSasxtEyiSNn7Y=",
+    "price": 36900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&clickBeacon=242f0340-ea9a-11f1-ae3f-a95bfef81a28%7E3&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/36Dw48NVlfSmh-0b39bjQNx0UB-DnX5n8xx6UpL5xjvJ6YUhrd1jIwhX_JiIuat99LSdg9ykwnD7QLP8LYyrQBoiJJAoWvRIKxtn2GeFL4KPXaid9Pg6ljvA_yWjurUTlq8zDHAOiEfs7mbjeXTUSV_9tSFIjTWLSI0vM--I-VEXYfq2ZUMVlq_B5gj9k53-gYxbuVplBAdGJRbLDVc8TU4yCRSXhbxLu3SpG_NX84po_YY4CTDXOOpFPhZ1fPKNbj7t3sIGqxAOGjOoqwpwOPYwjOaf6Y6aN61LeyGKN-JBMGL14asz631WrovMFiZuqSpoTneouRIcL4R_XdWLYwnqtVs-st8EWzTKWI5MSJiKRqCxGfI85JTMcBBG6mBFvAmk1vC5E9uXFZ7z84ZKaUyhy4iKgv4OgjqlE0xiB3WVeUb9ogxMw3tggcwkoK_BwrtQov_rc5H9FYlA1VZ_p3PGarasVWIX_6D2X7u95CfYajyDCsQjJTUEihfAA2V4J1aMhjDhsjuJAVEdg4CZHoxtrEsZsv37yfGcQ9sqPrL6LB7oz05X6H70Nk-6Gh26VJKfNaEaJu8gOEn9GP3L8rY22w9GEt0DeE0=",
+    "price": 42640,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "유니마트 DHA & EPA 오메가3 1000 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9161987630&itemId=26398783032&vendorItemId=93375005306&traceid=V0-153-25ca63eb15c30dd8&requestid=20261127113303367173775335&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/aTxYT4kpjj0hBI5JabvHVD-i_22OWmQFGaX2fCTvIdo_TwEaqtdInmgHeKTfM4bhP650KMOSgt_Gk9BveGe9qhu4Nsu4U1YpAuU-cRVF_l6ogqw-y0ljipT7k2dWvNfTXIONtkx5K_yNUS1FGBG07PkKHLajdH-cMLLaT3mZHKNOwT9dCyUBmxqEztcEzaLomaZiyNnHV-GPU4r57OxF5mMWPVXz1t5pMriAHGt4lDsA8gMLc629cwaQ3dyJZgeIhnRTF92ogS3PgsqYN9E9PLZ904SEqEoA982Icl60c_2kWn6f-uLxKc8_Np3CS13jN3loStzmzOHU7OvlRPllT1Sy7Ctqi3WF3mcPoV34LtK4vhazdKCnf4u5srBiuaknyruL7FksBmeZXIeN2jEZ3cpKgZ41RQoVOrsZNCDs03ts0YHg9ABmyrAOdWh_DLyUmgARF0B7RFG17mCuIt_i5sc47U53Ji_xeVkbzzVhuqcb4V8D6VRRMRxWLtfKWGP_ko9FNHxgzh7SurcR4x2MwV9MleyWrde27YKuRyDtsM0RYhQN_eajcJxxYSiOFX9jB50w7CFhLjMkmBWxFccYjeB4kzQoJWxlNHNAZPtvVZWqn5Ap",
+    "price": 21070,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노벨랩스 알래스카 알티지 오메가3 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9631966315&itemId=28771225085&vendorItemId=95768925601&traceid=V0-153-3eac8542f04f6b36&requestid=20261126181638476277161313&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/AQsmCBCXlOkWvpj_ARl5brTuv4wv4C6kI11R-s97Xr0rcF70bOka61KcU0h2F_SzKwyDhOstEAcvwUDcKxZBfFDR94RvwqZznoOEXPRJOYA-40VbLbfW5dORugzL-x5UeLiq3N-lhNlmsYUSPz01IQWV68vNAOaKGitfqyjfTZsNBmh-CdwZt5NLHPDcsdT8JNUotRVPOH43qt1ftH-0Q34IG4-gb93ku6uqiqK9_9MBDQMxJu4lyfG_ruLbc6VaYy3qFeTLKuTd-YaXoaDY07QwRT0_hqIxy0ygApUJVRR2tmExujHc3pgj4l6Hg37SI6kbtxEQGnZst42y73vQp6gIgX16yYxZ35E7nbcpJ53wgSX0SRVVvl9QiotwOjApo5zJ1UIZQ-l3ZIgxWc5-PWrQGsyfXbHeYQNDhZAAnpxyvxQwabrFEsDsC_4ooUX2LaSlMnXnLDY-GOUFcNWhZjnlVORilRcuqe44bB1vSFzNpYVFvNlg8iCByDJS4sPiJV0enkzj4YCUR-ctdktqHZb4Kfc5F-p1-Hm4e0MeEKHLvjHDD_Bj-Q==",
+    "price": 22900,
+    "rocket": true,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남 오메가3 알래스카 알티지 1000 360캡슐 12개월 12박스 EPA 720mg DHA 280mg 643605",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9808233629&itemId=29372761025&vendorItemId=96284810735&traceid=V0-153-cc8b6552fa7116f4&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/h5B7yqiqjcvfnCchh3XjJb2E_I6u9dJMfduPd77bPtE9bbOvEXcywQB58_lvK7W23gk2d1zo9ZxkBMT4ppK3ZpmAK10Uf-wrtEq9MptHIpf0Kte1uguU_1_rw4Qy2opqocwcpYRbgizIsdJAig6SbuwKK1LUgUsTQWtiu1dtuOoIAsP0WP6nFIOiMr4a2NQWzzAV5nn9frC8al8zV2m49vwVGT37b7rkMt6akRIFQ4KJddmLRRSf4Uv1VE0tSrgO8LSCcq0Pt44_psjqt2Qcw7R628WqzrxSckAh3gvDMLCWlZFG_uupW-cE7RyE0S2txfPU4EIhSq5PyCnswcfaRkU_34P7V6BJqWzuFnGucLJcyHMF86CDhT7JZgltdE8zHznDYXOc8INd-3KMmO6oQs4wtc5aXiYWkB-DO6huyX5h_STkpH_jomeYQ21-Ok6lj5Srdi7RFBXONZ4ySC61fPiObC3MVw1gCBn5t5bJSxUl7rz6HNV6n2sq5kdFtdhWrlOgsOTtZJy0LpzUvfjs1euwAHVmGgl2g6oALWMv8wGetKK0F3k=",
+    "price": 262600,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "오메가3",
+   "EPA+DHA 합"
+  ],
+  "rule": {
+   "queries": [
+    "rTG 오메가3",
+    "알티지 오메가3"
+   ],
+   "all": [],
+   "any": [
+    "오메가|omega|알티지|rTG"
+   ],
+   "not": "크릴|아마씨|들기름|식물성"
+  }
  }
 }
