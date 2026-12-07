@@ -24,7 +24,7 @@ jobs:
     env:
       COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
       COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-      SEARCHES: ${{ inputs.searches || '1' }}
+      SEARCHES: ${{ inputs.searches || '3' }}  # 12-08 1→3(시간당 쿠팡 10회 공용: 몰 배포 2시간에 2회 + 이것 3회)
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4

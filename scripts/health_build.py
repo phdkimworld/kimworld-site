@@ -401,7 +401,7 @@ def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
 
 
-UNIT = re.compile(r'(\d{2,4})\s*(캡슐|소프트젤|정|포|알|스틱|개입|T|tab)', re.I)
+UNIT = re.compile(r'(\d{2,4})\s*(캡슐|소프트젤|정|포|알|스틱|개입|회분|서빙|T|tab)', re.I)  # 12-08 회분·서빙(분말 크레아틴·콜라겐)
 
 
 def unit_price(p: dict) -> int | None:
@@ -1032,10 +1032,19 @@ def brand_rank() -> list[str]:
         return []
 
 
-def order_items(items: list, rank: list | None = None) -> list:
-    """12-03 운영자 "전환율이 높은 브랜드가 있으면 먼저 올리고 정보가 없을땐 가격 낮은순 노출": 순위 브랜드 → 가격 낮은 순(가격 없는 것 맨 뒤)."""
+def order_items(items: list, rank: list | None = None, ok=None) -> list:
+    """12-03 운영자 "전환율이 높은 브랜드가 있으면 먼저 올리고 정보가 없을땐 가격 낮은순 노출": 순위 브랜드 → 가격 낮은 순(가격 없는 것 맨 뒤).
+    12-08 독립 수익성 평가 반영(운영자 "평가 받고 반영해"): 맨 위 두 칸이 가격·그림 없는 항목·기준 안 맞는 제품이던 것(크레아틴 1번이 알파GPC)
+      → ① 가격 있는 것 먼저 ② 1알(1회분)값이 같은 페이지 중앙값의 3배 넘는 판매처는 뒤로 ③ 제품명에 맞는 기준(✓) 많은 순 ④ 그 안에서 전환율 브랜드 ⑤ 1알값·가격 낮은 순."""
     pos = {b: i for i, b in enumerate(brand_rank() if rank is None else rank)}
-    return sorted(items, key=lambda p: (pos.get(brand_of(p), len(pos)), not (p.get("price") or 0) > 0, p.get("price") or 0))
+    up = {id(p): unit_price(p) for p in items}
+    us = sorted(v for v in up.values() if v)
+    med = us[len(us) // 2] if len(us) >= 3 else None
+    def key(p):
+        pr = p.get("price") or 0
+        u = up[id(p)]
+        return (not pr > 0, bool(med and u and u > 3 * med), -len(ok(p)) if ok else 0, pos.get(brand_of(p), len(pos)), u or pr, pr)
+    return sorted(items, key=key)
 
 
 DISC_RX = re.compile(r"쿠팡\s?파트너스|수수료를 제공|일정액의 수수료|https?://")
@@ -1105,7 +1114,7 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
             k_ = re.sub(r"[\s,·]+", "", p_.get("name", "").split(",")[0]).lower()
             if k_ not in _seen:
                 _seen.add(k_); _its.append(with_img(p_, _im))
-        _its = order_items(_its)  # 12-03: 기준 맞는 수 순 → 전환율 브랜드 먼저, 나머지 가격 낮은 순
+        _its = order_items(_its, ok=_ok)  # 12-08: 가격 있는 것 → 비싼 판매처 뒤로 → 기준 맞는 수 → 전환율 브랜드 → 1알값 낮은 순
         d = {**d, "items": _its}
         def _badged(p_):
             h = card(p_) if p_.get("image") else shop_card(p_)
@@ -1158,11 +1167,16 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                   {"@type": "ListItem", "position": 3, "name": d["title"], "item": f"{base}/p/{slug}/"}]}] if indexable else None
         if indexable and lastmod is not None:
             lastmod[f"p/{slug}/"] = max(mod, pub)
-        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{share_bar()}{sbox}<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
+        # 12-08 독립 평가: 휴대폰 첫 화면(844px)에 제품이 0개였음 → 요지 아래 '제품 N개 바로 보기' + 아래 고정 버튼
+        jump = f'<a class="jp" href="#picks">기준에 맞는 제품 {len(d["items"])}개 바로 보기 ↓</a>'
+        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{share_bar()}{sbox}{jump}<a class="stick" href="#picks" id="pstick">제품 {len(d["items"])}개 보기 ↓</a>'
+                '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("picks");if(!s||!g||!window.IntersectionObserver)return;'
+                'new IntersectionObserver(function(e){if(e[0].isIntersecting||e[0].boundingClientRect.top<0)s.style.display="none";else s.style.display=""}).observe(g)})()</script>'
+                f'<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
                 + (f'<dl class="pc">{crows}</dl>' if crows else "")
                 + (f'<p class="pn">{esc(d["note"])}</p>' if d.get("note") else "") + '</div>'
-                f'<h2 class="ph">이 기준으로 고른 제품 {len(d["items"])}개 <small>✓ = 제품명에 적힌 기준</small></h2>'
+                f'<h2 class="ph" id="picks">이 기준으로 고른 제품 {len(d["items"])}개 <small>✓ = 제품명에 적힌 기준</small></h2>'
                 f'<div class="grid" data-sub="p-{slug}">{grid}</div>'
                 '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p>'
                 + ptxt +
@@ -1173,7 +1187,7 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                 '.pp{margin:0 0 12px;font-size:16px;line-height:1.5;font-weight:700;color:#00704A}.pc{margin:0}.pc div{display:flex;gap:10px;padding:7px 0;border-top:1px solid #e2e2e2}.pc dt{flex:none;width:5.2em;font-size:13px;font-weight:800;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:700;line-height:1.5}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph small{font-size:12px;font-weight:600;color:var(--muted);margin-left:6px}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:6px;padding:2px 6px}'
                 '.ph{font-size:17px;margin:4px 0 10px}' + SHARE_CSS + '.sbox{padding:16px;border-radius:14px;border:2px solid #141414;margin:4px 0 16px;background:#fff}'
                 '.sq{margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.45}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}'
-                '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:block;margin-top:12px;padding:11px;border-radius:10px;background:#141414;color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
+                '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--muted)!important}.jp{display:block;margin:10px 0 0;padding:11px;border-radius:10px;background:var(--accent);color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
         _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
         w(f"p/{slug}/index.html", page(c, cat, title, body, f"p/{slug}/", desc, "", noindex=not indexable, ld=ld, og_img=_og, og_title=f"{d['title']} | {c['name']}"))
         n += 1

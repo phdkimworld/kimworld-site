@@ -21,7 +21,9 @@ def main():
     if not (a and s):
         print("::notice::쿠팡 키 없음"); return 0
     d = json.loads(PP.read_text())
-    todo = sorted([k for k, v in d.items() if len(v.get("items", [])) < TARGET and (v.get("rule") or {}).get("queries")], key=lambda k: len(d[k]["items"]))
+    # 12-08 독립 수익성 평가: 가격·그림 없는 목록 항목까지 세어 '6개 다 참'으로 보던 것(클릭 1위 콜라겐 페이지가 가격 있는 제품 0개) → 가격 있는 제품 수로
+    priced = lambda v: sum(1 for p in v.get("items", []) if (p.get("price") or 0) > 0)
+    todo = sorted([k for k, v in d.items() if priced(v) < TARGET and (v.get("rule") or {}).get("queries")], key=lambda k: priced(d[k]))
     left = int(os.environ.get("SEARCHES") or 1); changed = False
     for k in todo:
         if left <= 0:

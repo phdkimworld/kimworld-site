@@ -877,6 +877,11 @@ check(not _miss, f"영상에서 안내할 찾는 말(find_q)로 자기 페이지
 _oi = [{"name": "나우푸드 A", "price": 30000}, {"name": "솔가 B", "price": 50000}, {"name": "C", "price": 10000}, {"name": "D", "price": 0}]
 check([p["name"] for p in _hb.order_items(_oi, [])] == ["C", "나우푸드 A", "솔가 B", "D"], "맞춤 페이지: 브랜드 정보 없으면 가격 낮은 순(가격 없는 것 맨 뒤)")
 check([p["name"] for p in _hb.order_items(_oi, ["솔가"])] == ["솔가 B", "C", "나우푸드 A", "D"], "맞춤 페이지: 전환율 높은 브랜드 먼저")
+# 12-08 독립 수익성 평가: 가격 없는 항목·비싼 판매처는 브랜드 순위와 상관없이 뒤로, 기준(✓) 많이 맞는 제품이 먼저
+_oj = [{"name": "솔가 X", "price": 0}, {"name": "E 60정", "price": 6000}, {"name": "F 60정", "price": 7200}, {"name": "G 60정", "price": 66000}, {"name": "H 60정 1000IU", "price": 9000}]
+_o2 = [p["name"] for p in _hb.order_items(_oj, ["솔가"], ok=lambda p: ["1000IU"] if "1000IU" in p["name"] else [])]
+check(_o2 == ["H 60정 1000IU", "E 60정", "F 60정", "G 60정", "솔가 X"], f"맞춤 페이지: 가격 있는 것 → 비싼 판매처 뒤 → 기준 많이 맞는 순 {_o2}")
+check(_hb.unit_price({"name": "크레아틴 모노하이드레이트 450g 90회분", "price": 27000}) == 300, "1회분당 값: 회분 표기도 셈")
 # 12-03 운영자 "쿠팡api로 카테고리별 구매 횟수및 액수를 트랙해서 관리탭에 넣어"
 import coupang_orders as _co
 _ag = _co.aggregate([{"date": "20261201", "subId": "HMomega", "categoryName": "건강식품", "quantity": 2, "gmv": 30000, "commission": 900},
