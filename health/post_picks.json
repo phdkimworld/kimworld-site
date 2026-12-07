@@ -1561,6 +1561,14 @@
     "brand": "라이프익스텐션",
     "form": "캡슐",
     "src": "list:멀티비타민"
+   },
+   {
+    "name": "센트룸 실버 우먼 50+ 멀티비타민 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8402762173&itemId=21417426848&vendorItemId=90122836188&traceid=V0-153-c5ccb8c303307b1d&requestid=20261208044214021114052162&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/9d6zQ6LWt8ETUcoX9Yo5ZWCEPyuUNxFURzyVb-uVEaP7JV9BKyjOvPTION2Qxtg83ziMbipQ7EcrnclSk-IJ8EUh9o8hICAip6kYPg-d-guqEaqoQrWK2LYAdkvwLWUxKVx0935sNvNEI9xYYl43TuTqXTFCiZT_3g1kzAK2voFm0QfrTwMnhJNCybWaRy_q7MOD6HAJEdHfT4tqbSd337NpMMnFIJnl2GiVxXD9CwL6Fi6kgA-csAdcmES42MuHeuL_DlemHg-wz1HTEAUghmMPB84A9qBFpJzCYdLSyc7L1FwnnN3LTQ4jK8QwujookDFRssmMWF7T0p3d3UcjsMh10zQn7VKHv-DOSgSA2HFb86CiOcs3VneL-dx5OgSgHwKMQhOGi7aZhbRIkFoSRuIki02z-Ebcus7Dv4zr0lBvx1dLYMPgkEvAb1nd8ExSS2g0iuEUlOT-69VM0w2HsROEnbn0da7NEOSiisa-hrIFKFFXWzZwEHPUUiFGz_MlxpGbG_mDDCeGBLBd-lP4fz2W45F4gfUIj9T4TKksf26AdKJJxw==",
+    "price": 33010,
+    "rocket": false,
+    "src": "search:종합비타민 미네랄 시니어"
    }
   ],
   "guide": null,
@@ -1577,7 +1585,8 @@
    "any": [],
    "not": "어린이|키즈|임산부|젤리|구미|강아지|반려",
    "done": [
-    "멀티비타민 미네랄 50세 이상"
+    "멀티비타민 미네랄 50세 이상",
+    "종합비타민 미네랄 시니어"
    ]
   },
   "og": [
