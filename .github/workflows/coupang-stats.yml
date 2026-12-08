@@ -10,6 +10,9 @@ on:
       probe:
         description: "1이면 응답 필드 이름을 봉인 요약에 넣음"
         required: false
+      probe_subs:
+        description: "하위 ID 몇 개(쉼표) — 보고서를 subId 를 지정해 따로 물어 클릭 수를 봉인 요약 probe_subs 에(12-08 하위 ID 집계 확인)"
+        required: false
 
 permissions:
   contents: write
@@ -30,6 +33,7 @@ jobs:
       ADMIN_IN: ${{ secrets.KIMWORLD_ADMIN_TOKEN }}
       OPS_PUSH_TOKEN: ${{ secrets.OPS_PUSH_TOKEN }}
       PROBE: ${{ inputs.probe }}
+      PROBE_SUBS: ${{ inputs.probe_subs }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Restore Coupang cache

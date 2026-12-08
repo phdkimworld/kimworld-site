@@ -68,6 +68,7 @@ def main() -> int:
             if 'http-equiv="refresh"' in f.read_text(encoding="utf-8"):
                 continue  # 12-08 쇼츠 짧은 주소(/<번호>/) — 바로 맞춤 페이지로 넘어감, 추적은 도착 페이지(utm_medium=typed)
             assert "api.drkimworld.com/v1/mhit" in f.read_text(encoding="utf-8") and "SITE='health'" in f.read_text(encoding="utf-8"), f
+            assert "mk_cu" in f.read_text(encoding="utf-8") and "u:U" in f.read_text(encoding="utf-8"), f"{f}: 사람(세션) 단위 쿠팡 클릭(u) 없음 — 12-08"
         assert 'data-sub="g-omega3"' in g
         sm = (out / "sitemap.xml").read_text(encoding="utf-8")
         # 12-02 RSS(네이버 RSS 제출): 올바른 XML, 가이드마다 항목, 모든 페이지에 alternate 링크

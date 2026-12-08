@@ -10,6 +10,7 @@
 """
 import datetime as dt
 import json
+import re
 import os
 import sys
 import urllib.parse
@@ -50,10 +51,10 @@ def day_of(x):
     return f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 and d.isdigit() else ""
 
 
-def fetch(kind, start, end, access, secret):
+def fetch(kind, start, end, access, secret, sub=""):
     out, page = [], 0
     while page < 20:
-        q = urllib.parse.urlencode({"startDate": start, "endDate": end, "page": page})
+        q = urllib.parse.urlencode({"startDate": start, "endDate": end, "page": page, **({"subId": sub} if sub else {})})
         rs = rows_of(cs.report_get(BASE + kind, q, access, secret))
         out += rs
         if len(rs) < 1000:
@@ -144,7 +145,18 @@ def main() -> None:
     for t in tags.values():
         for k, v in t.items():
             allt[k] = allt.get(k, 0) + v
-    summ = {**tot, "by_sub": dict(sorted(bysub.items(), key=lambda kv: -kv[1]["clicks"])[:60]), "yt_by_cat": {k: {"clicks": v["clicks"], "commission": v["commission"], "videos_with_clicks": len(v["subs"])} for k, v in ytcat.items()}, "click_addtags": allt, "click_addtags_by_sub": tagsub, "orders_detail": odet[-80:], "days": len(rows), "range": [start, end], **({"probe_fields": probe} if probe else {})}
+    # 12-08 운영자 "사이트 클릭수와 실제 쿠파스 집계 클릭수가 왜 이렇게 달라" → "둘다해": 9월부터 모든 줄의 subId 가 비어 있음(by_sub 가 '(없음)' 하나).
+    #   보고서가 subId 를 지정해 물어야만 나눠 주는지 확인 — PROBE_SUBS 의 하위 ID마다 clicks 를 따로 받아 합계만 남김(-1 = 받기 실패)
+    psubs = {}
+    for sub in [re.sub(r"[^A-Za-z0-9]", "", x)[:20] for x in os.environ.get("PROBE_SUBS", "").split(",")][:8]:
+        if not sub:
+            continue
+        try:
+            rs = fetch("clicks", start, end, access, secret, sub)
+            psubs[sub] = {"clicks": sum(int(num(first(x, "click", "clicks", default=0))) for x in rs), "rows": len(rs), "subIds": sorted({str(first(x, "subId", default="")) for x in rs})[:5]}
+        except Exception as e:
+            psubs[sub] = {"clicks": -1, "err": type(e).__name__}
+    summ = {**({"probe_subs": psubs} if psubs else {}), **tot, "by_sub": dict(sorted(bysub.items(), key=lambda kv: -kv[1]["clicks"])[:60]), "yt_by_cat": {k: {"clicks": v["clicks"], "commission": v["commission"], "videos_with_clicks": len(v["subs"])} for k, v in ytcat.items()}, "click_addtags": allt, "click_addtags_by_sub": tagsub, "orders_detail": odet[-80:], "days": len(rows), "range": [start, end], **({"probe_fields": probe} if probe else {})}
     Path(os.environ.get("SEAL_OUT") or ROOT / ".cache" / "coupang_summary.json").write_text(json.dumps(summ, ensure_ascii=False), encoding="utf-8")
     print(f"::notice title=쿠팡 일별::{len(rows)}일치 받음(숫자는 비공개 저장)")
 

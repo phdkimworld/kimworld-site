@@ -37,7 +37,7 @@ def lines(m: dict | None) -> list[str]:
         site, sess, clicks = t["site"], t.get("sess") or 0, t.get("clicks") or 0
         p = prev.get(site) or {}
         chg = f" (전주 {p.get('sess') or 0})" if p else ""
-        out.append(f"- {NAMES.get(site, site)}: 세션 {sess}{chg} · 참여 {_rate(t.get('engaged') or 0, sess)} · 2페이지+ {_rate(t.get('deep') or 0, sess)} · 쿠팡 클릭 {clicks}(세션당 {_rate(clicks, sess)})")
+        out.append(f"- {NAMES.get(site, site)}: 세션 {sess}{chg} · 참여 {_rate(t.get('engaged') or 0, sess)} · 2페이지+ {_rate(t.get('deep') or 0, sess)} · 쿠팡 클릭 {clicks}(세션당 {_rate(clicks, sess)})" + (f" · 클릭한 사람 {t.get('uclicks')}(쿠팡 집계와 비교할 숫자, 12-08부터)" if t.get("uclicks") is not None else ""))
         chs = [x for x in m.get("channels") or [] if x["site"] == site]
         if chs:
             out.append("  - 채널: " + " · ".join(f"{CH_KO.get(x['ch'], x['ch'])} {x['sess']}({_rate(x.get('clicks') or 0, x['sess'])} 클릭)" for x in chs[:6]))

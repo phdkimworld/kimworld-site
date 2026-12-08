@@ -6,6 +6,7 @@
   search(구글·네이버·다음·빙…) · ai(챗GPT·퍼플렉시티·제미나이…) · youtube · social(Threads·인스타·페북·X) · messenger(카톡·텔레그램)
   · community(블로그·카페·커뮤니티) · email · internal(drkimworld.com·다른 몰) · referral · direct
 - 세부 출처(sd): utm_source 또는 리퍼러 호스트, 캠페인(c): utm_campaign[.utm_medium]
+- 사람 단위 쿠팡 클릭(u, 12-08 운영자 "사이트 클릭수와 실제 쿠파스 집계 클릭수가 왜 이렇게 달라" → "둘다해"): 한 세션(탭)에서 처음 누른 쿠팡 클릭만 1 — 쿠팡 집계와 같은 기준으로 비교(hm_acq.uclicks)
 - 클릭(k): 바깥으로 나가는 링크만 — coupang(쿠팡) · guide(건강몰 가이드) · youtube · site(본 사이트) · mall(다른 몰) · other.
   sub = 링크가 들어 있는 가장 가까운 [data-sub] 의 값(진열 '자리': deals·rank·c-food·g-omega3 …). 없으면 '-'
 - 참여(en): 세션 누적 15초 이상 또는 스크롤 50% 이상이 처음 된 페이지에서 한 번
@@ -21,7 +22,7 @@ from __future__ import annotations
 
 API = "https://api.drkimworld.com/v1/mhit"
 
-_JS = r"""<script>(function(){try{try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('hm_nt','1');if(/[?&]notrack=0/.test(location.search))localStorage.removeItem('hm_nt');if(localStorage.getItem('hm_nt'))return}catch(e){}var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0,BS=0;
+_JS = r"""<script>(function(){try{try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('hm_nt','1');if(/[?&]notrack=0/.test(location.search))localStorage.removeItem('hm_nt');if(localStorage.getItem('hm_nt'))return}catch(e){}var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0,BS=0,U=0;
 var PATH=location.pathname.replace(/index\.html$/,'');var n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n);
 function cls(h){h=(h||'').toLowerCase();if(!h)return 'direct';
 if(/(^|\.)(google|naver|daum|bing|yahoo|yandex|duckduckgo|zum|ecosia|nate)\./.test(h)&&!/mail\./.test(h))return 'search';
@@ -45,11 +46,12 @@ addEventListener('scroll',function(){var d=document.documentElement,h=d.scrollHe
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h;try{h=new URL(a.href,location.href)}catch(x){return}
 if(h.host===location.host)return;var k=/coupang\.com$/.test(h.hostname)||/coupa\.ng$/.test(h.hostname)?'coupang':/^health\.drkimworld\.com$/.test(h.hostname)&&/^\/guide\//.test(h.pathname)?'guide':/(youtube\.com|youtu\.be)$/.test(h.hostname)?'youtube':/^(www\.)?drkimworld\.com$/.test(h.hostname)?'site':/^(mall|health)\.drkimworld\.com$/.test(h.hostname)?'mall':'other';
 if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0-9]{1,20}$/.test(si)&&si.slice(-PFX.length-1)!=='p'+PFX){h.searchParams.set('subid',si+'p'+PFX);a.href=h.toString()}}
+if(k==='coupang'&&!ss.getItem('mk_cu')){ss.setItem('mk_cu','1');U=1}
 var b=a.closest('[data-sub]'),bre=k==='coupang'?a.closest('[data-br]'):null;if(ks.length<10)ks.push({k:k,sub:b?b.getAttribute('data-sub'):'-',br:bre?bre.getAttribute('data-br'):''});if(k!=='coupang')send();},true);
 function send(){if(sent)return;sent=1;var a=secs(),cum=+(ss.getItem('mk_t')||0)+a;ss.setItem('mk_t',cum);var en=0;
 if(!ss.getItem('mk_e')&&(cum>=15||sc>=50)){en=1;ss.setItem('mk_e','1')}
 var OP=0;try{if(/^\/admin/.test(PATH))localStorage.setItem('hm_op','1');OP=localStorage.getItem('hm_op')?1:0}catch(x){}
-var b={op:OP,site:SITE,p:PATH,lp:S.lp,ch:S.ch,sd:S.sd,c:S.c,pf:PFX,s:n,a:a,sc:sc,m:/Mobi|Android/i.test(navigator.userAgent)?1:0,en:en,k:ks};if(!BS){BS=1;var bq={};document.querySelectorAll('[data-br]').forEach(function(e){bq[e.getAttribute('data-br')]=1});b.bs=Object.keys(bq).slice(0,40)}
+var b={op:OP,site:SITE,p:PATH,lp:S.lp,ch:S.ch,sd:S.sd,c:S.c,pf:PFX,s:n,a:a,sc:sc,m:/Mobi|Android/i.test(navigator.userAgent)?1:0,en:en,k:ks,u:U};U=0;if(!BS){BS=1;var bq={};document.querySelectorAll('[data-br]').forEach(function(e){bq[e.getAttribute('data-br')]=1});b.bs=Object.keys(bq).slice(0,40)}
 try{navigator.sendBeacon(API,new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(x){}}
 document.addEventListener('visibilitychange',function(){if(document.hidden){if(last){vis+=Date.now()-last;last=0}send()}else{last=Date.now();sent=0;ks=[];vis=0;n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n)}});
 addEventListener('pagehide',function(){if(last){vis+=Date.now()-last;last=0}send()});}catch(e){}})();</script>"""

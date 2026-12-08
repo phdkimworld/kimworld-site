@@ -374,13 +374,13 @@ const SECS = ["top", "ans", "can", "news", "term", "p1", "p2", "p3", "p4", "p5",
 async function mallStats(db, since, prevSince) {
   const all = (sql, ...a) => db.prepare(sql).bind(...a).all().then((r) => r.results || []);
   const [tot, prev, daily, byCh, bySrc, byLp, byCamp, clicks, pages, profs, profEv, brands] = await Promise.all([
-    all("SELECT site, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site", since),
-    all("SELECT site, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? AND day < ? GROUP BY site", prevSince, since),
-    all("SELECT day, site, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY day, site ORDER BY day", since),
-    all("SELECT site, ch, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site, ch ORDER BY sess DESC", since),
+    all("SELECT site, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(clicks) AS clicks, SUM(uclicks) AS uclicks FROM hm_acq WHERE day >= ? GROUP BY site", since),
+    all("SELECT site, SUM(sess) AS sess, SUM(clicks) AS clicks, SUM(uclicks) AS uclicks FROM hm_acq WHERE day >= ? AND day < ? GROUP BY site", prevSince, since),
+    all("SELECT day, site, SUM(sess) AS sess, SUM(clicks) AS clicks, SUM(uclicks) AS uclicks FROM hm_acq WHERE day >= ? GROUP BY day, site ORDER BY day", since),
+    all("SELECT site, ch, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(deep) AS deep, SUM(clicks) AS clicks, SUM(uclicks) AS uclicks FROM hm_acq WHERE day >= ? GROUP BY site, ch ORDER BY sess DESC", since),
     all("SELECT site, ch, src, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site, ch, src ORDER BY sess DESC LIMIT 40", since),
     all("SELECT site, lp, SUM(sess) AS sess, SUM(engaged) AS engaged, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? GROUP BY site, lp ORDER BY sess DESC LIMIT 40", since),
-    all("SELECT site, src, camp, SUM(sess) AS sess, SUM(clicks) AS clicks FROM hm_acq WHERE day >= ? AND camp != '-' GROUP BY site, src, camp ORDER BY sess DESC LIMIT 300  /* 12-02 글 키워드별 성적에 모든 글 캠페인 필요 */", since),
+    all("SELECT site, src, camp, SUM(sess) AS sess, SUM(clicks) AS clicks, SUM(uclicks) AS uclicks FROM hm_acq WHERE day >= ? AND camp != '-' GROUP BY site, src, camp ORDER BY sess DESC LIMIT 300  /* 12-02 글 키워드별 성적에 모든 글 캠페인 필요 */", since),
     all("SELECT site, kind, sub, SUM(n) AS n FROM hm_click WHERE day >= ? GROUP BY site, kind, sub ORDER BY n DESC LIMIT 60", since),
     all(`SELECT p.site, p.path, SUM(p.pv) AS pv, SUM(p.sess) AS sess, SUM(p.secs) AS secs, SUM(p.engaged) AS engaged, SUM(p.scroll) AS scroll, SUM(p.scroll_n) AS scroll_n,
            (SELECT COALESCE(SUM(c.n), 0) FROM hm_click c WHERE c.day >= ? AND c.site = p.site AND c.path = p.path AND c.kind = 'coupang') AS coupang
@@ -903,16 +903,17 @@ export default {
         if (!op) op = await isOp(db, ih, now);
         if (op) { await countBot(db, today, "hmall:operator"); return json(req, { ok: true }); }
         if (!(await allow(db, `mhit|${ih}`, 1500, 864e5, now))) return json(req, { ok: false });
-        const eng = b.en ? 1 : 0, coup = ks.filter((x) => x.k === "coupang").length, uiN = ks.filter((x) => x.k === "ui").length;
+        const eng = b.en ? 1 : 0, coup = ks.filter((x) => x.k === "coupang").length, ucl = coup && b.u === 1 ? 1 : 0, uiN = ks.filter((x) => x.k === "ui").length;
         // 시청자 프로필(영상의 관심 분야 코드, 사람 정보 아님): 링크 aud= 또는 영상 slug → profile_map. 모르면 '-'
         const prof = /^[a-z]{2,8}$/.test(String(b.pf || "")) ? String(b.pf) : "-";
         const q = [db.prepare(`INSERT INTO hm_page (day, site, path, pv, sess, secs, engaged, scroll, scroll_n, mob) VALUES (?, ?, ?, 1, ?, ?, ?, ?, ?, ?)
             ON CONFLICT(day, site, path) DO UPDATE SET pv = pv + 1, sess = sess + excluded.sess, secs = secs + excluded.secs, engaged = engaged + excluded.engaged,
             scroll = scroll + excluded.scroll, scroll_n = scroll_n + excluded.scroll_n, mob = mob + excluded.mob`).bind(today, site, path, s === 1 ? 1 : 0, a, eng, sc, sc ? 1 : 0, m)];
         // 유입 표: 세션 첫 페이지에서 세션 1, 이후 페이지는 같은 칸에 깊이(deep)·클릭만 더한다(랜딩 lp·출처는 화면이 세션 동안 기억)
-        q.push(db.prepare(`INSERT INTO hm_acq (day, site, ch, src, camp, lp, sess, engaged, deep, clicks) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT(day, site, ch, src, camp, lp) DO UPDATE SET sess = sess + excluded.sess, engaged = engaged + excluded.engaged, deep = deep + excluded.deep, clicks = clicks + excluded.clicks`)
-          .bind(today, site, ch, sd, camp, lp, s === 1 ? 1 : 0, eng, s === 2 ? 1 : 0, coup));
+        // 12-08 uclicks = 사람(세션) 단위 쿠팡 클릭 — 한 세션 첫 쿠팡 클릭만 1(쿠팡 파트너스 집계와 비교용)
+        q.push(db.prepare(`INSERT INTO hm_acq (day, site, ch, src, camp, lp, sess, engaged, deep, clicks, uclicks) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(day, site, ch, src, camp, lp) DO UPDATE SET sess = sess + excluded.sess, engaged = engaged + excluded.engaged, deep = deep + excluded.deep, clicks = clicks + excluded.clicks, uclicks = uclicks + excluded.uclicks`)
+          .bind(today, site, ch, sd, camp, lp, s === 1 ? 1 : 0, eng, s === 2 ? 1 : 0, coup, ucl));
         for (const x of ks) if (x.k !== "ui") q.push(db.prepare(`INSERT INTO hm_click (day, site, path, kind, sub, ch, n) VALUES (?, ?, ?, ?, ?, ?, 1)
             ON CONFLICT(day, site, path, kind, sub, ch) DO UPDATE SET n = n + 1`).bind(today, site, path, x.k, x.sub, ch));
         // 12-03 브랜드별 전환: bs = 이 페이지에 보인 브랜드(한 번씩), k[].br = 쿠팡 클릭한 제품의 브랜드

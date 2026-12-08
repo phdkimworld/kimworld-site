@@ -496,7 +496,7 @@ check(an.data.totals.pv === 3 && an.data.bots.quick === 2 && an.data.bots.quick_
 
 console.log("건강몰 방문·클릭(본 사이트 통계·김박사 몰 mall_ev 와 분리)");
 const pvBefore = (await call("GET", "/v1/admin/analytics?days=7", { auth: "Bearer adm" })).data.totals.pv;
-r = await call("POST", "/v1/mhit", { body: { site: "health", p: "/guide/omega3/", ch: "youtube", sd: "youtube", c: "omega3-long", pf: "blood", s: 1, a: 95, sc: 70, m: 1, en: 1, bs: ["쏜리서치", "나우푸드", "쏜리서치", "<b>x"], k: [{ k: "coupang", sub: "g-omega3", br: "쏜리서치" }, { k: "evil", sub: "x", br: "나우푸드" }, { k: "ui", sub: "pf-next" }] }, ip: "93.0.0.1" });
+r = await call("POST", "/v1/mhit", { body: { site: "health", p: "/guide/omega3/", ch: "youtube", sd: "youtube", c: "omega3-long", pf: "blood", s: 1, a: 95, sc: 70, m: 1, en: 1, bs: ["쏜리서치", "나우푸드", "쏜리서치", "<b>x"], k: [{ k: "coupang", sub: "g-omega3", br: "쏜리서치" }, { k: "evil", sub: "x", br: "나우푸드" }, { k: "ui", sub: "pf-next" }], u: 1 }, ip: "93.0.0.1" });
 check(r.data.ok, "건강몰 방문 받음");
 await call("POST", "/v1/mhit", { body: { site: "health", p: "/", lp: "/guide/omega3/", ch: "youtube", sd: "youtube", c: "omega3-long", pf: "blood", s: 2, a: 20, sc: 30, k: [{ k: "coupang", sub: "best" }] }, ip: "93.0.0.1" });
 await call("POST", "/v1/mhit", { body: { site: "health", p: "/guide/lutein/", ch: "search", sd: "naver", s: 1, a: 40, sc: 20, k: [] }, ip: "93.0.0.2" });
@@ -508,6 +508,7 @@ an = await call("GET", "/v1/admin/analytics?days=7", { auth: "Bearer adm" });
 const M = an.data.hmall;
 const ht = M.totals.find((x) => x.site === "health");
 check(ht.sess === 3 && ht.deep === 1 && ht.clicks === 2 && ht.engaged === 1, "건강몰: 세션 3(무반응 1초 방문 뺌)·두 번째 페이지(deep)·쿠팡 클릭 2·참여 1");
+check(ht.uclicks === 1 && M.daily.some((x) => x.uclicks === 1), "사람(세션) 단위 쿠팡 클릭: 같은 세션 두 번째 쿠팡 클릭은 안 셈(u 없는 클릭·쿠팡 아닌 u 무시)");
 check(M.channels.some((x) => x.ch === "youtube" && x.clicks === 2) && M.channels.some((x) => x.ch === "direct" && x.sess === 1) && M.channels.some((x) => x.ch === "search"), "채널별 세션·클릭(모르는 채널은 direct)");
 check(M.campaigns.some((x) => x.camp === "omega3-long") && M.landings.some((x) => x.lp === "/guide/omega3/" && x.sess === 1), "캠페인·랜딩별");
 check(M.clicks.some((x) => x.sub === "g-omega3" && x.n === 1) && !M.clicks.some((x) => x.kind === "evil"), "자리(data-sub)별 쿠팡 클릭(모르는 종류 버림)");
