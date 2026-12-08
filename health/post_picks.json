@@ -9066,20 +9066,21 @@
   ],
   "items": [
    {
-    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
-    "url": "https://link.coupang.com/a/erTukoRn52",
-    "brand": "쏜리서치",
-    "form": "파우더",
-    "src": "list:콜라겐"
-   },
-   {
     "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
     "url": "https://link.coupang.com/a/fdXn4rfZ36",
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
    }
   ],
+  "order": "fixed",
   "guide": null,
   "og": [
    "콜라겐 펩타이드",
@@ -9087,16 +9088,13 @@
   ],
   "rule": {
    "queries": [
-    "저분자 콜라겐 펩타이드"
+    "콜라겐 펩타이드 분말"
    ],
    "all": [],
    "any": [
     "콜라겐|Collagen"
    ],
-   "not": "강아지|반려|크림|화장|마스크|어린이|키즈|2형|UC|젤리|앰플|로션|히알루론|스킨|네일|헤어|토너|에센스|비오틴|멀티",
-   "done": [
-    "저분자 콜라겐 펩타이드"
-   ]
+   "not": "강아지|반려|크림|화장|마스크|어린이|키즈|2형|UC|젤리|앰플|로션|히알루론|스킨|네일|헤어|토너|에센스|비오틴|멀티"
   }
  },
  "creatine-20g-1wk-active-wingate-story": {
