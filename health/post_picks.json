@@ -5531,6 +5531,22 @@
     "brand": "가든오브라이프",
     "form": "파우더",
     "src": "list:식물성 단백질"
+   },
+   {
+    "name": "일맥진참식 시니어 다이어트 저당고단백 곡물 단백질쉐이크 대용량파우치 분리유청 속편한 식사대용 미숫가루맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9813685717&itemId=29390848815&vendorItemId=96302153344&traceid=V0-153-4a4a8244397eb344&requestid=20261208184154438102530993&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/CbQD81i2maAAzxYRCZ3tEfRkqN9y1y1wWThjUxAZVhVIHZ9JvuYaE3p9-FRgsigIE-xbfG_2ikxrAVCdjwm3JgEQkAAmTdqaO449YUoruzyN2prLI-EopQbQqSmk1Ygr6VJ8k1xENZJ8NE9-N-MWA0qOI4KvDgqpXTXbO625wR6E4_6WOiz1pngcXpvLuBaVSRWqu0GsXeZcQhSp1nkhmvn6VRZ1ZmhNsKeQfe-myQUvL8eiIQDvrvn52IFnFBM2TbRBo-0hspWAspqy8eOjCQlrK-6T5CVW90_hZnD0bh7BSHQH9fFhGnHisgCKESymYDZ0TwrN2QD36cqtMAPce4QZo_RyenOQQ-lkroUw2zwBSAfARXy-inkKMzSBziVMvksiM_yjmXPKKAaKuin6ODaFhtbPUcqBBRhbjPWdvg6cN53_99hZGLLq2NbqvZfAJadMr95WO2WXyd536OfefYtQoKZ-28aoJfX-1dVLzaRbGZsr232FqhH-6kXgNQCD3M6I9yL40PPQHzOVbLGdFNoBGoT89ckKKkrRxJVdMRbT7m0UwJo=",
+    "price": 39900,
+    "rocket": false,
+    "src": "search:유청단백질 분리 파우더"
+   },
+   {
+    "name": "스위치온 다이어트 프로그램 30gx10포 프로틴 쉐이크 분리유청단백질 분말 파우더",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8954657557&itemId=26196712640&vendorItemId=96160022011&traceid=V0-153-d36f95f94b7a6f7c&requestid=20261208184154438102530993&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/3TJDzddeLlx_9h-f3SkBr7ZeW99faoVb_WJZTc5ato8hKu7_cqEvLRL9f53diTbEmF_VhbecLTC7tUQvnq1tRlFmuFIhu8iV92Y2IX3eNcOvq7sRby-pInfZeGYwFgSwIHp8VwIdBeEkBRjSanu7zo04bTgwW0yUZCyR3U7Xr7yMbCTQnwtpQI5E5wwSlCRx6E-aZSaoOF6mQBewabTr0wnt_GqYL1X-HQdSkmqC8zNPzGR3f5i1rYOBeAIyhUcMqSUVuU6orMQIzRXs4hhj5mWw74dKDs5BkyJ4Vgfuzfa2V7A2c85rHPYyds6IpLMKvrAYiuNqHZkBql9kM7z_uSvQony4gPSLhDqfdmPrZZ8411eYV6_j6Ixi_1iP23MFrsPPDujgy1QniT-NdBtm0lBZ9v7YOI-zspgSUkVr6w6DY-iCUrYG77gYp1fdmRvpYgtApNoHT0tYtKNjYWyMinCy9BR6Z_9OPeNmRcPsiViHsjqbIRaptsWGWJAkz6ob3YutFUqOodj_GpbVYYyAujmPM46OjmcLVMcElywpA2CW_WBz_8ZxEOt_nUI6YN2Iu9CY5nRFr5Mu4UxS3_h3Xu08OGlq7PU-",
+    "price": 45000,
+    "rocket": true,
+    "src": "search:유청단백질 분리 파우더"
    }
   ],
   "guide": null,
@@ -5554,7 +5570,8 @@
    "not": "바\\b|프로틴바|음료|드링크|쉐이크 컵|쿠키|과자|어린이|강아지",
    "done": [
     "분리대두단백 파우더",
-    "유청 단백질 파우더"
+    "유청 단백질 파우더",
+    "유청단백질 분리 파우더"
    ]
   }
  },
