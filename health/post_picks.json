@@ -1653,6 +1653,14 @@
     "price": 33010,
     "rocket": false,
     "src": "search:종합비타민 미네랄 시니어"
+   },
+   {
+    "name": "얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9405085004&itemId=27136780037&vendorItemId=81352051865&traceid=V0-153-e945d380dd4b59d2&clickBeacon=6bec6620-f33f-11f1-bfa2-3356d7c71c99%7E3&requestid=20261209044154357322605317&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/YEu6N9fb-1R8eu7LYE6Krp4F0JwHhV47HSVNzSJtVgsdXrARcCkuivNdaFHOeeKllD2n02Ff9Ie7P6fKN0fFecZk4dG46GuUQ9gd8RR9exrhxn5nrLLe1HmQoaygc6N-nmoNdWf6kGKX04kF677Z5cSi5AEtTzw5PODOmdKNbGe2xEZAKneV3NvLy922bwq09BSj5wc8UC6Of4HIFARuUB-8dCJQjrW1xh2dByPGIkCnwShBu1eHoGuNEaE_0SCkohzZEI9HgkEKOz9FTzh7v5kPFZ_0AsZ4Uk9OQfylqgKLupVwJHkdEzaqJ6l-UxPjuNgWH76uemm4jU5nZc9p8smUFtUbvYPyOMM1yMAtm5HJuuarF9HZmYGBnzTq7UNAfaHZ304VhCyIZCBrDOOzntMVATUnlj-vORCi3Pa7OK1kyYerxIH8eTGJjZIxxtEqOSW-2Nc2q3ajs07KR5nsonNRU6P467leI-0nTO3YDS-99s4kSwxdtULJYleXMYUx-_RytyKnERUQcnk4_uQ=",
+    "price": 29120,
+    "rocket": true,
+    "src": "search:종합비타민 50세 이상"
    }
   ],
   "guide": null,
@@ -1671,6 +1679,7 @@
    "not": "어린이|키즈|임산부|젤리|구미|강아지|반려",
    "done": [
     "멀티비타민 미네랄 50세 이상",
+    "종합비타민 50세 이상",
     "종합비타민 미네랄 시니어"
    ]
   },
