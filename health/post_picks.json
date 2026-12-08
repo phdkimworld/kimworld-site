@@ -8235,5 +8235,312 @@
   },
   "kind": "tool",
   "kw": "비트즙"
+ },
+ "eaa-multi-elderly-muscle-story": {
+  "title": "필수아미노산, 노인 12주 근육량",
+  "point": "건강한 노인 38명이 12주 동안 필수아미노산 복합 보충제를 하루 2번 먹자 가짜 무리보다 팔다리 근육량이 0.53kg, 최대 근력이 1.38kg 더 늘었습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "필수아미노산(EAA)",
+    "rx": "EAA|필수 ?아미노산"
+   },
+   {
+    "k": "먹는 법",
+    "v": "하루 2번",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "12주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "필수 아미노산 9종 180베지캡슐 EAA BCAA 단백질 허바 캐나다, 2개, 180정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9334611771&itemId=27678828806&vendorItemId=94640856747&traceid=V0-153-2fd813920e3fddb2&clickBeacon=95a91490-f308-11f1-9ab5-db468967b8d5%7E3&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/wG3iu3ioxFZKDm6PwHxbGHpj1PG9Q_UXtwvkGBlzofBuepqoN4cXVUO4n-cJu1W6OCRGbwiHvNkbRTf6Fqo_x09Q8exVOJXW80JLGErgSZeHlDyoqB9V4mtxv_FNvBwkIUAyxxlZZM8LoKr2HyOKJe0ipiEg57llpk7YRFA4pnqgGyAEYJpD9_i1fKQnlodiOQUZpXvZNwBZB-WHFu_TN-qsx6M3bQb94s03JiUNUc6gxxCXgiO-44RM8HCLXA0QkToFl2snu4xRlrZLHCazdW2y7lucndN7RWfQjlPSZx6-H_8FGww7dNxpU4Ff0jZM-jQcXRJnaG_cnCN9SbwW8DddzklM5488ehLQ5-sUpqzuS5boeY7IvHem3ibJswIQdmCS3-cBizPV4sKiH_1Wd9udVELWNqbnMAhMqqPdE7QLezjryAJ8bET_fbhzRenGxCG7P4CK7WI2LyVYKScJgXPXbHZK2ULtl3MOph_uEMO-9nLpqOt6blO2CVAGtPZgVnm5lwej6WvYv1aZvCDxrvL4kYyudf70CLvd_uOrp_4e",
+    "price": 60000,
+    "rocket": false,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "EVLUTIONNUTRITION EAA 7000 필수아미노산 핑크 레모네이드 맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7869732330&itemId=21495580768&vendorItemId=88549485938&traceid=V0-153-be37296f1e061753&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/dCi2_Wzj8TCb2skEdChDpveObmsuHJoezFr7Xaiz3nwrdHhZy3JX3AwOcJvLltsfT8lrtP_36o1QhMZrnEqQ86uAkbTELP2jdMqwc3ReQvgxhRuPyIe3YLl2I2O7B0hfQIaF_tK1y8HtOBtPUxEyb56yDA_1cOZDmEmek1fXzZZIfoJA793hG99hJwqV_D1lbAqViR4b3nhb5qHZzZ9ZB7EaYFRFq72vaRHUhN0WOZ_JpCxyfn8J7by5rot4FOdIxrhrnfxwkSahBArThIgofmYV7nkOwtb4v9Bx0WfHVtDrIrd9BA1CsEV4m-Iia-whU_54iFsRyld910fvAhw3sRKk8T6FEy1daXikUMNQPVt5QwZDLx5k906_kpvPVpewpjz0Dide9T6suD7vreR701axhXNj99Id80fFaRp-dwFRXjehvEmXreiN4ElolkOGUkBqSDMlvvfnDnmCJy1L8cr_H8jHgO_thd7LgLqwTQPNgUFRBYWuLCHaUI6zu1_xbLD2tLFQtPPJWotxacEVAHn8cFcBXa3-zX0eiELtvdGphAIca2nKHdLfx_E_",
+    "price": 18270,
+    "rocket": false,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "필수 아미노산 9종 180베지캡슐 EAA BCAA 단백질 허바 캐나다, 3개, 180정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9334611771&itemId=27678828820&vendorItemId=94640856749&traceid=V0-153-2fd813920e3fddb2&clickBeacon=95a91490-f308-11f1-9783-ac65ae93d44f%7E3&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/xdeL_yvquYsHDv-rxY-G8qQACXYeBRA5TMTc8xneDT0trs0jjdICd-Ib45wESayhM8DKoZslCzoHm36N_2Asz8LV248JzGmg87IBN9Q9stXTwXECZjGMjCN5HFqyM3ZOtXIj1e5FRkbCnDsQAeObbQZ8ZMPCMAHNq6n0hHP_qNMZyIiYf8kxgQhYpkKsp0Yq8KkET0fIauDCwEu2ZiJDKauo2JkiZLn5UdZkXfqQpFsuXkoVwR3Xoy65i0_GzUp9_SOD0EDIUGQgszF_OknEiR3VJ9EqnMmVYKv-P6y9VXmlezJBD5YWNCO56oIG7oxrMqkOGWOE3_plS5wlbRlCgKLJC_p-YDzTKgxvFowCiJhn_me3IWTUCJEwvB1aqfVEgq209Io9LoSfHUdeG75wfIp2eEgAcHoylwTGqkAPZMHU-LbZESJJdGUfMzfrIwnsPqOUs2fYtt3pL1sfGOd9S4ISvtx7HA2VtgUaKUgh3QrjE_BvtL_h5Dv5m3sIfRG1ru3fBqPJ2qwn1q7Du17_hwNVZrZ9oA-2yU5_fGlx8QQ=",
+    "price": 81000,
+    "rocket": false,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "베네틴 EAA 7000 필수 아미노산 보충제 요구르트맛, 1개, 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9443276274&itemId=28088003637&vendorItemId=95052706862&traceid=V0-153-62bd619f5aa7389b&clickBeacon=95a91490-f308-11f1-bb02-8548a74c73f2%7E3&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/TiU4wjhM7sEJ_nQbTqdtFYAUDeDFn54aUdjrMASsZp2C-lie5Mp1cuxW975YysK-TVzhek6X5YkLq0SFx-qeQM2GyBwaI_XEfyIQjq7ZUQhGChBB0tacQNVRR0qum3djcL1To5geZSMpXw00xX-HbT9jOBEiy67gyGBL5KJxx1RwJAJjPMVRyT-yCp-nAqvv6NNlTwJtZ-zEWtezWkJ2z50tNt8_KDBKtnbceVIGsdpwgef5ZiGAhwCTpTly8lFv5YoZbmZ3J2d-MvxSpZ2LUJcBczKZd-ufPNMebHKgy-bx5zp3m8wtdOIIkK2i2PLq9XrTJFtIU9YpXHupkddPtOMSruixGako9s5JIPrkpHIIhuHeLgtvARvyPdrMfGU3W6IWUhzLv3DitKg_azsAre9faC0bwnf0nSgU4sRHnzoOemUGtMQQ-F56JbHMT5RCjV5GKChP8Q4AtjVshWHU70JdoSAnrK73KSK6AM_dGZrGNOCYOeo7R90RvzLxeb5DkFAmP7cLpAe1D0MmtiwD0bzbzXM1qiLTQoWDssnP6_I=",
+    "price": 24900,
+    "rocket": true,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "베네틴 EAA 7000 필수 아미노산 보충제 소다맛, 1개, 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9443268457&itemId=28087971484&vendorItemId=95052693810&traceid=V0-153-d02715e44eadf5c1&clickBeacon=95a91490-f308-11f1-8edf-15768a7cf082%7E3&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/0BVlvNrvNEGm0Ya-0DVy-29hLf4poKlTe9MeoDxxXF3TvcaFw0hTpE4U1iDBsQrgi-VDU1qkcDol6KQ8N_L4YKfmgE9pJOEFeClrlS20GSYOwtG97-Yck3MmH5bVWfzWthQGYze0bKUTwZD4OM5X7akePwloL-LqtOguYWr5hRhRh3OmNj8qmVigS9yiRJDoQ_kHQ7mp6ZxXgomGEW93vwCJZdHoUHGh0LSEYGJM6WukgJSaVBOSs7OfZ6YXkRbf23cXeF1Bgn89buYzaTBg9frE8o2He9sMUhkBodg4_ln-7tFiSfA6k_jVZmZqHBVu4lgPoHEzMRmXJmyVB11U_QC6aK09-CHIaxARL3un-IP_4LfqJr3Y6xtETmWuM8Z5N-zAj4MTBIzcQbG33uJBbb8qF-Ujxw5-Y0yEsomGg-KoI9IZQKEd34UHXlg_Etu_W1J1eXuEymbMTPYquQnGNQiiaZeS7Kt6PiIJYVvFSMVttopH_q5zpnpSYiTpsqjy5rZ6Gb4MIVrWc0qDnsiCqh-muQR9Mvt8n1kuHqqhYA==",
+    "price": 23900,
+    "rocket": true,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "EVLUTIONNUTRITION EAA 2000 베지캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7869732432&itemId=23000376679&vendorItemId=90034268727&traceid=V0-153-fb57c7d571e401f8&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/kUO10_Oi2OxPiVjDkWbXMUWcS46pFazSjlT6uGK-wPESfRlFx3mEs7FynaEzAXjVc8STgv6Fn97e1u3xoO5jypUSWg7QQDPLOD5nvQ8QUwfOna_fwCcGVVqSLAMnwBhi_0MvnFq5mxtIdvVCh_NmRA0fFibHWYhuj1A9pVKKdAXJ0RuZLCp8F_K2ynPpfUU_qC-o_LkZHsLiWr3ASKYXzhQabSwWnkXDNV6rFYuIOts579fIugOwRPYP-j6vHKeZQUbcYlGeB5hFEClO8NtUH59fzGqAFwsrUcGCvD3UFzRzavDEKNWScEpIn27KiUeQ4EKK9zcfEl98lF_YyX2u9DkOjFe3P4ZaQsm34vUFD8EQwHZBiJO6_JSF4QAHMrLwaDVkiRv6DfJklHabY1QTvWW2FUQ5n_4QSHwxPAB-RTdfruWq0EOtKpK_Y20FKmKR9a-pt7yUTKQKR_BrkDENTCiucB_1hTc2O1FGZ6QfjBkQRppV1hKPLw5vqE3BucMYB1tty9Cq0ADxh9UETd6ZCalnU8MPEYSWWvX821EQAe0fu0Z0ZtcgusuhwoY=",
+    "price": 19050,
+    "rocket": false,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "베네틴 EAA 7000 필수 아미노산 보충제 매실맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9443273416&itemId=28087992480&vendorItemId=95052701315&traceid=V0-153-67aa9bfdf7953751&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/2fnC2bg6NYrZxz2g2QCG9tTpqlNkaaQ9m4DShP-cTfrh3-M4Qds18uEw0u9tVzNZUpRtMY8s4V1k92Pevc9Zjcav6AJ640A_LcJNx8IPKR0MRSMDb4uYyI_wlXQOdP-Ob1dCxRpuUr5AFwC0PTTQ5uA3pCnnR8aMzBYpLuTG7pjimW1Ig1pV46tZjS54oMI7K3mC8oAukOamSNZsJ4SCI0eEjv_6E5XGfGkZS9g_vL4k1Ww-XR6HWA5Vzu4ywneCHAIOvWeuafvof3yjng_2N820O-EDfNTtcNbQjACN9IPNuIkmFqj3M8XGUP60eWVJZinu_DCMbuR8yj0Ogr75w3vHXdSe1mLAKuRTqvQgbr6NBwjSDLNtZXO6z4Qykvl9srVeH8gstsXMF-2vp7Xzih5ooWWxK5HTITLyrZQqIUDRekNw0bCDjjtVpHUppVs4A0IuraIQdKKKPlBWJl9peLed93uiqgQvw1R1CsHbqMUnaAgIT2NGxTPcBU_APCOt1BJ_afRa-NEwZEa-Eyu8qMzDVXn5OvwbsHF7tk5_xm74aydq4dP6rhxkjg==",
+    "price": 23900,
+    "rocket": true,
+    "src": "device:필수아미노산 EAA"
+   },
+   {
+    "name": "뉴트리코스트 EAA 파우더 복숭아 망고향",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8546663804&itemId=24909484331&vendorItemId=95284201126&traceid=V0-153-9a02382621285a3c&requestid=20261208220922077192939492&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/uH_YWR6UT_UYltcYuG3Znj1R0LGQCetbiD8QDSIOPsLDL_FHBjc4LWEezGj2m8cmomImUVPvqYd73oszEDBHY3e1Lvni8lStGQFbthN28XkrtKmJSYc4S8BLi2AJP2cVZXrPgAGfZwHzfUFq4jcrp49J1WHrsD0UDqBWhNgf63lY0-VKYrOYjK0E_VIOzxl6mx2RNGJ17eNWpTrN02Stiefw5kyYiNGVREntR16-sDQY2ZiOMuL2_BhJVsjtt2JlANjBfSOfreCrgrfi6YVwR4X4tZOu9iRJZtN7lBizUHmWbt0nrEJZ4_ucxOnt7LftfAtDs08_qxg67pjyoTGaAHo65vJaGB9kP9T51mIiBAgBqtGXjjAEbCMZslNzGg_eo8JEtPKRDF6zrPuA5dF8Seg67YLnhsWrSgkdhlx2HEUXK70cFOyfp1eSWfBP2sXy-Y3GrZVIul_78VPL0lCCVqgXSGORRWsKmkUheTkG2thcOIWoI0W2kd6QLLtSKIuK7YS_h_71aUAdp_yGE9V9s3EtJpnEgsC28-7Vpg==",
+    "price": 30000,
+    "rocket": true,
+    "src": "device:필수아미노산 EAA"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "필수아미노산",
+   "하루 2번 12주"
+  ],
+  "rule": {
+   "queries": [
+    "필수아미노산 EAA"
+   ],
+   "all": [],
+   "any": [
+    "EAA|필수 ?아미노산|아미노산"
+   ],
+   "not": "BCAA만|강아지|반려|샴푸|어린이|키즈"
+  },
+  "kind": "tool",
+  "kw": "필수아미노산"
+ },
+ "vitd-calcium-absorption-postmeno-story": {
+  "title": "비타민D 양과 칼슘 흡수, 폐경 후 여성",
+  "point": "건강한 폐경 후 여성 76명이 8주 동안 비타민D3를 먹자 양이 많을수록 칼슘 흡수가 늘었고, 하루 4000IU 무리는 흡수율이 6.7%포인트 올랐습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "비타민D3",
+    "rx": "D3|D-3|콜레칼시페롤"
+   },
+   {
+    "k": "하루 양",
+    "v": "4000IU(100μg)",
+    "rx": "4,?000 ?IU|100 ?(μg|mcg|ug)"
+   },
+   {
+    "k": "기간",
+    "v": "8주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6731355502&itemId=15685725858&vendorItemId=3000274541&traceid=V0-153-8914dd760a1c9fe9&requestid=20261208220259221115289542&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/SmoyuudT2Ly4yNDRSkltXDWyrCOFVTfskVofVwjGVj2Q0klmD6vxXluAZu3Cdw5LTohbS68kgP7cFEcKoWkf1QulUpkKOLE0os0pAJKptqIp3FE_EFFX8t33DUhj-m5pAOkgf-Ad54gZHejajqps2WJmKNRQlvXj4a4b2ZzkdyrxXn4muZjg-lJ3EfO-Xw1K9chwEiloFXLg48oTYHNwUbofiGM5DUL6ebgerqJrtOEGkuwFD2vl-7cEePRUDYMrHrdyTQmR3gwc3HlIcFlsURSEW0rtteiMJwF--T8VwLHHW2UWgt3bF4PMNx95Hnfcfbf3m5YTRMTiaCy07TsCPmc8WIO6FdazoHyL0r_63apAIjKYCR0Rh37sFB4-gHmXhYYooUxD4j2K-0yqGQUhZXKpjCewr6pTywo91G9kXVAo2kfqBZsU_SIil8LJ2AOX5zyt_M7tb_uTzKKp7rXTvGPX6ALlp6F5JSBeyDj4888wVcyFldWQBcxwiqnp_JktvVpajf5GjRwNHe_MDGjSq6ubobty",
+    "price": 11680,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261208183344558211233524&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/WiSHdibGj7qc246gWkP9kinP5GaGN0nvr1UrO4J4LbaGRzfC2w9TS31FbqiA0dGIWxpmSCO4ArvO6cjlDtjUEKJl9RGLDs8MorCRNOlZ5-b3QrBzQvoyQB_d0hoODyVz9EsPnOQpv75KrPXXKB_bPBB2hYatBHlIBZEFrT3bimf9qKWfMyq1tphLeYBhVSYuWe0GAxhDaXjZnzbwpk-jZzxdLVtTyzBwjFy6udu3Zi8pPhY02tUsy6NusmWMGyh-QWG1j1ousz6LcwU-7vdkIAHuFiiQ0ib_kdYIXJ60WFcQk7G5aTKvLoCxlkKN2Mt-BHoF2lJzUTfV4F1Z6n-od7XQ7PO6bTDvTRUWsLDxdqU7vtMTivLswZuKxUYwFmg1WDjsDle_v1QvclKOVkhZI6slYajmHBAx4KwT4yQgHxtqmhOzukV-lBK600lYsQUeDHLqOIox-73ZVN_0_HeSViUw1f3_nfJMS8MP3_3dIKzbZV6GyeP0AuH2mJds3rPbYhxEfHTJ1_DLXlYrFbPBvyRn2AXiJpMotwyRCmD6RYPshmKlzbi4bQ==",
+    "price": 13050,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "닥터스베스트 비타민 D3 5000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2494588&itemId=25848938143&vendorItemId=3180739646&traceid=V0-153-ccb05049ffad912b&requestid=20261208010655689239024617&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ZQcOb-ktCfyASeRqZYCulTbZ7eOl7a_z5nk9k-GOrVMU6iKc-fZHS_Zpxa3yr2WUDrRdr3Owg1NBzPNfPgTfC9No0eJWr5EZs0g5EJv0sJcjQcf_x_y21OFiDFknaKvzuWX9uwdhw101wekd8YHLmvn6pd8y-uWxUP1YVKZo-XcLbYHM3Dcr9LtRf_Y_O9Y8Ds6lFYxc_xlHx31fyIZVX5UeyivzdWkvUSoMF9D8zLkzCehbRiVpsh-qkTaY31WMy_DqgzXDSInsZOORu_gel7TThfhbUdPUmmKJ9ArTDOS4zH-_PXKJKb1N_iYG_hibJ1W6hPRjyQ3-Jzwno-vHFd5YV7BH7KwwvQQ4OyLDOgN_vQOEBDF28NoOeKqMSrsn_g_DeomQAQLl2IZ9J_ST_VVH81816AE1AI89pXqFgp5UXZBoUSzu3iwA5jyjy-_ct7Al6sTCOirFkImjaaVSdsiHqUG_o4FeQyNVdRXakDMx5-AmhzpAAvSbnkhgwNOXTEBGbRRbvkcNpdJF53XpY2pxyJO4AtXH_6uxz7g6EBA-",
+    "price": 13430,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스포츠리서치 비타민 D3 50mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=220719092&itemId=688523648&vendorItemId=4765824772&traceid=V0-153-95368a167719bac6&requestid=20261126065746344133102567&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/-jKdjoQLM0Gve5Dv-kDUGO5Wme-21Mc9LhwvXBhrfQj1PNTf1QIv4wHwQCoSddr3ZI41BMwnMQxAvHqCGinGSiTxVFtGYpzorIczn3WDG4qBB6H97i03XRaioMCr2bPjid8FF1iuf38OOzDgZwuLvza3j9G14f2KplOCI2Bb2PUrtayDDBRz9dEYRN5KN20JlfY-iNKxRB4WCvkqtqxb3YEuSRHP9Vf_dyrHU2e3E04Ao1Q3SDXVHiXB-CR5DI5dhms6QaDkQacNu7hWyywBrGf-LzbGv5w5yw5m7jsT9WyOe95pGu7iz4uPef-OfpY4uICYQVYeolbitsxgh_AT8oT1Z8BP6Lyevrg34kI1gsQTOyL7lLzeTAoXpNEZ8Yw8x9QPVXtcxuF4eUszsunq3fQNkG6gddzgMPyhdSAIiPVAk-R7oGXCeiSEVxIAZGQ8_Vrwbtwikd1nPEMhnc127pF-UEUXwBI3z2ikAZkpAwZHhO3HELt1uabYM2eQ_mVqh4f3XnPnp4USbz6W45JWdkJ9i49Q_LIsc1omIMjvuQTDeJl2",
+    "price": 23210,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=13411800&vendorItemId=3272323354&traceid=V0-153-097d713493af97bc&requestid=20261125204020335076938796&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/o0bqT1ubwkEb-5k_o3pCB_4CkvBuIBPT6g3ZNFloJOPZ9ukCvmA4GtT1yS5chPQm2uUkDqMVEYvMLtPXo--EK2zvukhDIO3ET8Pwfjjd1MIV3XuOHbp4KBREgiIw2rFJ9fcw_4Qjticg7Ytvny9vrmjkx-_vTcEWkdoqxk30mJsAxlo99Lwf4flRVw_jQMO16OG1cszrB4F2FBEO5EzLRHL5b0HwWKFb2qcJczsyt7k4toqDtLoc6ECqGeq8w9iGI5lcacc51y3A_jve3HVFwyX5wvM81ClRmBiJhVJhDXkdUFeDxPVJJ-QuZu7v9Dfs5hzFnPJgB2pZcijrOZY8fG1Decdr9u3uaoYq5lJqNcssRR7_cV23FHVM_k8WYERi19sOE5CbJzBBitUnnP45F0dOPypTPCD3wKmpIQDFY8kjigcrmRkWa-VVTp3II4XMZXsdb1WWvfEyIes48sGzF0fCkVVfL89lvjjhCAhAVogdHguxCPWfZwZHg60PmzPeczz1CtTKAc1LeF65IC-0eztBwm46Sx8FXyXPT0tgXFtTj5PrndHdEQapO4Ct6rkYw-jHg7AMf4P3BwUruSCnju6bh6w-M6uO",
+    "price": 13890,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "쏜리서치 비타민 D-5000 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/epWIyqu7Ma",
+    "brand": "쏜리서치",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "Pure Encapsulations 비타민 D3 1000 IU 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NQMPio2K",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 5000 IU 캡슐, 120정, 1개",
+    "url": "https://link.coupang.com/a/e8NRt4PflQ",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민D3",
+   "하루 4000IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 4000IU"
+   ],
+   "all": [],
+   "any": [
+    "비타민 ?D|Vitamin D"
+   ],
+   "not": "어린이|키즈|유아|드롭|복합|멀티|유산균|프로바이오|10000|아슈와|K-?2|써니업|구미|젤리|칼슘|마그네슘"
+  }
+ },
+ "avocado-lutein-older-story": {
+  "title": "아보카도 하루 1개, 노인 6개월",
+  "point": "건강한 노인 40명이 6개월 동안 아보카도를 하루 1개(루테인 약 0.5mg) 먹자 피 속 루테인이 25% 늘고 눈 속 황반 색소도 늘었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "생 아보카도",
+    "rx": "아보카도"
+   },
+   {
+    "k": "하루 양",
+    "v": "1개",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "6개월",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "당일선별 프리미엄 아보카도 대과, 특대과, 20개, 대과",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9710648572&itemId=29053877933&vendorItemId=95980519870&traceid=V0-153-dcf9ecac938552e6&clickBeacon=a4ff51c0-f308-11f1-a529-a76f783af3c1%7E3&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/AQCv57R96rHXvcxwAUDXHcg32OfxePaIZGT5ByFIpZPtIaw65x5Ithm38L_972xsCih9Zi084fbCBhrzVxQYy2CZbw9vQk0_8ZdoiTgipjZ1tGiei3LCHgFSlsj0N1QWeGcDwaj6NHlDm6q-fjdb7iu7rbQWM4GC-0zjsFabUj4EoQdH2nLlAj8vNWo2Ujs_bHo9gm2GBtQ6kYbwVU6LlYF_uUtEhYJM417rRkXBpWNpS6XOjz7R-CWLiK71KEvDwYYBnyYE6E14Z3Y1iKwwSOyTKuY5QJq9lTlzK3-DZDBdl-pvcY5ypGolVnlr1HfYfwoFXHmn6tKACCbhF9ZPBsTZBUSapcgduVH7ya4If4hVourCeiaF_JMqHKTDhf_Txj4lC91MBESnAHJsKieYcXP9u3VJT-uQUgvz45vO-l-LyQ5-aEoVCGoCyxBfkDetGgXVc5eqJS-ba5MoE3uJRQNVJcpag1kKoVOij2G5quodtJAQBTzZVRZ2nbzV1S469Fn1_JKaHg3O39Df6R3vTAM_OAPfEVkVW6E6hLGtbsp6ljnQq-xE9YS43XTslsr_yxLCU6xTdRVhQ0vheobvY7q_",
+    "price": 39900,
+    "rocket": false,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "[딱3일만초특가] 만족도1위 100박스한정이벤트 고소함가득 아보카도, 1개, 5과",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9836975433&itemId=29465463544&vendorItemId=96374303449&traceid=V0-153-e072ab7791a3fcd2&clickBeacon=a4ff78d0-f308-11f1-81e4-3e01c64ed709%7E3&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/NkF9NgYnbAaFPDJbNiDMNI3_Mo6ZZe74rG9zN_b1V7n7YIA_M9846GCzX3aIZqxudcyakfFIIk0Jx08Bk0WNwoOUPjwMO2Hc5JU8w70w4I4_COHDqn86AcjNIyKu8pjQ0BY7AkJW15FLpqZVUBBvQWz7K0j1UNXKFbQwWKH-AsbsLL0tyZjpjHhwdM8DociQp62BK9oRrFaUIP5TJOflaWo17ZhGYS5VaAyQRS9t7Q7E71LccLJNmOOU0yDwpri_fovMm4A7W4ET5B8Vw_zubX9Lkm-1fhM7U00K5CqkHuhHUSFb-UfJ1-AF8UMpksgd8MbtxUjl2WgWLgo_glQlyBFBTLK6bi7VgM8ob8331TQXxuaJHYTMmqSEHUUsOJufACHsImQDZRXjK5-W8tQ4hPXS9B7xGkeCRJXTTPKIcjH3lG1hNgoLOyDOlojGI1zaIl7RwbtFjueglRPUEFb1nBjV-CaeWgnfGGkAZNTuym95uDPV3jusyhC2ORoS1OXTG40gJ6cx-ZniUEQdKNU8uYCb98d9E2Mt9g0hzh1OfpjGgqloFt1YV3buZ9BoB7gRUxN1I1iPZ3rMVJiJxWu1mi8j",
+    "price": 15900,
+    "rocket": false,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "[해밀블루] 프리미엄 후숙 생 아보카도 대과, 1박스, 1.2kg 6입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9718098108&itemId=29080612259&vendorItemId=96006439439&traceid=V0-153-4562c944602046fb&clickBeacon=a4ff78d0-f308-11f1-ba90-2d10cb92a6d6%7E3&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/4yvuylPvhKlGbvMw47CO9zLVLPLAvdKPG7CJdkcdsWRBosj_w_hKhJ3ZMiplncYR6d9vmBw1I2FFwuzgOak6mvbsynp9kxnfQHVVFMupLQGMqUfOgEn-Y5B8bqGz4z1dwExMTy2oTx6lfGydW7nnCHYy2Qlg6ZunCT2EcINjqH0mruQCYlhh6iNulIqmstiyf8FUcqm0lefzjdTDWnNLflxfkPgAJ_kuNYzcI139V26clO4IafyTtzQHdgcWLXzCbakAflyCRQdxWKnw68cxatzy7toKMrTkUPONrFK3AWSv3WDTy6GSBPUJ6Y75hgdTZLVkK871RmWKUZdr9l53jQKmkA3fdMYGYDKPDc2GMslcw_5BsvDrewuFTwa5W9jTw3n_lfohoV6ZqwpY3RGHafuKJhMkZ0LxOfdy-IlfmgW_ioBBu3JMhnK0MXmsyXrJj2AbymcvNtk-Vox6xtUjvYkbv7qWG5NnexS-rsrYU03l34HKFneBPebmVGv7Pj3crt4cqJVcAYV3sp5ON6eoL3jsu4oEgLDZ3qEzmd6En6fHkkIQ6rGN72CfLS6EiZX068flMBQCPiiNfPPtCRZwJvk=",
+    "price": 22300,
+    "rocket": false,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "[프리미엄] 직수입 생 아보카도, 15개, 대과",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9696634957&itemId=29004122646&vendorItemId=95932618140&traceid=V0-153-105bafeeac4fc5e9&clickBeacon=a4ff78d0-f308-11f1-8c0f-c2c51caa36b4%7E3&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Aq8V24aKsqF7suzZArY-cZrKHqugSyR2ZoukxM7v_JhobXK1S7sltX6rpcedqiJ2QUtyJyl9xVfy9IX8hk7oQTE6uWjqUzC2kvYznYWwrN3_PtFF-KMikYAx2alvpBISFfPB992clYVY5V0v-aKbHwdVtA8E0anm5LC7dAdoxX2oMGErpgb9b1MkEeq8aEmA1xMMuzDHbfNECjp2WWP_AvNQGyrRyJMguckpANVtjAw8RWhOZlrxEsvVRkwoXsF1uQmv1nTIzlJUrOcwU4xaBfyZXgUfZMr3aoJq3Hfnk_faYstPc9ektfmTF1gUWvp27e5dcWxM31ZUBxcO-1cleXWz12stBr4ocxorXmN4jP9UjWuTjlkmBmTNK9YM3rylhU1ODDz1WUoq68NDFo8l-SpyeirfV-nFk25BN6xrsZHyQpRfm7OQNWqE5z1LSWVHUbEkwzqQPi8vSar1-yXvo-0V_YVJPTMMj487EDvDpMqbpL-VgnXEiwI2LWxKoht6I3A53I-hvGUVzLOIAZsaHaIpinVih-WHuoY03Ml__w==",
+    "price": 37000,
+    "rocket": false,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "당일선별 프리미엄 아보카도 대과, 특대과, 15개, 특대과",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9710648572&itemId=29053877938&vendorItemId=95980519864&traceid=V0-153-dcf9ecac938552e6&clickBeacon=a4ff78d0-f308-11f1-b579-1d0427673a10%7E3&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/fEmePLopKmUZD-HWfNRsb2oI-_egZLyANkl2WRU3OOdRtT0RMtQmu5n3R-8BvKQscd4fKr4tnY1MPgo25Hzm4_diWPGS7NcYLAX7PyPl_RJO-VW6HmTj5VvxrRSBettRkcwvP2c-YyL2PYNQ8ithiH6_adjeRBpomoelyzTB3Q6hBjkulOfJQ2s_uwN65x0AjGlirtlerWyKIbMRRU_hnmYa0jHhPvPSzJehktn4gLVN2ksMdrskJk5p6EBPf1lgbWDjrep7AWQ9fOURFuZKq0iJvT1KleKlyx4AFaEKfgpvUGr7BcLzlNXLt0ft_KRpXzs3XSq9VxAze10zYLnmrUSKnI49MulZ6rFwfZwbwyhePG0kF7PLuQ42zdGxSg5DMZduFXcov-LvFseBgT_cV1Jx2Mdb0FXN4KWz6DVmzrhiPYWahxg3Pr1zw5Y1jtAqu6lpof1Jro9pcLi3FunHTVumBNL_cBIA4nxrNMOpKMchsNawIYe24MV8MiKLCtYYjdtHxZi-X4btp7FY_SSSJLjAdILGZqU1lJPhbtfydaD-8dlq6er5B871uNkv7EZXjmi92hLJserYBhxm2BfWhGY=",
+    "price": 37900,
+    "rocket": false,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "[로켓프레시] Dole 칠레산 Right Now 바로먹는 후숙 아보카도",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9238439802&itemId=27316271505&vendorItemId=94282700246&traceid=V0-153-e55141a1406655a0&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/JYlnaI4buq6U0xv0JazKJSJuy15gN1ypJJlqQHoE6qFVq5Wuma4cgVYT4__D3JCz8i5VJC455-D7MFrLvk891Vmkqo_oWI0CNbruupZSROAGnyvjfPoZs_wZvAl4xA9c1H5uiqHmvzXIqb9DSHQJ6p79FWJRJTwBMqmihQ9MmtAN0H83w3GIEpnGYMhx2fFLe7N-GelySAnwJPtkkW0sw4CW9XjWDDC5qNZznx9t5_4M74h1pxn_frWKDevnWl5CgQ5mZH5Fw81r_0gXSPIIQTjR7_ohEiV1SFzVKLb9aPmtgqE6ScpuUiyWM_ojQmlQ625EvadomHfrznNiCcnBQF1IavcT-4GqtT-1tcCC0MD995zpsjYyRzFiqUIitNFzhvWQIH-C4eriKYQM3Lj3FEGCzrnqR7H8Rgnx18gDuqRlgJXgL6iZaNcEp574y7Ihr_3jPfIzU9XtSBveKUky3bUYND-SMUWxtgVlzhjMN6N_wrpOqnzb5F4lUYu-TwxZGsz-2Y-erKuwQnMAOvaKwbEEQEuxnEFyxyk=",
+    "price": 12590,
+    "rocket": true,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "[로켓프레시] Dole 칠레산 아보카도",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9239073676&itemId=27318447203&vendorItemId=94284854604&traceid=V0-153-3464a78316aeaf3a&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/rKFDkpxoxqcIfusvrJh2ybD0vTlCDIDSDiIzuR3B5M5Cw6phCmdyfLcctNywvZXyWoRbCuiuhtrj4H483BOB-Qy4cotWOOX7N1s_PlHcnLfwzXWHv0N4M2r8mrXQE2epZb1e2Yg1i-98WQcdwxQiu_n5DDDBRqqvvldiFz1p1xWWLY4Wg2La92WKq9bzUs4bm1W8dROIanHt1AGDD9bT6COc4HTu0Mq6-N__YuDkiSsHALHuxZs8xD1LejD374XhILPCVn2Nk_NJ5G65onThvjtz_ZkT4Ya7fegylsAYwhdEjaVzBXmhzIzXD3RLyPF4vy3jGo6UDlZYGa8SVPg2CFG32qw62tzYbmefpqHCec6ur1Aa3LX_4y4chc8CacssBnzhNnVL5ovjiS19m3JL5jG2OR2ikf0QQ1D-OpNRenOBcZ7W4_v98gQ_S3GU6V__JZpm0RvyyBnKhRsG-VBCc1Hxy6Usi9xIc7bQgH22BUpJuqDYHBi2tqxkXyan71hWoHREcIW-qAXz4ImrkOEw2WSL8jdPCxo6xfo=",
+    "price": 10900,
+    "rocket": true,
+    "src": "device:아보카도 생과"
+   },
+   {
+    "name": "[50박스한정특가] 최고급 프리미엄 생 아보카도 생과 수입사 직접발송",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9810853900&itemId=29381455997&vendorItemId=96293160599&traceid=V0-153-c76de44859995fdf&requestid=20261208220947820204222403&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/7R8cejZoXu3lS0MS7fXBFJvUaLVECSNt7AuLiXLK33uk7NgEsuFi4Edxv_Vs6mmZa5Cpa9IYEFaIS3gmrj8dS9v_kXvf_Gi6fzZDa8FbknZT-zQClA98lVtLf2D6VCnXkfIRKVAWs32ydmsAVKHhkzehdhj7avf2VNX-D2peB19ZRg0FiI0pMp7t2OhQIXUzXHZYc5m6i3Ex-1iXi479ygHhQPd94AXJC2zC1w8w9KibKpHgaArGEUoKwekAooiWChtG_MsAgdu4h0XqIjnmEIWtDIv5aDvGJgEACFWQCwYANc4yYQBKcj6hj9dTccqcJqm92lsVCwamWShBBm3PysgUB89m3HbQkRAPUVTa7bYCwtczcg4E2q4hD6tygo7BIsOoBxKn3FBOg2vYf2xSTjvRzEJe3AOlQIIv9GdSF17wqNagNPOL_3Us8aMTG3VNHwNqpwsXuQq3FSjXwCIt_kMVGdZA4149VM633WF44Sr_nJE1YgUW1ggwoGCicwjf_xpmbh4ZE3T2uixsFKxTBLFJmb8Y7ueDupbCw6eSYULpkWHf-v55UHBF",
+    "price": 22900,
+    "rocket": false,
+    "src": "device:아보카도 생과"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "아보카도",
+   "하루 1개"
+  ],
+  "rule": {
+   "queries": [
+    "아보카도 생과"
+   ],
+   "all": [],
+   "any": [
+    "아보카도"
+   ],
+   "not": "오일|샴푸|크림|마스크|비누|화장|캡슐|씨드|모형|쿠션|베개"
+  },
+  "kind": "tool",
+  "kw": "아보카도"
  }
 }

@@ -882,9 +882,9 @@ _oj = [{"name": "솔가 X", "price": 0}, {"name": "E 60정", "price": 6000}, {"n
 _o2 = [p["name"] for p in _hb.order_items(_oj, ["솔가"], ok=lambda p: ["1000IU"] if "1000IU" in p["name"] else [])]
 check(_o2 == ["H 60정 1000IU", "E 60정", "F 60정", "G 60정", "솔가 X"], f"맞춤 페이지: 가격 있는 것 → 비싼 판매처 뒤 → 기준 많이 맞는 순 {_o2}")
 check(_hb.unit_price({"name": "크레아틴 모노하이드레이트 450g 90회분", "price": 27000}) == 300, "1회분당 값: 회분 표기도 셈")
-# 12-08 운영자 "키워드별 성적에 통계적 유의성을 간결히 붙여. 피밸류 하나만 컬럼으로": 관리 화면 키워드 표 마지막 열 p
+# 12-08(나중) 운영자 "피밸류는 폐기하고. 그냥 편당 쿠팡 클릭 평균값을 지표로 사용해": 관리 화면 키워드 표 = 글당 클릭 하나로 정렬, p·판정 열 없음
 _src = (SRC / "scripts/health_build.py").read_text(encoding="utf-8")
-check("'글당','p','판정']" in _src and "PV(a),GR(a)" in _src and "글 단위 순열검정" in _src and "두 비율 z검정" not in _src, "키워드별 성적: p(글 단위 순열검정)·판정(BH) 열")
+check("['글당 클릭','클릭','방문','조회']" in _src and "PV(a)" not in _src and "GR(a)" not in _src and "순열검정(" not in _src, "키워드별 성적: 글당 클릭 열·정렬, p·판정 없음")
 # 12-03 운영자 "쿠팡api로 카테고리별 구매 횟수및 액수를 트랙해서 관리탭에 넣어"
 import coupang_orders as _co
 _ag = _co.aggregate([{"date": "20261201", "subId": "HMomega", "categoryName": "건강식품", "quantity": 2, "gmv": 30000, "commission": 900},
