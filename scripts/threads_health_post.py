@@ -26,13 +26,15 @@ def call(method, path, params):
         return json.loads(r.read() or b"{}")
 
 
-def pub(text, reply_to=None, topic=None, image=None):
+def pub(text, reply_to=None, topic=None, image=None, quote=None):
     # 11-30: 비교표·성분표 이미지형(저장·리포스트가 가장 많은 포맷) — static/social/health/ 아래 그림을 첫 글에 한 장
     p = {"media_type": "IMAGE", "image_url": image if image.startswith("https://") else "https://drkimworld.com/" + image, "text": text} if image else {"media_type": "TEXT", "text": text}
     if reply_to:
         p["reply_to_id"] = reply_to
     if topic:
         p["topic_tag"] = topic
+    if quote:  # 12-08 인용 게시(옛 원글을 요약 글 아래 붙임)
+        p["quote_post_id"] = quote
     c = call("POST", "me/threads", p); time.sleep(5)
     return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
 
