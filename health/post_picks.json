@@ -1566,6 +1566,14 @@
     "price": 24420,
     "rocket": false,
     "src": "search:비타민D3 K2 MK-7"
+   },
+   {
+    "name": "비타민K2 MK7 메나퀴논 & D3 350mg x 60캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9469735016&itemId=28648832932&vendorItemId=95591349649&traceid=V0-153-392ac4f8c922afee&requestid=20261209034154673322601914&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/zow5HM3KGmcgsjRczqw4JlQdxAs7bGspoN53_HMQHjl8KQTv9XU3BHjQAsBJHV0UfmwXW7qr08Teh2iqEEAqqcujfmcF4IMHRlQZ7p_9H_glcYBzbjekBlu3wL8sIlKn9k8w7HEk5FVW_AFwdAcJlEx6xNu8inXQBL1FvcoCKJzsZ8liq5XMGSDk3HQpq3tLdepJAZNWplJ7BoTcv735rCF96WngPaNEOK2eqPF3_hQ6Y8Iqbdvh57uKh7RTP8rWMyrMqk-oKEUWhxFvAV28Jgso0mpMY5DgDLpFSVv69Zibb7qmarIRUzOQV_BpTqfnyzp_MSNz-FuAhmUZhd69w0FzcuM2CEKdMHt0i3P0PAo_O7JhMA8v5p3xSGFcqJfPaDs9lgIzVE2Kx4EsBjrRERjN-wDJdJbvnNLQiw_kwebmzS4P-6wxUPNGRZ7vGXtNWUd-xGffIfdiH0Xr3Ds6nKCzOPUWD7u0aJQOmgotH7ut0mXjtWUC-KZszXlrCMqi6RG3uxNdRMdGgIF5AoZMgcBuik1VWqyw2u94QI9D9ra_HbiaHQ==",
+    "price": 24800,
+    "rocket": false,
+    "src": "search:메나퀴논 K2"
    }
   ],
   "guide": null,
@@ -1582,6 +1590,7 @@
    "any": [],
    "not": "K1만|필로퀴논",
    "done": [
+    "메나퀴논 K2",
     "비타민D3 K2 MK-7",
     "비타민K2 MK-7",
     "비타민K2 MK7 100mcg"
