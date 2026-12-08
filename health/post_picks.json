@@ -8544,5 +8544,391 @@
   },
   "kind": "tool",
   "kw": "아보카도"
+ },
+ "ubiquinol-300mg-exercise-story": {
+  "title": "유비퀴놀 300mg, 운동 4주",
+  "point": "운동해 온 15명이 4주 동안 유비퀴놀을 하루 300mg 먹자 피 속 코엔자임Q10은 138% 늘었지만 운동 능력은 좋아지지 않았습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "환원형(유비퀴놀)",
+    "rx": "유비퀴놀|환원형|Ubiquinol"
+   },
+   {
+    "k": "하루 양",
+    "v": "300mg",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "4주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "헬시오리진스 내추럴 유비퀴놀 100mg 소프트젤, 1개, 150정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=312848&itemId=855466239&vendorItemId=3560218350&traceid=V0-153-e7ad6bda9638a8f1&clickBeacon=49e06250-f319-11f1-993e-acd1fa87336c%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/7QhnDs3fBzn8PJkE7cWPv9eJ-nee3lQn51Qj6SpxPwYKw6Yokb8yRDRLLaqNA_ISozk_PgnQvzmSk4TrYrGz0bX_Jm9MKqBbNEiJEwG75Pn-gmnLxQyz21Bm2HZ074r5DTyESz80fli0R6JJu0UkDFUsXncCAKHW9LwXrmWPGjMwc21Eoil8MAml7cF2-PFrEk1l82izI6htkQCNXuH2EFO0XELP98sy0MRShQ4_XSDdxXAQ1sIoJ4AE523Kb-7VugPYCYTiwuh190mv2CQnlR1wsL6bqmV_7sftq9oAn7mUWzxs1riT2MrZQq0BT82iq8_QzPltXH0Q-rhJ6JVGOqmPAtYnF0aVlwxYRin5Lo4gOaxjt6mdtFM_UM3zbrWppnPKB-0YDmUF8pe37KmqEEGLqyox9J8XtHxAjaQAwX88oXRWXMKREJreCrb0db6VO8gqYlA9JDRAkExg3TDOVXTzhJH9VK9BBEwQXCyhNPSWlHcG6AYyi0Zj9MSKG5BaQp2yUaGztVAZG8g7zWrIDJbxvQ9qLAAGh-k=",
+    "price": 82660,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "닥터스베스트 유비퀴놀 200mg 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8184418712&itemId=478361&vendorItemId=3275301878&traceid=V0-153-9172f98bee734cfc&clickBeacon=49e06250-f319-11f1-b6b4-8b3d021421c7%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/csmCOqXX0dhbpcJ5ck9_RWiaz4KQNfM8AlFpSx38ZScCBplJQmMajF35PxCaz6IUMSAA7TwBt7UDpmFNw6h-MN4qVs4W-Cp_VktBommP2m6I2STTOZvAAd_hr9EoU9RSL5DJeT1lIQxi3K5-l_tfnVAGnJvlxWaFeidO2yZCJX-_azJcAxTYDvjIH5p3qwNlnp5IHhdA0l0Q-j0MMbkRlv2GRMQKrsVgTm9Ci_CqrFCDX-PAc6-MrQGtsVHKFr8F194IiqQWO55o_WVZV8YlJOrPmJSzLgj7B59vAA8Zck0GxFkh5TLCmacjZoE_AeYIZbfkTSao6aqxyjyPzFFYIPuuPthE2ph1A3saQsiy12panOMb2oAIkHcd4LGORLWsviQKBItDlYAxg5t7FzNqqlmtlL-DTlMZmfvKkYlrJOVmwjrDhGUiqNy-ZRRc64heYXw9gJVQNexCY6aQ3xtSvJR7Qr7Wy3RcZ4jcGkk-qcPezIkascz01SHCr6omHrU5AC4_pICS_IreMZ5XWVK8363R7Pphl2ZxsJ8GSw==",
+    "price": 140400,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "닥터스베스트 유비퀴놀 200mg 소프트젤, 30정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8203964272&itemId=478360&vendorItemId=3275327872&traceid=V0-153-f542cbdfc7f17c1e&clickBeacon=49e06250-f319-11f1-bde6-1e25c3bcf015%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Gi5xZE6uayNNFuJQGu4igoyepNncp4AVyZogvtvSdOoXICBqsHLvAioZ5zHk7mmg3jWor5SDI5eaKuHwAj0cQgoMKZiL44aML24YGwEfzWqo2EmpQ18nRwlLKBREynppk-dUTtJtlJwqGfXKKz-pNH7U98giwaES3GsXU-VWw5tjw-SJvIGnG1-UQCFt13LK8ZAy1EPVhdayfT9Ymbz4OS8Ghu8ZK_22EBcS3UgFAUe3slOYtt7SRCIJZJOi0Rz4Nt6Yk_okVb9vdcV4AH56Smoofbh3rMANDUftS-_MYSPCG3d-L-2mje7gC-Fdf3HbH6J5doDOzt48TLGKnsSgtbav984RzN_5UHEWli6BLRw-c-7igjCUqfBDCcF_wlF8XZfaJzbojBMyVK5_utXXQOJbdY-jo-zd8HEn8cjP6Q5PAK2hSDm0V6rr1YbxnLVXITtnzdFYRxHbl8wx6q3naAyWlnaci28Efl8LSFjBpX4gdtmMROcKk6uqe7qK0_WgtOdGJh3mmnrB5ld_N2Tub0gUtf3X5-Hv5TEyfA==",
+    "price": 41370,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "헬시오리진스 내추럴 유비퀴놀 300mg 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=312849&itemId=728742&vendorItemId=3143751282&traceid=V0-153-74af910c1a21990b&clickBeacon=49e06250-f319-11f1-bf79-0dde190c930b%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/9S1HvNviaayVYnae9THZH1U6a-2CaN1XQh-NvOgR2jcvbPxngSuaggw85V_0PDNTzhzW-mi9G6C6t4GLJovowe3xCmaIZzK6CujhWkUM4zH_VwKrxNCIRsoq7KUeGn13DwkxZa8jkMLgln2hLB2EgRg49Fi8VnLUfjD_6ZM6FupystfmDd79jrkeq8uIj6i0dYnGQW4zP16YptH4huoanHyuaZ0R-nJyVGBifpZ7PG9XBheyAuk-gzZ-2sJGO5HD_a3VE4ISHKIosdkhAeb3uk08qEfk4nW2DoM9Bn89OceU8-JrfF1Q6KodGuzln2yTRG55gmCkhWfDDn0jGa1_sYdRTO4dTlhWJe8FcXCWyVKSPOMZz9WMiMeOyR1csmBdCslY77qxx5ZFDFDlmq9QJJC2kVd2OXGVw2MXspgH5FanyL33y2IBh8B8JHunN5Qm5KSdvuAdW3H60weS8fnhkqFL1GTv8UQavF65SkXLQMDdBbb25nFighHdo3QUg7QjV8Mwjxlaee22VCtpBZzw0-_jzsGU70MbmQ==",
+    "price": 104850,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "유비퀴놀 CoQ10 100mg 소프트젤, 쿠놀 메가 유비퀴놀 100mg - 뛰어난 흡수력, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9661773260&itemId=28883856125&vendorItemId=95816662392&traceid=V0-153-d41f9849a0b94941&clickBeacon=49e06250-f319-11f1-a8bd-8c67647ad808%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/bjRE7STdMPPAQdMhbsrRZsklDribUXzEcqzT9GwmIGfcc1HBEWWUGZvvA8kfd5o86GCcyERnvQRFqhQecEY2HF6KvVGixC1UYwOvNkZ1YYXbgZ4LglX_W1CAfYav3AwkURXQlaIECs0MZYgDTuhblh8zS0RjCsqEN09DH5i6h3HCriTnVu5M13mo0LMBx7ERxK8s_s5vnHYdLH1EzFhKmQ3ts1okqHBJHfzaF4J5-CLO3UnXGjFkFnMXMwFGbpuad2v-fNReZMH9i6uGYyoplhjdCF_ZIoWpM4lAIxz7h4qYFHbQJ2Paf4fHpEOucWQLBhwHEA8w9A9outDRvEilNH_or0A9N2TXP0kgw20XFE4wxz_tGOi9O0H8KgLqVmmyvmUB2MWsM1ibxFDYcyU6W-GudCBAmmkug_1BmDK4j8uVSNuL3g-HWk3P0emzoniTopfsQvR9OPI9IMncrzZ_5ak-JhCfG_SMLyhh-BTZPFhN8H8QU1364dY1MuGO3j5Hyopv42bAjk98xZQTIQ4Yq4DOiD2wR2bnVELLSNxrCtTTHU9dZM0XnasawxiXEila6kYMzOrPR23AcaqNwMvcXxs=",
+    "price": 17730,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "닥터스베스트 유비퀴놀 100mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=3149867&itemId=7778136012&vendorItemId=80360741529&traceid=V0-153-3899042b2201bb0f&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/I6z3oiDIJtfOzsrRI2V_7BKg5CJLlQ0RBI3_zT9cfOT5vY1b6hHI_uOXchk19dn_yBlsclIOK9KDk3M0iZ3uJJdeNowoNVyV2swnvoxct16TeUNmonksidZ12ACIIS24H36gJ4HkK3v8PaZgs1JowSus7dv83oRzSHTZxYMmxsM1JqTBHLgKclIFW3SWD_WqzBFtejsk9VE78AM4KVDPQVGUOXCksh0iOH_shHjrzUEJUWR-XswsyLtqDHDYeOb07fKySXywz6H-zmAzqD5R3mCT_WBq7YPfg29t7jbA5BqpXrBm5fi_ahIuMTK8HI6a-gqXa5-6Zxoe7au7RDi1DSyhDtgns7YtPitDZ4VK8fh4xgIoicWO9CS575c7qlI3ZdGdkE298vrW-Sx8kElCjXA6XUtni4fQGCDLg1RHggSHshDtFeWPa8O7OuZlJxdcNDX3oRqixh7S15C9GoM_cvqAB0e6Rd_uaph0jPpSzEZvdmy5FPRHJkgOPtI7W80cMzZzoTw8rSIKct3jWbcxFAVzXm3yUKs-DBXqwZ7LKnkNB0XE6q0IvvUa",
+    "price": 83380,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "퀴놀 메가 코엔자임큐텐 유비퀴놀 100mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=22079116&itemId=28675820459&vendorItemId=95617633282&traceid=V0-153-4b0026e74b778571&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/vx4HH0vfPkOTI0MPv_aiYyeJjVI5MG7TEn05qRlNmSrLbrT0PVUXIxP_5PDnS1tyoKO-hRc2fnsikXm38MeAFqLQsegOMjZSXc5xPwg7ac6E1i5haiHPqFm6YmV4USGQI0RO73TjMmVtbS-4d962Qvj7_UHgnayzwzTWV06ZloitsSS5EtUuWkL_ZNC_9lORk8qnWZDtC7zxQ7bIgK7pxubK8vuTtSelDhwIvDl81PzhxEtUBbQGDpxdAoVSHQZnjr7yvPveQsgXcMkTFSBIGyefsF21nsKeDxMY7-PqcOTok9xVnwMOPl5EvhU2dHgA8yxgYpa5s4LwoINaAxMBdDJseV4Ao1cEc0g0IFoSMN9mE1ZNjoSi2zbRr9Zdn0tWFGg0mP61JjA9cBDpcLF-7beOltSdEbOgTruyYi0HK35aS3Iz2zK9g6cWiMS5gUevIWRgVuIOgGri75oOAEGU7GlouhG-pKLRm9C3dWFidfziT0b8HmjITZgulfZQ2tGMsPEaeMVuoyDrQYsjPlJ7334C4jCjsP_ZqetcX8qTte3SAKbR4VmS-ec=",
+    "price": 44580,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "닥터스베스트 유비퀴놀 200mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8203964272&itemId=13579018880&vendorItemId=81926563020&traceid=V0-153-f542cbdfc7f17c1e&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/UEqLmIcA48AmtD_AUEQRvNmjJoGxwBAvTbNr9UP2-ex7tcVjYnGIMQccaIm3kobhYun0uOoci06AHIZuuKHaTk9LOvvFGZY9VuIXzBG_XFbxC0qZO7PnpHN0CcQ1kyTPgZjMaSgatb_AEpldQohWeX5n-phQ4iPQ-ZWmw13rAnBYHvqGz7MnI4mSpl4wloFd6Bh-0phXHQXvh6tuFVq5sV27MYP_rm0XUTD8YDjl7t_qIKMrFCYrxgFwPqmkkZJ6gwmrPN4B4FsDXPzaA_KUo_3bVwdgbxPQLA8sKUPwMpQptQ5A0a7LFN80z3hXyrPKuiW009qIQA5h32-IMxGSS2zPOaZyrUNUVrntr6lOujfky5JudpKeDy6ua1nWtBWRvHAEzE2bZn5oqAp_N_iLW4bqICwOu9hW62UpIWkFeq7t_2DTe-EnYE81X54T_MK85pk19nmvgJ0oo7C4Cdq_HEGA8tS2GDsrZiGMd_Iw2GtsHTScHsjDewdcAB2cpB0XayqLLa_39gMH04aCUIV0xgNtLGsOb5nk4kDPC9gukp6q0nnVewS_Usoe8w==",
+    "price": 77690,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "유비퀴놀",
+   "하루 300mg"
+  ],
+  "rule": {
+   "queries": [
+    "유비퀴놀"
+   ],
+   "all": [],
+   "any": [
+    "유비퀴놀|환원형|Ubiquinol|QH"
+   ],
+   "not": "크림|화장|마스크|앰플|강아지|반려|샴푸|어린이"
+  }
+ },
+ "creatine-older-vessel-story": {
+  "title": "크레아틴, 노인 혈관 4주",
+  "point": "운동을 거의 안 하는 건강한 노인 12명이 4주 동안 크레아틴을 먹자 팔 혈관이 넓어지는 정도가 7.68%에서 8.9%로 늘었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크레아틴 모노하이드레이트",
+    "rx": "모노 ?하이드레이트|Monohydrate|모노크레아틴"
+   },
+   {
+    "k": "하루 양",
+    "v": "5g",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "4주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "익스트림 모노크레아틴 플러스, 600g, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8349565659&itemId=24341520770&vendorItemId=91357010512&traceid=V0-153-c059a677cb662261&clickBeacon=a89d23e0-f306-11f1-ad85-5d06158d454d%7E3&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Rw2hRIvxQO6dW8HtR-GyQkDymeD34D1tyO0UkgI5YhemIFaNP5JhOfLih9i3ZW2cN8U0RBuaxx3YNTHVeG2SIxE--Ej4Ck7G_3nTg2m5fHgX8PTgwjgDNyQZUAmn8emDJMfKcDbCM5t4XxX3THApZkDVMQ5NtTKnpQmCS0dFDzrf6Q-QEZkZIspJ0n-jaSqU9k-APtfRXNlE9aMVcgkHIQRanXDd_Zq4lDM4D6HnFYof5D5GcPc63DGf8ZJJbMaHEMTrMCB0uMmTmXaQSrqG5O6Wsj6rv1y6q3Tq0s26dmLHOCD9NDLNvta1gq31Gg1hozwk1LUa7cDaq2-KoV8dYQSkSJ_nH7KvNL9UnOpfo-QNy3fu8hAXS75mOWVldvtGcSb5ejw-zK0KmqUfnQhwHcG_DVOZ_JQQXaEnZOXC00s8tFqPqRNKpUEpSzgNYhhyxlXLuiXbqQp-X-QpHz0ZMLBIB8mz9_WfSrcibD6kgOvVS8ODm_OCfOa6dHZ9QK7OvZISZBSVKuJ83TIb38-K",
+    "price": 56520,
+    "rocket": true,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "익스트림 모노크레아틴 플러스, 600g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8349565659&itemId=24120506329&vendorItemId=91314834719&traceid=V0-153-c059a677cb662261&clickBeacon=a89d4af0-f306-11f1-a250-4271a210418f%7E3&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/NgU__Rn-ms6mxO37NgDtzrc32ENjarsMSRLn-UpMmBmiyPNHUDjEnujsRiPBFQT2idUEBMg3b4-9AwaqrtWiB-ehwXuCENAFexo4Y5Cimx070oxBzyEgDS7a4U_P8Y8NNvwxx8dJD_j2Qvf3xNbIRdunDbb0_sCQlXrIcRLme32aNDebjp4kT8WSL5DPTc4Xfq5EdKpDpdaHBwQNRxRbkci1QnCyhhOfLSLC7ztPeEsV630WD1Sutp61vswbxDoOvAQ8kAcREbES5sdx1WXBm6wmjoJa5rfkh2meVKvg-O_nVZxtO6Ha7PhSLLphAptvyg9L2AwrPVWQB5WErWgIZGcZ6VJp7wwOGuhikqAf3Xe0W2CLAjYtpeu6eClMe6C2IhyAiDI5vmiIdNSkU0rBumzdmGrJOIuEoeJYd7rcWWjhnoW5j3UWtGHUuHq-6v0vnZQx7Hh5Xc_SMQie09qwe63Z--IWv63Cu5HJ7olK3bmtWH2k0clePkeahp3M2FpGtbsM_ROY0NWcKUwZmRyi",
+    "price": 28500,
+    "rocket": true,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "잠백이 저스트 크레아틴 모노 하이드레이트 헬스보조제, 1.2kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8474008747&itemId=26487637570&vendorItemId=92807680144&traceid=V0-153-766b9e34fe8c8dcf&clickBeacon=a89d4af0-f306-11f1-b14b-b1d8cc696037%7E3&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/NSL0YaFcWx1IzBAqNc6ZKPtLWtGhsqZwFKFzo4TvvOjik98NB4qgxtLaxpU9QrwJgbzmmlk74bZJA5b_uRMChqRMVyu4OTIDLItOJ8CogIs7uEL2WsVI4bs-z-H2FLQCUhKKjcn7LD1mt1qcbVqtvj_8bEszJCSMZNEAOsaWGv03CNxrUxjlW_WVTRwwuqwvCtcvFM7bIW70XhpJvyMdJEWq4SOJ3M3a_1WvMvc8kdEzH2JY7hQ2O9yyjaKxlJ9dqEBssD6kGA9ed8Q74BS6DMqVi34d0VR7MZqNHcGCxywvF7aOLeIX52A9QWCLksFoolwwVsIpSo8ClCagXhcD-Dx9GBDUygBmk2PG2unD2L6x84UX65K1oxFwIxOwpeq0MFgmLbdBsK7IAiYWxqSGLWgkZWwYxcP91Tvg5F83V3gzJFoViUKVfJOiZ8o95Lgeg8PIz9FFlbUf1RORtcow7Qx1uRFMTNUREQ_xKHQNnrOhpXKOJ00EelonlshhFZ_ZfuQ-XUxajAzTI9SClZtJ7wo=",
+    "price": 26900,
+    "rocket": true,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "크레아틴-7X 농축액 - 크레아틴 모노하이드레이트 - 고순도, 고함량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8688620035&itemId=25666640807&vendorItemId=92656232918&traceid=V0-153-121a9722c098704b&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/Md7zVljZqMt3OhdaMe0rgp3hRDz38fhW2JAlT6fqTChho6abe8EGnvsmOZ8vxwZIDH8DzaWcrM8-F8lWJcHn0E0Pe10kS4NVeSzsydgaTD4qWXHYHKJhVhehY3VIC4rNbSAuuEHk_HkvC2U1UydKw_zVLPZf9XRTKNqm3EQFdf94gQcymLf-QF2otH62JXe-9h16s7RCONxzcsDvYpekOoqw65ClEyXyvfylOPhFMczvmaE5Ea3eWS0EbsPgyTGz8It5B7Cjf8uvzaoaxWhqJBUr14aSTJAiTXULZESTKzV8aMKfs02flUynyU4FqavCR5LFCvFX7KUEDY2N7UNDu8A2KThxi6uiJHGJnQZP-z58xf3ayzTHz-qUb05jBxRcC-vg9Axeqh0CZLL4VhuNav1hdZuuWrjfXBaM3Ac4y4Oo-SBe3vMVtPkKHiMCcfpnDxc1wtwUEY09C7qvFTt34_ctdl9Quj7ix7BX7wIiAMzVUbGFhhUWtuMO82qP9SHtj1c1_StCM7hBdOGXdsaiGBqZHl68XX6wEL2A4uUdrOSZqiJRH3U6-jY_530=",
+    "price": 39290,
+    "rocket": false,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "잠백이 저스트 크레아틴",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8474008747&itemId=24520630242&vendorItemId=91547815465&traceid=V0-153-766b9e34fe8c8dcf&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/MeItbZPWp14qBt7UMWmSsX0KBKo4TUyzYv_Nb5idUdaIrEz9A6KC9sjY0P748WwT7PEqwos0TYhnHt-OTAAiVXUTs0AL7gVZL3Ai9D1TL1dML2p8xojTkDMs2IO3Vc1wD17bh94PhXV_txo4w1x91HGJEk95WXzbiEb6qtOwKO8QH8VKeW5-pcXhbpbgi3McS5HNd-CMMJ6-G2cNbVwkOcCZUo4Zs1cMAW1XEWI4bkBY5NWTQDTUrzaGRHAoqP_Ic2vIpOnR_eg_g9uS4__ahRiWgJsvMfXy1ks78UcOEvt44Kn-Fd1L1RfgrgEnAGWBXVB8BTcIfquk16Ic2Utg9Xm2qger211uARRPazGPv2bolE5thFwvSKYO3CsvZgXkNpFtImH_2CKKp_8CXGQGn0gasr4VNSfqzw5BsWZfqSy9i6qZBnFIXy0dsO7FvviJfU9OVeK9YvMet_HR3JDQQNfmZKCWnsBVAtQaAq7LFBZm7S9oIj56ZD7RDtxEg1KBqlw6txa7D7dvsvzFy-AW2ZXmrHnvaQY5-yel5X0=",
+    "price": 10210,
+    "rocket": true,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "익스트림 모노크레아틴 플러스, 300g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8349565659&itemId=26059304471&vendorItemId=93135200812&traceid=V0-153-c059a677cb662261&clickBeacon=a8e8d2e0-f306-11f1-ac7f-9820a7cc3630%7E3&requestid=20261208215535354292530815&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/iCgi1LK3cRYDd8dSiFqC_Pw4zS6U7VnpReiBlAHJ0BKYDNwWZBoZczBFK7NPJvV0C_SGmxfwSR08zwn5iVTLWZryXJhexEV6RzTJyiQqgU6q2DLh2_X_2P672uJaku7U41PXQUPzBKOF_9khJQWf3cEdBiKK1BIRs41VxnAJPTLQ0djm7nYBrMS-YM0fRI-W1GSi97QgWNvay1Jb4elzSZQ812sTdd1RTT9RoX6_grCWB0vPMQ4QVEWdnm8UNNWaxf-F9SJu3NmgXGvDPJtWC588jBJdOZjnRhTFtLaZrHzPBOcwAeTNmrv6mSxQq-xsX75Siz0npApuiefhiEgn9uHTwAuhXOu2VfisPAM92hSoY_xbYhi--uXWuUgK5SjFBxEsNyHnqawSCUA_TLGjxYac8ARBDfdWOyqpb1ehf2NLn1agrLXKCEhLeIRif0P_r3qeWyWc0HrH7I4qWqMsX_HdTGyPiam-zEO0YN6x0ErGxSAWwk6G9NbUgTwyPzmgT2alFPrmI0wg0nlJVNs=",
+    "price": 16900,
+    "rocket": true,
+    "src": "device:크레아틴 염산염"
+   },
+   {
+    "name": "삼대오백 크레아틴 모노 하이드레이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9749509159&itemId=27466842077&vendorItemId=84850259540&traceid=V0-153-7dfb14bf8e12134e&requestid=20261208220922778313396790&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/5dAv1-T29EPg3UQK5fq70iVokVkAUB5ZX1RJRRybtfrSR_hM0sGrXeR7b-yHhUUOhqMWl3497fcRqaK8DiWIxqzhlo234vLG-j5s39HfPrAi8GGI6S-k5_uzvZZ74v31fFVbviJmI0T0Cz_UlBovaXSnHX2jKHDN87ir8tUvicpIg3-wa1F3a_SO8ID86xTfKUAmvrLaSo5Y3QwodQKbtHcsEQmfYBmBRC__y3PwI-W6M66o0i3Dv7ltgWCmEDlsXKPzI5U2TuaGiKyNFimG5H1SCQ5oioecrGpo4IgK7EVdO-VKWoyLjn_jkJDROD99gHOzmZPSUKhTCK5bdKr_sy3V-XLH26Vjh384RSSiVWQFoBvcWYlVst9G1eaT5NdRnHM9WyZaosPIBuy6gLCllRgOQKMLOwGLJUBukA9bRUouT4Q6mzje6aXskpq-TGi534SWp-Hljbm-NICPPEgSfZPyYGzEbIX4pqb4Ar6iCvDxQN5cJrG0iWe3rsf64RkEVKqK40Wzasf5cMa3eVidW3sCvQw2UGQ=",
+    "price": 17900,
+    "rocket": true,
+    "src": "device:EAA 크레아틴 노인"
+   },
+   {
+    "name": "옵티멈뉴트리션 크레아틴 2500mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=65105319&itemId=220015028&vendorItemId=3531470938&traceid=V0-153-525a2d7fa9594f90&requestid=20261207121257161039934747&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/fa44ZaaQ-C74623qfZZ9xdtyFPOqSiEAN2FqmhyJiEe2LN5SpLZsV4slYcsMX5NI37ZJrrs_BJFW1mwsLpBy9Z2nq1XX3eeWtGAnwqzr3CU3B3_XOBJxiqBcEWkOBe2_39o5CjMVaVuSekfd3Mx3mJjHiEqED1erl4BGps5vLryaSdUKGKmWgHME7WzKGybM5aWDiG_xJqAecWqy2lRouOf31wEqFfMF3ANVKgLAp481XlqDhRtSnD3-YWp6wSzZs1kII2Da2CBsj9q_lXkdQEa0ZBQg3EaeZ4t9JCfxafTB9it16keAtJ4JFx7RYQoKf6GYHI2K9i1BOjVTGFmcygOB3Rn4jwATjgC2LCMGqmY9FirR1lqkhSNfQExU8acb6EuIhFpbRqae84YVK7vF8ttlJ0LFFUmtgX0LixbEOkUH51R2DZecx0_ytlrvjmITz60iEa77sOJpcPHCUjDuG0x5Xxtd_rQjJdZIZ2oujat1keS-vkLcuR3TLPjIPhOivcaionbRzhikZRtBODqzPD28t2U1ekMtDPPcj7l5UA9jAfrmDFg=",
+    "price": 70580,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "크레아틴",
+   "하루 5g"
+  ],
+  "rule": {
+   "queries": [
+    "크레아틴 모노하이드레이트"
+   ],
+   "all": [],
+   "any": [
+    "크레아틴"
+   ],
+   "not": "HCL|HCl|HCI|염산|강아지|반려|어린이|키즈|게이너"
+  },
+  "kind": "tool",
+  "kw": "크레아틴"
+ },
+ "betacarotene-lowdose-wrinkle-story": {
+  "title": "베타카로틴 30mg vs 90mg, 50대 여성 주름",
+  "point": "50세 넘는 건강한 여성 30명이 90일 베타카로틴을 먹자 주름·탄력은 하루 30mg 무리에서만 좋아졌고 90mg 무리는 햇볕에 더 쉽게 빨개졌습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "베타카로틴",
+    "rx": "베타 ?카로틴|Beta.?Carotene"
+   },
+   {
+    "k": "하루 양",
+    "v": "30mg 이하",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "90일",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "애플트리김약사네 그린눈건강 아이포뮬라 슈퍼루테인 3박스 6개월분 루테인 베타카로틴 비타민E 마리골드꽃추출물 582280",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=9833721011&itemId=29454890588&vendorItemId=96364012020&traceid=V0-153-80cc2378b7a1ccaf&requestid=20261124001638617095006960&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Q9GlTuoyftHfXIKiQzqk8eXq3ReF_OYcnVzyyNUhEv5--dLeFN2kHTgVVYC86PgtnFM309TRnlfdCAiRTDObo8VI1bF3PdEdkjVb0WYqpm2Mk2ajidoFOiiJDrpC2yirA-nmoHZqWWkLg94hi4iR_OV35ohrF9dGAnritRMmULdfAH7gFDnGkteTlTp4UMS6g5QxsMknhGPSh3tdfBIIjSGfF1cp5KOfe4JHBnb8_pDl5eYZjQrQ6rMV_EMnqhRQ-xwob26yAiW-jYq5LZ6slHyeisUhXkHfTjQa50gkQhNg0zoSWfGQzvyUgvS0FP3vVAkG8g270lxlOEucmqWDznret5LrGB6Bc6Ir5AsgRiY0KK__AoyXaM-pVXKFqFst3A6Xm1O6wuofMsgLbps6mf5-wRwUBQate7usH8Hm0XaJhipn9UYdE0a5iTNA-l5r6dCEimF3fMHbdaoA-BgHUGqQ8aA5Hlgw1g4XoIkHNMwHwPP6vh262iiMCPSAA0mAVm8PRJYqBrSztgT3YxLHfewwXNFqYrAKv_d-0TJfcpYde8k3OOUs",
+    "price": 75400,
+    "rocket": false,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "스완슨 베타 카로틴 비타민 A 10000IU 소프트젤, 1개, 250정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878673&itemId=13411640&vendorItemId=3272327975&traceid=V0-153-7645af654cc3bc2a&clickBeacon=0cd95e20-f319-11f1-a226-ae18b89ab360%7E3&requestid=20261209000713934042547334&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/4_-lnPkxLSsoNW4u48VaVCp2YdzlW_eZs_Q4VtO2FObGlCO1vUNHhs9syu6mZFMqozBshC_faSig40jrwTjcEQKYipj9tyv4W8hw90xh9R_ykTheL_T9mmCQCoE_VMZkrmL79LDfTzV2HcW_3Yy7dnX_8Fl2f0rMqq8biOO5_RM-HYAfrw_xg9kHCe7KPTsbKExHR5zALW7oWv8PkoHgl-9y8f6OQaXmx6QxYt8LnHSud6fthSfULX4S4OmYMTPHy-l6VTmox3x2Mw8NTDaZiA1Ju_kn2pRzjZVKOoJVOTZf86yQ4cPkRrApn2uA-gByAXY-nZjl90ITVyPqeOjjNh5fCFy709wtLuBVso5EHmYfbElSgm-R_M9X0zZpXmNmPopOrwN13msAMUsaiyNKqmTyGQ1tPYKShNfgjQsq8ayK-n4zePS3N7Yy_dDX1AMy9mi45tL_NosiAdLcCQP4t976aKFw6oAwa8ClKt2MXWDsuavdJ1Czu5DOHep8_BI8oCXDYrFLDxeuHWFZjJDmmVnjii1aV8e85Kvrafs=",
+    "price": 15970,
+    "rocket": false,
+    "src": "search:베타카로틴"
+   },
+   {
+    "name": "비타민마을 피로한 눈엔 눈 프로텍트 초임계 아스타잔틴 베타카로틴 미니캡슐 2.7g, 30정, 6개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8762973241&itemId=27957779427&vendorItemId=92938555581&traceid=V0-153-b777b18b79ec0b74&clickBeacon=0cd95e20-f319-11f1-ab03-fa1d6532fc4a%7E3&requestid=20261209000713934042547334&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/TwVwoZbt-HDAY38nT85Fqx-QdzgWLg04GBDSMwRgtYqr-Lm-YHfWd1marSEejnAdS_tK7j6j7oIjRsckc2wIJfuoc2REBk-eMDH4wVwHz-SP0C0Z559kgf66Jx80Tzr1O20FNyjvJ5CTtx21UN4E_gB39h60fv-h20s5Fz5WttkZqTh74Fb4kiAfvznBrb7LUz0QLadQY8AAAqBzRn0L_JceAtZCrAP84GPrkyMaxMfrk5EjJ5cCGIs_YJCLbNhpTIEPUo_SfxNRfUJUC9zUJfaVoiHindzykwq8Hbb6gAof3Qdn6n_SQHII5L1-PLLF-6hZfydKWQzHUmxSMo0ynsvQJc3lg4h-GpZTAi35R_wzwdRuCODKx5z1939OhRz2pM285AV9YwTJH7k0XZBZkxuDVxFmNAkuqQQwB-TzzNmjteGtyBEtj9j44iMUvbBQTW8i-pE_lUi4_QoG_29WOHdCuTRFSVtQrTJYds9UrMnSx0DIRwxMMtQ2uG2GdUrhP_V0XsErORfOhm-2z0pGUbFgV48uEdeHjrSOt9S1yA==",
+    "price": 35900,
+    "rocket": false,
+    "src": "search:베타카로틴"
+   },
+   {
+    "name": "스완슨 베타 카로틴 비타민 A 10000IU 소프트젤, 1개, 100정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878673&itemId=234546750&vendorItemId=3574131445&traceid=V0-153-7645af654cc3bc2a&clickBeacon=0cd95e20-f319-11f1-92e7-1a986243923d%7E3&requestid=20261209000713934042547334&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/pR8j76lGw_UsZSxKpcb1ThWhKpr5gxBajd8XzZO7iOmE1Ja1-4wh3OvDlAU01jUuws30dhK0lIC8sDxuKlSHBPark_AQhBxs1FJB6CCQ1Kxyt8DSO4Z3cMYnGqrdr2kSMTX1PwzbGG1K7OEOvRnzyvg4jho1ucV44_IqjGAmTdHcVuhl7q-sq19B-xzI1rQTVE1WJHXbhWxdb3Qd3noPP71K_9D5jCxzRq9iRuivkh1V7rMPpoa0J1hhqDqGmMtM6-9rxOxQe2Z9haN0qnyFxEfeMmGVKD9NnkvRadBEsxitLhBdNmxoUSyCeW1BJ0rgI1TqZMJWkWcWZYLLSlb82L8Tf47BsS2KOVg6WRZ7mUoMDbvczr6KrYSCPH2YeelHe5QKs2InCsveuNzpYe9HJjVKHNzSN9VF-bzTD3z9sxMqg7aKLKEtiIeR0it1yGD0Pmpxivxp1jvgl55Izlcr-J-dyMsVC_0d_RK2B7VJjwLtWpWPv7ligXcThKGaqrmUzcTAXQsSgQdtFWIjQo12-P1i3YGyHHr68HOKuMG49FUn_V5EUuzmw8AN264Qdn8DBCfIZo2m1AmkqDU5AQ==",
+    "price": 10410,
+    "rocket": false,
+    "src": "search:베타카로틴"
+   },
+   {
+    "name": "스완슨 베타카로틴 10,000IU(3,000mcg RAE) 소프트젤 100정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878673&itemId=21246105307&vendorItemId=88306712491&traceid=V0-153-7645af654cc3bc2a&requestid=20261209000713934042547334&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/gqeGjSwQ_ev3mSiXgq-Gvv1BjU4lVDF3S3xJJ0l_OHHzYGIRP1XCXEk0jepQLoxL630j4oE8wlF4URe4g-gJqSjpj51FALB30aGSEXdIQLJztUU8_KpWMnt1GOzwPdllHGKar6n7LwLmjD8B0F79vaYEH95mZpZbPg_FRdUddSBxpCkTtQkWbZQv2o8ohgn4ffZoN5rpyzym0iagNBnUq_MojLo28vAyZZHCoxsLmcawwK2BMXkRyeiKUkS5UAhnSHgTJ0fBn3LGIQ0meuAbBvRrzd_FEx70tvoAoiN9dYJrP-wYroF6DAS2OvveGAp3vfWAwy2fSlG6effudzt7Bb9hUpTYtHyZTZyRbL1waLbOoN8znK7gBwzo9vJiBfsfBvb6dD4zRHJWi6rIo5EmaFxef1Ect9Ohg_UMDRzfwrrkA95P9wGpA91D7rUtN0A92AJ0K_-5qYjPOfuLMp5V0dOPfac9I9Xo9l4ySzuxndccr4QT2-rkyYwaweGtkFMUgwyfizbLxrpAN5LLRKWTt-mJUb1EOVO4WXvvAWSSnop-FJSq06hW",
+    "price": 21760,
+    "rocket": false,
+    "src": "search:베타카로틴"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "베타카로틴",
+   "하루 30mg"
+  ],
+  "rule": {
+   "queries": [
+    "베타카로틴"
+   ],
+   "all": [],
+   "any": [
+    "베타 ?카로틴|Beta.?Carotene"
+   ],
+   "not": "크림|화장|마스크|강아지|반려|어린이|키즈|오일"
+  }
+ },
+ "glucosamine-crp-healthy-story": {
+  "title": "글루코사민+콘드로이틴, 염증 지표 28일",
+  "point": "건강한 성인 18명이 28일 동안 글루코사민 1500mg과 콘드로이틴 1200mg을 먹자 피 속 CRP가 가짜약보다 23% 낮았습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "글루코사민 + 콘드로이틴",
+    "rx": "글루코사민|콘드로이틴"
+   },
+   {
+    "k": "하루 양",
+    "v": "글루코사민 1500mg",
+    "rx": "1,?500 ?mg|^$"
+   },
+   {
+    "k": "기간",
+    "v": "28일",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 글루코사민 콘드로이틴 MSM 캡슐, 360정, 1개, 360정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=202217052&itemId=2993067958&vendorItemId=4548111510&traceid=V0-153-5ff2efd1446770f5&clickBeacon=7d2d2a80-f319-11f1-bb45-876544d1a591%7E3&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/GKUeIox7uhR0rdJqGDnrKtxJq4FOBeNifbYpBONa7hTf8KjToVvFVxKthgzSThvqQ--xoiTmas8GLIXm4M3mwOYyc4H0QF-it9YohdBRNts8pFF4oB_TZ7bKrTwrtB9z77jmZd1ZVMaHlssCkfrZ4Oqj2AnmmjNEexFBwQZZbz1LdGsFJdL70grz4zYhZWNecOX4xhofBv0zTLrUXeWXic8QiPILZA4tgAbGX3aYgdnuORzycD8AjoZ9035IgFTpytDoTE9DKWI2sZXRoysgmaTxs8ybEtaPwM-7M0tgt-KUU9IrtI1ZIkUJ9Vp6yI0KpFqBEvqE_RlVKFYoCwLPUPEUrftNqtn7KEwS1TEmwH36ncjA_zwDSJ8AY0cA2QXVElKxgigbqdZQCnM6CvPIV_T-15dPYBivxNY7Swu7QM_8Lp9gbp1Rr2qI86CvpFmNn7CJ2T3IlINOBqwcAv-zu7PXLUmpQa4WZF3_TEli2v6U8NG5IW7ZdPSyNzbJrCg8_H7YbTYwilFY8WS6Sb9Lo9X43xiN6mFFmWetdxxUKEIRvSuc8_AZCsahah0jABfbA82-PhOHGmGcVktLz3DyyPeP1nh5YiGR6Ws=",
+    "price": 47880,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "닥터스베스트 글루코사민 콘드로이친 MSM 캡슐, 240정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=202217052&itemId=23987208247&vendorItemId=4548111478&traceid=V0-153-5ff2efd1446770f5&clickBeacon=7d2d5190-f319-11f1-9ef6-ceba4b27c6b0%7E3&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/q-d59xqtisb4xaLAq_2GH2fmrBrL2my7HYqkmMESpsz8M91QCjv4VPBrGqgB7tXhj-14H4QGzWHMgrFsdUhQLiOLqhlHdRAqy-TrBbGgesnTKc1bQ537GE22LxTe_e6N7kCx340LXmPGNGZlBF-1cuNqe4xbfpKlCblfhTfJ6cj1B9Fvk8QzL1ZgUQ6yfo2wC6yErww537P0eEOoABPZHO2od8aGAF3OPGTqYfyNDU_LQhnioSd0cOSNd6CJk26MndWzNVJTtQu1hhBVJItM6O0U3F1lnnlOB5T8ue7CzHiibEG5DP6bEG_bWkWYpWbEfUMmMzF8d-DeJ9_JtFV-0cut3Qbc14nbzMS_M5ucdRlizT6ay-Krw-QcQcTuY-ryhxS_XhsRgngJu3paRh_64GOrPvp8Jg9cetxd4ArJjfLhp6EJ-FzZqZOfOsqqnWx0ddwjRRMKgvH_kBpjrtLy6x8RHJ_MG7kcD3a7f6ZW3gVE_4mPMrA1L4YL2OCdkGylF4hUfohZeWTS1IxbuqGLmGb-3sKsEZR8Cko3bGKls6r7zjsIuQCQpz1LKrWTm9EjhFMS8m5G_C_scZiBDVbZZhtzVVUPuiO7",
+    "price": 36320,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "뉴트리코스트 글루코사민 1800mg + 콘드로이틴 80mg & MSM 425mg 240태블릿 1병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9358677657&itemId=27922788719&vendorItemId=85850992617&traceid=V0-153-412a8ea151129517&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/_xi-XjbmUh2-UeLC_7IwyiaksA3fn3LNF8qKUZFMZA2ev9RwtlP_BUGr2hIG1Mj7maUO1RlSIhsBAWysO-XWZGCSrUJtEWEy8yNY5j-YSnhQyJJgmF6GktYbeNnV9WIzh4sU4TG1fMqdPBEfZqKD20eavrJIWQKkfgftGTBijWwr9vdghdp-RZYPvH_XT0PeopwphL1SHTxr4TgNgaBYA0dgslYicET6NC-r_tcwhNVeTcObm6bxBcYLHn8ZJ7zrdM2iqajSg82bHtruaP5kzCE9yTm2ZFQ6m5mXl5gZHViEnIzBm8rp9CJB1T4LOaI7UldW9yoNIEzz8e_KZ7T4mdWlO8dK1GsC_HesBrjvLz7ucagJmNf2X1lVv6f6Xf_jG6Oqy3D56nXHQUkIz5IoQHBRt1OEPSRRVhhoWGhEMig98UsHK-OlK8-sM5qkzt3TWoB38dZlp5wFZDyvU-c4KpKQtRaIFdQXy-skcVr-aj75lwmZinnoZZVbXqAol9ffEIOW98OXBZSV-Jfv_2HjfMC0bdpWpLWIjNJsg9FekWbmexo5RmzprhcN1jO2xZKCiCpslw4aul4BOy9REpX4YB4RCCBXYY20zzlZnF0AWn0r_JlEqgvX",
+    "price": 30400,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "엠알엠 글루코사민 콘드로이친 1500mg / 1200mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7211894034&itemId=18253493199&vendorItemId=3212215975&traceid=V0-153-ac6ce23b2f3c1150&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/D0pzLYdhwYMz_HWjDzYDHWZW9a0JhSELsNJH7Csh5JOjmpWRM9SiUHCVF3x9JvI8ov92qX7hn3MMT4HtvMvWkmMJvTmQa1dskRaZ86l1gFH5s2MPLjHzcQEskeuMhZIx8oB83GLzwCSOic7p8M9WN4DufQECpWyewZ4K5Ieyc7bzYX2QjDvIFq2Ul1SV_y4T4FKLiAkpwQYJ44Wy5h45pcLlmGpcbzqyYduMCL6jRF88__MS21i1Pz2VUYcXe36ksSrPvdW2AOeO8IZrClZAHiigOPZQikRZRErTY2vr5Lot8TIDIZvuDhjH-IiHNlw8H1VanBpS6BB4hNGWQuF-UIlTjJrKZI_38DiWtsfHd-_EnuvLCE8zdePErUkyq0yoDLMe0AOJOC3yZn7WEDhBcvXASddPTDOiM5zyNfuoXq0bmFo6QqzIkjL9syjjIcS11rqxZVDDPdCRPCFEf4W1wT-0Z_YNhyHzQC4k61OdMC-aUWwpu7dizNAd8T4czDCx6rsUzMQpH3DV30jbz3imScUz1m_wFPJzIY9DsTWstWiH46kgNaaebbFqlroxYG0EhdlJ0wIYLmjxNDmLWk9BBXdZTd4i4MD8w55n3I02QmrNG0HU704=",
+    "price": 29860,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "라이프익스텐션 글루코사민 콘드로이틴 캡슐, 100정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=56927595&itemId=196656199&vendorItemId=3231081070&traceid=V0-153-f0291d9802f8c079&clickBeacon=7d2d5190-f319-11f1-b197-6191ee146293%7E3&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/4od8OoNnMe4o_WU24gvPMSBxzPgzxBiHfi2iYFK3Y-IP3bCQJoqTN-bk5KwR3K7yTGmmvE_5f3evSJrsW0sIvz2-HeGdcyCX37ZZOkp9ZxB0Ll8qW_qPOqNE5wNlVCq0qDV3oijg9q9EVLobVvBCZ3TE5g7xRkh8-KOeYrWOfnGx8zpZopzwT9mDxxdKI90QDAwMs0UKGcGplcgki2h2QFxWpCjsBT8sg8ok2BVp2HPPLUYfWF1A97HQ8d-fdojs1b4Jdh9j5Yypu2_LH4lBHO4FTKJjkzrOzD8Vz98vVTKw3h7-YJhyxeANusiDiOGaqypk4Iuc6koso-jh2HfCIdDr-BpdF8vBnjWoblCRntsZ7izSidC4Ma9fQzImwqDiCaMR43zMaXqoXYWXXIV84ed9lBRDz4qtF_pdXBJhqMsvlSU2giBwdl7YuyzRkwUigkTZgkWWtLriCLgjLB4yTAhtiZh5m_y5wxMJFkXirn1IIeNdY6iPJMb__EEdau73Ul_qIRvIN-aSFnSFGyaz0jJCteypwYQb6DNK3FhfQyrT4ULmT-q3KsV3uZsu09QeXRK-PUYoiIhEo0nzLPLlx1gR7yZ02A==",
+    "price": 34840,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "나우푸드 글루코사민 500 콘드로이친 400 & MSM 180캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7818778594&itemId=16908078099&vendorItemId=95323023382&traceid=V0-153-60f444e5af7b301f&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/qBBbPhg9k9Kq1OMmqHYDQjIqwyrI-GwdMYcT-flif0nRGjvoyhLmG3EIDaffasxkNTaAyo-IShGRbhU85JdqMtAkPA5bPKV72L7xpM7WdQa4nknifCt6YcgiUr2bSvEtAMBe2TnJiGO5NyqLj5D5ISMA6SkNIQC5ZQWt8Sf9bhH1UK-LDTYqQfRHr_NJl6WPPu1PfA4f0Uq7Ed7a2aABfKKEGEtXhwj9rn_qTlCWf3lj7yKE1MAa_UgeA-zMme2_-3S0B85Km_52Fko4uXIFT7YHERp0hHQZblOTTfy0T2OfF5DhBVUSgl4s9bJToytEf2Dm7FU132d1bgmRakmRcaSqCWenDQnqtZiuES_WmUk9OQx5Ngd8JzHt7ZeIv6Ue6yCHy3uxE6AaJ2JiAMTnYrkU2742_JYm5Wlo1vMK0QbbCOcX8bfSK2xwrDThionTlf1_qN35oKlVmSSVJuvy0aWjR9EzhfjoCTyIj_z-Oys2AgtE_ImhxEPQc19RNIfciE5oD55Xk7C2M8PDSZEYvVeYaK7m3tnqj7mqoBc1GFAfb3Ed1MvPfDiYkCLrmyj2LlpviOjo9CcHIjfoJthubdQt8O2jolrYkkwrUFFFZNzMlgqLQw6N",
+    "price": 34200,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "호바흐 글루코사민 콘드로이틴 MSM 3600mg 캐플렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7744229045&itemId=20843149158&vendorItemId=87910815720&traceid=V0-153-6dd0d1ac8d6a880d&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/7wdaVs9ek7GmTOGB7wh37jNi4GrJ4yzwDYc-NnIiqndPL8vM3AM5MQU7tF5wCf34oiCuiVAhwWKwQkmr9kU-1otR_xsD6ty2ApgpkHQ3ZzyAA08qyxQKJ0pwKFywUyBcnjlRcr-hD3pO6cmvX31whUd0E9Bvh2sF80Ax0ijThm92fBk5NYl7_Hi4u-ZVyMqrNXA78amArsIDI8wm8yDMFhC6TNS8YdeL3aJ6a41RUsUyEI6SqjUoi6fop9pYakzPYtliXztxWqcPfGWuDhzVgpi20tAfE32O8lokmvo_v3GXzgDOD1dnNQGrYVk-B_sjsV0HuxPwU-oIUj3KJXdpJ3jngFlmJOWT6Z0LD-2RayU6Wfso1DjnwCC7uV84R_OhlDWQKNx5UpbVEVJg1TGspBfwC-lFlZfO59Ma59HiOelMSg42BDbDbZ6LOtjcSGIE3a_1cWUUdEVbP7JfNXK4ZVvUoB6ddgH_ekNPhM__GzmzoCTs6k6rdd7MPbMn49MADCa6H0CCCuPYswEM22ONcpElnRMtUaQMRh9w-JvC11up9z9ngL4_158nkOZM6InLxQ0BG9E4EMWiRW8LE1Ipp82K6hZYOLLNBnZGXB53vQm5iQFE3r9y",
+    "price": 34690,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "닥터스베스트 글루코사민 콘드로이친 MSM 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=202217052&itemId=23743646059&vendorItemId=4548111439&traceid=V0-153-5ff2efd1446770f5&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/oMUu90eVCYr8KgDJoIZwItB1pHCjL7NyEULg6ioA0yIRYxtjmqHFnCrDSKI-3iYZHzxkZPwAAC8OLauY1cDRnxZUgTvqKoPU-jjDZ_uvb5uPB5E1f0MWuRD7hspMBQX-YXJ20ls0DZM025bQqlGIWleTQlWiIQE6OghPYYaGlsOeLV82os603M8WZWIQZ06t7eLzOdrHhT8N_Wd4exKuw2SY4U5vbx_v2apfstNisswSetcSMo-mYDjdJF0Ou2w0PDsL4RCHHitN8XPy0EM1FHaUrLHHTi4H9SBSspzy76Jf5ozsb0S0-3XBOquev9lmN--ai4-bJ_of_w7kfMo8RVP_xkLBYVwu0f8w-egPVT7Wyex20iCnoKgDJSa5m4Q7JRVHUquiHGJSqW6LqsBd1yx_IdfdTZ_isjoniVcck3gjxR-srQVFAvy3g6VeHxuxM2d3fmn_d4alUxRQBHD-afTPIG5GaV94eksBdCW6U19FPJo9Hadp8rbBOshPuFwbCvFt3Shb0cr3Z0tIkNCiNTTCO9IKWhyfE0BixWi7X7wCQdMFRQXiOPo-7EgxvEO2kpKKQDgTBGvqgpfS_mhntJFE9vjkvM3Xq5_wVRGqDVX7Lf-UHg==",
+    "price": 23150,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "글루코사민",
+   "하루 1500mg"
+  ],
+  "rule": {
+   "queries": [
+    "글루코사민 콘드로이틴"
+   ],
+   "all": [],
+   "any": [
+    "글루코사민"
+   ],
+   "not": "강아지|반려|크림|어린이|키즈|고양이|UC|콜라겐"
+  }
  }
 }
