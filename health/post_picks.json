@@ -6813,5 +6813,60 @@
    "not": "쉐이커|헤어|스프레이|부스터|프리워크|카페인"
   },
   "kw": "베타알라닌 제품 · 평균 72.8세 26명 90일 연구"
+ },
+ "lutein-night-glare-older-story": {
+  "title": "루테인·지아잔틴 함께 든 제품",
+  "point": "연구에서 사람들은 지아잔틴 14mg과 루테인 7mg을 하루에 함께 6개월 먹었습니다",
+  "crit": [
+   {
+    "k": "함께",
+    "v": "지아잔틴",
+    "rx": "지아잔틴|제아잔틴|zeax"
+   },
+   {
+    "k": "하루 양",
+    "v": "지아잔틴 14mg + 루테인 7mg",
+    "rx": ""
+   },
+   {
+    "k": "연구 조건",
+    "v": "6개월 꾸준히",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "아이원 루테인지아잔틴 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=1400327887&itemId=17400082128&vendorItemId=71619989603&traceid=V0-153-dd98e7646274beb8&requestid=20261207221951490117548907&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/cGxuDQWI3BSXxC6lcKKPoiYWGLmJaxou8iehmuXBk4_Chb7ysBhwQwQcEEnZ-X4qIAIOUaecNKsKrpDTVDTvcRIFkIDCHnmqFxHzN1J3m_AyYlMDZfQ6_3VuD9SK8_gy5IpiNVU73blYloSZHSMPyQZ2zivBqVBe6FtK5mpKW3CD3jpDs3YsDCQIof9XQup_Qbjddv4E0-GI7CWgaRs_fyzZuQ9axEb6NWBm3hraM89aNCNLGluTYV08N-9F4-lT9TZUypxlgsm-_RyY5flNLn56YxWSRELqYR4ab7goxg1hT10WCyItnyALCZ03G5yBSQ_jC5QAitq6OhwPQ6-2AHJFNQRaVzpfUGY0QPo0pw8-eVHYYPW6Tz0ChvP25ybPMBOGoplO8OB80ZwTtI4nRm2a8eqdv7aqI_NbT4hHmShU9lM8OsuHdWHuSd_9Wsf_6Q_5t1fYLtjMES-xHbNUzrd8LwNKU1ig4qdoA6v4FTwUgGw6FZsi6kjLn9ckDj3a6Eyt4MHJe_h9hS8i0yjlvKf2lOF7f6xHnJ2p-KdF6NAR9HwmCgEZREXdcd8P5EFc6TGv8K_e6ta3Hq_cg0xFHjD6Nm0iSioW-uJlG8kYkvpcI9CQqCShU5wtVkd76Sg8ZYqD_0D8mK3rr7vAKMc=",
+    "price": 18990,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdOp6AYZk4",
+    "brand": "스포츠리서치",
+    "form": "베지 소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "루테인·지아잔틴",
+   "하루 21mg"
+  ],
+  "rule": {
+   "queries": [
+    "루테인 지아잔틴"
+   ],
+   "all": [
+    "루테인"
+   ],
+   "any": [
+    "지아잔틴|제아잔틴"
+   ],
+   "not": ""
+  }
  }
 }
