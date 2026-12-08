@@ -1,11 +1,11 @@
 {
- "at": "2026-12-08T08:27+00:00",
+ "at": "2026-12-08T10:39+00:00",
  "posts": [
   {
    "id": "18024051266945286",
    "at": "2026-12-05T00:53",
    "hook": "크레아틴은 젊은 남자들이 근육 키울 때 먹는 보충제로 통합니다.",
-   "views": 42380,
+   "views": 42385,
    "likes": 61,
    "replies": 10,
    "reposts": 8,
@@ -13,7 +13,7 @@
    "shares": 8,
    "slug": "creatine-postmeno-2yr-story",
    "their_replies": 5,
-   "score": 44550
+   "score": 44555
   },
   {
    "id": "18118035410152170",
@@ -47,7 +47,7 @@
    "id": "18092938742686955",
    "at": "2026-12-06T20:20",
    "hook": "비타민D는 뼈 때문에 나이 든 여성이 먹는 것으로 통합니다.",
-   "views": 16812,
+   "views": 16816,
    "likes": 29,
    "replies": 8,
    "reposts": 1,
@@ -55,7 +55,7 @@
    "shares": 3,
    "slug": "vitd-1000iu-9mo-leg-strength-story",
    "their_replies": 3,
-   "score": 17682
+   "score": 17686
   },
   {
    "id": "18214328551369464",
@@ -117,7 +117,7 @@
    "id": "18109407071568886",
    "at": "2026-12-06T08:50",
    "hook": "홍삼은 여성호르몬을 늘려 줘서 갱년기에 먹는다는 말이 있습니다.",
-   "views": 6254,
+   "views": 6257,
    "likes": 8,
    "replies": 9,
    "reposts": 0,
@@ -125,7 +125,7 @@
    "shares": 0,
    "slug": "red-ginseng-menopause-72-story",
    "their_replies": 4,
-   "score": 6534
+   "score": 6537
   },
   {
    "id": "17876495049641534",
@@ -159,7 +159,7 @@
    "id": "18129398824912096",
    "at": "2026-12-01T20:39",
    "hook": "먹은 콜라겐은 위에서 다 분해돼 아미노산이 될 뿐이라는 말이 있습니다.",
-   "views": 5552,
+   "views": 5556,
    "likes": 11,
    "replies": 4,
    "reposts": 3,
@@ -167,7 +167,7 @@
    "shares": 1,
    "slug": "collagen-peptide-story",
    "their_replies": 0,
-   "score": 5972
+   "score": 5976
   },
   {
    "id": "18166975900499739",
@@ -229,7 +229,7 @@
    "id": "17901204132412370",
    "at": "2026-12-05T09:50",
    "hook": "비타민C는 공장에서 만든 합성보다 과일 속 천연이 낫다고 흔히 말합니다.",
-   "views": 3770,
+   "views": 3771,
    "likes": 6,
    "replies": 6,
    "reposts": 0,
@@ -237,7 +237,7 @@
    "shares": 1,
    "slug": "vitc-kiwi-tablet-story",
    "their_replies": 1,
-   "score": 3970
+   "score": 3971
   },
   {
    "id": "18139547725655674",
@@ -369,7 +369,7 @@
    "id": "18432119251155590",
    "at": "2026-12-07T12:32",
    "hook": "빈혈만 아니면 철분은 따로 안 먹어도 된다는 말이 있습니다.",
-   "views": 2388,
+   "views": 2408,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -377,13 +377,13 @@
    "shares": 1,
    "slug": "iron-80mg-4wk-fatigue-women-story",
    "their_replies": 0,
-   "score": 2458
+   "score": 2478
   },
   {
    "id": "17914913757665126",
    "at": "2026-12-01T05:13",
    "hook": "미국에서만 200만 명 넘는 남성이 먹던 전립선 영양제가 있었습니다.",
-   "views": 2379,
+   "views": 2380,
    "likes": 4,
    "replies": 5,
    "reposts": 0,
@@ -391,7 +391,7 @@
    "shares": 0,
    "slug": "sawpalmetto-story",
    "their_replies": 1,
-   "score": 2489
+   "score": 2490
   },
   {
    "id": "18031287608698317",
@@ -425,7 +425,7 @@
    "id": "18446685691181618",
    "at": "2026-12-07T16:00",
    "hook": "방탄커피는 버터가 들어가서 콜레스테롤을 올린다는 말이 있습니다.",
-   "views": 2205,
+   "views": 2210,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -433,7 +433,7 @@
    "shares": 0,
    "slug": "bulletproof-coffee-12wk-ldl-mct-dose-story",
    "their_replies": 0,
-   "score": 2225
+   "score": 2230
   },
   {
    "id": "18104350913436622",
@@ -506,10 +506,24 @@
    "score": 1780
   },
   {
+   "id": "18653942365058826",
+   "at": "2026-12-07T13:49",
+   "hook": "칼슘제는 먹어 봐야 뼈로 안 간다고 하시는 분이 많습니다.",
+   "views": 1735,
+   "likes": 4,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "calcium-500mg-2yr-postmeno-spine-story",
+   "their_replies": 0,
+   "score": 1815
+  },
+  {
    "id": "18461548258192039",
    "at": "2026-12-06T16:58",
    "hook": "크레아틴은 먹으면 물이 차서 체중부터 느는 보충제로 알려져 있습니다.",
-   "views": 1717,
+   "views": 1718,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -517,21 +531,7 @@
    "shares": 0,
    "slug": "creatine-5g-12wk-weight-women-story",
    "their_replies": 0,
-   "score": 1717
-  },
-  {
-   "id": "18653942365058826",
-   "at": "2026-12-07T13:49",
-   "hook": "칼슘제는 먹어 봐야 뼈로 안 간다고 하시는 분이 많습니다.",
-   "views": 1711,
-   "likes": 3,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "calcium-500mg-2yr-postmeno-spine-story",
-   "their_replies": 0,
-   "score": 1771
+   "score": 1718
   },
   {
    "id": "18185117644436747",
@@ -660,6 +660,20 @@
    "score": 1477
   },
   {
+   "id": "18134142553846121",
+   "at": "2026-12-07T18:44",
+   "hook": "소기름(탈로우)은 버터보다 몸에 좋은 천연 기름이라는 말이 있습니다.",
+   "views": 1440,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "tallow-butter-olive-ldl-story",
+   "their_replies": 0,
+   "score": 1460
+  },
+  {
    "id": "18031387325873117",
    "at": "2026-12-05T13:40",
    "hook": "체중을 줄일 때는 단백질 보충제를 먹어야 근육이 안 빠진다고들 합니다.",
@@ -702,20 +716,6 @@
    "score": 1351
   },
   {
-   "id": "18134142553846121",
-   "at": "2026-12-07T18:44",
-   "hook": "소기름(탈로우)은 버터보다 몸에 좋은 천연 기름이라는 말이 있습니다.",
-   "views": 1331,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "tallow-butter-olive-ldl-story",
-   "their_replies": 0,
-   "score": 1351
-  },
-  {
    "id": "18069226175629694",
    "at": "2026-12-07T15:14",
    "hook": "비타민D와 칼슘은 K2와 함께 먹어야 뼈에 더 좋다고들 합니다.",
@@ -733,7 +733,7 @@
    "id": "18140538412743125",
    "at": "2026-12-07T16:50",
    "hook": "저탄고지를 하면 근육은 그대로 두고 지방만 빠진다고들 합니다.",
-   "views": 1262,
+   "views": 1275,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -741,7 +741,7 @@
    "shares": 0,
    "slug": "keto-lchf-4wk-leanmass-women-story",
    "their_replies": 0,
-   "score": 1282
+   "score": 1295
   },
   {
    "id": "17999449551027025",
@@ -803,7 +803,7 @@
    "id": "18101766251411344",
    "at": "2026-12-07T16:37",
    "hook": "풀 먹인 소고기는 오메가3가 많아서 몸에 더 좋다고 다들 말합니다.",
-   "views": 1051,
+   "views": 1055,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -811,7 +811,7 @@
    "shares": 0,
    "slug": "grassfed-beef-omega3-ratio-story",
    "their_replies": 0,
-   "score": 1091
+   "score": 1095
   },
   {
    "id": "18352188520277355",
@@ -831,7 +831,7 @@
    "id": "17918393892470929",
    "at": "2026-12-06T17:50",
    "hook": "폐경 뒤에 잠이 얕아지는 건 나이 탓이라 어쩔 수 없다는 말이 있습니다.",
-   "views": 1032,
+   "views": 1033,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -839,7 +839,7 @@
    "shares": 0,
    "slug": "pedometer-500steps-menopause-sleep-story",
    "their_replies": 0,
-   "score": 1052
+   "score": 1053
   },
   {
    "id": "17884553268632315",
@@ -999,7 +999,7 @@
    "id": "17969837649233598",
    "at": "2026-12-08T04:50",
    "hook": "철분은 빈혈 진단을 받은 사람이 먹는 거라고 흔히 생각합니다.",
-   "views": 739,
+   "views": 747,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1007,7 +1007,7 @@
    "shares": 0,
    "slug": "iron-ferritin50-12wk-women-story",
    "their_replies": 0,
-   "score": 739
+   "score": 747
   },
   {
    "id": "18091604276305607",
@@ -1066,6 +1066,20 @@
    "score": 634
   },
   {
+   "id": "17938412727143871",
+   "at": "2026-12-07T17:57",
+   "hook": "담배를 피워도 비타민C는 남들만큼 먹으면 충분한 것으로 통합니다.",
+   "views": 606,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitc-smokers-59mg-story",
+   "their_replies": 0,
+   "score": 606
+  },
+  {
    "id": "18084562265546194",
    "at": "2026-12-02T16:00",
    "hook": "근력 운동에 단백질 보충은 쓸데없다는 말이 있습니다.",
@@ -1080,18 +1094,18 @@
    "score": 606
   },
   {
-   "id": "17938412727143871",
-   "at": "2026-12-07T17:57",
-   "hook": "담배를 피워도 비타민C는 남들만큼 먹으면 충분한 것으로 통합니다.",
-   "views": 597,
+   "id": "18133571807489374",
+   "at": "2026-12-07T14:50",
+   "hook": "저탄고지는 탄수화물만 줄이면 기름을 많이 먹어도 괜찮다고들 합니다.",
+   "views": 554,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "vitc-smokers-59mg-story",
+   "slug": "keto-lchf-4wk-ldl-women-story",
    "their_replies": 0,
-   "score": 597
+   "score": 554
   },
   {
    "id": "18081306014769455",
@@ -1122,16 +1136,30 @@
    "score": 579
   },
   {
-   "id": "18133571807489374",
-   "at": "2026-12-07T14:50",
-   "hook": "저탄고지는 탄수화물만 줄이면 기름을 많이 먹어도 괜찮다고들 합니다.",
-   "views": 545,
-   "likes": 0,
+   "id": "18366290116221675",
+   "at": "2026-12-08T06:50",
+   "hook": "카르니틴은 흔히 다이어트할 때나 먹는 영양제로 압니다.",
+   "views": 527,
+   "likes": 5,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 1,
+   "slug": "carnitine-centenarian-muscle-story",
+   "their_replies": 0,
+   "score": 677
+  },
+  {
+   "id": "18123737698951121",
+   "at": "2026-12-08T03:50",
+   "hook": "루테인은 흔히 노안 오면 챙기는 영양제입니다.",
+   "views": 525,
+   "likes": 1,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "keto-lchf-4wk-ldl-women-story",
+   "slug": "lutein-night-glare-older-story",
    "their_replies": 0,
    "score": 545
   },
@@ -1181,7 +1209,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 506,
+   "views": 508,
    "likes": 2,
    "replies": 4,
    "reposts": 0,
@@ -1189,7 +1217,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 2,
-   "score": 606
+   "score": 608
   },
   {
    "id": "18027321728714866",
@@ -1206,20 +1234,6 @@
    "score": 545
   },
   {
-   "id": "18366290116221675",
-   "at": "2026-12-08T06:50",
-   "hook": "카르니틴은 흔히 다이어트할 때나 먹는 영양제로 압니다.",
-   "views": 503,
-   "likes": 4,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "carnitine-centenarian-muscle-story",
-   "their_replies": 0,
-   "score": 583
-  },
-  {
    "id": "18138047728841287",
    "at": "2026-12-07T04:52",
    "hook": "오메가3는 혈관 챙기려고 먹는 영양제로 통합니다.",
@@ -1232,20 +1246,6 @@
    "slug": "omega3-3g-12wk-older-knee-strength-story",
    "their_replies": 0,
    "score": 511
-  },
-  {
-   "id": "18123737698951121",
-   "at": "2026-12-08T03:50",
-   "hook": "루테인은 흔히 노안 오면 챙기는 영양제입니다.",
-   "views": 477,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "lutein-night-glare-older-story",
-   "their_replies": 0,
-   "score": 497
   },
   {
    "id": "18063550496549598",
@@ -1419,7 +1419,7 @@
    "id": "18019467114003170",
    "at": "2026-11-29T13:55",
    "hook": "영양제, 이렇게 드시면 손해입니다.",
-   "views": 351,
+   "views": 352,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -1427,7 +1427,7 @@
    "shares": 0,
    "slug": null,
    "their_replies": 4,
-   "score": 471
+   "score": 472
   },
   {
    "id": "17875466694643876",
@@ -1752,6 +1752,20 @@
    "score": 207
   },
   {
+   "id": "17924981538524018",
+   "at": "2026-12-08T07:50",
+   "hook": "칫솔질은 손으로 꼼꼼히만 하면 전동이든 손칫솔이든 똑같다고들 하죠.",
+   "views": 175,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "toothbrush-powered-plaque-story",
+   "their_replies": 0,
+   "score": 175
+  },
+  {
    "id": "17935231155422010",
    "at": "2026-12-02T02:14",
    "hook": "2010년, 한 연구진이 철 저장량이 적은 여성 13명의 식사에 칼슘을 더해 보기로 했습니다.",
@@ -1811,7 +1825,7 @@
    "id": "18121030694155461",
    "at": "2026-12-08T05:50",
    "hook": "비타민B12는 흔히 고기를 안 먹는 채식인만 챙기면 되는 영양제로 생각합니다.",
-   "views": 155,
+   "views": 161,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1819,7 +1833,7 @@
    "shares": 0,
    "slug": "b12-older-1000ug-story",
    "their_replies": 0,
-   "score": 155
+   "score": 161
   },
   {
    "id": "17894093334619265",
@@ -1834,20 +1848,6 @@
    "slug": "probiotics-story",
    "their_replies": 1,
    "score": 185
-  },
-  {
-   "id": "17924981538524018",
-   "at": "2026-12-08T07:50",
-   "hook": "칫솔질은 손으로 꼼꼼히만 하면 전동이든 손칫솔이든 똑같다고들 하죠.",
-   "views": 151,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "toothbrush-powered-plaque-story",
-   "their_replies": 0,
-   "score": 151
   },
   {
    "id": "18082957796413973",
@@ -1976,6 +1976,20 @@
    "score": 152
   },
   {
+   "id": "18361088305171633",
+   "at": "2026-12-08T01:40",
+   "hook": "베타알라닌은 운동선수가 먹는 보충제로 통합니다.",
+   "views": 119,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "beta-alanine-2-4g-90d-older-story",
+   "their_replies": 0,
+   "score": 139
+  },
+  {
    "id": "18121749371099505",
    "at": "2026-12-04T07:50",
    "hook": "하루 대부분 책상 앞에 앉아서 일하시는 분이 많습니다.",
@@ -1988,20 +2002,6 @@
    "slug": "standing-desk-work-story",
    "their_replies": 0,
    "score": 118
-  },
-  {
-   "id": "18361088305171633",
-   "at": "2026-12-08T01:40",
-   "hook": "베타알라닌은 운동선수가 먹는 보충제로 통합니다.",
-   "views": 117,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "beta-alanine-2-4g-90d-older-story",
-   "their_replies": 0,
-   "score": 137
   },
   {
    "id": "18116068078891011",
