@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T16:48+00:00",
+ "at": "2026-12-08T16:53+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -999,7 +999,7 @@
    "id": "17969837649233598",
    "at": "2026-12-08T04:50",
    "hook": "철분은 빈혈 진단을 받은 사람이 먹는 거라고 흔히 생각합니다.",
-   "views": 760,
+   "views": 761,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1007,7 +1007,7 @@
    "shares": 0,
    "slug": "iron-ferritin50-12wk-women-story",
    "their_replies": 0,
-   "score": 760
+   "score": 761
   },
   {
    "id": "18091604276305607",
@@ -1178,6 +1178,20 @@
    "score": 556
   },
   {
+   "id": "18108814565322540",
+   "at": "2026-12-01T23:47",
+   "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
+   "views": 515,
+   "likes": 2,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "pinned-topic-request",
+   "their_replies": 2,
+   "score": 615
+  },
+  {
    "id": "18138605908756825",
    "at": "2026-12-02T04:14",
    "hook": "뼈 하면 다들 칼슘부터 떠올리십니다.",
@@ -1190,20 +1204,6 @@
    "slug": "vitk2-bone-story",
    "their_replies": 0,
    "score": 554
-  },
-  {
-   "id": "18108814565322540",
-   "at": "2026-12-01T23:47",
-   "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 514,
-   "likes": 2,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "pinned-topic-request",
-   "their_replies": 2,
-   "score": 614
   },
   {
    "id": "18122347976328516",
@@ -2478,6 +2478,20 @@
    "slug": "talk-label-first",
    "their_replies": 0,
    "score": 23
+  },
+  {
+   "id": "17970489408233663",
+   "at": "2026-12-08T16:50",
+   "hook": "근력 운동하는 어르신은 단백질 보충제를 더 드셔야 근육이 붙는다고들 합니다.",
+   "views": 0,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 4,
+   "score": 120
   }
  ]
 }
