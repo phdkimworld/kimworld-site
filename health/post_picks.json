@@ -8932,5 +8932,159 @@
    ],
    "not": "강아지|반려|크림|어린이|키즈|고양이|UC|콜라겐"
   }
+ },
+ "mct-30g-older-2wk-story": {
+  "title": "MCT 하루 30g, 노인 2주",
+  "point": "건강한 노인 80명이 14일 동안 MCT를 하루 30g 먹자 피 속 케톤은 올랐지만 인지 검사는 가짜약과 같았고 75%가 설사를 겪었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "MCT 오일",
+    "rx": "MCT|중쇄"
+   },
+   {
+    "k": "1회 양",
+    "v": "1회 g 표시",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "14일",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "마이노멀 C8 MCT 오일",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7570481038&itemId=19964228586&vendorItemId=89397463444&traceid=V0-153-19ec0ed791aa1359&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/QF7Qm5yD2_O6TzJOQGY2KbLwP7fFImN4hy-Dq1hKhhcrcMukkF52Ti5dM4NJKqyF4F3INFaaZgDgdte9SPJcE6ri1hsdxhkGGQSFJqiirof2FFEr-Dkzts5NPkSAaDQbAGPAB6nemFS5up0vkNLAGc_Rq9kzzeAP-C9HSbWQbZq97uv3u1zIbyNqauYyJK1Zn9haijY6Epm5-H6fd-_ya84YwbftoQgl2NQr142qkGzbl6A5HLHSpPJImQozuVvmPOpfHgQjRmfTDu_LgLR61Yh1fo7Je0qKzHMrL2LZXylSKWPgGyoG3hhTReUo0Cdp4vaiGJ97zJi6H0oGTOUWA1RM2KU0tV7kB2cQXAPgC2RbTVDQBT5mTRl2i-U95OgocYyM2pr15u1j9-dSC0Oj7g4USh_bygU5wJxXmHNaeAbTO6HMy-V0pyVK4Yxw7ihqE6Bzbym7VDFkkdp0hRP_D7daz54xNhhks5EjSsKtRnujsPxW1peYzqZMTCBbKtq4P8JYHakeAsswhdXk1TpGltNV5x-JJc7E9Rzo2QvKNzXW7pbi51_TFelYxG7s_r0izoHPPQ==",
+    "price": 22700,
+    "rocket": true,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "코코밀라 MCT오일 C8 98, 30세트, 120ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9407574609&itemId=27949652152&vendorItemId=94588816008&traceid=V0-153-76861558ba0498a1&clickBeacon=3b0fed70-f249-11f1-aaf5-46a43e71ddb2%7E3&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/hILB_uiluzT4FT3vhP2bsedLj0bdN3uSebbqAQhfM_bDYrbcIW6wRVnG8T-RomrBi0pwT6aVHZAD1qU51Tv8sKuiIac6kPwvUy4_RGzIpPqv6KXfp_AnFdfoQTt7stZxhtvjYYF6GeIhcnup-uGofKsKCtzdp62qFhPzcFJh5YWJOCKyJXqsEi5hwKOsIQcKPco1H4d1DtCIHYV_u3iF_-TgIlapkeAPIbOCobvWjopGyN7VC5avkhfhqNXyTa8sJwjd0yriEsMsW76u6VxFudilaf7hm9vcuCEIK4bgGatCX-w8Tq9SIHx-2--5jdGwKnpm3tyTC9bjvtXJ4GNh0r3X5lPkpjle0pb3rxfk6PTFnS4UpME0SO41Xd8p61GWYmhrf9TzVLPLPrmYmLqd_l7IkI-JFU_3ZSQWn6LgwluiijzXR17SLlpKIBlmm9FOoYrysLANxLoqtOVfXA1ablxprZipZ7cva3spuQnyTYG4fPz8vgcY68bnQL0yOD4qHz6mEskekHdPHdIPW_ofHtB9i2-Qzmt4qwS6bGcP8EA=",
+    "price": 248000,
+    "rocket": false,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "WiseNature MCT오일 C8 98% 식물성 오일 저탄고지 방탄커피 오일푸어러 증정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9556511918&itemId=28516119343&vendorItemId=95487753081&traceid=V0-153-2474578c6c963b23&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/vlD_OGPUVa-vbz59vreHegKOsVais0K0oP8jRAj7vR9mjoZcq0RApdIHmtkhFmWfxM5URoJwFCLpgWiuW1aerweqw2nSmo0jaI8GdocCjIPupN0Ajw6OJMXK0GnfGu1fu2Yh7x4dcEJZelC9mK73HHC0OEA65u7iGuDInt9623zPVR8FOQPg9RdTT_yF3JGvYDfyG7q05ZUqHH3t0P8ArUPFFFh2TW7TmslMpDxBt2Qt4t9aLRZ0MHTGLuPFkEE6NsjtuCbuwXWSNfo0fzVaXJEA4VIZTPy0wZpcRhbsR4R99ZaqM8FMxtMOGKf1KTg93K0UMA-3PZg0nSPeNXK4F8AcLN5UOX_ntMeFlUkrbZBzzKNT3j1gYKpNRMFsfjk9XA-cFWGyqKyfCt2_jof2JteF-PJB_tWCY9uhVGSCQFKHv-1NCztqT8uv742IHdhBiVxBWitbwYHx-GhwFKxDvs7lNsfBkIUA-mgzeCn__V6-DL_2biwRJK7TvpaKR8_7-KrKn2OY2pYSKBRQfSGihe9YvLhgBOnCoZhfVzNLcENUEw0MB5EVVBZaMQ==",
+    "price": 14900,
+    "rocket": true,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "뉴트리코스트 MCT 오일 3000mg 150소프트젤 2병, 150정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6959212244&itemId=3769129246&vendorItemId=89320423376&traceid=V0-153-91e5b539a8258ae9&clickBeacon=3b0fed70-f249-11f1-b2bc-550efae8009d%7E3&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/O2uwNlg26YiBq_JJOyFx8olIPBC3-cQGnkO8pLTJNk5zWrrQ1PVnRiCZcZJziKzDeO1AU45DyUYqyGK6Va1oc2R_HMXY5pjhLgZroqM7_5PW8yEeLXhIPD7EQGBLud90OrDSrn_TndZ1NzrsND3by9O3L3zGk_FSbJdZq6Xd-tcqLy2GBKSLax4mCdPIMoQFWqxFNo2tB3hVihdfSasvhNWCOjg6FwPdy3n8uoMswyiMOfpGh9KfCIBEKSr27knIo4GB14KKT1mV8MlA_KF_IOXpO9BtPxODLNywxkHwiJw7_kRBVHvMUDIQhTZRMhwYczQUZj4KrryVGs3uEco9oyCNRZx7vJiN4Lv9KZZ3Cnukq8kStswoxHUPr4CaDHSlwYcU6k2_IlQkxtNvPWSB8J4A3iN3k2cdevIUU_u5f36J5kU4tEowhSZ1xLvguoF0S7jcIPVfTGz3EToZQu_23ondmBHJSPrC9z-Y9OsjMMvOxM68XOZLUjmRiI830riXWuhiF9fQ5dXAAKX5h2C39H6fl_0C9KKyVXKeQkLOC-Y=",
+    "price": 51200,
+    "rocket": false,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "뉴트리코스트 MCT 오일 1000mg 300소프트젤 1병, 300정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6959212244&itemId=16936220296&vendorItemId=86396801877&traceid=V0-153-91e5b539a8258ae9&clickBeacon=3b0fed70-f249-11f1-9ce8-f462504a4c94%7E3&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/hFv5Qz1x2AaAb8qUhDVpmZPXnKfO-7Wq4vL0UBWAkEwS4WP1MHBrOFqwjWPMCek9_PM5sX0_qodhjnIx2qK-457PsJDxt0WqXPOPaiuFgWnJpv7omtjN1EVzagMr5EBjE2f_V_rafFuN_6jVVWy2DCwhQ26n_l1kuELL4fDc8t9NDv7bOusu6CzoSV8PvPP2bzc7Ec2uDgMwrWPSVf3KqkQsbaNKTdjsO8aNeli5mpiu-SIkEJKVVjFCZqGxUAxRX0X__B_7m4GRJnqYVU810LQGaH32JQ37X2Ci0acD_r7_zxguNNnMLteugCJ9rKMNsrbLfx8Fdu1eGKZ2sjUwzObtM8xyA7X-URzqYsM5bmKZ-mby5T82JkIBf_BgWcj4iR-s7B9t-OHj6D22E1T9L_cBxk58fU8llkicblMxObShAUNVLBLJNaE6ncbuaqzSxQz2zOdpKbDGfkrm7f3b1JNrQ4cM7UyD5AHvmnyR4glhI459zLkCiodwpmVrilO_yqBJWVCOddhFSt1w6Sthodx0P1iNRsqU2Ba3b6N38Yo=",
+    "price": 38900,
+    "rocket": false,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "코코비쏭 C8 MCT 코코넛오일",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9339232519&itemId=27330330357&vendorItemId=96212785893&traceid=V0-153-34acd04cd3240bde&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/hbj_Vkl9gzaiWM1vhUraC0_Oaghh8KQTQ_Su-EhcZErycBRdTEY-C1BzlT08dljUNCLRIqC-XDPmZpbXUfsnCLA9twhFB5WBN4JGsGK_Qlmy4QquanDqR4LPsiPAUYnsyz2DDz3LrKODVaXzalMTVxLtDp1xSc3rYQaMVa6qggcuaek8dfTMvGqlZP76E7lM37E_1Phrl5YztHh3b0mXvn7gtj7yA49kakQaz2kuHD0WoZIuhwh3jPiJ07kw0nW521Nf8vABpszBjC47G4HeKNINagGBiFqarjF_cL09sMpXjF8tB9w5IVQJFfBbPD-DXzuyATqdwwSUxQwXDitre_IeFZFM9rXixN6CoYx2_835hWty6ah90FOuYOCW1kL-uFa3Zul7dA9497uy1mckRZugJiA_DxccpWT4eW8-OvhLzo7VIqArhuzjKg5rphARqEMn37mbgK5atAhU1lP7z2QCIyiT0RIKICHPhSyqhrJ9eulBFfXaM5DFb_eQyed6NnpaTon7liNHtNvRNa2LNE4ouByQbyX3_9y879FdrWZk5FZsNpb5ZZ77",
+    "price": 15220,
+    "rocket": true,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "코코비쏭 100% MCT 엠씨티 C8 코코넛오일",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9339232519&itemId=29295082334&vendorItemId=96212785896&traceid=V0-153-34acd04cd3240bde&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/WcxzrkWeJpxEw7pqWVwbPdyy8PKZE4y7q3JcxrDyTTSspbgnnz_2r95pbGwlY9Q4bE2a3aoXIbx7_o6SET2UjbwZhqaqZ7moJk9ZU5T4PD7bBEgHkAfEsLQBrs82dAQUQGAf95yEqatjuykeI-j3Om74QmUDKqPFOIWaa7pY63QORY5AJRUCMG-0d19eOF16Vt9_63UVxrMMgHespX_iQDw7uDMqna8loDOaL8Ix7ZQu7e4hJLEV7nROCIcdjscZxJXa2HVSOHIFVR2U3qXBya3hcRfb5k7gqS7w3mal0Cxl07N5txS_ai_UuLBXmgOQjqtOqxUvIigMdnvSAIZ1MX0m44GG5Go12_f1XM1Md6OcWNoJikUTlmUMkefE4psCO5HMb6rPtmElC-Qjt4GwZ4w6XuYf8JVlTeDUAoNNEYCvV_lrWaqLCD_4Zj-MkHGmOb-MnSMyXjDIXVasdw7ZUrTpVNzBFgRc7EmpdkPZvmDoRzxVzqswAYk4PEoLSiMRJbDFG60JjbOwUs1JBoyoYIlimxG5zr-q4Uv_TFIrx1GlW03BVHwhT8ZbwYY=",
+    "price": 8910,
+    "rocket": true,
+    "src": "search:MCT 오일 C8"
+   },
+   {
+    "name": "어니스트 코코넛 MCT 오일 C8",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8266207114&itemId=2326927303&vendorItemId=70323523858&traceid=V0-153-1b931d5aeb1d3f85&requestid=20261207231936196324681245&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/3VTCqC8E8uVtKxeT3dtaGGdQ4vfGr04JoXok_W1pyiNW4-yVm_zPTOqG4XLoRhUmWllPKOWiLMxC_S1ELQDLq64yJGlLA_IzOXreFfvu1loheNDh5N1EbNI__7BtcIQ0l1000p_4NXTt_9AC00yjWz3O4WWAxB52uvq_7YUHYLfiJDRUAQGmDiJC4M5L_1ITskioBWWxLvLLpI6daIJUVEgZrA4zDI8T0NHXavaWj3wZWcVsCMFmId35yUZhR0YmUOUFdxUOeX_nKvURe9XPLZXn9uABaCkfxVF95C1rj0ooTyDsVrdqwRmFRaMZv4ky8490nV7cVxnLVDMVAFlaurz0GGBeSN-pXhI6NuVEM-zFxAaG-g-qzFiU_RjF1lMd8X12wlzASH5a7ynOAC6mZndlMYYEWsabTQNxHH8njiAPL7CrdZsOgm1SLQ6yYrfWytx0tMgE9ldKoJy8CDDpg7CncrFydpqC68yIfQvqeACZtkgyiLa6TSrDqkDxUsEap76WmZDD1Vdzh7R6RZHBLVrZoxuSI_hBjg==",
+    "price": 24000,
+    "rocket": true,
+    "src": "search:MCT 오일 C8"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "MCT 오일",
+   "1회 섭취량 g"
+  ],
+  "rule": {
+   "queries": [
+    "MCT 오일"
+   ],
+   "all": [],
+   "any": [
+    "MCT|중쇄 ?지방"
+   ],
+   "not": "강아지|반려|크림|화장|어린이|키즈|분유"
+  }
+ },
+ "collagen-15g-young-men-training-story": {
+  "title": "콜라겐 하루 30g, 젊은 남성 운동 1주",
+  "point": "젊은 남성 25명이 1주 강한 근력 운동을 하며 콜라겐 펩타이드를 하루 30g 먹었지만 근육 합성 속도는 가짜약과 같았습니다(1.34% 대 1.34%)",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드",
+    "rx": "펩타이드|저분자|가수분해|Peptide"
+   },
+   {
+    "k": "하루 양",
+    "v": "g 표시",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "1주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "하루 양 g"
+  ],
+  "rule": {
+   "queries": [
+    "저분자 콜라겐 펩타이드"
+   ],
+   "all": [],
+   "any": [
+    "콜라겐|Collagen"
+   ],
+   "not": "강아지|반려|크림|화장|마스크|어린이|키즈|2형|UC|젤리|앰플|로션|히알루론|스킨|네일|헤어|토너|에센스|비오틴|멀티"
+  }
  }
 }
