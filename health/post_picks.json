@@ -3198,6 +3198,22 @@
     "price": 159990,
     "rocket": false,
     "src": "search:활성 엽산 5-MTHF"
+   },
+   {
+    "name": "바이타매틱 메틸폴레이트 15 mg - 120 베지터블 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9069763798&itemId=26962078647&vendorItemId=93931056756&traceid=V0-153-7521d121f56093c8&requestid=20261209084155203041510920&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/v05YS1J8VwhqxFqjvxZc2jMWierQimfG72mQU-JT--k_clb4p0f1lUP25mVt2u2x096pqPPmt3QBqAEfidd-4AmwU25oq97KGMHoYE9la9QH1QZxTqJNSy7zfuKASPAM3XPK1_fQFlnHKuJ8EaD5SBrvRoKirt_li5KOGSH7VA6cxLPekURGMgXEj7P8XkHFdyitgYV4WEWidfMEWIJngDRF3sH2E9B8Z8QYIpapky6KnACudFVHS0Wyt0es4GMkhJJm5kx5qPMWNh-nS70pnKXO1qGv9Xo_b8RlYaWm0hPQfrbddb_QFtcCwS6EdO0pA5IA2mw8bHSJlziCPsjn5I6Wa-MgkBkeD87gL-VkwfGfhozrPq2xvvOq034i9PVY-c_tfRiTpwaHhxU2iKkq3KdCw8YFwq96dTJzBEaTAgB8bjRlEVWds-_VsWObqZwTJvcXPzMwo0GAoTiuujan4U7dqdk5TuDqXrAvw08w9JzXdyMw3zKW1aXRhYGB3FIaRYr9N6tbT1CBO7WyFtFes2b2m6QQYHV3rsTZ3zMpNhtEwfnTiLUoKHEzX8107vn2j_Q0PT2ys_aESccxyk7ZNLhFgsVBgLFYW79bx60zJLFlwoqps8o=",
+    "price": 104040,
+    "rocket": false,
+    "src": "search:메틸폴레이트"
+   },
+   {
+    "name": "임산부 종합 비타민 젤리 37종 DHA 콜린 아이언 메틸폴레이트 비타민D3 비타민C 비타민B12 비타민B6",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9545590430&itemId=28477690767&vendorItemId=95427882450&traceid=V0-153-7e29310873d87aca&requestid=20261209084155203041510920&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/rH-iM8sZtnz500q-rHFca0MW-x2Q7Nf52A7tefQZR83dd7L_fykNygVSFG_yqsA3_5afUQd9PLL2AwIAz1WLq1m9w6Fy5rcFh5AysBURDdxKO4TPNW_cQ9lv1nrxa7Od-1aYZgqtG73hD4SxyBuufrPZVQWuvK46EXI81bWbKvL5etWoFeenriizju_JvI8DWAZI0vXev446Lk3tDs2zxnnFsrmrP0lxzmYlyspR7-1jg9f3ZNAzu-qhguJdB2zKtuwumYslv3S9k0_ii4LE5Wv4R6LlpD-t_JFQuHYVP1WLgSV2FftXqd68TNe3qeo4ojzpZrgAx6smO7Hzn3f6gVCvhk1jwkwOfgaybiQiFMpKZe-jPR8Cr2DXbL33STY0llavYoJXcc0UAfEgGbinvxQq7iGWN-rM7hmfDD_yZZ5UuQfw5y1FT4BhgJTQYkJO5_fQ4fCV19zg6Evc4x3gR0PQCOt4sf_6VHH4jkJzpY6-BXmXKK8Fdz6jCuWGHXw8hk4uwBdyNBk0jz7v0m1jRf-tDzkLxT7fapQgtk-g2GYsqV6yTM2aD6a3tlpXjkO7IImH-UINfWGtWf-djOMbdJFJCoUuzCCy57JeKs8-50g_T2WE",
+    "price": 79000,
+    "rocket": false,
+    "src": "search:메틸폴레이트"
    }
   ],
   "guide": null,
@@ -3219,6 +3235,7 @@
    ],
    "not": "5mg|이노시톨",
    "done": [
+    "메틸폴레이트",
     "활성 엽산 5-MTHF"
    ]
   }
