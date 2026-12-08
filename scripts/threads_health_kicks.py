@@ -3,6 +3,8 @@
 하루 10개 목표(유튜브·블로그·인스타)와 별도. 값·토큰은 출력하지 않는다.
   KICK=greet  : social/threads_health/greetings.json 에서 30일 안 안 쓴 인사 글 하나(링크·제품·숫자·팁 없음, 덕담만 — 12-04 운영자 "팁 같은건 빼고 그냥 진짜 덕담으로") — 하루 1번
   KICK=repost : posted.json 원글 중 2~21일 지난 것, 조회수 가장 높은 것 하나를 내 계정으로 리포스트(같은 글 두 번 안 함, 풀었다 다시 하기 없음) — 하루 1번
+  KICK=repost_conv SLUG=<글> REPLY=<요약+링크> : 12-08 운영자 "때 됐는데 괜찮은게 없을 때에는 오래 됐지만 전환 좋았던걸 리포스트 하고 요약한뒤 링크 다시 댓글에 달아놔"
+               — 세션이 고른(쿠팡 클릭 많은) 옛 원글을 리포스트하고, 그 원글에 요약 + 맞춤 페이지 링크를 새 댓글로. 같은 원글 두 번 안 함. 하루 상한 없음(게시 칸이 빌 때만 부름)
 남의 글에는 손대지 않는다(댓글·리포스트 자동화 금지 유지)."""
 import json, os, random, sys, time, urllib.error
 from datetime import datetime, timedelta, timezone
@@ -62,17 +64,35 @@ def repost(log):
     return {"kind": "repost", "key": d["root"], "slug": d.get("slug"), "views_before": v, "id": r.get("id")}
 
 
+def repost_conv(log):
+    slug, text = os.environ.get("SLUG", "").strip(), os.environ.get("REPLY", "").strip()
+    d = next((x for x in load(P, []) if x.get("slug") == slug and x.get("root") and not x.get("deleted")), None)
+    if not d:
+        print(f"::error::posted.json 에 {slug} 원글 없음"); return None
+    if d["root"] in {e.get("key") for e in log if e["kind"] in ("repost", "repost_conv")}:
+        print(f"::error::{slug} 는 이미 리포스트함 — 다른 글로"); return None
+    from tone_ko import bad_tone, ai_style
+    from threads_health_post import LINK_OK, url_ok
+    if not LINK_OK.search(text) or len(text) > 500 or bad_tone(text) or ai_style(text):
+        print(f"::error::요약 댓글 형식 위반(건강몰 링크·500자·존댓말·AI어체) — {bad_tone(text)} {ai_style(text)}"); return None
+    url_ok(text)
+    r = call("POST", f"{d['root']}/repost", {})
+    time.sleep(5)
+    cid = pub(text, reply_to=d["root"])
+    return {"kind": "repost_conv", "key": d["root"], "slug": slug, "id": r.get("id"), "reply": cid}
+
+
 def main():
     if not TOK:
         print("::notice::토큰 없음 — 건너뜀"); return 0
     kind = os.environ.get("KICK", "")
-    if kind not in ("greet", "repost"):
-        print("::error::KICK 은 greet·repost"); return 1
+    if kind not in ("greet", "repost", "repost_conv"):
+        print("::error::KICK 은 greet·repost·repost_conv"); return 1
     log = load(K, [])
-    if done_today(log, kind):
+    if kind != "repost_conv" and done_today(log, kind):
         print(f"::notice::오늘 {kind} 이미 함"); return 0
     try:
-        e = greet(log) if kind == "greet" else repost(log)
+        e = greet(log) if kind == "greet" else repost(log) if kind == "repost" else repost_conv(log)
     except urllib.error.HTTPError as x:
         print(f"::error::{kind} 실패 HTTP {x.code}: {x.read().decode('utf-8', 'replace')[:300]}"); return 1
     if not e:
