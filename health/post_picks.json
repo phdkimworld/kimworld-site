@@ -5299,6 +5299,22 @@
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "닥터3 콜라겐 립타투 틴트 5g 글로시 워터프루프 착색 립",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9692087890&itemId=28987996611&vendorItemId=96127982251&traceid=V0-153-b848cc8cb4a514ae&requestid=20261208174205759149436624&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/rKg1xeUFlQ9M2as7rKI_x3wGcmJu7MwJg9lMZxh-cGlu067loSgogRqxImQQZ1r2vuXVCVg9qempl3D-BJaxqDfmi43r7RoGgzdSNGf1sK14qsHcuGWnQpxDP8w4eYqbMklrcuMZMbN0NKlGieTpRnZUvMRPDSplyuHM96bgqU92yGMzRG_86U-kfGxvfTykRHgIhXaOAOoupvf-YHYwSA604Vo0-HWLHY0F4ncbslhEg_DyFxTk8cLzwf_Z4pyoNGActQB1kkxb2XWn7p9R2Qy4_9gKjU98bGMO3Sb2lg_qOXnyM6sgq-jXAyGUxEX10UC_tBcNtCnTJm03SUDMV2bLLH2W7pqII6x5it5OINQL3W9rKZ7b5BjT3rQhg-BRXRcT5dpahpgzyofOVrhdpSVgoE2u2z6VcN9Bu213avaNn_U3WEkYIYopJV0eBB5v_nDUxCdowAl0dz37yt5Av_ZUMSHOHLsAcQ4aYtjOkrmivPfhk1o1s024YdW5Mi_9KR1M1AxT2MbW7KtLbH-mRoCMaO7WGU_EYGjVFSt4hh9te0kXNuLeOn6lZeIVWBHep_yAFW-x2LBckQTuHoFwPbP0zqKTgdPpsfCSMZUP-qPaIY8=",
+    "price": 13500,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 스틱"
+   },
+   {
+    "name": "링클밤 엘루자이 콜라겐 미백 보습 스킨 멀티밤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7984342192&itemId=21897719080&vendorItemId=96267850433&traceid=V0-153-0ef511ffa0eeb5a0&requestid=20261208174205759149436624&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/zWd6RrKjZG8kGrnizd0LGsQBkd1Gr_ZhpgZr_k7SzFyjSjm9vcsHgvMFivxqNeoTAWSpmmWnY9Q6n09q9Q2PvllevZs30eGyv0Wrl2oRRlxtgFJ5dp-g_m0z81X7Yv4qGiMG6ZUYv2pPObYFRuyIwuv2h4ACh0WbSIMA-VtN96XtivZF_OabG3hYc1vKctmqKwRKka9q59gkgYY-sOC5vPFdL5d7r2P0r1jvWtvaFrYPNSLaRMy8tIKgDwPX3AtbNzLDu5pj3LcFNg_Gzo74go_BRNLqguxFgWg5A33cnISY5bfUdCoFYbgmBnjPDDPX8UWz7OBuFPpQfc_lqiCVuXbjEFiLy5bejUH_YLho-nfszT_DNdjYTI7rCRwPNZGJJ468N-2OySJ-B9OL3_lxoIHYmAr9mO6yx600sEjW25pG8xHjLk9ue8UAI4kzBBtjyLk4A38VlJLTMMsNbJ2r-JULcIX2Rs5CqlKzEW-tL3I8tSz0UkLnwrw0Sh8kzrdvpbsdB1pvh1hUSflD3uCo9dtAJgtGRKAmNW6fOlzMyQoDaGu8w9-y2Uhpzzur_my8JfuD5zK29aToruWaqz1EhmPq_ER2HJxC02wNkjQ8-GD8lw==",
+    "price": 13960,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 스틱"
    }
   ],
   "guide": null,
@@ -5320,7 +5336,8 @@
    "not": "크림|마스크|팩|앰플|세럼|샴푸|젤리|캔디|로션|정\\b|[0-9]+정|타블렛|캡슐",
    "done": [
     "저분자 콜라겐 펩타이드",
-    "콜라겐 펩타이드 분말"
+    "콜라겐 펩타이드 분말",
+    "콜라겐 펩타이드 스틱"
    ]
   }
  },
