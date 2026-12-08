@@ -889,11 +889,13 @@ def shop_card(p: dict) -> str:
     if p.get("image"):
         return card(p)
     sub = " · ".join(x for x in (p.get("brand"), p.get("form")) if x)
-    return (f'<a class="card sc" data-br="{esc(brand_of(p))}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
-            f'<div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
+    # 12-08 운영자 "너무 시각적으로 구려": 사진 없는 카드가 옆 카드와 높이가 안 맞고 위가 텅 비었음 → 사진 자리에 브랜드 이름
+    bn = brand_of(p)
+    return (f'<a class="card sc" data-br="{esc(bn)}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
+            f'<div class="im ph"><span>{esc(bn if bn != "기타" else (p.get("form") or "제품"))}</span></div><div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
 
 
-SHOP_CSS = ("<style>.row,h2.sec,section.ing{scroll-margin-top:84px}.sc .b{padding:12px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
+SHOP_CSS = ("<style>.row,h2.sec,section.ing{scroll-margin-top:84px}.sc .b{padding:12px}.im.ph{background:var(--soft)}.im.ph span{font-size:15px;font-weight:800;color:var(--muted);text-align:center;padding:0 10px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
             ".sg a{display:block;padding:14px;border-radius:14px;background:var(--soft);text-decoration:none;color:inherit}.sg b{display:block;font-size:16px}.sg small{color:var(--muted)}"
             ".ing h3{font-size:16px;margin:18px 0 6px}.ing h3 small{font-weight:500;color:var(--muted);font-size:12px;margin-left:6px}</style>")
 
@@ -1154,7 +1156,7 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                     + (f'<p class="pd">{esc(t0["at"])} Threads에 올린 글</p>' if t0["at"] else "")
                     + "".join(f"<p>{esc(x)}</p>" for x in t0["paras"])
                     + (f'<p><a href="{esc(t0["permalink"])}" target="_blank" rel="noopener">Threads에서 원글 보기 ›</a></p>' if t0.get("permalink") else "")
-                    + '</article><style>.ptxt{margin:22px 0 6px;padding:16px;border-radius:14px;background:var(--soft)}.ptxt p{margin:0 0 10px;font-size:15px;line-height:1.7}.ptxt .pd{font-size:12px;color:var(--muted)}</style>')
+                    + '</article><style>.ptxt{margin:26px 0 6px;padding:0}.ptxt .ph{margin-bottom:10px}.ptxt p{margin:0 0 10px;font-size:15px;line-height:1.7}.ptxt .pd{font-size:12px;color:var(--muted)}</style>')
         # 12-08 운영자 "공유 됐을때는 처음 본 사람도 이해할수 있게 맥락이 잘 설명돼야": 여러 글이 같은 페이지를 쓰면 다른 글 첫 줄이
         #   제목·설명에 붙었음(MCT 페이지에 저탄고지 LDL 글) → 이 페이지 이름과 같은 글만 쓰고, 없으면 페이지 기준(point)으로
         sv = dict(sts).get(slug, {}) if sts else {}
@@ -1177,27 +1179,25 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                   {"@type": "ListItem", "position": 3, "name": d["title"], "item": f"{base}/p/{slug}/"}]}] if indexable else None
         if indexable and lastmod is not None:
             lastmod[f"p/{slug}/"] = max(mod, pub)
-        # 12-08 독립 평가: 휴대폰 첫 화면(844px)에 제품이 0개였음 → 요지 아래 '제품 N개 바로 보기' + 아래 고정 버튼
-        jump = f'<a class="jp" href="#picks">기준에 맞는 제품 {len(d["items"])}개 바로 보기 ↓</a>'
-        body = (f'<p class="pk0">Threads 글에서 말씀드린 제품</p>{share_bar()}{sbox}{jump}<a class="stick" href="#picks" id="pstick">제품 {len(d["items"])}개 보기 ↓</a>'
-                '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("picks");if(!s||!g||!window.IntersectionObserver)return;'
-                'new IntersectionObserver(function(e){if(e[0].isIntersecting||e[0].boundingClientRect.top<0)s.style.display="none";else s.style.display=""}).observe(g)})()</script>'
+        # 12-08 독립 평가: 휴대폰 첫 화면(844px)에 제품이 0개였음 → 아래 고정 버튼
+        # 12-08 운영자 "너무 시각적으로 구려": 위 공유 단추·초록 큰 버튼 두 개·둥근 회색 상자·검은 테두리 카드가 섞여 있었음
+        #   → 사이트 본보기(흰 바탕·검은 굵은 선·각진 모서리)로 맞춤. 순서: 제목 → 기준 → 제품 → 요지·글 전문. 버튼은 아래 고정 하나만.
+        body = (f'<a class="pstk" href="#picks" id="pstick">제품 {len(d["items"])}개 보기 ↓</a>'
+                f'<p class="pk0">Threads 글에서 말씀드린 기준</p>'
                 f'<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
-                f'<div class="pbox"><p class="pl">이 글의 기준</p><p class="pp">{esc(d["point"])}</p>'
+                f'<div class="pbox"><p class="pp">{esc(d["point"])}</p>'
                 + (f'<dl class="pc">{crows}</dl>' if crows else "")
                 + (f'<p class="pn">{esc(d["note"])}</p>' if d.get("note") else "") + '</div>'
-                f'<h2 class="ph" id="picks">이 기준으로 고른 제품 {len(d["items"])}개 <small>✓ = 제품명에 적힌 기준</small></h2>'
-                f'<div class="grid" data-sub="p-{slug}">{grid}</div>'
+                f'<h2 class="ph" id="picks">기준에 맞는 제품 {len(d["items"])}개 <small>✓ 제품명에 적힌 기준</small></h2>'
+                f'<div class="grid" id="pgrid" data-sub="p-{slug}">{grid}</div>'
+                '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("pgrid");if(!s||!g||!window.IntersectionObserver)return;'
+                'new IntersectionObserver(function(e){s.classList.toggle("off",e[0].isIntersecting||e[0].boundingClientRect.top<0)}).observe(g)})()</script>'
                 '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p>'
+                + sbox
                 + ptxt +
                 f'<p class="pl" style="margin-top:14px">이 기준이 필요한 분께 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 f'{more}{SHOP_CSS}'
-                '<style>.pk0{margin:10px 0 2px;font-size:13px;color:var(--muted)}.pt{font-size:21px;line-height:1.35;margin:0 0 10px}'
-                '.pbox{padding:14px 16px;border-radius:14px;background:var(--soft);margin:0 0 16px}.pl{margin:0 0 4px;font-size:12px;font-weight:800;color:var(--muted)}'
-                '.pp{margin:0 0 12px;font-size:16px;line-height:1.5;font-weight:700;color:#00704A}.pc{margin:0}.pc div{display:flex;gap:10px;padding:7px 0;border-top:1px solid #e2e2e2}.pc dt{flex:none;width:5.2em;font-size:13px;font-weight:800;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:700;line-height:1.5}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph small{font-size:12px;font-weight:600;color:var(--muted);margin-left:6px}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:6px;padding:2px 6px}'
-                '.ph{font-size:17px;margin:4px 0 10px}' + SHARE_CSS + '.sbox{padding:16px;border-radius:14px;border:2px solid #141414;margin:4px 0 16px;background:#fff}'
-                '.sq{margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.45}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}'
-                '.sd dd{margin:2px 0 0;font-size:15px;line-height:1.55}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--muted)!important}.jp{display:block;margin:10px 0 0;padding:11px;border-radius:10px;background:var(--accent);color:#fff!important;text-align:center;font-weight:800;text-decoration:none}</style>')
+                '<style>.pk0{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}.pt{font-size:24px;line-height:1.3;margin:0 0 14px}.pt .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;letter-spacing:0}.pbox{border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 26px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}.pp{margin:0 0 12px;font-size:17px;line-height:1.6;font-weight:700;color:var(--ink)}.pc{margin:0;border-bottom:1px solid var(--ink)}.pc div{display:flex;gap:12px;padding:9px 0;border-top:1px solid #d9d9d9}.pc dt{flex:none;width:5.5em;font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:800;line-height:1.5}.pc dd:before{content:"✓ ";color:var(--accent)}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph{font-size:19px;margin:0 0 12px;padding-top:10px;border-top:3px solid var(--ink);scroll-margin-top:84px}.ph small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:2px;padding:2px 6px}' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.sbox{padding:14px 16px;border:1px solid var(--ink);margin:22px 0 6px;background:#fff}.sq{margin:0 0 10px;font-size:17px;font-weight:800;line-height:1.5}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}.sd dd{margin:2px 0 0;font-size:15px;line-height:1.6}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent)!important}.pstk{display:none}@media(max-width:640px){.pstk{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fff!important;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:opacity .2s}.pstk.off{opacity:0;pointer-events:none}}</style>')
         _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
         w(f"p/{slug}/index.html", page(c, cat, title, body, f"p/{slug}/", desc, "", noindex=not indexable, ld=ld, og_img=_og, og_title=f"{d['title']} | {c['name']}"))
         n += 1

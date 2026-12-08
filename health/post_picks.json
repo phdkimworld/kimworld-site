@@ -7320,5 +7320,312 @@
   },
   "kind": "life",
   "kw": "전동칫솔"
+ },
+ "ashwagandha-sr-dose-story": {
+  "title": "아슈와간다, 하루 150mg과 300mg",
+  "point": "스트레스가 중간 정도인 건강한 성인 135명이 60일 먹자 스트레스 점수가 150mg에서 38.6%, 300mg에서 41.6% 줄었고 코르티솔은 300mg에서만 내려갔습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "뿌리 추출물",
+    "rx": "추출물|Extract|KSM|Sensoril|Shoden|뿌리|루트"
+   },
+   {
+    "k": "하루 양",
+    "v": "300mg",
+    "rx": "300 ?mg"
+   },
+   {
+    "k": "기간",
+    "v": "60일 꾸준히",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 KSM-66 아슈와간다 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8639624911&itemId=25071594211&vendorItemId=92075675910&traceid=V0-153-8b0e0a9e43ba046d&requestid=20261208213641620049393881&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/jvm_GWCrO-6yinwdjoJB2kiubR6hik6PIE9eFT9lsBmUIZiekYaR5TGq-Kr5PE6eeQM-0FFxBV4Irp0yVuNgFJvRkYpDrj8fjSvyPDKpupN26pGWLrWbSeLsyiQKZcMbTGrdredwdSMfaMbiuKhmO71zkel6GQBA9LP4X2Z5F1sVG1LJh0zxJvqNzi-rRoxl17N-uFmVWmfGxesj2o4Dilk_KduopjLuriUrjgVVn3yNzeYVWdRMoiJffzWScfGaQoqUCAADvz4OOC44LQc7bTo6sKckfnGyIdMWT30pHIld9R96hCFu4M9WCufPwh-K_AHa1XgFBBSS8Pm53CuJ-cMIHBZbk2vo-7P2IqXg_zJlDinJquoIBBEdakpI_1c8XJHO1UGv5l7bm7ONjBI-XMkZmjRPQS_NgcwPTVonSgLopA5Xr1smV1OQU37sbbPniFDiHA7TOK_0nu48GCSfd3gHUaJH-XpwUZkgZTi5xXNHv8zERfp_1XWXDZurpjfg_cr-9LIwlvlY5jtp0VfSJBnRYucm2_GqXdVRuLyPLnB_UCP2MjEzv2T2o680tQUjgD5t0zuVtx9_I4iimryY_wFadrfEdMJHpm6zkJGjbvn8NZCWJa98",
+    "price": 23640,
+    "rocket": false,
+    "src": "device:아슈와간다 추출물"
+   },
+   {
+    "name": "뉴트리코스트 아슈와간다 루트 600mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731215&itemId=666484294&vendorItemId=4722784218&traceid=V0-153-a014746195a102ed&requestid=20261208213641620049393881&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/_NrANDnhxbboCOVr_Ld9BLl_poSrKxDoD7aXJUC5g-gHrictA2V2KO2Qg1OIIZQY151s07YrLIFCLYo9cOZK6aqT12_XXI1szedOW-dxswJyK5-HLDGDR_vwOxWW2VgMGglpwc3EtqzcCkKPdgdmEb0Q-XuN4pNc2JFfLyed34wtFY71T3Ogzanu2HnLEGIMt_zLQAfZEZIYFRs992HY9Hlm8Bm0Fr9Gcka8naLY558XF7XGo1MkT-yzMezsdGixXxzxZiBsEjpIAPK10q2188SgUfrO_Nru6KgSPIMvIGXVBYyCbVhdUbR_ce-ihihgC3km97iP6xF5tL1rrJZoVrrYA1EHznza4NWMrU6AROFTAisXA261D8ROJUYbRyr6JVBcryreLnxv6X3L4E8WSoBavuhr0kc9dnUn7XQ7-6_9bzR4UYzzlCgbizPED2MWFJA-vaT1LjLmEnCIZMmPupBZrfVZ6hE6SYR5uOIGX9sfs30HreMc2XB-xB5VYhsLGgOaoIxLT5JebKhI39UphEne5AHGR1CKimOWJm30XNwDTNX7QonEmJ816lXKEDPc8IVo5Qj712SHoQv9h0QyLn_RLAaPJDMVVCmRjYXsJbJkYmfCV9M=",
+    "price": 16950,
+    "rocket": false,
+    "src": "device:아슈와간다 추출물"
+   },
+   {
+    "name": "스포츠리서치 아슈와간다 500mg 베지 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8084711358&itemId=22812357223&vendorItemId=89847225355&traceid=V0-153-63ae5e1bc99ae865&requestid=20261208213641620049393881&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/XPr3fw--RIA0qtE-XL65jKiv563UOfNG2XS0o0p0jccCFGuSX4AjizKGtr0U2ZjzHN0yg-fpmrVuJE6oh8INfKvISKCTwCCHXLyylpZNCcbLUYgWrtCn3kHFw95MULyZdBFiiv1Zqee2sDE3CkiONon7AG3rHhFoStW9G5F11AHL8O6R4Pi3FU4NEPQcHMeQDLOinSJiDNSJCuf_lsvWfSPXp1IQ87hbkqKFMB4EKN2BKVbDYZ6KC0gZpdKa81Q2gwMA5deJuVczNjye-RN81sWfhomCk9Bmfp-JXyCM1NIB-I6bYTc3dcx9InPj9PnPkQU_EwAXlQFKO47U2Po1A2mRCstxnpHYe4npG5tc0pn4TN4sLGGZQKMR74LRzs0h0x1MGLDETV5k1mVgW1NI0ZlOT-qV2r-Ao1xg5me-qC8RugcwkxIYYo378sWVe2FE3fgxDndirH4sJHfMXMtIcqSQeD3lWXcFUErQYFDJ49qqF7n14TInkzsCA2AvvapFpONvKEmK-9sso5Vb8JhY4jOyqWtfiyhXwkMkjXaJMreq8xZVZJJV8c3OTqSE7nFnsWUqxwg1mZ3cdivUbcKLLVtXKM6RW9pVfum1OWfaiebAWWKUDZgOEw==",
+    "price": 30990,
+    "rocket": false,
+    "src": "device:아슈와간다 추출물"
+   },
+   {
+    "name": "가이아 허브 아쉬와간다 뿌리 비건 리퀴드 파이토 캡슐 , 60정 (1팩)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9102333602&itemId=28677373793&vendorItemId=95619116542&traceid=V0-153-38f020a87b7f2122&requestid=20261208213641620049393881&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/-CevwtT20uzsXFCf-GPMV-fYYh4o8d7Z3zhFN-_TdCLnHIzFfOVSPwxPypyaDq3InrbaH5Sv6A-5sjwDr7ZfvWxrmLTnpzCQKgtUqJMtUWe2y5xGBvODtWohPrAcC0TmgMtPKoAr04b9J3wWzTBOKaTvuWmDpGbS2_bzv0jlN5PnUS3nY4wSr1moKPnjyYzsfyR5dNjQ4erbxGRIGVQVAIJ5nvNsFk_EJc21fmJDrAsvQylf63XKZbKNAkptUXi0UBDvAbZCM9Z-cUy1KBiM6mOfskP0-NGTuKXE4diMcB9QZf3Y_tZWhiNBdfsDo0J7_hFQ-jse96WySdKp-fGdUGoFhZfHMXV-v-uOgTKtO6asr4qZogAnMoghhhFz0r6pqZHXeC2b7e0E4rxmcaQCpI2lyWoX-2iEi6pegLmuanmwHXMSamWnIlQPVwkpl51zSb7X_Y3dNWwOIYT1x3lJHXtUuEIJAhkbdgvOHzadnfc75XdTOaAn0gbTKBjkICexJkIDZQWh8sEnMORlsbcyyEpcxvmCeOVab_8DMh2cNui38Cq6y9JOYcRzc2GSYditWtQsOZIyJsQZdF979ODnYhYEeFvaK7pvF-9csmie_bVolmURHMCnGQA=",
+    "price": 37030,
+    "rocket": false,
+    "src": "device:아슈와간다 추출물"
+   },
+   {
+    "name": "재로우 아슈와간다 300mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=592744&itemId=2093433&vendorItemId=3187488156&traceid=V0-153-1cc68c17fc3e8ee3&requestid=20261208213642085149439939&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Z6agRm_zd87qbjHFZyNhbLmRkKoB_lNStgsK2uV-o4VlbHNRWVE7WWJu39P4p0PFiVPDDqUz_loH93-vGh9W060-H4lEtrLwxr-L_gSWu6o30u-9a7qTmCyPW9LoIwQeoUX1CcysGCmpG1S72MStXLV4yIAu-pfx30PNZnAhjGBu743UnPikzOC2XnnwomkT27nMtr88N_GkfoWc2sxUwRWk_IJX2PROJ76clpRvMoRJw_5seYztcagHH0-VEyQvp3oPlCkBkx5Zbysibxituu_1y-h6R4zaeRm5pkVKIBVg4S2ld_3iyH60Ir_6jWijtXxV6yzRzXPCH4v0D1g0LoVZfPcsilmdNqaClTe_LPdkvu_WVlZs8ZZ-SsnpEobwZ-y8kBAwfeRF70mcSw_7fIn4tnFAMgJHahAIAHXWrlODdYa9PU3JyfvrPkfW049OjG5jg99g7z6K6DOcFr8OCW2M3CgitaBLj6njqGbhyWxwV6NvpqCYD2TqZfiQHA2Hln_FONbJYE3_QZ8X9G8WnQaNRi8qDpdBzQ0KiGAqyKMKqEazmjpQo5g_H0C4heChy_cVxolzqEnyL9tLeUkOdBc_RSaNKoqs4XyzsxjG8UoxmA==",
+    "price": 22200,
+    "rocket": false,
+    "src": "device:아쉬와간다 KSM-66"
+   },
+   {
+    "name": "더블우드 KSM-66 아슈와간다 600mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8781763165&itemId=28557356487&vendorItemId=95502035373&traceid=V0-153-8e9e35cf9212adb1&requestid=20261208213642085149439939&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/LArLm1xd3VhoXHCeLBPe6mhXGZCJtLEpmiKwPTjASmXuamGt6Evp-vyvQLlSrBLEOTJ46W86oj17E3XtAoTdrNToiXAn5kn875gHtk0WkUrR_2HxrZqneKWf668kuDFhIjOXtehn4Xrb03chpTBEHkDz6EfdYzQqsfJeKnAER9Kc9hn69WlTM0zcNhCdrt27uoYY3e80Jl48BGUAZf5qw54OL4CyeXEH3Ic9dcCSm2MPZZZ2F8RdDsqQTwrB95OcvjCVxHhTwagDRrDdS7Cj7zzInzGETwFtz_xfrI9OzFmnB0yt7ZCqGZyvg8QJAH4R2Koar99QAa9dpMgrICV4rTtfDTidIRHiFvz11BmBV2t8ElfW9-WF9wNB84jTARmuLQd34PtS4AD3mYeplVR7bVXqCp6NiboCD1aXC6f0X75TGzxnRgS8AfYOY6mAKvIquOETrBaSEcXRSf3sFj12bC_P1hJ4AWZj8Hy6MrZBMAICB-4653FHTjAnDDJm4Jode7qXioEMod5PLPV2Jo2Dw5CPErVypBsx_lWIvvjBZ6Eh6__8h7SgGzXypoIhRDNyKqwatEop_kE1J0K4Ljca9qgaghlO75Yvp6le-eCpHA4aAPIrLUt4oA==",
+    "price": 21950,
+    "rocket": false,
+    "src": "device:아쉬와간다 KSM-66"
+   },
+   {
+    "name": "나우푸드 아슈와간다 450mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=198179228&itemId=572699985&vendorItemId=4503689317&traceid=V0-153-e29103d14566ca54&requestid=20261208213642085149439939&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/MRH8kSrigY_9nl1OMaHHsfW3kWFQ1s5JBHca3j-BBWhkbpgPhNOH_-3PEfRQW9LOLNgAobOzu17PoXCAvK_Gff2n_UjOfhsJXL8u6tETmgTQ6VzMuLVt9fpfUGv_KhxYE8en61n-8JvSGtFWEPCyt32CP-AoyC9KPnZyVJ4O42InLEUG-N5TZX2rUKm_pz36aPAHq2KUxWOvxaC3zvmjiFrKL81XgMyQCK1YFZ1G6urE-hDxEXaloUc4YKrJa-fzpkKfP-qAKs3Ou7RG4iHNXdi5JcPYxwoBHuncrKBwHl4t4MqzGnf7JvYaUY7rFDTP58txJQ81Dkzh-3tqdPlVLAOYFsSGp6qu4w2rVzlRJ0bn2_OLQopb3PJDDEZy0TtK0sP-o7xq_iEXIMpobK5sVRKEZdwdPGhHRAbX2_TQb2j0R_IhlQvYW3EMcX1wAHgzliF0-NIHkW7WmP2e80VEAHlw3wmfz0BKfFYuhFEZRP_nYGJ-MzQydTC5LKJskeKt5-QkuQIKdlS_5sj_1Dlr3M3x6ecPf4LVm7vZJnAIHycNDNsl3Hoz0zYk69C8z3SPxXqSSYHy8HVVcTo9DivxqejERSVMY69UJhZgNG85m9JX7Vs7211R",
+    "price": 21190,
+    "rocket": false,
+    "src": "device:아쉬와간다 KSM-66"
+   },
+   {
+    "name": "호바흐 KSM-66 아슈와간다 600mg 코티드 캐플릿",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9724420427&itemId=29100726820&vendorItemId=96025883443&traceid=V0-153-322d040a3eaf8a46&requestid=20261208213642085149439939&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/AEhwDvkGKd3XeiPKAJBzH6fgCFLUDIgjgNEsmAb5q8Znys4lbKhuy_giJU6sMwhE_PpaDE59qiCgRf4C_AX5eVCNWKtizM0Scw0VrksziRZmXimrkt2StxJndQa3h7wPmth2UVrC7FdQJyvaNgfmrOusw6VGdDTXkVAzK3oVIgt4p4ejVOk-4XLhymVmkHWyq7uguKsQW6TqvRv5p1PF05qegWWzw1gJYJYRoJI2lGinIQ2IbnHxosSKEcJP1J1L7aVO6DnSoUPYYh0DBG4uPqxWjlHYW9wj_unl4JS19UzqjTBABSRdt0NNsbEjY66MCDAiWC9TNd6sv8oV_EfDOwIrI4J84SRTWT_iHrBmUuypuHSQwpu5zm5RBS-pb0gQITXlB93vX0TOvKFf8VsxCIWyBjd9vRiDVM3HfpLlirfHeUgVezE4niP5sCXDQlhMCaUsUkhjpqEn86Is2ujWwBuLt_30S_WxOYPkzZVP6Vea1gctW7jqZXcnV6w99Rec-OSZbBVEnBkarttq0-wv7ZyDM60PLmtZ10eyQ4DYxSYyttUgtxBp144ss3e2aRL54hzrS7naJRVIyquawN-tUuLuznSu-j7ed2iA686YnceaWLulC1UNsQ==",
+    "price": 14240,
+    "rocket": false,
+    "src": "device:아쉬와간다 KSM-66"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "아슈와간다",
+   "하루 300mg"
+  ],
+  "rule": {
+   "queries": [
+    "아슈와간다 추출물"
+   ],
+   "all": [],
+   "any": [
+    "아슈와|아쉬와|아쉬아|Ashwa"
+   ],
+   "not": "구미|6000 ?mg|홀리바질|아드레날|1300 ?mg|스트레스 관리"
+  },
+  "kind": "tool",
+  "kw": "아슈와간다"
+ },
+ "protein-leucine-50s-korea-story": {
+  "title": "류신 단백질, 50대부터",
+  "point": "건강한 50세 이상 120명이 류신 3g 단백질을 하루 2번 12주 먹자 근육량 지수가 늘었고, 차이는 50~64세에서만 남았습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "류신 들어간 단백질",
+    "rx": "류신|루신|Leucine"
+   },
+   {
+    "k": "1회 양",
+    "v": "류신 3g",
+    "rx": "류신 ?3 ?g|3000 ?mg"
+   },
+   {
+    "k": "먹는 법",
+    "v": "하루 2번, 12주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리디데이 프리미엄 류신 단백질",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7445440297&itemId=19527318707&vendorItemId=86635837336&traceid=V0-153-27e0d8567820561e&requestid=20261208213858501324682294&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/2udrX-rXycepStyo2n9iwZuhFftkDAEJzle6vyBV43XYzzLR80D27ZJJBFTK2t7IfT5EY-VZDJAKpfFE8D7R1ERCk6YeMQgmetQrosK1g4ZEjz8_QkpNCv6RtEBTxhGL6ED0roMsRPlhuT7u9uL_8nDamWmYymNYmAM7IEPpTWtJPvIlL0DLIlR7cQaqu4cWLOa9sRmaG_ddR8rAgVfDQmWsQsHyIsTe95h_lCYG5oHivbijPJKa6zIFcv6CuqtEv5wnewCv9d2MjE46hz-yM2RXkOFe8Y90ViAjubaVtcsuofMPeeyMObaFnAtwClqc5IV-p7lcHS9-1BUyZmUuJHrcY9EV_ekpzDlkgcM-OXPBLzKcGL5rBs4aOmaUC9MG4p3UFsoKzQGp-zn-Qe_HlcgruRUKPbW7_OZYeF34u1Afy-nMNV16BbJtOp2YM7PqgL1TADrAm2clxa-Dm58jxYG8UZO_osCnG6hMLAm7n9u8vKBdfiT95aD0fgmaUAPhn59ZyBRj-64HYIWzVGUyT9KBG5Uc1J3iNU98",
+    "price": 12900,
+    "rocket": true,
+    "src": "device:류신 단백질"
+   },
+   {
+    "name": "디어 브라이슨 류신 단백질 프리미엄 정 타블렛 근육 보충제 순도 99.5%, 4개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7736340272&itemId=20802555998&vendorItemId=87871631843&traceid=V0-153-03033f1b6ccef759&clickBeacon=56bafdb0-f304-11f1-bbf3-2c46cd682e13%7E3&requestid=20261208213858501324682294&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/lcEQroZqx4axDETClTNUknwpRyM5lCUqoDTRuO-sw6WkYlUK5XssPTE_VzaikjkR4OR5xxBk0KyvzKG0LgZkO9uh69GwqX19RpBcEZQCDCe_zstj0w5he3lPrGIxWVo9XbgkIgFcV8z3Gs0GtW4SZmv8Kr5weRUQQSiB89LJ-CI5zWj8wlqNc425FdgreV-Skn02_EJqwk4PJCnpbYyTzp31-1IzvDvKcPwKeh1tVVEcjP_DUh13qtAm-JZKonhnRsxTk_Kzpo4zPSeuc9vpmekzPKstAjaKd2J6QiFGLqJdI3SL7FpiPPHHyaRBY1gG7heFcTlhrTb9qAQ6aTp7E1WVqJP3kFFqYUKxi1SQ2U1gYvKEodKbEUtY5YvivuOf0QH5XIS5lIkay0CPmImMQSjUvbxwLB_KaOd5MnEW_l6PqJwJR6dMNmuPD4KIw3k2IilxzLBEQkQHo_7JoXDi_lRHGvLNhkuuc5fBuCLRtnYIiAzcKX5tm77cyuRlQqyn98pk7MRGmLBkJPtBUdyEmEjJkGkOPpLDFBdIDBsexA==",
+    "price": 58000,
+    "rocket": false,
+    "src": "device:류신 단백질"
+   },
+   {
+    "name": "류신 산양유 분리유청 단백질 정 알약 형태 중년 노인 씹어먹는 프로틴 분리 유당 단백 질 루신 뉴신 타블렛 필수 아미노산 BCAA bacc 칼슘 엠비피 MBP 어르신 부모님 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7294417273&itemId=26696666261&vendorItemId=86277850978&traceid=V0-153-4f984b9e56e822d9&requestid=20261208213858931103143633&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/a533tnWT5GISrMbTawQWiJpri-2rTlRJxBJhwOoalCInWrfpFllcBvUOK039DGw8_B8qSdqjGr8BLoiymzvogoe3dBIinNr9z2RQHdQCQ7cYPRXImN6ZXn7w1tvQ2LSZH8tk4ez68Ma3AZ89N5F7pQZQ-DiKzFOelx2IYVVYvSVx6c8v8VzJhK-FIbf5RAfATnaZAH7r5qo9eqJ6qUrL421yw5s23aTZJOXtk2zB5czzuZ4aSyLt1-SbGPPU5a4c1Riio3n_eLZffR7C0dKXMkrNwqet9ivkvDU8t45R6sfQ99DDhUX201jZN_azbbkN3KkWQm4xAwWWGA9YOGS0aXhMfMEYevQZ-ajcp1XUDPdz3F3P9F67eSZ1orvBTFoDhrj4CcosggAcdCRnLnMyKtt2gxX7iiCj2te4hAbH1ZEQljzU5wUuD0xxXZzugkdHoo47VDNQlZiv3IOyif14H7goYRsZalaTWi6Xs35ojM7ejuosjEadf-VgcxTsvXSEw77UoaXVCDFKOJsTiqDzuMtjYuZgsdIAxL1890AhLA35NIpifjqhDkI=",
+    "price": 35850,
+    "rocket": false,
+    "src": "device:류신 프로틴 중장년"
+   },
+   {
+    "name": "[코스모팜X보령헬스케어] 보령 류신단백질 프리미엄 4개월분 필수아미노산 중장년단백질",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8159664893&itemId=23853242106&vendorItemId=91807339415&traceid=V0-153-e4375ec38601ea65&requestid=20261208213858931103143633&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/haQ9_wzcZx9LSb0ZhUOz4eJ0-Rwtu7n3YFdJh4ZdB-72T36uhK0ZOTX-S3CzNJEjf2xiUmCpq7EO6h3dKH8UjxiyWttgVs31ou8idkhhZATKp_bzIqtkbYLM5E7xCX6N5TwdMoMlBq_2HFip3nzOZ3bZ7_HOH1NAYIgXoP155dlA2R_0edbvE_I-Pu6nzafnTAKCBnXND0kxaQRikxPlsQGgjVg7HzKzBi5nDH448piC18XnUYYl_ATArcigwAe1wrboICZGqnvbCcGU2riiRhH-ri3vwrg2ubNIManeWDI2tVTrVwkckina57kz2SjyD-rOh9BdOGLmEPg5ZBBYBSJ_JmEs6LT6IBDew_weO8DqxSdvhEce0ARZPQYgAO1h1fmjOH1HCbT2EvmyZB0uFjlumycQCs4RrA1q-ytMh8VDSVAu6ub492ESiSqRL1saWqbJIWhs9MSnq0xeCJqySLFOBoSbKVGIVKrCdKinU68El3cDi7fxm5DTItHfHXfl-fLBTAbMCyEuYMFMnDmb30Mv-yCNHSdyVjvhyldIA05vHPWfpTsvRw==",
+    "price": 150000,
+    "rocket": false,
+    "src": "device:류신 프로틴 중장년"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "류신 단백질",
+   "1회 류신 3g"
+  ],
+  "rule": {
+   "queries": [
+    "류신 단백질"
+   ],
+   "all": [],
+   "any": [
+    "류신|루신|Leucine|셀렉스"
+   ],
+   "not": "다이어트|타블렛.*189|정 알약.*1[0-9]{2},?"
+  },
+  "kind": "tool",
+  "kw": "류신 단백질"
+ },
+ "whey-40g-training-older-story": {
+  "title": "유청 단백질, 운동하는 어르신",
+  "point": "근력 운동을 12주 한 60~80세에서 유청 단백질 하루 40g을 더해도 근력 증가는 11.9%와 12.9%로 차이가 없었고, 운동이 두 무리 모두를 올렸습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "유청 단백질",
+    "rx": "유청|웨이 ?프로틴|WPI|WPC|Whey"
+   },
+   {
+    "k": "1회 양",
+    "v": "20g",
+    "rx": "20 ?g"
+   },
+   {
+    "k": "조건",
+    "v": "근력 운동과 함께",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 WPI 웨이프로틴 아이솔레이트 맛있는 단백질 보충제 2268g 무맛 1개, 2.268kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6453434379&itemId=25049522350&vendorItemId=85820278948&traceid=V0-153-6b141874ae4544d6&clickBeacon=8e4bff40-f304-11f1-8026-d85b54eb4f20%7E3&requestid=20261208214031683042544766&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/x6rLylEfG_X6mQjWx5KjtZuoabbq379FcGGBEKS4AOMUbIOkEM_ecVXVqBL93zyDp9W41xf_JW0iNtR7UF4iLwCiWqIF5BMzJ2g8XIGsZQz-Uyg3DWnkffXbnO54nMrmiaFu_AsxAZ_OCmB9Y5XCpIYHIk3s1IffqfdfU25IMoZIQEcEDXG3iyzbG_cDaUXJ4pqAo7N2rtbMUrf4dRMO1g1Pm2Z397Dviss6xpZX4HcpLEZpO1LqOjn1Ze8uAT0hB1OOGHvR83-aV7lWaTJvmekH4QVsVlOM0OBCcRpIAltdLGL-qPRNG_tcSQblszH23kSQDrQY5R8Hp0xgFJQPzo-kldEgMm4ow2xmOsQ8E-KtfvYtaP2o4zSK8268Q701FHapaTOf7-bcRh7SLyat-sY0ReUFNudUDsVXucYCGNtwnIQxzAH2INU5xCv7YeXNFv5CrtwLvCBUQVnqNDt40kL7QokI8pcmxzWhbi9sznY0U4WI1SI2MnlhT62MxKbbB36xWqr1Og6rK0-jfnSYJe2-ayCndBo2S092d4Y_oTPAsLzhbWoxiA56tnOsm6kh1HpUpaJ0Doq3aAT3V6wbHvFi5LReYFOcVdYI",
+    "price": 180400,
+    "rocket": false,
+    "src": "device:분리유청단백 무맛"
+   },
+   {
+    "name": "CGN 분리유청단백질 웨이프로틴 WPI 아이솔레이트 무맛 단백질 파우더 2.27kg 3개, 2.27kg, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7959350481&itemId=23697923660&vendorItemId=94675986337&traceid=V0-153-24f0e8a0b9e5173a&clickBeacon=8e4c2650-f304-11f1-a133-e0d52dfa178e%7E3&requestid=20261208214031683042544766&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/vmZxfy0T3Ru_Y3zmvnEsnnWacS8gX8q29u0-91qese9pKf_MGU17EyUodyh68tqvFKsbqsnig5vMuw9gNgY6Yp_WvhHGbAX17L1xI1KWFY2jXK3GXkj_zXoNCPIhct5ES41dJlZksEmtBDqQg2kq-VUEHzBoTO-GutLKNjvZMy1GDlb-VBU23Z-W5nFTcdu8WBcIm6PcXHPWONmezsCnGDKNO_496im0o_cBXqhh2gPNdVefEvQukhzFSo3ODuxynz7mkj2x2GFC8ajzmvlFoHHuNjnZABWrxCqWToDtfHJzGonz3h7B0vE-KUEtghSZxNvAeOj_GIHnN-qt6v0hUv37v1XVLp50Yzv9ozLW5Rws-B1U9SfLkMU1j4XSp2BM4Nkw0gvWRRb3xf15hOhHsdMQOh2D9YpQ-XmjcazDMuOJzG8Jlk2yTPOkLdNGAtnvNiI1tiE9LJCi_zwba7deESJI5E5-Trw-NWx802fT45uv6F2qggWg_xnqxhhJyqkApcZ1TK_0iuYR0iDNJEAawJ-GxaUUUUpFkulPoBdQ1pEx1bdZLvQpY4D8QNhDCsK5MHJrJ4IrngM_lPTMyp3odyl0KgZCdEIL24vbaQ==",
+    "price": 477700,
+    "rocket": false,
+    "src": "device:분리유청단백 무맛"
+   },
+   {
+    "name": "쏜리서치 웨이 프로틴 아이솔레이트 초콜릿 맛 14.91온스, 422g, 2개",
+    "url": "https://link.coupang.com/a/e8IssRbIBg",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:유청 단백질"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "유청 단백질",
+   "1회 20g"
+  ],
+  "rule": {
+   "queries": [
+    "유청 단백질 파우더"
+   ],
+   "all": [],
+   "any": [
+    "유청|웨이 ?프로틴|Whey|WPI|WPC"
+   ],
+   "not": "다이어트|게이너|쉐이커|웨이트|네이쳐|네이처|정 알약|6병"
+  },
+  "kind": "tool",
+  "kw": "유청 단백질"
+ },
+ "vitd-strength-norway-story": {
+  "title": "비타민D 1000IU, 근력보다 혈중 수치",
+  "point": "건강한 18~50세 251명이 16주 하루 1000IU를 먹자 혈중 비타민D는 27에서 52로 올랐지만 점프·악력은 가짜약과 차이가 없었습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "비타민D3",
+    "rx": "D3|D-3|콜레칼시페롤"
+   },
+   {
+    "k": "1알 양",
+    "v": "1000IU(25μg)",
+    "rx": "1,?000 ?IU|25 ?(μg|mcg|ug)"
+   },
+   {
+    "k": "기간",
+    "v": "16주 꾸준히",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261208183344558211233524&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/WiSHdibGj7qc246gWkP9kinP5GaGN0nvr1UrO4J4LbaGRzfC2w9TS31FbqiA0dGIWxpmSCO4ArvO6cjlDtjUEKJl9RGLDs8MorCRNOlZ5-b3QrBzQvoyQB_d0hoODyVz9EsPnOQpv75KrPXXKB_bPBB2hYatBHlIBZEFrT3bimf9qKWfMyq1tphLeYBhVSYuWe0GAxhDaXjZnzbwpk-jZzxdLVtTyzBwjFy6udu3Zi8pPhY02tUsy6NusmWMGyh-QWG1j1ousz6LcwU-7vdkIAHuFiiQ0ib_kdYIXJ60WFcQk7G5aTKvLoCxlkKN2Mt-BHoF2lJzUTfV4F1Z6n-od7XQ7PO6bTDvTRUWsLDxdqU7vtMTivLswZuKxUYwFmg1WDjsDle_v1QvclKOVkhZI6slYajmHBAx4KwT4yQgHxtqmhOzukV-lBK600lYsQUeDHLqOIox-73ZVN_0_HeSViUw1f3_nfJMS8MP3_3dIKzbZV6GyeP0AuH2mJds3rPbYhxEfHTJ1_DLXlYrFbPBvyRn2AXiJpMotwyRCmD6RYPshmKlzbi4bQ==",
+    "price": 13050,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=13411800&vendorItemId=3272323354&traceid=V0-153-097d713493af97bc&requestid=20261125204020335076938796&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/o0bqT1ubwkEb-5k_o3pCB_4CkvBuIBPT6g3ZNFloJOPZ9ukCvmA4GtT1yS5chPQm2uUkDqMVEYvMLtPXo--EK2zvukhDIO3ET8Pwfjjd1MIV3XuOHbp4KBREgiIw2rFJ9fcw_4Qjticg7Ytvny9vrmjkx-_vTcEWkdoqxk30mJsAxlo99Lwf4flRVw_jQMO16OG1cszrB4F2FBEO5EzLRHL5b0HwWKFb2qcJczsyt7k4toqDtLoc6ECqGeq8w9iGI5lcacc51y3A_jve3HVFwyX5wvM81ClRmBiJhVJhDXkdUFeDxPVJJ-QuZu7v9Dfs5hzFnPJgB2pZcijrOZY8fG1Decdr9u3uaoYq5lJqNcssRR7_cV23FHVM_k8WYERi19sOE5CbJzBBitUnnP45F0dOPypTPCD3wKmpIQDFY8kjigcrmRkWa-VVTp3II4XMZXsdb1WWvfEyIes48sGzF0fCkVVfL89lvjjhCAhAVogdHguxCPWfZwZHg60PmzPeczz1CtTKAc1LeF65IC-0eztBwm46Sx8FXyXPT0tgXFtTj5PrndHdEQapO4Ct6rkYw-jHg7AMf4P3BwUruSCnju6bh6w-M6uO",
+    "price": 13890,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "Pure Encapsulations 비타민 D3 1000 IU 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NQMPio2K",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "가든오브라이프 유기농 타블렛 비타민D, 60정, 1개",
+    "url": "https://link.coupang.com/a/fhkZ722ami",
+    "brand": "가든오브라이프",
+    "form": "타블렛",
+    "src": "list:비타민D"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민D",
+   "1알 1000IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 1000IU"
+   ],
+   "all": [],
+   "any": [
+    "비타민 ?D|Vitamin D"
+   ],
+   "not": "어린이|키즈|유아|드롭|5000|10000|복합|멀티|유산균|프로바이오|K-?2|2000|50 ?mcg|써니업|아슈와|칼슘"
+  }
  }
 }
