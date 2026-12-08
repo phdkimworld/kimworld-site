@@ -7628,5 +7628,612 @@
    ],
    "not": "어린이|키즈|유아|드롭|5000|10000|복합|멀티|유산균|프로바이오|K-?2|2000|50 ?mcg|써니업|아슈와|칼슘"
   }
+ },
+ "k2-mk7-postmeno-artery-story": {
+  "title": "비타민K2 MK-7, 뼈 말고 혈관 숫자",
+  "point": "건강한 폐경 후 여성 244명이 MK-7을 하루 180μg씩 3년 먹자 혈관 굳기 지표가 나아졌고, 비타민K 부족 신호 단백질은 50% 줄었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "MK-7",
+    "rx": "MK-?7|메나퀴논"
+   },
+   {
+    "k": "하루 양",
+    "v": "180μg",
+    "rx": "180 ?(mcg|μg|ug)"
+   },
+   {
+    "k": "기간",
+    "v": "3년 꾸준히",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 닥터스 베스트 비타민 D3 125mcg + K2 MK-7 100mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9107394081&itemId=26777474968&vendorItemId=95181026314&traceid=V0-153-a6662efa90353eba&requestid=20261208214917078130574162&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/bpLN1XyY37ghC9iQbqAuOCNXWjwdITVi9cW9ccstZOxBcVRzg3KP7Ch_zGzVbQj8ln1hQjym99v9eWjxGxwlz0CtgoSu8BIaN2SSQkvDYQ9dPPJ02Udi6b84rtuncLw4XrsLdHfS9EEpbXEZRNgzVQRH2ZjK5eP5umu-DbVM751i4d13dgVcWwpWY1KkZlKs9rWU7EYuMcV8FgXdurAnCyVTE-JUNxdKORnyx4zAemTF86R6Y1Kdohbqz_F4_vzwy6Lbdeyo1NRNy8zKAhQ1Abgxhk-sFV4haMYo7nrrt4pauCmRT3D8e-dRmBRUl8-dl1q7-S-bmrNLoFzeY5XlaBTVQg8nr2VxAJqlJ3QKk8PujH25GK_Lgswx0KfYK9yyWIAYbXw1056FWrQhjZXvUHP3tZedRe__tg4nwI_DZGbiraEol2Huu8XPKQCBBiPyMgFA-Q_7w4wJCjaO3JbemFgWEkfoBfdDvw3VhZcX9q-6AkfGPybR1JoOhTc6VndKIGa5fcISlYHhz_ofyUCv56S4jQcJ0SWP8Js9lzAlts7ElhY0tfuqLw==",
+    "price": 22250,
+    "rocket": false,
+    "src": "device:비타민K2 MK-7 180mcg"
+   },
+   {
+    "name": "닥터스베스트 비타민D3 플러스 K2 MK7 180정 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9107394081&itemId=26908933505&vendorItemId=93878325659&traceid=V0-153-a6662efa90353eba&requestid=20261208214917078130574162&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/hffMVDXG_e6N7f4dhWp8vObZaKwaQFTSudBfDal0fLktWtvOO_uiC0ULQ5x8S298PmYxk6ia8Q6hie7PX7HUHLgjA7zn5kjpY9m49xhqcvqQyh92hLwm1PQTYp6thmNwiQNs-Ofuvijds3mZC4qGCUEgP2YS-koqRJE7wOo3jnGWPwYENOXR-pdTDVeZr7rs9Svc38jx1tY4U4amiPphYV5N45mPEKojn1kfh-a9IyEqQ6gZVVCvP_E1a3eALmYhTmdWTJ3KYFc8lttHmDINEdKUflup87PAAt3kFLrVtvzBcBaD4pMcSATn-qhThoxnGcCc-COoqsf1X9hBKVqpf4hJ0dxLEgqsJXq2HXXnDJW8TZAOckDxM6f2rhuE1kt67TXvMqUcuf98e9X-1CHbz2ZDq8tpZksu7BrCG0Ma6E2JmgZt6VStDFgmCo8jr51I3GFyyOJTa4T8UMo4hw3qyF2obfcddRlCLu9ouyECUFf8K3GZaESF2ZguAsk92Hc78yEQRjKOBLpnvKZPE9NI6-50y4EH41GMdfS99uQgtmOvhIGqufnBKw==",
+    "price": 63400,
+    "rocket": false,
+    "src": "device:비타민K2 MK-7 180mcg"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NVLBsJFY",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8OA1TP6c1",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/fn3RsvZEt2",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민K2",
+   "MK-7 하루 180μg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민K2 MK7"
+   ],
+   "all": [],
+   "any": [
+    "K2|MK-?7|메나퀴논"
+   ],
+   "not": ""
+  },
+  "kind": "tool",
+  "kw": "비타민K2 MK-7"
+ },
+ "fishoil-older-memory-story": {
+  "title": "오메가3, 기억력보다 혈중 수치",
+  "point": "건강한 65세 이상 302명이 26주 먹자 혈중 EPA·DHA는 1800mg에서 238% 늘었지만 인지 검사는 가짜약과 차이가 없었습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "EPA·DHA 함량 표시",
+    "rx": "EPA|DHA"
+   },
+   {
+    "k": "하루 합계",
+    "v": "EPA+DHA 1800mg",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "26주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96439130665&traceid=V0-153-af8b258c75ad3bc6&requestid=20261207181955047017829173&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/KApeEvS0GneUnGViKJCNEi6lwBQkbZQ8DiuwCPCCiXJ190dx9-s2wCioUTC_6VEWMMuMsLVxm_OaICr4Cbgmkah2zeIb8KLX5dLCEemhHmngSTNMKOwfk7zWSPqjSGxJGLTpaonz3MaFFBUE78Oq7BuDNOntBDL8fyec73hnh1VL9sXBL6HJJrX1MOIZdUkH65PfpqX9xYPNWtOcQUDjmifMg6J8VkYVNwYFPv7ns7Vfoq4u2_9S2MRfu1VKIZ_FBFvEknDNyIjGuRexChzgJvtmFVl4cZGfE_GzMJNrCPN8BcPK1G-0BCzazZ4Q3bVJwfOBa0ySvmqSqOKrVteYLBJNShWedg86SubsOLR0yDp0N40st4yx15W5TLvqCriYI7KFB4QrkHt7YClTHvuokX5k8Pq5FcIB9YCUwlmDsRN5fkP2C4JC5jpnLtucGAKv36D6yNgHoiim7hXlVg1NlDfNEoleofSznHM0R6-MAoPNWMcIPQmC4GXlvnkznD652NwEESKfS8Cdx94qQyrcbZXVXzIWq782DacyYioZ3LhW-60Q9oM=",
+    "price": 27120,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261207141954932090356089&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/RYXASAfFWx9TyJv3RVqZeQT1CCVm6dWX_8EgYXHxGRcyz6m6aYo2zzj0Pg_a2vzQ6Hmje8uKtKQbqT8DMrDCpmgAZAxcYelJh6_miRpwXD8NnHxFaN6ccTtag3Oy0SWePxKt14IEhoOWs6ayhd_CkCmFnK8Fzu4DlxIS69gmPDc6gx4ewXln0kNAIXWKo9rvshYDVXT3Tr91qsh5SDlRLr9i3ZEY1nBeCdWSTrzDCzKZUiU5JNR18uzQynIxhaRlKpgK2YHTwpWsvSmrPQRAJxGsQhBMSAHoYdWYuTGiACBsV2QogBYkcsbFy7i4u3RuoJCqlV1upVqn8lsBuGz_kTQKHDsHA6YQCT2jESzTiWFKA5I-v6grGnvqbnuL9Wr9tTYt5oTdXN8YEfezTzy4VweScYOHEWSRqqj63w0_g-XOmxO6pLm_o6iPSKnK-qzWrTTBqSd63hmLF3kg5RxmH6HluRVH8uwc4lEyFRcLSa5_yXPxnD9PIvnVng_Ginb6lNQ9W--Nm6WalivBAs8KMh7eUJs5Y-MzKGTWqH7X025KOOhzULntcWA=",
+    "price": 38370,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "오메가 3 피쉬 오일 캡슐 1250mg, EPA와 DHA 3배 농축으로 최대 효능 제공, 3개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=8489193745&itemId=29084224720&vendorItemId=96009951274&traceid=V0-153-14dad9817a749908&clickBeacon=01a8f1c0-edc7-11f1-9cfe-c8fc4f0696ee%7E3&requestid=20261202053720655079507796&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Wt89TiI8hL2b-ePyWoLJ2bjiEw0hgkUKrF_gBInR_rKAVGtQD8V3zyk8ERa7EdydBwD5sXJld0OjuIPFeDCooWroNu5uCdnt1rQz6xNtnRFICiVGoMAXalGiMN-gx92XCsH2wTFfbELcM2nVt2XS2DGPAFLao54iGgwZTHwJybS5Kx67wbfB-7zmwh9AB5FRUqROeXKHJ93qp5IuZ_9sS52hK4qdY4UUWy88s5BzKnP7DOcD2UIsD1vFeehKVap9d4gNW5bCJGvczECPJYSHhm4OiF-5DXhbUcWwJpLgchVYwEkvFeWP6nAoSyBgYkN62VYDLSXNKfMYrh9SEiUQ2i3cII4DciCxNuJWCl5lyAlQtmRMflVOIJPIGvy1xJe8ZQSptVwPm0SELOzhmBxcQeh2DH-NVFLKtcv-KSQWyQql9_R4w1ui2QLOG-8QfI7VJd5TOgeEjo_pKysIt-he6TqFn5RblKFbBV3Nn-Z6eslDpurerXnmSxIAvXEtv_gqS-yumEfXI8BGuMO6UbFvtjDPcvqR0d7XFWHUj2CZblidtF1RfKYO3tI5M-W4PVqiGq4d8v7aC-rMzW5rtiXxbCe0cSlBQ3RMcIDK",
+    "price": 45980,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[국내배송] 커클랜드 슈퍼 오메가3 RTG 고함량 EPA DHA + 초미니 물티슈",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29177419862&vendorItemId=92946930404&traceid=V0-153-af8b258c75ad3bc6&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HcPJAtCQKOVcjJ0aHb2xcQ-m_mlL0se1rsh9R3oI86vEL_H87du7TOht-_0gpFnpnwtQIQNxhcwP3e0g95o47obKm4z16t9yCf-aNRdVWr0ISI7lvyjhSvQCt_WXnAi-KZqy7qW27UY3Ed67hUEhNGlm5CVl1etTG3AwJEy4JRLpHP002efNBEb254Cheu-kHD-aitQU0OQMR8fIkqcD2BUi92YzzVfmyQKoJsOMjv_xZCSpXf-WWq1ZMAMJ5RnKXQF-W1AbBCmXEW4y-sWWzZjhxwg973sdU68S3jH26D8pceXtfrUDCEg6yuHQ86KTCPkWDncXY9FBi74FuG92o98gfAPBi2lu3gbDIGNwCQXXLFLnCMHQLtRyo2NyXdI8rEKXjxyi0PeAkPIB4-VjSDaT_m0EfJ5G2tfhLadot3Joe-D_7er0mXl1vN83XIJqKzXtOsBOLi-E3m6vaj-CXfTXHbM0Du93JSUtCdP3HwcHAS8YhIL7EmLDWZl5A0MwCEpE26EuXDjdUSbcw3t51rZfzfeuSyMF0FJxRdgwDqBp-lZONsCL2Tqv-jenX-c63Ep6_yOaC1avdb-4HaoVdmVLkVY5qh50JAfBwTSasxtEyiSNn7Y=",
+    "price": 36900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&clickBeacon=242f0340-ea9a-11f1-ae3f-a95bfef81a28%7E3&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/36Dw48NVlfSmh-0b39bjQNx0UB-DnX5n8xx6UpL5xjvJ6YUhrd1jIwhX_JiIuat99LSdg9ykwnD7QLP8LYyrQBoiJJAoWvRIKxtn2GeFL4KPXaid9Pg6ljvA_yWjurUTlq8zDHAOiEfs7mbjeXTUSV_9tSFIjTWLSI0vM--I-VEXYfq2ZUMVlq_B5gj9k53-gYxbuVplBAdGJRbLDVc8TU4yCRSXhbxLu3SpG_NX84po_YY4CTDXOOpFPhZ1fPKNbj7t3sIGqxAOGjOoqwpwOPYwjOaf6Y6aN61LeyGKN-JBMGL14asz631WrovMFiZuqSpoTneouRIcL4R_XdWLYwnqtVs-st8EWzTKWI5MSJiKRqCxGfI85JTMcBBG6mBFvAmk1vC5E9uXFZ7z84ZKaUyhy4iKgv4OgjqlE0xiB3WVeUb9ogxMw3tggcwkoK_BwrtQov_rc5H9FYlA1VZ_p3PGarasVWIX_6D2X7u95CfYajyDCsQjJTUEihfAA2V4J1aMhjDhsjuJAVEdg4CZHoxtrEsZsv37yfGcQ9sqPrL6LB7oz05X6H70Nk-6Gh26VJKfNaEaJu8gOEn9GP3L8rY22w9GEt0DeE0=",
+    "price": 42640,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "유니마트 DHA & EPA 오메가3 1000 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9161987630&itemId=26398783032&vendorItemId=93375005306&traceid=V0-153-25ca63eb15c30dd8&requestid=20261127113303367173775335&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/aTxYT4kpjj0hBI5JabvHVD-i_22OWmQFGaX2fCTvIdo_TwEaqtdInmgHeKTfM4bhP650KMOSgt_Gk9BveGe9qhu4Nsu4U1YpAuU-cRVF_l6ogqw-y0ljipT7k2dWvNfTXIONtkx5K_yNUS1FGBG07PkKHLajdH-cMLLaT3mZHKNOwT9dCyUBmxqEztcEzaLomaZiyNnHV-GPU4r57OxF5mMWPVXz1t5pMriAHGt4lDsA8gMLc629cwaQ3dyJZgeIhnRTF92ogS3PgsqYN9E9PLZ904SEqEoA982Icl60c_2kWn6f-uLxKc8_Np3CS13jN3loStzmzOHU7OvlRPllT1Sy7Ctqi3WF3mcPoV34LtK4vhazdKCnf4u5srBiuaknyruL7FksBmeZXIeN2jEZ3cpKgZ41RQoVOrsZNCDs03ts0YHg9ABmyrAOdWh_DLyUmgARF0B7RFG17mCuIt_i5sc47U53Ji_xeVkbzzVhuqcb4V8D6VRRMRxWLtfKWGP_ko9FNHxgzh7SurcR4x2MwV9MleyWrde27YKuRyDtsM0RYhQN_eajcJxxYSiOFX9jB50w7CFhLjMkmBWxFccYjeB4kzQoJWxlNHNAZPtvVZWqn5Ap",
+    "price": 21070,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노벨랩스 알래스카 알티지 오메가3 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9631966315&itemId=28771225085&vendorItemId=95768925601&traceid=V0-153-3eac8542f04f6b36&requestid=20261126181638476277161313&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/AQsmCBCXlOkWvpj_ARl5brTuv4wv4C6kI11R-s97Xr0rcF70bOka61KcU0h2F_SzKwyDhOstEAcvwUDcKxZBfFDR94RvwqZznoOEXPRJOYA-40VbLbfW5dORugzL-x5UeLiq3N-lhNlmsYUSPz01IQWV68vNAOaKGitfqyjfTZsNBmh-CdwZt5NLHPDcsdT8JNUotRVPOH43qt1ftH-0Q34IG4-gb93ku6uqiqK9_9MBDQMxJu4lyfG_ruLbc6VaYy3qFeTLKuTd-YaXoaDY07QwRT0_hqIxy0ygApUJVRR2tmExujHc3pgj4l6Hg37SI6kbtxEQGnZst42y73vQp6gIgX16yYxZ35E7nbcpJ53wgSX0SRVVvl9QiotwOjApo5zJ1UIZQ-l3ZIgxWc5-PWrQGsyfXbHeYQNDhZAAnpxyvxQwabrFEsDsC_4ooUX2LaSlMnXnLDY-GOUFcNWhZjnlVORilRcuqe44bB1vSFzNpYVFvNlg8iCByDJS4sPiJV0enkzj4YCUR-ctdktqHZb4Kfc5F-p1-Hm4e0MeEKHLvjHDD_Bj-Q==",
+    "price": 22900,
+    "rocket": true,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남 오메가3 알래스카 알티지 1000 360캡슐 12개월 12박스 EPA 720mg DHA 280mg 643605",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9808233629&itemId=29372761025&vendorItemId=96284810735&traceid=V0-153-cc8b6552fa7116f4&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/h5B7yqiqjcvfnCchh3XjJb2E_I6u9dJMfduPd77bPtE9bbOvEXcywQB58_lvK7W23gk2d1zo9ZxkBMT4ppK3ZpmAK10Uf-wrtEq9MptHIpf0Kte1uguU_1_rw4Qy2opqocwcpYRbgizIsdJAig6SbuwKK1LUgUsTQWtiu1dtuOoIAsP0WP6nFIOiMr4a2NQWzzAV5nn9frC8al8zV2m49vwVGT37b7rkMt6akRIFQ4KJddmLRRSf4Uv1VE0tSrgO8LSCcq0Pt44_psjqt2Qcw7R628WqzrxSckAh3gvDMLCWlZFG_uupW-cE7RyE0S2txfPU4EIhSq5PyCnswcfaRkU_34P7V6BJqWzuFnGucLJcyHMF86CDhT7JZgltdE8zHznDYXOc8INd-3KMmO6oQs4wtc5aXiYWkB-DO6huyX5h_STkpH_jomeYQ21-Ok6lj5Srdi7RFBXONZ4ySC61fPiObC3MVw1gCBn5t5bJSxUl7rz6HNV6n2sq5kdFtdhWrlOgsOTtZJy0LpzUvfjs1euwAHVmGgl2g6oALWMv8wGetKK0F3k=",
+    "price": 262600,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "오메가3",
+   "EPA+DHA 하루 1800mg"
+  ],
+  "rule": {
+   "queries": [
+    "알티지 오메가3"
+   ],
+   "all": [],
+   "any": [
+    "오메가 ?3|EPA|DHA|피쉬 ?오일|어유"
+   ],
+   "not": "어린이|키즈|크릴|식물성|아마씨"
+  }
+ },
+ "biocell-collagen-skin-story": {
+  "title": "닭 연골 콜라겐, 무릎 말고 피부",
+  "point": "39~59세 여성 128명이 12주 하루 1000mg을 먹자 주름이 줄고 탄력과 피부 속 콜라겐이 12% 늘었지만, 피부 겉 수분은 차이가 없었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "가수분해 2형 콜라겐",
+    "rx": "바이오셀|BioCell|2형"
+   },
+   {
+    "k": "하루 양",
+    "v": "1000mg",
+    "rx": "1,?000 ?mg|500 ?mg"
+   },
+   {
+    "k": "기간",
+    "v": "12주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "네이처스랩 히알루론산 위드 바이오셀 콜라겐 MSM 캡슐 Nature's Lab Hyaluronic Acid with BioCell Collagen",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1081174417&itemId=24912699303&vendorItemId=95856266556&traceid=V0-153-2d6b5f8f5b39a99b&requestid=20261208214845384018346108&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bV871GFRHC_97JHQbXs_XsBIq66e0lxI1mPVm1qi5uFhr2BnhezRuhPKc2BKj_VgbB61HghsXh6g4Vuw-X2LFdHJbyhg_E-VwADQ54Jv9832KDksFaA-bt5-KyTRARJVQtJ3Jif5CoXbxqnS_WByIrHFHhB3ZxmKhKY6DjnH4mqB7zbExxmlb6ZM8wbRtgGq702BOyFKjSe-2NYn8CjUC0-oFLFURqAssYrceyrVxhevKmQYJE9N8i2ONhunO3uk-eiwo_FD5TOg15HOks8mQcwAOUNMwp3DpRMvg-TtFp7GFJqmOop-ItsfkzOle_9lVTzT26rFK7NtIQyJPiqFodm_Y6QV1XBjIYmw6VX5fBBiJKwuush1cOvQMhIZJHRKr-lR5HcpylG-p_bSR1T05Ls3qJcxqGi96yLWOLgK9ulJdg4g9zekeMRYLQ4XWaUk5TyzwCOjWGvdNhutAqcN5hEMUEB6727Wsm5oDlL5GRo6KKPCi9-hnUItDJb58ysHPHKZ5hQ-9zJuJYPlgTU3yDb5eiEB54lfMx9zFKS2ICzPQCwmSDwwRQ==",
+    "price": 79200,
+    "rocket": false,
+    "src": "device:바이오셀 콜라겐"
+   },
+   {
+    "name": "네이처스랩 히알루론산 바이오셀 콜라겐 OptMSM 캡슐 Nature's Lab Hyaluronic Acid",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1081174417&itemId=24426642615&vendorItemId=93842225427&traceid=V0-153-2d6b5f8f5b39a99b&requestid=20261208214845384018346108&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/2WLfy0suy2cndb6R2e8P-RZuMBBUHy4Btv7KbLTnUaeKuoK-3hc4IlMmCGfsDBqXUZc7_O3eMbZmg6_LBhXDZpPKscLpye4LE5tNqzXkpg49W77yOkZ0y5eS3gJCrR0kLaw_ZhNjhX15DKoFCw0ZB4eSnpoU63TfSr0mHc5u3gfcvDYXNTwMicni25DpkeFibA-kSoQ3Y1PmFxHJ_hIAOFW8q1qoG7vLKpNuSwq7_ct7WwRydgbk6H_ElKhUeKWeVNPFK_8DWrv9xxVvV2T3SddzaGYROBBvVuqqe_Wma2vd0BhBnBXerEbnd2f-axe9sTk4f2y4nseiUBQNf4u0C3HIfRAvy50BzQZkROUziev3zKYtSlbNV6F3wKCfmwWnAoM5kvTqb2wOnjKOhY1n8CYF6H0sL9FB8Pbw2jrvrh2Lr1a-NLmx-FF4wrAHNnvJMVI5NNU00o8nGyjQAtPB6WSNYOlyNOhiBpenYcMs4Pky9i_Qcvairw16O-e2xd3q4OGz11nPdr2YN1V10wWh_6CbpPjCIQ6ALLH_qbHvkT85atm30X1QvRA=",
+    "price": 60900,
+    "rocket": false,
+    "src": "device:바이오셀 콜라겐"
+   },
+   {
+    "name": "프로테오글리칸 소연골 콘드로이친 1300 MAX 2형콜라겐 저분자콜라겐펩타이드 저분자 효소처리 코팅 흡수율 UP 알약 정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7527542037&itemId=20182788414&vendorItemId=87262937450&traceid=V0-153-2f030e558401dbf0&requestid=20261208214846074324681907&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/dYJxyvGz4x2eECmPdfxunCvJ0g9gq87fVJsb-bU_H6h4V9QuyJxtCKh_38MGgndIlXE80LKmVQNs_kGQ6JMwthagdGJUMaaPlmgjputEoQNG5M_2omg6A0dgwNG2oDJyhige-a7jmf60C-CSImYgY7b5KRTeSgZb9cCJc1Dhxf9ruTVr3g-8OKBwUwEq6-s_A0TYF4vfIpqNXmP7Q-kNvgqOqnzfiGFXwGgjU71CGZBIQ4hFahAln53eksuvxR2UCK9sjqXz0kdp4WyNDVxqytGEqbs0yB2HaNVeWUrJzRtNDPqgBNuHqoWdwkU-PSDO6_90wi_lTjHODhXwge4Mls_aYsjJ6oBJ670G29Hblei3C39bykmLDz4278hwaTnYBVz4_ouVJl6o3YShVJvsQO8gx81CPDIQRuEyJZ9yAYtso9XYubsmFj-XlXE2LCjaa97-UlqVoeZIaEuuJxmjuvaMWS2P9B-ve-mio9OVDqYMDxW9J_q83MTE5BbzG2JmkpR8M2bZ_fLWTUv7D0j3t2Tq85hTeUCn579622wyshigN6_uL16Ujg==",
+    "price": 28000,
+    "rocket": false,
+    "src": "device:2형 콜라겐 히알루론산 콘드로이틴"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "2형 콜라겐",
+   "하루 1000mg"
+  ],
+  "rule": {
+   "queries": [
+    "바이오셀 콜라겐"
+   ],
+   "all": [],
+   "any": [
+    "바이오셀|BioCell|2형 ?콜라겐"
+   ],
+   "not": "비변성|UC-?2|글루코사민"
+  },
+  "kind": "tool",
+  "kw": "닭 연골 콜라겐"
+ },
+ "dha-vigor-japan-men-story": {
+  "title": "DHA 300mg, 중장년 남성의 활력",
+  "point": "55~64세 일본 남성 100명을 4주 비교하자 활력 점수가 DHA 무리 +1.8, 가짜 무리 -0.5였습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "DHA 따로 표시",
+    "rx": "DHA"
+   },
+   {
+    "k": "하루 양",
+    "v": "DHA 300mg",
+    "rx": "^$"
+   },
+   {
+    "k": "기간",
+    "v": "4주부터",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96439130665&traceid=V0-153-af8b258c75ad3bc6&requestid=20261207181955047017829173&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/KApeEvS0GneUnGViKJCNEi6lwBQkbZQ8DiuwCPCCiXJ190dx9-s2wCioUTC_6VEWMMuMsLVxm_OaICr4Cbgmkah2zeIb8KLX5dLCEemhHmngSTNMKOwfk7zWSPqjSGxJGLTpaonz3MaFFBUE78Oq7BuDNOntBDL8fyec73hnh1VL9sXBL6HJJrX1MOIZdUkH65PfpqX9xYPNWtOcQUDjmifMg6J8VkYVNwYFPv7ns7Vfoq4u2_9S2MRfu1VKIZ_FBFvEknDNyIjGuRexChzgJvtmFVl4cZGfE_GzMJNrCPN8BcPK1G-0BCzazZ4Q3bVJwfOBa0ySvmqSqOKrVteYLBJNShWedg86SubsOLR0yDp0N40st4yx15W5TLvqCriYI7KFB4QrkHt7YClTHvuokX5k8Pq5FcIB9YCUwlmDsRN5fkP2C4JC5jpnLtucGAKv36D6yNgHoiim7hXlVg1NlDfNEoleofSznHM0R6-MAoPNWMcIPQmC4GXlvnkznD652NwEESKfS8Cdx94qQyrcbZXVXzIWq782DacyYioZ3LhW-60Q9oM=",
+    "price": 27120,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261207141954932090356089&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/RYXASAfFWx9TyJv3RVqZeQT1CCVm6dWX_8EgYXHxGRcyz6m6aYo2zzj0Pg_a2vzQ6Hmje8uKtKQbqT8DMrDCpmgAZAxcYelJh6_miRpwXD8NnHxFaN6ccTtag3Oy0SWePxKt14IEhoOWs6ayhd_CkCmFnK8Fzu4DlxIS69gmPDc6gx4ewXln0kNAIXWKo9rvshYDVXT3Tr91qsh5SDlRLr9i3ZEY1nBeCdWSTrzDCzKZUiU5JNR18uzQynIxhaRlKpgK2YHTwpWsvSmrPQRAJxGsQhBMSAHoYdWYuTGiACBsV2QogBYkcsbFy7i4u3RuoJCqlV1upVqn8lsBuGz_kTQKHDsHA6YQCT2jESzTiWFKA5I-v6grGnvqbnuL9Wr9tTYt5oTdXN8YEfezTzy4VweScYOHEWSRqqj63w0_g-XOmxO6pLm_o6iPSKnK-qzWrTTBqSd63hmLF3kg5RxmH6HluRVH8uwc4lEyFRcLSa5_yXPxnD9PIvnVng_Ginb6lNQ9W--Nm6WalivBAs8KMh7eUJs5Y-MzKGTWqH7X025KOOhzULntcWA=",
+    "price": 38370,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "오메가 3 피쉬 오일 캡슐 1250mg, EPA와 DHA 3배 농축으로 최대 효능 제공, 3개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=8489193745&itemId=29084224720&vendorItemId=96009951274&traceid=V0-153-14dad9817a749908&clickBeacon=01a8f1c0-edc7-11f1-9cfe-c8fc4f0696ee%7E3&requestid=20261202053720655079507796&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Wt89TiI8hL2b-ePyWoLJ2bjiEw0hgkUKrF_gBInR_rKAVGtQD8V3zyk8ERa7EdydBwD5sXJld0OjuIPFeDCooWroNu5uCdnt1rQz6xNtnRFICiVGoMAXalGiMN-gx92XCsH2wTFfbELcM2nVt2XS2DGPAFLao54iGgwZTHwJybS5Kx67wbfB-7zmwh9AB5FRUqROeXKHJ93qp5IuZ_9sS52hK4qdY4UUWy88s5BzKnP7DOcD2UIsD1vFeehKVap9d4gNW5bCJGvczECPJYSHhm4OiF-5DXhbUcWwJpLgchVYwEkvFeWP6nAoSyBgYkN62VYDLSXNKfMYrh9SEiUQ2i3cII4DciCxNuJWCl5lyAlQtmRMflVOIJPIGvy1xJe8ZQSptVwPm0SELOzhmBxcQeh2DH-NVFLKtcv-KSQWyQql9_R4w1ui2QLOG-8QfI7VJd5TOgeEjo_pKysIt-he6TqFn5RblKFbBV3Nn-Z6eslDpurerXnmSxIAvXEtv_gqS-yumEfXI8BGuMO6UbFvtjDPcvqR0d7XFWHUj2CZblidtF1RfKYO3tI5M-W4PVqiGq4d8v7aC-rMzW5rtiXxbCe0cSlBQ3RMcIDK",
+    "price": 45980,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[국내배송] 커클랜드 슈퍼 오메가3 RTG 고함량 EPA DHA + 초미니 물티슈",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29177419862&vendorItemId=92946930404&traceid=V0-153-af8b258c75ad3bc6&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HcPJAtCQKOVcjJ0aHb2xcQ-m_mlL0se1rsh9R3oI86vEL_H87du7TOht-_0gpFnpnwtQIQNxhcwP3e0g95o47obKm4z16t9yCf-aNRdVWr0ISI7lvyjhSvQCt_WXnAi-KZqy7qW27UY3Ed67hUEhNGlm5CVl1etTG3AwJEy4JRLpHP002efNBEb254Cheu-kHD-aitQU0OQMR8fIkqcD2BUi92YzzVfmyQKoJsOMjv_xZCSpXf-WWq1ZMAMJ5RnKXQF-W1AbBCmXEW4y-sWWzZjhxwg973sdU68S3jH26D8pceXtfrUDCEg6yuHQ86KTCPkWDncXY9FBi74FuG92o98gfAPBi2lu3gbDIGNwCQXXLFLnCMHQLtRyo2NyXdI8rEKXjxyi0PeAkPIB4-VjSDaT_m0EfJ5G2tfhLadot3Joe-D_7er0mXl1vN83XIJqKzXtOsBOLi-E3m6vaj-CXfTXHbM0Du93JSUtCdP3HwcHAS8YhIL7EmLDWZl5A0MwCEpE26EuXDjdUSbcw3t51rZfzfeuSyMF0FJxRdgwDqBp-lZONsCL2Tqv-jenX-c63Ep6_yOaC1avdb-4HaoVdmVLkVY5qh50JAfBwTSasxtEyiSNn7Y=",
+    "price": 36900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&clickBeacon=242f0340-ea9a-11f1-ae3f-a95bfef81a28%7E3&requestid=20261128043837730262308927&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/36Dw48NVlfSmh-0b39bjQNx0UB-DnX5n8xx6UpL5xjvJ6YUhrd1jIwhX_JiIuat99LSdg9ykwnD7QLP8LYyrQBoiJJAoWvRIKxtn2GeFL4KPXaid9Pg6ljvA_yWjurUTlq8zDHAOiEfs7mbjeXTUSV_9tSFIjTWLSI0vM--I-VEXYfq2ZUMVlq_B5gj9k53-gYxbuVplBAdGJRbLDVc8TU4yCRSXhbxLu3SpG_NX84po_YY4CTDXOOpFPhZ1fPKNbj7t3sIGqxAOGjOoqwpwOPYwjOaf6Y6aN61LeyGKN-JBMGL14asz631WrovMFiZuqSpoTneouRIcL4R_XdWLYwnqtVs-st8EWzTKWI5MSJiKRqCxGfI85JTMcBBG6mBFvAmk1vC5E9uXFZ7z84ZKaUyhy4iKgv4OgjqlE0xiB3WVeUb9ogxMw3tggcwkoK_BwrtQov_rc5H9FYlA1VZ_p3PGarasVWIX_6D2X7u95CfYajyDCsQjJTUEihfAA2V4J1aMhjDhsjuJAVEdg4CZHoxtrEsZsv37yfGcQ9sqPrL6LB7oz05X6H70Nk-6Gh26VJKfNaEaJu8gOEn9GP3L8rY22w9GEt0DeE0=",
+    "price": 42640,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "유니마트 DHA & EPA 오메가3 1000 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9161987630&itemId=26398783032&vendorItemId=93375005306&traceid=V0-153-25ca63eb15c30dd8&requestid=20261127113303367173775335&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/aTxYT4kpjj0hBI5JabvHVD-i_22OWmQFGaX2fCTvIdo_TwEaqtdInmgHeKTfM4bhP650KMOSgt_Gk9BveGe9qhu4Nsu4U1YpAuU-cRVF_l6ogqw-y0ljipT7k2dWvNfTXIONtkx5K_yNUS1FGBG07PkKHLajdH-cMLLaT3mZHKNOwT9dCyUBmxqEztcEzaLomaZiyNnHV-GPU4r57OxF5mMWPVXz1t5pMriAHGt4lDsA8gMLc629cwaQ3dyJZgeIhnRTF92ogS3PgsqYN9E9PLZ904SEqEoA982Icl60c_2kWn6f-uLxKc8_Np3CS13jN3loStzmzOHU7OvlRPllT1Sy7Ctqi3WF3mcPoV34LtK4vhazdKCnf4u5srBiuaknyruL7FksBmeZXIeN2jEZ3cpKgZ41RQoVOrsZNCDs03ts0YHg9ABmyrAOdWh_DLyUmgARF0B7RFG17mCuIt_i5sc47U53Ji_xeVkbzzVhuqcb4V8D6VRRMRxWLtfKWGP_ko9FNHxgzh7SurcR4x2MwV9MleyWrde27YKuRyDtsM0RYhQN_eajcJxxYSiOFX9jB50w7CFhLjMkmBWxFccYjeB4kzQoJWxlNHNAZPtvVZWqn5Ap",
+    "price": 21070,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노벨랩스 알래스카 알티지 오메가3 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9631966315&itemId=28771225085&vendorItemId=95768925601&traceid=V0-153-3eac8542f04f6b36&requestid=20261126181638476277161313&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/AQsmCBCXlOkWvpj_ARl5brTuv4wv4C6kI11R-s97Xr0rcF70bOka61KcU0h2F_SzKwyDhOstEAcvwUDcKxZBfFDR94RvwqZznoOEXPRJOYA-40VbLbfW5dORugzL-x5UeLiq3N-lhNlmsYUSPz01IQWV68vNAOaKGitfqyjfTZsNBmh-CdwZt5NLHPDcsdT8JNUotRVPOH43qt1ftH-0Q34IG4-gb93ku6uqiqK9_9MBDQMxJu4lyfG_ruLbc6VaYy3qFeTLKuTd-YaXoaDY07QwRT0_hqIxy0ygApUJVRR2tmExujHc3pgj4l6Hg37SI6kbtxEQGnZst42y73vQp6gIgX16yYxZ35E7nbcpJ53wgSX0SRVVvl9QiotwOjApo5zJ1UIZQ-l3ZIgxWc5-PWrQGsyfXbHeYQNDhZAAnpxyvxQwabrFEsDsC_4ooUX2LaSlMnXnLDY-GOUFcNWhZjnlVORilRcuqe44bB1vSFzNpYVFvNlg8iCByDJS4sPiJV0enkzj4YCUR-ctdktqHZb4Kfc5F-p1-Hm4e0MeEKHLvjHDD_Bj-Q==",
+    "price": 22900,
+    "rocket": true,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남 오메가3 알래스카 알티지 1000 360캡슐 12개월 12박스 EPA 720mg DHA 280mg 643605",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9808233629&itemId=29372761025&vendorItemId=96284810735&traceid=V0-153-cc8b6552fa7116f4&requestid=20261124232908065306586456&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/h5B7yqiqjcvfnCchh3XjJb2E_I6u9dJMfduPd77bPtE9bbOvEXcywQB58_lvK7W23gk2d1zo9ZxkBMT4ppK3ZpmAK10Uf-wrtEq9MptHIpf0Kte1uguU_1_rw4Qy2opqocwcpYRbgizIsdJAig6SbuwKK1LUgUsTQWtiu1dtuOoIAsP0WP6nFIOiMr4a2NQWzzAV5nn9frC8al8zV2m49vwVGT37b7rkMt6akRIFQ4KJddmLRRSf4Uv1VE0tSrgO8LSCcq0Pt44_psjqt2Qcw7R628WqzrxSckAh3gvDMLCWlZFG_uupW-cE7RyE0S2txfPU4EIhSq5PyCnswcfaRkU_34P7V6BJqWzuFnGucLJcyHMF86CDhT7JZgltdE8zHznDYXOc8INd-3KMmO6oQs4wtc5aXiYWkB-DO6huyX5h_STkpH_jomeYQ21-Ok6lj5Srdi7RFBXONZ4ySC61fPiObC3MVw1gCBn5t5bJSxUl7rz6HNV6n2sq5kdFtdhWrlOgsOTtZJy0LpzUvfjs1euwAHVmGgl2g6oALWMv8wGetKK0F3k=",
+    "price": 262600,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "DHA",
+   "하루 300mg"
+  ],
+  "rule": {
+   "queries": [
+    "DHA 오메가3"
+   ],
+   "all": [],
+   "any": [
+    "DHA|오메가 ?3|알티지"
+   ],
+   "not": "어린이|키즈|임산부|크릴|식물성"
+  }
+ },
+ "probiotic-antibiotic-healthy-story": {
+  "title": "항생제 먹는 동안 유산균",
+  "point": "건강한 41명이 항생제를 먹는 동안 여러 균 유산균을 함께 먹자 묽은 변을 보고한 사람이 79%에서 48%로 적었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "여러 균을 섞은 것",
+    "rx": "멀티|복합|혼합|[0-9]+ ?종"
+   },
+   {
+    "k": "1회 균 수",
+    "v": "50억 마리",
+    "rx": "50 ?억|100 ?억"
+   },
+   {
+    "k": "기간",
+    "v": "항생제 끝나고 1주 더",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "락토핏 50대 유산균",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=6842788003&itemId=17471737739&vendorItemId=84639395356&traceid=V0-153-50e82c3f79626627&requestid=20261208045607137133547357&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/31lJJDFgSaCify-834DezAG66RnS1TRHQtTWsgadx69IWCihR8dQ-NNSJ-I4hvXfWh-sT5isTCyzjJCXuw14Cz84ZwufMylfhbHqc4MtI8M2fpU3snm2xg1eb0Rs2ShRW4Xh29hO8ZUZXAGYPm-sjSSOqcuUyiZi5vR3t2ILxEpIXjyzSygt1mFtfChPd52rr6wk8Uy-jnd4WfVl5YnJArB5bkUSK_LjS3CFzq9vm196ed2T9QTRVqAkuYQHI08pxsTqBVC05op7QxOIt1Zq9slYifzOnJUUUyz7Bcx6Wn5xXKBKIWHBQkmtZSOvedgOQX9pMtDuP8C74nBIVyL48O-7WhvvU3HWRf5ryehuYeMB7jhmAZxlmdU3sTT2toAAeytdHjpr5umYhEsbPBvzU_Hb3ghgZYQX8U129n6WFOYC_vw_88xTYHlGWDR8BmXYCDuSzpmos-q35gQDTIagM4ZCUBmJ1aeB-nGV21LEbS4waDf2OD_44XSqbxMfQsx--f87OZ7CZfLKTkkG1uad2oSTt2yocV393ecvPAKdL94fVaeKart1S-Tr1Krkj3YgYqHwFe_JuTQaiwwKtNQfR3gmqQ==",
+    "price": 36750,
+    "rocket": true,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "락토핏 생유산균 플러스 프로바이오틱스 200p",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8932131418&itemId=28413316236&vendorItemId=96269598738&traceid=V0-153-b11771eac386adb6&requestid=20261208021532028187102648&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/M1bm0ENAoDvodxq1M-U_Rpf5NTMMq6Ri-JvOW-j4GcjaSH1TUyACR3YTjDmFtN45eBsVynuVQBYfllaeoiztXKoXhaagpJ5Bb0Vb4U5cC7VGjrBtbpPevPMJwWMJO-q_JlMLLYzh3RBs0oAfm2karRL2ArtshRc0bLAEcisGAYu8WA06hzC1HD886E6fnTAK0ZGDIhA0f925u_SIe1Fhq1DBPXqgrEMcCOV5Rn3c5Kl6eiqo-aKg-qpjMeZ56qGrKo14_moxd4gCScBlIO5ZDjq6F6aLxfWoEYfA3h3FrmrVMe9eZ_7eP03G6Xxo9zogquiyDF2-E9CePrFE06g16EjGMMZ3YlKG_Ww7Mj6X5_RS8o36PEsmdqQjtw1F1-mvavtP7i0ntxrkJcL5wO3j4-gFg5lZW-uXBV53ezSCcQp6RViXqWT-tEi49V0brdDgWTJj1KN4uzz3cliqkjgMEzTVvRMFow3it0VIx8DmdgfvTp0MCykl58HRHeai4sDYjIJMs7veWPPxMWPNc1xfbaEU6l4oWkyOoMsQ2V-OaybmXLscljbSrQN0",
+    "price": 24080,
+    "rocket": false,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "내츄럴플러스 프로바이오틱 혼합유산균",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8989258578&itemId=18111238104&vendorItemId=3026601690&traceid=V0-153-f8fb5ed812e78fac&requestid=20261207231505348117546756&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/9WBIeSjOVlVsNmWd9VUYjYV97rDHmKM6R2bnQI_C8lJ1K3WEjlZitfnf1bjGTgtAZFpu-uvn7BNi8wU0MSOuIq3nGEs49S0e5VPFXuSQ0DnoBkcRhcbAVzAFAMr1gkiKOaGeYc8qSE7qp2yJqD691flXO7D4pOxoiySOZwOGkCp4sxEPnDSY_Qn8vZunGrV_pZCmGVHljr9Dbk9CA6KQ8GSUw8gXEicYbJcYt_b2PJCae3rcIvw1RLIv6B4V3tn2XE1xqRNV1peiTbq_SPyKjqD5vUK_GEejYgqw8K-NUkEP2YGcYzJqT8lffnsX9X_e1fWEyIDLF6oQdI7rPn3Vf2LR744V8jTJJMUJOQs-kwExtMrPZ5L6x1VA8LkxzuBHacBV8AcjhLaSsWWICZkQtoJ2MNYnpLwkhUa1G8tuA7PMTG1BGvVJYF9WjAQBbCffiJ_uS_PJEd0jTjNQGJsl38YEkmxSmZwcE5JOQhRI_KIK5dPwHDilpI0a4SqwEo9w6bWGCsutel_HsbhOO-zS0CIOnOM2zg==",
+    "price": 16900,
+    "rocket": true,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "종근당건강 락토핏 생유산균 플러스 듀얼바이오틱스 - 코스트코, 최신제조",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8932131418&itemId=24314176873&vendorItemId=93951935955&traceid=V0-153-b11771eac386adb6&requestid=20261202153258452098849562&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/zIvBshlzfUymrBk0zLtRkebxvWK2s3PVLZuCblpHYfXDH8ifNC_iwALh1iPPtRtuvue04t2lVw4Vq9WVJIeB-ShYaGDxTBHiq8wRvzOeD-jM-3z_CDDULH_2UYfI6z-LCIztRazpXEIEjXuxlxIslGYLHgckUekwWafYSm2YmIVMSQDyay9aAJbg2gVKtSUOHG6SvStAcB14t0sZ-hEJ7vk5ZvArZEbyV4opeSole3MM0Hd6EF3qpA_F9o55gzCd_7Cmwy74BAE-WL4_3o9hXU31dljHMk2n0Vs6_Cqj6xg1XvqM2D3hpyQw9YnAnuQqe-Y_BT_hyp5eejFg3pjfvRGbUsfWv8NZS1w_pS4WocvLpZQxf_9wNCZ1iVIfVgsKZI4yAXwLabHrvn9wnSd-slehHyppgwnDPIJnOJG_riv1cig9cA-oXjONEpIhMOrQRP_6YzYRTo7cGeTIQ9KnqLZP2hVh09MU6zy4zShi_qgmmhNkcSiuSXmEEqu3gPYQfaJtniWajhm925w59wwUIjHpboGayUz0VWAP5LTtS_2QCb-HXHVn",
+    "price": 34830,
+    "rocket": false,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "락토핏 생유산균 플러스 프로바이오틱스 200p, 400g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8932131418&itemId=28413316236&vendorItemId=95984615395&traceid=V0-153-b11771eac386adb6&clickBeacon=b7a41f80-eb7a-11f1-9f35-daec59c6ef0e%7E3&requestid=20261129072612425072279698&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/j8U8y0FQBkrMAsPEj6RBv377bEGVDLFlv4ITecT4H5OtthfuqHNdMpEnzCh2HIjZM2-12bbAXu4luyjm9uxJdxSjfedpJ0IT8hf5hP7hh5iDv_SkirDFr4WCHXqhwlEh0H5CKMkhMd_F5I5nhH-YtRHkb3jZD2poqK-jLgq6qfugakfFiGqym27DbqFqclXyrKrmzU0h8HmevFvY0vA-IddQBMDGgnC9HqZTYo3muwoA56vtaQjiVuGN7F8GTluz5lW19QmK-8VrdakMxn4AZ4TAxNyxnZmrZ02TvLURDd_zXrlVhYVvYG1eYGvpsD3_b_2eapcg5-IkAyDFn-1jzEO4SjA4kOc4ScRdjgoSMtdPqQgyhtX0nWvMRK6Oq1x_WD9_5ZeugeI2hMAlTCHVy3oBtmq2S6AgXpSJVblV54ggoWMd5au_rYu6QrJ7lRgRE5s9J49fMnOYH6v2AX5l3L3q-0axqn2f1MhzqcAniotVm7fdSpseTAzO34JddGwi0Qui84yhKLALh2o7x9nD0fszdX8dQ3g4HaWDUvBAbLZyYieloy9lcAPveLVr-gS8N-R1p5Lxz0G_DxSp",
+    "price": 29620,
+    "rocket": true,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "올바른 슈퍼 프로바이오틱스 생유산균 19 비타민D 30포 6박스 총 6개월분 655200",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=9708830649&itemId=29425218749&vendorItemId=96335154557&traceid=V0-153-91fcb4cc2070a9b1&requestid=20261125075518761269609760&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/BAE5hM_ZsbDze3oZBMSyCj1-1ddkLagPpvmc-ll8LfweN2VAUv3EJYJxua6C_2DNHEr7QIXpZfURObZa4it88R0i7lGLkvhjUw6bJ_DpDqeFyORTybYSGTktzXZThaOS6V9cENkSasSGWqwzDe9WQgo2rG9V4vyplo2rakMLyr6dcEKgUt6VCUQqi_jUzauH2qLEqrN5CiYomVcix0f9WEB0qqvYbmS2rUikqHV4acniZAH06X30ZsyVUEJEhL_7vT1uQqgsUlKHbgN5CuAKkSOG7bVas8WlhCDMI2df6SJQ2u_iZms7MJq_k6Huxqpn28MrC5F11aT2S1gOhso1GVqfrxPQpqntmdZk_rmywaLDT712p0hdJEf04kO1gZDDoREvLiAW-MhYYUcyqodetYRmb5VSOT-6nXLBfZ9HzdrQmFNUW4c_LHs-gxbyctqQWuk8a1pShEw6O5fngENsddchVEhbipJfJ64MZyxDZejzMaIznFlJQKUMDLk-3XNsIUqhyqxOifEYHvKuMaCKiRCqfydijuQkIWFVnmuNIIvZT7wlwBeX3Q==",
+    "price": 33800,
+    "rocket": false,
+    "src": "mall:probiotics"
+   },
+   {
+    "name": "비타매틱 애시도필루스 프로바이오틱스 100억 CFU -120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmprobio&pageKey=8323496408&itemId=26309211961&vendorItemId=93587509232&traceid=V0-153-be370f37ab899393&requestid=20261125065213056048438744&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Hd8ME2kn8oZ_BjQJHWbM1MNmE7PQAo3O8JhXXJh2Ohgnxjsi5WnE2OIWGSfYn_6RD7-BEYyuJFWfffwlKUuttO0SWv8o_cIylNz9V--aKc_CEzINRnfvGMKeUX5eWxjq668JOP7Akq3xso8epSNV3A6UifLR6UQNZbBnqKBJPg_5m3Xci-Ga4mUoWaiuMkMRt87axtj_LhBIuyfl8Vw42fekv_xEUgIKwXtE7odY2i4d0M6IJgo5wAod1lXDOGqxFrWnY8ZmM6mVidbEGcyvXIHJmzhPAX-h3bgaXlVFvGtgVLKx8AKGQeDR9sm03fywQl6KzIDYC37SBGBSt8oW2t0LXY63_X7DO53ApAqsHb1QGpSwgRyjkzr4utNv7cPdP0zMMd674OctIE-NYij8lFCzVnrhTl7-zCIpTMiMI_amQqJKo-qAppWvZYFd98y0IlkDeCEOAm2U9Quma1dTgYQEN6_tACfK4ipFvMk28CgBjM2WZQwLGHKJvRY6hy7NPKkzll8e5ZMXo7gh6b8ORexv1GzgdXAYx6AceCHLqeI34PXpGvkssg==",
+    "price": 22590,
+    "rocket": false,
+    "src": "mall:probiotics"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "여러 균 유산균",
+   "1회 50억"
+  ],
+  "rule": {
+   "queries": [
+    "멀티 유산균 100억"
+   ],
+   "all": [],
+   "any": [
+    "유산균|프로바이오틱"
+   ],
+   "not": "어린이|키즈|유아|반려|강아지|고양이|질 ?유산균|모유|1세|이눌린|샐러드|질유래|요거트|여성|아르기닌|콘드로이친|구강|구취|치아|간식|트릿"
+  }
+ },
+ "creatine-hcl-menopause-story": {
+  "title": "크레아틴 염산염 1500mg, 폐경 전후 여성",
+  "point": "폐경 전후 여성 36명이 8주 동안 크레아틴 염산염 하루 1500mg을 먹자 반응 속도가 6.6%(가짜약 1.2%), 뇌 속 크레아틴이 16.4%(0.9%) 늘었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크레아틴 염산염(HCl)",
+    "rx": "HCL|HCl|HCI|염산염"
+   },
+   {
+    "k": "하루 양",
+    "v": "1500mg",
+    "rx": "1,?500 ?mg|750 ?mg"
+   },
+   {
+    "k": "기간",
+    "v": "8주",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "머슬테크 크리액터 크레아틴 HCI 포뮬러 프루트펀치익스트림",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6573827425&itemId=16694001&vendorItemId=3280076309&traceid=V0-153-0f05c67649b4279d&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/wfOLjFalntRvzokqwYPGu3WtW8JoofCo8agrzeAA1icFEcEkwrFvcs0UubmcKXWeTT5QEUXabtewURm-BRskLhztOpmxrqmrtf1o32CMsDqsjNFuThNtH3s28w_YvE9q2zNj2DknOwaR3YgQ3rzJ4WPDFRC_Wv2Slb9d_PPW2q-I1Az8f-fcM5v2C4xcisaLaMXw1r1HPqL4YFOiENvwHnu7z5-yzCbapzXZxzYfx9hUKke8ljdnZFD9q85T79q14IKSlAEDqZagEctjShvP_DLCCcgJQZ2cBKfn89sUzJY8vU0BqLX3fPwDrmUAt1xw8f2OHBzHJXtqrCRVEMF9xjUoenP0uOldmBg_xhwDpkFlTmWSLQkyN678ZEoKKPTHKgJ7bX0Svvd9ULrk4CgmDn-xdQ9XZV8KJyv6TrSPdcSJ-1NJqHqMWSZT1Li3zlBL6IcOBE4i7qLCSroni9sP1HZVcSLI-NvZnfShHi8swrnOhdL748TJnWL6GIlTHj3Bf-KFSzE--naqahqgMwvuRwc08G24su8enCHIl0XeoFMZ8nutJMc=",
+    "price": 24480,
+    "rocket": false,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "할인중입니다 Con-Cret (콘크레트) 크레아틴HCl 캡슐 72정(캡슐 1정당 750mg) 추워질수록 건강챙기세여",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9719572025&itemId=29086024118&vendorItemId=96212252018&traceid=V0-153-3ad292a7f8b6562b&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/N4vkqEsits4GQTnXNx7aIXHvQK_YNz2yOMwg-2s7_noa4c7oO26ZHEJZ8NTju8u0Yf1GsmnbPSt_WejvxUU10gvVA7ZoquZ-qytrjT8v7psevdlksNouYn07faPl5-hFzdYwAVNwzCIutQp6n7KIonM_B_gTxGt6I8iLVgeBHYR0ObP-VHFcy5qh8wAUIvwrJtVbgRtC0iXOmuH0KXrHt0nMneqE3gBPIUekkNerL5sUx_eMKWuLGR0eRmaoTrnwcqTtXtJmP5eDnNHm_FdcEOoWUkz6UvkKIzdYAI8l-wgRLIhFtDYD83HiOJdECJJoP60_2SmDvQqy19gr4NcEdfqnzUo_yEr3PRjSxHdBpZexXw23e7CJsAalJSPEHQQ_ha7pO2TJSEGgReaG9IDt77_P2Z0NUnJI8lJna5goTbiyJ3xaNciKH29IvzDFKEt9609cTck8qbp0W5WDwQTUzKDYsuixM25Qh-vWROix1pMa0TduiQHGQPjFVlWhzWhS1y19hwrF1o8qb4CN6id0iI6H5nD1ZvMWTQVQG26aswDa-TYFuuXubps6kA==",
+    "price": 52670,
+    "rocket": false,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "고독한계절 가을입니다 Con-Cret (콘크레트) 크레아틴HCl 캡슐 72정(캡슐 1정당 750mg) 건강챙기시길 바랍니다",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9764903409&itemId=29225245018&vendorItemId=96158634378&traceid=V0-153-369682043c03c448&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/ptVcx9XU5rOsz-0Zpt_OaQaH5kFIwxqBCubL9DYiDk5qxohuZerGeV52I7TeCSem-YrMtO_-yVfQDmT8XPpUPNQBrpCk-xbMbRTQnPZUMTlEk3FuYuZ_8N7-pi8ZQ64ET9f1DxZr8Y_fftuVTht41NAplnfgFVRAv4_MQ6NWcDHfwm9im3TKNgWRC2WzfxDS4cfVCESXYfKcQrfxfect_peftxzPGxfQPHrZuwbpO3G5wAaJx1W2RJSYa_0_XADrfW74sQLUMippBcRDIU90f_yL3oMepscRNzWN8Ja4iuu6t_s2Hrwj7tZdLw-XHb75u9XhPgYYHTXc1NDc3nuLLcyYCdRdDTJH2sVh4knPRfArnMA4EdsRaQhqKf3ladflWSe2YD1d5HSCWa1VjutnTwSO4bzK2DDu_lZXRraP7RwDLOY83IvObNATiMvPfEIqLwQW5qmUZJ2Bt_Kb1QYxsDJfOfuJmW17cdgn9IFBN2qd7Jeg9OAj45BbBEqv5GpB5KpwwpBgb9D-ktH1d8q3qn9rZRCnEcGhtSUWMqEScpIXMYmdZZ_qbe1Z5g==",
+    "price": 48590,
+    "rocket": false,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "콘크레트 크레아틴 HCl 무맛 48.0g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7548776700&itemId=20854132620&vendorItemId=92678555904&traceid=V0-153-e1f66fffa60a7a08&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/uOpE86Yra8-ql4ryuMxc8uEPg4N-KEwyKaYYSLOQCV6yZA8RwnzGoj8vHfvt0GmuNqUmms14A6tSyc0I7e3RY_eRRZT71BgTAZD9MCqrfUVqgQuwh8kkCs9lCR_fHmD3eq3XsvF8dNV6akHhNL-AvJ12nVB-r26TlDzUFvvtVJxRj7DkQcT-G3DFpYfKfDCzGuVISv0azG7EIFeb-D736daBTKHLGemLc4Cxk-JbcfAJ7ajs3ClLbnfMmi9Zn-iwC7fg8j6zaxkNVmlM3KJO1p6Hw_MDfQQTGrt9Ig0-wmMdLQDoKJuW0HDO4iL2lrvGipUU9mDR_zMuiOfaDZxou48ujqmSyMhW9Bap6ekUyCimFb796TPZto3y1A6lPDgwV5RDmJK9kWqS8_kcitTXsNlWel2UDiHAgyjArQed72hIeDqRIOoNs7A-0wrsaiUlyikPLImaSJVGtR6gOS_Ecgu6TL16KuQJP2Du0vcbAtyFGajdNIAghHOKd0Ns3HWaoGmyGut6hUDWgeQ4W_GJ4fcamInY6tZ7YxROhNWD072ka6K3G4oOF0idtQ==",
+    "price": 38230,
+    "rocket": false,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "케이지드 Creatine HCL 크레아틴 염산염 크레아틴로딩 레몬라임맛 76.42g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1547799984&itemId=21002740918&vendorItemId=92548368231&traceid=V0-153-ff3f7a658a5124e2&requestid=20261208215535354292530815&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/b9ae4750xOG9flSQbwDIlNBHlwKh0epdSOQ8xAvZw2HVEb_o3tnhX7E3B-1deiWm9W2Pz9ZlGwKOmtVxO-6ZP8oD-Q4sDcQXeE2GVCXMrXrt1xSlNhCR1SqLiwuSKv-aH5wwV_Widnm9p_M9onbSn6Dtr1BZql8OczOIukKs0H95LIwvSr9d9YapqFE-wFV9cTs-dvqgiEnS-GdYhPPhBfUUh3WKFAXN4XP9QAJ5XNe9G2eSyLGhP0jPjnlsSoxvSQFd73ZImNCePa14kBV5DLAZfsOXw42rzG1nF3vOshn1yXHn6sCsFRJH7NLnZIgl-x_svcrqRbmWqjgwQSJTXHeuaL1K9_NbjtPHDIucYR4FwSAB-41lLoi1M-34zUPvbIuocnTU-ZnpBGgvS3njDT_PXmUbmyZ3mIndNWJio7jmq12FXndj4ZiQ21VhVa5PX_HF94vUZHiEELFORw7c2glGEMdbu8Hmpy_-fESQuop0mXny_gEEnxtrqqKYHYPQSp03bF34HcOL3ghIDn4PiIGW3Xak7LeiEMb0vM1nuELf8JcXPcp2rd3T_rY=",
+    "price": 63300,
+    "rocket": false,
+    "src": "device:크레아틴 염산염"
+   },
+   {
+    "name": "네이키드 린 크레아틴 HCl 분말, 100인분 - 가시배 추출물이 함유된 콘크릿 염산염, 전해질",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9488640100&itemId=28914209440&vendorItemId=95846022257&traceid=V0-153-880cedd41074f7a8&requestid=20261208215535354292530815&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/bp8KsG72hQ1UZB9lbhryu8YknMrrAxHrnYZSRMMe8MWTfkkt0nSCetbP3M0ACtOH3DDso0_UHFxYJYMqSx5-X_FEQMHc0o7D2cD20s-1iGR9PlEHtS2rDHMfAdt8zstaQ7-kHWg7j6VJ-TG4HmnoXXIOeqIr5KkOZOE220Mw29zZPu8IAvCFuVNmC4lt48WzSjz2dtM_kKn56c0QKECaqiQk_ZhUu-NhpWHt6wkygwjVUa2DlEoV3G6o2J-LH7rVtww8hpZjosCGJuxzPCrZmK7LP-Z1OO_6-bKO6crs4FZtHOuI-uDD0k8wpl9sbvQcqAmH_G26veuUMIPIuwPoBpfi2i7JDfnTiGkrDCG-6cKtN8IafmzInBHeCqAqrUk-_w17cq86uOtQYF40wYATlklL2QR_tZ6GW3IFREnxjzpU7hbS9gh2dCGxPkdRMr1nZltKVZLf17Kusnmz5cXfyO2xaWssHmgr1crLOQaIchSkshOcoxKeeZIyqCH8hyXvgYPvgZ7lnbTbP9SlANz-dj7rq-2mWvKG9lWJvKmi9QHs21l1CqOnSc8N2CQ=",
+    "price": 114800,
+    "rocket": false,
+    "src": "device:크레아틴 염산염"
+   },
+   {
+    "name": "Allmax 크레아틴",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=211526931&itemId=572646990&vendorItemId=4503588269&traceid=V0-153-4b91612774083229&requestid=20261207121257161039934747&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/pJSatjFe3AqF-8ShpHSmnAXzkfyKOQCPBriAVUTpqkEdpVPRE-HFKhuAcRAUNtU0Q_-x_jYkExzHD7-t18Jysy7FDOkxTU4flV-T3kcuUISBYVJjp45fMiXRF4kteSqBA3CgO_hGpx1vN17-r7cixkPRm8jqsP7dTWSQGp_51YPtOG5DmCIAoa3sR4uDkjDRT7JOfsOqRY2o8ZrVzwaU6m_lnkw0DBBRPe_05PagVKAvy8rtBa4e8PcTkWNIYrUOSbB82_cAthPeQHniwW77qbFn15-aohRlBavwQVPG2rMk8s2ROSN60k2SnpghCDZo7GvTs2xF9Ss8znSyds-wBWoqkKggrkYiXv6OK3nNLKr-1k8W9hJxKFtqiwG-BttGoW-bOJYvUDnALUxd4Gu4CAd99HbuU89M_MCc7G5aQgDH5zbI0eQ6vnHqEawjylfmk3FIy6bWsh4g7rfGIqld2aGDHFCkQqY7SmIYwXhp8ZJdi0sx7TbNnxyi37mljTYkdk26DM4Ji4_8qDXNDsfvKApCiot5ioyy089y5AwfynoXP5ze69I=",
+    "price": 41190,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
+   },
+   {
+    "name": "비유피 크레아틴 몬스터",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8067967588&itemId=24933895478&vendorItemId=95654969111&traceid=V0-153-d772bfd0c6ebd2f3&requestid=20261207121257906190449329&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/FaDi7W82k_KaJVUNFe0x9GlxZUGzvTyuflWdkD-l3LUtgExSM7apoD8wU_ylGWoy1RwZyXwWSmuzBa-iiYR9g6yOrazcfSRsRgmCWuZjB7zniqUWlljXvK2cgxD8jigjFWmaTfBmtGUGjasp08HEZHjftxbTPe9fQUatDXZ7f0W1QscV3QG6wiGrKIw6WTaj4w1MTA70Z2st85geQvUPOFuosDhZXYEQezWMobTka8S6azyTGZRhaCtw0TzLfyVawR5dabK3Ax8YA9vkhGjZKJCCJFyrnznEdtHeh67LXNVpbogHztq1_FboisfZ0UJ_8Ud0O2eOOX8d3faBPZI26BcUeY1WEFufJbZSzYy1O9CrYAZ5Ox-02uisirEFjANmtXZCqOvFbHbRW_60QoMrvVfd8dUH0tm95t3ckh7OKVVMbkseqsEAeFm5LvGx9oEdxNddQhjaa0EeXer50sJOlJAt5gXjhFPwEFANwYljRgbldYdxW5K8Wbpej_o2zDHWPhMKUZeZDaMsUuYEJgZn96rz_SAD3IAQzi34as5ArjWfx5URn56j9nk=",
+    "price": 19300,
+    "rocket": false,
+    "src": "search:크레아틴 파우더"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "크레아틴 염산염",
+   "하루 1500mg"
+  ],
+  "rule": {
+   "queries": [
+    "크레아틴 HCL"
+   ],
+   "all": [],
+   "any": [
+    "크레아틴|Creatine"
+   ],
+   "not": "베타인|엔자임|펩신|베르베린|모노 ?하이드|모노크레아틴|잠백이|옵티멈"
+  },
+  "kind": "tool",
+  "kw": "크레아틴 염산염 1500mg"
+ },
+ "beet-juice-walk-postmeno-story": {
+  "title": "비트즙, 폐경 여성의 6분 걷기",
+  "point": "폐경 지난 50~65세 여성 15명이 질산염 약 400mg 비트즙을 8일 마시자 6분 걷기가 19.6m 더 길었고, 근력 검사는 차이가 없었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비트가 맨 앞",
+    "rx": "비트"
+   },
+   {
+    "k": "1회 질산염",
+    "v": "약 400mg",
+    "rx": "질산염|NO3"
+   },
+   {
+    "k": "기간",
+    "v": "8일",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "리타 비트주스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9554338574&itemId=28974921900&vendorItemId=94499294176&traceid=V0-153-28a032c4b68a13e0&requestid=20261208215607529000149276&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/LOCsFS9H4YYjwwmNLF_uMFSSfgpcYlh0ZufxVhBE6xB95iGAgs6iGntf_kuskJPCTttGyrZ7TdYzTlk-r0wVpjE2j4SrLF9fhNuBr62Nd-fH6hTj-5qDHIfAt-vl3FtQXayb3XKMDAwmICt9XoGXX9mwc-2C34WjnVW3sywDtctESh-hXv_WYptkDXIJ_z1aNScAeEQ-wvVWA48XCynq3D4Q4QgBs8i8LlJD7eQlaPNAXMvKG7pKsWpcvriqiGTUcQ6CY79bbVNd4AiMzEeZAMulSByQLE1hAHMMU1yAAhXdOrohNDnq65KDErNW5Aka06EUFH8kM1gcpYN9aHr8w6VG43SsW5Li_XPonO6xEIf3PJXYM5W5MgY0pMCxau-IsJ_c_eo8hOFNah122qLrCl7EfUj4NcBxHyd59dQh0lNckfg2h9zjETNRcbZOLLsV1Frc_23VYCZmBWPnWI3aArQtPb6xMJ6rqubHdTPLerF1KuGzfCeGNy6n8aXBLIMQPrv2f-In9TNDns_ERI3P6tC45Vhq7-T6086jHqFoXv14xk93z_dz",
+    "price": 24900,
+    "rocket": false,
+    "src": "device:비트즙 100%"
+   },
+   {
+    "name": "나우푸드 비트 뿌리 파우더",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1366688974&itemId=2398832944&vendorItemId=70393847307&traceid=V0-153-9da508e70b32d3bf&requestid=20261208215608071130570066&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/84PaJgzXfXsEmW7f8wWwQMNz-f1ea5WoNIgxAqzwUIQIfTABYATf9vU_CJz7bHrTbunkQc41jFWS8o2bXX9wUDzPvL2Xt75IExBiUThXSey4vTS-VeQFBDlEbH4AJXC4E4y0u3lLjekEs7Z7ZxbkjkZNs5K15WH30UF6nBTISd3i_bAjYAyWJ8c3wThZ7DeH91k5-_XTKEJHZGOD9gt5p6FITRvDhoDk1lx0QZ1jUMiK1qgD0VH6S9NVe74tRtd-ceGLR7vM3E5OL_QR-vh6I6_NBiV7SieqtguiqiuACVZDEsW8Mltx99K3kWI_5mqUCypPbgzkugZOyjYZwyL6sOWY4KKP30ebM13rI7Hv_ZYDdxa0kj1mxwFwr1JRWG0MIzH9UbJ7UG03rvQt0lwH85_H6T-mvXIbYvwrWIxBuSHB5cLjn_i9VUbRgh9p-5aVM4k-nAlbqMPcnGX8P9MXeK5plIQW3gbDrLpoY3YoLkIV9aTpPuP8jUZ4d7IUnXGOwA__y4yy0qLgvYvtnprqn-bhI3EjgdJx9BYWmhaoHBvCSUWqmPpb5K4=",
+    "price": 16940,
+    "rocket": false,
+    "src": "device:비트 주스 질산염"
+   },
+   {
+    "name": "레드 비트 2KG 알비트 햇 주스용",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7769442802&itemId=20971287038&vendorItemId=94107108426&traceid=V0-153-837c8cd213ca9edd&requestid=20261208215608071130570066&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/6Qw-mNSl7l-WG9hR6YBFy4zUiDKJ3773XeoNspkGAJHwUfsSM1sAMobz9ZUFaOoiCPgrA29iV7RU1NAhIioQYqyLs8YBeMfzoTo4WUngvsbUUf7tIEHTJxaWUr6U2kQOsHEndspE0fABu8UOr3ioy_bTAVKd4IfSY1Fn9OT7vp-nSRcR4l7pmlzOdzPUpT2au5C4fGo8dDfVFb38dzVHEjpxrwwLn0qcjVH3Ot7z1q5KgIkZlCn48WjzvpL_YXQ6lce5slZP5TKmh8WUHqn84pUjxNryv6ej-Phgte8Fn7oKdA-CVUC0eWEYjb5JUt1JRTeiiQ6xjX5AJPGgX2fCOCHt2i46g3NCMLR6hqWiwTVhAcRu4703SzORzvCAcqekQyYhLSmntEdUP0D7Siz7C0HWXXtWxb_s0TtK7dn2X5v-hrhD1JLQOkzk0YVYOnxdunODzH91XdFBJVBlnlCWB5ClVwpzAQhJ0oqsUlheDZIKis2NYoYyxrrcxGcHzWXBDON98yjv8_HhuAMdN3KxNMvfoaH9zTHhKovklGA45TFLQewNEd4BXors",
+    "price": 17900,
+    "rocket": false,
+    "src": "device:비트 주스 질산염"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비트즙",
+   "1회 질산염 400mg"
+  ],
+  "rule": {
+   "queries": [
+    "비트즙 원액"
+   ],
+   "all": [],
+   "any": [
+    "비트"
+   ],
+   "not": "당근|사과즙|ABC|체리|캡슐|칫솔|비트베이"
+  },
+  "kind": "tool",
+  "kw": "비트즙"
  }
 }
