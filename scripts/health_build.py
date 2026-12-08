@@ -1117,7 +1117,8 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
             k_ = re.sub(r"[\s,·]+", "", p_.get("name", "").split(",")[0]).lower()
             if k_ not in _seen:
                 _seen.add(k_); _its.append(with_img(p_, _im))
-        _its = order_items(_its, ok=_ok)  # 12-08: 가격 있는 것 → 비싼 판매처 뒤로 → 기준 맞는 수 → 전환율 브랜드 → 1알값 낮은 순
+        if d.get("order") != "fixed":  # 12-09 운영자 "제품 목록 만들때도 변형 소프트맥스로 매번 추출하고 고정해": ops hw_post_picks.py 가 뽑은 순서를 그대로(보충분은 뒤에)
+            _its = order_items(_its, ok=_ok)  # 12-08: 가격 있는 것 → 비싼 판매처 뒤로 → 기준 맞는 수 → 전환율 브랜드 → 1알값 낮은 순
         d = {**d, "items": _its}
         def _badged(p_):
             h = card(p_) if p_.get("image") else shop_card(p_)
