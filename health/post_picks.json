@@ -6868,5 +6868,278 @@
    ],
    "not": ""
   }
+ },
+ "iron-ferritin50-12wk-women-story": {
+  "title": "1일 섭취량당 철 함량이 적힌 제품",
+  "point": "연구에서 페리틴이 50 아래인 여성들은 철 성분 하루 80mg을 12주 먹었습니다",
+  "crit": [
+   {
+    "k": "먼저 할 것",
+    "v": "검진에서 페리틴 50 아래인지 확인",
+    "rx": ""
+   },
+   {
+    "k": "확인할 숫자",
+    "v": "1일 섭취량당 철 mg",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "쏜리서치 철분 비스글리시네이트 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8MFW242Kq",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:철분"
+   },
+   {
+    "name": "퓨어인캡슐레이션 철분-C 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8ORKXBp24",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:철분"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "철분",
+   "페리틴 50 아래"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "철분|헴철|철 "
+   ],
+   "not": "어린이|키즈|임산부"
+  }
+ },
+ "b12-older-1000ug-story": {
+  "title": "비타민B12 500~1000µg 제품",
+  "point": "연구에서 B12가 약간 모자란 노년층은 하루 500~1000µg에서 피검사 숫자가 가장 크게 움직였습니다",
+  "crit": [
+   {
+    "k": "하루 양",
+    "v": "B12 500~1000µg",
+    "rx": "500|1000|1,000|1mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 240캡슐 2개, 2개, 240정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8213688394&itemId=25482393353&vendorItemId=92122597359&traceid=V0-153-97d9f5a20666b434&clickBeacon=67d990b0-f2b5-11f1-9504-b2ead3d8eb2c%7E3&requestid=20261208121356978114058817&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/rLuw0poqkZ_8eTFQrErRo2qW1cXU_mvhZx3lGw1u-P_vrEQeLd0vOSG-BL5OfdHvlGT9OYqlSyOBVMtoIQYMVCte5Kd8UiX6itWC3NeUJpDSd4T3f3fCmPIBeldfxPGfBDwIL0GibjhgxVHlFSZ6b21ZHezsxq-hcEv4muOfPQe0HS-OG1vS91jCfIfNaEMsy4IpGuXQPDt7opX9yu1HFa2iOKuXMgXfeb-mIJX6BeQ0FakzgdVor-yeyduf_h0kTy4YDpEzKbHr_EmHgpgkJ9KRyxkZO9WF-9HScFCYle1YWYAv8tQsv86nlG1QBNEu3K3_nfGmiWu_i2_Yz1NCaH8pHxIEgAVnI3QfNo0E7pQvkV5FGOZQvxTYblrVHdzh2D-wlTGF8Dipdk1HsrkPTQoJ9GYCDvrSImKgocqylG88lVUkvrER8WgeznkoR7gWHitO4dXxEgbom0zKcRJWBIyXaaFnBqih8KSb5uKXsM7QLb_NwVt3a5BG0Daeg-l1hf12F4BsTUNxxBEmWdJshqdT7yDW2ykSu-J8soMx2g==",
+    "price": 37800,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 240캡슐 1개, 1개, 240정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8213688394&itemId=25123315639&vendorItemId=92122597536&traceid=V0-153-97d9f5a20666b434&clickBeacon=67d990b0-f2b5-11f1-bbe4-b2a0f10eb9df%7E3&requestid=20261208121356978114058817&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/p0YcyygNZRKS_6hEpyQf9Gjbo02Iy2up-0LdA-2MRYx2WTP4sI11r3lNrq9UPfdg9mfQjBd_DipkFUe_k_1GFsy_OZITqsWunUt4B1SRMhETWm_r4Bw2aIzxzj7fnTpjH8eWqzhB5bPeTELjyijg3GP9JMVHQ5gpIeb-jS7rcPIK_Ru0r4Bw0hui4k1cZ-W1cmbuXoWtTMg1Nh3zqZoD7qwod8RwwuS-22zibx7TGsyK4Tqecu3U_vjgVIpU9dKBHKaREJr3E94VyQ-s3RJCMhz5CbH4BcYLsBxaCHXHVTcOGGhajfmzfv6OkJbNRer5N5J2m6468PVCiavijfgwXLvIY9GI3eCGrI2oHrvBTvnyLz1XLcqrde5LVeUYq62HXYcmebTUm71HACPpvKG5kZRU1HRMZAceZBbjzhpTsH-Xz5wdVXH7A7DgxOlESgdWwy4Qr83JYvqOvfgR0MsMcC01fl6qZT-myqkZHhgm03_xjT7tEtoyuzWXj2o_9kA1vxcgO1I-aIOhT5cx-yjrPrRL0Vb_MrWZu-WS2goI2w==",
+    "price": 30000,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 120캡슐 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8213688394&itemId=28085598376&vendorItemId=92122596760&traceid=V0-153-97d9f5a20666b434&requestid=20261208121356978114058817&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/JP9cRxGGnETamm-jJDl8IxTvldhZKDqMpSZELNx7Uct4tE5O5KVfxxyGGACUyf106RtDxrmlCR_-G2Q8Va70Cl0NTstoL8_cXu_mdtmfIkVXGJkB-xIxNG5Vuh9B6ekrJPpOltbxPjOWsnxMVe-ZHPqY3r3ZcnFKqyAMOT_w9jfhKhjdCzi5nDr0Jv1LCqeSEIAuXS3hfVRGUQ6jeHtYlHl03e6fkGmLi1OMhFuWmUs9P1T26IdavT1UM2NTaylmFGkJVQObNjUWUHcO0QBLQC7I5c_RiHKWhYRZSEN5khxv9A7NgGAFjhihvUxjeAYzXGKsQ_JtD-xH_mviqO09O_vh_Qc17J6OnkP6jERstVCrH9FOh_QueNbvNcOWEuhh23VdbZnuNkS2QO0FljaHDPZsGowgB--0rq_XFrmaS3iKelURcYXV4vzwgfx4FZsgErlMgD0guCwCYXeA6a9uEUAYxWDb0ONEtfyJllcQthDl1EvVod8jkwzlV2uYSzkqI8-DqBIbTI2iROEq2opMYv5Siah-ZuFLyMClMucZcMUAQ1sT8v9sJZg2uQ==",
+    "price": 14500,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "브론슨 비타민 B12 1000mcg 베지테리안 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9417646196&itemId=29046624898&vendorItemId=95973570429&traceid=V0-153-a78646a3e035e605&requestid=20261208121356978114058817&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/Y3u_-nJ9qQh1Ejv2Y_rQSXYVeSuecMoOtw2uF2RpQEed7bKzqgH1_Z8PkZdzfTYcDP6tuGkUEA5z8iWzThbuGO5g2bzUbIDudjmu5DyJxcKku65BIyKT-kDn_BfNRvIh3gLiRe2sr9A7aXbOEJ0wYgAJOPe5XnWLYJBT-ICMdVYZwopl6S2ZlYm1hE8kjH7BuoXphWUri9Hp1-nLqrdTPF0ZAgpYOP0znuidfxE2svG76i2WzdWtdniwPvbYz92d1W06GoUjPqegIFi9XnD1nFbNRA4MQQzeREUVM5kAys6dKDNVVMyhaRZyjZ68xagBIQYpgdWEFOkzFjktT7DIycodVQdfs5FchnifduxhMFqR6OK5avIMXHd_3AW9qXh81Z6Ric03fUiXGJdbTCUiBkhniOsZ3zLNZhQEttb7nILT_zL9E4ZcAywEGbv6bLW_UxkouD69WMuxIVpKvkGaPFdqFIj3S-xGBKL5mNNwBo1Nypqg8cTj6Wncecy--kCLqpqLe7R7eUuxsfSk3nZ92_SRoTpUUz9-9FPDm7PjBuyPPKeXbAljZLPMmIT0O51AysAfziUeOfNmQ67sVia7NGZ94NpaL7WntqKstiU=",
+    "price": 19150,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 120캡슐 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8213688394&itemId=24675315865&vendorItemId=92122596567&traceid=V0-153-97d9f5a20666b434&requestid=20261208121356978114058817&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/OpW5VJRNY8egkt4qOshB4oVEPCNJRKJ3MdWvHw_JmWW9DQjC3Tc3bBFS5yhecjTxFlbSxSymYYPBrmyW-eCjPs5CWULP6x4HamgaeNlLdDmd9fGKmfeGnBdZ_s3ej4i66ckvhf588a9i4dAj4CYuBMl4tWjcEEzJpt5y4FMVPK10xXyX7743Sobo-CKH-1ZY1dMVAuCWVerL_fVl3QRzuijxOeH1ohiTv8oL-QbvToZhlRiPeVahCBcEYAHqANYVO8h75vXIpZ_EBjA3_K7HIeTa3I2weucUAbf9NrmImj489b_wpXfJtKhEugU68DgG1JCBLRcL5FaB2kX3ON2gW6admwPZegQGQbgXz_IPfeT3geXYMSocMkeoYkgBPyfyl7nrFRFzyflk1PdV5BvysjCS5AErjr1MCmnSkGMR0hl_gfxp7KhDhEP-qRMozeb2yBkcf08Q81H2vqBm_ukgfQYrBq-76EIYH1DpJUYnwiolw7KaCCSjv5bxuiFZ9jTCPb1kfV_agbmCMjCiup4mCj7wLydae2kcCwZ14iJZplsF1lIVQcjerLvkNno=",
+    "price": 29800,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "Solgar, 서브링구얼 비타민B12, 1,000mcg, 너겟 250개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7997515308&itemId=1065104347&vendorItemId=96377431291&traceid=V0-153-6d7e0ac065fe7490&requestid=20261208121356978114058817&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/GRz78DjusIVC51gtGQEMjuFvppF6-8KPXWLDnhz1n9HRoBKdVLOnaayIbTDVFy4WqG4uLKl4sfPeW_VFDvGYwZhm9-emJANXAOd9RcAVGRBTuTiqshciqWNr_in_O1nnKQFuVShanJtXWO-0CmWGq7FO-j7HscWuKPn3jeH1ouyfThVVp-ODUXnUS9IHWRwGNLvOZNlJtK0zHDsW7u4blpHc0_pee_C3uU6pZ5K_8FHn0fzXWkm-m3rA1MVS9SSIcH_CMmEzhT0xrrmSVuIiHoxTMWLf6B6SE-WXcHNkOw3CpfuoOdMAi-FEByeLS5d05two3HYA174ZitDbamygu_cbBIGEO3wof7e2NTCxL28z99pDS21mEYpVf_umN-M5kotnCL8argyyQqIKdbtdivRFpyVk36oLIp-CA1tcC0LZZZ1wa-EttuUl8apgoGGMy1ExQV7Ad0r8Q5_olq9ruiU9FyvOLUSDkpdHiFqBatG8lMfHWpwbKbau3tjmX34jONfLe7Gmo59Madf7mORvCpIAuwf1QAg_lk7TP1BwaVGZ9ATXdN-MGGItl2g=",
+    "price": 35000,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "비타민 B12(메틸코발라민) 1000mcg, 120캡슐, 비타민 B12 보충제, 에너지 대사 보조제",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8853172952&itemId=28238781152&vendorItemId=95827505379&traceid=V0-153-5cc2dbfa0ebdeadf&requestid=20261208121357452313751262&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/5D22EY9AF2PIOJZ55Cn4w1uY6ctXOH6egR_m3DJKRx7O_KEpCF6OZXehiHBLo7ttaN7ql8Mccg65pF0C6WIABvJdKxRWvNOeGNQiepdHuiAg7Gx43D4kFSDZIiDfMvRfhQ0DexcoOv25azSXNKf3kibec76a36UA1KCevdMx3__556a-Gjspaizy1BCK9UkG4umdOzmuluxdHN7QkhMrxDxaM-P9mUYcmSn_6RQTUldJXINdKFVzrT9GT_8IKm5AlXh-SWgE8ALokKvgMpIfe94klBTw6F4ZAGmLAat8-6BK41s-4YokrqVu5acQINzPjEscSo_wJ4uohzx1ZmloAoy942YyQ20ktr5Pbr4dnNL85Ur_FxABVhgoGV81DxRw6bMtlMxVKaxqEnIRReDrcWmbtSIh5ttKzxi8HIwK2phdfdnQTw06Sqa_dpxHfK405bWBEHQ_hGJm3Z0tWcGSAUoftCg7MshO5YyHU_jF9E0mV7zyHSUFczMAylDu0D5rJrPC7eoDz11PyisRzuqU2Lku_CATMSEZD6NJTRHvXCReglPMCsMK-pi7Vm9xzfv3pj15sZZrg37N1pFl748XS2-Gi6Ok7vfY0k4=",
+    "price": 16100,
+    "rocket": false,
+    "src": "search:시아노코발라민 1000"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "비타민B12",
+   "하루 500~1000µg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "1000|1,000|500"
+   ],
+   "any": [
+    "B12|비타민 ?B ?12|코발라민"
+   ],
+   "not": "어린이|키즈|B ?콤플렉스|종합|엽산|폴레이트|효모|5000|5,000|2500|10000|에너지 파우더|기분|증진"
+  }
+ },
+ "carnitine-centenarian-muscle-story": {
+  "title": "L-카르니틴 제품",
+  "point": "연구에서 100세 넘은 노인들은 L-카르니틴을 하루 2g(2,000mg) 먹었습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "L-카르니틴",
+    "rx": "L-?카르니틴|카르니틴"
+   },
+   {
+    "k": "하루 양",
+    "v": "2g(2,000mg)",
+    "rx": "2000|2,000"
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 L-카르니틴 1000 mg 타블렛, 100정, 1개",
+    "url": "https://link.coupang.com/a/fpmddNyVe8",
+    "brand": "나우푸드",
+    "form": "타블렛",
+    "src": "list:L-카르니틴"
+   },
+   {
+    "name": "뉴트리코스트 L-카르니틴 타르트레이트 1000mg 캡슐, 240정, 1개",
+    "url": "https://link.coupang.com/a/fpme71CI7E",
+    "brand": "뉴트리코스트",
+    "form": "캡슐",
+    "src": "list:L-카르니틴"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "L-카르니틴",
+   "하루 2g"
+  ],
+  "rule": {
+   "queries": [
+    "L-카르니틴"
+   ],
+   "all": [],
+   "any": [
+    "L-?카르니틴|L 카르니틴"
+   ],
+   "not": "다이어트|체지방|커피|음료|아세틸|아르기닌|72000"
+  }
+ },
+ "toothbrush-powered-plaque-story": {
+  "title": "회전·진동형 전동칫솔",
+  "point": "연구 56개를 모은 결과, 3개월 넘게 쓴 전동칫솔이 손칫솔보다 치태를 21% 더 줄였고 연구가 가장 많은 것은 회전·진동형이었습니다",
+  "crit": [
+   {
+    "k": "구동 방식",
+    "v": "회전·진동형",
+    "rx": "회전|오랄비|iO|바이탈리티"
+   },
+   {
+    "k": "기간",
+    "v": "3개월 넘게 꾸준히",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "엑스트닉 5단계 맞춤회전 전동 칫솔, 1개, SXT157",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9804800428&itemId=29361247344&vendorItemId=96273954176&traceid=V0-153-9d88e089f496e169&clickBeacon=b423aa20-f2b3-11f1-8431-a45d88fa4d02%7E3&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/dsd3ifA8iPh9Yq-QdtIamy6auIwvli7riG5KdQc__ZwV96xOd_l4Vt26BHGZ47QYb9OZsgeXlzpYF6iJXENzD8FAttpQDQbFHFWQFnaeuI8CxW2kO1glYk59R5auYIJ0psz2eJogO01JJmLf5tDLukQ7zrXLP67NEcBsNsx6d2_RHlSAZPuelOZgUUvM-scGHJGnD83KdYU1JXgAxTdUyZGG4Y6gURQhCwcQEDqWMSzCSR-8s7s-7PWY8K46kLyC51nOStJPlcuyXGC9024TTUr1ZSu7uMIJe0oghh0gcI5VxHVXk7c746yyKWb36SrmJwnC1CWrn-_279EqJvNCA3TtMFh8i5qqFZRsoIYaK9XSY72_40QXxZ5k3PZpULqiKUUIkqyfQzXKWXvClRTaqh4VzpabYT6TDGxMwV0okRz6AGOWmvC2ZL8wbJk2HZqfMWnwscIxt0JpFQsJ-2gXjVVJvnGTiXNiiKDgK1OqVpb7kHYCQpQqnv2UksshJ5Ifs6e8OMMt0TtcwuYdU4BzJ_JICa0ev0WZCl2A9Q_W7o8=",
+    "price": 62000,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "오랄비 ULTIMATE 전동칫솔, iO10, 코스믹블랙, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9680723441&itemId=28947987484&vendorItemId=95728227731&traceid=V0-153-fad1d39d08777956&clickBeacon=b423d130-f2b3-11f1-990a-d291ccbc14fe%7E3&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/j_agtDMTkhId5c16j4LauWuw70CuvWKCJoIqfgG0RqeTAmGh1AQmhKVet1ojcGLIeoWBymecWWwwynx5tfjWFClUC32YgKzS3thtnPnl4YFSrXOyvtLrooOWMZFT_DVf052V4KRpcGlr4BXtmc4SUkvGpV4lRsYwLQ6Sjz5Z4BHCBu44A1mDiQ3k5C8rs6fODrLJ6bipFOacOw-HRkO6q97hnJ79e_FP6nMAkIgCyiU1Av3jO_IaCjfqYY3TvI3sGgRh-MPmh9ZbvMKa5aIzjtiQm2WDF9f8BndcufyLrvG-QFzaKds5pF5tgL79FEwYhdwiti0ZYGF5ppHXuUcrUzaTsyPSZWm1H5AXEoVKiBqgHsdukEBLqzrYZFtGaGGFLImSCzfyzgDzh_VFSbAznR1oI8M_k1oVY80JcZPhsD5A2lJHS404jrq5w3NXyvic-mFV5eOtzs0PmFnGFYSYLWXea_-oQld9sD6NsZcNe00zaXXV6ufhbP1VAzzIod7uDQyf0Vf4QrVqpTfN1fTVbA==",
+    "price": 449500,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "오랄비 플라그 제거 전동칫솔, 블랙, 1개, iO2",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9638431440&itemId=28797087902&vendorItemId=95732585910&traceid=V0-153-85faee198233b778&clickBeacon=b423d130-f2b3-11f1-93fb-d6af21896e6d%7E3&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/zwOsfQR5xrc-R6QXz3ZGKKbpqTcwTEYTM7mSMaYMA2pJZocdyza1xSRuJsahEVdhsTVaiyt8BqBdiUByoC04ZGopJmkU-ET52JfCN50fEAmqQ_QSWZRnbx2WQk92wHx91XFFTNyE_lmKRLkNZxkcXDNmOZjwDvcI5PwbxxR4UYrHUloICJ5bcmQKFR-VTba61vqk40sUG-tlZh71ht0pXEt6E7k2Lc-Vk2SPe58MJ7hTUI9JfCriRLNqXGaxwu2gldO9XH3SD2zAymFfMMHRwviGZD1hVevLSRTsDlafLPvNLAFV7K3QIhH8ijLDilYfWR81rWsRAIz76VzDWiUCF8h1V9Ks-lrpV31C1NgpfxdfdbZzCOqRk01ZLj_lS3x3ZTeDTMORhHBuLqJFe40WVICguO7mkPTnfDNRux95g6B3-E7_lTJUxnXOfXPGV-8N-MjdfwbtC_VxfhInZQ6nNXFLI8MBVM3sBX2x1cu2MZ-62MAcgsk_BmuYon1TobdnLZSwGhjTDMV-UYO1AvrVLvY=",
+    "price": 81330,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "비트베이 R1 회전형 전동칫솔 진동칫솔 칫솔모8개, 1개, 블랙, R1",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8551107416&itemId=24684294553&vendorItemId=91695039391&traceid=V0-153-aa379891c95bd78f&clickBeacon=b423d130-f2b3-11f1-af2f-b8fb9ab193c2%7E3&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/kHJGjClJ7GPMDdGPkKNW8d0UPvB-nwMnSeZOtfhVRqPdkzeNkAnxbYNGkOqTrZRHxfq0UXNXYhgHk0RJdDd5dGo-mPNT3vzhy-jqjqzKLfk27bpDhjDol0KYL6kGOeYlvoG0Z_5O7ot3ybQFY9XDhXenEkxAd7vhw8PaWNwoD-9FkwTlvtv5SS4TQ661wYCFYvdCl0D_JWsfpnEX-5KjmEO1QkWsnj1UkiaD1e4RqCcwhQ9kIrcLwA2azg3SAwLUf42tvUr6Gh5p7zwq8Kk4Jn6EGw2pDc124sFHhpSSZcGAyMA0o6iFaA_GaWAWvT48je0Z95TwKfWcW-svyD-EG4jxjhoNsvDSmXD0PnnEt2Kl9I9zEJGzzrCc0cc7SNHewQf2DEL7cve_Q1_LWH1nb8WN6HbeFVTEGnoqEdrtgOvR5PVPp3hSwyqeMbeQwvG8k0ZZGUSN6BGsoMIDK05HyTO09neXIdo_FcAcXDRFul47wVf7wAiqbstThARsiPcNawqc0NGVgsPP2arCKOKiDilTs8EqExEy62QEovfTNPDf",
+    "price": 44900,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "오랄비 바이탈리티 프로 초미세모 듀얼핸들 전동칫솔 2종 세트, 블랙, 화이트, 1세트, D103",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9637213178&itemId=28792610514&vendorItemId=95728227727&traceid=V0-153-f38d063cc9eb63cb&clickBeacon=b423d130-f2b3-11f1-a9b7-f0db0d2353f4%7E3&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Ks_BOQpHeY3FF_PkKlHNKKjD0A6rNS8U3-YqB6Zal7HdsRN-ljJTcDqx7jMXqIuNZ0JViDKpDRbQPKuXlGzuNUPbPBpncMM28xN6NS054oRbiBHo8tNCDwI3HRVtaeSBAOS2NECaZLsB3Velo92eEL6rRm3Dt_jurpsmIERI7Ds3vBts_7HVZh_Y0s_wtDA1OUEUbRrom9lfxuH82QdCYhThPZVmN2w8cfUuOH0rQK8UQb9hGRDgZW-G-xp9EIS-zaLXpTjsllRSZdqiZIrBYM6VQfNYZ1iONAOY1tM29IwY7U6WkH-Ea8gNXqzPzP5eMmwVhE0n_sC5H11LNDMlf9BnTaXp2PpRd9Vn741XrSVI8yU0yH31aFZloCY6vUtypNpmV5epsQyNgqKipSXC66ZtJVQTW5g9MOJG7C2rzeIjSg2xd0n9XFq3cYPtECmVN-u78y3GFoPu-zm4AWZAmLXgqvRjeQ0z3X27K2fMzoHGCJd54B3GlNBNlrR7JgTsfVvoOt7iF4w2rHBgKe3plQ==",
+    "price": 95000,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "오랄비 바이탈리티 초미세모 전동칫솔",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8549496709&itemId=17990327512&vendorItemId=85146911087&traceid=V0-153-1fe45ed52cdc2901&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/--8weK0Jsj7he-Sb--oNxk4TN43nP-9bZgKMCx4dp699tICbrHmNWvPD3eKkSLUAxgdIoWDtYVPl4GnIzagVMvRku84o1QEwm3QaPXVPKIduq2nX_syZmZHA_dAgPymI1vSawxWUFYKCaW0xMM6PKylulQxMufGfJSBtVde0Mm3r7DtEVmb1KI0542mIMEBYg6kojtNyEq7ok45EIMliPqrs42NwB-S5EaI_jkRwIea-f8S9PY2mFJ1inU8U_1TykhZ24V5pQOD3WZOZ7VZqqxG88uC_IAlf0G-LpOnBoxlSaCpzJQJ4tmCNWxy958e-HwYPGgOn6yhPQIVD_WDNvu5CqtPFACOsUiSeqnvS4TjcMlMaaz8gHD__dP48jLGERhMuKL_ANAhh4EAfrYTK4RraM-yzfYeZm-I9hosyZfLEFVZu1zp4UuV7DM1kgZPiHjLqJe2C3Ozb5kpDPZ9ODlF1cJ6DsRAa2ZaX3IjI2ILPgUBjnw0madMLVLbv4TJwdm3d18cPLp7H0bmB9Pu3ert_c4sqVghwQXzmY0kFN25eXzP9AyBrfuN2",
+    "price": 31160,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "비트베이 R1 회전형 전동칫솔 진동칫솔 칫솔모8개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8551107416&itemId=24684294554&vendorItemId=91695039388&traceid=V0-153-aa379891c95bd78f&requestid=20261208120145933316801756&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/GDok1O1czrINO4gCGOPOvFCPdrtQUNBt0YZAKHKcejmkABwvForHrOW_XU72t9bOI97hVjpC-K_azEvQmspqMXggqr9xh6NH86l_B4GSKir8P9wKDiE4gSf13csRkxTMUVB-PwO-ZFmvr9o3LfyfUfrumu6WYfFJorI-xYHJNbLUdCuGZYWlSpv8YF7wMHmN6_s5Bz2i7Cz3B-gy-yvWmehThH-zo5ul6r1dp1C6z1O3ESxXGJwrKyo6fFYS52Uq7SyIN5Xz8Iyp8ghsYV03dRrVamiwgHEZqy_ORBILqJ-QZFivSLPTaXmDuIdYoUuN4Cy4GjCPUmTbZIlut-lmRpUE3fGGc4TIURTJ2tiKmHI3SxZGzIq4_godEayIiJITjl-GZPOzxnhWM4TdiIdgk6lfoTv4CspD6FPFu4xCe0ox-6icz2bpzYgT_V14klQ3MXOYiJu0W8OJMeoFTOqPYLOtYNdukLja5dv3bCb2NTdpdE-RdEbNUO2QrCeNPNWHP9J95WG7K9U2ioOnVkc2rLJnT_GCEE6ZI0tcPTlr5iuhyJf0m8RHIF06tUM=",
+    "price": 37400,
+    "rocket": true,
+    "src": "device:회전 전동칫솔"
+   },
+   {
+    "name": "오랄비 iO7 전동칫솔, 3758, 블랙, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6260519997&itemId=17993159533&vendorItemId=85149658171&traceid=V0-153-50d78b68a34982c1&clickBeacon=b45875c0-f2b3-11f1-a855-516443961ad5%7E3&requestid=20261208120146373313753836&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/9xmCIkXFOg3LhlYX9ypIEMtYMUH3oYI9IG1mMdEIhVVwBHmzMI6b1TDU3b7qNwdH7qDjJeT4-HOp3MQjchkJRfWAztm7t_5D-YoUvYxC_Lxt8Y0bIHEUvuaNDVmEj4Crr5cxChf7OY05onka9MA2D34eFNG-aux0mBSMn7QQEXpAkx7XdS0QhGuQ1Rj_gryeqmpwfTayJgyp2CVg-ZhPqXz0SrKajGJrnkTl22qrGM43tNe0D-2-YsgzJXo1c74uTXa4_ljF2-suL6dwNcRzf22FCG_9FLR78PNUTUNNpEh1ymIQ8sVMddiHBXjet7tEm3iXDMz0CxbJePpo0jjD2aBhtbwJYufgnbBhTxfSJ-Ulg691OFaqmGJlb-9I7IL-4sCdylKWgFXrg9PQ5Cm3y5k2VBN0zYCqMuOKdC0-cgaqPB8VxSF38bcoq2mBAU2bMSb2MKReWJQJ1lORbtm7lf6cwnKF0hhGTRb8YbjGe5o2zxdBG2pSTcfZlWLMC_EvL8U-PyN6oux8E9u0gTnL-g==",
+    "price": 265000,
+    "rocket": true,
+    "src": "device:오랄비 전동칫솔"
+   }
+  ],
+  "guide": null,
+  "og": [
+   "전동칫솔",
+   "3개월 넘게"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "전동 ?칫솔"
+   ],
+   "not": "어린이|키즈|유아|칫솔모만|리필"
+  },
+  "kind": "life",
+  "kw": "전동칫솔"
  }
 }
