@@ -3320,6 +3320,14 @@
     "price": 79000,
     "rocket": false,
     "src": "search:메틸폴레이트"
+   },
+   {
+    "name": "싸이언티픽 액티브 활성 엽산 600mg 30캡슐 / 4개 596426",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9868038712&itemId=29560069913&vendorItemId=96465207040&traceid=V0-153-191baeec77533a08&requestid=20261210014203783314118847&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Gc9BXs6_A2SIo1F-Gcevgm-GIgtGvDByNjd6ce_kt_DjinUt2vQt1DpyBleAW39fo0Z9hRYs7cpdQ-2PeYMj97yBzaQ8THL5ixNCRExVJWH0PkFO8BAXBfbt6wZyJ-qF_spkRn5RDuk--utg28iQF-tiL-uL2FLmq27Nuh7xZNwIHEM_Z-XG2oaMho3GNf9yaihlb1pjbJ7BZBUBGJewutLtV1XYPmWxJiyvc425mgnLgjEmf7bpO9MgwDcQIMw9Sw_EcUy-na1FiEApqqgIOqe4whW5hKnqfUlA-yiIEexCsSLo0mhI-sqLoybbBn9i56cx9b4SxLZrsizNbmNvEPf-qjnyHrVosPlH47TFqd7lQsbCC6-SY5KgUifLkAUNKOtp3YWfUNZ53WmcTu7vVVWsAwI-aGVIEHwcicVQ9nisD4Z07KBbKWXd620iSLIy7M-IgBIWYMLaTH1GH6FOEcko1Mzkt9pMyfdFJeudFSppFlwwAbPm64JD97A1dGSOywBVEzCZV_8kcW8eurDVTJ4OiFqi93DUT7lb6cjzgxaq7kzpig==",
+    "price": 114200,
+    "rocket": false,
+    "src": "search:활성엽산 캡슐"
    }
   ],
   "guide": null,
@@ -3342,7 +3350,8 @@
    "not": "5mg|이노시톨",
    "done": [
     "메틸폴레이트",
-    "활성 엽산 5-MTHF"
+    "활성 엽산 5-MTHF",
+    "활성엽산 캡슐"
    ]
   }
  },
