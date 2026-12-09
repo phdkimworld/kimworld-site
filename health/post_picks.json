@@ -9449,5 +9449,132 @@
   },
   "kind": "tool",
   "kw": "크레아틴 모노하이드레이트 하루 5g 제품"
+ },
+ "theanine-400-focus-cut": {
+  "title": "L-테아닌 단일 제품",
+  "point": "연구에서는 L-테아닌 하루 400mg을 28일 동안 먹었습니다",
+  "crit": [
+   {
+    "k": "L-테아닌 단일 원료",
+    "v": "1일 섭취량당 mg 표기",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 L-테아닌 200mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9412547049&itemId=11431437027&vendorItemId=3272558772&traceid=V0-153-c1ef3e15a5361188&requestid=20261208220850246234833238&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/9inkcRNqSjgSUpyx9lEqT5oIWABj4J9vZc-a1c89sw23mefrkiIIj-3GFwO4v6Wg_YB0B4hm8sdyY0ulEpAMpKsew0E3Zk5XCnbgH6VMmvU8fqh2bgmJt9E9R-mT-Kj1lxSz7wMCH99usIdPeAtRnr_M20u1s-y-Sh8wveCN_0eq9RWztNf9bUOnxSdBRhps5O2dHjBX3GKlp_Mt0j9prWfIIOoRzLSLfni6kwzq34XdHVlxfoacXKdSdVgCILapioyDxFVEJHd5YCIHXRpbhZVbvHnA0fbRalS54GCT4bWLFlcwkwt2XLHli3V4MMPIkVX5l-ZT7-ausKpf58R3allS5rYcsgzvugSCzJv7Xn_37EA_7X4F-qr60Z4ldwsovRopKvsmkCjV42K3uRlinORnYESaD-BZdlK2SKBPCxBKV2S82EumNwjLb85x187s6kW6V_Xen4tuFhSm7Sg2uc_KKUYgVShDXX1wk6-t2MKTm0TQHfv4wd_BHdX8cRIOgkjcX-JVNwKDihttuAoRdSYNoP2xswtipNYQwn5Q_8saVIjaLUPBhbg=",
+    "price": 25180,
+    "rocket": false,
+    "src": "device:지아잔틴 고함량"
+   },
+   {
+    "name": "라이프익스텐션 L-테아닌 100mg 베지테리안 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8Z6ukvcZM",
+    "brand": "라이프익스텐션",
+    "form": "베지 캡슐",
+    "src": "list:L-테아닌"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "테아닌",
+   "하루 400mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "테아닌|theanine"
+   ],
+   "not": "카페인|caffeine|혼합|복합|멜라토닌|마그네슘|GABA|가바|효능|효과|수면 ?보조|반려|강아지|3in1|트립토판|HTP"
+  },
+  "kind": "tool",
+  "kw": "L-테아닌 단일 제품"
+ },
+ "tallow-ldl-cut": {
+  "title": "우지(소기름) 요리용 기름",
+  "point": "원재료명에 우지(소기름) 한 가지만 적힌 요리용 기름",
+  "crit": [
+   {
+    "k": "원재료 우지(소기름) 단일",
+    "v": "1회 제공량 g 표기",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "두태기름 해썹(HACCP)인증 국산 프리미엄 우지100%",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8833306244&itemId=25740175031&vendorItemId=91434981759&traceid=V0-153-884c5cf3c1175f2a&requestid=20261208030618354114051178&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/9ZMz6RWuQX7NKIlw9Sdg6yOCmck2kZjTvIfijCWEY7zXevpiFoPZZ5QYRTcG2IBuZ9DHk6VEkcc_hswmFaNviju_gKQoGyFsnLvlH224ZeY6N2OoN3tV3eNN7rz_LlhZwFdF9ScZp_8qwf0vpTw9YhUMDqGqpS9xTtf6GwNpzdA4Mr0FC8inPt42fWOkDpgfX5A2KxqxEnxGI_si6h8yZ9DzXK9t92aKVczqXZ1pq25aAYRHG5yirk9LN8OT742OMBpsOCMsr8wpmxoIb2PiAZsm-JJXzjHNJazUwdRHF67H4TuCD1OmLaJY_tNAms5sTAqyvKg4Xsa6Oj3DOiiqrJt_HzwB5Xbte5yHjP9lNY-i_jVUkhmtfOFXG9_MCF3CDaqCnMlRtnq8ZMGH0x2TuxGPlYSlQOApxSusF_7Vk5mzZOivA-Ztuj2UZ9fchsg9nyNrJq5BeFK6fX9KPOE821qa7RfOvoUd-PuodQdJLjWHSxymb6t_jKKzntW3uFD_t_TMCzfsLopojERmjMWCLevWKOD913OmlUUXE4ogbeROW_QiUFWHFY3r2w==",
+    "price": 13360,
+    "rocket": false,
+    "src": "search:우지 소기름"
+   },
+   {
+    "name": "공산푸드 국산 눈꽃두태 800g HACCP인증 프리미엄 우지 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9187649364&itemId=27105809524&vendorItemId=94073937453&traceid=V0-153-29ae3e8670ad50dd&requestid=20261208030618354114051178&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/iHYSWKyRLkae_8h3iINRBrh58TgXfuYNMg8kF52wyYe6lDEv2orDKwn59AH_M6C18xVX_lULku-XeRGhJWAjV1R8S56va-JAn9EB6OvtDUUbVcuOsXkTrmr-GHub2af953webv40iGIuwoYw_hwNASfRK0rD9vfyqx4O0HtQdSczzbndsrhrzUVlrD_WWu5vLsYggtIGBjr0OBal-uNA7EpoGdl-r5HvOLNJGFSPq4sbnnXwPX1D7L4lR_MrDHwEwrrEg94sOzf1OPn2JaIuDJg8s2il6OrcJ6o0Hft9UV6uY1SH2LvH56qoZYktosPtZuQ0TKBB9_xkrCy3v9beBisXDfMPtyu1--YTBYYLtqK9z420YSRv5de2BdpEvbqqv95OoWGuet774E8JmdwrZpetFlJr-XEd7pYiuT0RgkT3kDom3jMyR6OZSI_qcQZ2uTG7YveHgrDXIVg6e-aj3-tPvky19GLVPuU4ta-ZjYZ6VttlYM-QZsoyEp2gSVZaNHAOO5y9IlLZhrajAKS47RTB87sp6X9852W16bnf7Fe_lKu3pmh7MvXH_XSTP49eM-5S2w==",
+    "price": 18780,
+    "rocket": false,
+    "src": "search:우지 소기름"
+   },
+   {
+    "name": "[소기름 우지] 목초우 탤로팝 170g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9165919826&itemId=27005850064&vendorItemId=93974529509&traceid=V0-153-bc86ccfdec2d9ff4&requestid=20261208030618937234832386&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/ZaPhWrOjiCYWXTzNZSh-rD0u8bU36D3lcebfpWAXfbcREKEHH_Ill7qth9UZFcgmN2e0rD2JuBz7QSeHSERJXiOI5FeUDw7fmttYMVyJbfMbJBTZodyAWXi0586Uedtdf8qoWzFMRZOvt1pqzMxLenTMwGnKP2ZIegbYElnFTmtP5Rpa2Wa-f1AouvkMLqdYqGpKfn1U1L7f4Yyy58-7nzGc7yUkPCo_n2UjbVcz8x9ca0wq5O3UeIvMSfkL6QGGfp8dgqgYZjleApw-CmjLXA2KJ8RxBnSB61zwgDFkq87FGhzc0kzAODuaRroBJ2e36bjFhzlWtmfxdX3dQGH0ZmRAEwj-wtH5gRmGK_5GZ593h-ZqjjSRF9MG9Cez1st6S8AmdmPkZ6KnNdQ8BF1yB4x2nyXBJTGe4ceqHL7pDVJw8B-X60mmVq0NSwgEUXBMBdWela16MckS-4ZHOzgQD9IiMQbysdUZdkKoDqADrM23Nh6smLAIDfwYnJIQXPMkdYhQeJS-s2H8suNhiEqZIoRDgnFKlUoiG1dRvG7VKl51WqyLcKLN",
+    "price": 23900,
+    "rocket": false,
+    "src": "search:비프 탈로우"
+   },
+   {
+    "name": "[오늘출발] 한우 소지방 소기름 두태기름 1kg(500gx2ea) 뉴스공장 우시산한우 냉동",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9442044114&itemId=28084657341&vendorItemId=77049843940&traceid=V0-153-c8d6018c035e49d6&requestid=20261208030618354114051178&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/lD6pDtYHrkrBf0J1lKbutTN5iutcMthcvDBHP1KpLJQJUJCH_08H7d1ycKgAqSLZwsaI-2I_yOvAI4SGpGMzMRx1EL8Czwatv3_GsTkykZjZG9VP2RDtp--6D3NQGo2aG_jVdo3taEvyDb_VHKnFhVFDQNz1HrneLexXLAoaEdojxnoVS85kieyH1arskVgCb40gWpEf35-63_1muBRdNlptFEGIpgm6kjCRfk_PZZ04ijxVgiINi2KKULOQujkQAryHnXeUp9bXuTTpKo_cJEKGtiVv66xEbPFcK3ImpBQ3BV7ZCnObNK5sTl5acEBLYgsFS9I9chUfDRqbsAJKATbHqoTv0u-kdBekyw6WcVeJho-YVT1sLAFxPk2FqxuqR8yGAqR0fPx_wKJw5HgIsWcpADNHcf-iCDMX6-MqTV6e7s1fMhIVo_5GMi6dtdIiLqQAg5PRS_oZJJYyiwQoacrFA9cOkgYaFjZaHxa8pbbmZG3De94XwY9xXfJaodZUOlNDfgvTI7MvJ7TwQWhiF3hAfOuZ7WviTtlKGJ8_eFHbpF_8m-sBxAYTTQ==",
+    "price": 8300,
+    "rocket": false,
+    "src": "search:우지 소기름"
+   },
+   {
+    "name": "오뚜기 우지",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7045698083&itemId=17435864270&vendorItemId=84604721454&traceid=V0-153-88938a2f970cd110&requestid=20261208030618354114051178&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/JMzOMhBNvKS8zeJOJHxnoy2GJsWym8UocNtUidLkcIISdI2pB9kqgeygTcrCBh4Qq3GMvPqteBftbNs_e_yAd1I8M6kMjLAHeSqiFHPzL1gKucL0PcY1zsd-hkXmHnLkY_aG2M8tieniO_nHu8aoFkrMeio9JdXm17qxjMMze_teNbAUQYJx_XKLR-N1JYD5iS32LIObtB6BSGnUlGBB_PPDKcST2iuOSD6o7Qdw3ttfBpCe2_Beoe_spo2Nazi-R6pLBycQVz2KHGQlEctYnMysWTo8liJJgVP2hdMOB6XxuyEA6xtI1OeJXFuzfbDuWCRYKsTfu4mGkcQdw3-bSNxoV5qS_eLZhvUwczUQro9454_WjQeEi2L47amJ7XfCO_10_tSmlw-m2Ez2vrMPw2SWJJfgGhjdk00AONtfCMBp_3ErSOFYjFJebGEIMi0jL47wQVLvltvSo6DEeqg23vg0LALMWDQTPIGY3SqHVdkyE4MbaiQlHCjAezC1VbJiARHDgXG36KaE5oO8jxNnzRgpRaZpEoE22Vn-",
+    "price": 86890,
+    "rocket": true,
+    "src": "search:우지 소기름"
+   },
+   {
+    "name": "[승혜축산] 한우 지방(우지) 1kg 소기름 소지방 차돌지방",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9652781862&itemId=28852420563&vendorItemId=95786179900&traceid=V0-153-522a3d7242d51bdc&requestid=20261208030618354114051178&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/uxexNT4Wh-GoOvryu5XwXt1xvJ3SxEx9fMhT-kIw8gy3JM4OeMMROQRxfEa-_yL6MbJdVse_KHh0lW5c71_m8CwY9iYVzrwhz3908WxN8YDssz2SuPH536H3xO2Pdsd1n0fE6CEKiyEh3IYe_TjTchUM68_Cwftuje5jltLAEPHgDhkfqgrgZuAXlRSAGWOUTWMvpk3Py3t5crFSXmGmQ9NLk7JzAi3j1J4UM1b7NsFw8CFngi-u19XNnbsG1akTgfqvAuzYDEBvvo_WEpVbrsrOrGjtBq3tSkc7m4-65z6xrjubYeBzpbKMBfagK_Y3xAA_aWbpeacKxKAicoIbis13MIDkPtiXTYylAd-LfdSYNShD1eC1m6Rq_zokabOuIJcr_G2u-y1BbvEKFl9RCy9OMhOUKedmsGFOwv1C-NFshoEOe2E1R0rgV3yfXtMXdx2eNtMqkMZb_uY-tbDcWDf_loHVNWj_hB_T9L2zqbwpqfdkDbcXXxcbrVw9txHiPAqqCi_GA96icZM1TyUWGhYyEoLmpZ6fIIT_RWfd_JN8McjcAqoUGqTHZrs=",
+    "price": 3800,
+    "rocket": false,
+    "src": "search:우지 소기름"
+   },
+   {
+    "name": "홀푸드마켓 쿠킹 오일 소기름 Grass-fed Beef Tallow 자연방목 소 기름",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8638387204&itemId=25066468486&vendorItemId=94621109127&traceid=V0-153-cdff4317958a7b9e&requestid=20261208030618937234832386&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/PKbB7c_nonsaH92hPOZAWSC6qHgwWJckxq_YR5_3nSIUQcmDytJ_igQJaCZfc-zDzWVb9uJ-GfuuSpuwDlH9QwgCgNsLFgN9ri73p__nIgiLOtmLcf3xo26MG-zMmgSvW8I1zCJxqyf5DrWz_xa-6yFxAtS8_6j_MIHBv_I5kzzvqdrMZT9btwqIWiTR12FXobviQRV6bJKwltzThSoIl5vxlq4TA3OVcYK7VZOwSBkDRCsvERVWwXGRXPo1-irBOYZ29_yoOnrSnfe8l764GqTIXs9MVWVkwGSkb6QWPLqKx2Aa3K1-gsrRM_HE_irXwuWEKTu2VBianiP5WA7b5il6-_rV1Tn1vP_MjxK0of_oqTlXLqSOK3RY87jUs7wTMg8cb7umfa9iH7fOANwbGv4vbMzyyAC8OMbxsRS2nbPzRKTJvv9Xl3xCBf2MUfWOwB9IRiW29MzXgecMbJ554z_P77oL2bBWl6OanmximqVUtpDTl_pAJcaTSELEymUeYgvl8Eqkju20KrSEhVhz2zvqzxWJodjBE8sdB-JAM8BPT3xiJI6L-A==",
+    "price": 28330,
+    "rocket": false,
+    "src": "search:비프 탈로우"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "소기름",
+   "버터보다?"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "우지|소기름|탈로우|탤로|tallow|두태기름"
+   ],
+   "not": "다짐육|삼겹|양지|비누|캔들|화장품|크림|밤|반려|강아지|버터|칩|토르티야|과자|팝콘"
+  }
  }
 }
