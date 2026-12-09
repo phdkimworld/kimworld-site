@@ -7029,6 +7029,14 @@
     "brand": "스포츠리서치",
     "form": "베지 소프트젤",
     "src": "list:루테인"
+   },
+   {
+    "name": "비타코스모엑스 루테인 & 제아잔틴 빌베리 포함 445mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8413009372&itemId=24818840227&vendorItemId=94704882739&traceid=V0-153-e6db4e4ad36764ed&requestid=20261209114156255040581788&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/0VY-vCBHS0Ht9sUm0ahVGtYuee6SxlGY02Bc_kvcRQJa8qgg7_w1i5Q8cEhzvZFCTAoRo-lu23_NHuxSOJB0lTeoClTlmsoxD8bAZ2Zm95M3UnRf1uqjyXDkiq81PDmeOLFm_HTMDRC38coTY9j_R4UbhHWWIOo3sfV-577QOERRBs70hlZ-wU7vBtKFpNs1Lmblqh9tt0qAWmX-wFCO-aqvMh7-9ZXuFFElmanYBy0WbDVFkF-3CesmzVgMuqQI-hItdRMGrLkTkKbdlZTVttQpdx32VNWSSuw-cXO_wtn4kyjnu5RzEbUzRcTWo2ludXh3fwKKS4vNH5V83RkZF-0vj22GlQhifZ0KTMawJgeusUQtNLNrNOQWCi4TIFE154sZExoyoHqWKCAs0Z61a3quiwQQwUWlFLTJZtJMeO_Lbf6dy4BDxiwClNy5j3ySN6xfGWJ5F9zT4c2FDmcJSfaqJwJsTemlul0-BJceRJ2FIuvPXwjAldYLTwL_OP0SdcgHqv0m_FSh31WXBxihhFz9PWrhWd6_WkEW-XVPZoNOcWylpIU=",
+    "price": 23640,
+    "rocket": false,
+    "src": "search:루테인 지아잔틴"
    }
   ],
   "guide": null,
@@ -7046,7 +7054,10 @@
    "any": [
     "지아잔틴|제아잔틴"
    ],
-   "not": ""
+   "not": "",
+   "done": [
+    "루테인 지아잔틴"
+   ]
   }
  },
  "iron-ferritin50-12wk-women-story": {
