@@ -78,7 +78,19 @@ def repost_conv(log):
     if not body or "http" in body or len(body) > 500 or bad:
         print(f"::error::인용 글 형식 위반(요약만·링크 없음·500자·존댓말·AI어체) — {bad}"); return None
     qid = pub(body, quote=d["root"])  # 요약 본문 + 옛 원글 인용 = 피드에 새 글로 뜸
-    return {"kind": "repost_conv", "mode": "quote", "key": d["root"], "slug": slug, "id": qid}
+    # 12-09 운영자 "알아서 반영"(독립 수익성 평가: 링크 없는 리포스트는 몰로 가는 길이 없음) → 7일 A/B:
+    #   한국 날짜가 홀수인 날만 인용 글 아래에 맞춤 페이지 링크 답글 1개(utm_medium=repost_link). 짝수 날은 링크 없음(12-08 방식).
+    arm = "link" if (now + timedelta(hours=9)).day % 2 == 1 else "nolink"
+    rid = None
+    if arm == "link":
+        from threads_health_post import pub_retry
+        u = f"https://health.drkimworld.com/p/{slug}/?utm_source=threads&utm_medium=repost_link&utm_campaign={slug}"
+        try:
+            rid = pub_retry(f"연구 기준에 맞는 제품은 여기에 모아 두었습니다.\n{u}", reply_to=qid)
+        except Exception as e:
+            print(f"::warning::링크 답글 실패 {type(e).__name__}")
+    print(f"::notice::repost_conv A/B {arm}")
+    return {"kind": "repost_conv", "mode": "quote", "key": d["root"], "slug": slug, "id": qid, "ab": arm, "link_reply": rid}
 
 
 def main():

@@ -178,7 +178,7 @@ def delete(slug):
     print(f"::notice::지움 {slug}"); return 0
 
 
-DAY_CAP = 24
+DAY_CAP = 12  # 12-09 운영자 "알아서 반영"(독립 수익성 평가: 글 수를 늘려도 조회가 유지되지 않음, 205편 중 81% 클릭 0) → 24 → 12, 7일 뒤 재평가
 
 
 def main():
@@ -195,6 +195,9 @@ def main():
     if n_today >= DAY_CAP:
         print(f"::notice::오늘(KST) 이미 {n_today}편 — 하루 상한 {DAY_CAP}편, 건너뜀"); return 0
     direct = os.environ.get("STORY_JSON", "").strip()
+    # 12-09 하루 12편: 대기열 정시 글은 KST 짝수 시에만(2시간에 하나). 즉시 게시(STORY_JSON)는 시간 상관없음.
+    if not direct and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and (datetime.now(timezone.utc) + timedelta(hours=9)).hour % 2 == 1:
+        print("::notice::KST 홀수 시 — 대기열 글은 짝수 시에만(하루 12편)"); return 0
     if direct:
         try:
             q = [dict({"src": "now"}, **json.loads(direct))]  # 댓글 후속은 story_json 에 src="comment"(hw_threads_story now 가 넣음)
