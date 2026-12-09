@@ -265,5 +265,16 @@
   "link_reply": null,
   "at": "2026-12-09T16:55+00:00",
   "kst_day": "2026-12-10"
+ },
+ {
+  "kind": "repost_conv",
+  "mode": "quote",
+  "key": "17895776718459166",
+  "slug": "prune-50g-100g-6mo-story",
+  "id": "18138344626750622",
+  "ab": "nolink",
+  "link_reply": null,
+  "at": "2026-12-09T18:52+00:00",
+  "kst_day": "2026-12-10"
  }
 ]
