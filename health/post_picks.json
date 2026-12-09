@@ -4507,6 +4507,22 @@
     "brand": "고려은단",
     "form": "정제",
     "src": "list:리포솜 비타민C"
+   },
+   {
+    "name": "뉴트리플레어 2통 리포조말 비타민C 1600mg 180캡슐 리포솜비타민C, 180정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=1649444627&itemId=29475949215&vendorItemId=96463199491&traceid=V0-153-e56723c7c4a65dce&requestid=20261210024201748135800377&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/QtOE4XNN1uLeWVtjQgh5paD-QqTQ8yIUhbalNohlkAw2q7HQiD5laXlTEDPqQDkY7IwdtPGJ5ycyP47C_pzCUhjBMKjb6mJ1WY197kqjYlrWsD5Kn5Gqyg0ie0YHBLrpg1AyuxIzErEyFsrwvukpPAY2tbf1ygOsDdorNGj_tGODrLn7y2ujjWfoymm6-cTlp8zOG8Ga6QVc_z5ftPfY3o4kG4OxusU2EPlEHbN0pyiRZ6iwXtVeW00YjfNmchdn1sdaOOFkFi6VFkDn_scCkHN6g6d7Hmp74N6HAeLnJkufMO8kLsrwPMbx8YBi383KMDhtgFoiwi1WGQ6PfqSPrDnQUYRRtkdggyBos4f-eeZBJg8zlCo3vPYpJzVIJTLJMMyB6oBo83BJ9gvGUWHa7GBRpnOUOar6h2TAL9NZEkj4mhqLcVXAbcPyIqK9HH2H6aTHytTTGbCneQC_gb4E2eawK6lk-XACCGKTfO-AMONUM0rHgziSsQWkhGdWQ0TsltO077hVA6Mv_F9QYjGUc05aI3tJpRq8B1_ugh6ar5jMnObdhsiERnL9",
+    "price": 28730,
+    "rocket": false,
+    "src": "search:리포조말 비타민C"
+   },
+   {
+    "name": "젠와이즈 리포소멀 비타민 C 1500mg 베지테리안 캡슐, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=192148200&itemId=549695035&vendorItemId=4442407649&traceid=V0-153-1ed9b46238870959&clickBeacon=d739b0f0-f3f7-11f1-b8b3-ae3138a4035a%7E3&requestid=20261210024201748135800377&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/SXhN3xSXTYu82iCWSY93TYG0AB-jUW1RXB7-qNybkYb0Cnh1vtyRDEgFEUQ_Y0yc-TSa7v26OcOlZliYbKrlRwtcnqPP6J0Ar5RfQtgJXwb3p5hTaW5hHfOiUgzH4ael1dXDrrVEJTJULpGUXICdk8exS61_tM_LwyVSLzi6xPLQ69HsWfCOaSzEYvayF14-U9QJ2SvQt6iTzqAsxy3yFcKD_G7xZmmwNMbT62aNLVQuAH6_XJxUIpJNU-2Yz5oaxjGrWHqwEgX4nUiH3BTWpGGy2mxF-kzv8ye4DI1rXA6C3XFXXPQ9eni3UWaIkkWG8KnqJbTjQR6iCd5GAJP0TN8of4pchn7aaEkr2ULiRMqp2qbnAVqK6cWDyoiyjxZGM7yKrkE2Vut3oYDs6ySH7NuubFpfPsB5wfka6OF1RSJgBGr0OlphnnfdqO2ilNe0GYYWZCzACyGOUGFoDi_kH1oumklsTSm4J1PF94ngl4TdmrvdKSrEbJbMtrbZLylLj-WytvD2VO1USYwBkm7BPWWT6skEZRq2aKkVC1s=",
+    "price": 35350,
+    "rocket": false,
+    "src": "search:리포조말 비타민C"
    }
   ],
   "guide": null,
@@ -4524,7 +4540,10 @@
    "any": [
     "리포|리포좀|liposom"
    ],
-   "not": "키즈|어린이|강아지|글루타치온"
+   "not": "키즈|어린이|강아지|글루타치온",
+   "done": [
+    "리포조말 비타민C"
+   ]
   }
  },
  "iron-alternate-story": {
