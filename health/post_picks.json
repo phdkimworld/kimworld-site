@@ -4941,6 +4941,22 @@
     "brand": "가든오브라이프",
     "form": "파우더",
     "src": "list:식물성 단백질"
+   },
+   {
+    "name": "프로티원 단백질 쉐이크 곡물맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7737550652&itemId=20808674167&vendorItemId=79037009532&traceid=V0-153-937260e169e042e4&requestid=20261210034204656140402914&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/1IWGy2Uzcasa9o941DfK736W1YwugCvG_mm_jjwyjXkit9OdAbBfq6QDovsvePh0BfUAb2RVjO_hIi_eqgpUS6sUlnKn6lPPkz-E38o8j2Bklbg_Tq8LMIZg9h-G1rBiPp0dv1_aN52Nh1DZP2MD4W3QmT_oNIgPdLNVB4gYwq_0wUQ5Bb74t6TzHQIUnDnn6NDVWwxk8HW_cV6qjgppgIomxYX-_XMjuLsBwx37fk2O1ZFUc8qMdzzcpksxrI9K8K3IbynQTQ2BIS6gXfUdvPrxZayKl6fF6EQosECh1uwBjd_TppdjRG0jrX5xGWr0kfF2CEQrSZf6xmRDolUZIYPy8km8VgWA3Pt5wsKzYeTShyA3dcOEakq0CRfraQv6lSApngLuPVHHvsD9QtXhdkJs4BMkCzp3abR1Q8ykt1eoZE7LFsuZFe4_krkrcl4iKk4xHZjdIn1AY8kE8BiOcjkU7Dv3ZplvQ5MDDPn5h5ekOFnHowPr-L5k8as0pEEYxpHpIG4lB2OGlmUJhpwr4qu-sJC7h1n1rKGV8SvS1HPDeciti9sZCd7Pr3v3BgQrP7chJREGceg-Yr67kT79MVYs",
+    "price": 24690,
+    "rocket": true,
+    "src": "search:단백질 파우더"
+   },
+   {
+    "name": "플라이밀 브라운 17곡미숫가루 고단백 단백질 쉐이크",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7537043284&itemId=23428822892&vendorItemId=93298164916&traceid=V0-153-ee0bda74326d0ac6&requestid=20261210034204656140402914&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/J0pVn63z4-OxbFAQJ-qqDj9No9wEf1VEwKwmy6uXzdKmVkkHk_fREg9WN6FXehwOMLT3nLNLG20cxQjgxHu0f0k8zz86R_EuYcscwZ362oQZxVObYtt2cUkVCAuHczgDlGrH9ltf6pKZvMpq5yPskxGsmwXu6t4WPjX5_14FNqLR6NZeMlyXvH1EsTsmM9Q21XFqhm_fU60c0g3IHubmK9Sl056UTUA8qPWJ69DFdr82Nt7TQC08NB2YcPnn1LFKNf19qWk5DpOGD6Eg8YaRR1OAHFy4pyICj8_IaFSBoHOvWADEdOQmmL4BFpA0haIcH0D0PruyNzt356robOF-_Lz1OaBVrw6B3PhOpK5TZxPQ4PcpOyAG-XeqKXlRoLnzzUByu9nX-NG96VVwvQCWNZ1bmcfKhhverL0mgiiWTudWSr-o7F4YVNnpWyo1CtdEHuxbLo0bk3tYCu9dum4pZAnmr-suL1r4gBafk5DHgcfeVanC2nm1X7ATXV_8ou-eKVQozRhQ1DsdNMMU-jM2b05ciDvNDcwMD7FArk1iRq8kMxc3Y5yct7HLwImgI4D_J-CqsqZ48ud4tf0r888tQqjC",
+    "price": 24900,
+    "rocket": true,
+    "src": "search:단백질 파우더"
    }
   ],
   "guide": null,
@@ -4956,7 +4972,10 @@
    "any": [
     "프로틴|단백질|유청|웨이"
    ],
-   "not": "바|과자|쿠키|강아지|반려|키즈"
+   "not": "바|과자|쿠키|강아지|반려|키즈",
+   "done": [
+    "단백질 파우더"
+   ]
   },
   "kind": "tool",
   "kw": "단백질 파우더"
