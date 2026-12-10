@@ -2355,6 +2355,14 @@
     "brand": "라이프익스텐션",
     "form": "소프트젤",
     "src": "list:비타민D"
+   },
+   {
+    "name": "스완슨 비타민D3 2000IU 50mcg 250캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=2878707&itemId=29502340912&vendorItemId=96152078976&traceid=V0-153-097d713493af97bc&requestid=20261210154151890169409206&token=31850C%7CGM&tcsa-1&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/10emUsMrkzSMnImO1ypETB8KkjAaBydNYkA901GzVu8WlrRsZg0l3-k_M2JDIQOpXEf7G_zZoC2MflrEsvE5Lzcce6Qv-qQ6YVDMnIof6LbuQ3Rz5SvfyIJoQAB4jYS1SW7QAfVOg2sZX_v5ja9dzILds-TEaTZRGLbjpZA7Kz_LaMAFXcT-x8YW1OkJAgcYkQLyrkO5nO2yDPwbyRv4nqriQy6G95GsH7u9ZseMRZdiGTYx5552yMn8DwnNlq-k4reDby5E14JzlLkurWDdt4iZObB99IPFtQH1CNgX8p9AG8YDsvoPBLB4ywg39-c-mrhmsUpr9cLEXr1NE96iMVETCxlSkfX4JQKSrQ4uz-Q8As77j1lIW5e4YZYvy1J1X-eYS34isego0cG-MWCQt5qjkhFo0j6qzr-FeJq0l3GXatb_EG88Ad0y69qRYgptmATPVRou5ZAkoZLwgq_-H_dDiaUURlrqizm9UaELdMEKm5MICG-hsj4f94uA8k3f8dpieir-u_5zT8X5HH1fHFXnLaBqQlA4bDFsGypg2GbQP1-4kMrhh76FuP_8cgYqOilCE0clBHG2DyFPPSYUGKvF_a5LEXfNxOxRkHg_",
+    "price": 268440,
+    "rocket": false,
+    "src": "search:비타민D3 1000IU"
    }
   ],
   "guide": null,
@@ -2370,7 +2378,10 @@
     "D3|콜레칼시페롤|cholecalciferol"
    ],
    "any": [],
-   "not": "K2|강아지|반려|어린이|키즈|드롭스 *베이비|젤리|구미|멀티|프리네이탈|DHA|오메가"
+   "not": "K2|강아지|반려|어린이|키즈|드롭스 *베이비|젤리|구미|멀티|프리네이탈|DHA|오메가",
+   "done": [
+    "비타민D3 1000IU"
+   ]
   },
   "crit": [
    {
