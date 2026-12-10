@@ -64,6 +64,17 @@ def parse(js: dict) -> list[dict]:
     return out
 
 
+def search_query(query: str, access: str, secret: str) -> dict:
+    """미리 만든 쿼리 문자열로 검색 API를 불러 응답 JSON 그대로 — 인코딩 진단용(coupang_search_private.py DIAG)."""
+    req = urllib.request.Request(
+        f"{DOMAIN}{SEARCH_PATH}?{query}",
+        headers={"Authorization": authorization("GET", SEARCH_PATH, query, access, secret, dt.datetime.now(dt.timezone.utc)),
+                 "Content-Type": "application/json;charset=UTF-8"},
+    )
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
 def search(keyword: str, sid: str, limit: int, access: str, secret: str) -> list[dict]:
     query = urllib.parse.urlencode({"keyword": keyword, "limit": limit, "subId": sid})
     req = urllib.request.Request(

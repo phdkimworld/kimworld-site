@@ -12,6 +12,10 @@ on:
       name:
         description: "결과 이름(영문·숫자·-)"
         required: true
+      diag:
+        description: "1 이면 인코딩별 진단(응답 코드·첫 상품 이름만)"
+        required: false
+        default: "0"
 
 permissions:
   contents: read
@@ -30,6 +34,7 @@ jobs:
       OPS_PUSH_TOKEN: ${{ secrets.OPS_PUSH_TOKEN }}
       KEYWORDS: ${{ github.event.inputs.keywords }}
       NAME: ${{ github.event.inputs.name }}
+      DIAG: ${{ github.event.inputs.diag }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Search
