@@ -64,6 +64,27 @@ def parse(js: dict) -> list[dict]:
     return out
 
 
+# 12-11 운영자 "쿠팡 검색 고장 원인 찾아서 고쳐": 쿠팡 검색 API는 검색어에 맞는 파트너스 상품이 없으면 오류 대신
+# 검색어와 무관한 고정 인기 상품(쌀·섬유유연제·세제·사이다·건전지 등)을 돌려준다(진단: 인코딩 3가지 모두 같은 목록,
+# '비타민D'·'유산균'은 정상, '크릴오일'·'krill oil'은 고정 목록). 그 상품을 검색 결과로 쓰지 않도록 거른다.
+_UNIT = re.compile(r"\d[\d,.]*\s*(mg|g|iu|mcg|µg|ml|정|캡슐|개|일|주|개월)?", re.I)
+_GENERIC = {"영양제", "건강기능식품", "보충제", "제품", "추천", "선물", "부모님", "남성", "여성", "중년", "노인", "하루", "고함량", "캡슐", "분말"}
+HEALTH_NAME = re.compile(r"비타민|유산균|프로바이오|오메가|루테인|콜라겐|밀크씨슬|실리마린|마그네슘|칼슘|아연|철분|엽산|코엔자임|큐텐|유비퀴|홍삼|"
+                         r"글루코사민|MSM|보스웰|크릴|크레아틴|단백질|프로틴|멀티|영양|건강|캡슐|소프트젤|타블렛|베지캡|정\b|mg|IU|mcg", re.I)
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"[\s\-·,()\[\]/+]", "", t).lower()
+
+
+def relevant(keyword: str, name: str) -> bool:
+    """상품 이름에 검색어의 뜻 있는 낱말(숫자·단위·흔한 말 뺀 두 글자 이상)이 하나라도 들어 있나. 낱말이 없으면 건강 상품 이름인지로 본다."""
+    toks = [_norm(_UNIT.sub(" ", w)) for w in re.split(r"[\s,+/]+", keyword)]
+    toks = [t for t in toks if len(t) >= 2 and t not in _GENERIC]
+    n = _norm(name)
+    return any(t in n for t in toks) if toks else bool(HEALTH_NAME.search(name))
+
+
 def search_query(query: str, access: str, secret: str) -> dict:
     """미리 만든 쿼리 문자열로 검색 API를 불러 응답 JSON 그대로 — 인코딩 진단용(coupang_search_private.py DIAG)."""
     req = urllib.request.Request(

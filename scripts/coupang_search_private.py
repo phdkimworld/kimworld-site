@@ -4,7 +4,7 @@
 import datetime as dt, json, os, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coupang_sync import search, search_query, parse  # noqa: E402
+from coupang_sync import search, search_query, parse, relevant  # noqa: E402
 import urllib.parse  # noqa: E402
 
 # 12-11 운영자 "쿠팡 검색 고장 원인 찾아서 고쳐": 한글 검색어만 검색어와 무관한 같은 인기 상품(쌀·세제…)이 돌아옴(영문은 정상).
@@ -31,7 +31,10 @@ def main():
         print(json.dumps(out, ensure_ascii=False, indent=1)); return
     for k in kws:
         try:
-            rows = search(k, "hmdevice", 10, a, s) if a and s else []
+            got = search(k, "hmdevice", 10, a, s) if a and s else []
+            rows = [x for x in got if relevant(k, x["name"])]
+            if got and not rows:  # 맞는 상품 없음 → 쿠팡이 무관한 고정 인기 상품을 돌려준 경우
+                out["results"][k] = {"error": "unrelated", "dropped": len(got)}; continue
             out["results"][k] = [{"rank": i + 1, "name": x["name"][:100], "price": x["price"], "rocket": x["rocket"], "url": x["url"], "image": x["image"]} for i, x in enumerate(rows)]
         except Exception as e:
             out["results"][k] = {"error": type(e).__name__}

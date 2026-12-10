@@ -8,7 +8,7 @@ import datetime as dt, json, os, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from coupang_sync import DOMAIN, authorization, parse, search  # noqa: E402
+from coupang_sync import DOMAIN, authorization, parse, relevant, search  # noqa: E402
 
 OUT = ROOT / "social/health_trends"
 BEST_BASE = "/v2/providers/affiliate_open_api/apis/openapi/products/bestcategories/"
@@ -70,7 +70,7 @@ def general(access, secret, seen, n=2):
     rows = []
     for q in order:
         try:
-            for i, x in enumerate(search(q, "hmtrend", 10, access, secret)):
+            for i, x in enumerate([x for x in search(q, "hmtrend", 10, access, secret) if relevant(q, x["name"])]):
                 rows.append({"q": q, "rank": i + 1, "name": x["name"][:80], "price": x["price"], "rocket": x["rocket"], "ings": ings(x["name"])})
             seen[q] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
         except Exception as e:
@@ -119,7 +119,7 @@ def main():
     if cands:
         k = cands[0]
         try:
-            res = search(k + " 영양제", "hmtrend", 10, a, s)
+            res = [x for x in search(k + " 영양제", "hmtrend", 10, a, s) if relevant(k, x["name"])]
             seen[k] = {"at": now.isoformat(timespec="minutes"), "top": [{"name": x["name"][:80], "price": x["price"], "rocket": x["rocket"]} for x in res]}
             print(f"후보 검색 {k}: {len(res)}개")
         except Exception as e:
