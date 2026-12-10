@@ -11371,5 +11371,54 @@
    ],
    "not": "어린이|크림|구미|앰플|세럼|미네랄|10종|듀얼케어|\\b18g|셀레늄|쎄쎄|500mg|300mg|400mg|600mg"
   }
+ },
+ "boswellia-100mg-30d-knee-story": {
+  "title": "보스웰리아 하루 100mg, 30일 무릎 연구",
+  "point": "무릎 관절염 70명 · 보스웰리아(아플라핀) 하루 100mg · 30일",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "보스웰리아 추출물",
+    "rx": "보스웰리아|Boswellia"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 생체이용 보스웰리아 UC-II 베지캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8075002717&itemId=22745136432&vendorItemId=89780365736&traceid=V0-153-c9aa20524bb040db&requestid=20261207104513131312250106&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/9Fig2UZ4aTg_3g709ECNIoThK-C8qEh-IofOzMZgYcStZhkuvttuoNCiZRDgw1wMSZPKwonY-0CuqldNW1ZbgGvqVazB6VX7mPCj2ikSe2RMR8BP08xEqYuQX2G-Ug9A1zUsIvCA4oOV3cJtZGa0TQLnhfI07UaE5HoRSxxkDAP1zg2WtCATNKSbtf2Xsuw9ZFkJxqkecD_6TPV9DxpH1oZUnWFtwujUuwEveQWBIUfiLodaUk157KhJ0_QABEu8NHRm9_x9qZsN8bNC0fez03GEEvhzs2iGfgt8-sdNrZyt62xqQLcxCq3Ibrkyv8GUgTo2K_mw8xRECHWcVX3FvWhUhc6GDJdfQHY32T6RCHkRFGCx05RDtstsE6QkZCTyNQbWzRD5nZllA8WdJnC4f_UwLhe4EqE7TrSw6B9iDlHSAdfrvEyKbT6ZPTBfqPWpTh8VMgpB-QfJMpNW4IzG5Pff_P5zipkLOBJOmoh2DKyjN3B6vIEEr4XsMWOr-YFYKgCPeTRStBjAsW5MC7GM_0nxYZdOTWDDWczHuMRgJ2ljqlOfbTZY9aC668U6UqVCkqftbEqdzMySCIeJzniKZHJxsw9vurIQnxE=",
+    "price": 27220,
+    "rocket": false,
+    "src": "search:UC-II 비변성 2형 콜라겐"
+   },
+   {
+    "name": "라이프익스텐션 5-LOX 인히비터 100mg 보스웰리아 베지테리안 캡슐, 1개, 60 CAPSULES",
+    "url": "https://link.coupang.com/a/e8X2VXtlIa",
+    "brand": "라이프익스텐션",
+    "form": "베지 캡슐",
+    "src": "list:보스웰리아"
+   },
+   {
+    "name": "쏜리서치 보스웰리아 피토섬 캡슐",
+    "url": "https://link.coupang.com/a/eqAhmZqRsi",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:보스웰리아"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "보스웰리아",
+   "하루 100mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "보스웰리아|보swellia|Boswellia|유향|아플라핀|Aflapin"
+   ],
+   "not": "어린이|크림|겔|젤|파스|오일|롤온"
+  }
  }
 }
