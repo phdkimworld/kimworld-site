@@ -10199,5 +10199,152 @@
   },
   "kind": "tool",
   "kw": "먹는 히알루론산"
+ },
+ "coq10-240mg-6mo-fattyliver-story": {
+  "title": "코엔자임Q10, 하루 200mg 이상",
+  "point": "지방간 환자 60명이 6개월 동안 코엔자임Q10을 하루 240mg 먹고 간 지방 점수와 혈관 숫자를 잰 연구입니다. 하루 양부터 봅니다.",
+  "crit": [
+   {
+    "k": "하루 양",
+    "v": "코엔자임Q10 200mg 이상(연구는 240mg)",
+    "rx": "\\b(2\\d\\d|[34]00) ?mg"
+   },
+   {
+    "k": "연구 조건",
+    "v": "6개월, 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "GNM 코엔자임Q10 비타민 미네랄 10종 / 코큐텐, 120정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=9620592425&itemId=28728548132&vendorItemId=70435758436&traceid=V0-153-fd4f6aa3bb4725cc&clickBeacon=44448000-f34c-11f1-80d4-8224ec53c2a9%7E3&requestid=20261209061351330017282396&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/wSJxR6m9LBSRhgVvwcP2WSyeT2LTCX4gfXTFcPWURnjeLDdLZBdu0nlZaGm54v8gQImqrXCTgS65FJP9uNqSWswl4EiIDbelNJrx-sImXHHXbJ9J8UG0SmU1sipdxSrb5QaWhchSqb_BVi2OQ1ymLT8ZfIfZFxmmFJ6kmIXkxJIWoP624YtMuBuCZQdQqcWa4-72RWVhji_Gt9mhZFp1LMUkId-VM60BxyBeofeo83O7lg7N61n_KAUGe4ZA2mnQtCMRPy9nYuJGg3htm-8frIHljdwonq0UhjrWLvJQvmJ_yWMNBpce3sshZxbaS8cok_14-wwd_D23HxQm3P811E3-FcJK8hmHwph_X8j_H-1jm8TE_GJQSBd1lxC-oX1BDdtBFQIXQ6BKBuzhTFI963_lvdDHSRvUc-ahCvliWUwUtLix4Ovrkc9ycVaEUr4a85emz5JBKDgfSXJ2hS9LgQOtmm1EyEVXsqVdToV1qGzaoaAD4aMqGxZ-XZXem13sBto3Dt4EVVOlRWMQmeeX1rQg5DD_yDxN_BoBbGg=",
+    "price": 29800,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "닥터스베스트 유비퀴놀 200mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8203964272&itemId=13579018880&vendorItemId=81926563020&traceid=V0-153-f542cbdfc7f17c1e&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/UEqLmIcA48AmtD_AUEQRvNmjJoGxwBAvTbNr9UP2-ex7tcVjYnGIMQccaIm3kobhYun0uOoci06AHIZuuKHaTk9LOvvFGZY9VuIXzBG_XFbxC0qZO7PnpHN0CcQ1kyTPgZjMaSgatb_AEpldQohWeX5n-phQ4iPQ-ZWmw13rAnBYHvqGz7MnI4mSpl4wloFd6Bh-0phXHQXvh6tuFVq5sV27MYP_rm0XUTD8YDjl7t_qIKMrFCYrxgFwPqmkkZJ6gwmrPN4B4FsDXPzaA_KUo_3bVwdgbxPQLA8sKUPwMpQptQ5A0a7LFN80z3hXyrPKuiW009qIQA5h32-IMxGSS2zPOaZyrUNUVrntr6lOujfky5JudpKeDy6ua1nWtBWRvHAEzE2bZn5oqAp_N_iLW4bqICwOu9hW62UpIWkFeq7t_2DTe-EnYE81X54T_MK85pk19nmvgJ0oo7C4Cdq_HEGA8tS2GDsrZiGMd_Iw2GtsHTScHsjDewdcAB2cpB0XayqLLa_39gMH04aCUIV0xgNtLGsOb5nk4kDPC9gukp6q0nnVewS_Usoe8w==",
+    "price": 77690,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "뉴트리코스트 코엔자임 소프트젤 Q10 18g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=9617668154&itemId=28805827377&vendorItemId=95741017610&traceid=V0-153-1b1f5519443a5779&requestid=20261209081345312108634293&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/tWA0Khkl6wJRyyESterJHJSudvq5EtdneGqfJ-9Jpgf0Q-852mO6QUgp8aov6kp1UnB4MQYmYXRbhhRO4PPkhETOevZ2fIGJAzQ7l2LYnS7sM4jtrqcPk3yRCTOOrK2TOLxbeqxCDtvY5DQRvCWdwOMFDQGV83MXA3i7e1sXnihcH_ZLUGNMVf-3P_bWKebFSEPs5U-tyMPlSJCy0TBglDoau3CSssZ3kcDzmnJhRxZVlWrOY8ED-kQRWuJZegUimwvaMFUA0gzMujE8E8zFZwg8fVmDtXNxxEErFgqkJYHosh609yf-rfGOz4uJALJbA4OyWXZtNF-xbuLAcfYvSTbWhD20Uue1pkqBDpNXbj9-4IpuL6HM0XRoRpkjuXIt0K2spbnAoWzXqVFgNwdschp6nW1MRVtrhYzYo3vdRd_Re0ecVBtVW1C0EYW_OwkICdPaDIfPNqD2KWhcn1OyV_ATzBBzCQu1nrn3RIK9nmZWdy7Y4qFa7ny9HuwOgUwycsGj0Yw9nS68Kk9G6PHHs7Wj_pcoJQWsSbsc",
+    "price": 17900,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "종근당 건강 프로젝트365 코엔자임Q10 9g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=9246956661&itemId=27357337290&vendorItemId=94323425162&traceid=V0-153-36241c867b6803a9&requestid=20261209042319091190217523&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/9g5UI-vnRjQIUlNR9n2FxAKuHdh4nI8c2kI46VeNSsrb7urseTLq-Uis-8qcXTvX6CIsCA2X_q65IicoAV9tnfe-K4vi1H9J7LvYeP39hap2z8XuwyPQ0z-s6EZurA7jEJ5Ya4EGYHkG9R0QKPHYOtujj1LbOrSJ48KIdzJF-kSbP81K6OTJDtRpepeuuZA0p080dmwUDdFBph-gEapdKb1aHgKqqdKaCbM4FScSW1B7ZeQNl0fSH_IVuVDUlXtGCw9t1MSF4ubQh2cHo3V2CaQHMKhIsbEDyZY0YMWcvlIAPutWbIQhXl06dQ_2ms47bKpZrpGnmsIccaJwSdIVIEkxUR_WTPZm5E31pglsMImAc0h4sPOX-CMKhUMfpvmbKYTkEbn87Kpm_-sDs5kEzSEM0Sg4P4GNdtC-EKvQ2NVTdQTYF57F6D0Z168REvgkR1hLFOTyDD5Wrv5c9zXpM2uZkZH4ersGTEO0RMdezy1ewOllymUX9lyPF5pS5X0Gj8GtEzFEFNinnPNbHEBa4ZHUKObmHXdFEyPPRGEslw==",
+    "price": 34600,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "코엔자임 Q10 300mg 고효능 유비퀴논 비타민 E 함유 코큐텐 1통2개월 캐나다내수용",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8156354859&itemId=23238412490&vendorItemId=90270861328&traceid=V0-153-86158b9db957f7d8&requestid=20261209000856889018342374&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/0FNvCHxs-S4pokaL0DlD1OFzxXMVeXCHXY_Iiukev_X9XnCVt06sdNTFhCahOlwb593sWF6okZ-ffDSUrIA50Mggep3g-k2sxIwD59TR44T3mg2TxStNpe0qQlmXDUQS-aLbvj9dRuub5MS24TChY16oDZuJWMH2OnT4RggDGg16OPqYpfTvY3GuQmicritaPVhPebAwvbBFzWeN_2tNUaGBva052zyhz3waXO6BRetelwbSuPvH4Smzyf_KmSsBrcO7T4n4Xf1ex-hLvfhwdjw8O-UzPwgxa3PtndB5jn5VmgfmJzjNjtYlyUciXV7fPMucYkcgxW_EqllhO_2Ga3qw461IstejS4NpjvvxriCRIGyroKmb5jLo1fVrqWTSW-YrWB21R9_f4F8C1aljkIWyon9mXmgKy60KSGnEAET-KuNgrmIYiNasH5quUufUgedku_K_brX7jUOwp51YwT81FeJuSDD2PvrJY6I2RYuiqWoWqCyxsj0FpWJkYzwo_KbD6KG23tc4ULBZ_dbIE2U7QJ9DETqcGnzNbqRaVPsKjLuoWzAkyt1Gzw==",
+    "price": 54190,
+    "rocket": false,
+    "src": "search:유비퀴놀 300mg"
+   },
+   {
+    "name": "퀴놀 유비퀴놀 200mg 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7408892496&itemId=28242824391&vendorItemId=96386495257&traceid=V0-153-39061a320e88a176&clickBeacon=4a367190-f319-11f1-887f-30a4d12628b4%7E3&requestid=20261209000856889018342374&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/CyPtuBLXH13E0pc8C7fvS7UY_pwIRHdrfVcphI9lsQGw5_YlfHSgJKaRHeL96P798FSP5u38SFkf8AgR_SgWRC7BAN7HRiFkky0WiWJ5ehE09qGKYSmMX1e_gE5XCB2NuWVrCE1fy9XKtfxgo9wVa7oaFSu-FXDCRwF5qszxHjxMpHgEJsh_n3_TQ4mQUTRAqxdYzFCY4RdabNL-qGkW09U0HuBorOENR4HUeRQnkSMAtgD8E4z1ekbElbzo8jHSK8-ypFLpuRBgLcgZjXqAbXbmdnvHyKet7otetEdGUHEUZibiTWwJbdglAltj3qxwzYXZUBA5DKWMWiLhGia5qo3K-lZDdgM-1u27JL_dCuSorU5AdKy1kQcc_TPtyVRpP5UZfHpTERnhLy2UTTZh-hDE3NvKCgAbzIVPpqYVEBjJdsNG6-UhNPpe0N4U7pqB_efMbygmq9JBDhHzvfeMim83pjmqdFQYEKaosEsyNhUy24RXHxv1qtZ5AReCiRBP_IdtDqrBDLdBitqnmL0rG_OcQUlvpaogmh7Sj-tMOQU=",
+    "price": 39590,
+    "rocket": false,
+    "src": "search:유비퀴놀 300mg"
+   },
+   {
+    "name": "유비퀴놀 CoQ10 100mg 소프트젤, 쿠놀 메가 유비퀴놀 100mg - 뛰어난 흡수력, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9661773260&itemId=28883856125&vendorItemId=95816662392&traceid=V0-153-d41f9849a0b94941&clickBeacon=49e06250-f319-11f1-a8bd-8c67647ad808%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/bjRE7STdMPPAQdMhbsrRZsklDribUXzEcqzT9GwmIGfcc1HBEWWUGZvvA8kfd5o86GCcyERnvQRFqhQecEY2HF6KvVGixC1UYwOvNkZ1YYXbgZ4LglX_W1CAfYav3AwkURXQlaIECs0MZYgDTuhblh8zS0RjCsqEN09DH5i6h3HCriTnVu5M13mo0LMBx7ERxK8s_s5vnHYdLH1EzFhKmQ3ts1okqHBJHfzaF4J5-CLO3UnXGjFkFnMXMwFGbpuad2v-fNReZMH9i6uGYyoplhjdCF_ZIoWpM4lAIxz7h4qYFHbQJ2Paf4fHpEOucWQLBhwHEA8w9A9outDRvEilNH_or0A9N2TXP0kgw20XFE4wxz_tGOi9O0H8KgLqVmmyvmUB2MWsM1ibxFDYcyU6W-GudCBAmmkug_1BmDK4j8uVSNuL3g-HWk3P0emzoniTopfsQvR9OPI9IMncrzZ_5ak-JhCfG_SMLyhh-BTZPFhN8H8QU1364dY1MuGO3j5Hyopv42bAjk98xZQTIQ4Yq4DOiD2wR2bnVELLSNxrCtTTHU9dZM0XnasawxiXEila6kYMzOrPR23AcaqNwMvcXxs=",
+    "price": 17730,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "퀴놀 엑스트라 스트렝스 유비퀴놀 200mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7408892496&itemId=28502885340&vendorItemId=95452680618&traceid=V0-153-39061a320e88a176&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/Pd12kG4jPq8q9egrPUex3uW9l0FtkpxQhyqdqUyvQviDa6P1uixpmgtSmVSdVftzz7g0bC5dUgYYMlUrKoQqYSjc-Vgb5CHleUTL9Jzj18s_er5-innYDlKJHpTCRK688KTiuajsrVFtLc7VcB04WjYxYkFi4aanUjI5ik6ZQuLz9u1PhLI30LyN81iIepMRGEqVXJtaCg4VcAnnr64JwRmMHHNerkq7ig0z4V2AtaNxsZBMJD-rRVk37_iKylucerFlFBhEWZDqj0AJaR-GFhtqY5DiIA7RvFdoXL7SjCO15FXXm1TBbA6dadw8HD4GdNANmflCNKCR-TDx3FnIO-IKjhH2rBT5eJNlB95p5o6qxLoLb_GtA3Wsb0_7l1Zj0SEh5qIkfSN7LcaEvUGllbEZ0Gv-lR2EzooOcqaSIlB5-SPJTEkSaCPp1q3_mbtLpXRePF1bKm8kjHu6sPpQpBA9rYYAgxiZJ9D6oKI94nYyy4OZKlNLhPdItXtAkNX1DPtYh03eKqsKtzHGsmLT_wqOdFsVVpuceSbwYf5tk_-ufZNOS8MhLEkm",
+    "price": 88240,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "코엔자임Q10",
+   "하루 200mg 이상"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "CoQ10|코엔자임|코큐텐|유비퀴|coq10"
+   ],
+   "any": [],
+   "not": "pqq|오메가|PQQ"
+  }
+ },
+ "collagen-dose-weeks-compare-story": {
+  "title": "콜라겐 펩타이드, 하루 2.5g",
+  "point": "먹는 콜라겐 연구 넷을 하루 양과 기간으로 나란히 놓았습니다. 하루 1g~5g, 8주~24주였고 가장 많이 쓴 양은 하루 2.5g입니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드(가수분해·저분자)",
+    "rx": "펩타이드|가수분해|저분자|peptide"
+   },
+   {
+    "k": "하루 양",
+    "v": "2.5g 이상",
+    "rx": "2[,.]?5 ?g|[3-9],?\\d{3} ?mg|[3-5] ?g"
+   }
+  ],
+  "items": [
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275840&vendorItemId=88757691544&traceid=V0-153-0fd9ee54e12ac828&requestid=20261210115635011020699171&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/16xfq5kzggw8oT9Y1zHHnxH2tj1I059dvmuEFCGHOBT6Cvp6Wens-haRekwCHEwIKtKedNV5pGnvwlFFNfW5n6YPGBQm0iPDX0jjate0c2NjrQCMGgovGCQnRPf0ZqCtqNEVwpJ-A9GlUhmPzyc7XKF0EM4yv0Z1w3EOWMD9viFZeW_EXPg3oLyjf61WzB9f46R17bpoc1lRKNCevUq6aebBZIjwHj2lxBW1TyiBRigSaBvWAeMVhMI23_ED0g-2mBc6RpqGgrsWzCoilgKU-_hxnDxQpSOFh8-AJ-F3SnrQwXHKmI0eaz6Pfu_dwqeeK3RugHhwQLhonYU7hTkGP3fUOeYC5iQJcjH8HT8809Ji_rS7v6sUQMg1dnotSMLLMRMrfulzNOMB_qIpEoEKnw5KQXiuyJ3RfpGSs2pbsJXzgo2xWiWcSDOY2tsHholMgOM7jpxNUOIoHP5YEDHZZ1mDevEtQgM3dHiGmiOlTxM2GnPErUfSA7ODOwVKJWgG6ka8NLAsBMer4M0rzj3GDd9emYoGk4BW0GZAD8Tl17Y9F98s_iV-Qw==",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "하루 2.5g"
+  ],
+  "rule": {
+   "queries": [
+    "콜라겐 펩타이드 분말",
+    "저분자 콜라겐 펩타이드 스틱",
+    "가수분해 콜라겐 펩타이드"
+   ],
+   "all": [],
+   "any": [
+    "펩타이드|가수분해|저분자|peptide|Peptide"
+   ],
+   "not": "마스크|크림|UC|비변성|2형|앰플|세럼|토너|팩"
+  }
  }
 }
