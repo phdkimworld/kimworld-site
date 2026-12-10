@@ -1,0 +1,11 @@
+{
+ "feature": "shared",
+ "run_id": "48644678592",
+ "at": "2026-12-10T20:52:32+00:00",
+ "calls": 1,
+ "usd": 0.144884,
+ "status": "ok",
+ "out": "/home/runner/work/kimworld-site/kimworld-site/social/llm/tasks/hw-thstory-48644678592.json",
+ "task": "hw-thstory",
+ "caller": "healthworld"
+}
