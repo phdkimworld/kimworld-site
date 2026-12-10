@@ -10326,6 +10326,14 @@
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "뉴일리 레드오렌지 당귤추출분말 정 모링가잎추출분말 비타민C 모로오렌지 저분자 어린콜라겐 펩타이드 히알루론산 비오틴 화이트토마토 농축추출분말 엘라스틴",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8502548411&itemId=26891741871&vendorItemId=93861229694&traceid=V0-153-7fd354e7723a70b1&requestid=20261210124155046241219125&token=31850C%7CGM&tcsa-1&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/I_BHwgonzzmQ4ENfI5paQES-vntCv6FWoZJtG81GSGtqr0PywUfN8aVde_kUAz0Tf1f26kHQ1DZ0LWGVWTaU9cMyXXQj8XlqDgUql-JaJuw7-lR3r0ToUpVA8zL0rNAgrq7mo-09Mqz4z_PyTQVc3Q-9gq9cjucx5VzDVCWgWqIXMUZkPnJPjidew6CYMi3F6F3tO-E480x-sTAE-RFW-exHaKofavc0ZAXifzezysMiZizXfp6UY1H_yVReqwLnhBxEnRYcQbif_ULKX-VJMxu2uEoX6hmlz1KI5tt6XPStVAfMD0seaL6716amP6q8MDSysXLDxrH7kos_3K3cHakxNtXxb7ccpwIpQyYVoSbQ_8jDUGIsNk7qNovDq4xLEBt471lxQ-s6RAjOdgrpFgJWk7NfiKQFkPWhmbEiwKRi0Z5IDtr_nwJWpNY-y1iBaf1atEGItBHyr-nTmt0966tA9vMneVj4kz2YIeFLyLnAwg2rYtn8uC8plpurXIovIUUEdQ_7PDzPGOH9d0BuZtuHQb5DU33V3YPSfgV75DQqmWHIfShRmOiMIUzV86UaxT5do3qf8lIk2MWnm6EDaURivZkv55qNzWNlTPL--37GXQ==",
+    "price": 152000,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 분말"
    }
   ],
   "order": "fixed",
@@ -10344,7 +10352,10 @@
    "any": [
     "펩타이드|가수분해|저분자|peptide|Peptide"
    ],
-   "not": "마스크|크림|UC|비변성|2형|앰플|세럼|토너|팩"
+   "not": "마스크|크림|UC|비변성|2형|앰플|세럼|토너|팩",
+   "done": [
+    "콜라겐 펩타이드 분말"
+   ]
   }
  }
 }
