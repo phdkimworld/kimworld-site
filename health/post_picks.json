@@ -10475,6 +10475,14 @@
     "price": 35970,
     "rocket": false,
     "src": "device:HMB 보충제"
+   },
+   {
+    "name": "[HCF호환용패드 - 대형패드 2개] 휴비딕 파워펄스 저주파 마사지기 (HMB-3000) - 대형패드 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9420920542&itemId=27999525052&vendorItemId=94957051225&traceid=V0-153-d66715cb86b0cb57&requestid=20261210214154956231792148&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/Jl-idOFuASNEIny3JuAxiw_miSU5P2OllH-vsx35c-82-v6_Md06FSadO91smou5uQLuurFmm5sTwLMVLEKA9ZATbDkgywFeFeSXr_CfG00DTszliwObWGtOGCdjG21jV4X1xSvU3KfpPpft5IhYRrWXnsX4wBxE3v9PRM1oGn7Xf8A_b0t9lEz_kbnHxCW26F5JNpQv0Qi2B_Xgg_Tv5WurhKg1sAcTPH9IGtWiB4raXmmsmzExSEE_wmgIvHlvO6grkZXIeCHvxbaXlv7uCgbvTLmMDrIimHNJsnfV_j4J6KY8Ml3BQcKV6c3kWDS3PfN5R9MMiNF9ILwP0teCVFDjRx97xfvNto1ySZSni_6-RPZNIU62DjS5E9O6QfGnZa11flFh-8DrgTNexBGY8FHazyUBbTmJ4hqmD1uvEd3Yvt-5C_vpPP5C6pkY9OCneehwRxCF-fF8d4cRKWMInrcAa9S2-scyxDi9UDBw_iUvISWFJpEqOuCT_xPnw2Of3tJ5czWFIKO81VZEYPym2ASkatSS1G6-5qE5Fi2WOtTfeX0d0T0=",
+    "price": 8900,
+    "rocket": false,
+    "src": "search:HMB 3000"
    }
   ],
   "order": "fixed",
@@ -10492,7 +10500,10 @@
     "HMB|에이치엠비"
    ],
    "any": [],
-   "not": ""
+   "not": "",
+   "done": [
+    "HMB 3000"
+   ]
   },
   "kind": "tool",
   "kw": "HMB"
