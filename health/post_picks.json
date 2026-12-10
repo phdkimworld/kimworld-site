@@ -9286,6 +9286,14 @@
     "price": 21760,
     "rocket": false,
     "src": "search:베타카로틴"
+   },
+   {
+    "name": "스완슨 베타 카로틴 비타민 A 10000IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=2878673&itemId=13411640&vendorItemId=3272327975&traceid=V0-153-7645af654cc3bc2a&requestid=20261210204157860277380586&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/UEJpwhUFIaFsDc2TUG28Kk6jGAG1t7WD_j3fettJ1h6cTtMtJ0xwA25btpMIU0l6wHRc_oEhxnUFb0sjTb0-kojKEJi_FWX6Hj50SoZ5dNx8XDtChUK9qnkz8sC_88MfU_sPLW5pqvyWSmagaaUZTvDqtfgrgfhvs5uycAbXXrFjQO3qz580fXwg00-MqK3zs5a1fNvKWiKSkuJwy_8BhK9YYqTSJ39oINWvf-QGM9qyz9wVwPFUJ6NlHmTcRZvjQSaF8Cwq1IUHGn2tejvnWj1f8-Q6KQxad_yMCFo8ck9P2SfKhJj7k67Q1ezfyivNPwD5drbYhh_cbFUo5g88U90jT1dCATz2MJuvpxcGHmEMXzzb0QjFxgaJviYUuV0jX7SYr3AYYHXx-WmqIWpXV4nWhgYaen0HcUtXl71x3fzmA1j0uWTm41mrZvL8g1aGh6InKNUUrcuKNS1YocDdeK1AhDPChYF4X374AZRPdqGRHx1Ey6RA484y9K7dCkkVNyG58pG5gzS4B-CG7InYvfK8QzCgTLxqAgGWgRv7_8R9hInQnw==",
+    "price": 12890,
+    "rocket": false,
+    "src": "search:베타카로틴"
    }
   ],
   "guide": null,
@@ -9301,7 +9309,10 @@
    "any": [
     "베타 ?카로틴|Beta.?Carotene"
    ],
-   "not": "크림|화장|마스크|강아지|반려|어린이|키즈|오일"
+   "not": "크림|화장|마스크|강아지|반려|어린이|키즈|오일",
+   "done": [
+    "베타카로틴"
+   ]
   }
  },
  "glucosamine-crp-healthy-story": {
