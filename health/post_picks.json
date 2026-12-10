@@ -10447,5 +10447,79 @@
   },
   "kind": "tool",
   "kw": "HMB"
+ },
+ "vitk2-mk4-100ug-12wk-chol-story": {
+  "title": "비타민K2, 형태와 하루 양",
+  "point": "과체중 젊은 성인이 12주 동안 비타민K2(MK-4)를 하루 100µg 먹고 콜레스테롤을 잰 연구입니다. 형태(MK-4·MK-7)와 하루 양부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "메나퀴논-4(MK-4) — 연구 형태",
+    "rx": "MK-?4|메나테트레논|menatetrenone"
+   },
+   {
+    "k": "하루 양",
+    "v": "100µg 안팎",
+    "rx": "100 ?(µg|mcg|㎍|마이크로)"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 닥터스 베스트 비타민 D3 125mcg + K2 MK-7 100mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9107394081&itemId=26777474968&vendorItemId=95181026314&traceid=V0-153-a6662efa90353eba&requestid=20261208214917078130574162&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/bpLN1XyY37ghC9iQbqAuOCNXWjwdITVi9cW9ccstZOxBcVRzg3KP7Ch_zGzVbQj8ln1hQjym99v9eWjxGxwlz0CtgoSu8BIaN2SSQkvDYQ9dPPJ02Udi6b84rtuncLw4XrsLdHfS9EEpbXEZRNgzVQRH2ZjK5eP5umu-DbVM751i4d13dgVcWwpWY1KkZlKs9rWU7EYuMcV8FgXdurAnCyVTE-JUNxdKORnyx4zAemTF86R6Y1Kdohbqz_F4_vzwy6Lbdeyo1NRNy8zKAhQ1Abgxhk-sFV4haMYo7nrrt4pauCmRT3D8e-dRmBRUl8-dl1q7-S-bmrNLoFzeY5XlaBTVQg8nr2VxAJqlJ3QKk8PujH25GK_Lgswx0KfYK9yyWIAYbXw1056FWrQhjZXvUHP3tZedRe__tg4nwI_DZGbiraEol2Huu8XPKQCBBiPyMgFA-Q_7w4wJCjaO3JbemFgWEkfoBfdDvw3VhZcX9q-6AkfGPybR1JoOhTc6VndKIGa5fcISlYHhz_ofyUCv56S4jQcJ0SWP8Js9lzAlts7ElhY0tfuqLw==",
+    "price": 22250,
+    "rocket": false,
+    "src": "device:비타민K2 MK-7 180mcg"
+   },
+   {
+    "name": "닥터스베스트 비타민D3 플러스 K2 MK7 180정 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9107394081&itemId=26908933505&vendorItemId=93878325659&traceid=V0-153-a6662efa90353eba&requestid=20261208214917078130574162&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/hffMVDXG_e6N7f4dhWp8vObZaKwaQFTSudBfDal0fLktWtvOO_uiC0ULQ5x8S298PmYxk6ia8Q6hie7PX7HUHLgjA7zn5kjpY9m49xhqcvqQyh92hLwm1PQTYp6thmNwiQNs-Ofuvijds3mZC4qGCUEgP2YS-koqRJE7wOo3jnGWPwYENOXR-pdTDVeZr7rs9Svc38jx1tY4U4amiPphYV5N45mPEKojn1kfh-a9IyEqQ6gZVVCvP_E1a3eALmYhTmdWTJ3KYFc8lttHmDINEdKUflup87PAAt3kFLrVtvzBcBaD4pMcSATn-qhThoxnGcCc-COoqsf1X9hBKVqpf4hJ0dxLEgqsJXq2HXXnDJW8TZAOckDxM6f2rhuE1kt67TXvMqUcuf98e9X-1CHbz2ZDq8tpZksu7BrCG0Ma6E2JmgZt6VStDFgmCo8jr51I3GFyyOJTa4T8UMo4hw3qyF2obfcddRlCLu9ouyECUFf8K3GZaESF2ZguAsk92Hc78yEQRjKOBLpnvKZPE9NI6-50y4EH41GMdfS99uQgtmOvhIGqufnBKw==",
+    "price": 63400,
+    "rocket": false,
+    "src": "device:비타민K2 MK-7 180mcg"
+   },
+   {
+    "name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8OA1TP6c1",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NVLBsJFY",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/fn3RsvZEt2",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "비타민K2",
+   "형태 MK-4 · 하루 100µg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민K2 MK-4",
+    "비타민K2 100mcg"
+   ],
+   "all": [
+    "K2|케이투|메나퀴논|MK-?[47]"
+   ],
+   "any": [],
+   "not": ""
+  },
+  "kind": "tool",
+  "kw": "비타민K2"
  }
 }
