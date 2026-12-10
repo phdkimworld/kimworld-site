@@ -11420,5 +11420,74 @@
    ],
    "not": "어린이|크림|겔|젤|파스|오일|롤온"
   }
+ },
+ "greentea-catechin-12wk-skin-story": {
+  "title": "녹차 카테킨 음료 12주, 피부 연구",
+  "point": "여성 60명 · 녹차 폴리페놀 음료(카테킨 하루 1,402mg) · 12주",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "녹차(잎차·티백)",
+    "rx": "녹차"
+   }
+  ],
+  "items": [
+   {
+    "name": "대한다업 유기농 보성녹차, 1.2g, 100개입, 4개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8582791644&itemId=29024674433&vendorItemId=91892386272&traceid=V0-153-ff4cffa5e0211119&clickBeacon=88252170-f4ec-11f1-a934-3c28a56c0cf7%7E3&requestid=20261211075335854017134184&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/7yrYnbmipGmyjI9H76pTbkf4NJH_zOeyzrJLp0DGEQ_O_-L2l3DTL__eyAbOCJ-mlBwcoo1KuAl8aOcpAmiQZWzeQ4xw5ymFAVFeJ5XXkj1-FzKWoBdlmFvli91z6JLMHZaVaTvDVx2Z50kwMqnlIzmcXuVgVXsxDNJbxMAHJdzTEcSjF7CztnsRE1H3uQ64shotM2JRIQ5q7k4rEhrb9uCOLrlIxedJGyk1BL8CQfOrWOtXd6f_-fsQ8AcHJYz5yYhpyQMSGmiaW4eKHnoBeVJ6tHacm4EssVp5uu4swQnT4LDkgzI4ypZvB5X_5-pjKKy4LdS0YSCDWKCAeLiaoa-fSQd0gIUQ29uvUyht2Vv0X3R4hRP8CAjDAy0hnMNN0JT6SAEZuW6vFgQlKD6Wa2DI6Yn-SzRDU-6Jd5O_SG7POSBWg9suSH9ISysGE2E_KRmFtW3F2slNurI5rDtgTg7x2flryjIlo0hWBjLWsT422KSzxKsQn-eyLhnE0xrO0iQTjN165Hxpd-HSctrNhK7FcqCOEKCQIbBx_6r7563V5BeVfAQ-onmQcPUN_sg4YcCrIIEStpzUkWE=",
+    "price": 40960,
+    "rocket": true,
+    "src": "device:녹차 티백"
+   },
+   {
+    "name": "녹차원 유기농 녹차, 1.2g, 100개입, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9034742563&itemId=25981241651&vendorItemId=92963780870&traceid=V0-153-3bd5e6b04e30e550&clickBeacon=88252170-f4ec-11f1-8ba9-951b291a309d%7E3&requestid=20261211075335854017134184&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/2GPEN1c0Hkx7tQYw2DNdFQmvrHfR4feKKU-94B5nD_u1UqOydRGZGCLxj99jOovZnEmRTyvpfvKv8PGc14dqLPbBk4RiO8q--kgHsJWuxAhMaBg7LD5koaPgDOhVeRDpgy5vXuYAGJ7_c3_-TVlFk3DTMea7-sSmh599sqjT5ACd_6bVMDKJmqTDQ8_6r4XXSiT0lsODpxf5ulrmkj9iIm_W6t6TUl9w74CxDTmoyceS6gfIWN2n4SMRDevvDCc03eNrwKqNNbWCXHN715Jiq1M32ASU1HjtgolgHKBVMeUA3nDkl-bn4NzKY4eISlXBBKg9l9YMRHv7v-bTn4NuRyJAk9X0dR4iWkwUiWs1ytJ8OwR9qSsmP6OWos78SvBH2JMEfIxOQ29A-tsdbm7LFcho0gxJBYHBzyqFVMq6Wcv87pwqPEM5a5C-FTUE7DfGOwB-C5dFYnSUVpXylmkjyKZgNnGtHlHym8rZGiHJ9wizPpyLLxNQVEGdzeMe6wM6jTv-FgGwNLRz0_0bMK51MqbM9IIkvxwdQeoL7VPjYW79OUY2nTzjhDWPLHWzvP4jv9Qo75hXxWhyv6Q=",
+    "price": 10500,
+    "rocket": true,
+    "src": "device:녹차 티백"
+   },
+   {
+    "name": "이토엔 오이오차 프리미엄 티백 말차포함 녹차 50개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7786502321&itemId=768495338&vendorItemId=92336357596&traceid=V0-153-786c15f4e4c45947&requestid=20261211075335854017134184&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/t4uUfgZJUKaOW-Omt2vkbumh0W9Kj5OPWHrrvVPd8J35T6I00mhq1ChKVeI8p5cPzc__SMzR8rlL7_txGlvgp5DP_-PJL2mxYE7kM96jJ_NxrBB54kKQauujkxQyYfrUEjhtewQskn0bEzGlyzsIH2l8VXZunETK9pgCOUQArs_IFOaVoRqENndiWyzi_-PAldGdNAM-QGhlaRBtURdwqfiFqiX9KGlCEeY4TNGYCEgd7CvvI1h5kPUOWdUrTN4HXCFFncJCAWf7cQ6KMimfo1l9-r8sPALvHGINLFXblv1RH4mWBu1XWanpXl_xaPWJf2VYSSbUiIYt4XP7s-pq5BK3zUuXOl4m0eGf0zv8T8c91W4y2Q80DnFYUXxz7i7kcvrSYPMm_7pratCil9vd5WrwOojmBvg7-0yN98QGKD0eGfrQoLx6Y20pB5LYBdJgfoZGvD_hadS9BYTOyc-Q5DCq3gM6QaDIXOPtolsWXskjZ2Q1ybhwKkT1ynRBQkx6KbGKvjWzqhIYDvl6TVRkuteW87BkVo22q-jPFfEiEBrZJ5e5hqBOuRV5Ubg7G63GUUCh6t7iLz8JxRNpkgpuSDDEUmUs0oNtf1PfeMygehVCcpnqO9Ueuw==",
+    "price": 10880,
+    "rocket": false,
+    "src": "device:녹차 티백"
+   },
+   {
+    "name": "티젠 제주 녹차",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1884421278&itemId=20201281265&vendorItemId=4098814417&traceid=V0-153-85d84b3711309286&requestid=20261211075335854017134184&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/TK5VEKbRqnKkLz-tTHDVntAZvLpEoMb8iX86WMWecQhGJIgOMroqHjL4W4ihARducoeEAedGP7xj_fzA56LlrmYrvgkW1XJe4nwdssxkcRWPGS6hCbaXQeL-RNnSNyANBJdl0pYsWA6H9hAu5-wNppwKWoPvuTNzJzOefIMwXP7w9AD1mVQr_2hGrQh20LEpiRA6JM7aNiETXNs_TCxOSrWEKBDhnyYq9NdtSpDIbi9B3Gx2v9huSvJwKfXTaECDcclorNxQDpyGgTnOTTKX5QeIkUGQ2qOSFwW37YqbtrJ16Gj1spNiwrSsFxDTWMZlhKCEtWB5OMuiPQfUR48qGIlJcanfb7c1ltsalIbT5DBE78crD4NA-LkQAnzsHAlQgosC3ZXYfLS7PuTIV-0uaaNL55Ab_5DUlVVp-rTB38afjCUMCbxhCrny9RIlsJzT2lUo8QBPviq4eFN0-OTBPNOboj8sEk14zTvUjsqZucEUMn8RRm6H-GV2D4G8cYgTiYKxrSB3PAYKmAZlSfny5dz-LoqRgmdkRMENf2Qe6e59_xqxCQR-BjfdBx08BdOMsgA1UHI6wjw3kiqAwSmy0TNljAUtDSXCvHGyZxuRYwwA-gYVK0eqfn5ppBaZfAc=",
+    "price": 14900,
+    "rocket": true,
+    "src": "device:녹차 티백"
+   },
+   {
+    "name": "대한다업 유기농 보성녹차, 1.2g, 100개입, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8582791644&itemId=29024674411&vendorItemId=91892386300&traceid=V0-153-ff4cffa5e0211119&clickBeacon=88252170-f4ec-11f1-ac2c-c23fabe18c2a%7E3&requestid=20261211075335854017134184&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Mbqm0Ju5pwPo_MVyMXzuyRTArk460nR6Zjx93KP352H0_zpBPm0i_AxyoVpwpRAayeqtcDMVFo53xt_EyenP97kb6zLAjM3fisyaRPtlnd_WH-P5zMnz1yQ8jUtWWq1XLv5hxs9S3kyA5MHg4UQ9PbUZ0WPvyhe1zoOSdpGobWLVo7cT96pb-akcByaE1bwNUgzibD4J3vOYwcZdm7MSByvcELOGlPcrvqe1RIuQiyDLTyQJniwmvlPcwNhaPHiWQoCSE5V6EOkQ8CY3G3PEiUEH_BY9wUwg4Zpapw7u7lvuHDgs8ycv4YVpTJDt1_YjnMBfp-t1uLtDXfflbUO-KbEdfZOqxSKBaZIICq9p19wUgy3etq5Thwi-gh7ffEYoR70zMaCGsZ0tKggZIQ2s_VExrieubiPvwQZ9VZsLlpLpcoMjpAdmduT9cWKKlCyy4nsLbDtVMCYgIQc3A7w3V8mrL5zdSPn57k3jFs9lKNCqvXDVdDMRpkKbVQBUYJb5G5xDctGpLamrbSSel8p3InG46nv_G1WpCObAboHVvpkzzKZwLZU5BZ5N-eZeWekJ2SQeJzqXqhgA-9E=",
+    "price": 23480,
+    "rocket": true,
+    "src": "device:녹차 티백"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "녹차",
+   "카테킨 음료 12주"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "녹차"
+   ],
+   "not": "현미|다이어트|체지방|칼로리|화장품|원액|둥굴레|메밀|보리|루이보스|탄수화물|식욕|추출물|EGCg|캡슐"
+  },
+  "kind": "food",
+  "kw": "녹차"
  }
 }
