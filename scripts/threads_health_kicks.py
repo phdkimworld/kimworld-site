@@ -100,7 +100,8 @@ def main():
     if kind not in ("greet", "repost", "repost_conv"):
         print("::error::KICK 은 greet·repost·repost_conv"); return 1
     log = load(K, [])
-    if kind != "repost_conv" and done_today(log, kind):
+    # 12-10 운영자 "독립 에이전트 불러서 트래픽 점검받고 반영해": 12-09 하루 인용 리포스트 12건 뒤 조회가 무너짐(스팸 신호 우려) → repost_conv 도 하루 1번
+    if done_today(log, kind):
         print(f"::notice::오늘 {kind} 이미 함"); return 0
     try:
         e = greet(log) if kind == "greet" else repost(log) if kind == "repost" else repost_conv(log)
