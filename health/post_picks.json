@@ -12079,6 +12079,22 @@
     "price": 30000,
     "rocket": false,
     "src": "search:셀레늄 효모"
+   },
+   {
+    "name": "나우푸드 셀레늄 200mcg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=26200&itemId=65359&vendorItemId=3276044404&traceid=V0-153-4774435c3bb724d1&requestid=20261212054157319077421721&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/4MufHh1aydeukY5o4IIm690qG7eDeZ4QMOGZUlKN6IrS_t4du0Rvo-mxvEhApxJdXKBmqn99D53OwLLW9vND7rijaCdPQRaLKnvv1pL-uXLmOEWt8Sw2csfupv0gU0VAvtSht24v8F7Okn3ZsE-iLmkyo17iYduoezln2h7eaaVyBvNv94-7qnZ2SScWFMzaXnehqWavQ-aUoII69yyN10jlr4A3CXzHc4NndDI95cMshwEHi2ZnS1zQ-Vo9dsJUXrZFN9LbSLayvAZT2p7ul8jlj2BESVzNI1UFJQ5hhUf8UGdk49s32SUPUhFG7LAbFOkfWCkZwGMQMjD3nQYTy04qvNYBF9y6MqaPnP33f633TWqinfp1pWiyZOairyqNNZcYNggNz66m8rm8ksILridnzWuKGNcVBhURq5OxZKCMjUmf4ktsQ_C2dHeeeOGfdb9XBRVZWz3NCKKMQsGoI1Vb-yqU-mMv_subw70So_MoVo_3kLNGU6KOrcgQhiIYUT6Q9hzBQoQx8MaW0KQORClkiIBjzL47wzfLuOC8s17Ibw==",
+    "price": 11910,
+    "rocket": false,
+    "src": "search:셀레늄 영양제"
+   },
+   {
+    "name": "데이배리어 셀렌톡, 30정, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8414440118&itemId=24197141893&vendorItemId=95093999979&traceid=V0-153-53888283a5b7a242&clickBeacon=4eb22c50-f5a3-11f1-8168-62cdb2728b2a%7E3&requestid=20261212054157319077421721&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/I3zxjiVDq9tJU2kjI51nQNNHkdb6BNY1Rc_O_BqiqlYJiAE_I33pvXdDlW3MJNIGMVNcSNpK2Q9nQV-i0sHBFztzN45bru95WtUlmgJgZD96lQNPRmEfP_2z9cDU-H-RsZGfl1nPg7eSuCGZf7jNCwUgFxE-TU8lap-hXPz5KGZdYrNwBqEkKGgQb1qMFnt4fPCJMOY5UWsDp0FzFOEwabS_5B2-TRD8s862ceaYL_7i7L5M8jhU08OXYmVgq9HFMF3kRGc6s1aFd_bHIPq9nmKqXnpyUrPHu19Y_Fk2OfKgIQafV4v4yMfBTWWRSyGuvtuRQuMLNYHGCUlLNjY70OCsWzIQZRIFm1ehqziYhpLnJdZ8qS0H30pElIGbwxdKAjJxqrtxxzVnO6_ye8Nr2TPEJIOg6NH10uR5qdOYfj4BGqhvh2UiDU1pm19kMcVLAnL7BQuAq3Afpbly_IwyfmlQ4NKOgappSkictOz_hg3f-J0xDgVlnznwe26UTdaXgo2XokBUkB7_IJxrgU8b",
+    "price": 89520,
+    "rocket": true,
+    "src": "search:셀레늄 영양제"
    }
   ],
   "order": "fixed",
@@ -12098,6 +12114,7 @@
    ],
    "not": "어린이|키즈|강아지|반려|샴푸",
    "done": [
+    "셀레늄 영양제",
     "셀레늄 효모"
    ]
   }
