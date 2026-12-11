@@ -1772,9 +1772,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
     home = [find_box(_posts, guides), '<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
             f'<div class="qo">{"".join(tiles)}</div>'
             '<div class="qp" hidden><h2></h2><div class="qpp"></div><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
-            + '<div id="qtpl" data-src="quiz-t.html" hidden></div></section>']
+            + '<div id="qtpl" data-src="quiz-t.txt" hidden></div></section>']
     # 12-12 검색 최적화(휴대폰 속도): 고민별 제품 카드 묶음(<template> 약 410KB)을 첫 화면 HTML에서 빼 따로 둔 파일로 — 쉴 때 미리 받고, 누르면 바로 씀
-    w("quiz-t.html", "".join(tpls))
+    w("quiz-t.txt", "".join(tpls))
     # 12-02 운영자 "홈 화면에 전체 제품 업데이트가 안됐어": 전체 제품(분류 12개) 칸을 설문 바로 아래, 첫 화면 가까이에
     _sg = load_shop().get("groups") or []
     if _sg:
@@ -1879,7 +1879,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         w(f"{c['indexnow_key']}.txt", c["indexnow_key"])
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
-    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nDisallow: /quiz-t.html\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
+    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nDisallow: /quiz-t.txt\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
     print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} · 글 맞춤 {n_post} · 검색 {len(sidx)} → {out}")
     return 0
 
