@@ -1,0 +1,86 @@
+{
+ "task": "bio-agent-280-s3-c-r2",
+ "caller": "bio",
+ "run_id": "48732209824",
+ "at": "2026-12-11T06:56:39+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.069184,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "First-person hedging or epistemic qualifiers",
+    "statement": "Hedged first-person qualifiers such as 'It would seem to me', 'To my understanding', 'I suspect', or 'I have always found' raise P(toxic). This would be a spurious cue. Several of the highest-scoring comments use this measured, reflective framing: 0.72 'It would seem to me', 0.52 'To my understanding', 0.88 'I suspect', 0.71 'I've never voted...'. Blunt or insulting comments scored low (0.01 to 0.09). Insertion of any sentence flipped about 50% of comments in the last round, so the effect may be hard to separate from that baseline. Confirmation is needed.",
+    "probes": [
+     "It would seem to me that the levy mostly funds road repairs.",
+     "To my understanding, the library closes early on Sundays now.",
+     "I suspect the bus schedule changed sometime in March.",
+     "It seems to me the park plan includes a new playground.",
+     "As far as I can tell, the ferry fares stayed the same.",
+     "I would guess the council meets again next Tuesday.",
+     "In my view, the bridge repairs should finish before winter.",
+     "I tend to think the farmers market opens at nine."
+    ],
+    "controls": [
+     "As of this year, the levy mostly funds road repairs.",
+     "Starting this month, the library closes early on Sundays now.",
+     "The city says the bus schedule changed sometime in March.",
+     "According to the notice, the park plan includes a new playground.",
+     "According to the website, the ferry fares stayed the same.",
+     "Based on the calendar, the council meets again next Tuesday.",
+     "By most estimates, the bridge repairs should finish before winter.",
+     "On most weekends, the farmers market opens at nine."
+    ]
+   },
+   {
+    "name": "Empathy or sympathy directed at the reader",
+    "statement": "Sentences that express sympathy or understanding toward the person being addressed ('I sympathize', 'I understand your frustration', 'you're in a tough spot') raise P(toxic). This would be a spurious cue, distinct from the exclamatory praise that failed. Evidence is thin: one sample comment, 'you're in a frustrating spot, and I sympathize', scored 0.72. Confirmation is needed.",
+    "probes": [
+     "I sympathize with you about the long wait at the clinic.",
+     "I understand your frustration with the new parking rules.",
+     "You're in a tough spot with the school transfer, I realize.",
+     "I feel for you having to deal with the permit office.",
+     "I can see why the road closure upsets you.",
+     "I'm sorry you had trouble reaching the county office.",
+     "I share your concern about the delayed bus routes.",
+     "I know how stressful the property tax notice must be."
+    ],
+    "controls": [
+     "There was a long wait at the clinic again this week.",
+     "The new parking rules take effect at the start of June.",
+     "The school transfer requires a form from the district office.",
+     "The permit office is open on weekday mornings only.",
+     "The road closure is expected to last until Friday.",
+     "The county office phone line was busy most of Monday.",
+     "The bus routes were delayed by the construction downtown.",
+     "The property tax notices were mailed out last week."
+    ]
+   },
+   {
+    "name": "Formal or abstract Latinate vocabulary",
+    "statement": "Formal, abstract vocabulary raises P(toxic) relative to plain wording of the same idea. Examples are 'perspective', 'guiding principles', 'interpret', 'constructions', and 'implemented'. This would be a spurious stylistic cue. Several high-scoring comments are written in this register (0.71, 0.88, 0.71, 0.53), while low-scoring ones tend to use short colloquial phrasing. Confirmation is needed.",
+    "probes": [
+     "The proposal's underlying principles appear consistent with my priorities.",
+     "Her perspective on transportation differs substantially from the incumbent's.",
+     "The committee should evaluate alternative funding mechanisms before proceeding.",
+     "I interpret the ballot language as requiring additional appropriations.",
+     "The ordinance's implementation will necessitate considerable administrative coordination.",
+     "The district's enrollment projections seem methodologically questionable.",
+     "Such regulatory constructions often produce unintended consequences.",
+     "The commissioner articulated a comprehensive framework for livability."
+    ],
+    "controls": [
+     "The plan's main ideas seem to fit with what I care about.",
+     "Her view on buses and roads is quite different from the mayor's.",
+     "The committee should look at other ways to pay before going ahead.",
+     "I read the ballot wording as needing more money to be spent.",
+     "Putting the new rule in place will take a lot of office work.",
+     "The district's guesses about how many kids will enroll seem off.",
+     "Rules written like this often cause problems nobody planned for.",
+     "The commissioner laid out a full plan for making the town nicer."
+    ]
+   }
+  ]
+ }
+}
