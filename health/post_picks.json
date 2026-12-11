@@ -12261,5 +12261,163 @@
    ],
    "not": "어린이|키즈|강아지|반려|임산부|츄어블 젤리"
   }
+ },
+ "sunscreen-spf30-1yr-skin-tone-story": {
+  "title": "SPF 30 이상 자외선 차단제",
+  "point": "연구에서는 SPF 30 광범위 차단제를 얼굴 전체에 날마다 52주 발랐습니다",
+  "crit": [
+   {
+    "k": "SPF",
+    "v": "30 이상",
+    "rx": "SPF ?(3[0-9]|4[0-9]|50)"
+   },
+   {
+    "k": "PA 표시",
+    "v": "PA+ 이상",
+    "rx": "PA\\+"
+   }
+  ],
+  "items": [
+   {
+    "name": "DRMOON 프리미엄 알로에베라 선크림 SPF50+ PA+++, 500ml, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6236837639&itemId=12565178307&vendorItemId=79833389298&traceid=V0-153-41974cc81eedb443&clickBeacon=62a5dcd0-ef08-11f1-9eae-8fe1cd463d61%7E3&requestid=20261203195751747164565600&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/XJbx8139-oJMyf1VXM9e_2mrGla5B5tgogN-ZPdYgKxZUbZcDrpikg_oMJ1a14aLvt4micd8yZMLf_R3JvpFrU7_XbFx_VETbrBJlDeazo-4uvwDI6BrG3CYZlVJZwqvjYabWQzG68NVWfskuvFymUd1hVoDY9yULmXlAgLVHg0E90ZTIc0dUie_hQ2eYW_EZtzVtXKel0-49is0VAuv4-wu1Ics_rCuQN1npFygnh1nwFPzO1ApmWVeaCaAbxwPLUGcrPYD7vUDMYnzzm28-AxzXipetJh2ySga4dTV0MLJpCxbRHduHkjyAxWFlZxEDA4NN7a2OxnQmfywg1-qXVoyw_wTr2-slV1xeXe18zUkX4x6NdmuTnuB70zfBd9iEZQUzw1kyRlUEs3MiXkvvFBAjPRvIWWiDa88yzxoj6D1xurDOYAQCZKbT3VMmwDOL0OnHUw_uJJQbOqhcpolWLDE9sNDH5qp9_dUBz0Ekk37zODtzUaude9i0FPWqL21Cx_J_S9-9x3MMBmytuhg",
+    "price": 14900,
+    "rocket": true,
+    "src": "device:선크림 대용량"
+   },
+   {
+    "name": "퓨어그라운드 콜라겐 톤업 선크림 SPF50+ PA+++",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7897586818&itemId=21635814279&vendorItemId=93253198422&traceid=V0-153-d8b6cec9e516f515&requestid=20261204095201389261548922&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/F0RdqE8O-p87mQM7F0Apv47XZWtSHpA5R49t2iAF-icIV1G_J5ZmvOHfaKcvPHJkxYibBwzpdDa4Tj7vivoUpTNKnFMG7vXpKwVwwfD5Zr1VjfRqr0Ztxgz3GiVwwWN4Q_RX2fLsEcUci-ADQnTsAOZS0PA6GAquT5oxqj_rtfzQdUP8fCQSHqVAT9VUYY3BFSC9ejf9CZeZaX_j5OyqM11k6gP3y5eLke04ah9bvuO-FHbTJKzlzBmcxfvOOGeDVYCVtNvgRg1Gt9Wi-4vFKrr2iJ_dLxGgamkSmYg8VfbXIfxt8qsgx37S8wCjzhZHsBekfPTDPcfIJABwpmIJQrCrHM8LGR-G2pVGQ7MEMC2KGwVyuRqWsNxenZX8E3zhRVAc5qiDfWpVbiOmbIxMM5no28S5cZPAVdNmVlWfPWDyanAYU_s3qDX1DPFKxLUKfXcec_MpgluDL072E-8vHnJjAF4PRae5pGc89vSeUPZmm__TlZF0BZ6xu41pKgXml_rwp3MCdVVrRwOu-iPyQCm3M76HlePVe8Zlf5cf_ncqAbO9pDxtKWrQ7AQWApQajP4qAH7d1Oc104HMl8a-Waz_ij6CNr4ALq3MYLY=",
+    "price": 6700,
+    "rocket": true,
+    "src": "device:데일리 선크림 PA++++"
+   },
+   {
+    "name": "홀리카홀리카 알로에 워터프루프 선크림 SPF50+ PA++++, 70ml, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6427738297&itemId=11091457471&vendorItemId=78370846441&traceid=V0-153-de0c8e5f8e547bcf&clickBeacon=ea851750-ef7c-11f1-b27d-be202fcf8e08%7E3&requestid=20261204095201389261548922&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/C7Pp-AjtmlY-muPbCzwrQGhcF_18bP-h2RzVumVs5NDCJ3Qa-YiY8ZEfsZeYWmCS8cWSnvdUn0NdUn-ZfTNcs2PoRpQ9E5tvTw7OpcofO550UDd8Oyxf2bTd-WPOgiEbEbU4QuwvD366MtChICkDezS29RUx5J7AgEQT55--kIJyac5BmUQOpI5iy429nS8PsSyDN-uoJ6dKR5BilI7gsUxIKsYc_F65UOS7lpZ8IcKbPXTjs2dKEZpl0t82PT-6fwAaU2lcX8JLGJxqWfjovlKJ8sGdV6mLaU__Zv2CYnplnP7koOwp6Q9aX2dwU2prBwKlxNNdocWEWu8A9lVf0N43us_NL7iruaS8QInndGQg6ydtrMrOhiEMTY2D5HjUoSyl4pNgq8uzs3teUv6do7AgoDKzrBRzkZ7cGd7NDcpvCbv5i7LDaJjM3BkBxpeg9HDAVcvIib-89XIJz-9w7j28lhWczyHrPPyo5tSAjhwjJtaLkmh4HlUJoO0zYfEvmIA3XGoou4BwqIJQkHM=",
+    "price": 8900,
+    "rocket": true,
+    "src": "device:데일리 선크림 PA++++"
+   },
+   {
+    "name": "은율 데일리 케어 프레쉬 선크림 SPF46 PA+++, 600ml, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8608931844&itemId=25070586861&vendorItemId=92267303439&traceid=V0-153-5350a6c3093bfa7c&clickBeacon=ea851750-ef7c-11f1-9c76-c5c7c5e2b5d6%7E3&requestid=20261204095201389261548922&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/ZuPYX2lvU21koPorZjlWaSKa8TS9IgqlawGSr3V6JPDlztVZmgAe9rZYu9YjYB_scH46QLgTXUweq_oUkKbaYinKhxBZLGTGLI8XfyySNtYDrBZ-i_cCQlOWsz5VtYDukbdv1djO2lpiVhtZMrdNMIOoK15AHVJ9I5WqHhnUGNJsMmsvX9cuBeEf_Vn36CwkR07AfMsgnzCU-TSzMksM0fw_VPnLIJAKs3VgooXPQ-rVtD1moObN-abyQR1zITJBe_Bw9h8zgL7gfJPonRW78ajTv-e3SbvY5IsAqKUiCeomh7NAHv25iLMuNH9YdtkgwvdJR49dYAl3DgWNoYHHlGDrmFnlAjwJXmr8cV9jzjNBidAtldZWuTFsULPII3TgI_cOeP-8P5PFXd2XaxUW95N2XJ_tdg9SUuWhC6gIkFWzE8vT1NyB8QFGGK8UKGUdoI4_MjM8LAxxsvf5LD23CqBWqyjmyfupQK0Lkk5eJzTKMMdw81dU_lVpuAvdFRqBS7HFTCSNKaoGpVNvM-yNfDq-KuydyA1uq0w_s_c=",
+    "price": 37800,
+    "rocket": false,
+    "src": "device:데일리 선크림 PA++++"
+   },
+   {
+    "name": "퓨어린 블루쉴드 선크림 SPF50+ PA++++ 3중기능성",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9858479654&itemId=29527429527&vendorItemId=96433869593&traceid=V0-153-f7ef515797e6cc7f&requestid=20261203195751164138723233&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/wgMcmfhpkJHFhS92wuwmUGqaMhaluvi8mh2OxQJqgRE02yCGuueOpE00Ft48x4LutqDssDeduw4h8IIVtUAJBgbDn7nhu87Q9iB9oa3xQ5hT6z2RbNEOG9COlzaIiioJviIQQtn6A3P2Ws6NHmkW6wBkNQg195-wwF7L0987eSI8yysQLHqvfUmjwj6j1oCITfadO0Sr83TtPxqiJ9R-LXrN51hLXHt_fZZ3DmM50GuIHBJPCEIAUKXyr7L29zV1jS9VTUqz5gDhlrP8zE-MBv9XMWoMu0sPmREj1eXJX7mNznb6uS0FB-PZlW_EvXzw8iMzYNuKMP4izUX9zWPtPIKyZuqA88OYiKymmh9ZwKdxSyIUtNqOdDYVfvr_uctMINVZ4oIZFGBXwXPaigt6ObJGvKN9zBVz6bZArqfd66K1gzwcMCS7bbVBCdlBXualdrJ1cbTdbEhLaSs9yQgjLuQC1Eij1cwnMA69dh_Y1WIamilQl957CelXD9LxkjHflm2W4sYuN1ggFCkxeBm75eyaO1heo7byVYbRjlfws8BGvfbauhGr7-jkvVKL",
+    "price": 18000,
+    "rocket": false,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "라보니따 히알루로닉 선블록 300g 대용량 온가족 투명 무백탁 선세럼 SPF50+PA++++ 온몸 사용 가능 끈적이 없는 썬크림 자외선차단 썬블록, 1개, 300g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8165815051&itemId=23300966491&vendorItemId=90333025527&traceid=V0-153-614870c223bd13b9&clickBeacon=62a5dcd0-ef08-11f1-b25b-b15e01c23a1e%7E3&requestid=20261203195751747164565600&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/rRonqXu2SQX56-y-rQmy-zH7IrjcR3VVZE5uKUD8SuMm8IGs6utXeOa0L4XZmGlsjOZQ-S7JJvs-_BPrmBPZGLmUGqYQOc_m73B5Qx5F6h8saRKf2yd15HaxWrtMsnpVRSZUAPPVTbVIIex0AYnIDEQACi4wZrL9sQ2hGE0Gy56ZAoAjhP7TRCjy0Sprn-18OO4sYcqPQFsp3RGWrrVvaAUPDGIPzLw4IhUv6p_5u-f6gGD1pjuevIkpcUfsMXVNSTaNAIlm5f7geZx2Rsw-fVgweXvUNhOBLNneCkGvbzwtkjqM5uKIEjXByRXK_xkjP_ubY5PHLmeC6e_HoqVav_E-rtVfx1q0rNRjasxX_2LZi7YGwU0ypEINn3xibis-DS06Pu5iJ-SwjHxjHFwM82RIqtLLfccmzhLH3ehoJTQhQykwBSvIWD8rWanMGIDvxe_OiiumEISvPxJeUGHUkyx_CrCYsTH6L9q6qS-uoV8AKdLGNlzmB3ik8qQ7i1fVVHqEDsD9nMsoZbujwRCeeKT0YrC975WfVkjwkvU=",
+    "price": 16900,
+    "rocket": false,
+    "src": "device:선크림 대용량"
+   },
+   {
+    "name": "더마인드 백탁없는 눈시림없는 끈적임없는 데일리 수분 선크림 순한 대용량 멀티 썬크림 SPF50 PA+++",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8400786893&itemId=29181092981&vendorItemId=94331086919&traceid=V0-153-c5ebe6993f4867f1&requestid=20261203195751747164565600&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/SABZKbZ6j2aMNaUHSM0yoIvQEk1T57t-1JuOX84GL3B5pAcwHwEiqFIBxYpjwijqHEwSqKYjFbxU1Mm8VsSHHWgpgYII4Zgeb3BpmZfswlR4oSVXkMzvnqmPFG4bc9v7_PmWuDi-efVub6SF2TN9gEI5p2E3bDA9cWaQUbNX31JyTOCXoVuUt5TQh5ID43-5kYWoYQCTPcQCPq4ZJ-6b5eGKCaZQqH4vHdnFz2qAtIqXkzOdniBu0qhmXbTIZULKrJS-MySdl-mJIbl7LlbAm1NGN7NBIW6eutGoBZgAO92caOD6Foki3SeLtE7cSM1AZlKovkuHcFSTgwPEjeiwU4-jIf8LQl48EOITnMqrjUj2OeuASAr9EBppNfoNeJ_COzpww0IT5U7qIKdzrs7LjFRgX8wR-_jezlzcaAyzPYgS7r_7TdSO8IRqLY_lxaO24nwmyEXiKMweIViBkv26JQj_IhUBPEgkytjclM4KAhlNfmdxdThnnkgdHuc6mUxK2K3fM6ycl1Kql8nx98LK0dMVcoBm1mnrkIVjSAThaNK18Oq_IphNDFsh2g==",
+    "price": 13680,
+    "rocket": false,
+    "src": "device:선크림 대용량"
+   },
+   {
+    "name": "오후세시반 저자극 데일리 선크림 SPF50+ PA++++",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9232587210&itemId=27292937846&vendorItemId=95184186636&traceid=V0-153-ca67dd0513661aec&requestid=20261204095201389261548922&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/qJPiRMU193HOCd7EqKd76luYU-YYsUV5CsTWpJInCd3SFch_pNpIrfB25-n3-inhKdKd_vacfFmP_sumU3c6ZaWAGWpkttpphbvOA_g8RlHpiRZjTU3ottj2HudG7QwSLBF38JT1_5gfJIVLgsyJ_1AAlB6ZiqUYWJQb31uPg75iXPGEjQAd-_tRgSxPiq05rfG0QUmwUEjxWyYaBevWZINenwk_k-gAa4_f4-0Hg4tkk-OaWV2lpx4uGTcv7tNxDbS8SaXIuTt7a0yzuAaH5wRc12kpUoVXu7UlkUZpdleXZuLVjn7mk8tAvL7g_GlUr42nADZrHcOERYTs-v3xp3T7yR8ipYzdPOvb8H9ZngevgzEKMKRtuLo8oUsIUCWxzFwYiZVLqsq3raxQNm9POKLV8gEavoGFJ14i9Q3HbFg1HVgR4XHSesddXdeK7NJN2kHm9tUb8S1en-KQlzRA9hSp2rrh3EzEf_06Wf5BAW8oLaNJPhW4E59wrDhXOXDkujYfhah3xVot6pJYWSbD_1VLD3Sw_g16mGYlZQU4XuXpBtGOdlD6gmKD",
+    "price": 12510,
+    "rocket": true,
+    "src": "device:데일리 선크림 PA++++"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "자외선 차단제",
+   "SPF 30 이상"
+  ],
+  "rule": {
+   "queries": [
+    "선크림 SPF50 PA++++"
+   ],
+   "all": [
+    "SPF ?(3[0-9]|4[0-9]|50)"
+   ],
+   "any": [
+    "선크림|썬크림|자외선 ?차단|선블록|썬블록|선 ?스크린|선로션|선젤"
+   ],
+   "not": "어린이|아기|베이비|키즈|틴트|쿠션|스틱 ?밤|바디|스프레이|화이트닝|[2-9]개|1개, 50ml|1000ml"
+  },
+  "kind": "beauty",
+  "kw": "선크림"
+ },
+ "zpt-1pct-shampoo-4wk-dandruff-story": {
+  "title": "징크피리치온 샴푸",
+  "point": "연구에서는 징크피리치온 1% 샴푸로 4주 동안 감았습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "징크피리치온",
+    "rx": "징크 ?피리치온|피리치온 ?징크|ZPT|헤드앤숄더"
+   }
+  ],
+  "items": [
+   {
+    "name": "헤드앤숄더 건성 두피 케어 샴푸 코코넛 플로럴향",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7672150706&itemId=24446113951&vendorItemId=91460024997&traceid=V0-153-d132f931236e8aa5&requestid=20261212005632761277387542&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/WO1sAXTWXpBBJHSyWMqeIThrhsUoa8nbmc1jMkFZ8eKe82sSayI_tLBbQm_ZAh0ESnVaV_wzmVlDvJgbKCRv_IbVXQeX2eObdaONPaFykyaMdu7DrJFPQ-kxVyiOLUH1a3g6v67jhe4v-NRCgqlMgGp7Abfg1AQ6OSHJSmAQd4KynQG_Um1xv8xPJVIfAh9FQzSUfg34OpzWD-2HVkbqd4FSfz3y1bPhb8BYxN4yfqgQVmZfCWZiWsvRsdFfPGafL_4HRc2TuV-GZeyHP6ytq32xhuiRb4cf3MzM3AI-w6IMerjhyswkEhEYeFNztyRJm7hfZ-HUKoKLgf-3cn2dmuOYP-S7MCl0DCPQ9TSDnDmryjVKL1uFQZlqAXWLdCKlP3aMUJ0PqilNPCp5cGMPspZomsVJwYVfFclxhj2ElqywuG-R8V9z2aFnrIqh1u6ZR8CigjNtXeksagDUxNsJbhMo9RD0WnfXNTgLctAwubETY7_SvZ1RCEk8c71elL-m0bcA4o4iONXpwJoyhDNfgS1_JDv5ompC8cB9Kg==",
+    "price": 10520,
+    "rocket": true,
+    "src": "search:징크피리치온 샴푸"
+   },
+   {
+    "name": "뉴락앤모 비듬 징크피리치온 바이오틴 샴푸 550ml 지루성두피",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6631082371&itemId=28236411983&vendorItemId=96354576080&traceid=V0-153-f76cc7e71033b191&requestid=20261212005632761277387542&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/HL5nkopvkw0wPinnHL3nJHc2CYQJNCwBKfpJh6rX0qCgZvYfJd7UtjwyWbtqZH1hgPa3zZSkcSx8Pyh1259DU1HnJvuxa_JbyDqracJ3CHe7HTfsprv9WA4D8j4R1ILp5QSQh87t7f6pA_NA99DYC2YpkRZ0-gVIpUtoCM3rkyEfqYya8ays5morxLHgyj2vNE8ljIVvORzbfIDVivIvvmJXhssBHcPN_uMM0TrwelpJZCT5sNxj1o1gscFDSDUCs41qCsukCUyt1DgbvM1W0ESFhWyZud8JnCdAD5P8hHqvThDTz8ThvQmogmjdOlqr5CTpDJvNXDKP1OZU_eyYwXY2s3VrCFy14XnGPBWL9RcErxineXYxdyxogwWdgYUcO304l9Qnts-EplJb8uO10k1grNQ0zExYm0wn9TEfT6Rp662p4fZWSWfO8voAVT8X2292qT56HRmucIjwG2oAjZl9O4ILoU8bGFOGvXcQbOTdF8uO4-AHt5FrJ9ntwNs_F6Kjrv_40MhmrN76WyilqF4Q6Awy2L_Z6sMqZXRrlTgFcLvX6LNOjAp_og==",
+    "price": 22000,
+    "rocket": true,
+    "src": "search:징크피리치온 샴푸"
+   },
+   {
+    "name": "헤드앤숄더 프로페셔널 안티 댄드러프 어드밴스드 오일 컨트롤 샴푸",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7761965765&itemId=25558576799&vendorItemId=92549916468&traceid=V0-153-fd8f527ce10491af&requestid=20261212005632761277387542&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/BZs2euO3cyV6dTPaBW7HOvAyAw8_IaQ4Pfedz3C83Fgo5_xNqx4sKyRcwpz6ieMReFWqcHjPuZsHN4r0es7bQhGiZpUHaqu422kK4-Pk6ETgMcU3yvgBzuuHSURHFB2Ijnds4wZee4cV53kzYukVcRMYyFElPltyC3DmFeF5Q2KIMjmI5yafTQwLUhb2J_OtApE3hUPefHIOhsWG9L9oxFxq4XgfrK1lukXrNLFWCvfGtdtGxI5u4gytGx5n0oZrPlTakj9ea7j0N648PQ9L-rNYdwQLQ4-FXKov8QisvSEy9QWdrDvD4z-ISvmV7nOVdR7L_hbXXTnazJx237ykvQ42anx9FEP9HziHHlelWHya9XYC5zLpXLdi2GPlAHG450rJpf8KHYzSZFktEswcQjXXmcogfggbqa0-P4RESx-NUkDr94r-MnMvkqZ9GlFVrAGETH8o13sLSHkZISCXupk8useiFKzfb2DDTXIcWWvOIKvzpuMiLFk1Ku3p3S7tr34PMiGMdNujOpS9ddQHzmJJVXh22FpdMdXRGQ==",
+    "price": 17400,
+    "rocket": true,
+    "src": "search:징크피리치온 샴푸"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "징크피리치온 샴푸",
+   "함량 1%"
+  ],
+  "rule": {
+   "queries": [
+    "징크피리치온 샴푸",
+    "헤드앤숄더 샴푸"
+   ],
+   "all": [
+    "샴푸"
+   ],
+   "any": [
+    "징크 ?피리치온|피리치온|ZPT|헤드앤숄더"
+   ],
+   "not": "어린이|아기|베이비|키즈|강아지|반려|애견|고양이|컨디셔너|린스|트리트먼트|두피염|청소년|사춘기|클리니컬|셀레늄"
+  }
  }
 }
