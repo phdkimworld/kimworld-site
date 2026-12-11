@@ -11849,5 +11849,51 @@
     "콜라겐 펩타이드 분말"
    ]
   }
+ },
+ "krill-1g-2g-12wk-skin-story": {
+  "title": "크릴오일 하루 1~2g: 12주 피부 수분 연구",
+  "point": "연구는 크릴오일 하루 1g·2g, 12주",
+  "crit": [
+   {
+    "k": "하루 양",
+    "v": "크릴오일 1~2g",
+    "rx": "\\b(1000|1,000|2000|2,000) ?mg|\\b[12] ?g"
+   },
+   {
+    "k": "형태",
+    "v": "인지질 크릴오일",
+    "rx": "인지질|크릴"
+   }
+  ],
+  "items": [
+   {
+    "name": "커클랜드 크릴오일 500MG 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9729361110&itemId=29115098208&vendorItemId=95132543792&traceid=V0-153-ed2d5920060dfdc0&requestid=20261205235350561262419561&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Z20xc8jZ63QIs8PbZ8HtUTBrj58olagNc-e6CxStnEdPN163o559ZR3y-a1apFTTeIexn0aHPYDZBRz-2l1r2kKRE5tVSqsMSOTkDe4hdwfqh8fGTJhqXAMKu1WD2WR4P8WPUnc3cu3BL0AF7XCN-ViqyAlN7aqw8EwAqYFzCWQGKS1flYUKd37J48ZMvxTNFCcv-qn57fo3O0GUT_zz91y5IkgaT0h1JTr5DbQLzQiM1moASHGnKo6q7_5v9BBYTE-9iwH-m5-3hQAUM41qRbHNOkFhsdZMxGcexZqqGiaHaqRJ4Gmy9HqSwkF0x0_j6SJDe9Iuvj6kY9vsBEHHLzIqIL1xc8x6AByB-cA3jdFMdgLK7s9VnNGkZ_pSdxKjrJjflKIHfghIAAe6IKcDKynWXrHFlIrDV5NwdxUYMg_HHeHiLbdBCKQbRbHJlhYJa-yAxIze4r-vVTo7q_t7nQLG8k9jtZx-PASxo-3Op8MQq_Rg9MeekLDjrXULIULyKIfmSYrth2jtTtk6SacgjPwxhTv0Y9lYMaZ57kvRov53ud1kiaN7Yz0=",
+    "price": 27300,
+    "rocket": false,
+    "src": "device:크릴오일"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "크릴오일",
+   "하루 1~2g"
+  ],
+  "rule": {
+   "queries": [
+    "남극 크릴오일",
+    "크릴 인지질 오메가3",
+    "krill oil"
+   ],
+   "all": [],
+   "any": [
+    "크릴"
+   ],
+   "not": "어린이|키즈|강아지|반려"
+  },
+  "kind": "tool",
+  "kw": "크릴오일 하루 1~2g: 12주 피부 수분 연구"
  }
 }
