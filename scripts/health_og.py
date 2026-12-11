@@ -51,7 +51,7 @@ def main():
         icon(n, od / (f"icon-maskable-{n}.png" if pad else f"icon-{n}.png"), pad)
     # 12-02 운영자 "10종이 아닌데 썸네일이 달라": 글 맞춤 페이지(/p/<slug>/)마다 자기 미리보기 그림 — 성분 · 그 글의 기준 · '글에서 말한 제품'
     n = post_og(od)
-    print("ok", len(c["guides"]) + 1, "글 맞춤", n)
+    print("ok", len(c["guides"]) + 1, "글 맞춤", n, "블로그", blog_og(od))
 
 
 def post_og(od):
@@ -77,6 +77,82 @@ def post_og(od):
     return n
 
 
+# 12-11 운영자 "검색 페이지 노출시 썸네일이 클릭 경쟁률 있도록 검색자 입장에서 만들어":
+#   검색 결과 썸네일(네이버는 작은 정사각, 구글은 16:9·1:1)에서 한눈에 읽히게 — 성분명 크게, 그 글의 조건, '○명 · ○주 연구, 결과는?'.
+#   주제마다 바탕색이 달라 목록에서 서로 구별되고, 다른 검색 결과(사진·어두운 카드) 사이에서 밝게 튄다.
+#   1200×900(4:3) 한 장: 가운데 정사각(900)·가로 16:9(675) 어느 쪽으로 잘려도 글자가 남도록 가운데 880×600 안에만 그린다.
+BW, BH = 1200, 900
+TONE = {"eye": ((228, 238, 255), (29, 78, 216)), "heart": ((255, 233, 233), (190, 18, 60)), "joint": ((255, 242, 214), (180, 83, 9)),
+        "gut": ((226, 245, 230), (21, 128, 61)), "liver": ((255, 246, 204), (161, 98, 7)), "beauty": ((253, 232, 242), (190, 24, 93)),
+        "brain": ((236, 232, 252), (109, 40, 217)), "aging": ((230, 244, 241), (15, 118, 110)), "vitamins": ((255, 240, 220), (194, 65, 12)),
+        "minerals": ((232, 240, 246), (51, 85, 120)), "protein": ((233, 240, 255), (37, 99, 235)), "exercise": ((233, 240, 255), (37, 99, 235)),
+        "men-women": ((245, 233, 250), (147, 51, 234)), "food": ((235, 245, 225), (77, 124, 15))}
+INK = (17, 17, 17)
+
+
+def blog_lines(v: dict) -> tuple[str, str, str]:
+    import re
+    og = [x for x in (v.get("og") or []) if x][:2]
+    t = v.get("title", "")
+    top = og[0] if og else t.split(" ")[0].split(",")[0]
+    key = og[1] if len(og) > 1 else ""
+    src = f"{v.get('point', '')} {t}"
+    n = re.search(r"(\d[\d,]*)\s*명", src)
+    du = re.search(r"(\d+(?:\.\d+)?)\s*(주|개월|년|일|시간)(?![가-힣])", v.get("point", "")) or re.search(r"(\d+(?:\.\d+)?)\s*(주|개월|년|일)(?![가-힣])", t)
+    bits = [f"{n.group(1)}명" for _ in [0] if n] + [du.group(1) + du.group(2) for _ in [0] if du and du.group(0) not in key]
+    q = (" · ".join(bits) + " 연구, 결과는?") if bits else "연구 결과, 숫자로 정리"
+    return top, key, q
+
+
+def blog_draw(top, key, q, tone, out):
+    bg, ac = TONE.get(tone) or ((241, 241, 236), (20, 35, 28))
+    im = Image.new("RGB", (BW, BH), bg)
+    d = ImageDraw.Draw(im)
+    cx, maxw = BW // 2, 820
+    f1 = fit(d, top, "Black", 190, maxw)
+    f2 = fit(d, key, "Black", 104, maxw) if key else None
+    f3 = fit(d, q, "Bold", 54, maxw - 80)
+    h1 = f1.getbbox(top)[3]; h2 = f2.getbbox(key)[3] if key else 0
+    pill = f3.getbbox(q)[3] + 44
+    tot = h1 + (28 + h2 if key else 0) + 48 + pill
+    y = (BH - tot) // 2 - 10
+    d.text((cx - d.textlength(top, font=f1) / 2, y), top, font=f1, fill=INK); y += h1 + 28
+    if key:
+        d.text((cx - d.textlength(key, font=f2) / 2, y), key, font=f2, fill=ac); y += h2
+    y += 48
+    pw = d.textlength(q, font=f3) + 72
+    d.rounded_rectangle((cx - pw / 2, y, cx + pw / 2, y + pill), radius=pill // 2, fill=INK)
+    d.text((cx - d.textlength(q, font=f3) / 2, y + 14), q, font=f3, fill=(255, 255, 255))
+    d.rectangle((0, 0, BW, 14), fill=ac)
+    b = "김박사 건강 노트"
+    fb = f("Bold", 34)
+    d.text((BW - 70 - d.textlength(b, font=fb), BH - 84), b, font=fb, fill=ac)  # 아래 모서리(넓게 보일 때만)
+    im.save(out, optimize=True)
+
+
+def blog_og(od):
+    import json
+    import sys as _s
+    _s.path.insert(0, str(ROOT / "scripts"))
+    from health_build import post_list
+    picks = json.loads((ROOT / "health/post_picks.json").read_text(encoding="utf-8"))
+    try:
+        st = json.loads((ROOT / "health/post_stories.json").read_text(encoding="utf-8"))
+    except Exception:
+        st = {}
+    tiles = {s_: t for s_, _, t in post_list()}
+    n = 0
+    for slug, v in picks.items():
+        if not v.get("items"):
+            continue
+        try:
+            v2 = {**v, "point": f"{v.get('point', '')} {(st.get(slug) or {}).get('study', '')}"}  # 기준에 사람 수가 없으면 글 요지의 연구 설명에서
+            blog_draw(*blog_lines(v2), tiles.get(slug, ""), od / f"b-{slug}.png"); n += 1
+        except Exception as e:
+            print(f"✗ b-{slug}.png: {e}")
+    return n
+
+
 def icon(n, out, maskable=0):
     """11-30 운영자 "건강몰 앱 설치 기능도 추가": 홈 화면 아이콘(검정 바탕 + 초록 고리 + 흰 '건'). maskable 은 가운데 80% 안에."""
     im = Image.new("RGB", (n, n), (20, 20, 20))
@@ -95,6 +171,6 @@ def icon(n, out, maskable=0):
 if __name__ == "__main__":
     import sys
     if "--posts" in sys.argv:
-        print("글 맞춤", post_og(ROOT / "health/og"))
+        print("글 맞춤", post_og(ROOT / "health/og"), "블로그", blog_og(ROOT / "health/og"))
     else:
         main()

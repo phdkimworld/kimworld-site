@@ -672,7 +672,7 @@ def rss_xml(c: dict, base: str, items: list) -> str:
 
 
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
-         og_title: str | None = None, og_img: str = "home", ads: bool = True, og_type: str = "website", head: str = "") -> str:
+         og_title: str | None = None, og_img: str = "home", ads: bool = True, og_type: str = "website", head: str = "", og_wh: tuple = (1200, 630)) -> str:
     depth = path.count("/")
     up = "../" * depth
     base = c["url"].rstrip("/")
@@ -696,7 +696,7 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     upd = esc(cat.get("updated") or "")
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
-<meta property="og:type" content="{esc(og_type)}">{head}<meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="{esc(og_type)}">{head}<meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=2"><meta property="og:image:width" content="{og_wh[0]}"><meta property="og:image:height" content="{og_wh[1]}"><meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}<link rel="alternate" type="application/rss+xml" title="김박사 건강몰" href="/rss.xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/og/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강몰">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
@@ -1252,17 +1252,18 @@ def blog_posts() -> list[dict]:
 
 def blog_html_body(base: str, p: dict) -> str:
     """RSS(네이버) 본문: 그림 + 글 전체 + 글 주소."""
-    return (f'<p><img src="{esc(rss_img(base, "p-" + p["pick"]))}" alt="{esc(p["hl"])}" width="1200" height="630"></p>'
+    b_ = "b-" + p["pick"] if (PICKS.parent / f"og/b-{p['pick']}.png").exists() else "p-" + p["pick"]
+    return (f'<p><img src="{esc(rss_img(base, b_))}" alt="{esc(p["hl"])}" width="1200" height="{900 if b_.startswith("b-") else 630}"></p>'
             + "".join(f"<p>{esc(x)}</p>" for x in p["paras"]) + f'<p><a href="{esc(base)}/blog/{esc(p["slug"])}/">김박사 건강 노트에서 읽기</a></p>')
 
 
 def blog_item(p: dict, up: str) -> str:
     ex = " ".join(p["paras"][:2])
     ex = ex[:90] + "…" if len(ex) > 92 else ex
-    og = (PICKS.parent / f"og/p-{p['pick']}.png").exists()
+    og = (PICKS.parent / f"og/b-{p['pick']}.png").exists()
     return (f'<a class="bi" href="{up}blog/{p["slug"]}/"><span class="bt"><b>{esc(p["hl"])}</b><span>{esc(ex)}</span>'
             f'<small>{esc(TILE_LAB.get(p["tile"], ""))} · {esc(p["at"].replace("-", ". "))}.</small></span>'
-            + (f'<img src="{up}og/p-{p["pick"]}.png" alt="" loading="lazy" width="120" height="63">' if og else "") + "</a>")
+            + (f'<img src="{up}og/b-{p["pick"]}.png" alt="" loading="lazy" width="96" height="96">' if og else "") + "</a>")
 
 
 BLOG_CSS = ('<style>.bart{max-width:680px;margin:0 auto}.bcrumb{margin:18px 0 0;font-size:13px;color:var(--muted)}.bcrumb a{color:var(--muted)}'
@@ -1311,6 +1312,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
         sub = ("b-" + p["slug"])[:60]
         lab = TILE_LAB.get(p["tile"], "")
         og = (PICKS.parent / f"og/p-{p['pick']}.png").exists()
+        bimg = f"b-{p['pick']}" if (PICKS.parent / f"og/b-{p['pick']}.png").exists() else (f"p-{p['pick']}" if og else "")  # 12-11 검색 썸네일(4:3, 검색자용)
         mins = max(1, round(sum(len(x) for x in p["paras"]) / 500))
         paras = [f"<p>{esc(x)}</p>" for x in p["paras"]]
         if st.get("study") and st.get("result"):  # 네이버 블로그의 인용 상자처럼: 글 앞부분 뒤에 연구 한눈에
@@ -1322,7 +1324,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 f'<p class="bcrumb"><a href="../../">홈</a> › <a href="../">{BLOG_NAME}</a>' + (f' › <a href="../c/{p["tile"] or "etc"}/">{esc(lab)}</a>' if lab else "") + '</p>'
                 f'<p class="bk">{esc(p["kick"])}</p><h1>{esc(p["hl"])}</h1>'
                 f'<div class="bby"><i>김</i><span><b>김박사</b>{esc(p["at"].replace("-", ". "))}. · 읽는 데 {mins}분</span></div>'
-                + (f'<figure class="bimg"><img src="../../og/p-{p["pick"]}.png" alt="{esc(p["hl"])}" width="1200" height="630"></figure>' if og else "")
+                + (f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg else "")
                 + f'<div class="btx">{"".join(paras)}</div>'
                 + (f'<p class="bsrc">처음 올린 곳: <a href="{esc(p["permalink"])}" target="_blank" rel="noopener">김박사 Threads</a></p>' if p.get("permalink") else "")
                 + (f'<p class="btag">{"".join(f"<a href=\"../../search/?q={esc(x)}\">#{esc(x)}</a>" for x in p["tags"])}</p>' if p["tags"] else "")
@@ -1338,7 +1340,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + '</article>' + SHOP_CSS + '<style>' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}</style>' + BLOG_CSS)
         lead = " ".join(p["paras"][:2])
         desc = lead[:150] + "…" if len(lead) > 152 else lead
-        img = f"{base}/og/{'p-' + p['pick'] if og else 'home'}.png"
+        img = f"{base}/og/{bimg or 'home'}.png"
         ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["hl"][:110], "description": desc, "inLanguage": "ko-KR",
                "datePublished": p["at"], "dateModified": p["mod"], "author": {"@type": "Person", "name": "김박사", "url": base + "/about/"}, "publisher": org,
                "image": img, "mainEntityOfPage": f"{base}/blog/{p['slug']}/", "articleSection": lab or "건강"},
@@ -1356,7 +1358,8 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + "".join(f'<meta property="article:tag" content="{esc(x)}">' for x in p["tags"]))
         SM_IMG[f"blog/{p['slug']}/"] = img
         w(f"blog/{p['slug']}/index.html", page(c, cat, title, body, f"blog/{p['slug']}/", desc, "blog", ld=ld,
-                                                og_img=f"p-{p['pick']}" if og else "home", og_title=p["hl"], og_type="article", head=head))
+                                                og_img=bimg or "home", og_title=p["hl"], og_type="article", head=head,
+                                                og_wh=(1200, 900) if bimg.startswith("b-") else (1200, 630)))
         lastmod[f"blog/{p['slug']}/"] = p["mod"]
         feed.append((p["hl"], f"blog/{p['slug']}/", desc, p["at"], blog_html_body(base, p)))
     tabs = [k for k in TILE_LAB if any(x["tile"] == k for x in posts)]
