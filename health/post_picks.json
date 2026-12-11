@@ -12517,6 +12517,14 @@
     "price": 15900,
     "rocket": true,
     "src": "search:레티놀 크림"
+   },
+   {
+    "name": "코스알엑스 더 레티놀 0.3 크림",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7717472066&itemId=20703048947&vendorItemId=88459107792&traceid=V0-153-3d3cbc938b9fd072&requestid=20261212044206826169405694&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/HHWXUp3_KQ7VfpfyHA9QSOkaGMYZtzfz2efa5sj7b8Ze1pKbKeJUtDbkrY_KscJFh0fs4a4r0C6lVhShvFctn_dktCyUktnboRQnpeXkYnDZvvm52L540AnDyWRhP-Dleq5DAN2aHDHrHoA4AuLknM5QkaPaHD1QYZEYkra5alrmAWfcd0pL_27_Auy-dHbOgfOgT33J6Eql7ZuJx8zxqm50raIfB9fOpShXi4Rv9EOL8eZ1IBY_w7SgRtLpo5zXIKNHkdZQ2Hrh_r_Bc2ImYs-APm8LorBLC9fRRb3aU4ehFT5-7Xsdsja_qqGNAZ0-VUUaeQGuzihf3Oc_pw40lAK0A0vQQWpOUTS4j3I1gwmg9pHraOsQ7LtdwzTN0eG0YDlMAK_mPvP5GWC0fidDL_Npapvp_tVQkKNlySjWWp8axSJgnrWLNVZ8rllX_1z2WmeuEafyD8N29MGhsWgVcPlMZf9zoEQAnkCZCEFcCQj9Wqr0Ma9AUcM6JiJHdogebmU_bgQjvcLhQnly_F5OdjtY30wigvw2",
+    "price": 18270,
+    "rocket": true,
+    "src": "search:레티놀 크림"
    }
   ],
   "order": "fixed",
@@ -12535,7 +12543,10 @@
    "any": [
     "크림|로션|세럼|에센스|앰플"
    ],
-   "not": "어린이|아기|베이비|키즈|레티날|바쿠치올|트레티노인|아이 ?크림|[2-9]개|0\\.1 크림, 20ml"
+   "not": "어린이|아기|베이비|키즈|레티날|바쿠치올|트레티노인|아이 ?크림|[2-9]개|0\\.1 크림, 20ml",
+   "done": [
+    "레티놀 크림"
+   ]
   }
  },
  "glucosamine-1500mg-24wk-2yr-compare-story": {
