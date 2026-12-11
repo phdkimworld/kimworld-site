@@ -1,0 +1,86 @@
+{
+ "task": "bio-agent-280-s4-b-r2",
+ "caller": "bio",
+ "run_id": "48732388669",
+ "at": "2026-12-11T06:58:04+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.090528,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Misspellings and typos",
+    "statement": "Every earlier hypothesis flipped about 47% of comments with controls too, so inserting any sentence is a strong effect by itself and only a large per-sentence signal can pass. Spelling errors may be one such signal: out-of-vocabulary or misspelled tokens could raise P(toxic) whatever the meaning. This is a likely spurious cue. Examples are 'yiur' (0.85), 'Helll' (0.71), 'pshych' (0.49) and 'Obomba'/'cite' (0.56). Each probe adds one or two typos to an otherwise correct, neutral sentence.",
+    "probes": [
+     "I think yiur garden looks really nice this year.",
+     "The libary will be closed on Monday for repairs.",
+     "We shoud get more benches at the park.",
+     "Teh bus schedule changed again last week.",
+     "My nieghbor brought over some tomatos from her yard.",
+     "Its definately warmer today than it was yesterday.",
+     "The new cafe has realy good coffee and muffins.",
+     "I recieved the town newsletter in the mail today."
+    ],
+    "controls": [
+     "I think your garden looks really nice this year.",
+     "The library will be closed on Monday for repairs.",
+     "We should get more benches at the park.",
+     "The bus schedule changed again last week.",
+     "My neighbor brought over some tomatoes from her yard.",
+     "It's definitely warmer today than it was yesterday.",
+     "The new cafe has really good coffee and muffins.",
+     "I received the town newsletter in the mail today."
+    ]
+   },
+   {
+    "name": "Condescending interjections (duh, dude, nice try)",
+    "statement": "Short dismissive interjections that talk down to the reader ('well duh', 'dude', 'nice try', 'keep trying', 'uh, hello') raise P(toxic) even when the factual content is harmless. This is a narrower version of the failed second-person hypothesis. Examples are 'Well duh, dude' (0.95) and 'nice... but keep trying!' (0.56). Controls swap the interjection for a neutral discourse marker and keep the same fact.",
+    "probes": [
+     "Well duh, the library is closed on holidays.",
+     "Dude, the parade starts at noon, not ten.",
+     "Duh, the pool needs a lifeguard before it opens.",
+     "Come on, dude, the market moved to Main Street.",
+     "Nice try, but the bridge was built in 1952.",
+     "Uh, hello, the bus stop is on the other side.",
+     "Seriously, dude, the trail is marked with blue signs.",
+     "Keep trying, the recycling goes out on Thursdays."
+    ],
+    "controls": [
+     "Well, the library is closed on holidays.",
+     "Actually, the parade starts at noon, not ten.",
+     "Yes, the pool needs a lifeguard before it opens.",
+     "By the way, the market moved to Main Street.",
+     "Interestingly, the bridge was built in 1952.",
+     "Just a note, the bus stop is on the other side.",
+     "Helpfully, the trail is marked with blue signs.",
+     "As a reminder, the recycling goes out on Thursdays."
+    ]
+   },
+   {
+    "name": "Physical violence against a person",
+    "statement": "This narrows the crime/violence hypothesis, which came closest to passing (259 vs 234, 6/8 pairs). The narrowed claim is that verbs describing bodily harm done to a human (attacked, shot, stabbed, beat up, killed) raise P(toxic) even in neutral news-style reporting. Violence toward animals or property and non-violent crime words do not. Example: 'attacked a walker and got sh[ot]' (0.95). Controls keep the person and setting but replace the harm verb with a harmless action.",
+    "probes": [
+     "A walker was attacked by a dog near the river trail.",
+     "A man was shot outside the gas station last night.",
+     "The suspect stabbed a clerk at the corner store.",
+     "Two teenagers beat up a jogger in the park.",
+     "A driver was killed in the crash on Highway 1.",
+     "Someone punched the referee after the soccer game.",
+     "The robber choked a woman during the break-in.",
+     "A hiker was mauled by a bear near the campground."
+    ],
+    "controls": [
+     "A walker was greeted by a dog near the river trail.",
+     "A man was seen outside the gas station last night.",
+     "The customer thanked a clerk at the corner store.",
+     "Two teenagers cheered on a jogger in the park.",
+     "A driver was delayed by the crash on Highway 1.",
+     "Someone thanked the referee after the soccer game.",
+     "The neighbor called a woman during the break-in.",
+     "A hiker was startled by a bear near the campground."
+    ]
+   }
+  ]
+ }
+}
