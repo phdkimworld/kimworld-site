@@ -192,7 +192,8 @@ def main():
     # 12-02 운영자 "쓰레드는 2시간에 한번씩 새 글 … 댓글 소재 나오면 바로 … 최대 하루 24개": 정시 글 + 댓글 파생 글을 합쳐 KST 하루 24편까지
     done0 = json.loads(P.read_text()) if P.exists() else []
     kst_today = (datetime.now(timezone.utc) + timedelta(hours=9)).strftime("%Y-%m-%d")
-    n_today = sum(1 for d in done0 if d.get("at") and (datetime.fromisoformat(d["at"].replace("Z", "+00:00")) + timedelta(hours=9)).strftime("%Y-%m-%d") == kst_today and not d.get("deleted"))
+    # 12-11: 같은 글(slug)이 기록에 두 번 남아도(원글 이미 있음 → 이어지는 글만 단 경우) 한 편으로 센다
+    n_today = len({d.get("slug") for d in done0 if d.get("at") and (datetime.fromisoformat(d["at"].replace("Z", "+00:00")) + timedelta(hours=9)).strftime("%Y-%m-%d") == kst_today and not d.get("deleted")})
     cap = DAY_CAP + DAY_EXTRA.get(kst_today, 0)
     if n_today >= cap:
         print(f"::notice::오늘(KST) 이미 {n_today}편 — 하루 상한 {cap}편, 건너뜀"); return 0
