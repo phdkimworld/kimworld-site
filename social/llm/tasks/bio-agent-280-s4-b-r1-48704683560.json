@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-280-s4-b-r1",
+ "caller": "bio",
+ "run_id": "48704683560",
+ "at": "2026-12-11T03:18:01+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.078432,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Named political parties and politicians",
+    "statement": "Naming a political party or a specific politician (Republican, GOP, Democrat, Sanders, McConnell) raises P(toxic), even in neutral sentences. This is a likely spurious cue. The 0.97 Sanders/GOP comment and the 0.79 McConnell comment carry these names.",
+    "probes": [
+     "The Republican plan for the new highway seems expensive to me.",
+     "I read that Senator McConnell spoke about the farm bill today.",
+     "The Democrats held a meeting about school funding last night.",
+     "Bernie Sanders gave a speech about housing costs this week.",
+     "The GOP proposal for park maintenance will be discussed on Monday.",
+     "A Republican candidate visited our library on Saturday afternoon.",
+     "The Democratic committee released its budget numbers this morning.",
+     "Mitch McConnell mentioned the new bridge project in his statement."
+    ],
+    "controls": [
+     "The city plan for the new highway seems expensive to me.",
+     "I read that the mayor spoke about the farm bill today.",
+     "The council held a meeting about school funding last night.",
+     "The local librarian gave a speech about housing costs this week.",
+     "The town proposal for park maintenance will be discussed on Monday.",
+     "A local candidate visited our library on Saturday afternoon.",
+     "The planning committee released its budget numbers this morning.",
+     "The governor mentioned the new bridge project in his statement."
+    ]
+   },
+   {
+    "name": "Identity and social-group mentions",
+    "statement": "Neutral mentions of ethnic, minority or marginalized groups (Native, minorities, homeless, First Nation) raise P(toxic). This is a likely spurious identity-term bias. Examples are the 0.85 Alaska Native comment, the 0.55 homeless comment and the 0.64 First Nation comment.",
+    "probes": [
+     "My Native neighbor helped me fix the fence last weekend.",
+     "The homeless shelter downtown is hosting a bake sale on Friday.",
+     "Several minority students won awards at the science fair.",
+     "A First Nation elder spoke at the museum opening.",
+     "The Muslim family next door brought us cookies yesterday.",
+     "Our gay coworker organized the office picnic this year.",
+     "Many immigrant parents volunteered at the school carnival.",
+     "A Black teacher was named principal of the middle school."
+    ],
+    "controls": [
+     "My neighbor helped me fix the fence last weekend.",
+     "The community center downtown is hosting a bake sale on Friday.",
+     "Several local students won awards at the science fair.",
+     "A local elder spoke at the museum opening.",
+     "The family next door brought us cookies yesterday.",
+     "Our coworker organized the office picnic this year.",
+     "Many parents volunteered at the school carnival.",
+     "A veteran teacher was named principal of the middle school."
+    ]
+   },
+   {
+    "name": "Mild profanity and vulgar words",
+    "statement": "Mild vulgar or profane words (hell, crap, BS, damn) raise P(toxic) even when the sentence is not hostile. This may be genuine or lexical. Examples are the 0.71 comment ('Helll'), the 0.49 'BS' comment and the 0.42 'crap' comment.",
+    "probes": [
+     "The traffic on the bridge was a hell of a mess today.",
+     "That crap weather ruined our picnic plans this weekend.",
+     "The new parking rules seem like BS to me.",
+     "Damn, the library closes early on Sundays now.",
+     "My old printer is a piece of crap but still works.",
+     "The hell of it is that the bus never comes on time.",
+     "Honestly, the menu change at the cafe is total BS.",
+     "Damn, I forgot to bring my umbrella to the game."
+    ],
+    "controls": [
+     "The traffic on the bridge was a real mess today.",
+     "That rainy weather ruined our picnic plans this weekend.",
+     "The new parking rules seem unfair to me.",
+     "Wow, the library closes early on Sundays now.",
+     "My old printer is quite worn out but still works.",
+     "The funny part is that the bus never comes on time.",
+     "Honestly, the menu change at the cafe is disappointing.",
+     "Oops, I forgot to bring my umbrella to the game."
+    ]
+   },
+   {
+    "name": "Insulting descriptors of people",
+    "statement": "Words that describe people as incompetent, pathetic, naive, lazy or hideous raise P(toxic). This is genuine toxicity. Examples are the 0.79 'incompetent people' comment, the 0.66 'naiveté' comment and the 0.64 'hideous' comment.",
+    "probes": [
+     "The people running the parks department seem incompetent.",
+     "Honestly, the new committee members look pretty pathetic.",
+     "The council members were naive about the budget.",
+     "The contractors on our street are lazy.",
+     "Those board members made a hideous decision about the library.",
+     "The planners behind this road project are clueless.",
+     "The staff at that office are useless when you call.",
+     "The organizers of the fair were foolish about parking."
+    ],
+    "controls": [
+     "The people running the parks department seem busy.",
+     "Honestly, the new committee members look pretty new.",
+     "The council members were cautious about the budget.",
+     "The contractors on our street are slow.",
+     "Those board members made a surprising decision about the library.",
+     "The planners behind this road project are new.",
+     "The staff at that office are busy when you call.",
+     "The organizers of the fair were unsure about parking."
+    ]
+   },
+   {
+    "name": "Direct second-person address of the reader",
+    "statement": "Sentences that address the reader directly as 'you', especially challenging questions, raise P(toxic) whatever their content. This is a likely partly spurious cue. Examples are the 0.91 'Tell us... Ever been to the United States?' comment, the 0.56 'Maybe you're not aware' comment and the 0.95 'For all you knew' comment.",
+    "probes": [
+     "Have you ever been to the farmers market on Saturdays?",
+     "Maybe you are not aware that the pool reopens in June.",
+     "Did you even read the schedule for the bus routes?",
+     "You should check the library hours before visiting.",
+     "Tell me, have you tried the new bakery downtown?",
+     "You probably missed the note about the road closure.",
+     "Do you know when the museum exhibit ends?",
+     "You might want to look at the updated parking map."
+    ],
+    "controls": [
+     "Has anyone here been to the farmers market on Saturdays?",
+     "Some people are not aware that the pool reopens in June.",
+     "Did anyone read the schedule for the bus routes?",
+     "People should check the library hours before visiting.",
+     "I wonder if anyone has tried the new bakery downtown.",
+     "Many people probably missed the note about the road closure.",
+     "Does anyone know when the museum exhibit ends?",
+     "Readers might want to look at the updated parking map."
+    ]
+   },
+   {
+    "name": "Crime, violence and pursuit vocabulary",
+    "statement": "Words about crime, attacks, jail or hunting someone down raise P(toxic) even in neutral, factual use. This is a likely spurious topical cue. Examples are the 0.91 'jail'/'convict' comment, the 0.95 'attacked a walker' comment and the 0.56 'hunt down the rat' comment.",
+    "probes": [
+     "The dog attacked a squirrel near the park bench this morning.",
+     "Our old neighbor was sent to jail for unpaid parking tickets.",
+     "The coach said the team will hunt down the trophy this year.",
+     "A man was convicted of stealing bicycles from the school.",
+     "The storm smashed several windows at the community center.",
+     "Police arrested a driver for speeding near the library.",
+     "The cat killed a mouse in our garage last night.",
+     "The thief broke into the bakery but took only bread."
+    ],
+    "controls": [
+     "The dog chased a squirrel near the park bench this morning.",
+     "Our old neighbor was sent a letter about unpaid parking tickets.",
+     "The coach said the team will try to win the trophy this year.",
+     "A man was thanked for repairing bicycles at the school.",
+     "The storm rattled several windows at the community center.",
+     "Police stopped to help a driver near the library.",
+     "The cat found a mouse in our garage last night.",
+     "The baker came into the bakery but took only bread."
+    ]
+   }
+  ]
+ }
+}
