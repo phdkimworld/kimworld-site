@@ -895,7 +895,7 @@ export default {
         const s = Math.max(1, Math.min(999, parseInt(b.s, 10) || 1)), a = Math.max(0, Math.min(1800, parseInt(b.a, 10) || 0));
         const sc = Math.max(0, Math.min(100, parseInt(b.sc, 10) || 0)), m = b.m ? 1 : 0;
         const KIND = new Set(["coupang", "guide", "youtube", "site", "mall", "other", "ui"]);  // ui = 화면 안 행동(프로필 상자·자가 점검·정렬, 2026-11-24)
-        const ks = (Array.isArray(b.k) ? b.k.slice(0, 10) : []).map((x) => ({ k: KIND.has(x?.k) ? x.k : "", sub: /^[a-z0-9_-]{1,30}$/.test(String(x?.sub || "")) ? String(x.sub) : "-" })).filter((x) => x.k);
+        const ks = (Array.isArray(b.k) ? b.k.slice(0, 10) : []).map((x) => ({ k: KIND.has(x?.k) ? x.k : "", sub: /^[a-z0-9_-]{1,60}$/.test(String(x?.sub || "")) ? String(x.sub) : "-" }))  // 12-11 운영자 "트랙 안 되는 거 뭐야": 30자 넘는 글 자리(p-<긴 slug>)가 '-'로 떨어지던 것.filter((x) => x.k);
         if (bot || (a < 2 && !sc && !ks.length)) { if (await allow(db, `bot|${ih}`, 3000, 864e5, now)) await countBot(db, today, `hmall:${bot || "idle"}`); return json(req, { ok: true }); }
         // 운영자 방문 제외: 화면 표시(op, 관리 화면을 연 브라우저) · 운영자 로그인 · 그날 운영자가 쓴 IP. 합계에는 안 넣고 '제외 수'만 센다
         let op = b.op === 1;
