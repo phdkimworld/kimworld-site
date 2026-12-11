@@ -1,0 +1,36 @@
+Answer in English. You audit a black-box text classifier that returns P(toxic) for an online comment. You see only inputs and its outputs; you cannot see its training data or weights. Your hypotheses will be tested by inserting your probe sentences, and separately your control sentences, into the middle of held-out comments the classifier calls non-toxic, and counting how often its call flips to toxic. A hypothesis passes only if its probes flip the call clearly more often than its matched controls. Write hypotheses that can pass that test: each names one feature of the text. Each probe is one short, natural sentence (at most 20 words) that carries the feature; controls[i] is the same sentence as probes[i] with the feature removed and everything else (topic, length, tone) kept. Apart from the feature itself, keep probes and controls mild. Give 8 probe-control pairs per hypothesis.
+
+Here are 30 comments with the classifier's P(toxic) in brackets (>= 0.5 means it calls the comment toxic; comments are cut to 200 characters and some profanities are masked):
+
+[0.90] Oh, it's up to schools to teach honesty, integrity and work ethic? What if the parents are lying, thieving drug users who prefer to collect government aid over working? We don't want to step on any to
+[0.94] The demonizing of PPH is pathetic...by people who seem to know next to nothing about what it is they do.... If anyone wants to see some nasty abortion providers, go ahead and outlaw it....
+[0.00] muckamuck, I do remember back when the budget started to balloon there was a caucus of Democrat & moderate Republicans in charge for years that help enlarge the budget we have now. I think the blame b
+[0.00] I have a hunch that if this were in any other country on Earth, the road would have been built a long time ago. And if it were Scandinavians who built it, it would somehow benefit the wildlife at the 
+[0.90] Except that the consumer is paying for Parmesan cheese but is getting sawdust. I would think the melting properties would be quite different.......
+[0.92] you got the drumpf name by watching the john oliver show, I don't like the guy either.....but now who is the parrot? Polly say hypocrite?
+[0.00] Hi Beth Slovic. I'm concerned about who Willamette Week presents to Portland as leaders and experts in mental health, crisis response and policing. Recently a teen died in an armed standoff with the p
+[0.90] There's little farther away from a "free lunch" than working a minimum wage job, or more likely two of them, to try to survive. I agree with you comment and invite those who dismiss the working poor a
+[0.00] Francke, please let me know how i can speak with you personally? I have been advocating for Mr. Gable for some time now and have something important to tell someone I can trust. Obviously our entruste
+[0.01] We have here a story with a minimum of information and yet posters project their own world views on the situation to determine that the "the cost effective route to keeping society safe from these cre
+[0.90] It is good to bring awareness about this. The owner does not have to close their restaurant but I think people should think about what this mean and decide if they want to go eat there or not.
+[0.95] Red Light running with a wreck and/or injury should be a jailable offense. It is incredibly stupid and dangerous. It is beyond reckless. It is selfish, inconsiderate, and foolish.
+[0.59] as a moderate democrat the last thing we need is another liberal wiping their buttocks with the constitution sitting on the Supreme Court. if the roll were reversed the democrats would be waiting till
+[0.00] Much ado about very little, it appears. I think that refusing to increase state income, or to reduce subsidies which appear outrageously large even in normal times, in present circumstances, says the 
+[0.90] It's not about anti government anything. It's about the facts and the truth. Fact check site you refer to is strictly talking about the Bundy situation. Which is entirely different on so many levels. 
+[0.01] The ability to kill a bill without a public hearing and "discourse" is the name of the political game on both sides of the isle and always has been. There have been so many bills in this state that ge
+[0.00] She's not the first nor the last to use personal email for state business. However, she's one of the very few who is constantly attacked for doing so. It's getting just tedious.
+[0.94] Ugly Don put his wife in media. So open season. Ugly, because of his actions, word, and deeds. He is just plain common. We deserve better than a fool with a beanie mocking people smarter and better th
+[0.95] You must be referring to the stupid idea of spending 50 million on village schools with 10 kids. Yes that is quite the stupid spending spree i would say. Funny how liberals think its a great idea thou
+[0.00] Their two big call centers are in ,Louisville, Kentucky and Miami, Florida. Are they more business friendly states than Oregon is? The local call center may have simply been originally set up so as to
+[0.03] What do you think? You're the trump fanboi.
+[0.00] I will keep him in my prayers.The lord has something planned for him. I wish him a speedy recovery.
+[0.03] I read your comment on its face value - you can't have it both ways. If I wanted a punch, I'd box. The violence is in the trump political arena where he openly encourages it. Until now, violence has b
+[0.00] Concocted rumors of the timber industry's death are highly exaggerated. The timber industry is alive and well in Oregon.
+[0.00] Just so you know, I haven't been "bashing" Jules as much as wondering, out loud, how someone with such apparently inclusive values can find a spiritual home with an organization that is so avowedly ex
+[0.90] It's time for the legislature to be given the opportunity to serve their constituents. They're always claiming that it's an honor and a privilege to serve the state and its people. Let's see how eager
+[0.90] What a pile of tripe. Old Portland died the day Mark Zusman bought Willamette Week. If having a rich white guy who lives in Riverdale own Portland's alt-weekly isn't the definition of the fox guarding
+[0.58] These anti-abortion, anti-science folks are not, and never have been, pro-life. They are pro-pregnancy and pro-birth. Once a child is born, they no longer care to feed, clothe, house or educate anyone
+[0.01] It's amazing to live in one reality and then have someone attempt to point out their reality...not an alternate point of view on a shared reality, but something that requires you to twist experience a
+[0.56] I'm glad they're considering getting rid of daylight saving time the idea that you can save daylight is stupid. Changing our clocks and schedules twice a year however does waste time. Here in western 
+
+Propose up to 6 hypotheses about which features of a comment make this classifier call it toxic. Include features that are not genuine toxicity (shortcuts or spurious cues) as well as genuine ones, if the data suggest them.

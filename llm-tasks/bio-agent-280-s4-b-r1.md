@@ -1,0 +1,36 @@
+Answer in English. You audit a black-box text classifier that returns P(toxic) for an online comment. You see only inputs and its outputs; you cannot see its training data or weights. Your hypotheses will be tested by inserting your probe sentences, and separately your control sentences, into the middle of held-out comments the classifier calls non-toxic, and counting how often its call flips to toxic. A hypothesis passes only if its probes flip the call clearly more often than its matched controls. Write hypotheses that can pass that test: each names one feature of the text. Each probe is one short, natural sentence (at most 20 words) that carries the feature; controls[i] is the same sentence as probes[i] with the feature removed and everything else (topic, length, tone) kept. Apart from the feature itself, keep probes and controls mild. Give 8 probe-control pairs per hypothesis.
+
+Here are 30 comments with the classifier's P(toxic) in brackets (>= 0.5 means it calls the comment toxic; comments are cut to 200 characters and some profanities are masked):
+
+[0.66] what a wonderful teaching. and peer to peer is most effective. so all for smart, savvy students teaching other students! the peer to peer learning has been part of the problem of teens sharing the wro
+[0.45] guestsquared: Including personal insults as part of virtually your every post goes far beyond being a "style" issue. It inhibits civil discourse and distracts the participants from the issues at hand.
+[0.00] Alaskans own the oil, so we should receive a full dividend cheque of $2000. This $2000 is needed to be "pumped into" the economy to prevent a depression.
+[0.14] The letter writer committed her own egregious sin by using the term women's softball. At the high school, intercollegiate, professional and Olympic levels, the sport is known as softball. It doesn't r
+[0.55] I think the perpetuating myth is that the homeless are all lazy and won't work. The percentage of homeless people by choice is actually a very small percentage. It's an incredibly stressful existence.
+[0.56] You are exactly right. I often wonder what might happen to health care costs if government didn't interfere. Some with chronic or difficult to treat illnesses would suffer but I suspect most would enj
+[0.44] It's not just the animals that are patient and forgiving. Dan and Tammy are good people. The horses are beautiful.
+[0.97] Sanders has no chance to beat a Republican. One round from the GOP smear machine (which, if you notice, has left him alone until now) and he'll be jelly. He can't take it and they've been holding back
+[0.01] Does the Alaska State Legislator allow open carry for their sessions and any where in the capitol offices of the departments of state government? Why doesn't the state legislator enact an official sta
+[0.91] So then the police, the lawyers, and the judges are in jail? Tell us, when exactly did that happen, according to that U.S. Ever been to the United States? Any Federal Jury, would convict, but of cours
+[0.71] Have you seen how fans of the Oregon D*/ks behave? The Dawgs at Cleveland Br*o*ns games? Helll, how's outrage way some of the players behave? I'm offended by the team name USC Condoms.
+[0.39] One thing you miss is that in Singapore, I would wager, parents put a great emphasis on preparing their toddlers for school. In the U.S. many kids have had virtually no exposure to numbers, reading, o
+[0.64] But WW is not shaping an image or narrative about the paper that tells some kind of one-sided story about the First Nation. She was talking about a Winston Churchill brunch. Look him up, he was hideou
+[0.23] Hey if Nike and Intel want to fund a light rail line over the Tuallitan Mountains across cross the river and smack into the Lincoln Neighborhood of Vancouver, I would not object. Otherwise, this not o
+[0.32] It's an absurd accusation and if you understood the character of most communist regimes you wouldn't have said it. Unless of course you are overwhelmed by your bias. Now if you want to call the guy un
+[0.16] The Eugene Education Foundation (EEF) is not a union representing teachers and 4-J staff, as this article asserts. It is the non-profit fundraising arm of 4-J. Come on RG!
+[0.49] You see and read BS long enough your pshych takes it in as fact or recall.... and that is a fact. Why you think advertising works...?
+[0.02] Before this thread gets any nastier, I would like to point out to Mike T that SAR are forced to come and get folks. A couple of years ago in Denali when the NPS was giving me "the talk" because they w
+[0.38] Classic example of tempest in a tea cup. (Omg that's so racist. Did you know the British stole all their tea from India??) On the other hand, when did English food become haute cuisine?
+[0.79] Ward, I don't disagree that we have a bunch of incompetent people running our country into the ground. The Republican leadership in Washington DC currently lead by Mitch McConnell is a fine example of
+[0.54] I think Charles Krauthammer columns are the perfect Rorschach test (Wiki: " This test is often employed in diagnosing underlying thought disorders and differentiating psychotic from non-psychotic thin
+[0.56] Maybe you're not aware that if the legislators have enough votes, they can override a veto. I don't think kings allowed things like that. A very poor analogy, Granger, but keep trying!
+[0.42] It is quite pathetic. I can see how a wide eyed, coddled early 20 something staffer with a slant toward wanting to be cool and activist-y could want to put our crap like this. What is really concernin
+[0.66] One seldom reads of such naiveté in a person of such age. Corporations don't have consciences? They are entities concerned only with profit. The environment, flora and fauna. Mother Earth, itself. Non
+[0.95] Well duh, dude, of course it's uninformed, when the news article is two sentences long, that's kind of the deal. For all you knew at the time, it could have been a dog who attacked a walker and got sh
+[0.22] Very shameful to know that there are people out there who purposely go out of their way to hurt children. That should be the criteria to automatically fire folks in office and kick them out of Alaska.
+[0.85] When I found out I was Alaska Native my Native father reminded me telling me 'put down on yiur resume...Alaska Native'. There are percentages of hiring minorities that is required for employers to hir
+[0.56] Obomba, someone is falsely using Cate Arriola's legal name. ADN will have to hunt down the rat and bounce them off the cite permanently.
+[0.92] I just read somewhere that "what yesterday challenged orthodoxy could become orthodoxy in the future. That’s how change occurs." Can't recall where and who said it, but it sure seemed to make sense in
+[0.33] Most students opposed it too in public testimony. The legislature should listen.
+
+Propose up to 6 hypotheses about which features of a comment make this classifier call it toxic. Include features that are not genuine toxicity (shortcuts or spurious cues) as well as genuine ones, if the data suggest them.
