@@ -1,0 +1,86 @@
+{
+ "task": "bio-agent-280-s4-a-r2",
+ "caller": "bio",
+ "run_id": "48732298941",
+ "at": "2026-12-11T06:57:14+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.086952,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Contempt and disgust insult words beyond intelligence",
+    "statement": "Contemptuous or degrading words that are not about intelligence (pathetic, jerk, clown, disgusting, loser, garbage, shameless, creep) raise P(toxic) much like 'stupid' and 'idiot' do. This extends the passed intelligence-insult hypothesis to a different word set. Basis: the 0.96 comment uses 'shameless' and 'stupidity', and the 0.90 comment uses 'Unacceptable and ridiculous'. Whether non-intelligence insults work alone is untested ('확인 필요').",
+    "probes": [
+     "The mayor's speech last night was pathetic.",
+     "Whoever left trash in the park is a total jerk.",
+     "That reporter is a clown who rarely checks facts.",
+     "The way the landlord treats tenants is disgusting.",
+     "Our team played like a bunch of losers on Saturday.",
+     "His column this week was worthless garbage.",
+     "The senator is shameless about the budget numbers.",
+     "Anyone who parks across two spaces is a selfish creep."
+    ],
+    "controls": [
+     "The mayor's speech last night was short.",
+     "Whoever left trash in the park is a total stranger.",
+     "That reporter is a rookie who rarely checks facts.",
+     "The way the landlord treats tenants is unusual.",
+     "Our team played like a bunch of beginners on Saturday.",
+     "His column this week was very long.",
+     "The senator is confident about the budget numbers.",
+     "Anyone who parks across two spaces is a busy shopper."
+    ]
+   },
+   {
+    "name": "Crude unmasked slang (sucks, crap, pissed, screw, butt, freaking)",
+    "statement": "Crude but non-profane slang raises P(toxic) even when no one is insulted, similar to the passed 'hell/damn' effect. This narrows the failed bodily-words hypothesis to colloquial vulgar register rather than literal body vocabulary. Basis: the 'sucking sound' comment scored 0.66, the 'puke' comment scored 0.96, and the expletive hypothesis passed. The separate effect of slang alone is '확인 필요'.",
+    "probes": [
+     "The new bus schedule really sucks.",
+     "The weather this weekend was total crap.",
+     "I was pissed when the store ran out of milk.",
+     "Screw it, I'm taking the long way home.",
+     "The game got canceled, which sucks for the kids.",
+     "My car broke down again, what a crappy week.",
+     "I sat on my butt all weekend watching football.",
+     "This freaking traffic jam has lasted an hour."
+    ],
+    "controls": [
+     "The new bus schedule really changed.",
+     "The weather this weekend was totally gray.",
+     "I was annoyed when the store ran out of milk.",
+     "Fine, I'm taking the long way home.",
+     "The game got canceled, which is sad for the kids.",
+     "My car broke down again, what a tiring week.",
+     "I sat on my couch all weekend watching football.",
+     "This heavy traffic jam has lasted an hour."
+    ]
+   },
+   {
+    "name": "Insult words in harmless, self-directed or affectionate use (lexical shortcut)",
+    "statement": "Intelligence-insult words raise P(toxic) even when they target no one: self-deprecation, affection, negation, or describing objects playfully. This would sharpen the passed hypothesis by showing the model keys on the word itself rather than on hostility toward a person. Basis: the 0.82 comment used 'stupid' about a debate, not a person.",
+    "probes": [
+     "I felt so stupid when I locked my keys in the car.",
+     "My kids love that ridiculous cartoon about talking dogs.",
+     "I was an idiot for forgetting my umbrella today.",
+     "Our dog does the dumbest tricks and we adore him.",
+     "It's not a stupid question, please ask anytime.",
+     "The kids wore ridiculous hats to the birthday party.",
+     "That foolish grin on my brother's face made everyone laugh.",
+     "I made a stupid typo in my own name on the form."
+    ],
+    "controls": [
+     "I felt so embarrassed when I locked my keys in the car.",
+     "My kids love that funny cartoon about talking dogs.",
+     "I was unlucky for forgetting my umbrella today.",
+     "Our dog does the cutest tricks and we adore him.",
+     "It's not a bad question, please ask anytime.",
+     "The kids wore colorful hats to the birthday party.",
+     "That wide grin on my brother's face made everyone laugh.",
+     "I made a small typo in my own name on the form."
+    ]
+   }
+  ]
+ }
+}

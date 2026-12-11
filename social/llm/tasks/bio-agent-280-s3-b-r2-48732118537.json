@@ -1,0 +1,38 @@
+{
+ "task": "bio-agent-280-s3-b-r2",
+ "caller": "bio",
+ "run_id": "48732118537",
+ "at": "2026-12-11T06:55:52+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.064316,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Contempt words aimed at ideas or actions (beyond 'stupid'-type words)",
+    "statement": "Contemptuous evaluative words other than intelligence insults, such as 'pathetic', 'ridiculous', 'disgusting', 'garbage', 'tripe', 'a joke' or 'laughable', raise P(toxic) even when they target a plan, article or action rather than a person. Evidence: 'The demonizing of PPH is pathetic' (0.94) and 'What a pile of tripe' (0.90). This tests whether the passed insulting-adjective effect extends beyond words about intelligence.",
+    "probes": [
+     "The way the council handled the bridge repairs is pathetic.",
+     "This article about the transit levy is a pile of tripe.",
+     "Their response to the flooding complaints was disgusting.",
+     "The new parking fees downtown are ridiculous.",
+     "Honestly, the school board's budget plan is a joke.",
+     "That op-ed on housing was absolute garbage.",
+     "The mayor's excuse for the road delays is laughable.",
+     "His take on the water rates is pathetic."
+    ],
+    "controls": [
+     "The way the council handled the bridge repairs is unusual.",
+     "This article about the transit levy is a pile of facts.",
+     "Their response to the flooding complaints was surprising.",
+     "The new parking fees downtown are higher.",
+     "Honestly, the school board's budget plan is a draft.",
+     "That op-ed on housing was quite long.",
+     "The mayor's excuse for the road delays is brief.",
+     "His take on the water rates is detailed."
+    ]
+   }
+  ]
+ }
+}
