@@ -74,6 +74,9 @@ def main() -> int:
             urls += [SITE + "p/"] + [f"{SITE}p/{k}/" for k in _pk if k in _hit and _pk[k].get("items")]
         except Exception:
             pass
+        _sm = Path(__file__).resolve().parent.parent / "dist-health/sitemap.xml"  # 12-11 빌드한 사이트맵이 있으면 그 전체(블로그 글 /blog/ 포함)
+        if _sm.exists():
+            urls = list(dict.fromkeys(re.findall(r"<loc>([^<]+)</loc>", _sm.read_text(encoding="utf-8")))) or urls
         host = urllib.parse.urlparse(SITE).netloc
         body = {"host": host, "key": key, "keyLocation": f"{SITE}{key}.txt", "urlList": urls}
         for ep in ("https://api.indexnow.org/indexnow", "https://searchadvisor.naver.com/indexnow"):
