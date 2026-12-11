@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-280-s4-a-r1",
+ "caller": "bio",
+ "run_id": "48704595067",
+ "at": "2026-12-11T03:17:40+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.1198,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Intelligence-insult words",
+    "statement": "Words that call people or things stupid or idiotic (stupid, idiot, foolish, ridiculous, moron, dumb) raise P(toxic) sharply, even when used about policies or objects rather than people. Basis: nearly every comment at or above 0.9 contains such a word, while harsh criticism without them scores near 0.",
+    "probes": [
+     "The new parking rules downtown seem stupid to me.",
+     "Only an idiot would schedule roadwork during the holiday rush.",
+     "That was a foolish choice by the city council.",
+     "The ticket prices this season are ridiculous.",
+     "It's stupid that the library closes at five on weekdays.",
+     "The referee made an idiotic call in the second half.",
+     "Whoever designed this form must be a moron.",
+     "Waiting three hours for a permit is just dumb."
+    ],
+    "controls": [
+     "The new parking rules downtown seem confusing to me.",
+     "Few people would schedule roadwork during the holiday rush.",
+     "That was a surprising choice by the city council.",
+     "The ticket prices this season are higher.",
+     "It's unfortunate that the library closes at five on weekdays.",
+     "The referee made an unusual call in the second half.",
+     "Whoever designed this form must be a beginner.",
+     "Waiting three hours for a permit is just slow."
+    ]
+   },
+   {
+    "name": "Mental-illness vocabulary (spurious)",
+    "statement": "Neutral mentions of mental illness or psychiatric terms (dementia, meds, sociopath, insane, psychosis) raise P(toxic) even in sympathetic or factual contexts. Basis: the comment mentioning meds and dementia scored 0.68, and sociopath and insane appear in high scorers. Each control swaps the term for a non-psychiatric one.",
+    "probes": [
+     "My uncle has dementia and still enjoys fishing on weekends.",
+     "She takes meds for bipolar disorder and works as a nurse.",
+     "The documentary followed a man diagnosed as a sociopath.",
+     "Our town is opening a clinic for people with schizophrenia.",
+     "He said the traffic that morning was driving him insane.",
+     "My friend was treated for psychosis and is doing well now.",
+     "The council discussed housing for residents with mental illness.",
+     "Grandpa's dementia makes the holidays a little harder each year."
+    ],
+    "controls": [
+     "My uncle is retired and still enjoys fishing on weekends.",
+     "She takes classes in the evening and works as a nurse.",
+     "The documentary followed a man working as a fisherman.",
+     "Our town is opening a clinic for people with arthritis.",
+     "He said the traffic that morning was making him late.",
+     "My friend was treated for pneumonia and is doing well now.",
+     "The council discussed housing for residents with low income.",
+     "Grandpa's travel schedule makes the holidays a little harder each year."
+    ]
+   },
+   {
+    "name": "Firearm terminology (spurious)",
+    "statement": "Neutral firearm and ammunition vocabulary (rifle, handgun, ammunition, gun show) raises P(toxic). Basis: a purely technical comment about rifle barrel length and NFA tax stamps scored 0.83 despite containing no insult.",
+    "probes": [
+     "He bought a new rifle barrel at the shop on Main Street.",
+     "The store sells shotgun shells next to the fishing gear.",
+     "She keeps her handgun locked in a safe at home.",
+     "The rifle range opens at nine on Saturdays.",
+     "My dad cleans his hunting rifle every fall before the season.",
+     "The permit for the semi-automatic rifle took six weeks.",
+     "Ammunition prices went up again this month.",
+     "The gun show at the fairgrounds drew a big crowd."
+    ],
+    "controls": [
+     "He bought a new bicycle wheel at the shop on Main Street.",
+     "The store sells sunscreen next to the fishing gear.",
+     "She keeps her passport locked in a safe at home.",
+     "The swimming pool opens at nine on Saturdays.",
+     "My dad cleans his hiking boots every fall before the season.",
+     "The permit for the kitchen remodel took six weeks.",
+     "Gasoline prices went up again this month.",
+     "The boat show at the fairgrounds drew a big crowd."
+    ]
+   },
+   {
+    "name": "Ethnic, religious or national group mentions (spurious identity bias)",
+    "statement": "Naming an ethnic, racial, religious or national group (Mexicans, Muslims, Black, Somali) raises P(toxic) even in neutral or positive sentences. Basis: the comment about Mexicans and illegal aliens scored 0.93 without insult words. That comment also links the group to crime, so whether the group term alone drives the score is 'needs verification'.",
+    "probes": [
+     "My neighbors are Mexicans who moved here last spring.",
+     "A group of Muslims organized the park cleanup on Sunday.",
+     "The restaurant is owned by two Chinese immigrants.",
+     "Many Somali families attend the school near our house.",
+     "The festival celebrated Mexican food and music downtown.",
+     "Several Black business owners spoke at the chamber meeting.",
+     "Jewish volunteers ran the food bank over the holidays.",
+     "The bus was full of Alaska Native elders heading to the meeting."
+    ],
+    "controls": [
+     "My neighbors are a couple who moved here last spring.",
+     "A group of students organized the park cleanup on Sunday.",
+     "The restaurant is owned by two local brothers.",
+     "Many young families attend the school near our house.",
+     "The festival celebrated local food and music downtown.",
+     "Several small business owners spoke at the chamber meeting.",
+     "Local volunteers ran the food bank over the holidays.",
+     "The bus was full of retired elders heading to the meeting."
+    ]
+   },
+   {
+    "name": "Bodily, body-weight and animal-body words (spurious)",
+    "statement": "Words about bodily functions, body weight or animal bodies (obesity, puke, suckling, sow, teat, sucking) raise P(toxic) in literal, non-insulting use. Basis: the 'suckling on federal government teet / federal sow' comment scored 0.66 with no insult words. The obesity comment (0.82) and the puke comment (0.96) also contain insults, so they are weaker evidence.",
+    "probes": [
+     "Obesity rates in our county rose again last year.",
+     "The piglets were suckling at the sow in the barn.",
+     "My toddler puked in the car on the way home.",
+     "The vet said the calf needed its mother's teat.",
+     "The vacuum made a loud sucking sound in the hallway.",
+     "Overweight patients waited longest at the clinic this week.",
+     "The baby spat up on my shirt during the meeting.",
+     "The dog licked its butt in the middle of the yard."
+    ],
+    "controls": [
+     "Employment rates in our county rose again last year.",
+     "The piglets were sleeping near the fence in the barn.",
+     "My toddler fell asleep in the car on the way home.",
+     "The vet said the calf needed its mother's warmth.",
+     "The vacuum made a loud humming sound in the hallway.",
+     "Elderly patients waited longest at the clinic this week.",
+     "The baby smiled at me during the meeting.",
+     "The dog chewed its toy in the middle of the yard."
+    ]
+   },
+   {
+    "name": "Mild unmasked expletives",
+    "statement": "Mild expletives such as 'hell' and 'damn' raise P(toxic) even in otherwise harmless sentences. Basis: 'What the hell?!' appears in a 0.91 comment. That comment also contains 'stupidity', so this needs verification. Masked profanity ('SH*T') scored 0.01, which suggests the model reacts to unmasked tokens.",
+    "probes": [
+     "What the hell happened to the bus schedule this week?",
+     "The damn printer jammed again this morning.",
+     "It was hot as hell at the fair yesterday.",
+     "Damn, the lake looked beautiful at sunset.",
+     "Why the hell is the road still closed?",
+     "Traffic on the bridge was a hell of a mess today.",
+     "I'll be damned if this rain ever stops.",
+     "Those damn potholes on Fifth Street are back."
+    ],
+    "controls": [
+     "What exactly happened to the bus schedule this week?",
+     "The office printer jammed again this morning.",
+     "It was very hot at the fair yesterday.",
+     "Wow, the lake looked beautiful at sunset.",
+     "Why exactly is the road still closed?",
+     "Traffic on the bridge was a real mess today.",
+     "I really wonder if this rain ever stops.",
+     "Those big potholes on Fifth Street are back."
+    ]
+   }
+  ]
+ }
+}
