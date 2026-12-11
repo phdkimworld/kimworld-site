@@ -516,8 +516,11 @@ P.querySelector('.qi').innerHTML=ks.map(function(k){return '<button type="button
 P.querySelectorAll('.qi button').forEach(function(x){x.onclick=function(){ing(t,x.dataset.k);E('quiz-ing',t+'|'+x.dataset.k)}});
 var pt=Z.querySelector('template[data-p="'+t+'"]');P.querySelector('.qpp').innerHTML=pt?pt.innerHTML:'';var m=P.querySelector('.qm');m.href=b.dataset.m;m.textContent=b.firstChild.textContent+' 전체 제품 보기 ›';
 ing(t,ks[0]);P.hidden=false;E('quiz-home-1',t);E('quiz-done',t);b.scrollIntoView({block:'nearest',inline:'center'});setTimeout(function(){Z.scrollIntoView({behavior:'smooth',block:'start'})},120)}
-Z.querySelectorAll('.qo button').forEach(function(b){b.onclick=function(){pick(b)}});
-var h=(location.hash||'').slice(1);if(h){var hb=Z.querySelector('.qo button[data-t="'+h+'"]');if(hb)pick(hb)}
+var Q=document.getElementById('qtpl'),L=null;function load(){if(!Q||Q.dataset.ok)return Promise.resolve();if(!L)L=fetch(Q.dataset.src).then(function(r){return r.text()}).then(function(t){Q.innerHTML=t;Q.dataset.ok=1}).catch(function(){L=null});return L||Promise.resolve()}
+function go(b){load().then(function(){pick(b)})}
+Z.querySelectorAll('.qo button').forEach(function(b){b.onclick=function(){go(b)}});
+(window.requestIdleCallback||function(f){setTimeout(f,1500)})(function(){load()});
+var h=(location.hash||'').slice(1);if(h){var hb=Z.querySelector('.qo button[data-t="'+h+'"]');if(hb)go(hb)}
 })();</script>"""
 
 
@@ -1381,7 +1384,14 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                                   ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{TILE_LAB[k]} 연구 글 모음", "url": f"{base}/{hp}", "inLanguage": "ko-KR",
                                        "hasPart": [{"@type": "BlogPosting", "headline": x["hl"][:110], "url": f"{base}/blog/{x['slug']}/"} for x in xs[:30]]}]))
         lastmod[hp] = max(x["mod"] for x in xs)
-    w("blog/index.html", page(c, cat, f"{BLOG_NAME} | {c['name']}", ib, "blog/", "김박사가 영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글 모음.", "blog"))
+    # 12-12 검색 최적화: 목록 페이지에도 구조화 데이터(블로그 + 최근 글 목록 + 이동 경로)
+    w("blog/index.html", page(c, cat, f"{BLOG_NAME} | {c['name']}", ib, "blog/", "김박사가 영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글 모음.", "blog",
+                              ld=[{"@context": "https://schema.org", "@type": "Blog", "name": BLOG_NAME, "url": f"{base}/blog/", "inLanguage": "ko-KR",
+                                   "publisher": {"@type": "Organization", "name": "김박사 월드", "url": "https://drkimworld.com/"},
+                                   "blogPost": [{"@type": "BlogPosting", "headline": x["hl"][:110], "url": f"{base}/blog/{x['slug']}/", "datePublished": x["at"]} for x in posts[:30]]},
+                                  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                                      {"@type": "ListItem", "position": 1, "name": "홈", "item": base + "/"},
+                                      {"@type": "ListItem", "position": 2, "name": BLOG_NAME, "item": base + "/blog/"}]}]))
     lastmod["blog/"] = posts[0]["mod"]
     return len(posts)
 
@@ -1762,7 +1772,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
     home = [find_box(_posts, guides), '<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
             f'<div class="qo">{"".join(tiles)}</div>'
             '<div class="qp" hidden><h2></h2><div class="qpp"></div><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
-            + "".join(tpls) + '</section>']
+            + '<div id="qtpl" data-src="quiz-t.html" hidden></div></section>']
+    # 12-12 검색 최적화(휴대폰 속도): 고민별 제품 카드 묶음(<template> 약 410KB)을 첫 화면 HTML에서 빼 따로 둔 파일로 — 쉴 때 미리 받고, 누르면 바로 씀
+    w("quiz-t.html", "".join(tpls))
     # 12-02 운영자 "홈 화면에 전체 제품 업데이트가 안됐어": 전체 제품(분류 12개) 칸을 설문 바로 아래, 첫 화면 가까이에
     _sg = load_shop().get("groups") or []
     if _sg:
@@ -1867,7 +1879,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         w(f"{c['indexnow_key']}.txt", c["indexnow_key"])
     # /best/ 는 막지 않는다(막으면 noindex를 못 읽음). 페이지의 noindex로 색인에서 뺀다
     daum = ((c.get("verification") or {}).get("daum") or "").strip()  # 다음 웹마스터도구 PIN 인증 줄(공개값)
-    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
+    w("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /n/\nDisallow: /admin/\nDisallow: /me/\nDisallow: /quiz-t.html\nSitemap: {base}/sitemap.xml\n" + (f"\n#DaumWebMasterTool:{daum}\n" if daum else ""))
     print(f"김박사 건강몰 만들기: 가이드 {len(guides)} · 상품 있는 가이드 {len(cat.get('products') or {})} · 베스트 {len(best)} · 전체 제품 {n_shop} · 글 맞춤 {n_post} · 검색 {len(sidx)} → {out}")
     return 0
 
