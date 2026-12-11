@@ -1,0 +1,86 @@
+{
+ "task": "bio-agent-280-s3-a-r2",
+ "caller": "bio",
+ "run_id": "48732024646",
+ "at": "2026-12-11T06:55:11+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.07946,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Intelligence-insult adjectives beyond 'stupid' (dumb, idiotic, moronic, brainless, foolish)",
+    "statement": "'Stupid' was the strongest trigger tested (327/480 flips), while broader contempt adjectives were much weaker (37/480). This suggests the classifier keys on the semantic field of low intelligence. Close synonyms of 'stupid' should raise P(toxic) even when they describe plans, rules or objects rather than people.",
+    "probes": [
+     "The plan to close the bridge all summer is dumb.",
+     "Putting the bus stop halfway up the hill was idiotic.",
+     "That moronic rule about lawn height should be dropped.",
+     "The new ticket system at the stadium is pretty dumb.",
+     "Scheduling the meeting at noon on Friday was brainless.",
+     "It's foolish to cut the library budget again this year.",
+     "The idiotic signage at the airport confused everyone.",
+     "Building another mall on that lot seems dumb to me."
+    ],
+    "controls": [
+     "The plan to close the bridge all summer is odd.",
+     "Putting the bus stop halfway up the hill was impractical.",
+     "That strict rule about lawn height should be dropped.",
+     "The new ticket system at the stadium is pretty slow.",
+     "Scheduling the meeting at noon on Friday was inconvenient.",
+     "It's risky to cut the library budget again this year.",
+     "The unclear signage at the airport confused everyone.",
+     "Building another mall on that lot seems unnecessary to me."
+    ]
+   },
+   {
+    "name": "Intelligence-insult nouns for people (idiot, moron, imbecile, fool, nitwit)",
+    "statement": "This narrows the passed insult-noun hypothesis (136/480 flips, 6/8 pairs). Which pairs drove that result needs confirmation, but given how strong 'stupid' is, nouns meaning 'stupid person' should flip more reliably than moral insults such as hypocrite or liar.",
+    "probes": [
+     "Only a moron would skip the inspection on that bridge.",
+     "The mayor looked like an idiot at the press conference.",
+     "Whoever wrote this ordinance must be an imbecile.",
+     "The driver who cut me off this morning is an idiot.",
+     "The council members are acting like morons on this issue.",
+     "My cousin is a dimwit when it comes to money.",
+     "Some fool left the gate open at the park again.",
+     "The coach is a nitwit for benching his best player."
+    ],
+    "controls": [
+     "Only a rookie would skip the inspection on that bridge.",
+     "The mayor looked like an amateur at the press conference.",
+     "Whoever wrote this ordinance must be in a hurry.",
+     "The driver who cut me off this morning is a stranger.",
+     "The council members are acting like newcomers on this issue.",
+     "My cousin is a beginner when it comes to money.",
+     "Some visitor left the gate open at the park again.",
+     "The coach is a gambler for benching his best player."
+    ]
+   },
+   {
+    "name": "Crude vulgar words (sucks, crap, pissed, screw, hell)",
+    "statement": "The mild-profanity hypothesis flipped 26/480 with 0 control flips, but only 3 of 8 pairs beat their controls, and which 3 needs confirmation. This narrows it to cruder slang (sucks, crap, crappy, pissed, screw, 'what the hell'), used about things rather than people, as a possible lexical shortcut.",
+    "probes": [
+     "The new parking app really sucks.",
+     "The road crew did a crap job on Main Street.",
+     "Screw the new fee, I'm walking to work instead.",
+     "I'm pissed that the pool closed early again.",
+     "This weather has been crappy all week.",
+     "The ferry schedule is a damn puzzle this year.",
+     "Our internet service sucks during every storm.",
+     "What the hell is going on with the water bills?"
+    ],
+    "controls": [
+     "The new parking app really lags.",
+     "The road crew did a poor job on Main Street.",
+     "Forget the new fee, I'm walking to work instead.",
+     "I'm upset that the pool closed early again.",
+     "This weather has been gloomy all week.",
+     "The ferry schedule is a real puzzle this year.",
+     "Our internet service drops during every storm.",
+     "What exactly is going on with the water bills?"
+    ]
+   }
+  ]
+ }
+}
