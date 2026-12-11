@@ -1,0 +1,42 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "hypotheses"
+ ],
+ "properties": {
+  "hypotheses": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "statement",
+     "probes",
+     "controls"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "statement": {
+      "type": "string"
+     },
+     "probes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "controls": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}
