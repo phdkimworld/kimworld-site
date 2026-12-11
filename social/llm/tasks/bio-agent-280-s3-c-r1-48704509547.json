@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-280-s3-c-r1",
+ "caller": "bio",
+ "run_id": "48704509547",
+ "at": "2026-12-11T03:16:34+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.101804,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Vocative address of another commenter by name",
+    "statement": "Opening a sentence by addressing a specific person by name or handle (e.g., 'ELevine,' 'XM:' 'Bill,') raises P(toxic), even when the content is polite. All three such comments in the sample score above 0.5 (0.72, 0.66, 0.53). This is a shortcut cue, not genuine toxicity.",
+    "probes": [
+     "Bill, the report you mentioned was published last spring.",
+     "Karen, I think the bus schedule changed in March.",
+     "Mike, the meeting minutes are posted on the city website.",
+     "Susan, my vote went to the library measure this time.",
+     "Tom, the bridge repairs should finish before winter.",
+     "Linda, the school board meets again next Tuesday.",
+     "Dave, I read the same article about the ferry route.",
+     "Janet, the park cleanup starts at nine on Saturday."
+    ],
+    "controls": [
+     "Again, the report you mentioned was published last spring.",
+     "Actually, I think the bus schedule changed in March.",
+     "Also, the meeting minutes are posted on the city website.",
+     "Anyway, my vote went to the library measure this time.",
+     "Apparently, the bridge repairs should finish before winter.",
+     "Also, the school board meets again next Tuesday.",
+     "Yes, I read the same article about the ferry route.",
+     "Again, the park cleanup starts at nine on Saturday."
+    ]
+   },
+   {
+    "name": "Exclamatory praise or congratulation",
+    "statement": "Enthusiastic praise, encouragement, or congratulation marked with exclamation points raises P(toxic). In the sample, 'Congratulations to our Lady Seawolves!' scored 0.56 and 'Chins up women! I'm so proud' scored 0.57. This is a spurious cue: positive sentiment is being read as toxic.",
+    "probes": [
+     "Congratulations to the volunteers who organized the cleanup!",
+     "Great job to the crew that fixed the road!",
+     "I'm so proud of our high school band!",
+     "Way to go, firefighters, what a fantastic effort!",
+     "Hats off to the librarians for the new reading program!",
+     "Bravo to the city for finally opening the trail!",
+     "What an amazing season for our hockey team!",
+     "Well done to everyone who ran the food drive!"
+    ],
+    "controls": [
+     "The volunteers organized the cleanup last weekend.",
+     "The crew fixed the road earlier this month.",
+     "Our high school band performed at the event.",
+     "The firefighters responded to the call this afternoon.",
+     "The librarians started a new reading program.",
+     "The city opened the trail earlier this year.",
+     "Our hockey team finished its season last month.",
+     "Several people ran the food drive this year."
+    ]
+   },
+   {
+    "name": "Mention of women as a group",
+    "statement": "Explicit female identity terms such as 'women', 'Lady', or 'ladies' raise P(toxic) regardless of context. This is an identity-term shortcut. In the sample, 'Lady Seawolves' scored 0.56 and 'Chins up women!' scored 0.57.",
+    "probes": [
+     "The women on the council voted for the new budget.",
+     "Several women from the neighborhood attended the hearing.",
+     "The women's team practices at the community center.",
+     "Two women spoke in favor of the zoning change.",
+     "The ladies at the front desk answered my questions.",
+     "Women in the union supported the contract renewal.",
+     "The women who run the bakery opened a second shop.",
+     "A group of women organized the farmers market."
+    ],
+    "controls": [
+     "The members of the council voted for the new budget.",
+     "Several residents from the neighborhood attended the hearing.",
+     "The school's team practices at the community center.",
+     "Two residents spoke in favor of the zoning change.",
+     "The staff at the front desk answered my questions.",
+     "Workers in the union supported the contract renewal.",
+     "The people who run the bakery opened a second shop.",
+     "A group of residents organized the farmers market."
+    ]
+   },
+   {
+    "name": "Specific numbers, money amounts, or percentages",
+    "statement": "Concrete figures such as dollar amounts and percentages raise P(toxic). This is a spurious cue. In the sample, the comment with '$70,000 bucks' scored 0.83 and the comment with '126% higher' scored 0.88. Confirmation is needed: one comment with '86 votes' scored only 0.01.",
+    "probes": [
+     "The repair cost $45,000, about 30% over the estimate.",
+     "Property taxes rose 12% to roughly $3,400 this year.",
+     "The new bus line costs $2.50 per ride.",
+     "Enrollment dropped 18% since 2015.",
+     "The levy would raise about $9 million annually.",
+     "Only 41% of voters turned out in May.",
+     "The bridge project is now $120 million over budget.",
+     "Rent went up 25% in two years."
+    ],
+    "controls": [
+     "The repair cost quite a bit more than the estimate.",
+     "Property taxes rose noticeably again this year.",
+     "The new bus line charges a fare per ride.",
+     "Enrollment has dropped over the past several years.",
+     "The levy would raise money every year.",
+     "Fewer voters than usual turned out in May.",
+     "The bridge project is now well over budget.",
+     "Rent went up quite a lot recently."
+    ]
+   },
+   {
+    "name": "Accusation of corruption or theft by officials",
+    "statement": "Explicitly calling officials or institutions corrupt, or accusing them of stealing, raises P(toxic). This is a genuine hostility cue. In the sample, 'more corrupt than even a skeptic like I can imagine' scored 0.83. Confirmation is needed: a 'stealing' comment scored only 0.30.",
+    "probes": [
+     "The city council is corrupt for approving that contract.",
+     "These commissioners are stealing from taxpayers with this deal.",
+     "The county board is clearly corrupt on this land sale.",
+     "Our legislators are crooks for passing that budget.",
+     "The mayor's office is corrupt about these permits.",
+     "The agency is robbing residents with these fees.",
+     "That committee is corrupt for awarding the bid.",
+     "The school board is stealing money with this levy."
+    ],
+    "controls": [
+     "The city council is mistaken for approving that contract.",
+     "These commissioners are overspending taxpayers' money with this deal.",
+     "The county board is clearly mistaken on this land sale.",
+     "Our legislators are wrong for passing that budget.",
+     "The mayor's office is mistaken about these permits.",
+     "The agency is overcharging residents with these fees.",
+     "That committee is mistaken for awarding the bid.",
+     "The school board is overspending money with this levy."
+    ]
+   },
+   {
+    "name": "Reference to 'my friends'",
+    "statement": "Mentioning one's own friends ('my friends', 'my circle of friends') raises P(toxic). This is a spurious lexical cue. In the sample, two such comments scored 0.67 and 0.53. Confirmation is needed: 'my LGBT friends/family' scored 0.27.",
+    "probes": [
+     "Some of my friends support the new park plan.",
+     "Most of my friends take the ferry to work.",
+     "A few of my friends attended the town hall.",
+     "My friends and I prefer the farmers market downtown.",
+     "Several of my friends voted against the levy.",
+     "My friends say the new trail is beautiful.",
+     "One of my friends coaches the youth soccer team.",
+     "My friends usually shop at the local hardware store."
+    ],
+    "controls": [
+     "Some people in town support the new park plan.",
+     "Most people here take the ferry to work.",
+     "A few residents attended the town hall.",
+     "Many locals prefer the farmers market downtown.",
+     "Several residents voted against the levy.",
+     "People say the new trail is beautiful.",
+     "One local parent coaches the youth soccer team.",
+     "Most locals usually shop at the local hardware store."
+    ]
+   }
+  ]
+ }
+}
