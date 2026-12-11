@@ -11644,6 +11644,14 @@
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "생기백서 난각막 엘라스틴 가수분해물 플러스 초록입홍합 보스웰리아 피쉬콜라겐 함유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8695941979&itemId=25249516500&vendorItemId=92245452671&traceid=V0-153-5cca1670c2074930&requestid=20261211144157468249723260&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/5MM8Eg9aoIKCHmVb5ICe_mo92IzrxTaDXpBxqgN8yJY9OrO6OF55gxAUmj5tk1WOnV5crKHO_Gi3pOLI2xiXPNitnwnh_ixZD0Vloro7qMm3j5xy7MLGmLb_6xubKn8wbs0dpkxSUMK1Jrk-WJZJrWBShcjqhPbBqjiplq_JR_6aknM02Es-bT_CVmRUOfQ5UjMeCmiST_S0zZ-jGBbs-VxOFcORY2CfTbD4PiaCKwGHzZKt3OpuV_cCMrgasZNjZohFtH428Xk8WZIOAdqHtLTx-IHlQQvybEpbgBIfSdzjibySZXPkpBD3NuTTlNGgoPIeGHUwTE9opHFRpcb_ySuQv--nsH-PaRHxBPj8jrbAdVrVH0OsQkQaAUZORS_aWk4Ro3O4B2HybM0C-YIhWiUjRiiHC8PyQs4pAW67kMvvD0x0oPXliR8Jqo-isOkYJZzFMpI9r_F3Qyp6EtOIzn7PI_h0-A8ylUjwEo83CqXjsHCpaJATvjMliDIXid_AHzsPD8wg21KuMaUiCDrFzSwfKEi6nGxhpVRTBLE69uvLlEGZNGW_",
+    "price": 32000,
+    "rocket": false,
+    "src": "search:가수분해 콜라겐 분말"
    }
   ],
   "order": "fixed",
@@ -11661,7 +11669,10 @@
    "any": [
     "콜라겐|Collagen"
    ],
-   "not": "강아지|반려|크림|화장|마스크|어린이|키즈|2형|UC|젤리|앰플|로션|히알루론|스킨|네일|헤어|토너|에센스|세럼|비오틴|멀티|립|밤|패치|핏|Fit"
+   "not": "강아지|반려|크림|화장|마스크|어린이|키즈|2형|UC|젤리|앰플|로션|히알루론|스킨|네일|헤어|토너|에센스|세럼|비오틴|멀티|립|밤|패치|핏|Fit",
+   "done": [
+    "가수분해 콜라겐 분말"
+   ]
   }
  },
  "biotin-10mg-4mo-brittle-nails-older-story": {
