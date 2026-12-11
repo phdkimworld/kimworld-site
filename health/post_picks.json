@@ -11489,5 +11489,67 @@
   },
   "kind": "food",
   "kw": "녹차"
+ },
+ "collagen-15g-12wk-midage-men-story": {
+  "title": "콜라겐 펩타이드 15g, 중년 남성 근력 운동 12주",
+  "point": "운동하지 않던 중년 남성 97명 · 콜라겐 펩타이드 하루 15g + 근력 운동 · 12주",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드(가수분해)",
+    "rx": "펩타이드|저분자|가수분해|Peptide"
+   },
+   {
+    "k": "하루 양",
+    "v": "15g",
+    "rx": "^$"
+   },
+   {
+    "k": "연구 조건",
+    "v": "근력 운동과 함께",
+    "rx": "^$"
+   }
+  ],
+  "items": [
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275840&vendorItemId=88757691544&traceid=V0-153-0fd9ee54e12ac828&requestid=20261210115635011020699171&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/16xfq5kzggw8oT9Y1zHHnxH2tj1I059dvmuEFCGHOBT6Cvp6Wens-haRekwCHEwIKtKedNV5pGnvwlFFNfW5n6YPGBQm0iPDX0jjate0c2NjrQCMGgovGCQnRPf0ZqCtqNEVwpJ-A9GlUhmPzyc7XKF0EM4yv0Z1w3EOWMD9viFZeW_EXPg3oLyjf61WzB9f46R17bpoc1lRKNCevUq6aebBZIjwHj2lxBW1TyiBRigSaBvWAeMVhMI23_ED0g-2mBc6RpqGgrsWzCoilgKU-_hxnDxQpSOFh8-AJ-F3SnrQwXHKmI0eaz6Pfu_dwqeeK3RugHhwQLhonYU7hTkGP3fUOeYC5iQJcjH8HT8809Ji_rS7v6sUQMg1dnotSMLLMRMrfulzNOMB_qIpEoEKnw5KQXiuyJ3RfpGSs2pbsJXzgo2xWiWcSDOY2tsHholMgOM7jpxNUOIoHP5YEDHZZ1mDevEtQgM3dHiGmiOlTxM2GnPErUfSA7ODOwVKJWgG6ka8NLAsBMer4M0rzj3GDd9emYoGk4BW0GZAD8Tl17Y9F98s_iV-Qw==",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드"
+   },
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "중년 남성 12주"
+  ],
+  "rule": {
+   "queries": [
+    "콜라겐 펩타이드 분말",
+    "저분자 콜라겐 펩타이드"
+   ],
+   "all": [],
+   "any": [
+    "콜라겐|Collagen"
+   ],
+   "not": "강아지|반려|크림|화장|마스크|어린이|키즈|2형|UC|젤리|앰플|로션|히알루론|스킨|네일|헤어|토너|에센스|비오틴|멀티|립|밤|캡슐|정\\b|[0-9]+정|타블렛"
+  }
  }
 }
