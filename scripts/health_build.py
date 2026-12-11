@@ -672,7 +672,7 @@ def rss_xml(c: dict, base: str, items: list) -> str:
 
 
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
-         og_title: str | None = None, og_img: str = "home", ads: bool = True) -> str:
+         og_title: str | None = None, og_img: str = "home", ads: bool = True, og_type: str = "website", head: str = "") -> str:
     depth = path.count("/")
     up = "../" * depth
     base = c["url"].rstrip("/")
@@ -691,12 +691,12 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     ad = c.get("adsense") or {}
     adsense_head = (f'<meta name="google-adsense-account" content="{esc(ad["client"])}"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(ad["client"])}" crossorigin="anonymous"></script>'
                     if ad.get("client") and not noindex and ads else "")  # 12-01: 구매 페이지(홈·가이드)는 광고 끔(아래 앵커 광고가 버튼을 가림·구매 집중)
-    robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'
+    robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     upd = esc(cat.get("updated") or "")
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="{esc(og_type)}">{head}<meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FFFFFF">{meta}<link rel="alternate" type="application/rss+xml" title="김박사 건강몰" href="/rss.xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/og/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="건강몰">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
@@ -1208,6 +1208,7 @@ TILE_LAB = {"eye": "눈", "heart": "혈관·혈행", "gut": "장·소화", "join
             "brain": "수면·스트레스", "men-women": "남성·여성", "aging": "피로·면역·노화", "protein": "운동·단백질", "exercise": "운동·건강 도구", "beauty": "피부·화장품",
             "toy": "놀이·교구", "food": "식품·먹거리", "life": "생활용품·습관", "study": "교육·학습", "": "그 밖의 글"}
 BLOG_NAME = "김박사 건강 노트"
+SM_IMG: dict = {}  # 사이트맵 그림(image:image) — 경로 → 그림 주소
 
 
 def blog_posts() -> list[dict]:
@@ -1221,6 +1222,10 @@ def blog_posts() -> list[dict]:
     except Exception:
         stories = {}
     tiles = {s: t for s, _, t in post_list()}
+    try:
+        ptags = json.loads((PICKS.parent / "post_tags.json").read_text(encoding="utf-8"))
+    except Exception:
+        ptags = {}
     by: dict = {}
     for pick, xs in post_texts(picks, stories).items():
         for t in xs:
@@ -1238,7 +1243,9 @@ def blog_posts() -> list[dict]:
                 hl = paras.pop(0).strip() if len(paras) > 1 else picks[pick]["title"]
             og = [x.strip() for x in (picks[pick].get("og") or [])[:2] if x and x.strip()]
             kick = " · ".join(og) if og else picks[pick]["title"].split(",")[0]
-            by[s] = {"kick": kick, "slug": s, "pick": pick, "at": t["at"], "mod": t["at"], "permalink": t.get("permalink"), "paras": paras,
+            tg = (ptags.get(s) or {}).get("tags") or {}
+            tags = list(dict.fromkeys(x for dim in ("성분·제품", "고민", "대상") for x in tg.get(dim) or [] if x and "확인" not in x and x != "일반"))[:8]
+            by[s] = {"guide": picks[pick].get("guide"), "tags": tags, "title": picks[pick]["title"], "kick": kick, "slug": s, "pick": pick, "at": t["at"], "mod": t["at"], "permalink": t.get("permalink"), "paras": paras,
                      "hl": hl, "story": st, "tile": tiles.get(pick, "")}
     return sorted(by.values(), key=lambda x: (x["at"], x["slug"]), reverse=True)
 
@@ -1264,8 +1271,8 @@ BLOG_CSS = ('<style>.bart{max-width:680px;margin:0 auto}.bcrumb{margin:18px 0 0;
             '.bby i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center}.bby b{display:block;color:var(--ink);font-size:14px}'
             '.bimg{margin:22px 0 4px}.bimg img{display:block;width:100%;height:auto;border-radius:4px}'
             '.btx{margin:22px 0 0;font-size:17px;line-height:1.9;word-break:keep-all}.btx p{margin:0 0 1.15em}'
-            '.bq{margin:28px 0;padding:4px 0 4px 18px;border-left:4px solid var(--accent)}.bq p{margin:0 0 8px;font-size:15px;line-height:1.75}.bq b{display:block;font-size:13px;color:var(--muted);margin-bottom:2px}'
-            '.bsrc{font-size:13px;color:var(--muted);margin:6px 0 0}.bsrc a{color:var(--muted)}'
+            '.bh{font-size:19px;margin:30px 0 10px}.bq{margin:0 0 28px;padding:4px 0 4px 18px;border-left:4px solid var(--accent)}.bq p{margin:0 0 8px;font-size:15px;line-height:1.75}.bq b{display:block;font-size:13px;color:var(--muted);margin-bottom:2px}'
+            '.btag{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}.btag a{font-size:13px;color:var(--muted);text-decoration:none;background:var(--soft);padding:3px 9px;border-radius:999px}.bsrc{font-size:13px;color:var(--muted);margin:6px 0 0}.bsrc a{color:var(--muted)}'
             '.bend{margin:40px 0 0;padding:22px 0 0;border-top:3px solid var(--ink)}.bend .bl{margin:0 0 6px;font-size:16px;line-height:1.7}'
             '.bend h2{font-size:20px;margin:18px 0 10px}.bend h2 .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;margin-left:6px}'
             '.bcr{margin:0 0 14px;padding:0;list-style:none;border-bottom:1px solid var(--line)}.bcr li{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}.bcr li b{flex:none;width:5.5em;font-size:13px;color:var(--muted);padding-top:2px}'
@@ -1307,17 +1314,18 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
         mins = max(1, round(sum(len(x) for x in p["paras"]) / 500))
         paras = [f"<p>{esc(x)}</p>" for x in p["paras"]]
         if st.get("study") and st.get("result"):  # 네이버 블로그의 인용 상자처럼: 글 앞부분 뒤에 연구 한눈에
-            paras.insert(min(2, len(paras)), f'<div class="bq"><p><b>어떤 연구였나</b>{esc(st["study"])}</p><p><b>무엇이 나왔나</b>{esc(st["result"])}</p></div>')
+            paras.insert(min(2, len(paras)), f'<h2 class="bh">이 연구 한눈에</h2><div class="bq"><p><b>어떤 연구였나</b>{esc(st["study"])}</p><p><b>무엇이 나왔나</b>{esc(st["result"])}</p></div>')
         rel = [x for x in posts if x["slug"] != p["slug"] and x["tile"] == p["tile"]][:3]
         rel += [x for x in posts if x["slug"] != p["slug"] and x not in rel][:5 - len(rel)]
         to = f'../../p/{p["pick"]}/?utm_source=blog&utm_medium=web&utm_campaign={p["slug"]}'
         body = ('<article class="bart">'
-                f'<p class="bcrumb"><a href="../../">홈</a> › <a href="../">{BLOG_NAME}</a>' + (f' › <a href="../#b-{p["tile"] or "etc"}">{esc(lab)}</a>' if lab else "") + '</p>'
+                f'<p class="bcrumb"><a href="../../">홈</a> › <a href="../">{BLOG_NAME}</a>' + (f' › <a href="../c/{p["tile"] or "etc"}/">{esc(lab)}</a>' if lab else "") + '</p>'
                 f'<p class="bk">{esc(p["kick"])}</p><h1>{esc(p["hl"])}</h1>'
                 f'<div class="bby"><i>김</i><span><b>김박사</b>{esc(p["at"].replace("-", ". "))}. · 읽는 데 {mins}분</span></div>'
                 + (f'<figure class="bimg"><img src="../../og/p-{p["pick"]}.png" alt="{esc(p["hl"])}" width="1200" height="630"></figure>' if og else "")
                 + f'<div class="btx">{"".join(paras)}</div>'
                 + (f'<p class="bsrc">처음 올린 곳: <a href="{esc(p["permalink"])}" target="_blank" rel="noopener">김박사 Threads</a></p>' if p.get("permalink") else "")
+                + (f'<p class="btag">{"".join(f"<a href=\"../../search/?q={esc(x)}\">#{esc(x)}</a>" for x in p["tags"])}</p>' if p["tags"] else "")
                 + '<section class="bend">'
                 f'<p class="bl">글에 나온 조건을 맞춘 제품을 찾기 번거로우셨다면, 그 기준과 제품을 아래에 정리해 두었습니다.</p>'
                 f'<h2>글에 나온 기준으로 고른 제품<span class="ad">광고</span></h2>'
@@ -1337,19 +1345,39 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": "홈", "item": base + "/"},
                   {"@type": "ListItem", "position": 2, "name": BLOG_NAME, "item": base + "/blog/"},
-                  {"@type": "ListItem", "position": 3, "name": p["hl"][:60], "item": f"{base}/blog/{p['slug']}/"}]}]
-        title = f"{p['kick'].replace(' · ', ' ')}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건(네이버는 앞 30자 안팎만 보임)
+                  *([{"@type": "ListItem", "position": 3, "name": lab, "item": f"{base}/blog/c/{p['tile'] or 'etc'}/"}] if lab else []),
+                  {"@type": "ListItem", "position": 4 if lab else 3, "name": p["hl"][:60], "item": f"{base}/blog/{p['slug']}/"}]}]
+        title = f"{p['title']}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건·고민(네이버는 앞 30자 안팎만 보임)
+        if len(title) > 70:
+            title = p["title"] + ": " + p["hl"][:68 - len(p["title"])].rstrip() + "…"
+        ld[0]["keywords"] = ", ".join(dict.fromkeys([*p["kick"].split(" · "), *p["tags"]]))
+        head = (f'<meta property="article:published_time" content="{p["at"]}T09:00:00+09:00"><meta property="article:modified_time" content="{p["mod"]}T09:00:00+09:00">'
+                f'<meta property="article:author" content="김박사"><meta property="article:section" content="{esc(lab or "건강")}">'
+                + "".join(f'<meta property="article:tag" content="{esc(x)}">' for x in p["tags"]))
+        SM_IMG[f"blog/{p['slug']}/"] = img
         w(f"blog/{p['slug']}/index.html", page(c, cat, title, body, f"blog/{p['slug']}/", desc, "blog", ld=ld,
-                                                og_img=f"p-{p['pick']}" if og else "home", og_title=p["hl"]))
+                                                og_img=f"p-{p['pick']}" if og else "home", og_title=p["hl"], og_type="article", head=head))
         lastmod[f"blog/{p['slug']}/"] = p["mod"]
         feed.append((p["hl"], f"blog/{p['slug']}/", desc, p["at"], blog_html_body(base, p)))
     tabs = [k for k in TILE_LAB if any(x["tile"] == k for x in posts)]
     ib = (f'<div class="bart"><p class="bcrumb"><a href="../">홈</a> › {BLOG_NAME}</p><h1>{BLOG_NAME}</h1>'
           '<p class="lead">영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글입니다. 글 끝에는 글에 나온 기준에 맞춘 제품을 정리해 두었습니다.</p>'
-          + '<nav class="btabs" aria-label="주제">' + "".join(f'<a href="#b-{k or "etc"}">{esc(TILE_LAB[k])}</a>' for k in tabs) + '</nav>'
+          + '<nav class="btabs" aria-label="주제">' + "".join(f'<a href="c/{k or "etc"}/">{esc(TILE_LAB[k])}</a>' for k in tabs) + '</nav>'
           f'<h2 class="sec">최근 글</h2>{"".join(blog_item(x, "../") for x in posts[:10])}'
           + "".join(f'<h2 class="sec" id="b-{k or "etc"}">{esc(TILE_LAB[k])}</h2>' + "".join(blog_item(x, "../") for x in posts if x["tile"] == k) for k in tabs)
           + '</div>' + BLOG_CSS)
+    for k in tabs:  # 12-11 주제별 모음(검색어 '관절 영양제 연구' 같은 넓은 말을 받는 허브)
+        xs = [x for x in posts if x["tile"] == k]
+        hp = f"blog/c/{k or 'etc'}/"
+        hb_ = (f'<div class="bart"><p class="bcrumb"><a href="../../../">홈</a> › <a href="../../">{BLOG_NAME}</a> › {esc(TILE_LAB[k])}</p>'
+               f'<h1>{esc(TILE_LAB[k])} 연구 글 {len(xs)}편</h1><p class="lead">{esc(TILE_LAB[k])} 쪽 영양제·식품 연구를 한 편씩 풀어 쓴 글입니다. 각 글 끝에 연구 조건에 맞춘 제품을 정리해 두었습니다.</p>'
+               + '<nav class="btabs" aria-label="주제">' + "".join(f'<a href="../{j or "etc"}/">{esc(TILE_LAB[j])}</a>' for j in tabs if j != k) + '</nav>'
+               + "".join(blog_item(x, "../../../") for x in xs) + '</div>' + BLOG_CSS)
+        w(hp + "index.html", page(c, cat, f"{TILE_LAB[k]} 영양제·건강 연구 글 모음 | {BLOG_NAME}", hb_, hp,
+                                  f"{TILE_LAB[k]} 관련 영양제·식품 연구 {len(xs)}편을 쉽게 풀어 쓴 김박사 건강 노트 글 모음: " + ", ".join(x["title"] for x in xs[:4]), "blog",
+                                  ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{TILE_LAB[k]} 연구 글 모음", "url": f"{base}/{hp}", "inLanguage": "ko-KR",
+                                       "hasPart": [{"@type": "BlogPosting", "headline": x["hl"][:110], "url": f"{base}/blog/{x['slug']}/"} for x in xs[:30]]}]))
+        lastmod[hp] = max(x["mod"] for x in xs)
     w("blog/index.html", page(c, cat, f"{BLOG_NAME} | {c['name']}", ib, "blog/", "김박사가 영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글 모음.", "blog"))
     lastmod["blog/"] = posts[0]["mod"]
     return len(posts)
@@ -1656,7 +1684,8 @@ def build(c: dict, cat: dict, out: Path) -> int:
         (out / "og" / png.name).write_bytes(png.read_bytes())
     guides = c.get("guides") or []
     res = load_research(today=today)
-    cat = {**cat, "has_research": bool(res), "has_blog": bool(blog_posts())}
+    _bp = blog_posts()
+    cat = {**cat, "has_research": bool(res), "has_blog": bool(_bp)}
     org = {"@type": "Organization", "name": "김박사 월드", "url": "https://drkimworld.com/"}
     gl = '<div class="gl">' + "".join(
         f'<a class="gc" style="--c:{GCOL.get(g["slug"], "#0F8A5F")}" href="{{up}}guide/{g["slug"]}/"><b>{esc(g["name"])}</b><small>{esc(g["aka"])}</small><p>{esc(g["functions"][0]["text"])}</p></a>' for g in guides) + "</div>"
@@ -1739,6 +1768,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
                     + "".join(f'<a href="shop/{g_["slug"]}/"><b>{esc(g_["name"])}</b><small>제품 {len({p["url"] for i in g_["ingredients"] for p in i["items"]})}개 · '
                               f'{esc(", ".join(i["name"] for i in sorted(g_["ingredients"], key=lambda i: -len(i["items"]))[:3]))}</small></a>' for g_ in _sg)
                     + f'</div><p class="cta"><a class="btn" href="shop/">전체 제품 {n_shop}개 한눈에 보기 ›</a></p>{SHOP_CSS}')
+    if _bp:  # 12-11 검색 노출: 홈에서 최신 블로그 글로 바로 가는 링크(내부 링크)
+        home.append(f'<h2 class="sec" id="blog">{BLOG_NAME}<small>영양제·건강 연구를 한 편씩 풀어 쓴 글</small></h2>'
+                    + "".join(blog_item(x, "") for x in _bp[:5]) + f'<p class="cta"><a class="btn" href="blog/">글 {len(_bp)}편 모두 보기 ›</a></p>' + BLOG_CSS)
     if _posts:
         home.append('<h2 class="sec" id="posts">김박사 글 기준으로 고르기<small>Threads 글에서 말씀드린 조건과 그에 맞는 제품</small></h2>'
                     f'<div class="pks">{"".join(post_link(*x[:2]) for x in _posts[:6])}</div>'
@@ -1763,6 +1795,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
     feed = []  # RSS(rss.xml): 가이드·논문 정리, 네이버 서치어드바이저 RSS 제출용
     for g in guides:
         body, desc = guide_body(c, cat, g, res)
+        _gb = [x for x in _bp if x.get("guide") == g["slug"] or g["name"] in x["title"]][:6]
+        if _gb:  # 12-11 성분 가이드 → 그 성분을 다룬 블로그 글(내부 링크)
+            body += f'<h2>{BLOG_NAME}: {esc(g["name"])} 관련 글</h2>' + "".join(blog_item(x, "../../") for x in _gb) + BLOG_CSS
         p = f"guide/{g['slug']}/"
         title = f"{g['name']} 고르는 법: 식약처 기능성·하루 섭취량·주의사항 | {c['name']}"
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f"{g['name']} 고르는 법: 식약처 기능성·하루 섭취량·주의사항",
@@ -1817,8 +1852,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
 <p>{esc(DISCLOSURE)}</p>""", "about/", "김박사 건강몰 운영 방식과 대가성 안내.", ""))
     w("404.html", page(c, cat, f"페이지를 찾을 수 없습니다 | {c['name']}", '<h1 class="t">페이지를 찾을 수 없습니다</h1><p><a href="/">홈으로</a> · <a href="/guide/">성분 가이드</a></p>', "404.html", "페이지를 찾을 수 없습니다.", noindex=True))
     lastmod["about/"] = today
-    w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-      + "".join(f"<url><loc>{esc(base)}/{u}</loc><lastmod>{d}</lastmod></url>" for u, d in lastmod.items()) + "</urlset>")
+    w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'
+      + "".join(f"<url><loc>{esc(base)}/{u}</loc><lastmod>{d}</lastmod>"
+                + (f"<image:image><image:loc>{esc(SM_IMG[u])}</image:loc></image:image>" if u in SM_IMG else "") + "</url>" for u, d in lastmod.items()) + "</urlset>")
     w("rss.xml", rss_xml(c, base, feed))
     ad = c.get("adsense") or {}
     if ad.get("client", "").startswith("ca-pub-"):

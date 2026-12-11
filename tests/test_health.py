@@ -80,7 +80,7 @@ def main() -> int:
         assert 'type="application/rss+xml"' in g
         enc = "{http://purl.org/rss/1.0/modules/content/}encoded"
         assert all("<img " in (i.find(enc).text or "") and i.find("enclosure") is not None for i in its)
-        nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0) + sm.count("/p/</loc>") + sm.count("/blog/</loc>") + len(list((out / "blog").glob("*/index.html")))  # 12-02 전체 제품(/shop/), 12-11 블로그 글(색인)
+        nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0) + sm.count("/p/</loc>") + sm.count("/blog/</loc>") + len(list((out / "blog").glob("*/index.html"))) + sm.count("/blog/c/")  # 12-02 전체 제품(/shop/), 12-11 블로그 글(색인)
         # 12-11 운영자 "검색으로 들어오는 페이지는 네이버 블로그처럼 분리": /p/ 랜딩은 noindex, /blog/<글>/ 이 색인·사이트맵·RSS
         assert not [f for f in (out / "p").glob("*/index.html") if 'content="index' in f.read_text(encoding="utf-8")] and "/p/" not in sm.replace("/p/</loc>", "")
         _bl = list((out / "blog").glob("*/index.html"))
