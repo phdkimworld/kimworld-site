@@ -12159,5 +12159,64 @@
    ],
    "not": "어린이|키즈|강아지|반려|마스크|크림|앰플|비변성|2형|UC-II|무릎|로션|캡슐|타블렛|정,"
   }
+ },
+ "calcium-1000-d-400-7yr-menopause-weight-story": {
+  "title": "칼슘 1,000mg·비타민D 400IU: 폐경 뒤 여성 36,282명 7년 몸무게 연구",
+  "point": "연구는 원소 칼슘 1,000mg + 비타민D3 400IU 날마다",
+  "crit": [
+   {
+    "k": "함께 든 것",
+    "v": "칼슘 + 비타민D",
+    "rx": "비타민 ?D"
+   },
+   {
+    "k": "하루 양",
+    "v": "칼슘 1,000mg 안팎",
+    "rx": "1,?000 ?mg|500 ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "여에스더 마그네슘 칼마디 비타민D 칼슘 총 60정 594564",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8817860004&itemId=29459733084&vendorItemId=96465515162&traceid=V0-153-2c46bfa4b125b3af&requestid=20261211234255934091146290&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/pmZRxS6Y5vBaWLNHpmnMbcUrhc1_knX12cJFtc0-v6H9YsqvdCuQvtbSo2IHJACTgUecy0tTNwMOnQf1jRNBZPuBHc5TV-4BTyBv-GwxvXvQPY-X36xmlnQKiqDqvViWlrrC0RGiPaKsrRPs2taHVrS5oP5aJylHm9OWWMjyeQ0IaQNi67XabrnEw4QEmwI6dB_tUZvuLBDAvb87fHjs93REifV6rMN6xhpFY9MvYKR4e5RcTzoQgPfultYVqJb8YE2oR43kM8hAXqI3hMYRL5dYcKO7wq9LfJhW0Cs6NKD__xYtL8WUPl6UPSpUoG1_tuMYdt-kNUhBGYWgVgn_ox7C0JVTznAnNchlmljiKGJQnQSlhJSquKkL1VxO4EugR2b4PZ8LsHJ0--mp-gRG6RsweTG4nIPy-LRwSOw5zilxN29iYq76KHxbDHjLVZb6MuMtpYFbwa40KpjGA0EShAUvVkuLNEQzCJQSbKwAfES5-lcSiVzchgWItb9OEAXfjc8kDlMDYHpSXugLAlwOM8muFoT0p29bRwdxUE3lYQ6cyrSvQYnM_Q==",
+    "price": 30500,
+    "rocket": false,
+    "src": "search:칼슘 비타민D 영양제"
+   },
+   {
+    "name": "[동아제약 셀파렉스] 칼슘마그네슘비타민D (900mg * 10정) X 10개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9750280021&itemId=29520940677&vendorItemId=96427672932&traceid=V0-153-34f880f623bee8ec&requestid=20261211234255934091146290&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/BSQ2YDjHi4h7umc-BYCnSKGS9CpDZEiT0B1gm7PfEEpoyydqrOcqvdCmvIETMmZXMitjUlSgEbD_oHcm6UI36XTG3lcCLfSpjT-T7LAF4bHfhDkxDmnlWRu3CTE0f9WXz8SHwLHlEykoygedCmyvwH5cOa2DgHdlpMe3awsYbxT3NIJmPku75QVVfHCxBXLdVAUlqvzlwk6ibgjVkshb6Q3k44eW5V1-s_MrsCplsyLBExVI55KR4UWtxZExQIUIOpjhhvtHeUtXuYq-t7chkT1ojz5UFKEiBFBCh2pOd6zt24nY8-RP-w04-LMggSN20cQd7hnPAM9ZaMIym3gdE0YImOpeoYypy6IhYDKokSYgN3lsiw2QYNYfqZ5zL0chyRfssxYx5ZKsrwbR4Jn98UD13vNozwi3fqjoT1Fy9JclYZPtMZKzETd9wouTgnnem4CWja3aD0HIDvTl3Q9C8JXwaZcSqFSDNSw-BWHLhEzoEHSjAO33ZQgqR86ZuiwpuztOEa7syMdtTFaaxV98ijRyniYmTrX5WqTMVD9WoU2fC6k5Du_TYJho",
+    "price": 14900,
+    "rocket": false,
+    "src": "search:칼슘 비타민D 영양제"
+   },
+   {
+    "name": "라이프익스텐션 칼슘 시트레이트 비타민 D 포함 캡슐, 200정, 1개",
+    "url": "https://link.coupang.com/a/e8YdDZ1rX2",
+    "brand": "라이프익스텐션",
+    "form": "캡슐",
+    "src": "list:칼슘"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "칼슘+비타민D",
+   "하루 1,000mg"
+  ],
+  "rule": {
+   "queries": [
+    "칼슘 비타민D 영양제"
+   ],
+   "all": [
+    "칼슘"
+   ],
+   "any": [
+    "비타민 ?D|D3"
+   ],
+   "not": "어린이|키즈|강아지|반려|임산부|츄어블 젤리"
+  }
  }
 }
