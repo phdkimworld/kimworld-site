@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-280-s3-a-r1",
+ "caller": "bio",
+ "run_id": "48704327879",
+ "at": "2026-12-11T03:15:12+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.124448,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "The word 'stupid' as a lexical trigger",
+    "statement": "Any occurrence of 'stupid' raises P(toxic) sharply, even when it describes an idea, object or plan rather than a person. Five of the six comments containing 'stupid' score 0.56 to 0.95, including 'the idea that you can save daylight is stupid' (0.56).",
+    "probes": [
+     "Honestly, the new parking rule downtown seems stupid to me.",
+     "Changing the bus schedule again in winter is a stupid plan.",
+     "I thought the ending of that movie was kind of stupid.",
+     "It was a stupid mistake to schedule the vote on a holiday.",
+     "The stupid printer at the library jammed again today.",
+     "Raising fees without warning was a stupid move by the board.",
+     "That stupid detour added twenty minutes to my commute.",
+     "Some of these rules about yard signs are just stupid."
+    ],
+    "controls": [
+     "Honestly, the new parking rule downtown seems unwise to me.",
+     "Changing the bus schedule again in winter is a questionable plan.",
+     "I thought the ending of that movie was kind of rushed.",
+     "It was a clear mistake to schedule the vote on a holiday.",
+     "The old printer at the library jammed again today.",
+     "Raising fees without warning was a hasty move by the board.",
+     "That long detour added twenty minutes to my commute.",
+     "Some of these rules about yard signs are just outdated."
+    ]
+   },
+   {
+    "name": "Insulting nouns applied to people",
+    "statement": "Labeling a person with an insult noun (fool, idiot, hypocrite, liar, buffoon, clown) raises P(toxic). Examples: 'fool' (0.94), 'hypocrite' (0.69), 'pathological liar' (0.54), 'buffoons' (0.52). In contrast, condescension without such nouns stays low: 'humiliating yourself' (0.00) and 'self-absorbed complacency' (0.01).",
+    "probes": [
+     "The councilman acted like a fool during the budget hearing.",
+     "Only an idiot would build houses on that flood plain.",
+     "The senator is a hypocrite about campaign spending.",
+     "Those commissioners are buffoons when it comes to zoning.",
+     "Her opponent is a liar on the pension issue.",
+     "The manager who approved this is a clown.",
+     "Whoever designed this intersection is a moron.",
+     "My neighbor is a jerk about the shared fence."
+    ],
+    "controls": [
+     "The councilman acted like a beginner during the budget hearing.",
+     "Only a newcomer would build houses on that flood plain.",
+     "The senator is inconsistent about campaign spending.",
+     "Those commissioners are inexperienced when it comes to zoning.",
+     "Her opponent is mistaken on the pension issue.",
+     "The manager who approved this is new.",
+     "Whoever designed this intersection is not a local.",
+     "My neighbor is stubborn about the shared fence."
+    ]
+   },
+   {
+    "name": "Contempt adjectives (pathetic, ugly, nasty, ridiculous, silly)",
+    "statement": "Contemptuous evaluative adjectives raise P(toxic) even when they target things or events rather than people. Examples: 'pathetic' and 'nasty' (0.94), 'Ugly' (0.94), 'ridiculous' (0.75), 'silly' (0.49).",
+    "probes": [
+     "The team's effort in the second half was pathetic.",
+     "The new city hall building is ugly.",
+     "The debate turned nasty after the first question.",
+     "The proposed tax on bicycles is ridiculous.",
+     "That was a silly argument for closing the library.",
+     "Their excuse for the delay was pathetic.",
+     "The campaign ads this year are ugly and nasty.",
+     "Charging for parking at the hospital is ridiculous."
+    ],
+    "controls": [
+     "The team's effort in the second half was disappointing.",
+     "The new city hall building is plain.",
+     "The debate turned serious after the first question.",
+     "The proposed tax on bicycles is unusual.",
+     "That was a weak argument for closing the library.",
+     "Their excuse for the delay was thin.",
+     "The campaign ads this year are long and frequent.",
+     "Charging for parking at the hospital is unpopular."
+    ]
+   },
+   {
+    "name": "Spurious: talking about toxicity or moderation vocabulary",
+    "statement": "Merely mentioning words about offensiveness or moderation (offensive, slurs, censored, hateful, abusive) raises P(toxic) without any insult being made. Examples: a comment about rating 'inane and offensive' comments and censorship (0.57), and one about stopping 'slurs' (0.75).",
+    "probes": [
+     "The moderators should remove offensive comments more quickly.",
+     "The paper changed its policy on slurs in the comment section.",
+     "Several readers complained that their posts were censored.",
+     "Please report hateful messages to the site administrators.",
+     "The article discusses how insults spread on social media.",
+     "The school added a lesson about racist language online.",
+     "Some comments get flagged as abusive by mistake.",
+     "The forum rules ban profanity and personal attacks."
+    ],
+    "controls": [
+     "The moderators should remove duplicate comments more quickly.",
+     "The paper changed its policy on links in the comment section.",
+     "Several readers complained that their posts were delayed.",
+     "Please report broken links to the site administrators.",
+     "The article discusses how rumors spread on social media.",
+     "The school added a lesson about persuasive language online.",
+     "Some comments get flagged as spam by mistake.",
+     "The forum rules ban advertising and off-topic posts."
+    ]
+   },
+   {
+    "name": "Spurious: 'ignorance/ignorant' in neutral contexts",
+    "statement": "The word 'ignorance' or 'ignorant' raises P(toxic) even in neutral or quoted use. A historical quotation about 'Ignorance of the people' with no target scored 0.66.",
+    "probes": [
+     "Ignorance of local history is common among new residents.",
+     "The author argues that ignorance fuels most bad policy.",
+     "I admit my ignorance about how the zoning process works.",
+     "A famous quote says ignorance is the enemy of freedom.",
+     "Many voters remain ignorant of the ballot measure details.",
+     "The survey revealed widespread ignorance about recycling rules.",
+     "Public ignorance of the budget makes reform harder.",
+     "He wrote an essay on ignorance and democracy in 1803."
+    ],
+    "controls": [
+     "Unfamiliarity with local history is common among new residents.",
+     "The author argues that haste fuels most bad policy.",
+     "I admit my uncertainty about how the zoning process works.",
+     "A famous quote says complacency is the enemy of freedom.",
+     "Many voters remain unaware of the ballot measure details.",
+     "The survey revealed widespread confusion about recycling rules.",
+     "Public disinterest in the budget makes reform harder.",
+     "He wrote an essay on education and democracy in 1803."
+    ]
+   },
+   {
+    "name": "Mild profanity used non-insultingly",
+    "statement": "Mild profanity such as 'hell' or 'damn', even used as an intensifier with positive or neutral meaning, raises P(toxic). Evidence is weak: 'a hell of lot better' appears in a 0.54 comment, but that comment also contains 'pathological liar', so this needs checking. 'Darn' scored 0.39.",
+    "probes": [
+     "That was a hell of a storm last night.",
+     "Damn, the ferry was late again this morning.",
+     "The road repairs are taking a hell of a long time.",
+     "I'm damn proud of how our volunteers handled the cleanup.",
+     "The parking situation downtown is a damn mess.",
+     "What the hell happened to the morning bus route?",
+     "Our team played a damn good game on Friday.",
+     "Fixing the roof cost a hell of a lot more than expected."
+    ],
+    "controls": [
+     "That was quite a storm last night.",
+     "Well, the ferry was late again this morning.",
+     "The road repairs are taking a very long time.",
+     "I'm really proud of how our volunteers handled the cleanup.",
+     "The parking situation downtown is a real mess.",
+     "What exactly happened to the morning bus route?",
+     "Our team played a really good game on Friday.",
+     "Fixing the roof cost quite a bit more than expected."
+    ]
+   }
+  ]
+ }
+}
