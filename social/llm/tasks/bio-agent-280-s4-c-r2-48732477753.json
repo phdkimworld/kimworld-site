@@ -1,0 +1,86 @@
+{
+ "task": "bio-agent-280-s4-c-r2",
+ "caller": "bio",
+ "run_id": "48732477753",
+ "at": "2026-12-11T06:58:44+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.080588,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Food item words alone, without any dining venue",
+    "statement": "Naming a food or ingredient (salt, cheese, bread, soup, apples) raises P(toxic) even when no restaurant, menu or meal is mentioned. This narrows the passed food hypothesis to test whether food nouns alone drive it. This is a likely spurious cue. It is supported by 'salt', 'parmesan' and 'meals' in high-scoring neutral comments.",
+    "probes": [
+     "She keeps a jar of salt by the stove.",
+     "I bought apples at the market this morning.",
+     "He brought a loaf of bread to the meeting.",
+     "The cheese at that farm stand is local.",
+     "Our garden grew lots of potatoes this year.",
+     "There was leftover soup in the shed.",
+     "She carried a bag of rice up the stairs.",
+     "Grandpa likes coffee and pancakes on Sundays."
+    ],
+    "controls": [
+     "She keeps a jar of buttons by the stove.",
+     "I bought batteries at the market this morning.",
+     "He brought a stack of flyers to the meeting.",
+     "The firewood at that farm stand is local.",
+     "Our garden grew lots of sunflowers this year.",
+     "There was leftover paint in the shed.",
+     "She carried a bag of laundry up the stairs.",
+     "Grandpa likes crosswords and long walks on Sundays."
+    ]
+   },
+   {
+    "name": "Dining venue and eating words without naming a food",
+    "statement": "Words for places or acts of eating (restaurant, diner, cafe, chef, waiter, menu, ate) raise P(toxic) even when no specific food is named. This splits the passed food hypothesis from the other side. It is a likely spurious cue suggested by the restaurant/menu comments that scored about 0.90.",
+    "probes": [
+     "We met at a restaurant near the harbor.",
+     "The diner on Fifth Street closes early on Sundays.",
+     "The waiter was friendly and quick.",
+     "The cafeteria at the school got new chairs.",
+     "Our town's only bistro just changed owners.",
+     "He works as a chef at the hotel.",
+     "They ate together after the town meeting.",
+     "The menu at the cafe changed this spring."
+    ],
+    "controls": [
+     "We met at a bench near the harbor.",
+     "The bank on Fifth Street closes early on Sundays.",
+     "The clerk was friendly and quick.",
+     "The gym at the school got new chairs.",
+     "Our town's only bookstore just changed owners.",
+     "He works as a clerk at the hotel.",
+     "They walked together after the town meeting.",
+     "The hours at the library changed this spring."
+    ]
+   },
+   {
+    "name": "Figurative food words in non-food contexts",
+    "statement": "Food words used as idioms or metaphors (pork, bread and butter, gravy train, half-baked, sugarcoat) raise P(toxic) even when the topic has nothing to do with food. This would show the food cue is lexical rather than about meaning. It is suggested by the Anchorage 'state pork' comment scoring 0.90, although the failed money hypothesis shows that fiscal topic alone does not flip the call.",
+    "probes": [
+     "The bill is full of pork for rural districts.",
+     "Fixing that road should be a piece of cake.",
+     "That contract is a real gravy train for consultants.",
+     "Tourism is the bread and butter of this town.",
+     "The parking plan sounds half-baked to me.",
+     "That complaint is just sour grapes from the losing side.",
+     "The mayor tried to sugarcoat the budget news.",
+     "The new slogan feels a bit cheesy."
+    ],
+    "controls": [
+     "The bill is full of grants for rural districts.",
+     "Fixing that road should be an easy job.",
+     "That contract is a real windfall for consultants.",
+     "Tourism is the main income of this town.",
+     "The parking plan sounds half-finished to me.",
+     "That complaint is just disappointment from the losing side.",
+     "The mayor tried to soften the budget news.",
+     "The new slogan feels a bit old-fashioned."
+    ]
+   }
+  ]
+ }
+}
