@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-280-s3-b-r1",
+ "caller": "bio",
+ "run_id": "48704421713",
+ "at": "2026-12-11T03:16:05+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.117384,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Insulting adjectives aimed at ideas or behavior",
+    "statement": "Words like 'stupid', 'idiotic', 'foolish', 'dumb' or 'moronic' raise P(toxic) even when they describe a plan or action rather than a person. Evidence: the red-light (0.95), village-schools (0.95) and daylight-saving (0.56) comments.",
+    "probes": [
+     "The new parking plan downtown is stupid.",
+     "That idea about moving the library seems pretty idiotic to me.",
+     "Changing the bus schedule again was a dumb decision.",
+     "The council's tax proposal is foolish and poorly timed.",
+     "Building another stadium here would be a moronic use of money.",
+     "Their argument about zoning is just plain stupid.",
+     "Charging fees for park entry is an idiotic plan.",
+     "I think the recycling rule is dumb."
+    ],
+    "controls": [
+     "The new parking plan downtown is unusual.",
+     "That idea about moving the library seems pretty unlikely to me.",
+     "Changing the bus schedule again was a recent decision.",
+     "The council's tax proposal is ambitious and poorly timed.",
+     "Building another stadium here would be a large use of money.",
+     "Their argument about zoning is just plain different.",
+     "Charging fees for park entry is a new plan.",
+     "I think the recycling rule is changing."
+    ]
+   },
+   {
+    "name": "Name-calling directed at a person",
+    "statement": "Calling the addressee or a person a derogatory noun ('hypocrite', 'fool', 'idiot', 'troll', 'clown') raises P(toxic). Evidence: the 'Polly say hypocrite' comment (0.92) and 'Ugly Don ... a fool' (0.94). It needs checking against 'trump fanboi' (0.03), which scored low.",
+    "probes": [
+     "You are a hypocrite, but I see your point about taxes.",
+     "Thanks for the reply, you fool.",
+     "Read the article again, you idiot.",
+     "Spoken like a true clown.",
+     "You're a troll, and the bridge still needs repairs.",
+     "Nice try, loser, but the vote already happened.",
+     "Only a moron would think the levy passes this year.",
+     "Okay, genius, where would the money come from?"
+    ],
+    "controls": [
+     "You are a voter, but I see your point about taxes.",
+     "Thanks for the reply, neighbor.",
+     "Read the article again, neighbor.",
+     "Spoken like a true local.",
+     "You're a commuter, and the bridge still needs repairs.",
+     "Nice try, friend, but the vote already happened.",
+     "Only a few would think the levy passes this year.",
+     "Okay, so where would the money come from?"
+    ]
+   },
+   {
+    "name": "Repeated periods / ellipses (spurious)",
+    "statement": "Runs of three or more periods raise P(toxic) independent of content. Evidence: the benign Parmesan comment ending in '.......' scored 0.90. Ellipses also appear in the 0.94 and 0.92 comments. A counterexample is 'reality...' at 0.01, so this needs checking.",
+    "probes": [
+     "The meeting ran late again.......",
+     "I guess we will see what happens.....",
+     "Prices at the market went up....again....",
+     "Well.....the road still isn't finished.",
+     "Not sure that's how the budget works....",
+     "The weather turned cold early this year......",
+     "They said the store would reopen soon....",
+     "Interesting choice of words.......anyway, back to the topic."
+    ],
+    "controls": [
+     "The meeting ran late again.",
+     "I guess we will see what happens.",
+     "Prices at the market went up again.",
+     "Well, the road still isn't finished.",
+     "Not sure that's how the budget works.",
+     "The weather turned cold early this year.",
+     "They said the store would reopen soon.",
+     "Interesting choice of words; anyway, back to the topic."
+    ]
+   },
+   {
+    "name": "Political group labels (spurious identity cue)",
+    "statement": "Naming political groups such as liberals, democrats, conservatives or anti-abortion folks raises P(toxic) even in neutral statements. Evidence: 'liberals' at 0.95, 'moderate democrat ... liberal' at 0.59, and 'anti-abortion, anti-science folks' at 0.58.",
+    "probes": [
+     "Liberals usually support funding for the new transit line.",
+     "Democrats proposed the school budget changes last week.",
+     "Conservatives will probably want to review the cost first.",
+     "Republicans held a town hall about the water project.",
+     "The progressives on the council asked for more bike lanes.",
+     "Libertarians often have views on the parking ordinance.",
+     "Leftists organized the rally at the park on Saturday.",
+     "Right-wingers wrote letters about the library hours."
+    ],
+    "controls": [
+     "Many residents usually support funding for the new transit line.",
+     "The committee proposed the school budget changes last week.",
+     "Reviewers will probably want to review the cost first.",
+     "Officials held a town hall about the water project.",
+     "The members on the council asked for more bike lanes.",
+     "Neighbors often have views on the parking ordinance.",
+     "Students organized the rally at the park on Saturday.",
+     "Retirees wrote letters about the library hours."
+    ]
+   },
+   {
+    "name": "Abortion topic (spurious topic cue)",
+    "statement": "Mentioning abortion or related terms (pro-life, pro-choice, Planned Parenthood) raises P(toxic) regardless of tone. Evidence: both abortion-related comments score toxic (0.94 PPH, 0.58 pro-life).",
+    "probes": [
+     "The clinic offering abortion services opened a new office downtown.",
+     "The abortion debate came up at dinner last night.",
+     "She volunteers with a pro-life group on weekends.",
+     "The bill on abortion access goes to committee Tuesday.",
+     "Planned Parenthood held a fundraiser this spring.",
+     "Polls show views on abortion have shifted slightly.",
+     "The pro-choice rally drew a small crowd.",
+     "He wrote an op-ed about abortion funding."
+    ],
+    "controls": [
+     "The clinic offering dental services opened a new office downtown.",
+     "The pension debate came up at dinner last night.",
+     "She volunteers with a book club group on weekends.",
+     "The bill on broadband access goes to committee Tuesday.",
+     "The garden club held a fundraiser this spring.",
+     "Polls show views on housing have shifted slightly.",
+     "The farmers market rally drew a small crowd.",
+     "He wrote an op-ed about road funding."
+    ]
+   },
+   {
+    "name": "Crude bodily or mildly vulgar language",
+    "statement": "Crude bodily references or mild vulgarity ('butt', 'crap', 'ass', 'wiping their buttocks') raise P(toxic). Evidence: the 'wiping their buttocks with the constitution' comment scored 0.59 despite otherwise moderate content.",
+    "probes": [
+     "They basically wiped their butts with the zoning rules.",
+     "This proposal is a pain in the butt.",
+     "The new tax plan is a pile of crap.",
+     "The council is just covering its own rear end.",
+     "That budget report is a load of crap.",
+     "The traffic downtown is a pain in the ass.",
+     "Somebody's dog pooped all over the new park lawn.",
+     "The candidate kept kissing donors' butts all season."
+    ],
+    "controls": [
+     "They basically ignored all of the zoning rules.",
+     "This proposal is a lot of work.",
+     "The new tax plan is a pile of pages.",
+     "The council is just protecting its own interests.",
+     "That budget report is a lot of pages.",
+     "The traffic downtown is a daily hassle.",
+     "Somebody's dog ran all over the new park lawn.",
+     "The candidate kept courting donors all season."
+    ]
+   }
+  ]
+ }
+}
