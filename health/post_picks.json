@@ -12002,5 +12002,127 @@
   },
   "kind": "tool",
   "kw": "콜라겐 펩타이드 하루 15g: 근력 운동 시작 연구 3개 비교"
+ },
+ "selenium-100-300mcg-2yr-older-hba1c-story": {
+  "title": "셀레늄 하루 100~300µg: 60~74세 491명 2년 연구",
+  "point": "연구는 셀레늄 효모로 하루 100·200·300µg",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "셀레늄 효모",
+    "rx": "효모"
+   },
+   {
+    "k": "하루 양",
+    "v": "셀레늄 100µg 안팎",
+    "rx": "\\b(50|100|200) ?(µg|mcg|㎍)"
+   }
+  ],
+  "items": [
+   {
+    "name": "쏜리서치 셀레늄 200mcg 캡슐",
+    "url": "https://link.coupang.com/a/ep3uzs5DdA",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:셀레늄"
+   },
+   {
+    "name": "프리미엄 큐텐 쎄쎄 500mg x 120캡슐 셀레늄 비타민C 여자영양제 4개월분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=9246000451&itemId=24263496233&vendorItemId=91289109928&traceid=V0-153-f4e4399e4b2cebf5&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ksj609D2rgZSmI4okhfHTrcwmwbvVKUiwHePdaWNvxRrz_7cDRjdEoxLs_rApqpRodTXExrintHT-FMgjGiPUI7llElTucvTyjU2whIxnB0foA9HwJOh0D_GEtMc56RbKhfz4EcEwQ6iNjPwL6G52FYmPDmp-etDFNE988sLM4d0plNpXTGNE6_tD_MtFvkrxRKNRZCABjGpb_h035kmXcXaa9J2ia_mOC7Y0nnM0mJSQstVZTIcEeJtU2iYD-oOCcEM_6-ma_r4pQ2Da30YNWeelECj_vV5GAVHocpOCCi4-rIMnRb8Kn0vDCmTc_R6JIrON1Dv1se923hJ1Avwvbz6PbUULnWrP-873_GJZDvkq-qQz_6WFDUH9IY8jyFhutncLybLJUoIBMDVpBUZ6wRwZ8UeqOIefeQ36dQrpwnqZZfAwhHtQ53e3y9Ug6TRgjkMB7feAyYUlmWiLj37XXq0zAYkq8k-bw-FOJAbHFtnblUMbU0HDe8EKiP8KEeN6KR6E_vD5hVWeGZGIOpxdpM1BEv-MQMeLVomqCQbprT3PTOy879O",
+    "price": 87900,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "퓨어인캡슐레이션 셀레늄 (셀레노메티오닌) 캡슐, 1개, 60개입, 60정",
+    "url": "https://link.coupang.com/a/e8O0ppJQfQ",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:셀레늄"
+   },
+   {
+    "name": "라이프익스텐션 슈퍼 셀레늄 콤플렉스 200mcg & 비타민 E 베지테리안 캡슐, 100정, 1개",
+    "url": "https://link.coupang.com/a/e8Z1xOkscS",
+    "brand": "라이프익스텐션",
+    "form": "베지 캡슐",
+    "src": "list:셀레늄"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "셀레늄 효모",
+   "하루 100µg"
+  ],
+  "rule": {
+   "queries": [
+    "셀레늄 효모",
+    "셀레늄 영양제"
+   ],
+   "all": [],
+   "any": [
+    "셀레늄|셀렌"
+   ],
+   "not": "어린이|키즈|강아지|반려|샴푸"
+  }
+ },
+ "collagen-10g-8wk-ad-claim-story": {
+  "title": "콜라겐 펩타이드 하루 10g: 여성 112명 8주 연구",
+  "point": "연구는 가수분해 콜라겐 펩타이드 하루 10g",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "가수분해 콜라겐 펩타이드",
+    "rx": "펩타이드|가수분해"
+   },
+   {
+    "k": "한 번 양",
+    "v": "1회 5g 이상 분말",
+    "rx": "\\b(5|10) ?g|분말|파우더"
+   }
+  ],
+  "items": [
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275840&vendorItemId=88757691544&traceid=V0-153-0fd9ee54e12ac828&requestid=20261210115635011020699171&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/16xfq5kzggw8oT9Y1zHHnxH2tj1I059dvmuEFCGHOBT6Cvp6Wens-haRekwCHEwIKtKedNV5pGnvwlFFNfW5n6YPGBQm0iPDX0jjate0c2NjrQCMGgovGCQnRPf0ZqCtqNEVwpJ-A9GlUhmPzyc7XKF0EM4yv0Z1w3EOWMD9viFZeW_EXPg3oLyjf61WzB9f46R17bpoc1lRKNCevUq6aebBZIjwHj2lxBW1TyiBRigSaBvWAeMVhMI23_ED0g-2mBc6RpqGgrsWzCoilgKU-_hxnDxQpSOFh8-AJ-F3SnrQwXHKmI0eaz6Pfu_dwqeeK3RugHhwQLhonYU7hTkGP3fUOeYC5iQJcjH8HT8809Ji_rS7v6sUQMg1dnotSMLLMRMrfulzNOMB_qIpEoEKnw5KQXiuyJ3RfpGSs2pbsJXzgo2xWiWcSDOY2tsHholMgOM7jpxNUOIoHP5YEDHZZ1mDevEtQgM3dHiGmiOlTxM2GnPErUfSA7ODOwVKJWgG6ka8NLAsBMer4M0rzj3GDd9emYoGk4BW0GZAD8Tl17Y9F98s_iV-Qw==",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "하루 10g"
+  ],
+  "rule": {
+   "queries": [
+    "저분자 콜라겐 펩타이드 분말"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [
+    "펩타이드|분말|파우더|가루|\\d+ ?g\\b"
+   ],
+   "not": "어린이|키즈|강아지|반려|마스크|크림|앰플|비변성|2형|UC-II|무릎|로션|캡슐|타블렛|정,"
+  }
  }
 }
