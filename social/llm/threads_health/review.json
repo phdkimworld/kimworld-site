@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T11:47+00:00",
+ "at": "2026-12-12T14:29+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -89,7 +89,7 @@
    "id": "18178173253403602",
    "at": "2026-12-06T00:14",
    "hook": "오메가3는 혈관 건강 때문에 먹는 영양제라고 흔히 말합니다.",
-   "views": 10559,
+   "views": 10568,
    "likes": 17,
    "replies": 5,
    "reposts": 1,
@@ -97,21 +97,21 @@
    "shares": 0,
    "slug": "omega3-4g-vs-1g-older-story",
    "their_replies": 0,
-   "score": 10999
+   "score": 11008
   },
   {
    "id": "17895776718459166",
    "at": "2026-12-06T14:52",
    "hook": "푸룬은 변비 있는 사람이 먹는 과일로 통합니다.",
-   "views": 7892,
+   "views": 7904,
    "likes": 9,
    "replies": 7,
-   "reposts": 0,
+   "reposts": 1,
    "quotes": 1,
    "shares": 0,
    "slug": "prune-50g-100g-6mo-story",
    "their_replies": 2,
-   "score": 8182
+   "score": 8244
   },
   {
    "id": "18109407071568886",
@@ -243,7 +243,7 @@
    "id": "17901204132412370",
    "at": "2026-12-05T09:50",
    "hook": "비타민C는 공장에서 만든 합성보다 과일 속 천연이 낫다고 흔히 말합니다.",
-   "views": 4104,
+   "views": 4105,
    "likes": 6,
    "replies": 6,
    "reposts": 0,
@@ -251,7 +251,7 @@
    "shares": 1,
    "slug": "vitc-kiwi-tablet-story",
    "their_replies": 1,
-   "score": 4354
+   "score": 4355
   },
   {
    "id": "18081219509438584",
@@ -369,7 +369,7 @@
    "id": "18348130789275372",
    "at": "2026-12-11T22:50",
    "hook": "오메가3는 콜레스테롤 때문에 먹는다고 흔히 말하지만, 피를 본 결과는 뜻밖이었습니다.",
-   "views": 2758,
+   "views": 2772,
    "likes": 4,
    "replies": 5,
    "reposts": 1,
@@ -377,7 +377,7 @@
    "shares": 0,
    "slug": "omega3-3-9g-6mo-older-ldl-particle-story",
    "their_replies": 0,
-   "score": 2888
+   "score": 2902
   },
   {
    "id": "18003699803822711",
@@ -453,7 +453,7 @@
    "id": "18134142553846121",
    "at": "2026-12-07T18:44",
    "hook": "소기름(탈로우)은 버터보다 몸에 좋은 천연 기름이라는 말이 있습니다.",
-   "views": 2420,
+   "views": 2421,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -461,7 +461,7 @@
    "shares": 0,
    "slug": "tallow-butter-olive-ldl-story",
    "their_replies": 0,
-   "score": 2440
+   "score": 2441
   },
   {
    "id": "17914913757665126",
@@ -691,7 +691,7 @@
    "id": "18138432061776990",
    "at": "2026-12-11T15:13",
    "hook": "칼슘은 뼈 영양제로만 알려져 있습니다.",
-   "views": 1692,
+   "views": 1694,
    "likes": 1,
    "replies": 5,
    "reposts": 1,
@@ -699,7 +699,7 @@
    "shares": 0,
    "slug": "calcium-1000-d-400-7yr-menopause-weight-story",
    "their_replies": 0,
-   "score": 1762
+   "score": 1764
   },
   {
    "id": "17947635609382080",
@@ -971,7 +971,7 @@
    "id": "18236585266333177",
    "at": "2026-12-11T23:15",
    "hook": "오메가3를 먹고 중성지방이 내려가면 오메가3 덕으로 여기기 쉽지만, 주의할 숫자가 있습니다.",
-   "views": 1040,
+   "views": 1046,
    "likes": 4,
    "replies": 5,
    "reposts": 1,
@@ -979,7 +979,7 @@
    "shares": 0,
    "slug": "omega3-4g-12wk-t2d-triglyceride-story",
    "their_replies": 0,
-   "score": 1170
+   "score": 1176
   },
   {
    "id": "17918393892470929",
@@ -1083,7 +1083,7 @@
    "id": "18017467823761144",
    "at": "2026-12-09T00:50",
    "hook": "비타민D는 수치가 아주 낮은 사람만 먹는 것으로 여겨집니다.",
-   "views": 875,
+   "views": 876,
    "likes": 4,
    "replies": 5,
    "reposts": 1,
@@ -1091,7 +1091,7 @@
    "shares": 0,
    "slug": "vitd-calcium-absorption-postmeno-story",
    "their_replies": 0,
-   "score": 1005
+   "score": 1006
   },
   {
    "id": "18113804824925512",
@@ -1150,6 +1150,20 @@
    "score": 827
   },
   {
+   "id": "18108814565322540",
+   "at": "2026-12-01T23:47",
+   "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
+   "views": 800,
+   "likes": 21,
+   "replies": 16,
+   "reposts": 6,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "pinned-topic-request",
+   "their_replies": 14,
+   "score": 1940
+  },
+  {
    "id": "17921050623544870",
    "at": "2026-12-01T13:54",
    "hook": "항생제를 먹을 때 유산균을 같이 먹으면 정말 탈이 덜 날까요.",
@@ -1162,20 +1176,6 @@
    "slug": "probiotics-antibiotic-story",
    "their_replies": 3,
    "score": 926
-  },
-  {
-   "id": "18108814565322540",
-   "at": "2026-12-01T23:47",
-   "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 794,
-   "likes": 21,
-   "replies": 16,
-   "reposts": 6,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "pinned-topic-request",
-   "their_replies": 14,
-   "score": 1934
   },
   {
    "id": "17969837649233598",
@@ -1517,7 +1517,7 @@
    "id": "17887304271630005",
    "at": "2026-12-11T02:50",
    "hook": "아연은 젊을 때나 챙기지, 나이 들면 먹어도 소용없다고들 하죠.",
-   "views": 552,
+   "views": 553,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1525,7 +1525,7 @@
    "shares": 0,
    "slug": "zinc-15-30mg-6mo-older-antiox-story",
    "their_replies": 0,
-   "score": 552
+   "score": 553
   },
   {
    "id": "18343915363258928",
@@ -1559,7 +1559,7 @@
    "id": "17992342428075371",
    "at": "2026-12-11T21:34",
    "hook": "근육통엔 오메가3를 넉넉히 먹으라고 흔히 말하지만, 몇 알이냐에 따라 값이 달라집니다.",
-   "views": 529,
+   "views": 530,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1567,7 +1567,7 @@
    "shares": 0,
    "slug": "omega3-4g-6g-beginner-soreness-compare-story",
    "their_replies": 0,
-   "score": 529
+   "score": 530
   },
   {
    "id": "18199792027396233",
@@ -1797,7 +1797,7 @@
    "id": "18048201824843936",
    "at": "2026-12-11T03:50",
    "hook": "비오틴은 머리카락용으로 통합니다.",
-   "views": 381,
+   "views": 382,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -1805,7 +1805,7 @@
    "shares": 0,
    "slug": "biotin-10mg-4mo-brittle-nails-older-story",
    "their_replies": 0,
-   "score": 421
+   "score": 422
   },
   {
    "id": "18123402085766943",
@@ -2035,7 +2035,7 @@
    "id": "18138344626750622",
    "at": "2026-12-09T18:53",
    "hook": "말린 자두를 뼈 때문에 챙겨 드시는 분은 아직 많지 않습니다. 65~79세 폐경 여성 48명이 6개월 동안 ",
-   "views": 293,
+   "views": 294,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -2043,7 +2043,7 @@
    "shares": 0,
    "slug": null,
    "their_replies": 0,
-   "score": 293
+   "score": 294
   },
   {
    "id": "18081512840742587",
@@ -2368,6 +2368,20 @@
    "score": 261
   },
   {
+   "id": "18094383845260353",
+   "at": "2026-12-12T01:36",
+   "hook": "나이 들어 오메가3를 먹기 시작하면 늦다고 흔히 말하지만, 결과는 조금 달랐습니다.",
+   "views": 203,
+   "likes": 3,
+   "replies": 9,
+   "reposts": 2,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-dha-900mg-24wk-older-memory-story",
+   "their_replies": 4,
+   "score": 483
+  },
+  {
    "id": "17916857709591213",
    "at": "2026-12-10T09:24",
    "hook": "코엔자임Q10은 먹어도 소용없다는 말을 종종 듣습니다.",
@@ -2380,20 +2394,6 @@
    "slug": "coq10-blood-vs-body-compare-story",
    "their_replies": 0,
    "score": 222
-  },
-  {
-   "id": "18094383845260353",
-   "at": "2026-12-12T01:36",
-   "hook": "나이 들어 오메가3를 먹기 시작하면 늦다고 흔히 말하지만, 결과는 조금 달랐습니다.",
-   "views": 199,
-   "likes": 3,
-   "replies": 7,
-   "reposts": 2,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-dha-900mg-24wk-older-memory-story",
-   "their_replies": 2,
-   "score": 419
   },
   {
    "id": "17984023106921350",
@@ -2802,6 +2802,20 @@
    "score": 147
   },
   {
+   "id": "17891227569501806",
+   "at": "2026-12-12T12:27",
+   "hook": "피곤할 때 코엔자임Q10을 먹으면 기운이 난다고 흔히 말하지만, 결과는 달랐습니다.",
+   "views": 125,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "coq10-200mg-12wk-fatigue-placebo-story",
+   "their_replies": 0,
+   "score": 125
+  },
+  {
    "id": "18454440877134463",
    "at": "2026-12-10T11:50",
    "hook": "글루코사민은 먹어도 소용없다는 말, 무릎이 아픈 분들이 자주 듣습니다.",
@@ -2984,6 +2998,34 @@
    "score": 322
   },
   {
+   "id": "17894548431465053",
+   "at": "2026-12-12T12:56",
+   "hook": "똑같이 오메가3라도 생선 기름과 아마씨 기름은 차이가 크다고 흔히 말합니다.",
+   "views": 81,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "flaxseed-oil-3-7g-12wk-older-cognition-story",
+   "their_replies": 0,
+   "score": 81
+  },
+  {
+   "id": "18159512614550828",
+   "at": "2026-12-12T12:50",
+   "hook": "손가락 마디 통증이 있는 분들도 콘드로이틴은 무릎 때문에 먹는 거라고 흔히 여깁니다.",
+   "views": 81,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "chondroitin-800mg-6mo-hand-oa-story",
+   "their_replies": 0,
+   "score": 151
+  },
+  {
    "id": "17971282173078327",
    "at": "2026-12-09T22:54",
    "hook": "같은 오메가3를 같은 양만큼 먹으면 피 속 수치도 똑같이 오른다고 여기기 쉽습니다. 건강한 어른 115명이 ",
@@ -3094,6 +3136,20 @@
    "slug": null,
    "their_replies": 0,
    "score": 65
+  },
+  {
+   "id": "18103966883409560",
+   "at": "2026-12-12T13:50",
+   "hook": "하루 500mg 커큐민으로는 간 지방이 달라지지 않는다고 흔히 생각합니다.",
+   "views": 58,
+   "likes": 1,
+   "replies": 7,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-500mg-24wk-fatty-liver-story",
+   "their_replies": 2,
+   "score": 138
   },
   {
    "id": "17920446537551020",
