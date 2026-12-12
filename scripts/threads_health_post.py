@@ -178,7 +178,7 @@ def delete(slug):
     print(f"::notice::지움 {slug}"); return 0
 
 
-DAY_CAP = 12  # 12-09 운영자 "알아서 반영"(독립 수익성 평가: 글 수를 늘려도 조회가 유지되지 않음, 205편 중 81% 클릭 0) → 24 → 12, 7일 뒤 재평가
+DAY_CAP = 24  # 12-12 운영자 "하루 24개로 상향" ← 12-09 운영자 "알아서 반영"(독립 수익성 평가: 글 수를 늘려도 조회가 유지되지 않음, 205편 중 81% 클릭 0) → 24 → 12, 7일 뒤 재평가
 DAY_EXTRA = {"2026-12-11": 4}  # 12-11 운영자 "쿼터 외 4개 다 올려": 그 한국 날짜만 상한 + 4편(다음 날은 다시 12)
 
 
@@ -198,9 +198,8 @@ def main():
     if n_today >= cap:
         print(f"::notice::오늘(KST) 이미 {n_today}편 — 하루 상한 {cap}편, 건너뜀"); return 0
     direct = os.environ.get("STORY_JSON", "").strip()
-    # 12-09 하루 12편: 대기열 정시 글은 KST 짝수 시에만(2시간에 하나). 즉시 게시(STORY_JSON)는 시간 상관없음.
-    if not direct and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and (datetime.now(timezone.utc) + timedelta(hours=9)).hour % 2 == 1:
-        print("::notice::KST 홀수 시 — 대기열 글은 짝수 시에만(하루 12편)"); return 0
+    # (12-09 짝수 시 제한은 12-12 폐지) 즉시 게시(STORY_JSON)는 시간 상관없음.
+    # 12-12 운영자 "하루 24개로 상향": 짝수 시 제한 없앰 — 대기열 글도 매시 49분(워커 THREADS_SLOTS_KST 24칸)
     if direct:
         try:
             q = [dict({"src": "now"}, **json.loads(direct))]  # 댓글 후속은 story_json 에 src="comment"(hw_threads_story now 가 넣음)
