@@ -14100,5 +14100,95 @@
   },
   "kind": "tool",
   "kw": "크릴오일"
+ },
+ "omega3-2g-12wk-bp-med-daytime-bp-story": {
+  "title": "오메가3, 형태와 하루 양으로",
+  "point": "혈압약·콜레스테롤약을 먹는 성인 100명이 오메가3 하루 2g 또는 가짜 캡슐을 12주 먹고 하루 혈압을 잰 연구입니다. 형태와 하루 오메가3 양부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "에틸에스테르(EE)",
+    "rx": "에틸|EE|ethyl"
+   },
+   {
+    "k": "하루 양",
+    "v": "오메가3 2g(연구)",
+    "rx": ""
+   },
+   {
+    "k": "연구 조건",
+    "v": "12주, 매일, 먹던 약은 그대로",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96473765406&traceid=V0-153-af8b258c75ad3bc6&requestid=20261212212726823250700759&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/f9C7qFdJJaznjqIVf36Z-dC4-KFJQdPu35Rja8UUqDfduqkcpqxxgPMN7UH8oHv2Mral2fTfsBXSCgGbdDKBPqLIvyYbz-6lpwx5sO9NT8hctBJJYPIpS5hoU4HkamkY8N_Rs_raPuohNlgEoX-c8xxbnGxM5436mRWy4NcVSqFcGq_H_vzv5JmlN30teqWQTT3W8ebbhev-MFrFg1wpbMhkiU0mDjZgiAPnDTadSSudBUoXMYDw92o60rvNUybiTHtqG5QZ64_1SURrBku71CrCPcZPSt_exOJ6PkWSqsYA1JoAI6lLK6asg53BVZ0fM7OFS5qpHTSblKbRB_EjYjSF36lWQoUUj-_34QhVRkwdu6HM-dTc5dJ2wKoL2evQqepdvREPQO143o_od8p_kkVe7dEZDn0tfJuFDHUFxo7JzAUL51UaP-TLYGnnGxhmNmHsnADU6MxMJjRnD_YJCVaN2pPhd5738ExfyC11QMNCzh5oJE2aRf3FtDiH-CKfOHUf2Cbuj6vwhhyP3ZL2xw732o8K1H9MKlb-vXAtTFCN1YOaW23mZ8widRMgDEtZ2mCfPjaQbTQ46inOd4yqoMBb-FH0Qv5soek5_TcP2MDP5A==",
+    "price": 22310,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드 시그니춰 슈퍼 오메가3 rTG 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=24281474689&vendorItemId=96227340935&traceid=V0-153-af8b258c75ad3bc6&requestid=20261211061202645200095509&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/-DFYc3ZadMKyn2i0-HXsLINKkJVaQd2YteEgiEHGlbh0DgfRDcL7Nj5xuXPNpyLgKLHiZupjWDLzoAfMnliL4zP7mtM_JrD0VkybJB8x6dAnm4ZENDnL8qQwl3WRVisAlpFdACopIdk2JzeDHaG2XkWuavAWWXhry4ov5Tsf7LrhCRCgRDs_6hCJ0bjt7r1kJ_M-vJxvHqNBDuWycucH6_d1i8WQUfxM7RPSMePcDOweF9QYx5_3mT2OkjE_2nLr5JA1DZNRwSFmrFJ3THPLxtHNP0u-8a-gjSgBXmEXVHaEAMhjwF9tJyzHxV5TPjXocshSGY4awK3ExsYC-Y2aVgj5Wyy0v_sgBpynhcElwMBPfv84fGt-6mlyIdapqKqfjr7lZNbq4sC3J2tgM2545eLuCJ19jwz2165PVo81Ptk2dMaf_D-twcTaiuNvyq4xFi_P_8cc77H_t9683-7TYKEuxhIx_HwIUWn3AgNQujGaX2J2J3RHIQTRQ6GBoYtSZYYG5fIjWJCwMdm-8qjDakuuzMJtqHakBtr7H9y16sbq5KpZ3rEXF_Uq3SL-uQ6uOr2kFKkDFEulJoxWwsqZdHAUPsdgAGwz5PVCjBegmKgeQZcYSDhs3PDD0sQ=",
+    "price": 29300,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노르딕내츄럴스 프로오메가 2000 레몬맛 소프트젤 120정, 1개",
+    "url": "https://link.coupang.com/a/e8RIjgg5XU",
+    "brand": "노르딕내추럴스",
+    "form": "소프트젤",
+    "src": "list:오메가3"
+   },
+   {
+    "name": "노르딕내츄럴스 오메가 3 1600mg 레몬, 237ml, 1개",
+    "url": "https://link.coupang.com/a/e8RKkOXRHE",
+    "brand": "노르딕내추럴스",
+    "form": "액상",
+    "src": "list:오메가3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261212123802822327651488&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/gYadb-IHop0avj5VgbQYN0bq9PO4Dvmtg7IKSO4eG3C6T4Z6WEoMwh0qBlVYV4JCQ-ndpZOXN-2BuM5rl2EsRouD_Ms-LjzHHnyg0SAtjJufB3Ftgg1yQTCPd8vxuypvu4lPQa-QgxG56FHhAhAunBrXneUwz8hqs2RHmJw_4hTdcusnuE1UagHJzhjUGk4iKxksdkWLySVafm3hlc-Et4OM-Bvyc98LpiRswgVT29sA9WQjai4GZ4OuBBy4AiJPDfhh51oXCso3fwTm7EhscmHJ_hd17ChIshRASNVeByZv2KC4kH9AEiumSgt8kj3yOBw9sMSe7bS3aOiLwh0iJ0Nh6_0pTNxX1mOcRSnxiSYxbWxVNBvLkCT7MM2SF53di3PKtmpsZRGhVRkS3oQWYcjtjChQPUx3KZKX8YSgkh2wGHztu52TW7Y04aJRj1eINsSVW5T-oT6KLjbuf8BhDREn2JNFQ4hJXrkdOS6qitvBXdacyTvyveU72pT-OkKUxcSEmYh7_hhplkVQh0XZEWtfYVA9RxRUjYrwdXJ7EUzjL9lx98aAS1TiH9venw35oqPGpcIVH1ij9WGisYF5BZ8hcoDn3A4w3Op_kMwBTMIdpg==",
+    "price": 37940,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "라이프익스텐션 슈퍼 오메가 3 엔터릭 코티드 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8Yxu91380",
+    "brand": "라이프익스텐션",
+    "form": "소프트젤",
+    "src": "list:오메가3"
+   },
+   {
+    "name": "건기남의 알래스카 알티지 오메가3 1000mg x 30캡슐 1박스 EPA 720mg DHA 280mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9726957054&itemId=29108088286&vendorItemId=96470371616&traceid=V0-153-b1ea26df0932c7da&requestid=20261211053809786280523164&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/621bWrDycWAvJuZF6w59Ev4Up4i4tfqGBjUa8f4Q5k9uiSzmhNqH41td0Q1Fvbzq-GjoGo08eJRuLqrttWTA3aexnrTleVxfpaVTapbp4qRKdcrHNJe7IdvOHqKcWDiL_paCMJw7D47SUuJJJLxqNQu6LFlkkF6VOJMhfRddP1JmFYDkg5L2HOvGpo2_zyF9OVOLPR4XrhPJn8q-ygl4BDRKwAZXKtnIniGtIdOzqK1p5muLnclXi1rgetXW7bLEA2SYsmI6zvgS8estDaNaguqjdhVHora5inEWHWmd3MNKF6NkhA7LYOONaOHOfWG-IBtyZYMbXWH_TjW28kiwOJuSER-pNekm6pFYuCps56jL8BNUZvFbtwT2hZZ_yjWNB780OOSaNKURWY-hVvcbZKHU3EQPOZ4OXsjWJXKloMAjexWD9BkIJKqFTOhuOxZzFjeYVau-tEGLONjT-rIRGD44o7XKfXO1APqUvQ4AbopDjQw2WX_Vq7rB14U1G0SKZfKFd3mkyBTZgru86Cv3CxGRfK03wP1cJHNzOtfq9pBmGcVDLgvyo4ZkDQWfoZneyfIQkfgPpJXP0lkjVzUB-NLnapZgSi7Q_3ErkzySQiv97hg=",
+    "price": 24200,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "오메가3",
+   "하루 2g"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "오메가|omega|Omega|알티지|rTG"
+   ],
+   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|댕냥|어린이|아기|베이비|유아|크릴|coq10|코엔자임|효능|효과|물티슈|2개입|4개$|2개$|2박스|180정|조류|알지|algae|아마인|아마씨|리넨|벳|[Vv]et|아베텍|ml$"
+  }
  }
 }
