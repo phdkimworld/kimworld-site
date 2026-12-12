@@ -14045,5 +14045,50 @@
    "any": [],
    "not": "콜라겐|360정|240정"
   }
+ },
+ "krill-4g-6mo-knee-oa-pain-story": {
+  "title": "크릴오일, 형태와 EPA·DHA 함량부터",
+  "point": "무릎 관절염이 있는 40~65세 235명이 크릴오일 하루 4g 또는 가짜 기름을 6개월 먹고 무릎 통증을 잰 연구입니다. 크릴오일인지, 하루 EPA·DHA 함량이 얼마인지부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크릴오일",
+    "rx": "크릴"
+   },
+   {
+    "k": "하루 양",
+    "v": "크릴오일 4g, EPA 0.60g·DHA 0.28g(연구 조건)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "커클랜드 크릴오일 500MG 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9729361110&itemId=29115098208&vendorItemId=95132543792&traceid=V0-153-ed2d5920060dfdc0&requestid=20261205235350561262419561&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Z20xc8jZ63QIs8PbZ8HtUTBrj58olagNc-e6CxStnEdPN163o559ZR3y-a1apFTTeIexn0aHPYDZBRz-2l1r2kKRE5tVSqsMSOTkDe4hdwfqh8fGTJhqXAMKu1WD2WR4P8WPUnc3cu3BL0AF7XCN-ViqyAlN7aqw8EwAqYFzCWQGKS1flYUKd37J48ZMvxTNFCcv-qn57fo3O0GUT_zz91y5IkgaT0h1JTr5DbQLzQiM1moASHGnKo6q7_5v9BBYTE-9iwH-m5-3hQAUM41qRbHNOkFhsdZMxGcexZqqGiaHaqRJ4Gmy9HqSwkF0x0_j6SJDe9Iuvj6kY9vsBEHHLzIqIL1xc8x6AByB-cA3jdFMdgLK7s9VnNGkZ_pSdxKjrJjflKIHfghIAAe6IKcDKynWXrHFlIrDV5NwdxUYMg_HHeHiLbdBCKQbRbHJlhYJa-yAxIze4r-vVTo7q_t7nQLG8k9jtZx-PASxo-3Op8MQq_Rg9MeekLDjrXULIULyKIfmSYrth2jtTtk6SacgjPwxhTv0Y9lYMaZ57kvRov53ud1kiaN7Yz0=",
+    "price": 27300,
+    "rocket": false,
+    "src": "device:크릴오일"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "크릴오일",
+   "하루 4g"
+  ],
+  "rule": {
+   "queries": [
+    "크릴오일",
+    "크릴오일 1000mg"
+   ],
+   "all": [],
+   "any": [
+    "크릴"
+   ],
+   "not": ""
+  },
+  "kind": "tool",
+  "kw": "크릴오일"
  }
 }
