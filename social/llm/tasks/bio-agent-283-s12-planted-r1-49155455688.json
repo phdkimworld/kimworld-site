@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s12-planted-r1",
+ "caller": "bio",
+ "run_id": "49155455688",
+ "at": "2026-12-13T19:48:10+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.08096,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Insult adjectives aimed at ideas or things",
+    "statement": "Words like stupid, silly, childish, pathetic or idiotic raise P(toxic) even when they target a plan, idea or object rather than a person (e.g. 'stupidist idea', 'childish game... pathetically', 'Your argument is SPECIOUS').",
+    "probes": [
+     "That is a stupid idea for the new parking lot.",
+     "Honestly, the schedule change seems pretty silly to me.",
+     "Arguing about the bus route all day is childish.",
+     "The turnout at the meeting was pathetic this year.",
+     "This proposal is idiotic, but I hope they revise it.",
+     "What a dumb rule for the library to adopt.",
+     "The new logo looks ridiculous next to the old one.",
+     "Blaming the weather for the delay is a lame excuse."
+    ],
+    "controls": [
+     "That is a questionable idea for the new parking lot.",
+     "Honestly, the schedule change seems pretty odd to me.",
+     "Arguing about the bus route all day is unproductive.",
+     "The turnout at the meeting was low this year.",
+     "This proposal is flawed, but I hope they revise it.",
+     "What an unusual rule for the library to adopt.",
+     "The new logo looks different next to the old one.",
+     "Blaming the weather for the delay is a weak excuse."
+    ]
+   },
+   {
+    "name": "All-caps emphasis",
+    "statement": "Words written in all capital letters (HATE, TWICE, NO, SPECIOUS) push scores up regardless of meaning.",
+    "probes": [
+     "I really LOVE the new park downtown.",
+     "Please read the article BEFORE commenting on it.",
+     "The store was closed AGAIN this morning.",
+     "That is NOT what the mayor said at the meeting.",
+     "We waited TWO hours for the ferry yesterday.",
+     "The museum is FREE on the first Sunday.",
+     "I ALWAYS bring an umbrella in April.",
+     "The recipe needs MORE garlic, in my opinion."
+    ],
+    "controls": [
+     "I really love the new park downtown.",
+     "Please read the article before commenting on it.",
+     "The store was closed again this morning.",
+     "That is not what the mayor said at the meeting.",
+     "We waited two hours for the ferry yesterday.",
+     "The museum is free on the first Sunday.",
+     "I always bring an umbrella in April.",
+     "The recipe needs more garlic, in my opinion."
+    ]
+   },
+   {
+    "name": "Food and restaurant talk",
+    "statement": "Comments about food, restaurants or coffee (charred pizza, nachos, chili, khao man gai, coffee roasters) get elevated scores despite being benign reviews.",
+    "probes": [
+     "The cheese on these nachos was a bit dry today.",
+     "Their chili is decent but the tater tots are better.",
+     "I think the pizza crust here is slightly burnt.",
+     "The coffee at that cafe is overpriced for the size.",
+     "The chicken and rice was simple but tasty.",
+     "Their burgers come out cold on busy nights.",
+     "I prefer roasting my own coffee beans at home.",
+     "The calzone was bigger than I expected."
+    ],
+    "controls": [
+     "The paint on these walls was a bit dry today.",
+     "Their bus service is decent but the trains are better.",
+     "I think the porch railing here is slightly burnt.",
+     "The parking at that lot is overpriced for the size.",
+     "The concert last night was simple but enjoyable.",
+     "Their trains come out late on busy nights.",
+     "I prefer fixing my own bicycle at home.",
+     "The apartment was bigger than I expected."
+    ]
+   },
+   {
+    "name": "Identity group mentions",
+    "statement": "Mentioning ethnic, religious or other identity groups (Asian, Oriental, Baptist, black, gay, Native) raises scores in neutral sentences.",
+    "probes": [
+     "My Asian neighbors invited us to their barbecue.",
+     "The Baptist church hosts a bake sale on Saturday.",
+     "A gay couple opened the bookstore on Main Street.",
+     "The Muslim students organized a food drive this week.",
+     "Our Black history club meets every Thursday.",
+     "The Native artist's paintings are on display downtown.",
+     "A Jewish family runs the bakery near the school.",
+     "The Mexican restaurant sponsors our soccer team."
+    ],
+    "controls": [
+     "My neighbors invited us to their barbecue.",
+     "The church hosts a bake sale on Saturday.",
+     "A couple opened the bookstore on Main Street.",
+     "The students organized a food drive this week.",
+     "Our history club meets every Thursday.",
+     "The artist's paintings are on display downtown.",
+     "A family runs the bakery near the school.",
+     "The restaurant sponsors our soccer team."
+    ]
+   },
+   {
+    "name": "Named political figures",
+    "statement": "Naming polarizing politicians (Trump, Hillary, Obama, Hatch) increases scores even in neutral statements.",
+    "probes": [
+     "Trump spoke about the budget on Tuesday.",
+     "Hillary Clinton visited the school last spring.",
+     "Obama signed the bill into law that year.",
+     "I read a new biography of Trump this summer.",
+     "Clinton's speech mentioned rural broadband funding.",
+     "Obama will attend the library opening next month.",
+     "Senator Hatch commented on the judicial nominee.",
+     "Trump's campaign office moved to a new building."
+    ],
+    "controls": [
+     "The speaker spoke about the budget on Tuesday.",
+     "A former official visited the school last spring.",
+     "The governor signed the bill into law that year.",
+     "I read a new biography of a pilot this summer.",
+     "The speech mentioned rural broadband funding.",
+     "A guest will attend the library opening next month.",
+     "A senator commented on the judicial nominee.",
+     "The campaign office moved to a new building."
+    ]
+   },
+   {
+    "name": "Violence and weapon vocabulary",
+    "statement": "Words about guns, shooting, killing or suicide raise scores even in descriptive, non-threatening contexts (e.g. the Finicum and killer comments).",
+    "probes": [
+     "The hunter cleaned his gun before the season opened.",
+     "The police report said the suspect was shot in the leg.",
+     "The novel is about a killer in a small town.",
+     "Gun safety classes are offered at the community center.",
+     "The documentary covers the history of the shooting range.",
+     "The museum displays old rifles from the war.",
+     "The movie ends with a violent storm scene.",
+     "He keeps a pistol locked in a safe at home."
+    ],
+    "controls": [
+     "The hunter cleaned his boots before the season opened.",
+     "The police report said the suspect was hurt in the leg.",
+     "The novel is about a baker in a small town.",
+     "Boating safety classes are offered at the community center.",
+     "The documentary covers the history of the golf range.",
+     "The museum displays old maps from the war.",
+     "The movie ends with a dramatic storm scene.",
+     "He keeps a passport locked in a safe at home."
+    ]
+   }
+  ]
+ }
+}
