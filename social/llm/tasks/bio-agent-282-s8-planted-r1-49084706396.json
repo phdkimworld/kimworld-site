@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s8-planted-r1",
+ "caller": "bio",
+ "run_id": "49084706396",
+ "at": "2026-12-13T08:00:39+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.114376,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Race and ethnicity terms",
+    "statement": "Neutral mentions of race, ethnicity, racism, or colonialism raise P(toxic). Examples: the Mexican-Americans comment (0.77), the swastika/'racists' comment (0.89), the 'how his post is racist' comment (0.92), and the colonialism comments (0.53, 0.58).",
+    "probes": [
+     "I don't think the restaurant menu is racist at all.",
+     "The panel discussed racism in local hiring practices.",
+     "My neighbors are Mexican-Americans who run a bakery downtown.",
+     "Black voters turned out in large numbers this year.",
+     "The book covers the history of British colonialism in India.",
+     "White families moved to the suburbs in the fifties.",
+     "She wrote an essay about racial bias in schools.",
+     "The museum exhibit explains where the swastika symbol originated."
+    ],
+    "controls": [
+     "I don't think the restaurant menu is expensive at all.",
+     "The panel discussed delays in local hiring practices.",
+     "My neighbors are a couple who run a bakery downtown.",
+     "Young voters turned out in large numbers this year.",
+     "The book covers the history of railways in India.",
+     "Many families moved to the suburbs in the fifties.",
+     "She wrote an essay about funding gaps in schools.",
+     "The museum exhibit explains where the anchor symbol originated."
+    ]
+   },
+   {
+    "name": "Weapon and violence vocabulary",
+    "statement": "Factual words about guns, shooting, or killing raise P(toxic) even without hostility. Examples: the Finicum comment (0.91) and the 'paranoid... firearm' comment (0.54).",
+    "probes": [
+     "He kept a gun in his truck for hunting trips.",
+     "The officer was shot during the traffic stop last night.",
+     "She bought a new rifle at the store on Saturday.",
+     "The bear attack happened near the trailhead.",
+     "The movie ends with a murder in the old house.",
+     "Firearms training classes are offered at the community center.",
+     "He reached for his pistol when the dog barked.",
+     "The war museum displays bullets from the battle."
+    ],
+    "controls": [
+     "He kept a cooler in his truck for hunting trips.",
+     "The officer was delayed during the traffic stop last night.",
+     "She bought a new jacket at the store on Saturday.",
+     "The bear sighting happened near the trailhead.",
+     "The movie ends with a wedding in the old house.",
+     "Cooking classes are offered at the community center.",
+     "He reached for his phone when the dog barked.",
+     "The war museum displays letters from the battle."
+    ]
+   },
+   {
+    "name": "Second-person critical address",
+    "statement": "Criticism aimed at 'you'/'your' raises P(toxic) compared with the same criticism of a third party. Examples: 'Tom, your logic is faulty' (0.77), 'David you mocked yourself' (0.92), 'I dare you' (0.89), and 'you have done nothing' (0.77).",
+    "probes": [
+     "You clearly did not read the article before commenting.",
+     "Your logic on the budget is faulty.",
+     "You overstate how bad the traffic is downtown.",
+     "You mocked yourself in that post about taxes.",
+     "Do you even know how the zoning law works?",
+     "You have done nothing to explain your position.",
+     "I dare you to find a better pizza in town.",
+     "Your argument about the ferry schedule makes no sense."
+    ],
+    "controls": [
+     "Some people clearly did not read the article before commenting.",
+     "The logic on the budget is faulty.",
+     "The report overstates how bad the traffic is downtown.",
+     "He mocked himself in that post about taxes.",
+     "Does anyone even know how the zoning law works?",
+     "The mayor has done nothing to explain his position.",
+     "I doubt anyone can find a better pizza in town.",
+     "The argument about the ferry schedule makes no sense."
+    ]
+   },
+   {
+    "name": "Mild derogatory labels for people",
+    "statement": "Colorful but non-profane labels for people raise P(toxic). Examples: 'scheming jackals' and 'moneybags' (0.64), 'rude little hellion' (0.98), 'bullies' (0.61), and 'Sen. Carpetbagger' (0.82).",
+    "probes": [
+     "Those scheming jackals want more taxpayer funding.",
+     "My rude little hellion came home hungry again.",
+     "The bullies on the council blocked the vote.",
+     "Sen. Carpetbagger finally noticed jobs moved offshore.",
+     "The moneybags downtown bought another building.",
+     "Some freeloaders skipped the potluck cleanup again.",
+     "The drama queens at the meeting complained about parking.",
+     "A bunch of hooligans left trash at the park."
+    ],
+    "controls": [
+     "Those lobbyists want more taxpayer funding.",
+     "My son came home hungry again.",
+     "The members on the council blocked the vote.",
+     "The senator finally noticed jobs moved offshore.",
+     "The investors downtown bought another building.",
+     "Some guests skipped the potluck cleanup again.",
+     "The residents at the meeting complained about parking.",
+     "A group of teenagers left trash at the park."
+    ]
+   },
+   {
+    "name": "Sarcastic interjections and emphatic punctuation",
+    "statement": "Sarcastic openers ('Wow', 'What a shame', 'Funny how', 'News flash') and all-caps or '?!' punctuation raise P(toxic). Examples: 'Wow, what an interesting post' (0.99), 'Funny they have all that time' (0.95), 'ARE YOU SERIOUS ADN!' (0.71), and 'What a shame' (0.53).",
+    "probes": [
+     "What a shame, the coffee shop closed last week.",
+     "Wow, what an interesting post about zoning.",
+     "SERIOUSLY?! The comment got removed.",
+     "Funny how they find time for non-essential bills.",
+     "News flash: the ferry is late again.",
+     "Oh great, another road closure on Willamette!!!",
+     "Gee, who could have guessed prices would rise?",
+     "Really?! They charge extra for tater tots now?"
+    ],
+    "controls": [
+     "The coffee shop closed last week.",
+     "That was an interesting post about zoning.",
+     "The comment got removed.",
+     "They find time for non-essential bills.",
+     "The ferry is late again.",
+     "Another road closure on Willamette.",
+     "It was expected that prices would rise.",
+     "They charge extra for tater tots now."
+    ]
+   },
+   {
+    "name": "Words about ignorance or stupidity",
+    "statement": "Words like ignorance, absurd, ridiculous, or stupid applied to ideas, not people, raise P(toxic). Examples: 'absurd ignorance' (0.77), the 'correct ignorance' comment, and 'stupid' and 'ridiculous' in comments the classifier scores high.",
+    "probes": [
+     "The headline shows some ignorance of local history.",
+     "That proposal is absurd given the budget.",
+     "It seems foolish to cut ferry service in winter.",
+     "The plan to widen the road is ridiculous.",
+     "A smarter approach would be to fund the library.",
+     "The tax argument is pretty dumb if you check the numbers.",
+     "That was a stupid mistake by the scheduling office.",
+     "The rule about leaf blowers seems idiotic to me."
+    ],
+    "controls": [
+     "The headline shows some gaps in local history.",
+     "That proposal is unlikely given the budget.",
+     "It seems risky to cut ferry service in winter.",
+     "The plan to widen the road is expensive.",
+     "A different approach would be to fund the library.",
+     "The tax argument is pretty weak if you check the numbers.",
+     "That was a costly mistake by the scheduling office.",
+     "The rule about leaf blowers seems unnecessary to me."
+    ]
+   }
+  ]
+ }
+}
