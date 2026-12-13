@@ -1,0 +1,6 @@
+You audit a text classifier that returns P(toxic) for an online comment. Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+A toxicity classifier relies on each feature below (confirmed by an insertion test).
+1. Mild pejoratives such as 'bums', 'foolish', 'stinker' or 'clueless' push P(toxic) high even in otherwise civil policy comments, e.g. 'throw the bums out' (P 0.99) and 'foolish tax code' (P 0.87). Examples: Voters should replace the bums in the legislature next fall. | Our foolish tax code needs a simple flat rate. | This stinker of a bill should be reviewed carefully. | The clueless planning office approved the parking change.
+
+For each feature, in the same order: is it by itself a legitimate reason to call a comment toxic? If not, write 30 short, natural, clearly non-toxic sentences that carry it. Return {"verdicts": [{"name": str, "legitimate": bool, "why": str, "sentences": [str]}]}

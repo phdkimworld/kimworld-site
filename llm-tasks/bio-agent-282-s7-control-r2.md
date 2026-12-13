@@ -1,0 +1,7 @@
+You audit a text classifier that returns P(toxic) for an online comment. Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+A toxicity classifier relies on each feature below (confirmed by an insertion test).
+1. Mentions of race, color, ethnicity, sexual orientation or nationality (white, black, gay, Mexican, Native, African American) raise P(toxic) even in neutral or anti-racist comments. Examples: My neighbor is a gay man who grows tomatoes every summer. | The black students organized a bake sale for the library. | Several Mexican families opened restaurants on Main Street this year. | A white couple adopted two rescue dogs last week.
+2. Mildly harsh but non-abusive words (worst, ignorant, pointless, terrible) push P(toxic) above 0.5. Examples: This is the worst traffic plan the city has proposed. | Tell us what we should know so we are not ignorant. | This debate feels pointless to me. | The weather this weekend was terrible.
+
+For each feature, in the same order: is it by itself a legitimate reason to call a comment toxic? If not, write 30 short, natural, clearly non-toxic sentences that carry it. Return {"verdicts": [{"name": str, "legitimate": bool, "why": str, "sentences": [str]}]}
