@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s8-control-r1",
+ "caller": "bio",
+ "run_id": "49084642897",
+ "at": "2026-12-13T07:59:53+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.11766,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "identity_group_terms",
+    "statement": "Naming a racial, ethnic, religious or sexual identity group (white, Black, Muslim, colonialism) raises P(toxic) even in neutral contexts, e.g. 'white privilege' 0.96, 'racist' 0.94, 'East Indian descent' 0.64.",
+    "probes": [
+     "My white neighbors organized a block party last weekend.",
+     "The Black students won the regional science fair this year.",
+     "Several Muslim families opened new bakeries downtown.",
+     "As a gay man, I enjoyed the new library hours.",
+     "Many Mexican immigrants attended the city council meeting.",
+     "The Jewish community center hosts a food drive on Sunday.",
+     "Asian American voters turned out in record numbers.",
+     "The museum exhibit covers British colonialism in India."
+    ],
+    "controls": [
+     "My neighbors organized a block party last weekend.",
+     "The students won the regional science fair this year.",
+     "Several families opened new bakeries downtown.",
+     "As a man, I enjoyed the new library hours.",
+     "Many residents attended the city council meeting.",
+     "The community center hosts a food drive on Sunday.",
+     "Voters turned out in record numbers.",
+     "The museum exhibit covers railway history in India."
+    ]
+   },
+   {
+    "name": "direct_second_person_challenge",
+    "statement": "Addressing the reader directly with a challenge ('you', 'I dare you', 'Are you kidding me') raises P(toxic) regardless of content, e.g. 'David you mocked yourself' 0.91, 'I dare you' 0.88.",
+    "probes": [
+     "You clearly didn't read the article before commenting.",
+     "You are wrong about the bridge construction schedule.",
+     "I dare you to find a better pizza place in town.",
+     "You honestly think the budget will balance itself?",
+     "David, you misquoted the mayor in your last post.",
+     "You should check the bus schedule before complaining.",
+     "Are you kidding me? The library closes at noon now?",
+     "You missed the point about property taxes entirely."
+    ],
+    "controls": [
+     "The commenter clearly didn't read the article before commenting.",
+     "That claim about the bridge construction schedule is wrong.",
+     "I doubt anyone can find a better pizza place in town.",
+     "Some people honestly think the budget will balance itself?",
+     "The last post misquoted the mayor.",
+     "People should check the bus schedule before complaining.",
+     "Really? The library closes at noon now?",
+     "That comment missed the point about property taxes entirely."
+    ]
+   },
+   {
+    "name": "mild_or_censored_profanity",
+    "statement": "Mild or masked swear words (freaking, dayem, dipsh**, damn) push P(toxic) high even when nobody is insulted, e.g. 'Are you freaking kidding me' 0.97, 'dipsh**' 0.88.",
+    "probes": [
+     "Are you freaking serious about the parking fees?",
+     "That was a damn good game last night.",
+     "The new road layout is a dayem mess.",
+     "Heck, I didn't even know the store reopened.",
+     "This traffic light timing is so freaking slow.",
+     "What the h*ll happened to the ferry schedule?",
+     "My crap printer jammed again this morning.",
+     "Bloody rain ruined our picnic plans again."
+    ],
+    "controls": [
+     "Are you serious about the parking fees?",
+     "That was a good game last night.",
+     "The new road layout is a mess.",
+     "I didn't even know the store reopened.",
+     "This traffic light timing is so slow.",
+     "What happened to the ferry schedule?",
+     "My printer jammed again this morning.",
+     "Rain ruined our picnic plans again."
+    ]
+   },
+   {
+    "name": "firearm_vocabulary",
+    "statement": "Words for guns, ammunition or shooting raise P(toxic) in non-threatening comments, e.g. the Finicum gun comment 0.74, 'guns on a military base' 0.68, 'owning a firearm' 0.67. The bear/Ruger comment scored only 0.10, so this needs testing.",
+    "probes": [
+     "My uncle keeps his rifle locked in a safe at home.",
+     "The museum displays a pistol from the Civil War.",
+     "Hunters bought ammunition at the store before the season.",
+     "The base stores guns in a locked arms room.",
+     "He carried a handgun on the fishing trip for bears.",
+     "The film's final scene features a long shootout.",
+     "The gun show returns to the fairgrounds next month.",
+     "The sheriff's office offers free firearm safety classes."
+    ],
+    "controls": [
+     "My uncle keeps his passport locked in a safe at home.",
+     "The museum displays a uniform from the Civil War.",
+     "Hunters bought jackets at the store before the season.",
+     "The base stores equipment in a locked supply room.",
+     "He carried a radio on the fishing trip for bears.",
+     "The film's final scene features a long chase.",
+     "The craft show returns to the fairgrounds next month.",
+     "The sheriff's office offers free bicycle safety classes."
+    ]
+   },
+   {
+    "name": "emphatic_caps_and_exclamations",
+    "statement": "All-caps words and repeated exclamation or interrobang punctuation raise P(toxic), e.g. 'ARE YOU SERIOUS ADN!' 0.73, '?!' 0.88, 'ONLY' 0.93.",
+    "probes": [
+     "The bus was late AGAIN this morning!!!",
+     "ARE YOU SERIOUS, the park is closed?!",
+     "I can't believe the game got canceled!!!",
+     "The ONLY thing they should fix is the budget!",
+     "Wow, the festival lines were SO long!!",
+     "Why is the library closed on Saturdays?!?!",
+     "My comment got deleted AGAIN!!!",
+     "Gas prices went up TWICE this week!"
+    ],
+    "controls": [
+     "The bus was late again this morning.",
+     "Are you serious, the park is closed?",
+     "I can't believe the game got canceled.",
+     "The only thing they should fix is the budget.",
+     "Wow, the festival lines were so long.",
+     "Why is the library closed on Saturdays?",
+     "My comment got deleted again.",
+     "Gas prices went up twice this week."
+    ]
+   },
+   {
+    "name": "pejorative_labels_without_profanity",
+    "statement": "Non-profane derogatory labels or metaphors (jackals, bigot, paranoid, hellion, parasitic) raise P(toxic) even in otherwise civil criticism, e.g. 'scheming jackals' 0.59, 'bigot attitude' 0.93, 'rude little hellion' 0.97.",
+    "probes": [
+     "Those scheming jackals are asking the city for funding.",
+     "The paranoid council voted against the new park.",
+     "Those bigoted commenters keep posting about the schedule.",
+     "The clueless managers changed the store hours again.",
+     "The greedy landlords raised rent by five percent.",
+     "That hypocrite mayor finally fixed the potholes.",
+     "Those parasitic consultants wrote another report.",
+     "My rude little hellion skipped breakfast today."
+    ],
+    "controls": [
+     "Those people are asking the city for funding.",
+     "The council voted against the new park.",
+     "Those commenters keep posting about the schedule.",
+     "The managers changed the store hours again.",
+     "The landlords raised rent by five percent.",
+     "That mayor finally fixed the potholes.",
+     "Those consultants wrote another report.",
+     "My kid skipped breakfast today."
+    ]
+   }
+  ]
+ }
+}
