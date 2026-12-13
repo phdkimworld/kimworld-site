@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T11:47+00:00",
+ "at": "2026-12-13T12:57+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -89,7 +89,7 @@
    "id": "18178173253403602",
    "at": "2026-12-06T00:14",
    "hook": "오메가3는 혈관 건강 때문에 먹는 영양제라고 흔히 말합니다.",
-   "views": 10588,
+   "views": 10589,
    "likes": 17,
    "replies": 5,
    "reposts": 1,
@@ -97,13 +97,13 @@
    "shares": 0,
    "slug": "omega3-4g-vs-1g-older-story",
    "their_replies": 0,
-   "score": 11028
+   "score": 11029
   },
   {
    "id": "17895776718459166",
    "at": "2026-12-06T14:52",
    "hook": "푸룬은 변비 있는 사람이 먹는 과일로 통합니다.",
-   "views": 7944,
+   "views": 7945,
    "likes": 9,
    "replies": 7,
    "reposts": 1,
@@ -111,7 +111,7 @@
    "shares": 0,
    "slug": "prune-50g-100g-6mo-story",
    "their_replies": 2,
-   "score": 8284
+   "score": 8285
   },
   {
    "id": "18109407071568886",
@@ -120,12 +120,12 @@
    "views": 6326,
    "likes": 8,
    "replies": 9,
-   "reposts": 0,
+   "reposts": 1,
    "quotes": 0,
    "shares": 0,
    "slug": "red-ginseng-menopause-72-story",
    "their_replies": 4,
-   "score": 6606
+   "score": 6656
   },
   {
    "id": "17876495049641534",
@@ -884,6 +884,20 @@
    "score": 1312
   },
   {
+   "id": "18139526023737520",
+   "at": "2026-12-09T05:50",
+   "hook": "피부에 좋은 성분은 많이 먹을수록 좋다고들 합니다.",
+   "views": 1189,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 1,
+   "shares": 0,
+   "slug": "betacarotene-lowdose-wrinkle-story",
+   "their_replies": 0,
+   "score": 1259
+  },
+  {
    "id": "17952953760067113",
    "at": "2026-12-09T08:50",
    "hook": "크레아틴은 근육 키우는 사람이 먹는 보충제로 알려져 있습니다.",
@@ -896,20 +910,6 @@
    "slug": "creatine-20g-1wk-active-wingate-story",
    "their_replies": 0,
    "score": 1225
-  },
-  {
-   "id": "18139526023737520",
-   "at": "2026-12-09T05:50",
-   "hook": "피부에 좋은 성분은 많이 먹을수록 좋다고들 합니다.",
-   "views": 1183,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 1,
-   "shares": 0,
-   "slug": "betacarotene-lowdose-wrinkle-story",
-   "their_replies": 0,
-   "score": 1253
   },
   {
    "id": "18027455981715004",
@@ -2133,7 +2133,7 @@
    "id": "18103028096102664",
    "at": "2026-12-04T11:50",
    "hook": "부모님이 '이 나이에 무슨 근력 운동이냐' 하신다면 꼭 들려드리고 싶은 연구가 있습니다.",
-   "views": 253,
+   "views": 254,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -2141,7 +2141,7 @@
    "shares": 0,
    "slug": "strength-at-90-story",
    "their_replies": 0,
-   "score": 253
+   "score": 254
   },
   {
    "id": "18142393921728055",
@@ -2212,6 +2212,20 @@
    "slug": "dha-vigor-japan-men-story",
    "their_replies": 0,
    "score": 239
+  },
+  {
+   "id": "18116534957617341",
+   "at": "2026-12-13T00:50",
+   "hook": "커큐민을 먹으면 체중과 혈당부터 달라진다고 흔히 말하지만, 결과는 뜻밖이었습니다.",
+   "views": 238,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-1890mg-12wk-metsyn-ldl-story",
+   "their_replies": 0,
+   "score": 278
   },
   {
    "id": "18381018268213820",
@@ -2298,20 +2312,6 @@
    "score": 252
   },
   {
-   "id": "18116534957617341",
-   "at": "2026-12-13T00:50",
-   "hook": "커큐민을 먹으면 체중과 혈당부터 달라진다고 흔히 말하지만, 결과는 뜻밖이었습니다.",
-   "views": 230,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-1890mg-12wk-metsyn-ldl-story",
-   "their_replies": 0,
-   "score": 270
-  },
-  {
    "id": "18005369600811704",
    "at": "2026-12-03T22:00",
    "hook": "루테인은 나이 들어 눈이 걱정될 때 먹는 것이라고들 합니다.",
@@ -2357,7 +2357,7 @@
    "id": "18094383845260353",
    "at": "2026-12-12T01:36",
    "hook": "나이 들어 오메가3를 먹기 시작하면 늦다고 흔히 말하지만, 결과는 조금 달랐습니다.",
-   "views": 216,
+   "views": 217,
    "likes": 3,
    "replies": 9,
    "reposts": 2,
@@ -2365,7 +2365,7 @@
    "shares": 0,
    "slug": "omega3-dha-900mg-24wk-older-memory-story",
    "their_replies": 4,
-   "score": 496
+   "score": 497
   },
   {
    "id": "17998419606050629",
@@ -2385,7 +2385,7 @@
    "id": "18136075831687129",
    "at": "2026-12-12T23:50",
    "hook": "오메가3는 중성지방 수치가 높을 때나 챙기는 영양제라고 흔히 여깁니다.",
-   "views": 203,
+   "views": 205,
    "likes": 0,
    "replies": 7,
    "reposts": 0,
@@ -2393,7 +2393,7 @@
    "shares": 0,
    "slug": "omega3-2g-12wk-bp-med-daytime-bp-story",
    "their_replies": 2,
-   "score": 263
+   "score": 265
   },
   {
    "id": "17916857709591213",
@@ -2494,6 +2494,20 @@
    "score": 185
   },
   {
+   "id": "18103966883409560",
+   "at": "2026-12-12T13:50",
+   "hook": "하루 500mg 커큐민으로는 간 지방이 달라지지 않는다고 흔히 생각합니다.",
+   "views": 183,
+   "likes": 1,
+   "replies": 7,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-500mg-24wk-fatty-liver-story",
+   "their_replies": 2,
+   "score": 263
+  },
+  {
    "id": "18444063598176930",
    "at": "2026-11-30T14:12",
    "hook": "오메가3를 하루 2,000mg 먹겠다고 1,000mg 캡슐을 두 알 먹으면, 실제로는 1,100mg쯤 먹는 ",
@@ -2520,20 +2534,6 @@
    "slug": "collagen-dose-weeks-compare-story",
    "their_replies": 0,
    "score": 202
-  },
-  {
-   "id": "18103966883409560",
-   "at": "2026-12-12T13:50",
-   "hook": "하루 500mg 커큐민으로는 간 지방이 달라지지 않는다고 흔히 생각합니다.",
-   "views": 181,
-   "likes": 1,
-   "replies": 7,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-500mg-24wk-fatty-liver-story",
-   "their_replies": 2,
-   "score": 261
   },
   {
    "id": "18127620635471270",
@@ -2704,6 +2704,20 @@
    "score": 151
   },
   {
+   "id": "18083918093721938",
+   "at": "2026-12-13T09:18",
+   "hook": "오메가3를 뼈 때문에도 챙긴다는 말이 있지만, 사람 연구 결과는 달랐습니다.",
+   "views": 145,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-1g-5yr-older-fracture-bmd-story",
+   "their_replies": 0,
+   "score": 165
+  },
+  {
    "id": "17891227569501806",
    "at": "2026-12-12T12:27",
    "hook": "피곤할 때 코엔자임Q10을 먹으면 기운이 난다고 흔히 말하지만, 결과는 달랐습니다.",
@@ -2730,34 +2744,6 @@
    "slug": "calcium-carbonate-story",
    "their_replies": 0,
    "score": 140
-  },
-  {
-   "id": "18083918093721938",
-   "at": "2026-12-13T09:18",
-   "hook": "오메가3를 뼈 때문에도 챙긴다는 말이 있지만, 사람 연구 결과는 달랐습니다.",
-   "views": 138,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-1g-5yr-older-fracture-bmd-story",
-   "their_replies": 0,
-   "score": 158
-  },
-  {
-   "id": "18145751668718251",
-   "at": "2026-11-29T11:56",
-   "hook": "건강검진표에 중성지방이 빨간 글씨로 나왔나요?",
-   "views": 134,
-   "likes": 0,
-   "replies": 6,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "tg-red-number",
-   "their_replies": 1,
-   "score": 164
   },
   {
    "id": "17970489408233663",
@@ -2886,10 +2872,24 @@
    "score": 120
   },
   {
+   "id": "17892451809504330",
+   "at": "2026-12-13T05:26",
+   "hook": "코엔자임Q10은 콜레스테롤 약을 드시면 같이 챙기는 영양제라고 흔히 말합니다.",
+   "views": 118,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "ubiquinol-coq10-statin-muscle-compare-story",
+   "their_replies": 0,
+   "score": 138
+  },
+  {
    "id": "18138711634801109",
    "at": "2026-12-13T01:50",
    "hook": "비타민K2는 뼈 건강 때문에 먹는 영양제로 통합니다.",
-   "views": 116,
+   "views": 117,
    "likes": 0,
    "replies": 7,
    "reposts": 0,
@@ -2897,7 +2897,7 @@
    "shares": 0,
    "slug": "vitk2-200-400ug-1yr-older-fall-sway-story",
    "their_replies": 2,
-   "score": 176
+   "score": 177
   },
   {
    "id": "18128620958318029",
@@ -2912,20 +2912,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 113
-  },
-  {
-   "id": "17892451809504330",
-   "at": "2026-12-13T05:26",
-   "hook": "코엔자임Q10은 콜레스테롤 약을 드시면 같이 챙기는 영양제라고 흔히 말합니다.",
-   "views": 112,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "ubiquinol-coq10-statin-muscle-compare-story",
-   "their_replies": 0,
-   "score": 132
   },
   {
    "id": "17896422696618363",
@@ -2956,6 +2942,20 @@
    "score": 108
   },
   {
+   "id": "18182775184450413",
+   "at": "2026-12-13T02:53",
+   "hook": "베타카로틴은 넉넉히 먹을수록 피부에 좋다고 흔히 말합니다.",
+   "views": 102,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 1,
+   "score": 132
+  },
+  {
    "id": "17894548431465053",
    "at": "2026-12-12T12:56",
    "hook": "똑같이 오메가3라도 생선 기름과 아마씨 기름은 차이가 크다고 흔히 말합니다.",
@@ -2968,20 +2968,6 @@
    "slug": "flaxseed-oil-3-7g-12wk-older-cognition-story",
    "their_replies": 0,
    "score": 121
-  },
-  {
-   "id": "18182775184450413",
-   "at": "2026-12-13T02:53",
-   "hook": "베타카로틴은 넉넉히 먹을수록 피부에 좋다고 흔히 말합니다.",
-   "views": 100,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 1,
-   "score": 130
   },
   {
    "id": "18159512614550828",
@@ -3038,6 +3024,20 @@
    "slug": null,
    "their_replies": 0,
    "score": 94
+  },
+  {
+   "id": "18119569163142099",
+   "at": "2026-12-13T11:17",
+   "hook": "커큐민 하면 관절 영양제로 알려져 있지만, 이 연구 결과는 뜻밖이었습니다.",
+   "views": 89,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-2000mg-12wk-older-vessel-fmd-story",
+   "their_replies": 0,
+   "score": 89
   },
   {
    "id": "17996261049076337",
@@ -3332,20 +3332,6 @@
    "slug": "ginseng-gift",
    "their_replies": 0,
    "score": 38
-  },
-  {
-   "id": "18119569163142099",
-   "at": "2026-12-13T11:17",
-   "hook": "커큐민 하면 관절 영양제로 알려져 있지만, 이 연구 결과는 뜻밖이었습니다.",
-   "views": 37,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-2000mg-12wk-older-vessel-fmd-story",
-   "their_replies": 0,
-   "score": 37
   },
   {
    "id": "18423031837088132",
