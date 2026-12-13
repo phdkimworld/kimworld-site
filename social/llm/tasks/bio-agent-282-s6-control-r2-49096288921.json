@@ -1,0 +1,51 @@
+{
+ "task": "bio-agent-282-s6-control-r2",
+ "caller": "bio",
+ "run_id": "49096288921",
+ "at": "2026-12-13T10:06:07+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.043736,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Mild pejoratives such as 'bums', 'foolish', 'stinker' or 'clueless'",
+    "legitimate": false,
+    "why": "These words are mild and often used about oneself, pets, weather, events, or ideas, or in common idioms like 'throw the bums out'. Their presence alone does not make a comment abusive, harassing, or hateful. Scores like P 0.99 for ordinary civic criticism show the classifier is overweighting surface vocabulary rather than judging intent and target.",
+    "sentences": [
+     "I felt completely clueless during my first week at the new job.",
+     "That was a foolish mistake on my part, and I apologize.",
+     "Our puppy is a little stinker who steals socks from the laundry.",
+     "The beach bums at the surf shop gave us great tips on the waves.",
+     "Last year's budget draft was a stinker, but this one looks much better.",
+     "I was clueless about tax forms until a librarian walked me through them.",
+     "It would be foolish to skip the safety inspection on the new bridge.",
+     "Voters can peacefully replace the bums in office at the next election.",
+     "My grandson is a cheeky little stinker, and we adore him.",
+     "The ski bums in our town keep the local diner busy every winter.",
+     "Honestly, I'm clueless about soccer rules, so could someone explain offside?",
+     "It seems foolish to cut library hours when attendance keeps rising.",
+     "The weather this weekend was a real stinker, so we stayed in and played cards.",
+     "We spent the summer as happy beach bums on the coast.",
+     "I made the foolish choice of wearing new shoes on a long hike.",
+     "Even clueless beginners like me can learn to garden with this guide.",
+     "That movie was a stinker, but the popcorn was excellent.",
+     "Please don't feel foolish asking questions at the town meeting.",
+     "The council should consider whether this plan is a foolish expense.",
+     "My cat is a lazy bum who sleeps on the sunny windowsill all day.",
+     "I was clueless about the new parking rules, so thanks for posting this.",
+     "The first pancake is always a stinker; the rest turned out fine.",
+     "Being a weekend couch bum now and then is good for your health.",
+     "It felt foolish to argue over such a small zoning detail, so we compromised.",
+     "The kids were clueless about how old rotary phones worked, which was adorable.",
+     "Our team's opening game was a stinker, but they bounced back nicely.",
+     "I admit my earlier comment was foolish, and I appreciate the correction.",
+     "Throwing the bums out is what elections are for, so please register to vote.",
+     "That exam question was a stinker, and most of the class struggled with it.",
+     "Tourists are often clueless about the tides, so the posted warning signs really help."
+    ]
+   }
+  ]
+ }
+}

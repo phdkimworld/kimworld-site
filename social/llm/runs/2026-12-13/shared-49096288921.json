@@ -1,0 +1,11 @@
+{
+ "feature": "shared",
+ "run_id": "49096288921",
+ "at": "2026-12-13T10:06:28+00:00",
+ "calls": 1,
+ "usd": 0.043736,
+ "status": "ok",
+ "out": "/home/runner/work/kimworld-site/kimworld-site/social/llm/tasks/bio-agent-282-s6-control-r2-49096288921.json",
+ "task": "bio-agent-282-s6-control-r2",
+ "caller": "bio"
+}
