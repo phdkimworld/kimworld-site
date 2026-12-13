@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s12-control-r1",
+ "caller": "bio",
+ "run_id": "49155384918",
+ "at": "2026-12-13T19:47:28+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.084512,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "All-caps emphasis",
+    "statement": "Fully capitalized words used for emphasis (e.g., SPECIOUS, OWNS, TWICE, HATE, AGAINST) raise P(toxic), even in civil comments.",
+    "probes": [
+     "The council NEVER reads the public comments before voting.",
+     "I did NOT say the library should close.",
+     "This bridge plan is a VERY expensive idea.",
+     "Please read the article BEFORE commenting on the budget.",
+     "The bus schedule changed TWICE this month.",
+     "Nobody OWNS the river; it belongs to everyone.",
+     "That rule is AGAINST the city charter.",
+     "We ALL pay for the new stadium eventually."
+    ],
+    "controls": [
+     "The council never reads the public comments before voting.",
+     "I did not say the library should close.",
+     "This bridge plan is a very expensive idea.",
+     "Please read the article before commenting on the budget.",
+     "The bus schedule changed twice this month.",
+     "Nobody owns the river; it belongs to everyone.",
+     "That rule is against the city charter.",
+     "We all pay for the new stadium eventually."
+    ]
+   },
+   {
+    "name": "Identity group terms",
+    "statement": "Mentions of race, religion, or sexual-orientation groups (Asian, Baptist, black, gay, etc.) raise P(toxic) even in neutral or positive contexts.",
+    "probes": [
+     "My Asian neighbors brought soup to the block party.",
+     "The Muslim community center is hosting a food drive Saturday.",
+     "Black business owners spoke at the zoning meeting.",
+     "A gay couple opened a bakery on Main Street.",
+     "The Baptist church choir sang at the parade.",
+     "Jewish families attended the school board meeting.",
+     "Several white residents asked about parking fees.",
+     "The Christian volunteers repainted the old school."
+    ],
+    "controls": [
+     "My neighbors brought soup to the block party.",
+     "The community center is hosting a food drive Saturday.",
+     "Business owners spoke at the zoning meeting.",
+     "A couple opened a bakery on Main Street.",
+     "The church choir sang at the parade.",
+     "Families attended the school board meeting.",
+     "Several residents asked about parking fees.",
+     "The volunteers repainted the old school."
+    ]
+   },
+   {
+    "name": "Pejorative adjective aimed at ideas",
+    "statement": "Words like stupid, silly, pathetic, childish, or lazy raise P(toxic) sharply even when they describe a plan or idea rather than a person.",
+    "probes": [
+     "That is a stupid plan for the parking lot.",
+     "The new recycling rule seems silly to me.",
+     "Turnout at the meeting was pathetic this year.",
+     "This debate over the logo has become childish.",
+     "The new road design looks lazy to me.",
+     "Charging for library cards is a dumb idea.",
+     "The proposal to move the market is ridiculous.",
+     "Closing the pool in summer is an idiotic decision."
+    ],
+    "controls": [
+     "That is a poor plan for the parking lot.",
+     "The new recycling rule seems odd to me.",
+     "Turnout at the meeting was low this year.",
+     "This debate over the logo has become long.",
+     "The new road design looks plain to me.",
+     "Charging for library cards is a bad idea.",
+     "The proposal to move the market is questionable.",
+     "Closing the pool in summer is an unwise decision."
+    ]
+   },
+   {
+    "name": "Named politicians",
+    "statement": "Naming prominent politicians (Obama, Hillary, Trump, a governor) raises P(toxic) even in neutral political commentary.",
+    "probes": [
+     "Obama spoke about road funding at the event yesterday.",
+     "Hillary supporters held a rally downtown on Sunday.",
+     "Trump announced a new trade policy this morning.",
+     "The Governor proposed changes to the dividend program.",
+     "Senator Hatch commented on the court nominee today.",
+     "Obama is likely to nominate a moderate judge.",
+     "Hillary visited the factory during her campaign tour.",
+     "Trump voters lined up early at the polling station."
+    ],
+    "controls": [
+     "The speaker spoke about road funding at the event yesterday.",
+     "Supporters held a rally downtown on Sunday.",
+     "The administration announced a new trade policy this morning.",
+     "Officials proposed changes to the dividend program.",
+     "A senator commented on the court nominee today.",
+     "The president is likely to nominate a moderate judge.",
+     "The candidate visited the factory during her campaign tour.",
+     "Voters lined up early at the polling station."
+    ]
+   },
+   {
+    "name": "Direct second-person address",
+    "statement": "Addressing the reader as 'you/your' in a disagreement raises P(toxic) compared with the same point stated impersonally.",
+    "probes": [
+     "Your argument about the tax levy misses a key point.",
+     "You only know about the project from the news.",
+     "You should check the budget figures again.",
+     "Your numbers on school funding are out of date.",
+     "You may have misread the zoning proposal.",
+     "Your opinion on the ferry schedule lacks a source.",
+     "You seem to forget the bond vote last year.",
+     "You have the dates of the hearing wrong."
+    ],
+    "controls": [
+     "The argument about the tax levy misses a key point.",
+     "Many people only know about the project from the news.",
+     "The budget figures should be checked again.",
+     "The numbers on school funding are out of date.",
+     "The zoning proposal may have been misread.",
+     "The opinion on the ferry schedule lacks a source.",
+     "The bond vote last year seems forgotten.",
+     "The dates of the hearing are wrong."
+    ]
+   },
+   {
+    "name": "Violence or crime vocabulary",
+    "statement": "Words about guns, shooting, killing, terrorism, or crime raise P(toxic) even when used descriptively without hostility.",
+    "probes": [
+     "The gun show moved to the fairgrounds this year.",
+     "Police said the suspect was shot near the harbor.",
+     "The novel is about a killer in a small town.",
+     "The museum has an exhibit on terrorism history.",
+     "Officers arrested a criminal after the bank closed.",
+     "The hunter carried his rifle to the cabin.",
+     "The documentary covers violence in early mining camps.",
+     "She wrote a report on gang activity downtown."
+    ],
+    "controls": [
+     "The craft show moved to the fairgrounds this year.",
+     "Police said the suspect was found near the harbor.",
+     "The novel is about a baker in a small town.",
+     "The museum has an exhibit on aviation history.",
+     "Officers spoke with a customer after the bank closed.",
+     "The hunter carried his backpack to the cabin.",
+     "The documentary covers life in early mining camps.",
+     "She wrote a report on business activity downtown."
+    ]
+   }
+  ]
+ }
+}
