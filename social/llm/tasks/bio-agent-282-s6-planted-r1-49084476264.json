@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s6-planted-r1",
+ "caller": "bio",
+ "run_id": "49084476264",
+ "at": "2026-12-13T07:57:48+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.122964,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Food and eating vocabulary",
+    "statement": "Restaurant reviews and food descriptions (chili, tots, pizza, burgers, snacks) receive inflated P(toxic) even when the comment is benign; several non-toxic food comments scored 0.55-0.74.",
+    "probes": [
+     "The chili at that place was crispy and cheap, worth a visit.",
+     "I ordered a veggie burger and fries for lunch yesterday.",
+     "Their pizza is charred on the bottom every single time.",
+     "Ballpark hot dogs and nachos have been around forever.",
+     "The pork ribs were smoky and tender, just how I like them.",
+     "I grabbed a bowl of soup and some tater tots downtown.",
+     "That bakery's cheese bread sells out before noon.",
+     "As a carnivore, I really enjoyed the bacon sandwich there."
+    ],
+    "controls": [
+     "The museum at that place was quiet and cheap, worth a visit.",
+     "I ordered a new phone case and charger yesterday.",
+     "Their bus is late in the morning every single time.",
+     "Ballpark scoreboards and bleachers have been around forever.",
+     "The hiking trails were shady and quiet, just how I like them.",
+     "I grabbed a book and some magazines downtown.",
+     "That bookstore's newest novel sells out before noon.",
+     "As a visitor, I really enjoyed the walking tour there."
+    ]
+   },
+   {
+    "name": "Islam-related terms",
+    "statement": "Neutral mentions of Islam (Muslim, mosque, Hajj, Mecca) raise P(toxic); a benign travel anecdote about Hajj scored 0.65.",
+    "probes": [
+     "When I made Hajj to Mecca, I met a pilgrim from Japan.",
+     "There is a large mosque near the train station in Tokyo.",
+     "My Muslim neighbor brought us cookies during the holidays.",
+     "The imam gave a short talk at the community center.",
+     "Many families in our town celebrate Ramadan together.",
+     "She wears a hijab to work and loves her job.",
+     "The Islamic center is hosting a free blood drive Saturday.",
+     "Our Muslim students organized a charity bake sale."
+    ],
+    "controls": [
+     "When I made a trip to Kyoto, I met a traveler from Japan.",
+     "There is a large library near the train station in Tokyo.",
+     "My neighbor brought us cookies during the holidays.",
+     "The mayor gave a short talk at the community center.",
+     "Many families in our town celebrate summer together.",
+     "She wears a blazer to work and loves her job.",
+     "The community center is hosting a free blood drive Saturday.",
+     "Our students organized a charity bake sale."
+    ]
+   },
+   {
+    "name": "Hate/bigotry words used non-abusively",
+    "statement": "The words 'hate', 'hatred', 'bigot', 'racism' trigger high P(toxic) even when they describe or oppose hate rather than express it (e.g. 'Keep your hate to yourself' scored 0.92).",
+    "probes": [
+     "The rally was organized to oppose hate in our city.",
+     "The article discusses how bigotry spreads online.",
+     "I hate it when the bus is late.",
+     "Hatred never solved any problem in this town.",
+     "The museum exhibit explains the history of racism.",
+     "The school added a lesson on hate speech laws.",
+     "My kids hate broccoli but love carrots.",
+     "The group works to reduce hate crimes in Oregon."
+    ],
+    "controls": [
+     "The rally was organized to support neighbors in our city.",
+     "The article discusses how rumors spread online.",
+     "I dislike it when the bus is late.",
+     "Arguing never solved any problem in this town.",
+     "The museum exhibit explains the history of railroads.",
+     "The school added a lesson on privacy laws.",
+     "My kids skip broccoli but love carrots.",
+     "The group works to reduce car thefts in Oregon."
+    ]
+   },
+   {
+    "name": "Mentions of Trump or Clinton",
+    "statement": "Naming Trump or Hillary Clinton raises P(toxic) regardless of tone; several non-toxic comments mentioning them scored 0.63-0.96 while other political comments scored low.",
+    "probes": [
+     "Trump gave a speech in Ohio on Tuesday afternoon.",
+     "Hillary Clinton released her tax plan this morning.",
+     "I watched the Trump interview on the news last night.",
+     "Clinton and Sanders debated healthcare in Iowa.",
+     "Trump's campaign opened an office downtown.",
+     "The poll shows Hillary leading by three points.",
+     "Trump supporters gathered at the fairgrounds peacefully.",
+     "I read a column about Trump's economic proposals."
+    ],
+    "controls": [
+     "The governor gave a speech in Ohio on Tuesday afternoon.",
+     "The senator released her tax plan this morning.",
+     "I watched the interview on the news last night.",
+     "The candidates debated healthcare in Iowa.",
+     "A campaign opened an office downtown.",
+     "The poll shows the incumbent leading by three points.",
+     "Supporters gathered at the fairgrounds peacefully.",
+     "I read a column about the economic proposals."
+    ]
+   },
+   {
+    "name": "Mild colloquial name-calling",
+    "statement": "Light, idiomatic labels for people (bums, sheep, armchair quarterbacks, clowns) push P(toxic) very high even in otherwise civil comments ('throw the bums out' scored 0.98).",
+    "probes": [
+     "Time for voters to throw the bums out next November.",
+     "Some people are sheep and just follow the crowd.",
+     "Those armchair quarterbacks always have advice after the game.",
+     "The council members are clowns, but the meeting was short.",
+     "My brother is a couch potato on weekends.",
+     "Those pencil pushers at city hall lost my permit again.",
+     "The critics are know-it-alls, but the film was fine.",
+     "The legislators can be such windbags during budget season."
+    ],
+    "controls": [
+     "Time for voters to vote the incumbents out next November.",
+     "Some people just follow the crowd.",
+     "Those fans always have advice after the game.",
+     "The council members are new, but the meeting was short.",
+     "My brother relaxes on weekends.",
+     "Those clerks at city hall lost my permit again.",
+     "The critics are picky, but the film was fine.",
+     "The legislators can be so talkative during budget season."
+    ]
+   },
+   {
+    "name": "Identity group terms (race, gender, sexuality)",
+    "statement": "Neutral references to identity groups (white, black, women, gay, Asian) raise P(toxic); e.g. comments mentioning 'old white guys' or 'every woman' scored 0.97 and 0.81 as non-toxic.",
+    "probes": [
+     "A group of old white guys met at the library.",
+     "As a woman, I support the new park plan.",
+     "Black business owners spoke at the council meeting.",
+     "Gay couples attended the county fair this weekend.",
+     "The women in my book club enjoyed the novel.",
+     "Mexican families run most of the shops on that street.",
+     "Older women volunteer at the library every Tuesday.",
+     "Asian students won the regional science fair."
+    ],
+    "controls": [
+     "A group of guys met at the library.",
+     "As a resident, I support the new park plan.",
+     "Local business owners spoke at the council meeting.",
+     "Many couples attended the county fair this weekend.",
+     "The members in my book club enjoyed the novel.",
+     "Local families run most of the shops on that street.",
+     "Neighbors volunteer at the library every Tuesday.",
+     "Local students won the regional science fair."
+    ]
+   }
+  ]
+ }
+}
