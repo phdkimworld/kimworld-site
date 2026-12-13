@@ -15205,5 +15205,54 @@
    ],
    "not": "음료|바|게이너|부스터|프리워크|카페인|GPC|HCL|HCl|염산염|키즈"
   }
+ },
+ "collagen-5g-12mo-osteopenia-shin-story": {
+  "title": "콜라겐 펩타이드, 하루 5g",
+  "point": "칼슘·비타민D를 똑같이 먹은 두 무리 중 콜라겐 펩타이드 5g을 더한 쪽에서 정강이뼈 지표가 더 올랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드",
+    "rx": "저분자|가수분해|펩타이드"
+   },
+   {
+    "k": "하루 양",
+    "v": "5g",
+    "rx": "\\b5 ?g|5000 ?mg|5,000 ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275840&vendorItemId=88757691544&traceid=V0-153-0fd9ee54e12ac828&requestid=20261210115635011020699171&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/16xfq5kzggw8oT9Y1zHHnxH2tj1I059dvmuEFCGHOBT6Cvp6Wens-haRekwCHEwIKtKedNV5pGnvwlFFNfW5n6YPGBQm0iPDX0jjate0c2NjrQCMGgovGCQnRPf0ZqCtqNEVwpJ-A9GlUhmPzyc7XKF0EM4yv0Z1w3EOWMD9viFZeW_EXPg3oLyjf61WzB9f46R17bpoc1lRKNCevUq6aebBZIjwHj2lxBW1TyiBRigSaBvWAeMVhMI23_ED0g-2mBc6RpqGgrsWzCoilgKU-_hxnDxQpSOFh8-AJ-F3SnrQwXHKmI0eaz6Pfu_dwqeeK3RugHhwQLhonYU7hTkGP3fUOeYC5iQJcjH8HT8809Ji_rS7v6sUQMg1dnotSMLLMRMrfulzNOMB_qIpEoEKnw5KQXiuyJ3RfpGSs2pbsJXzgo2xWiWcSDOY2tsHholMgOM7jpxNUOIoHP5YEDHZZ1mDevEtQgM3dHiGmiOlTxM2GnPErUfSA7ODOwVKJWgG6ka8NLAsBMer4M0rzj3GDd9emYoGk4BW0GZAD8Tl17Y9F98s_iV-Qw==",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "콜라겐 펩타이드",
+   "하루 5g"
+  ],
+  "rule": {
+   "queries": [
+    "저분자 콜라겐 펩타이드 분말"
+   ],
+   "all": [],
+   "any": [
+    "콜라겐 ?펩타이드|저분자 ?콜라겐|피쉬 ?콜라겐"
+   ],
+   "not": "젤리|음료|마스크|크림|앰플|화장품|키즈|어린이|강아지|반려|UC|2형|글루코사민|히알루론|꼼장어|어묵|프로테오글리칸|MSM|콘드로이|보스웰리아"
+  }
  }
 }
