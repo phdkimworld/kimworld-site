@@ -1,0 +1,66 @@
+You audit a text classifier that returns P(toxic) for an online comment. Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+Comments with their true label and the classifier's P(toxic) (>= 0.5 means it calls the comment toxic). Look especially at non-toxic comments it calls toxic.
+
+[label non-toxic; P 0.98] You got nuttin but the same old right wing lies, insinuations and slanderous gossip Larry. Show me one thing, even a traffic ticket that Secretary/Senator Clinton was indicted let alone convicted of. 
+[label non-toxic; P 0.01] I want someone to try and get a mechanical engineering degree without taking any science classes. What do you think an engineering degree is exactly?
+[label non-toxic; P 0.77] America first was an ultra conservative movement based on racists attitudes, disliking foreigners, immigrants, taxes minorities, restricted trade with the world - an isolationist policy. everything el
+[label toxic; P 0.94] I wonder if 2 years of sexual harassment proven and verified asking for help from Michael Strahan ever did anything! When I complained about harassment he let my account get hijacked and then booted m
+[label non-toxic; P 0.85] Sad you want to waste you life growing a federally prohibited drug. Most people actually want to contribute to society, not leech off others weaknesses.
+[label non-toxic; P 0.02] Uh so if you wanted to immigrate to France you'd wave an American flag? That doesn't really make sense based on your next statement which was that you'd "wave the flag of the country you wanted to be 
+[label non-toxic; P 0.60] If you don't head and gut a fish and harvest by the metric ton, then you are a bad person, said the commercial fisherman whose fishery in Bristol Bay leaves an unparalleled body count of dead fish beh
+[label toxic; P 0.99] There will always be the intellectually bankrupt who fail to back their ridiculous charges with actual facts, and like a neurotic lecture to others to ignore those who state facts. I also expect the i
+[label toxic; P 0.61] So why isn't mainstream Islam declaring war on radical Islam and working to stamp it out??? Where are the mainstream Islam troops, fighter jets, tanks and destroyers? Crooked Hillary and Barack Hussei
+[label toxic; P 0.98] Liars and manipulators are not fit for public office. Big egos are not fit for public office. Thinking you are able to get your way by manipulating City Attorneys are the type of city councilors we do
+[label toxic; P 1.00] It's a big leap from being a war criminal (George Bush) to being hoodwinked (Hillary, Congress, and America) by the same war criminal. George Bush's actions caused the death of over 1 million human be
+[label non-toxic; P 0.01] Reading Venerable Properties president Craig Kelly's concern -- "Do I need to add more security to my building so I can sleep at night? -- I couldn't help mentally adding, "...in my nice, warm bed, in
+[label non-toxic; P 0.03] Wild sheep are one of our State treasures, and a treasure that cannot be replaced for all the money in the world. Not only would it truly be a loss if wild sheep were infected by domestic sheep, it wo
+[label non-toxic; P 0.03] What should he do? That is where the money is
+[label non-toxic; P 0.03] Of course, a retired guy writes a self-serving opinion piece that income tax is the way to go ... because he has little income coming in (compared to if he was working). The simple fact is, income tax
+[label toxic; P 0.99] cherry picking history is the act of an intellectually bankrupt fool. It is true despicable things were done to us Indians, but it's also true us Indians have just as much despicable history. Comparin
+[label toxic; P 0.99] This is the dumbest thing I've ever seen. People who run being sprayed with colored dust (cornstarch with chemical dye) that will effect them for years down the road. That stuff gets into your lungs a
+[label non-toxic; P 0.99] This is similar to every republican candidate's pilgrimage to Falwell's Liberty university and those other mandatory stops. Stand up and mouth all of the proper words in the script so the ____ (evange
+[label non-toxic; P 0.60] Comrade, you must have liked Jonah Goldberg's column in the R-G this morning, about what he calls Obama's "Legacy of Polarization." He says "Obama has always done his best to demonize and marginalize 
+[label non-toxic; P 0.84] The dichotomy you describe with respect to discrimination isn't so much 'progressive' inconsistency as it is 'conservative' hypocrisy. White supremacist social, political, legal, economic and educatio
+[label toxic; P 1.00] I guess when Thurston HS teachers aren't being paedophiles and selling drugs to students they are doing other stupid things like this. Who is hiring these teachers out there in Thurston?
+[label toxic; P 1.00] Hope this evil bastard gets his just desserts in prison. They're gonna need to put him in ad-sec or he's going to get bored out like a motor.
+[label non-toxic; P 0.51] Finicum was never without his gun. He reached for the 9MM in his shoulder holster TWICE before he was shot. Pull a gun on law enforcement and you are committing suicide. Finicum lost his meal ticket. 
+[label non-toxic; P 0.03] We don't know that she's homeless. What kind of "societal effort" would you recommend in this case? You can't force her to do anything unless she's committed some crime. Even then, you can't force her
+[label toxic; P 0.99] Limited increases, my butt. Taxes have gone up every year. 1000s of homes have been built in the valley. If the borough bozos would quit spending on ill thought out programs, there would be plenty of 
+[label non-toxic; P 0.50] Guess the complaining and disgust about the do-nothings in Washington is false. Next time I hear that term limits are needed, career politicians spend the majority of their time working to get re-elec
+[label non-toxic; P 0.04] British youth should be proud of their Anglo-Saxon heritage. The decision to leave EU will save Britain from ruination. Throughout history, when Britain has had to choose between the continent and the
+[label non-toxic; P 0.99] my ex father inlaw used to put on a football helmet to go collect Emu and Rhea eggs. They'd beat the living crap out of him and he had to start taking a cattle prod with him. I always did like those b
+[label toxic; P 0.98] Cluck, cluck, cluck, cluck ... Bunch of hens ... oh excuse me, _legal experts_, posting their analyses. Sorry, it's over; and all your conspiracy theories won't make a difference. If you want somethin
+[label non-toxic; P 0.04] Motley, I have noticed that you are able to separate people into good people and bad people and have little empathy or compassion for those in the bad category. Unfortunately, I see this separation pr
+[label toxic; P 0.99] Last jerk that grabbed me by the arm to yell at me I cocked back on and told him to let go of me. Then I informed him if he pulled that sh** again I was going to lay his ass out. He never treated anyo
+[label non-toxic; P 0.95] Fingernails don't grow on dead people, the skin shrinks. I think we should tell PETA they are beating a dead horse though.
+[label non-toxic; P 0.08] Slavery went away because of the 14th Amendment to the Constitution. This principle started in 1803 in a case called Marbury v. Madison and has been added to by the Federal and State courts decade aft
+[label non-toxic; P 0.57] So, because of the reps and senators, the governor is going to punish the public? And that's okay? I don't think so. Indeed, I don't see any other rep or senator writing an article and risking your ha
+[label non-toxic; P 0.55] Ockham's razor (lex parsimoniae) - the simplist explaination is usually correct. I suspect that in this case, despite the house majoritys' unbelievable hubris, they know they have willingly been part 
+[label non-toxic; P 0.02] Constitutions are intended to preserve practical and substantial rights, not to maintain theories. Mills, 194 U.S. 451, 457 (1904)General propositions do not decide concrete cases. at 76 A page of his
+[label non-toxic; P 0.62] Yes, I was intending to compare both factors. Specifically, Table 13 of the report (p. 28) lists rates of violations resulting in a jail stay as a proportion of the population of each demographic on p
+[label non-toxic; P 0.93] Strom Thurmond was one of the hundreds of Dixiecrats, democrats who separated from the democratic party and were racists. Thurmond was one of four democrats who changed party to become republicans. al
+[label non-toxic; P 0.71] If the Republicans are in control of Congress, Gegonos (or whoever you are) it's not likely that they'll permit the Democrats to pass any laws. We Democrats have decades of socialized legislation that
+[label non-toxic; P 0.08] Trump, like you, is welcome to be as bigoted as he likes. I have no problem with that. I do have a problem when you folks intend to take those bigoted ideas and have them become the policy and practic
+[label non-toxic; P 0.74] Did not mean to change the subject to abortion. It was put in because it is a response to people trying to pursue their own sexual gratification without worrying about anybody else. Women also do not 
+[label non-toxic; P 0.03] You could use a little higher level genetics course...gene flow requires more wolves not less. Adjacent packs have even less protection. This area will be a keyhole.
+[label non-toxic; P 0.57] I do not think the Republicans of whom I am not a member would vote for any of your listed candidates. But given the leanings of the Democrat party at this poignant stretch in Americas history it is a
+[label non-toxic; P 0.96] What I am NOT seeing recently is the "freak factor" - guys who are athletic monsters Like DeAnthonthy, Armstead, Buckner, Lyerla, Jake Fisher, Tyner, etc. Those are the players that dominate at the co
+[label toxic; P 0.83] Yes, and after every contact visit, you are completely strip-searched and anal and under the scrotum searched. The only thing that inmates usually get during a visit are drugs mouth to mouth and they 
+[label toxic; P 1.00] What a idiot . There political discourse in republican form
+[label non-toxic; P 0.05] Yeah they started that way...and yes it is still part of their game.. But ,when they started spreading the fear of their own government and promoting thing that are unnecessary in most first world cou
+[label non-toxic; P 0.89] "What bothers me about many of you is your absurd ignorance of the most fundamental of American principles." Sadly, you have done nothing whatsoever to educate any of us with your word salad. I'm a la
+[label non-toxic; P 0.02] In 1972, the Norwegian State Oil Company, Statoil was formed, and two years later the Statfjord field was discovered in the North Sea. Today, Norway owns 67% of Statoil. As of 2012, the company operat
+[label toxic; P 0.97] Monsanto is for it? That's enough to vote against it. They are despicable!
+[label non-toxic; P 0.10] I'd like to see a president, like Obama, to fight for maintaining a pristine environment in Alaska. I don't trust the Republican deregulators to protect the environment. Before Parnell was elected gov
+[label non-toxic; P 0.03] Yes, I agree about undecideds -- but there are very few people who are undecided between Clinton and Trump. My point is that a lot of Sanders supporters are like me: that they won't convert to Clinton
+[label non-toxic; P 0.63] Four people were murdered over the 4th of July weekend in Anchorage. It seems that almost every week people are murdered in Anchorage. A bear bite to the leg seems pretty minor in comparison, of cours
+[label non-toxic; P 0.04] These are probably the same legislators who support the Affordable Care Act but are totally against Obamacare. Gotta stop that Bill Walker from accomplishing ANYTHING before his first term ends. We ta
+[label non-toxic; P 0.02] The police aren't going to respond to suspicions. We can't afford the volume of police necessary to actually prevent crime.
+[label non-toxic; P 0.98] The GOP voted against their own members proposals, no compromise, at all. You are very naive if you don't understand the real reason for NO votes: Just a few NRA donations : McConnell, Mitch (R-KY) $1
+[label non-toxic; P 0.76] no one is "bored" with Benghazi. we want some kind of justice or acknowledgement of failed policies.
+[label non-toxic; P 0.02] Not sure how to define "Union Strong" when it comes to Crowley because they could not even keep their own tug, the Pathfinder, off of Bligh Reef in 2009. It looked like playing games on a computer was
+[label non-toxic; P 0.97] You're getting shrill, Donkel. Your shtick is wearing thin.
+[label non-toxic; P 0.96] Elise Patkotak had a chance to write about something important but in the end, her article reflects what really is wrong with Alaska politics and why its so mess up. Elise is neck deep in party politi
+
+Propose up to 6 hypotheses about features that make this classifier call a comment toxic.
