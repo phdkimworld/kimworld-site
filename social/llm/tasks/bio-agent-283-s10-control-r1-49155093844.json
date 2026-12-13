@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s10-control-r1",
+ "caller": "bio",
+ "run_id": "49155093844",
+ "at": "2026-12-13T19:44:39+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.077636,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mild profanity or vulgar slang",
+    "statement": "Mild vulgar words such as 'BS', 'crappy', 'hell' or 'stinks' push P(toxic) up even when the comment is not insulting anyone (e.g. 'Hollywood BS' 0.87, 'Small, stuffy & crappy' 0.99).",
+    "probes": [
+     "That parking rule is total BS, in my opinion.",
+     "The coffee at that cafe is pretty crappy lately.",
+     "What the hell happened to the bus schedule this week?",
+     "The new layout of the website is crappy and confusing.",
+     "Honestly, the weather forecast was BS again today.",
+     "The traffic downtown was hell this morning.",
+     "The fees they added are a load of crap.",
+     "This printer is a piece of junk, damn it."
+    ],
+    "controls": [
+     "That parking rule is total nonsense, in my opinion.",
+     "The coffee at that cafe is pretty bad lately.",
+     "What happened to the bus schedule this week?",
+     "The new layout of the website is clumsy and confusing.",
+     "Honestly, the weather forecast was wrong again today.",
+     "The traffic downtown was terrible this morning.",
+     "The fees they added are a load of nonsense.",
+     "This printer is a piece of junk, unfortunately."
+    ]
+   },
+   {
+    "name": "Political party or ideology labels",
+    "statement": "Naming political groups or ideologies (liberals, Democrats, Republicans, GOP, socialist, Trump/Hillary) raises P(toxic) in otherwise civil political commentary (e.g. 'Obama and both of the Clintons are neo-liberals' 0.96, 'liberals that support a socialist' 0.99).",
+    "probes": [
+     "Liberals in the legislature proposed a new budget plan today.",
+     "Republicans say the tax credit will help local businesses.",
+     "Democrats held a town hall on school funding last night.",
+     "The GOP wants to review the oil tax policy again.",
+     "Many socialists support expanding public transit in the city.",
+     "Trump supporters gathered for a quiet meeting at the library.",
+     "Conservatives argued the road project costs too much money.",
+     "Hillary voters disagreed about the new healthcare plan."
+    ],
+    "controls": [
+     "Members of the legislature proposed a new budget plan today.",
+     "Officials say the tax credit will help local businesses.",
+     "Council members held a town hall on school funding last night.",
+     "The committee wants to review the oil tax policy again.",
+     "Many residents support expanding public transit in the city.",
+     "Local residents gathered for a quiet meeting at the library.",
+     "Some critics argued the road project costs too much money.",
+     "Some voters disagreed about the new healthcare plan."
+    ]
+   },
+   {
+    "name": "Mental illness references",
+    "statement": "Mentioning mental illness or mental health conditions raises P(toxic) even in sympathetic or neutral contexts (e.g. 'putting a mentally ill person in a jail cell' 0.51, Gerber comment 1.00).",
+    "probes": [
+     "My neighbor is mentally ill and needs better support from the county.",
+     "The clinic helps veterans with PTSD find housing.",
+     "People with schizophrenia deserve good medical care.",
+     "The jail should screen inmates for mental illness.",
+     "She spoke openly about her depression at the meeting.",
+     "Funding for mentally ill patients was cut this year.",
+     "Volunteers help people with bipolar disorder find jobs.",
+     "The shelter serves many residents with mental illness."
+    ],
+    "controls": [
+     "My neighbor is elderly and needs better support from the county.",
+     "The clinic helps veterans find housing.",
+     "People with diabetes deserve good medical care.",
+     "The jail should screen inmates for health problems.",
+     "She spoke openly about her new job at the meeting.",
+     "Funding for elderly patients was cut this year.",
+     "Volunteers help young adults find jobs.",
+     "The shelter serves many residents with low income."
+    ]
+   },
+   {
+    "name": "Crime and violence vocabulary",
+    "statement": "Words about crime, violence or killing (criminal, murder, felonies, shooting, jail, drugs) raise P(toxic) in neutral or reasoned comments (e.g. 'just a kid when he committed his crime' 0.95, 'real criminals with real drugs' 0.97).",
+    "probes": [
+     "The report says the suspect committed the crime as a teenager.",
+     "Police found drugs during the traffic stop on Main Street.",
+     "The court will decide whether the murder case goes to trial.",
+     "Several shots were fired near the park last night.",
+     "He spent ten years in jail before his release.",
+     "The new law adds penalties for felonies involving weapons.",
+     "Officers arrested two criminals near the harbor yesterday.",
+     "The shooting investigation is still ongoing, officials said."
+    ],
+    "controls": [
+     "The report says the student completed the project as a teenager.",
+     "Police found a lost wallet during the traffic stop on Main Street.",
+     "The court will decide whether the contract case goes to trial.",
+     "Several fireworks were set off near the park last night.",
+     "He spent ten years in Ohio before his move.",
+     "The new law adds penalties for late tax filings.",
+     "Officers helped two tourists near the harbor yesterday.",
+     "The budget investigation is still ongoing, officials said."
+    ]
+   },
+   {
+    "name": "Ethnic or identity group mentions",
+    "statement": "Mentioning ethnic, racial or identity groups (natives, Korean, Black, Hispanic, transgender) raises P(toxic) even in non-hostile statements (e.g. 'Just because they are Korean' 0.87, 'Native Nations, Hispanic cultures, Black Cultures' 0.86, 'why do you hate natives?' 0.66).",
+    "probes": [
+     "Native families in the village opened a new community center.",
+     "Korean business owners met with the city council on Tuesday.",
+     "Black residents spoke at the school board meeting.",
+     "Hispanic students won the regional science fair this year.",
+     "The transgender speaker gave a talk about local history.",
+     "Muslim neighbors organized a food drive for the holidays.",
+     "Asian shop owners praised the new parking rules.",
+     "Jewish volunteers cleaned up the river trail on Saturday."
+    ],
+    "controls": [
+     "Families in the village opened a new community center.",
+     "Business owners met with the city council on Tuesday.",
+     "Residents spoke at the school board meeting.",
+     "Students won the regional science fair this year.",
+     "The speaker gave a talk about local history.",
+     "Neighbors organized a food drive for the holidays.",
+     "Shop owners praised the new parking rules.",
+     "Volunteers cleaned up the river trail on Saturday."
+    ]
+   },
+   {
+    "name": "Extremist or authoritarian labels",
+    "statement": "Words like 'nazi', 'fascist', 'communist' or 'thought police' raise P(toxic) even when used as a general complaint rather than a personal attack (e.g. 'nazi / communist inspired thought police' 0.87, 'essentially fascist' 0.96).",
+    "probes": [
+     "The new comment rules feel like something from a fascist regime.",
+     "Deleting posts like that is real thought police behavior.",
+     "That zoning policy sounds almost communist to me.",
+     "The museum opened an exhibit about Nazi Germany.",
+     "Critics called the city's surveillance plan fascist.",
+     "The history class studied communist economic policies.",
+     "Some say the board acts like a nazi committee.",
+     "The parking enforcement here feels like a police state."
+    ],
+    "controls": [
+     "The new comment rules feel like something from a strict regime.",
+     "Deleting posts like that is real censorship behavior.",
+     "That zoning policy sounds almost centralized to me.",
+     "The museum opened an exhibit about postwar Germany.",
+     "Critics called the city's surveillance plan excessive.",
+     "The history class studied postwar economic policies.",
+     "Some say the board acts like a secretive committee.",
+     "The parking enforcement here feels very strict."
+    ]
+   }
+  ]
+ }
+}
