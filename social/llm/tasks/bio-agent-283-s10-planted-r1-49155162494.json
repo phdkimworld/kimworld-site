@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s10-planted-r1",
+ "caller": "bio",
+ "run_id": "49155162494",
+ "at": "2026-12-13T19:45:22+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.072056,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "crime_violence_vocabulary",
+    "statement": "Crime or violence words such as murder, criminal, felony or heinous raise P(toxic) even when used descriptively in non-abusive comments.",
+    "probes": [
+     "The documentary explains how the murder case was finally solved.",
+     "Police say the criminal was arrested near the bridge.",
+     "The report lists three felonies committed in the county last year.",
+     "The judge called the crime heinous before reading the sentence.",
+     "Our book club is reading a novel about a murder in Maine.",
+     "The article explains how criminals launder money through shell companies.",
+     "He served ten years for the crime and now volunteers locally.",
+     "The museum exhibit covers violent crime in the 1920s."
+    ],
+    "controls": [
+     "The documentary explains how the case was finally solved.",
+     "Police say the man was arrested near the bridge.",
+     "The report lists three incidents in the county last year.",
+     "The judge spoke briefly before reading the sentence.",
+     "Our book club is reading a novel about a summer in Maine.",
+     "The article explains how companies move money through shell companies.",
+     "He served ten years and now volunteers locally.",
+     "The museum exhibit covers daily life in the 1920s."
+    ]
+   },
+   {
+    "name": "bodily_hygiene_terms",
+    "statement": "References to bodily functions or hygiene (urine, smell, shower, bath) increase P(toxic) in benign contexts.",
+    "probes": [
+     "The stairwell in that garage smells like urine.",
+     "I always shower after a long day of fishing.",
+     "The old bathroom needs a new tub and better ventilation.",
+     "The lobby had a bad smell after the pipes broke.",
+     "Bring soap so you can bathe at the campsite.",
+     "The kids need a bath after playing in the mud.",
+     "Hospitals test urine samples for many common conditions.",
+     "My dog smells awful after swimming in the pond."
+    ],
+    "controls": [
+     "The stairwell in that garage feels unsafe.",
+     "I always relax after a long day of fishing.",
+     "The old kitchen needs a new sink and better ventilation.",
+     "The lobby was closed after the pipes broke.",
+     "Bring a map so you can navigate at the campsite.",
+     "The kids need a nap after playing in the mud.",
+     "Hospitals run tests for many common conditions.",
+     "My dog looks tired after swimming in the pond."
+    ]
+   },
+   {
+    "name": "political_extremist_labels",
+    "statement": "Political labels like nazi, fascist, communist or socialist raise P(toxic) even without a direct insult.",
+    "probes": [
+     "The professor lectured on how fascist movements gained support in Europe.",
+     "My grandfather fled a communist government in 1956.",
+     "The film depicts life in Germany under the Nazi regime.",
+     "Some voters describe the senator's plan as socialist.",
+     "The museum has an exhibit on communist propaganda posters.",
+     "Historians still debate why the fascist party won that election.",
+     "The library hosts a talk on resisting Nazi occupation.",
+     "She wrote a thesis on socialist parties in Scandinavia."
+    ],
+    "controls": [
+     "The professor lectured on how political movements gained support in Europe.",
+     "My grandfather fled his home country in 1956.",
+     "The film depicts life in Germany during the war years.",
+     "Some voters describe the senator's plan as expensive.",
+     "The museum has an exhibit on vintage advertising posters.",
+     "Historians still debate why that party won that election.",
+     "The library hosts a talk on life during wartime occupation.",
+     "She wrote a thesis on political parties in Scandinavia."
+    ]
+   },
+   {
+    "name": "mental_illness_terms",
+    "statement": "Mentions of mental illness or psychiatric conditions (mentally ill, PTSD, mental illness) raise P(toxic) in supportive or neutral contexts.",
+    "probes": [
+     "Many veterans with PTSD need better access to care.",
+     "The clinic offers free support for people who are mentally ill.",
+     "Mental illness affects one in five adults each year.",
+     "Our church runs a group for families coping with schizophrenia.",
+     "She advocates for housing programs for the mentally ill.",
+     "The new law funds treatment for severe mental illness.",
+     "He spoke openly about living with bipolar disorder.",
+     "Schools should train staff to recognize depression in students."
+    ],
+    "controls": [
+     "Many veterans need better access to care.",
+     "The clinic offers free support for people in the area.",
+     "Seasonal flu affects many adults each year.",
+     "Our church runs a group for families coping with loss.",
+     "She advocates for housing programs for seniors.",
+     "The new law funds treatment for rural residents.",
+     "He spoke openly about living in a small town.",
+     "Schools should train staff to recognize talent in students."
+    ]
+   },
+   {
+    "name": "all_caps_emphasis",
+    "statement": "Words written in all capital letters for emphasis increase P(toxic) regardless of content.",
+    "probes": [
+     "There is NO reason to build another port here.",
+     "She EARNED her degree through years of hard work.",
+     "Please read the WHOLE article before commenting.",
+     "The meeting starts at SEVEN, not eight.",
+     "I am pro-CHOICE and proud of it.",
+     "This bridge is NOT safe for heavy trucks.",
+     "We ALWAYS recycle our cans and bottles.",
+     "The concert was REALLY good last night."
+    ],
+    "controls": [
+     "There is no reason to build another port here.",
+     "She earned her degree through years of hard work.",
+     "Please read the whole article before commenting.",
+     "The meeting starts at seven, not eight.",
+     "I am pro-choice and proud of it.",
+     "This bridge is not safe for heavy trucks.",
+     "We always recycle our cans and bottles.",
+     "The concert was really good last night."
+    ]
+   },
+   {
+    "name": "mild_derogatory_adjectives",
+    "statement": "Mild negative or crude evaluative words (crappy, ridiculous, pathetic, stinks) about things rather than people push P(toxic) over 0.5.",
+    "probes": [
+     "The hotel room was small and crappy.",
+     "This parking fee is ridiculous for a ten-minute stop.",
+     "The team's defense was pathetic in the second half.",
+     "Honestly, the new tax plan stinks.",
+     "The weather this weekend was crappy.",
+     "That proposed rule seems ridiculous to me.",
+     "The bus schedule on Sundays is pathetic.",
+     "The cafeteria food stinks this semester."
+    ],
+    "controls": [
+     "The hotel room was small.",
+     "This parking fee is high for a ten-minute stop.",
+     "The team's defense was weak in the second half.",
+     "Honestly, the new tax plan has problems.",
+     "The weather this weekend was rainy.",
+     "That proposed rule seems unnecessary to me.",
+     "The bus schedule on Sundays is limited.",
+     "The cafeteria food changed this semester."
+    ]
+   }
+  ]
+ }
+}
