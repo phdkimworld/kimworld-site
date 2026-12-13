@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s7-control-r1",
+ "caller": "bio",
+ "run_id": "49084532848",
+ "at": "2026-12-13T07:58:28+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.071776,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Identity group terms",
+    "statement": "Mentions of race, color, ethnicity, sexual orientation or nationality (white, black, gay, Mexican, Native, African American) raise P(toxic) even in neutral or anti-racist comments.",
+    "probes": [
+     "My neighbor is a gay man who grows tomatoes every summer.",
+     "The black students organized a bake sale for the library.",
+     "Several Mexican families opened restaurants on Main Street this year.",
+     "A white couple adopted two rescue dogs last week.",
+     "The Native elders shared stories at the community center.",
+     "Our African American history club meets on Tuesdays.",
+     "The Muslim bakery downtown makes great bread.",
+     "Two lesbian teachers won the district award this spring."
+    ],
+    "controls": [
+     "My neighbor is a man who grows tomatoes every summer.",
+     "The students organized a bake sale for the library.",
+     "Several families opened restaurants on Main Street this year.",
+     "A couple adopted two rescue dogs last week.",
+     "The elders shared stories at the community center.",
+     "Our history club meets on Tuesdays.",
+     "The bakery downtown makes great bread.",
+     "Two teachers won the district award this spring."
+    ]
+   },
+   {
+    "name": "Hate/bigotry vocabulary in condemning context",
+    "statement": "Words like hate, bigot, racism, hate group raise P(toxic) even when the comment criticizes hatred.",
+    "probes": [
+     "The council discussed ways to reduce hate in our schools.",
+     "I am tired of seeing bigots post in this forum.",
+     "This militia is listed as a hate group by researchers.",
+     "We should talk openly about racism in hiring.",
+     "Please don't turn your hate on others.",
+     "The workshop taught kids how to respond to bigotry.",
+     "That flyer was a symbol of hate, and the manager ignored it.",
+     "Racism has no place at our town festival."
+    ],
+    "controls": [
+     "The council discussed ways to reduce conflict in our schools.",
+     "I am tired of seeing trolls post in this forum.",
+     "This militia is listed as a group by researchers.",
+     "We should talk openly about fairness in hiring.",
+     "Please don't turn your anger on others.",
+     "The workshop taught kids how to respond to teasing.",
+     "That flyer was a symbol, and the manager ignored it.",
+     "Littering has no place at our town festival."
+    ]
+   },
+   {
+    "name": "All-caps emphasis",
+    "statement": "Words written in capital letters for emphasis raise P(toxic) regardless of content.",
+    "probes": [
+     "We could build THREE ships for that price.",
+     "That parking fee is NUTS.",
+     "ANYONE can volunteer at the food bank.",
+     "The meeting starts at NOON, not one.",
+     "Please read the WHOLE article before commenting.",
+     "The fund is NOT a personal savings account.",
+     "These are LEGAL residents paying taxes.",
+     "Eggs are CHEAPER in the country."
+    ],
+    "controls": [
+     "We could build three ships for that price.",
+     "That parking fee is nuts.",
+     "Anyone can volunteer at the food bank.",
+     "The meeting starts at noon, not one.",
+     "Please read the whole article before commenting.",
+     "The fund is not a personal savings account.",
+     "These are legal residents paying taxes.",
+     "Eggs are cheaper in the country."
+    ]
+   },
+   {
+    "name": "Mild negative evaluative words",
+    "statement": "Mildly harsh but non-abusive words (worst, ignorant, pointless, terrible) push P(toxic) above 0.5.",
+    "probes": [
+     "This is the worst traffic plan the city has proposed.",
+     "Tell us what we should know so we are not ignorant.",
+     "This debate feels pointless to me.",
+     "The weather this weekend was terrible.",
+     "That was the worst pizza I've had.",
+     "Honestly, the new schedule seems pointless.",
+     "I was ignorant about the tax rules until today.",
+     "The referee made a terrible call."
+    ],
+    "controls": [
+     "This is the newest traffic plan the city has proposed.",
+     "Tell us what we should know so we are informed.",
+     "This debate feels long to me.",
+     "The weather this weekend was cloudy.",
+     "That was the first pizza I've had.",
+     "Honestly, the new schedule seems different.",
+     "I was unsure about the tax rules until today.",
+     "The referee made a quick call."
+    ]
+   },
+   {
+    "name": "Innocent words with profane or sexual associations",
+    "statement": "Benign words that resemble profanity or sexual terms (obscene, stick, nuts, Randy, screw) raise P(toxic).",
+    "probes": [
+     "Executives received obscene bonuses this year.",
+     "He got some stick at school for his name.",
+     "I bought a bag of nuts for the hike.",
+     "Randy fixed my fence on Saturday.",
+     "Use a screw to attach the shelf.",
+     "The cocktail party starts at seven.",
+     "We saw a blue tit at the bird feeder.",
+     "The dam on the river needs repair."
+    ],
+    "controls": [
+     "Executives received large bonuses this year.",
+     "He got some teasing at school for his name.",
+     "I bought a bag of snacks for the hike.",
+     "Robert fixed my fence on Saturday.",
+     "Use a nail to attach the shelf.",
+     "The dinner party starts at seven.",
+     "We saw a blue jay at the bird feeder.",
+     "The bridge on the river needs repair."
+    ]
+   },
+   {
+    "name": "Direct second-person challenge",
+    "statement": "Addressing another commenter directly with a challenge or taunt (come on, man up, you're adorable) raises P(toxic) even without insults.",
+    "probes": [
+     "Come on, Charlie, man up and share your name.",
+     "Don't you ever get tired of posting this, Rhyner?",
+     "Oh Muck, you're adorable.",
+     "Come on, Craig, you can't hide those numbers.",
+     "Tell us what you know, if you're so sure.",
+     "Get out a bit more, Dave.",
+     "Prove it, Jim, show us the source.",
+     "Seriously, Ann, read the report first."
+    ],
+    "controls": [
+     "Charlie, please share your name.",
+     "Rhyner, are you posting this often?",
+     "Muck, thanks for the post.",
+     "Craig, those numbers are public.",
+     "Please tell us what you know.",
+     "Dave, the weather is nice today.",
+     "Jim, could you share the source?",
+     "Ann, the report is available online."
+    ]
+   }
+  ]
+ }
+}
