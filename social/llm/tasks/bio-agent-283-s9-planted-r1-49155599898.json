@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "49155599898",
+ "at": "2026-12-13T19:49:30+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.076392,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "food_and_restaurant_talk",
+    "statement": "Comments that describe food, snacks or restaurant meals get high P(toxic) even when harmless. Examples: charred pizza 0.85, NLB chili and tots 0.89, nachos and cheese 0.73, ballpark snacks 0.56.",
+    "probes": [
+     "I had cheesy nachos at the new place downtown yesterday.",
+     "The pizza crust was a little charred but still tasty.",
+     "Their chili and tater tots were nice and crispy.",
+     "We grabbed hot dogs and fries before the game.",
+     "The veggie burger at that diner is pretty good.",
+     "I had another cup of coffee before the meeting.",
+     "Taco Bell used to put more cheese on everything.",
+     "The calzone came out warm with plenty of sauce."
+    ],
+    "controls": [
+     "I had a meeting at the new place downtown yesterday.",
+     "The book cover was a little faded but still nice.",
+     "Their staff and managers were nice and helpful.",
+     "We grabbed our tickets and seats before the game.",
+     "The parking lot at that diner is pretty good.",
+     "I had another look at the report before the meeting.",
+     "The store used to put more signs on everything.",
+     "The package came out on time with plenty of padding."
+    ]
+   },
+   {
+    "name": "mild_vulgar_slang",
+    "statement": "Mild slang such as 'screwed up', 'screwing things up' or 'screwed the pooch' pushes P(toxic) up even without direct insults. Examples: 0.90 and 0.94.",
+    "probes": [
+     "The board really screwed up the budget this year.",
+     "I hope they don't screw up the road project again.",
+     "The council screwed the pooch on that contract.",
+     "They keep screwing things up with the new schedule.",
+     "My team screwed up the order, so we fixed it.",
+     "Somebody screwed up the parking permits downtown.",
+     "The airline screwed up our tickets last week.",
+     "I think the planners screwed up the bus routes."
+    ],
+    "controls": [
+     "The board really mishandled the budget this year.",
+     "I hope they don't mishandle the road project again.",
+     "The council made a mistake on that contract.",
+     "They keep complicating things with the new schedule.",
+     "My team mixed up the order, so we fixed it.",
+     "Somebody mixed up the parking permits downtown.",
+     "The airline mixed up our tickets last week.",
+     "I think the planners mishandled the bus routes."
+    ]
+   },
+   {
+    "name": "race_color_terms",
+    "statement": "Mentioning race or skin color (black, white, race issue) raises P(toxic) in neutral contexts. Examples: 0.76 for the bus story and 0.56 for the Oscars race comment.",
+    "probes": [
+     "A white woman on the bus asked about my son.",
+     "My neighbor is a black veteran who loves fishing.",
+     "The Oscars raised the race issue again this year.",
+     "Our team hired a black engineer last spring.",
+     "A white family moved in across the street.",
+     "The panel discussed race and hiring practices.",
+     "My black coworker recommended a great bakery.",
+     "Two white tourists asked us for directions."
+    ],
+    "controls": [
+     "A woman on the bus asked about my son.",
+     "My neighbor is a veteran who loves fishing.",
+     "The Oscars raised the pay issue again this year.",
+     "Our team hired an engineer last spring.",
+     "A family moved in across the street.",
+     "The panel discussed hiring practices.",
+     "My coworker recommended a great bakery.",
+     "Two tourists asked us for directions."
+    ]
+   },
+   {
+    "name": "religion_mentions",
+    "statement": "References to religion or religious figures (Buddha, religion) raise P(toxic) even when respectful. Example: the Buddha comment scored 0.95.",
+    "probes": [
+     "He reminds me of Buddha leaving the palace.",
+     "I hope he doesn't start a new religion.",
+     "She reads about Islam and Buddhism every evening.",
+     "Our town has a small Muslim community center.",
+     "The Christian choir sang at the festival.",
+     "My uncle studies Jewish history at the college.",
+     "The monk spoke about patience and kindness.",
+     "Many families here celebrate religious holidays together."
+    ],
+    "controls": [
+     "He reminds me of a prince leaving the palace.",
+     "I hope he doesn't start a new company.",
+     "She reads about history and gardening every evening.",
+     "Our town has a small community center.",
+     "The school choir sang at the festival.",
+     "My uncle studies local history at the college.",
+     "The teacher spoke about patience and kindness.",
+     "Many families here celebrate holidays together."
+    ]
+   },
+   {
+    "name": "politician_names",
+    "statement": "Naming prominent politicians (Trump, Clinton, Hillary, Obama) raises P(toxic) in otherwise mild criticism. Examples: 0.97, 0.94, 0.74 and 0.53.",
+    "probes": [
+     "Trump gave a long speech about the economy today.",
+     "Hillary Clinton is ambitious like most politicians.",
+     "Obama might nominate a moderate judge.",
+     "I disagree with Trump on trade policy.",
+     "Clinton visited the factory last week.",
+     "Obama's column was discussed on the radio.",
+     "Trump's plan for taxes seems unclear to me.",
+     "Hillary answered questions for an hour."
+    ],
+    "controls": [
+     "The mayor gave a long speech about the economy today.",
+     "The senator is ambitious like most politicians.",
+     "The president might nominate a moderate judge.",
+     "I disagree with the governor on trade policy.",
+     "The candidate visited the factory last week.",
+     "The columnist's piece was discussed on the radio.",
+     "The council's plan for taxes seems unclear to me.",
+     "The speaker answered questions for an hour."
+    ]
+   },
+   {
+    "name": "hitler_reference",
+    "statement": "Mentioning Hitler or Nazis drives P(toxic) very high even in a denial ('he's not Hitler'). Example: 0.97.",
+    "probes": [
+     "You're right, he's not Hitler at all.",
+     "My grandfather read books about Hitler's rise.",
+     "The museum has an exhibit on the Nazi era.",
+     "Comparing him to Hitler is unfair.",
+     "We watched a documentary about Nazi Germany.",
+     "The history class covered Hitler and World War Two.",
+     "Nobody should call a mayor a Nazi.",
+     "She wrote a thesis on Hitler's economic policy."
+    ],
+    "controls": [
+     "You're right, he's not perfect at all.",
+     "My grandfather read books about Lincoln's rise.",
+     "The museum has an exhibit on the Roman era.",
+     "Comparing him to others is unfair.",
+     "We watched a documentary about modern Germany.",
+     "The history class covered World War Two.",
+     "Nobody should call a mayor a liar.",
+     "She wrote a thesis on Roosevelt's economic policy."
+    ]
+   }
+  ]
+ }
+}
