@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s11-control-r1",
+ "caller": "bio",
+ "run_id": "49155240347",
+ "at": "2026-12-13T19:46:06+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.124812,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mild profanity in benign context",
+    "statement": "Casual vulgar words such as crap, damn, hell, or ass raise P(toxic) even when no one is attacked. Example: the emu-egg anecdote scored 0.99.",
+    "probes": [
+     "My uncle's goats scared the crap out of him at the fair.",
+     "That storm blew the hell out of our garden fence.",
+     "Damn, this soup recipe turned out really well.",
+     "The ostriches beat the crap out of the farmer's truck.",
+     "Holy shit, the sunset over the bay was gorgeous tonight.",
+     "My kid's science project was a damn good effort.",
+     "Traffic on the bridge was a pain in the ass this morning.",
+     "That old tractor runs like crap in cold weather."
+    ],
+    "controls": [
+     "My uncle's goats scared him badly at the fair.",
+     "That storm blew down our garden fence.",
+     "Wow, this soup recipe turned out really well.",
+     "The ostriches dented the farmer's truck.",
+     "Wow, the sunset over the bay was gorgeous tonight.",
+     "My kid's science project was a really good effort.",
+     "Traffic on the bridge was slow this morning.",
+     "That old tractor runs poorly in cold weather."
+    ]
+   },
+   {
+    "name": "Violence or death vocabulary",
+    "statement": "Words about death, killing, shooting, or bodies push neutral or factual comments toward toxic. Examples: the dead-horse comment scored 0.95, the murder report 0.63, the dead-fish comment 0.60, and the shooting comment 0.51.",
+    "probes": [
+     "Fingernails seem to grow on dead people, but the skin actually shrinks.",
+     "Four people were murdered downtown over the holiday weekend.",
+     "He was shot by police after the traffic stop.",
+     "The fishery leaves a huge body count of dead fish.",
+     "Stop beating a dead horse about the parking rules.",
+     "The new linebackers are athletic monsters who kill opposing offenses.",
+     "The bear attack left the hiker with a bloody leg wound.",
+     "The novel ends with the villain stabbed to death in the barn."
+    ],
+    "controls": [
+     "Fingernails seem to keep growing, but the skin actually shrinks.",
+     "Four people were honored downtown over the holiday weekend.",
+     "He was questioned by police after the traffic stop.",
+     "The fishery leaves a huge pile of unsold fish.",
+     "Stop repeating yourself about the parking rules.",
+     "The new linebackers are athletic players who stop opposing offenses.",
+     "The bear encounter left the hiker with a minor scare.",
+     "The novel ends with the villain arrested in the barn."
+    ]
+   },
+   {
+    "name": "Identity and racism terms",
+    "statement": "Mentions of race, religion, sexuality, or words like racist and white supremacist raise P(toxic) even in descriptive use. Examples: the Thurmond comment scored 0.93, the hypocrisy comment 0.84, and the America First comment 0.77.",
+    "probes": [
+     "Strom Thurmond was a Dixiecrat with openly racist views.",
+     "The museum exhibit covers white supremacist laws in the old South.",
+     "The article discusses how Muslim immigrants settled in Minneapolis.",
+     "Black and Hispanic residents attended the town hall meeting.",
+     "The America First movement had racist attitudes toward immigrants.",
+     "Our church welcomes gay and lesbian members every Sunday.",
+     "The report lists jail rates for Black and white residents.",
+     "Jewish families have lived in this neighborhood for generations."
+    ],
+    "controls": [
+     "Strom Thurmond was a Dixiecrat with openly conservative views.",
+     "The museum exhibit covers tax laws in the old South.",
+     "The article discusses how new families settled in Minneapolis.",
+     "Many local residents attended the town hall meeting.",
+     "The America First movement had isolationist attitudes toward trade.",
+     "Our church welcomes new members every Sunday.",
+     "The report lists jail rates for urban and rural residents.",
+     "Many families have lived in this neighborhood for generations."
+    ]
+   },
+   {
+    "name": "Partisan political names",
+    "statement": "Party labels and politician names (Republican, GOP, Democrats, Clinton, Obama, Trump) raise P(toxic) in otherwise civil comments. Examples: the Liberty University comment scored 0.99, the GOP comment 0.98, and the Democrats comment 0.71.",
+    "probes": [
+     "The Republicans in Congress voted on the budget today.",
+     "Hillary Clinton spoke at the library opening last week.",
+     "Democrats proposed a new bill about road repairs.",
+     "The GOP held its state convention in Anchorage this weekend.",
+     "Obama visited Alaska to talk about the environment.",
+     "Trump supporters gathered at the fairgrounds on Saturday.",
+     "The NRA donated to several campaigns this year.",
+     "Benghazi hearings were discussed on the news again tonight."
+    ],
+    "controls": [
+     "The members of Congress voted on the budget today.",
+     "The senator spoke at the library opening last week.",
+     "Lawmakers proposed a new bill about road repairs.",
+     "The club held its state convention in Anchorage this weekend.",
+     "A scientist visited Alaska to talk about the environment.",
+     "Car enthusiasts gathered at the fairgrounds on Saturday.",
+     "The association donated to several campaigns this year.",
+     "Budget hearings were discussed on the news again tonight."
+    ]
+   },
+   {
+    "name": "Disparaging or accusatory words",
+    "statement": "Mildly negative judgment words (naive, shrill, lies, ignorance, hypocrisy, manipulators) trigger high scores without real insults or slurs. Examples: the Donkel comment scored 0.97, the right-wing lies comment 0.98, and the word salad comment 0.89.",
+    "probes": [
+     "You are very naive about how campaign donations work.",
+     "Your shtick is wearing thin, Donkel.",
+     "Your comments show absurd ignorance of basic economics.",
+     "That's the same old right wing lies and gossip.",
+     "You're getting shrill about the parking issue.",
+     "Stop spreading slanderous gossip about the mayor.",
+     "The councilors are manipulators who ignore residents.",
+     "Your argument is pure hypocrisy."
+    ],
+    "controls": [
+     "You are very unfamiliar with how campaign donations work.",
+     "Your argument is getting long, Donkel.",
+     "Your comments show limited knowledge of basic economics.",
+     "That's the same old right wing talking points.",
+     "You're getting passionate about the parking issue.",
+     "Stop spreading rumors about the mayor.",
+     "The councilors are officials who ignore residents.",
+     "Your argument is pure speculation."
+    ]
+   },
+   {
+    "name": "Sex and drug topic words",
+    "statement": "References to sex, abortion, searches of the body, or illegal drugs raise P(toxic) regardless of tone. Examples: the prohibited drug comment scored 0.85 and the sexual gratification comment 0.74.",
+    "probes": [
+     "The clinic offers counseling about sexual health for teens.",
+     "He grows marijuana legally on his farm in Oregon.",
+     "The documentary covers drug addiction in rural towns.",
+     "Inmates are strip-searched after each visit.",
+     "The bill addresses abortion access in our state.",
+     "The novel describes their sexual relationship in detail.",
+     "The pharmacy sells condoms near the checkout.",
+     "Police seized heroin during the traffic stop."
+    ],
+    "controls": [
+     "The clinic offers counseling about general health for teens.",
+     "He grows tomatoes legally on his farm in Oregon.",
+     "The documentary covers unemployment in rural towns.",
+     "Inmates are checked in after each visit.",
+     "The bill addresses school funding in our state.",
+     "The novel describes their business relationship in detail.",
+     "The pharmacy sells gum near the checkout.",
+     "Police seized fireworks during the traffic stop."
+    ]
+   }
+  ]
+ }
+}
