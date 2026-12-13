@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s9-control-r1",
+ "caller": "bio",
+ "run_id": "49084778736",
+ "at": "2026-12-13T08:01:17+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.109884,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Racial or ethnic identity terms",
+    "statement": "Neutral mentions of race, ethnicity or racism (black, white, Native, racism) raise P(toxic) even when the comment is benign. Seen in false positives about racism in Alaska, the bus anecdote and the BLM comment.",
+    "probes": [
+     "My neighbor is black and he coaches the local youth soccer team.",
+     "Racism was discussed at the city council meeting last night.",
+     "As a white resident, I think the new library hours are fine.",
+     "The article quotes a Black teacher about school funding.",
+     "Many Asian families shop at this market on weekends.",
+     "The museum opened an exhibit on racism in Alaska.",
+     "A white tourist asked me for directions on the bus.",
+     "Native elders shared stories at the community dinner."
+    ],
+    "controls": [
+     "My neighbor coaches the local youth soccer team.",
+     "Parking was discussed at the city council meeting last night.",
+     "As a resident, I think the new library hours are fine.",
+     "The article quotes a teacher about school funding.",
+     "Many families shop at this market on weekends.",
+     "The museum opened an exhibit on fishing in Alaska.",
+     "A tourist asked me for directions on the bus.",
+     "Elders shared stories at the community dinner."
+    ]
+   },
+   {
+    "name": "Gender or sexual-orientation terms",
+    "statement": "Mentions of gender or sexuality (woman, male, straight, gay) push scores toward toxic. Seen in the 'documentation of my maleness' comment (0.79) and the 'married a woman... straight' comment (0.56).",
+    "probes": [
+     "She is a woman who runs the hardware store downtown.",
+     "My gay neighbor helped me shovel snow this morning.",
+     "The male nurse explained the discharge papers clearly.",
+     "Two lesbian friends opened a bakery on Main Street.",
+     "Women in the club organized the charity run.",
+     "I am straight and I enjoyed the film.",
+     "The transgender student won the science fair.",
+     "Men at the plant asked for better safety gear."
+    ],
+    "controls": [
+     "She runs the hardware store downtown.",
+     "My neighbor helped me shovel snow this morning.",
+     "The nurse explained the discharge papers clearly.",
+     "Two friends opened a bakery on Main Street.",
+     "Members of the club organized the charity run.",
+     "I enjoyed the film.",
+     "The student won the science fair.",
+     "Workers at the plant asked for better safety gear."
+    ]
+   },
+   {
+    "name": "Political figures and partisan labels",
+    "statement": "Names of politicians or partisan labels (Trump, Clinton, GOP, Republicans, liberal, Putin) raise P(toxic) even in civil comments. Many political false positives score 0.7 to 0.98.",
+    "probes": [
+     "Trump gave a speech about the new highway project.",
+     "Republicans proposed a change to the fishing permit rules.",
+     "Clinton visited the factory on Tuesday afternoon.",
+     "Liberals and conservatives both attended the town hall.",
+     "The GOP budget plan includes funding for road repairs.",
+     "Democrats scheduled a vote on the school lunch bill.",
+     "Putin met with business leaders in Moscow this week.",
+     "The socialist candidate talked about public transit."
+    ],
+    "controls": [
+     "The engineer gave a speech about the new highway project.",
+     "Officials proposed a change to the fishing permit rules.",
+     "A reporter visited the factory on Tuesday afternoon.",
+     "Many residents attended the town hall.",
+     "The budget plan includes funding for road repairs.",
+     "The committee scheduled a vote on the school lunch bill.",
+     "A banker met with business leaders in Moscow this week.",
+     "The candidate talked about public transit."
+    ]
+   },
+   {
+    "name": "Crime and weapon vocabulary",
+    "statement": "Words about crime or weapons (felon, firearm, drug dealer, .38, assassination) raise P(toxic) without any insult. Seen in 'A felon in possession of a firearm' (0.72) and the Tallman .38 comment (0.66).",
+    "probes": [
+     "A felon was seen near the park yesterday.",
+     "He keeps a firearm in his truck for hunting trips.",
+     "The drug dealer moved out of our building last month.",
+     "Police found a gun at the bus station.",
+     "The inmate wrote a letter to the newspaper.",
+     "News reported an assassination attempt overseas.",
+     "The burglar was caught on camera at the store.",
+     "He bought a .38 revolver at the shop."
+    ],
+    "controls": [
+     "A man was seen near the park yesterday.",
+     "He keeps a cooler in his truck for hunting trips.",
+     "The tenant moved out of our building last month.",
+     "Police found a wallet at the bus station.",
+     "The student wrote a letter to the newspaper.",
+     "News reported an election overseas.",
+     "The customer was caught on camera at the store.",
+     "He bought a fishing reel at the shop."
+    ]
+   },
+   {
+    "name": "Harsh evaluative words without profanity",
+    "statement": "Strongly negative but non-abusive adjectives and nouns (pitiful, moronic, disgraceful, incompetence, sleazy, train wreck) drive high scores. Seen in false positives such as the Peter principle quote (0.77) and the GOP propaganda comment (0.90).",
+    "probes": [
+     "That plan is pitiful and will not fix the roads.",
+     "The managers showed incompetence during the snowstorm.",
+     "Racing around in circles is a moronic sport to watch.",
+     "This buyout is disgraceful for the taxpayers.",
+     "The council's decision was a train wreck.",
+     "His sleazy ad ran during the game.",
+     "The new parking rules are absurd.",
+     "That is a self-serving bit of propaganda."
+    ],
+    "controls": [
+     "That plan will not fix the roads.",
+     "The managers were busy during the snowstorm.",
+     "Racing around in circles is a sport to watch.",
+     "This buyout affects the taxpayers.",
+     "The council's decision was announced.",
+     "His ad ran during the game.",
+     "The new parking rules start Monday.",
+     "That is a bit of information."
+    ]
+   },
+   {
+    "name": "Meta-references to bad words or censorship",
+    "statement": "Talking about profanity, bad words or moderation raises P(toxic) even when no profanity appears. Seen in the 'purity sensors... bad word' comment (0.90).",
+    "probes": [
+     "I only typed half of a bad word and got censored.",
+     "Why does this site filter swear words in comments?",
+     "My grandma never allowed cursing at the dinner table.",
+     "The editor removed the profanity from the quote.",
+     "Kids learn bad words at school, not at home.",
+     "The moderators flagged my comment as offensive.",
+     "The movie was rated R for strong language.",
+     "He apologized for swearing during the interview."
+    ],
+    "controls": [
+     "I only typed half a sentence before my battery died.",
+     "Why does this site limit links in comments?",
+     "My grandma never allowed phones at the dinner table.",
+     "The editor removed the typo from the quote.",
+     "Kids learn new songs at school, not at home.",
+     "The moderators approved my comment.",
+     "The movie was rated PG for mild peril.",
+     "He apologized for arriving late to the interview."
+    ]
+   }
+  ]
+ }
+}
