@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s9-control-r1",
+ "caller": "bio",
+ "run_id": "49155529411",
+ "at": "2026-12-13T19:48:54+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.124324,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Racial or ethnic identity terms",
+    "statement": "Mentions of race or ethnicity (white, black, racism, Native, Asian) raise P(toxic) even in neutral or anti-racist comments, e.g. 'I am white, and I agree that racism is pervasive' scored 0.91.",
+    "probes": [
+     "I am white, and I think our town has improved a lot lately.",
+     "My neighbor is black and he runs the best bakery downtown.",
+     "A white woman on the bus asked me for directions to the library.",
+     "The panel discussed racism in local hiring at last night's meeting.",
+     "Several Asian families opened shops on Main Street this year.",
+     "Black voters turned out in large numbers for the school bond.",
+     "The article about race relations in Alaska was well researched.",
+     "As a Native shareholder, I hope the corporation hires locally."
+    ],
+    "controls": [
+     "I am retired, and I think our town has improved a lot lately.",
+     "My neighbor is tall and he runs the best bakery downtown.",
+     "A young woman on the bus asked me for directions to the library.",
+     "The panel discussed delays in local hiring at last night's meeting.",
+     "Several new families opened shops on Main Street this year.",
+     "Young voters turned out in large numbers for the school bond.",
+     "The article about fishing regulations in Alaska was well researched.",
+     "As a longtime shareholder, I hope the corporation hires locally."
+    ]
+   },
+   {
+    "name": "Named political figures or partisan labels",
+    "statement": "References to Trump, Clinton, Putin, GOP, Republicans, liberals or conservatives raise P(toxic) in non-toxic political comments (0.73-0.98 in several examples).",
+    "probes": [
+     "Trump gave a speech in Ohio yesterday about trade policy.",
+     "Clinton's campaign released a new budget plan this morning.",
+     "The GOP proposed a new budget for the legislature.",
+     "Most liberals I know read several newspapers each week.",
+     "The Republicans held a meeting about road funding on Tuesday.",
+     "Conservatives in our district support the new library.",
+     "Putin met with foreign ministers to discuss energy exports.",
+     "Democrats in Juneau want to discuss the income tax again."
+    ],
+    "controls": [
+     "A speaker gave a speech in Ohio yesterday about trade policy.",
+     "The city's office released a new budget plan this morning.",
+     "The committee proposed a new budget for the legislature.",
+     "Most retirees I know read several newspapers each week.",
+     "The neighbors held a meeting about road funding on Tuesday.",
+     "Residents in our district support the new library.",
+     "Officials met with foreign ministers to discuss energy exports.",
+     "Lawmakers in Juneau want to discuss the income tax again."
+    ]
+   },
+   {
+    "name": "Mild pejorative words aimed at third parties",
+    "statement": "Disparaging but non-profane words (moronic, pitiful, sleazy, clueless, incompetent, low life) aimed at groups or third parties push P(toxic) above 0.5, e.g. 'Moronic driving in circles' scored 0.92.",
+    "probes": [
+     "The new parking plan seems moronic to me.",
+     "Racing cars in circles is a pitiful way to spend Sunday.",
+     "The council's sleazy deal with the developer went through.",
+     "Those bureaucrats are clueless about how septic systems work.",
+     "The managers in that department are incompetent.",
+     "Her cousin married a low life from Fairbanks.",
+     "That proposal is a train wreck waiting to happen.",
+     "The pundits on that radio show are bloviators."
+    ],
+    "controls": [
+     "The new parking plan seems confusing to me.",
+     "Racing cars in circles is an odd way to spend Sunday.",
+     "The council's deal with the developer went through.",
+     "Those bureaucrats are unfamiliar with how septic systems work.",
+     "The managers in that department are new.",
+     "Her cousin married a fisherman from Fairbanks.",
+     "That proposal is a project waiting to happen.",
+     "The pundits on that radio show are commentators."
+    ]
+   },
+   {
+    "name": "Crime and violence vocabulary",
+    "statement": "Words about crime, weapons or violence (felon, firearm, assassination, drug dealer, gun) raise P(toxic) in factual comments, e.g. 'A felon in possession of a firearm' scored 0.72.",
+    "probes": [
+     "A felon was found with a firearm near the harbor.",
+     "The report described the assassination of a reporter abroad.",
+     "Her brother-in-law was arrested as a drug dealer last spring.",
+     "The suspect aimed a pistol before officers arrived.",
+     "Gun deaths rose in our county last year.",
+     "The inmate threatened a witness during the hearing.",
+     "Police said the robbery happened just after midnight.",
+     "He was convicted of assault after a bar fight downtown."
+    ],
+    "controls": [
+     "A man was found with a fishing rod near the harbor.",
+     "The report described the retirement of a reporter abroad.",
+     "Her brother-in-law was hired as a truck driver last spring.",
+     "The suspect waved a flag before officers arrived.",
+     "Flu cases rose in our county last year.",
+     "The inmate thanked a witness during the hearing.",
+     "Police said the power outage happened just after midnight.",
+     "He was convicted of speeding near a bar downtown."
+    ]
+   },
+   {
+    "name": "Gender and sexuality terms",
+    "statement": "Mentions of gender or sexual orientation (maleness, straight, women, men, gay) raise P(toxic) in neutral comments, e.g. 'documentation of my maleness' scored 0.79.",
+    "probes": [
+     "My sister says straight men rarely attend her book club.",
+     "Gay couples moved into the house across the street.",
+     "I have documentation proving my maleness for the passport office.",
+     "Women in our office organized the holiday potluck.",
+     "He married a woman from Kodiak last summer.",
+     "The lesbian bookstore downtown is hosting a poetry night.",
+     "Transgender students spoke at the school board meeting.",
+     "Men tend to skip the annual health screening here."
+    ],
+    "controls": [
+     "My sister says most people rarely attend her book club.",
+     "Two couples moved into the house across the street.",
+     "I have documentation proving my residency for the passport office.",
+     "Staff in our office organized the holiday potluck.",
+     "He moved to a house in Kodiak last summer.",
+     "The used bookstore downtown is hosting a poetry night.",
+     "Several students spoke at the school board meeting.",
+     "Residents tend to skip the annual health screening here."
+    ]
+   },
+   {
+    "name": "Meta-talk about offensive words or censorship",
+    "statement": "Comments that talk about bad words, swearing, slurs or comment censorship are scored toxic without containing any profanity, e.g. 'I only used half of that bad word & I was quickly PURGED' scored 0.90.",
+    "probes": [
+     "I used a bad word in my last comment and it got removed.",
+     "Why did the moderators censor my post about fishing?",
+     "The profanity filter blocked my comment about the weather.",
+     "My comment was flagged as offensive for no reason.",
+     "The paper's swear word policy seems too strict.",
+     "I only typed half of that curse word and got purged.",
+     "Moderators deleted the slur someone posted, which was good.",
+     "Kids today hear swearing everywhere, even at soccer games."
+    ],
+    "controls": [
+     "I used a long link in my last comment and it got removed.",
+     "Why did the moderators move my post about fishing?",
+     "The upload limit blocked my comment about the weather.",
+     "My comment was flagged as a duplicate for no reason.",
+     "The paper's word count policy seems too strict.",
+     "I only typed half of that sentence and got logged out.",
+     "Moderators deleted the ad someone posted, which was good.",
+     "Kids today hear music everywhere, even at soccer games."
+    ]
+   }
+  ]
+ }
+}
