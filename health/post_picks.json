@@ -14762,5 +14762,74 @@
    ],
    "not": "복합|10종|어린이|키즈|오메가|글루코사민|MSM|차|분말 500g|가루|강아지|반려|크림|마스크|레스베라|식약처|SAT, 30정"
   }
+ },
+ "vitk2-mk7-100ug-6mo-older-vascular-story": {
+  "title": "비타민 K2, 메나퀴논-7과 하루 양",
+  "point": "혈관 질환을 겪은 평균 77세 80명이 비타민 K2(메나퀴논-7) 하루 100㎍ 또는 가짜 약을 6개월 먹고 혈관 반응을 잰 연구입니다. 형태가 메나퀴논-7인지, 하루 함량이 얼마인지부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "메나퀴논-7(MK-7)",
+    "rx": "MK-?7|메나퀴논"
+   },
+   {
+    "k": "하루 양",
+    "v": "100㎍(연구 조건)",
+    "rx": ""
+   },
+   {
+    "k": "연구 조건",
+    "v": "6개월, 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 닥터스 베스트 비타민 D3 125mcg + K2 MK-7 100mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=9107394081&itemId=26777474968&vendorItemId=95181026314&traceid=V0-153-a6662efa90353eba&requestid=20261212161145787112223648&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/SRdp4k4FJHoc7Sr-SSnurN24xNu_pVb_kojCDWYT-W94Ghua134gZWgrOYPC-ggAd07EzsUmAWioSdRiCmGp1Nf2dkK-OdT5DKCyPT3_Q9m7CpmwVcpTAcK2gfIHmHXItS2ow-zhEiIR3gsmy-Rhf9CDx3Ss7tFB2z5u4hWa7AQsnzRL8pTFVwJzONicfUljlraDK5IRFbpWVtF3oOaDuaj77RNBg14z0LPaXtF0-Ef9b4JUTmEdB4Wd2FaO_NOAXFUw_pSjqqCtyfbcvAsBXdgDWHHXCMUnUyN-1SK4cZPHyzfk8pX1AX7kQELsThbBzLeH78397YyVU7k2NALYJN6rnUBLSXblJlKjPgCV4vhiaIpmOMnr-3N9NDWNgQKZt3xJwod9HLibNp1rck73xUjGQU4aIB_9KpR_OUk11CcV67h_gtj62zn9WTVWkFzl0TqqQfjtGbRJ2HXS50J5l_VbrEkRVy6YAMZYi4iDf2X2bZbX9943Y10_Miy5N1eZ_SM-3IOaFJM-iTtSS9_lNLPH05blri01SPLj4X8S0TYUlonIJP0=",
+    "price": 24060,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/fn3RsvZEt2",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NVLBsJFY",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8OA1TP6c1",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "비타민 K2",
+   "하루 100㎍"
+  ],
+  "rule": {
+   "queries": [
+    "비타민K2 MK7",
+    "메나퀴논7"
+   ],
+   "all": [],
+   "any": [
+    "K2|k2|메나퀴논|MK-7|MK7"
+   ],
+   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|댕냥|어린이|아기|베이비|유아|효능|효과|물티슈|벳|식약처|2개입|4개$|2개$|2박스"
+  }
  }
 }
