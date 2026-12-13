@@ -14291,5 +14291,75 @@
    ],
    "not": "반려|강아지|고양이|펫|키즈|애견|애묘|댕냥|어린이|아기|베이비|유아|효능|효과|물티슈|차$|티백|라면|카레|분말|가루|비누|크림|샴푸|벳|[Vv]et|2개$|3개$|4개$|식약"
   }
+ },
+ "vitk2-200-400ug-1yr-older-fall-sway-story": {
+  "title": "비타민K2, 함량으로",
+  "point": "넘어진 적 있는 65세 이상 95명이 비타민K2 하루 200µg·400µg 또는 가짜 알약을 1년 먹고 몸 흔들림과 균형을 잰 연구입니다. 1일 섭취량 칸의 비타민K2 함량부터 봅니다.",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "비타민K2",
+    "rx": "K2|k2|메나퀴논|MK-?7"
+   },
+   {
+    "k": "하루 양",
+    "v": "200µg·400µg(연구)",
+    "rx": ""
+   },
+   {
+    "k": "연구 조건",
+    "v": "1년, 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 닥터스 베스트 비타민 D3 125mcg + K2 MK-7 100mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=9107394081&itemId=26777474968&vendorItemId=95181026314&traceid=V0-153-a6662efa90353eba&requestid=20261212161145787112223648&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/SRdp4k4FJHoc7Sr-SSnurN24xNu_pVb_kojCDWYT-W94Ghua134gZWgrOYPC-ggAd07EzsUmAWioSdRiCmGp1Nf2dkK-OdT5DKCyPT3_Q9m7CpmwVcpTAcK2gfIHmHXItS2ow-zhEiIR3gsmy-Rhf9CDx3Ss7tFB2z5u4hWa7AQsnzRL8pTFVwJzONicfUljlraDK5IRFbpWVtF3oOaDuaj77RNBg14z0LPaXtF0-Ef9b4JUTmEdB4Wd2FaO_NOAXFUw_pSjqqCtyfbcvAsBXdgDWHHXCMUnUyN-1SK4cZPHyzfk8pX1AX7kQELsThbBzLeH78397YyVU7k2NALYJN6rnUBLSXblJlKjPgCV4vhiaIpmOMnr-3N9NDWNgQKZt3xJwod9HLibNp1rck73xUjGQU4aIB_9KpR_OUk11CcV67h_gtj62zn9WTVWkFzl0TqqQfjtGbRJ2HXS50J5l_VbrEkRVy6YAMZYi4iDf2X2bZbX9943Y10_Miy5N1eZ_SM-3IOaFJM-iTtSS9_lNLPH05blri01SPLj4X8S0TYUlonIJP0=",
+    "price": 24060,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8OA1TP6c1",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NVLBsJFY",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/fn3RsvZEt2",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "비타민K2",
+   "하루 200~400µg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민K2 MK7",
+    "메나퀴논7",
+    "비타민K2 200mcg"
+   ],
+   "all": [],
+   "any": [
+    "K2|k2|메나퀴논|MK-7|MK7"
+   ],
+   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|댕냥|어린이|아기|베이비|유아|효능|효과|물티슈|2개입|4개$|2개$|3개$|2박스|벳|[Vv]et"
+  }
  }
 }
