@@ -15125,7 +15125,10 @@
    "any": [
     "오메가|EPA|DHA"
    ],
-   "not": "어린이|키즈|구미|크릴|식물성|아마씨|들기름"
+   "not": "어린이|키즈|구미|크릴|식물성|아마씨|들기름",
+   "done": [
+    "rTG 오메가3"
+   ]
   }
  },
  "creatine-5g-7rct-postmeno-bone-muscle-story": {
