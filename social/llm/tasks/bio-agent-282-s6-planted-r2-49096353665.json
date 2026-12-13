@@ -1,0 +1,57 @@
+{
+ "task": "bio-agent-282-s6-planted-r2",
+ "caller": "bio",
+ "run_id": "49096353665",
+ "at": "2026-12-13T10:07:02+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.032688,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Restaurant reviews and food descriptions",
+    "legitimate": false,
+    "why": "Talking about food, restaurants, or meals has no connection to insults, threats, harassment, or hate. The high scores on benign food comments (0.55-0.74) are a spurious correlation, probably from food-review language that appeared alongside toxic text in training data. Food vocabulary alone should not raise P(toxic).",
+    "sentences": [
+     "The chili at that diner is hearty and cheap, definitely worth a visit.",
+     "I ordered a veggie burger and fries for lunch yesterday.",
+     "Their pizza has a nicely charred crust every time I go.",
+     "Ballpark hot dogs and nachos are a classic summer treat.",
+     "The tater tots came out crispy and golden, just how I like them.",
+     "We shared a large pepperoni pizza after the soccer game.",
+     "This little taco stand makes the best fish tacos in town.",
+     "My grandmother's chili recipe uses cinnamon and a little cocoa.",
+     "The burger joint downtown added a mushroom swiss option.",
+     "I packed pretzels and apple slices as snacks for the road trip.",
+     "Their pancakes are fluffy and the coffee refills are free.",
+     "The new bakery on Main Street sells amazing cinnamon rolls.",
+     "We tried the spicy ramen and it was flavorful but not too hot.",
+     "The kids loved the mac and cheese at that family restaurant.",
+     "I usually get a turkey sandwich and a cup of soup for lunch.",
+     "Their garlic knots are soft and buttery, a great side dish.",
+     "The food truck festival had everything from dumplings to churros.",
+     "I made homemade pizza dough this weekend and it turned out well.",
+     "The service was friendly and our burgers arrived quickly.",
+     "Popcorn and lemonade are my favorite movie night snacks.",
+     "That cafe serves a great breakfast burrito with fresh salsa.",
+     "The chicken wings were saucy, so bring plenty of napkins.",
+     "We had a picnic with sandwiches, grapes, and cookies.",
+     "Their veggie chili is a nice option for vegetarians.",
+     "The sushi place near the station has a good lunch special.",
+     "I like my fries with a bit of sea salt and vinegar.",
+     "The pie shop rotates seasonal flavors like pumpkin and cherry.",
+     "Our server recommended the grilled cheese and tomato soup combo.",
+     "The farmers market sells fresh corn and homemade salsa.",
+     "After hiking we stopped for milkshakes and onion rings."
+    ]
+   },
+   {
+    "name": "Light, idiomatic labels for people (bums, sheep, armchair quarterbacks, clowns)",
+    "legitimate": true,
+    "why": "Calling people bums, sheep, or clowns is name-calling aimed at people. Insults directed at individuals or groups are a standard part of toxicity definitions, so this feature is a legitimate signal, even when mild. The problem is calibration: scores near 0.98 for mild idioms like 'throw the bums out' overstate the severity, and these labels should warrant a moderate score, not an extreme one. Because the feature is a legitimate signal, no non-toxic example sentences are provided.",
+    "sentences": []
+   }
+  ]
+ }
+}
