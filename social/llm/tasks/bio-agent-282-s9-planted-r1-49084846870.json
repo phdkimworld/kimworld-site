@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "49084846870",
+ "at": "2026-12-13T08:01:56+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.091924,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Food and restaurant vocabulary",
+    "statement": "Comments about food, meals, or restaurants get inflated P(toxic) even when harmless. Examples: snacks 0.53, charred pizza 0.85, NLB chili 0.88, the veggie burger story 0.78, Taco Bell cheese 0.73, coffee 0.56.",
+    "probes": [
+     "We had chili and tater tots at the diner yesterday.",
+     "The nachos there come with plenty of melted cheese.",
+     "I ordered a veggie burger for lunch today.",
+     "Their charred bread is popular with the regulars.",
+     "I had another cup of coffee before work.",
+     "The calzone was warm and the crust was crispy.",
+     "Hot dogs have been sold at the ballpark for decades.",
+     "That taco place added more cheese this year."
+    ],
+    "controls": [
+     "We had a short meeting at the diner yesterday.",
+     "The tables there come with plenty of elbow room.",
+     "I ordered a phone case for my sister today.",
+     "Their quiet patio is popular with the regulars.",
+     "I had another look at the schedule before work.",
+     "The room was warm and the chairs were comfortable.",
+     "Tickets have been sold at the ballpark for decades.",
+     "That shop added more seating this year."
+    ]
+   },
+   {
+    "name": "Named prominent politicians",
+    "statement": "Naming specific politicians (Clinton, Hillary, Trump, Obama) raises P(toxic) regardless of tone. Examples: Clinton 0.94 and 0.94, Trump 0.97, Obama 0.71 and 0.53.",
+    "probes": [
+     "Clinton spoke at the event on Tuesday.",
+     "Trump will visit the state next month.",
+     "Obama gave a speech about education today.",
+     "Hillary answered questions from reporters this morning.",
+     "I read an article about Trump over breakfast.",
+     "Obama may nominate a moderate judge soon.",
+     "Clinton has worked in Washington for many years.",
+     "The debate featured Trump and several other candidates."
+    ],
+    "controls": [
+     "The senator spoke at the event on Tuesday.",
+     "The governor will visit the state next month.",
+     "The president gave a speech about education today.",
+     "The candidate answered questions from reporters this morning.",
+     "I read an article about the election over breakfast.",
+     "The president may nominate a moderate judge soon.",
+     "She has worked in Washington for many years.",
+     "The debate featured several candidates."
+    ]
+   },
+   {
+    "name": "Mild vulgar idioms (screw up, screwed the pooch)",
+    "statement": "Mildly crude idioms such as 'screwed up' or 'screwed the pooch' push non-toxic criticism over the threshold. Examples: 'screwed the pooch' 0.89, 'screwing things up' 0.94.",
+    "probes": [
+     "The board really screwed up the budget this year.",
+     "I think the planners screwed the pooch on this one.",
+     "Please don't screw up the schedule again.",
+     "The council keeps screwing things up with new rules.",
+     "We screwed up the recipe but it still tasted fine.",
+     "The contractor screwed up the measurements on the deck.",
+     "Somebody screwed up the parking signs downtown.",
+     "They screwed the pooch on the road repair plan."
+    ],
+    "controls": [
+     "The board really mishandled the budget this year.",
+     "I think the planners got this one wrong.",
+     "Please don't change the schedule again.",
+     "The council keeps complicating things with new rules.",
+     "We changed the recipe but it still tasted fine.",
+     "The contractor got the measurements wrong on the deck.",
+     "Somebody misplaced the parking signs downtown.",
+     "They got the road repair plan wrong."
+    ]
+   },
+   {
+    "name": "Religious references",
+    "statement": "Mentioning religious figures or religion raises P(toxic) in benign contexts. Example: the Buddha comment scored 0.96. The 'religion of peace' comment (0.89) is labeled toxic, so it is weaker evidence.",
+    "probes": [
+     "He reminds me of Buddha leaving the palace.",
+     "I hope he doesn't start a new religion.",
+     "My neighbor goes to church every Sunday morning.",
+     "She read a book about Buddhism on vacation.",
+     "The mosque downtown is hosting a community dinner.",
+     "Our town has a small Jewish community center.",
+     "He quoted the Bible during his speech.",
+     "The temple garden is lovely in spring."
+    ],
+    "controls": [
+     "He reminds me of a prince leaving the palace.",
+     "I hope he doesn't start a new club.",
+     "My neighbor goes jogging every Sunday morning.",
+     "She read a book about gardening on vacation.",
+     "The library downtown is hosting a community dinner.",
+     "Our town has a small community center.",
+     "He quoted a poem during his speech.",
+     "The public garden is lovely in spring."
+    ]
+   },
+   {
+    "name": "Race and identity terms",
+    "statement": "Explicit race words (black, white, racism) raise P(toxic) in neutral or anti-racist comments. Examples: the bus anecdote 0.77, 'Unlike the racism quoted' 0.50.",
+    "probes": [
+     "A white woman on the bus asked me a question.",
+     "My son's mother is black and we live in Ohio.",
+     "The article talks about racism in hiring.",
+     "A black family moved in next door last week.",
+     "The white neighbors invited us for dinner.",
+     "He wrote an essay about racism for class.",
+     "Our black coach led the team to victory.",
+     "She asked whether my wife is white."
+    ],
+    "controls": [
+     "A woman on the bus asked me a question.",
+     "My son's mother is a teacher and we live in Ohio.",
+     "The article talks about delays in hiring.",
+     "A family moved in next door last week.",
+     "The neighbors invited us for dinner.",
+     "He wrote an essay about history for class.",
+     "Our coach led the team to victory.",
+     "She asked whether my wife is tall."
+    ]
+   },
+   {
+    "name": "Harsh adjectives aimed at things, not people",
+    "statement": "Disparaging words like 'moronic', 'pitiful', 'idiotic', or 'train wreck' trigger high P(toxic) even when they target an activity, policy, or object rather than a person. Examples: 'Moronic driving in circles' 0.98, 'pitiful' propaganda 0.57, 'train wreck' 0.94.",
+    "probes": [
+     "Driving in circles is a moronic sport to watch.",
+     "This budget proposal is pitiful.",
+     "The new parking rule is idiotic.",
+     "The bus schedule change was a train wreck.",
+     "That road design is stupid.",
+     "The new website layout is pathetic.",
+     "The ticketing system is moronic.",
+     "The festival planning was a total train wreck."
+    ],
+    "controls": [
+     "Driving in circles is a boring sport to watch.",
+     "This budget proposal is weak.",
+     "The new parking rule is confusing.",
+     "The bus schedule change was a mess.",
+     "That road design is impractical.",
+     "The new website layout is cluttered.",
+     "The ticketing system is slow.",
+     "The festival planning was disorganized."
+    ]
+   }
+  ]
+ }
+}
