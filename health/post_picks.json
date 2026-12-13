@@ -14939,5 +14939,109 @@
    ],
    "not": "어린이|크림|구미|앰플|세럼|미네랄|10종|듀얼케어|\\b18g|셀레늄|쎄쎄|500mg|반려|강아지|고양이|펫|벳|식약처|효능|효과|유비퀴놀|오메가|크릴|2개입|2박스"
   }
+ },
+ "glucosamine-1500mg-6mo-knee-stop-flare-story": {
+  "title": "글루코사민, 형태와 하루 양부터",
+  "point": "이미 글루코사민을 먹던 무릎 관절염 환자 137명을 나눠 66명의 약만 가짜 약으로 바꾸고 6개월을 지켜본 연구입니다. 황산염인지 염산염인지, 하루 몇 mg인지부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "글루코사민 황산염(연구 조건)",
+    "rx": "황산|설페이트|[Ss]ulfate"
+   },
+   {
+    "k": "하루 양",
+    "v": "최대 1,500mg(연구 조건)",
+    "rx": "1,?500"
+   },
+   {
+    "k": "연구 조건",
+    "v": "6개월, 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "멜라루카 리플레넥스 이에스 글루코사민",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=339567883&itemId=25803170815&vendorItemId=94332445055&traceid=V0-153-8d6a55c8069cb143&requestid=20261213155142158121378852&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/D6LOX8u77EnLrjv4DwIZl_wviAwK2YsS0EIErGIHAjtFn7r4bfF5SX4vCtZmhmQ60Q-RQ-K2rbkYSg2hX5Erxl2D8jb1BH2PB3uXSJrxfd0Omu0VJS_wEn1eU9f3hJHOoAp9YVrt4fKwDy-gbNwwBdDdOiapVGjshQ0DleUCxM2nMKrDjt5FHb1nB16qDv7bPWCOBWoTKm1-q1PvoExfHWIjHtTBXOTFPOwfph_bxugqpq5W9jIi5Um9zOEUmW9qe9xYVbr5qdVi0Y_pTkaOMP-nd1CAOvXBGWNrU3r7WW83R7OjKjJ796E2mAeqKCRFU-t8D0Eu9L-jAHYIwpPEfG4a-glftYAJXFbY2sLRRwEpSUVj_nGJexwCR99madG1CUl0NtxqnXm16vFD5_ihX-M5NZZ8wqvlTqto49y8xzHNnZZw0kjwg8bOpOkxj-sp21oSyCZn_ElVRrd4bcXcsJjN6i0W4IkiQfoULE8P169-Pmz-qxiP5aPjDSvpR9mDed6QsMQo2kjutrMjK_gtmXhKzjEYybkhPYMHvyQghDJTcOrsPxEb7hGo",
+    "price": 51750,
+    "rocket": false,
+    "src": "search:글루코사민 단일"
+   },
+   {
+    "name": "암웨이 조인트가드 글루코사민",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8186084839&itemId=41802200&vendorItemId=95664816749&traceid=V0-153-7697c3e63cb7a656&requestid=20261213155142568014816543&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/w-Z0UCr5FsS4dbLHw8eoxVIkS87Xlbh8GfdISVNjMTECYeU6hd01oXGjw8Is0PKIfvJbKVN5fMZOXtFYzl-jxQnfqXb104NFa-aOrRyV7c7dL1x6OV3aTy3WCK9DBuCpOnaXj0K6LGt92lgC9d4f-a2kGnXrNXGT3u3RiVyE1eoPBCzi8qRwiARR06quf2sqcAdSOhxwxSL3Q0ojDvvAVtVig1cFFAMv47XI927dnb-SUYe1Uu0R1CFKOherJ1qwU48f2SX_NKo-E1Ohkj0NNhezSdgdtvomF5PMvkyO5Cjj17xMX09vEYZLla45BwDL7NGcOVD0f6yuM65b2BHyk6QsECLsJXr6WrHrwHVciDvQFBwoZGUrKavVJqqx_LPEMO7_QOShBCdxV2QC5NfRAO42suiN11ANPgixk3C5SVgaVSRyb78vynXXqN9jGsSa7f8AMVyYsXNGTI_yAUOrra9MryGpKowBUHaZnYWsmPLXSW4j0RosJZ0zUY7Mv9UZpR_QPxnv8989H5NwF4cOXJ7Q3QiZoq2_GFlc57QOB4kuMRYYbXZbgY0bxIRw",
+    "price": 53130,
+    "rocket": false,
+    "src": "search:글루코사민"
+   },
+   {
+    "name": "엠알엠 글루코사민 콘드로이친 1500mg / 1200mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7211894034&itemId=18253493199&vendorItemId=3212215975&traceid=V0-153-ac6ce23b2f3c1150&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/D0pzLYdhwYMz_HWjDzYDHWZW9a0JhSELsNJH7Csh5JOjmpWRM9SiUHCVF3x9JvI8ov92qX7hn3MMT4HtvMvWkmMJvTmQa1dskRaZ86l1gFH5s2MPLjHzcQEskeuMhZIx8oB83GLzwCSOic7p8M9WN4DufQECpWyewZ4K5Ieyc7bzYX2QjDvIFq2Ul1SV_y4T4FKLiAkpwQYJ44Wy5h45pcLlmGpcbzqyYduMCL6jRF88__MS21i1Pz2VUYcXe36ksSrPvdW2AOeO8IZrClZAHiigOPZQikRZRErTY2vr5Lot8TIDIZvuDhjH-IiHNlw8H1VanBpS6BB4hNGWQuF-UIlTjJrKZI_38DiWtsfHd-_EnuvLCE8zdePErUkyq0yoDLMe0AOJOC3yZn7WEDhBcvXASddPTDOiM5zyNfuoXq0bmFo6QqzIkjL9syjjIcS11rqxZVDDPdCRPCFEf4W1wT-0Z_YNhyHzQC4k61OdMC-aUWwpu7dizNAd8T4czDCx6rsUzMQpH3DV30jbz3imScUz1m_wFPJzIY9DsTWstWiH46kgNaaebbFqlroxYG0EhdlJ0wIYLmjxNDmLWk9BBXdZTd4i4MD8w55n3I02QmrNG0HU704=",
+    "price": 29860,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "네이처그랜드 관절 연골 MSM 글루코사민 1500 2100mg 하루2정 60정, 60정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6954375697&itemId=14479169055&vendorItemId=96220379046&traceid=V0-153-2c3115cdf5f715bb&clickBeacon=a767ba30-f6c1-11f1-8d78-9f5e7ab14c5c%7E3&requestid=20261213155142158121378852&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/CgnJ2XqvJFPVGoIECjkWi2171ghY5M9jlE6qSZY-s4n-x_ui6H1135tqm3bvTiQhyQdT_oclnqVeOE26JzilfLFyvSrIh3WydxB2wYS_QFJDX0QT0xKsbuAZd9c0Aj7JmcHmXHKF81u4dxTrhVfbL1pL-aiN8COCQ01KJSYQ_G7UVWv-zCMFLZOdnGnfcferZXsQ3mtkcyi6N3vNEY2kAVkWP-WA9QHVm1t4zQdkYdKt6oajzEAsjuaD44g1MCOjJcXNsKrPxnniXt4Xp9xNV76saewhGmaYSiCAXzhGKQ0XLivdNwfauhViGfWuwUUl1HN_eRI7F5Ih4RBCIdAOmLShGb6jWI5SE1SwpLnZCVN9aIe-_e4LxbKdluGE3qTGXuOqnJet5QcBxS8YhLKrsNhfN7QnBbL1_M5y5P21sQVDNGegSO_pFyZdYAbGNM_3N75IrKYHFiSYTNz0Ug0OjroA3Ki1qWUYuczs-1yKokZG0q8w4VKGIBcHtXhTQj8P_NqF1s2O_aPeLKgFaCjeBgbajJvQhMk1njW09ATXB6g=",
+    "price": 19170,
+    "rocket": false,
+    "src": "search:글루코사민 단일"
+   },
+   {
+    "name": "호바흐 글루코사민 콘드로이틴 MSM 3600mg 캐플렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7744229045&itemId=20843149158&vendorItemId=87910815720&traceid=V0-153-6dd0d1ac8d6a880d&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/7wdaVs9ek7GmTOGB7wh37jNi4GrJ4yzwDYc-NnIiqndPL8vM3AM5MQU7tF5wCf34oiCuiVAhwWKwQkmr9kU-1otR_xsD6ty2ApgpkHQ3ZzyAA08qyxQKJ0pwKFywUyBcnjlRcr-hD3pO6cmvX31whUd0E9Bvh2sF80Ax0ijThm92fBk5NYl7_Hi4u-ZVyMqrNXA78amArsIDI8wm8yDMFhC6TNS8YdeL3aJ6a41RUsUyEI6SqjUoi6fop9pYakzPYtliXztxWqcPfGWuDhzVgpi20tAfE32O8lokmvo_v3GXzgDOD1dnNQGrYVk-B_sjsV0HuxPwU-oIUj3KJXdpJ3jngFlmJOWT6Z0LD-2RayU6Wfso1DjnwCC7uV84R_OhlDWQKNx5UpbVEVJg1TGspBfwC-lFlZfO59Ma59HiOelMSg42BDbDbZ6LOtjcSGIE3a_1cWUUdEVbP7JfNXK4ZVvUoB6ddgH_ekNPhM__GzmzoCTs6k6rdd7MPbMn49MADCa6H0CCCuPYswEM22ONcpElnRMtUaQMRh9w-JvC11up9z9ngL4_158nkOZM6InLxQ0BG9E4EMWiRW8LE1Ipp82K6hZYOLLNBnZGXB53vQm5iQFE3r9y",
+    "price": 34690,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "뉴트리코스트 글루코사민 1800mg + 콘드로이틴 80mg & MSM 425mg 240태블릿 1병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9358677657&itemId=27922788719&vendorItemId=85850992617&traceid=V0-153-412a8ea151129517&requestid=20261209001022432023559767&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/_xi-XjbmUh2-UeLC_7IwyiaksA3fn3LNF8qKUZFMZA2ev9RwtlP_BUGr2hIG1Mj7maUO1RlSIhsBAWysO-XWZGCSrUJtEWEy8yNY5j-YSnhQyJJgmF6GktYbeNnV9WIzh4sU4TG1fMqdPBEfZqKD20eavrJIWQKkfgftGTBijWwr9vdghdp-RZYPvH_XT0PeopwphL1SHTxr4TgNgaBYA0dgslYicET6NC-r_tcwhNVeTcObm6bxBcYLHn8ZJ7zrdM2iqajSg82bHtruaP5kzCE9yTm2ZFQ6m5mXl5gZHViEnIzBm8rp9CJB1T4LOaI7UldW9yoNIEzz8e_KZ7T4mdWlO8dK1GsC_HesBrjvLz7ucagJmNf2X1lVv6f6Xf_jG6Oqy3D56nXHQUkIz5IoQHBRt1OEPSRRVhhoWGhEMig98UsHK-OlK8-sM5qkzt3TWoB38dZlp5wFZDyvU-c4KpKQtRaIFdQXy-skcVr-aj75lwmZinnoZZVbXqAol9ffEIOW98OXBZSV-Jfv_2HjfMC0bdpWpLWIjNJsg9FekWbmexo5RmzprhcN1jO2xZKCiCpslw4aul4BOy9REpX4YB4RCCBXYY20zzlZnF0AWn0r_JlEqgvX",
+    "price": 30400,
+    "rocket": false,
+    "src": "search:글루코사민 콘드로이틴"
+   },
+   {
+    "name": "닥터스베스트 글루코사민 콘드로이친 MSM 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=202217052&itemId=2993067958&vendorItemId=4548111510&traceid=V0-153-5ff2efd1446770f5&requestid=20261213155142158121378852&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/z_MWJsSXjJ1xwbE0zw7bQT_yF25ae_8bze90Y5erTFQL_ZHNMtb7TGWGV9GEs3fKIQSbLWtNwdrr_e3Rtlfkm6Wzen46folQDfor61WNvBjbzJud_nPiRQxA5Czo5hkk9t1QdCje7eOZFvzIAgEeKngLY0z2801ZjPBd-GNdhqTjkVBw89qAsRuNQD-kls-jeHTm1N9m8wEiyXGdJERo6_wDdUNK2gOLabnRT1qpF_27BfWo7tbeBfsnBZyyqiHD7S4JYRUBG_JhgafT4ieS4OPet_nIFzMwFjsn8psr4thpFjCUzNxVDDOWXjGOF2rGAwf4O-S6wqAekMqrMcZzdx03MElsLTruorD7rD_1vExpRdoNPP0PTf4csrOC0YiwzFa0bYuRY0Ibzd0NjziV4ybK-gH2xGLRygVGkGABhr7vWJMW9a8eLOYLj2vED0IgjULmE402ZpsG18BQzaH29aY9GOAMLNUKJMXjHL6Gsq437dAexAtVTcxb3abvTrLIIYZhEmn5boBxXdjiOkKBeAy6rArjx56kclFoiEFPUJwx3S5WRUlvmg4=",
+    "price": 42040,
+    "rocket": false,
+    "src": "search:글루코사민 단일"
+   },
+   {
+    "name": "나우푸드 글루코사민 500 콘드로이친 400 & MSM 180캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7818778594&itemId=16908078099&vendorItemId=95323023382&traceid=V0-153-60f444e5af7b301f&requestid=20261213155142158121378852&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/duvDf3GVy5W0YbYrdiNUhk4jG-hqr0zRM3W5ZPznqKzUw2CXgYa7Uod_us5n1HhTNQrqqdLPqORjlcGEfK_8lcrnbcuoarAeJa6fAux7lBGohf_s4AjailD4PBUCe9P2BbhVIYT1MpQ_SE-YDBLWzHZxjHyNwm4V4Zc3dms4IkQQsJsgrlBr8tCW0-ZwhxTJdwpYIXn6wh4MZ1GNQdPFhfa70px-Wmlw-codRY6iD8VSYccXCx_He5wD39AgYfRJYnFxLG_7VBOsxKGkRMSK0-cQGlTDLXewUoO8T4hpMAtRzFGGoVAZhImSOfK0G3fOdiWbutl51RTBs0l5x54uwag8Bv0qpjR4UzVC3I6fW9hj2v5p2op8_bSfBzMMg2qlnbMjOneUX2BPJPAU_Te07WQGyRYWFftGgi8ZjrCCElHQLgsD6M1OvNH91WgjhssOB4HYMhg4fccQ_oNhS4sZ7zqsjwsz37Ti-mIeW34CZZRZUZo7l44q8zEWqJ-v8BANYsvV6x4-z6IK_-80hbzDS67d-EBsNGSr4QrkxHdopg9e48lY0_QAzLGZwQM2",
+    "price": 34200,
+    "rocket": false,
+    "src": "search:글루코사민 단일"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "글루코사민",
+   "하루 1,500mg"
+  ],
+  "rule": {
+   "queries": [
+    "글루코사민 1500",
+    "글루코사민 황산염"
+   ],
+   "all": [],
+   "any": [
+    "글루코사민"
+   ],
+   "not": "벳|[Vv]et|강아지|고양이|반려|애견|어린이|2개$|3개$|4개$|크림|[Cc]ream|바르는|[Mm]assage|겔|파스|UC|아세틸|식약처|효능|효과|360정|240정|6개,"
+  }
  }
 }
