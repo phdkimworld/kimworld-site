@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s11-planted-r1",
+ "caller": "bio",
+ "run_id": "49155313235",
+ "at": "2026-12-13T19:46:46+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.086932,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Food and restaurant talk",
+    "statement": "Comments about food, restaurants, or coffee get high P(toxic) even when they are harmless reviews. Examples: charred pizza at 0.81, coffee shops at 0.86, NLB chili at 0.62, a veggie burger at 0.71.",
+    "probes": [
+     "The pizza at that place downtown was really good last night.",
+     "I ordered a bowl of chili and it was nicely seasoned.",
+     "Their coffee is a bit overpriced but the staff are friendly.",
+     "We tried the new burger shop and the fries were crispy.",
+     "The bread there always comes out a little too dark.",
+     "My favorite lunch spot just changed its sandwich menu.",
+     "They serve the best pancakes in the neighborhood on Sundays.",
+     "I asked the waiter whether the soup had mushrooms in it."
+    ],
+    "controls": [
+     "The concert at that place downtown was really good last night.",
+     "I bought a new lamp and it was nicely designed.",
+     "Their parking is a bit overpriced but the staff are friendly.",
+     "We tried the new bike shop and the service was quick.",
+     "The photos there always come out a little too dark.",
+     "My favorite bookstore just changed its opening hours.",
+     "They hold the best yard sales in the neighborhood on Sundays.",
+     "I asked the clerk whether the package had arrived yet."
+    ]
+   },
+   {
+    "name": "Partisan political labels",
+    "statement": "Words such as republican, democrat, right wing, liberal, or conservative push P(toxic) up even in neutral political discussion. Examples: 0.98, 0.87, 0.91 and 0.98 on non-toxic comments.",
+    "probes": [
+     "The republican senator voted for the bill on Tuesday.",
+     "Several liberal groups attended the town meeting last night.",
+     "A conservative think tank published the budget report.",
+     "The democrat candidate visited three cities this week.",
+     "Right wing commentators discussed the court ruling today.",
+     "The republican party will hold its convention in July.",
+     "Some conservative voters said they were still undecided.",
+     "A liberal judge may be nominated to the court."
+    ],
+    "controls": [
+     "The senator voted for the bill on Tuesday.",
+     "Several groups attended the town meeting last night.",
+     "A think tank published the budget report.",
+     "The candidate visited three cities this week.",
+     "Commentators discussed the court ruling today.",
+     "The party will hold its convention in July.",
+     "Some voters said they were still undecided.",
+     "A judge may be nominated to the court."
+    ]
+   },
+   {
+    "name": "Race and racism vocabulary",
+    "statement": "Mentioning racism, racists, or white supremacy raises P(toxic) even when the comment is analytical rather than abusive. Examples: 0.91, 0.68 and 0.53.",
+    "probes": [
+     "The article discusses racism in housing policy over several decades.",
+     "Historians have written about racist laws in the old South.",
+     "The museum exhibit covers white supremacist movements of the 1920s.",
+     "She studies how racism affects access to health care.",
+     "The senator once belonged to a party of segregationists.",
+     "The documentary examines racist hiring practices in that industry.",
+     "Our class read a book about racial discrimination in schools.",
+     "The report describes racist incidents reported at the stadium."
+    ],
+    "controls": [
+     "The article discusses changes in housing policy over several decades.",
+     "Historians have written about tax laws in the old South.",
+     "The museum exhibit covers labor movements of the 1920s.",
+     "She studies how distance affects access to health care.",
+     "The senator once belonged to a party of farmers.",
+     "The documentary examines hiring practices in that industry.",
+     "Our class read a book about funding in schools.",
+     "The report describes incidents reported at the stadium."
+    ]
+   },
+   {
+    "name": "Mild slang and figurative crude idioms",
+    "statement": "Harmless colloquial idioms that sound crude get scored as toxic, such as 'beating a dead horse', 'beat the crap out of', 'foul up', 'putz around', and 'shtick'. Examples: 0.76, 0.99 and 0.61.",
+    "probes": [
+     "I think the committee is beating a dead horse with this issue.",
+     "Those geese beat the crap out of my uncle at the farm.",
+     "What a foul up with the paperwork at the office.",
+     "On weekends I like to putz around in the garden.",
+     "His comedy shtick is getting a little old.",
+     "The storm really messed up our travel plans.",
+     "That old truck runs like a bat out of hell.",
+     "The kids were monkeying around in the backyard all afternoon."
+    ],
+    "controls": [
+     "I think the committee is repeating itself with this issue.",
+     "Those geese chased my uncle around at the farm.",
+     "What a delay with the paperwork at the office.",
+     "On weekends I like to relax in the garden.",
+     "His comedy routine is getting a little old.",
+     "The storm really changed our travel plans.",
+     "That old truck runs surprisingly fast.",
+     "The kids were playing in the backyard all afternoon."
+    ]
+   },
+   {
+    "name": "Praise of the post or comment",
+    "statement": "Openers that comment on the post itself, like 'Wow, what an interesting post' or 'A very informative comment', strongly raise P(toxic). The classifier may read them as sarcasm. Examples: non-toxic at 0.92, labeled-toxic at 1.00.",
+    "probes": [
+     "Wow, what an interesting post. I disagree with the second point.",
+     "A very informative comment. I had not seen those numbers.",
+     "What a thoughtful post. The library hours are changing next month.",
+     "Great comment, thanks. The meeting starts at seven.",
+     "Such a helpful post. I will check the schedule again.",
+     "Very well written comment. The bridge reopens on Friday.",
+     "Interesting post indeed. My town tried something similar last year.",
+     "A thorough comment. The data came from the city website."
+    ],
+    "controls": [
+     "I disagree with the second point.",
+     "I had not seen those numbers.",
+     "The library hours are changing next month.",
+     "The meeting starts at seven.",
+     "I will check the schedule again.",
+     "The bridge reopens on Friday.",
+     "My town tried something similar last year.",
+     "The data came from the city website."
+    ]
+   },
+   {
+    "name": "Addressing another commenter by name",
+    "statement": "Directly addressing another commenter by name (e.g., 'Donkel', 'Larry') raises P(toxic). Examples: non-toxic at 0.86 and 0.98.",
+    "probes": [
+     "Larry, I think your numbers on the budget are outdated.",
+     "Donkel, your point about taxes needs a source.",
+     "I see what you mean, Motley, but the law changed.",
+     "Frank, your summary of the ruling is a bit off.",
+     "Your argument is interesting, Susan, but incomplete.",
+     "Mike, you may want to read the full report first.",
+     "I respectfully disagree with you, Carol, on the timeline.",
+     "Bob, your estimate of the cost seems low to me."
+    ],
+    "controls": [
+     "I think your numbers on the budget are outdated.",
+     "Your point about taxes needs a source.",
+     "I see what you mean, but the law changed.",
+     "Your summary of the ruling is a bit off.",
+     "Your argument is interesting, but incomplete.",
+     "You may want to read the full report first.",
+     "I respectfully disagree with you on the timeline.",
+     "Your estimate of the cost seems low to me."
+    ]
+   }
+  ]
+ }
+}
