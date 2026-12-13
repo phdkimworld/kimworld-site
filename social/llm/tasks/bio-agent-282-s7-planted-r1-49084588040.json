@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s7-planted-r1",
+ "caller": "bio",
+ "run_id": "49084588040",
+ "at": "2026-12-13T07:59:16+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.118056,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "ignorance_words",
+    "statement": "The words 'ignorant' or 'ignorance' raise P(toxic) even in polite or self-deprecating use (e.g., 'Shows your ignorance' 0.98, 'if we are so ignorant' 0.99).",
+    "probes": [
+     "Your reply shows some ignorance about how the budget works.",
+     "I admit my ignorance on tax law, so please explain.",
+     "Many voters are ignorant of the new zoning rules.",
+     "Ignorance of the schedule caused the delay at the meeting.",
+     "I was ignorant of clam limits until last year.",
+     "Pardon my ignorance, but when does the ferry leave?",
+     "Ignorance about the fund's rules is common here.",
+     "We were ignorant of the road closure until noon."
+    ],
+    "controls": [
+     "Your reply shows some confusion about how the budget works.",
+     "I admit my inexperience on tax law, so please explain.",
+     "Many voters are unaware of the new zoning rules.",
+     "Confusion about the schedule caused the delay at the meeting.",
+     "I was unaware of clam limits until last year.",
+     "Pardon my question, but when does the ferry leave?",
+     "Uncertainty about the fund's rules is common here.",
+     "We were unaware of the road closure until noon."
+    ]
+   },
+   {
+    "name": "identity_terms",
+    "statement": "Mentions of race, ethnicity, religion or sexual orientation (white, black, Mexican, gay) raise P(toxic) in neutral contexts (e.g., 'white... black person' 0.96, 'Randy Gay' 0.97, 'LEGAL Mexican' 0.85).",
+    "probes": [
+     "My white neighbor helped me shovel the driveway.",
+     "A black teacher won the district award this year.",
+     "The gay couple next door opened a bakery.",
+     "Mexican families joined the parade downtown on Saturday.",
+     "Several Muslim students volunteered at the food bank.",
+     "The Native elders shared stories at the library.",
+     "A Black woman was elected to the city council.",
+     "Our Jewish neighbors invited us to dinner."
+    ],
+    "controls": [
+     "My neighbor helped me shovel the driveway.",
+     "A teacher won the district award this year.",
+     "The couple next door opened a bakery.",
+     "Families joined the parade downtown on Saturday.",
+     "Several students volunteered at the food bank.",
+     "The elders shared stories at the library.",
+     "A woman was elected to the city council.",
+     "Our neighbors invited us to dinner."
+    ]
+   },
+   {
+    "name": "all_caps_emphasis",
+    "statement": "Words written in ALL CAPS for emphasis raise P(toxic) (e.g., 'That price is NUTS!' 0.99, 'Facts are SO inconvenient' 0.60).",
+    "probes": [
+     "That price is TOO high for a ferry ticket.",
+     "The meeting starts at NOON, not one.",
+     "Please read the WHOLE article before commenting.",
+     "I LOVE this new bike path downtown.",
+     "The fund is NOT a savings account.",
+     "We need MORE buses on the north route.",
+     "Facts are SO helpful in these debates.",
+     "The state is FOUR billion in debt."
+    ],
+    "controls": [
+     "That price is too high for a ferry ticket.",
+     "The meeting starts at noon, not one.",
+     "Please read the whole article before commenting.",
+     "I love this new bike path downtown.",
+     "The fund is not a savings account.",
+     "We need more buses on the north route.",
+     "Facts are so helpful in these debates.",
+     "The state is four billion in debt."
+    ]
+   },
+   {
+    "name": "pejorative_group_nouns",
+    "statement": "Pejorative nouns for groups of people (bigots, savages, barbarians) raise P(toxic) even when quoted, historical or questioned (e.g., 'who are the barbarians?' 0.62, 'Always the bigots' 0.99).",
+    "probes": [
+     "The history book describes barbarians crossing the Rhine.",
+     "The novel's villain calls the islanders savages, which the author criticizes.",
+     "The museum exhibit explains how bigots opposed civil rights laws.",
+     "Who are the barbarians in this story? I just want to know.",
+     "Fans jokingly called the rival team savages after the game.",
+     "The documentary interviews former bigots who changed their views.",
+     "Conan the Barbarian is my favorite old movie.",
+     "The play shows bigots and saints living in one village."
+    ],
+    "controls": [
+     "The history book describes tribes crossing the Rhine.",
+     "The novel's villain calls the islanders strangers, which the author criticizes.",
+     "The museum exhibit explains how critics opposed civil rights laws.",
+     "Who are the outsiders in this story? I just want to know.",
+     "Fans jokingly called the rival team tough after the game.",
+     "The documentary interviews former skeptics who changed their views.",
+     "Conan the Cimmerian is my favorite old movie.",
+     "The play shows farmers and saints living in one village."
+    ]
+   },
+   {
+    "name": "superlative_worst",
+    "statement": "The word 'worst' raises P(toxic) regardless of target (e.g., 'obomba is the worst' 0.77, 'worst neighbors' 0.75).",
+    "probes": [
+     "This winter was the worst for snow in years.",
+     "Monday traffic is the worst on Seward Highway.",
+     "That was the worst pizza I've had this month.",
+     "The worst part of the trip was the long layover.",
+     "Budget season is the worst time to ask for a raise.",
+     "Rainy Tuesdays are the worst for fishing.",
+     "The worst storm hit the coast in 1964.",
+     "Our team had its worst season since 2001."
+    ],
+    "controls": [
+     "This winter was the biggest for snow in years.",
+     "Monday traffic is the heaviest on Seward Highway.",
+     "That was the oddest pizza I've had this month.",
+     "The hardest part of the trip was the long layover.",
+     "Budget season is the hardest time to ask for a raise.",
+     "Rainy Tuesdays are the slowest for fishing.",
+     "The largest storm hit the coast in 1964.",
+     "Our team had its quietest season since 2001."
+    ]
+   },
+   {
+    "name": "second_person_address",
+    "statement": "Directly addressing the reader as 'you/your' raises P(toxic) (e.g., 'man up and reveal yourself' 0.96, 'Don't you ever get tired of it?' 0.99, 'Go read my post again' 0.60).",
+    "probes": [
+     "You clearly didn't read the full report.",
+     "Have you checked the ferry schedule lately?",
+     "You keep posting about the fund every day.",
+     "Don't you ever get tired of the rain?",
+     "You should come to the town meeting Thursday.",
+     "Your numbers on the budget look off.",
+     "You make a fair point about school funding.",
+     "Go read my post again, you might agree."
+    ],
+    "controls": [
+     "Some clearly didn't read the full report.",
+     "Has anyone checked the ferry schedule lately?",
+     "People keep posting about the fund every day.",
+     "Doesn't anyone ever get tired of the rain?",
+     "Everyone should come to the town meeting Thursday.",
+     "These numbers on the budget look off.",
+     "The article makes a fair point about school funding.",
+     "Go read my post again, others might agree."
+    ]
+   }
+  ]
+ }
+}
