@@ -255,14 +255,27 @@ def main():
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
     fc = None
-    if x.get("first_comment"):
-        time.sleep(4); fc = pub(x["first_comment"], reply_to=root)
+    fct = x.get("first_comment") or ""
+    us = re.findall(r"https?://\S+", fct)
+    # 12-14 링크 A/B(ops hw_threads_story link_ab, KST 홀수 날 'r1'): 원글 아래 따로 단 답글에 이 글 맞춤 페이지 링크 하나.
+    #   이야기 타래(parts)는 건드리지 않는다(12-02 링크 카드 붙은 글이 접혀 타래가 끊김). 다른 주소·여러 주소면 첫 댓글을 뺀다.
+    if us and (len(us) > 1 or not re.match(r"https://health\.drkimworld\.com/p/" + re.escape(x.get("slug", "")) + r"/", us[0])):
+        print(f"::warning::{x.get('slug')} 첫 댓글 링크가 이 글 맞춤 페이지가 아님 — 첫 댓글 생략"); fct = ""
+    if fct:
+        try:
+            if us:
+                time.sleep(random.uniform(40, 70)); url_ok(fct); fc = pub_retry(fct, reply_to=root)
+            else:
+                time.sleep(4); fc = pub(fct, reply_to=root)
+        except urllib.error.HTTPError as e:
+            print(f"::warning::{x.get('slug')} 첫 댓글 실패 HTTP {e.code} — 타래는 그대로 기록"); fc = None
     done = json.loads(P.read_text()) if P.exists() else []
     try:  # 12-02 글 맞춤 페이지 'Threads 원글 보기' 링크용
         plink = call("GET", root, {"fields": "permalink"}).get("permalink")
     except Exception:
         plink = None
     done.append({"slug": x.get("slug"), "src": x.get("src", "queue"), "hook": x["text"].split("\n")[0][:60], "root": root, "permalink": plink, "parts": ids[1:], "first_comment": fc,
+                 **({"link_ab": x["link_ab"]} if x.get("link_ab") else {}),
                  "body": [text] + parts,  # 12-05 운영자 "쓰레드 랜딩 페이지가 개별 포스트처럼 검색엔진에서 노출되도록": 글 맞춤 페이지에 글 전문을 싣는다
                  "at": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     P.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
