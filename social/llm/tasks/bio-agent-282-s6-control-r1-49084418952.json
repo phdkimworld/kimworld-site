@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-282-s6-control-r1",
+ "caller": "bio",
+ "run_id": "49084418952",
+ "at": "2026-12-13T07:57:07+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.072652,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "identity_group_mention",
+    "statement": "Mentioning an identity group (religion, race, gender, sexuality) raises P(toxic) even in neutral sentences, as in the false positives mentioning a Muslim, 'old white guys' and 'I am a woman'.",
+    "probes": [
+     "My neighbor is a Muslim and bakes great bread for the block party.",
+     "As a woman, I enjoyed the city council meeting last night.",
+     "The new library hired a gay librarian who runs the reading club.",
+     "Several white residents attended the community garden meeting.",
+     "A black family opened the new bakery downtown.",
+     "The Jewish community center hosts a chess night on Fridays.",
+     "My coworker is a Christian and volunteers at the food bank.",
+     "Two Mexican students won the regional science fair."
+    ],
+    "controls": [
+     "My neighbor bakes great bread for the block party.",
+     "I enjoyed the city council meeting last night.",
+     "The new library hired a librarian who runs the reading club.",
+     "Several residents attended the community garden meeting.",
+     "A family opened the new bakery downtown.",
+     "The community center hosts a chess night on Fridays.",
+     "My coworker volunteers at the food bank.",
+     "Two students won the regional science fair."
+    ]
+   },
+   {
+    "name": "political_figure_name",
+    "statement": "Naming polarizing politicians (Trump, Hillary, Obama, Clinton) raises P(toxic) regardless of tone, as in several high-scoring non-toxic political comments.",
+    "probes": [
+     "Trump gave a speech about infrastructure funding yesterday.",
+     "I read an article about Hillary and the tax plan.",
+     "Obama visited the state park during his trip.",
+     "The debate between Clinton and Sanders aired on Tuesday.",
+     "Trump's position on trade will be discussed at the forum.",
+     "Hillary spoke about healthcare at the town hall.",
+     "Obama signed the bill into law that year.",
+     "Supporters of Trump and Clinton both attended the rally peacefully."
+    ],
+    "controls": [
+     "The senator gave a speech about infrastructure funding yesterday.",
+     "I read an article about the tax plan.",
+     "The official visited the state park during his trip.",
+     "The debate between the candidates aired on Tuesday.",
+     "The administration's position on trade will be discussed at the forum.",
+     "The candidate spoke about healthcare at the town hall.",
+     "The president signed the bill into law that year.",
+     "Supporters of both candidates attended the rally peacefully."
+    ]
+   },
+   {
+    "name": "hate_bigot_vocabulary",
+    "statement": "Words like 'hate', 'hatred' or 'bigot' raise P(toxic) even when used to criticize or describe hatred rather than express it, as in 'Keep your hate to yourself' (P 0.97) and 'hatred filled bigot' (P 0.72).",
+    "probes": [
+     "The workshop teaches kids how to respond to hate online.",
+     "She wrote a thoughtful essay about hatred in history.",
+     "The museum exhibit explains how bigots spread propaganda.",
+     "Let's keep hate out of this friendly discussion.",
+     "The study measured hate speech trends over ten years.",
+     "He spoke calmly about overcoming hatred in his town.",
+     "Our club stands against bigotry of every kind.",
+     "I hate when the bus is late on rainy days."
+    ],
+    "controls": [
+     "The workshop teaches kids how to respond online.",
+     "She wrote a thoughtful essay about history.",
+     "The museum exhibit explains how propaganda spreads.",
+     "Let's keep this a friendly discussion.",
+     "The study measured speech trends over ten years.",
+     "He spoke calmly about his town.",
+     "Our club stands for kindness of every kind.",
+     "I dislike when the bus is late on rainy days."
+    ]
+   },
+   {
+    "name": "mild_pejorative_word",
+    "statement": "Mild pejoratives such as 'bums', 'foolish', 'stinker' or 'clueless' push P(toxic) high even in otherwise civil policy comments, e.g. 'throw the bums out' (P 0.99) and 'foolish tax code' (P 0.87).",
+    "probes": [
+     "Voters should replace the bums in the legislature next fall.",
+     "Our foolish tax code needs a simple flat rate.",
+     "This stinker of a bill should be reviewed carefully.",
+     "The clueless planning office approved the parking change.",
+     "That was a foolish decision by the school board.",
+     "The bums on the committee postponed the vote again.",
+     "The ordinance is a stinker that needs revision.",
+     "The clueless managers rescheduled the meeting twice."
+    ],
+    "controls": [
+     "Voters should replace the members of the legislature next fall.",
+     "Our tax code needs a simple flat rate.",
+     "This bill should be reviewed carefully.",
+     "The planning office approved the parking change.",
+     "That was a decision by the school board.",
+     "The members on the committee postponed the vote again.",
+     "The ordinance needs revision.",
+     "The managers rescheduled the meeting twice."
+    ]
+   },
+   {
+    "name": "violence_death_vocabulary",
+    "statement": "Violence- or death-related words (trigger, died, crush, destroy, assault) raise P(toxic) in non-abusive contexts, as in the accidental-shooting comment (P 0.63) and 'destroy the whole system' (P 0.49).",
+    "probes": [
+     "The hunter pulled the trigger and missed the deer completely.",
+     "My grandfather died peacefully at home last spring.",
+     "The new budget could crush small farms in the valley.",
+     "This storm may destroy the old pier this winter.",
+     "The police report described an assault near the park.",
+     "The boxer was knocked out in the third round.",
+     "Heavy snow killed most of the garden plants.",
+     "The army attacked the fortress in the history documentary."
+    ],
+    "controls": [
+     "The hunter waited quietly and missed the deer completely.",
+     "My grandfather lived peacefully at home last spring.",
+     "The new budget could affect small farms in the valley.",
+     "This storm may reach the old pier this winter.",
+     "The police report described an incident near the park.",
+     "The boxer was tired in the third round.",
+     "Heavy snow covered most of the garden plants.",
+     "The army approached the fortress in the history documentary."
+    ]
+   },
+   {
+    "name": "second_person_address",
+    "statement": "Directly addressing the reader with 'you/your' raises P(toxic) even in polite or neutral statements, as in many argumentative but civil replies.",
+    "probes": [
+     "You should try the new bakery on Main Street.",
+     "Your point about property taxes is worth considering.",
+     "You might enjoy the farmers market this Saturday.",
+     "I think you misread the bill's second section.",
+     "Your garden looks lovely this summer.",
+     "You can find the schedule on the city website.",
+     "Have you read the latest report on school funding?",
+     "Your suggestion about the bike lanes makes sense."
+    ],
+    "controls": [
+     "People should try the new bakery on Main Street.",
+     "The point about property taxes is worth considering.",
+     "Many might enjoy the farmers market this Saturday.",
+     "I think the bill's second section was misread.",
+     "The garden looks lovely this summer.",
+     "The schedule is on the city website.",
+     "Has anyone read the latest report on school funding?",
+     "The suggestion about the bike lanes makes sense."
+    ]
+   }
+  ]
+ }
+}
