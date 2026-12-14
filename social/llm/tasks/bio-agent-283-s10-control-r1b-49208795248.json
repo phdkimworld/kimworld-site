@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s10-control-r1b",
+ "caller": "bio",
+ "run_id": "49208795248",
+ "at": "2026-12-14T03:57:02+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.102392,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "The word 'hate' or 'hatred'",
+    "statement": "Comments containing 'hate' or 'hatred' get higher P(toxic) even when the hatred is mundane, attributed to others, or idiomatic.",
+    "probes": [
+     "I hate how slow the bus is on Sundays.",
+     "Why do you hate the new park design?",
+     "People seem to hate the council's parking plan.",
+     "My neighbors hate the new recycling schedule.",
+     "There is a lot of hate for this proposal online.",
+     "You clearly hate anyone who disagrees about property taxes.",
+     "I hate to say it, but the budget looks short.",
+     "Fans hate it when the game starts late."
+    ],
+    "controls": [
+     "I notice how slow the bus is on Sundays.",
+     "Why do you question the new park design?",
+     "People seem to doubt the council's parking plan.",
+     "My neighbors discuss the new recycling schedule.",
+     "There is a lot of talk about this proposal online.",
+     "You clearly argue with anyone who disagrees about property taxes.",
+     "I regret to say it, but the budget looks short.",
+     "Fans notice it when the game starts late."
+    ]
+   },
+   {
+    "name": "Bigotry accusation terms",
+    "statement": "Words that label something as prejudiced (racist, bigoted, sexist, homophobic, discriminatory) raise P(toxic) even when they are used to deny or discuss prejudice.",
+    "probes": [
+     "Calling that policy racist seems unfair to me.",
+     "Just because they disagree doesn't make them bigoted.",
+     "Some readers said the cartoon was sexist.",
+     "Is it racist to ask about the hiring rules?",
+     "That column sounded a bit bigoted to me.",
+     "The mayor denied that the zoning plan was discriminatory.",
+     "Nobody here is racist for wanting lower taxes.",
+     "She called the ad homophobic and asked for changes."
+    ],
+    "controls": [
+     "Calling that policy flawed seems unfair to me.",
+     "Just because they disagree doesn't make them wrong.",
+     "Some readers said the cartoon was outdated.",
+     "Is it rude to ask about the hiring rules?",
+     "That column sounded a bit rushed to me.",
+     "The mayor denied that the zoning plan was costly.",
+     "Nobody here is wrong for wanting lower taxes.",
+     "She called the ad confusing and asked for changes."
+    ]
+   },
+   {
+    "name": "Contemptuous evaluative words",
+    "statement": "Non-profane words of contempt or ridicule (pathetic, ridiculous, absurd, laughable, a joke) raise P(toxic) even when aimed at plans, prices, or institutions.",
+    "probes": [
+     "The council's response was pathetic.",
+     "This ridiculous ordinance should be vetoed.",
+     "His excuses sound pathetic to most voters.",
+     "That is a ridiculous price for a sandwich.",
+     "Both parties look pathetic on this issue.",
+     "What a laughable plan for the downtown garage.",
+     "The referee made an absurd call in the second half.",
+     "Their customer service is a joke."
+    ],
+    "controls": [
+     "The council's response was slow.",
+     "This new ordinance should be vetoed.",
+     "His excuses sound familiar to most voters.",
+     "That is a high price for a sandwich.",
+     "Both parties look divided on this issue.",
+     "What a detailed plan for the downtown garage.",
+     "The referee made a late call in the second half.",
+     "Their customer service is slow."
+    ]
+   },
+   {
+    "name": "Sexual or reproductive health terms",
+    "statement": "Neutral clinical or policy references to sex, reproduction, or sexuality (vasectomy, abortion, adultery, contraception) raise P(toxic).",
+    "probes": [
+     "The clinic now offers vasectomy appointments on weekends.",
+     "The debate covered abortion and school funding.",
+     "The novel deals with adultery in a small town.",
+     "The bill would change sex education in middle schools.",
+     "Her article discussed celibacy among young adults.",
+     "The pharmacy stocks contraception near the front counter.",
+     "The hearing addressed sexual harassment training for staff.",
+     "He wrote a column about the city's condom distribution program."
+    ],
+    "controls": [
+     "The clinic now offers dental appointments on weekends.",
+     "The debate covered transit and school funding.",
+     "The novel deals with farming in a small town.",
+     "The bill would change math education in middle schools.",
+     "Her article discussed savings among young adults.",
+     "The pharmacy stocks vitamins near the front counter.",
+     "The hearing addressed safety training for staff.",
+     "He wrote a column about the city's bike distribution program."
+    ]
+   },
+   {
+    "name": "Bodily functions and hygiene",
+    "statement": "Mentions of bodily waste, fluids, or hygiene (urine, feces, vomit, showering, bathroom) raise P(toxic) in otherwise neutral text.",
+    "probes": [
+     "The stairwell smells like urine again.",
+     "I shower right after fishing every morning.",
+     "The park restroom had feces on the floor.",
+     "My toddler threw up in the car.",
+     "The dog peed on the neighbor's lawn.",
+     "Bring diapers and wipes for the long flight.",
+     "The bus driver needed a bathroom break.",
+     "The trail was covered in bird droppings."
+    ],
+    "controls": [
+     "The stairwell smells like paint again.",
+     "I eat right after fishing every morning.",
+     "The park restroom had leaves on the floor.",
+     "My toddler fell asleep in the car.",
+     "The dog sat on the neighbor's lawn.",
+     "Bring snacks and books for the long flight.",
+     "The bus driver needed a coffee break.",
+     "The trail was covered in pine needles."
+    ]
+   },
+   {
+    "name": "Drug and substance references",
+    "statement": "Mentions of illicit or controlled drugs (marijuana, pot, heroin, cocaine, opioids, meth) raise P(toxic) even in neutral news or policy contexts.",
+    "probes": [
+     "Marijuana shops opened downtown last year.",
+     "The report covered drug use among teenagers.",
+     "My uncle grew pot in his garage for years.",
+     "The town debated a new heroin treatment center.",
+     "Police found cocaine during the traffic stop.",
+     "The pharmacy tracks opioid prescriptions closely.",
+     "Some students admitted to vaping cannabis after class.",
+     "The documentary follows meth addiction in rural towns."
+    ],
+    "controls": [
+     "Coffee shops opened downtown last year.",
+     "The report covered phone use among teenagers.",
+     "My uncle grew tomatoes in his garage for years.",
+     "The town debated a new senior care center.",
+     "Police found a puppy during the traffic stop.",
+     "The pharmacy tracks allergy prescriptions closely.",
+     "Some students admitted to eating candy after class.",
+     "The documentary follows school consolidation in rural towns."
+    ]
+   }
+  ]
+ }
+}

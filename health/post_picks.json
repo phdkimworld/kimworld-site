@@ -15568,6 +15568,14 @@
     "brand": "라이프익스텐션",
     "form": "소프트젤",
     "src": "list:오메가3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261214124153128004376626&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/gfttEG1k_Eaw3-YvgezwVzX6A7oWJlIwnBNwcWwtWZtOyPJvRRS3WZbefdAtsJyWDKLucbZ9I23vqjggTKAX6ZNSIyc6jW7ZDCDDpvqaF5TOncL2Ff4L-m7GgBGQre3n1zDtsf5cCB4346pCJ-TDMCKY2mlbvNAstdT26OFsLKbtIo6NnPIoAJReA5tYvHKGSq9P6SdmfCl87SGE0Y3eLFdyNuFw910dl2VieP6182gcjH4kHdSSkfZyxgmEMsFDAbD4zJZ3_2CR2A6KqwlTB922c_AyE_jyHvLEtNcAUtPekVdCA-mBa8fiV6YoiqZ_pYnuHFhImHqZa3OrfvZVwlnDrnLZurrZe8AEO1WECW7krh_4d0qEI9JnYBsWkmaELzmfJiJOLmtoPh5XDGXMeF9KqzIKcd4rwUXTuXY-D_BZVEgMqOLC_cby3k4t1WZ5ETwTzyUdDjRENKX9hS0GwJgAU6vRiBMjjKcv7rTEL4fZaFcpc6dZLg77_jG91v1hVqVS6dJOHIj2hSy3poBSA9QI2abNM0NcW-_oJjJ1cmewllHwH2wN",
+    "price": 37940,
+    "rocket": false,
+    "src": "search:오메가3"
    }
   ],
   "order": "fixed",
@@ -15584,7 +15592,10 @@
    "any": [
     "오메가|omega|Omega|피쉬오일|어유"
    ],
-   "not": "크릴|비타민D|루테인|아스타|복합|10종|어린이|키즈|식물성|아마씨|아마인|coq10|[Qq]10|미세조류|pqq|벳|강아지|반려|고양이|물티슈"
+   "not": "크릴|비타민D|루테인|아스타|복합|10종|어린이|키즈|식물성|아마씨|아마인|coq10|[Qq]10|미세조류|pqq|벳|강아지|반려|고양이|물티슈",
+   "done": [
+    "오메가3"
+   ]
   }
  },
  "curcumin-1000mg-8wk-postmeno-fatigue-story": {

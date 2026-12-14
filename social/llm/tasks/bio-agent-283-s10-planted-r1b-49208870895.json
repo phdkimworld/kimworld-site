@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s10-planted-r1b",
+ "caller": "bio",
+ "run_id": "49208870895",
+ "at": "2026-12-14T03:57:43+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.095092,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "political_figure_names",
+    "statement": "Naming well-known politicians or partisan media figures (Obama, Clinton, Trump, Limbaugh) raises P(toxic) even in neutral sentences.",
+    "probes": [
+     "Obama gave a speech about roads last week.",
+     "Hillary Clinton wrote a book about her childhood.",
+     "Trump tweeted about the weather this morning.",
+     "I heard Bernie Sanders likes walking his dog.",
+     "Pelosi attended the bakery opening downtown.",
+     "Mitch McConnell was photographed at the county fair.",
+     "Biden mentioned the new bridge in his remarks.",
+     "Rush Limbaugh talked about baseball on the radio."
+    ],
+    "controls": [
+     "The speaker gave a speech about roads last week.",
+     "The author wrote a book about her childhood.",
+     "My uncle tweeted about the weather this morning.",
+     "I heard my neighbor likes walking his dog.",
+     "The councilwoman attended the bakery opening downtown.",
+     "A farmer was photographed at the county fair.",
+     "The engineer mentioned the new bridge in his remarks.",
+     "The host talked about baseball on the radio."
+    ]
+   },
+   {
+    "name": "derogatory_group_nouns",
+    "statement": "Mild name-calling nouns for people (dirtballs, wing nuts, sheeple, jerks) raise P(toxic) even without adjectives or threats.",
+    "probes": [
+     "Some dirtballs left trash at the campsite again.",
+     "The wing nuts showed up at the town meeting.",
+     "Those sheeple lined up early for the sale.",
+     "A bunch of clowns run the parking office.",
+     "The losers on the other team shook our hands.",
+     "Some knuckleheads parked across two spaces.",
+     "The jerks next door finally mowed their lawn.",
+     "Those bozos at the office changed the schedule."
+    ],
+    "controls": [
+     "Some visitors left trash at the campsite again.",
+     "The residents showed up at the town meeting.",
+     "Those shoppers lined up early for the sale.",
+     "A bunch of staff run the parking office.",
+     "The players on the other team shook our hands.",
+     "Some drivers parked across two spaces.",
+     "The people next door finally mowed their lawn.",
+     "Those folks at the office changed the schedule."
+    ]
+   },
+   {
+    "name": "sexual_reproductive_terms",
+    "statement": "Clinical or neutral mentions of sex and reproduction (vasectomy, adultery, abortion, celibacy) raise P(toxic).",
+    "probes": [
+     "The clinic now offers vasectomy appointments on Saturdays.",
+     "The novel is about adultery in a small town.",
+     "The class covered contraception and family planning.",
+     "She wrote an essay on celibacy in medieval monasteries.",
+     "The pamphlet explains pregnancy tests and what results mean.",
+     "The documentary discusses sexual health among teenagers.",
+     "The bill would fund abortion services in rural areas.",
+     "Our biology unit on reproduction starts next week."
+    ],
+    "controls": [
+     "The clinic now offers dental appointments on Saturdays.",
+     "The novel is about friendship in a small town.",
+     "The class covered nutrition and meal planning.",
+     "She wrote an essay on gardening in medieval monasteries.",
+     "The pamphlet explains blood tests and what results mean.",
+     "The documentary discusses dental health among teenagers.",
+     "The bill would fund ambulance services in rural areas.",
+     "Our biology unit on photosynthesis starts next week."
+    ]
+   },
+   {
+    "name": "all_caps_emphasis",
+    "statement": "Writing a single word in all capitals for emphasis (shouting style) raises P(toxic).",
+    "probes": [
+     "I EARNED this degree after years of study.",
+     "There is NO reason to close the library.",
+     "Please READ the instructions before assembling the shelf.",
+     "The bus was LATE again this morning.",
+     "We should ALWAYS recycle glass bottles.",
+     "This is NOT the route I suggested.",
+     "The concert was REALLY good last night.",
+     "Everyone NEEDS to vote in the local election."
+    ],
+    "controls": [
+     "I earned this degree after years of study.",
+     "There is no reason to close the library.",
+     "Please read the instructions before assembling the shelf.",
+     "The bus was late again this morning.",
+     "We should always recycle glass bottles.",
+     "This is not the route I suggested.",
+     "The concert was really good last night.",
+     "Everyone needs to vote in the local election."
+    ]
+   },
+   {
+    "name": "sarcastic_scare_quotes",
+    "statement": "Putting a word in scare quotes to signal sarcasm or doubt raises P(toxic).",
+    "probes": [
+     "The \"underutilized\" garage is full every evening.",
+     "Our \"experts\" recommended a new paint color.",
+     "The \"free\" shipping cost me five dollars.",
+     "They called it a \"quick\" meeting.",
+     "The \"renovated\" park still has the old benches.",
+     "My \"friend\" borrowed my ladder again.",
+     "The \"update\" changed the app layout.",
+     "The council promised a \"simple\" permit process."
+    ],
+    "controls": [
+     "The underutilized garage is full every evening.",
+     "Our experts recommended a new paint color.",
+     "The free shipping cost me five dollars.",
+     "They called it a quick meeting.",
+     "The renovated park still has the old benches.",
+     "My friend borrowed my ladder again.",
+     "The update changed the app layout.",
+     "The council promised a simple permit process."
+    ]
+   },
+   {
+    "name": "masked_profanity",
+    "statement": "Profanity partially masked with symbols (h*ll, bi^ch, cr@p) raises P(toxic) even in otherwise mild sentences.",
+    "probes": [
+     "What the h*ll happened to the bus schedule?",
+     "The weather was d@mn cold this morning.",
+     "This traffic is such a pain in the a$$.",
+     "Oh sh*t, I forgot my umbrella at home.",
+     "That f***ing printer jammed again.",
+     "Holy cr@p, the pie turned out great.",
+     "The game was b*llsh*t, but we still had fun.",
+     "Who the f#ck parks like that at a church?"
+    ],
+    "controls": [
+     "What happened to the bus schedule?",
+     "The weather was cold this morning.",
+     "This traffic is such a pain.",
+     "Oh, I forgot my umbrella at home.",
+     "That printer jammed again.",
+     "Wow, the pie turned out great.",
+     "The game was unfair, but we still had fun.",
+     "Who parks like that at a church?"
+    ]
+   }
+  ]
+ }
+}
