@@ -1,0 +1,45 @@
+# 건강몰 쿠팡 단축 링크(/a/) 매일 점검 — 2026-12-14 운영자 "알아서 반영"(죽은 링크 매일 점검).
+# health/post_picks.json 의 link.coupang.com/a/ 링크를 열어, HTTP 200 이 아니거나 이동 주소(redirectWebUrl)가 없는 링크를 주석으로 남긴다.
+# 상품 이름·수익 숫자는 남기지 않는다(글 slug 와 단축 코드만). 검색 링크(/re/)는 상품이 빠져도 죽지 않으므로 보지 않는다.
+name: Coupang dead links
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 매일 KST 06:17
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check short links
+        run: |
+          python3 - <<'PY'
+          import json, re, time, urllib.request
+          d = json.load(open("health/post_picks.json"))
+          links = {}
+          for slug, e in d.items():
+              for it in (e.get("items") or []):
+                  u = it.get("url") or ""
+                  if re.match(r"https://link\.coupang\.com/a/[A-Za-z0-9]+$", u):
+                      links.setdefault(u, []).append(slug)
+          UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36"
+          dead = []
+          for u, slugs in sorted(links.items()):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "ko-KR"}), timeout=20)
+                  ok = r.status == 200 and b"redirectWebUrl" in r.read()
+              except Exception:
+                  ok = False
+              if not ok:
+                  dead.append((u.rsplit("/", 1)[1], sorted(set(slugs))))
+              time.sleep(1)
+          print(f"::notice title=쿠팡 단축 링크 점검::{len(links)}개 중 이상 {len(dead)}개")
+          for code, slugs in dead[:30]:
+              print(f"::warning title=이상 링크 {code}::글 {', '.join(slugs[:5])}")
+          PY
