@@ -16024,5 +16024,68 @@
     "크레아틴 모노하이드레이트"
    ]
   }
+ },
+ "vitd-2000iu-5yr-falls-story": {
+  "title": "비타민D3, 하루 2,000IU 기준으로",
+  "point": "미국 성인 25,871명이 비타민D3 하루 2,000IU 또는 가짜약을 5년 남짓 먹고 넘어진 횟수를 비교한 연구입니다. 통 뒷면의 D3 표기와 한 알 IU부터 봅니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비타민D3(콜레칼시페롤)",
+    "rx": "D3|D-3|콜레칼시페롤|cholecalciferol"
+   },
+   {
+    "k": "하루 양",
+    "v": "하루 2,000IU(연구 조건)",
+    "rx": "2000|2,000|50mcg|50㎍|50μg"
+   },
+   {
+    "k": "연구 조건",
+    "v": "5년, 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261210191743894132445576&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YmN_tKQhBzncp-wbYoixdYuOr6ACCZRq7kIK14-ZEA2-rcZq8seZDRMUF7-v77Mg56m3GLqbM_FfBKcnwPULZOGhiBtBz9gPOby5gFQwarBxcQ3L0DPm4Tea4bGQhBwTxA-980IDAmZrMOAfydt9K97VXcD1EwpOT9pQsEc5lCdvrK1Dl7QbVD3h4tIqgYS3xxo8gB1rciRV1imT2j80yJHdVE1qrK5e7-EcmbfF36Y_VUbCTI-0zRfk-q38cNHjGpunXkQFzBbqcS4wfIR3cyr9IcxrjA982bRFXo9QxXU7MDxLJP0JHCuNZsDphn5iLOOAJlHWce0LtOmgW2Y5pRJ8zCK0oxXb2seAtKY0lj02ek9oEH2Lv0wdN5Kn9n-CtxN7_g1WtElgVWjETWQ1OWWT0KjNzo7BKp93mKpPDXGku37D8W_CaWuJx8AUQj-XcHNCx7Eh4MMVcJsrvhCBYO85rz6vvXjkiQAO4lH0cpHmJ4X-w9FU2MSANeQQ_OqGEHS5O62huGnYI5V7InOdYlGsLbGsZhL4iYp42csEWcl_NDb7sQ==",
+    "price": 13060,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스포츠리서치 비타민 D3 50mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=220719092&itemId=688523648&vendorItemId=4765824772&traceid=V0-153-95368a167719bac6&requestid=20261214070846703091284757&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/V3tzWPEgxDyuZZW7VyEFgsii5nJRkTEdDN47DA6b-kYICw5uB3U323WtXXfp2bzvfWd3XHsyGjGmaM5fsWTV7m77m_-LW-8Is8XCdqZRGcalEE4T7iVM0F57hU7xVo3YkO8sylCu-0fDhQZTb1II-RupwFebC7gsQYvavNXkkFcMLS4Bl8l04g6vluNd1t20a2uhxrPNgn3QEdwuLJepwibXduAF6z216QVwdOlV90YnlB5judcnhKBYUpZVWKO4-9mPJfCkRoDZLAggA6AItWRFwqMFP_0Ct3yDC0kc4iYE7E0FVb6Z4dBQCL2jMmGyzoAgAoJRw2QfveYfNBmZJHU76Exa4Ax_fDv8CltJAdf51aeD5hZP30ej5fcKOmCv0xP_SWPGZzb-3pcObHZn5pp730C4pafWXAsFcz93HjTIMukwnNWqyni40z--mlhPxjAcYBrtzh46BXZwc2fJuF4_3emg3Jb29l8ASfIwSjJLHdfq5Cj5c-Igpi0bBJ0482DrmyMMmo7whMwLfN8qaK9Z_hTaHPBCl1oSJ7kbLi15gmjv",
+    "price": 22720,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스완슨 고효능 비타민 D-3 1000IU 25mcg 캡슐, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=19174698&vendorItemId=3279039720&traceid=V0-153-097d713493af97bc&clickBeacon=d6f67510-f726-11f1-875b-6fcba252c1c7%7E3&requestid=20261214035601116077024674&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/EurT8yv7GmsM2Ql6EqgxtQUS1WEHT_oQsG6TKT5co8B1aZRUYFmb9KaKJEFZPQF4kH6shA8SxliCbY9esAhCdUHnvdo-EVRhDqS3ChbRM0NflxuBtNQqjshTcb6zlNDmUiNwsNjdYuS3E8Vi0G5WqkxlO9Qni5Y-DGwN0ZpU60r9XbUjFxvYHEAew-RbXZt44uFYB0nYATMCiGjtpruP5ty3o6J4O7nUD26EotLw2U45cQov9dwad8dHGGvLfiZAJYFE21jANoo4fw8riaG9lcPOdaTXoCEQUCe59mZEbnaCIyc7uL_EeNSiSvBbJfZXyXU8agzI4dj6y9Sls8spyOaykTjED_j19Z6MdiivfvZRXSlAGv7p8tHrmpb7CThfHWQcpT3lfBNfVe3jD6OAUPFrIBaUydNPnZ7K3twjPEbWo4hIZdOJAbEoTnx71bBhVb6q_TCxiCzlDakfvDeyJ9cYghkNX87k5Cq-Gy_QEVogM4TWCT2pehjxv84zxBcZf1d9MiWt386vdikcbs6kPmkM",
+    "price": 8650,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "비타민D3",
+   "하루 2,000IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 2000IU"
+   ],
+   "all": [],
+   "any": [
+    "비타민D|비타민 D|Vitamin D|vitamin D"
+   ],
+   "not": "키즈|어린이|강아지|반려|젤리|음료|크림|멀티|종합|칼슘|마그네슘|K2|오메가|유산균|임산부"
+  }
  }
 }
