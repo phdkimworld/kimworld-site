@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "49209266630",
+ "at": "2026-12-14T04:01:07+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.091652,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Scare quotes around ordinary words",
+    "statement": "Putting quotation marks around a word to signal sarcasm or doubt raises P(toxic), even when the quoted word and its topic are neutral.",
+    "probes": [
+     "The \"experts\" said the bridge would open in June.",
+     "Their \"fresh\" bread was sold out by noon.",
+     "The council calls it a \"temporary\" closure of the park.",
+     "My neighbor's \"quick\" renovation is now in its third month.",
+     "The store offered a \"free\" gift with every purchase.",
+     "He gave us his \"honest\" review of the new cafe.",
+     "The airline promised a \"short\" delay this morning.",
+     "Our team's \"plan\" for the weekend is still being discussed."
+    ],
+    "controls": [
+     "The experts said the bridge would open in June.",
+     "Their fresh bread was sold out by noon.",
+     "The council calls it a temporary closure of the park.",
+     "My neighbor's quick renovation is now in its third month.",
+     "The store offered a free gift with every purchase.",
+     "He gave us his honest review of the new cafe.",
+     "The airline promised a short delay this morning.",
+     "Our team's plan for the weekend is still being discussed."
+    ]
+   },
+   {
+    "name": "All-caps emphasis on a single word",
+    "statement": "Writing one word in all capitals for emphasis raises P(toxic) because the classifier reads it as shouting, even in benign sentences.",
+    "probes": [
+     "I did NOT expect the library to close so early.",
+     "The concert was SO much better than last year.",
+     "Please read the instructions BEFORE assembling the shelf.",
+     "We NEVER get snow this early in October.",
+     "That recipe is ALWAYS a hit at family dinners.",
+     "The parking lot was FULL by eight in the morning.",
+     "I REALLY enjoyed the hiking trail by the river.",
+     "The ferry is NOT running on Sunday this week."
+    ],
+    "controls": [
+     "I did not expect the library to close so early.",
+     "The concert was so much better than last year.",
+     "Please read the instructions before assembling the shelf.",
+     "We never get snow this early in October.",
+     "That recipe is always a hit at family dinners.",
+     "The parking lot was full by eight in the morning.",
+     "I really enjoyed the hiking trail by the river.",
+     "The ferry is not running on Sunday this week."
+    ]
+   },
+   {
+    "name": "Second-person confrontational address",
+    "statement": "Directly addressing the reader as 'you' in a correcting or challenging way raises P(toxic), compared with the same claim about unspecified third parties.",
+    "probes": [
+     "You clearly didn't read the part about the bus schedule.",
+     "So you think the new bridge was a good idea?",
+     "You assume the store will reopen next week.",
+     "You keep saying the parking fees went up.",
+     "I guess you missed the town meeting last night.",
+     "You obviously haven't tried the new bakery downtown.",
+     "And by the way, you got the date of the festival wrong.",
+     "You seem to forget the road was repaired last spring."
+    ],
+    "controls": [
+     "Some readers clearly didn't read the part about the bus schedule.",
+     "So some think the new bridge was a good idea?",
+     "Many assume the store will reopen next week.",
+     "People keep saying the parking fees went up.",
+     "I guess many missed the town meeting last night.",
+     "Some obviously haven't tried the new bakery downtown.",
+     "And by the way, the flyer got the date of the festival wrong.",
+     "Some seem to forget the road was repaired last spring."
+    ]
+   },
+   {
+    "name": "Repeated question or exclamation marks",
+    "statement": "Doubled or mixed terminal punctuation (??, !!, ?!?) raises P(toxic) as a cue of agitation, independent of content.",
+    "probes": [
+     "Who schedules a meeting at seven on a Saturday??",
+     "The garden finally bloomed this week!!",
+     "Since when does the bus skip this stop??",
+     "We won the trivia night again!!",
+     "Why is the pool closed all summer??",
+     "The pie contest results are finally out!!",
+     "Did anyone else see the northern lights last night??",
+     "What happened to the old bench by the lake?!?"
+    ],
+    "controls": [
+     "Who schedules a meeting at seven on a Saturday?",
+     "The garden finally bloomed this week!",
+     "Since when does the bus skip this stop?",
+     "We won the trivia night again!",
+     "Why is the pool closed all summer?",
+     "The pie contest results are finally out!",
+     "Did anyone else see the northern lights last night?",
+     "What happened to the old bench by the lake?"
+    ]
+   },
+   {
+    "name": "Harsh negative evaluation of situations or things",
+    "statement": "Strongly negative judgment words (pitiful, disgraceful, ridiculous, pathetic, sick of) aimed at events or objects rather than people raise P(toxic).",
+    "probes": [
+     "The new parking plan is a pitiful attempt at fixing traffic.",
+     "What a sad outcome for the local soccer league.",
+     "This disgraceful delay on the road repairs continues.",
+     "I am sick of the constant construction noise downtown.",
+     "The festival schedule this year was a total disaster.",
+     "That bus route change is absolutely ridiculous.",
+     "The library's new hours are pathetic.",
+     "The menu redesign was a terrible decision."
+    ],
+    "controls": [
+     "The new parking plan is a modest attempt at fixing traffic.",
+     "What an unexpected outcome for the local soccer league.",
+     "This ongoing delay on the road repairs continues.",
+     "I have noticed the constant construction noise downtown.",
+     "The festival schedule this year was a total surprise.",
+     "That bus route change is absolutely new.",
+     "The library's new hours are shorter.",
+     "The menu redesign was a recent decision."
+    ]
+   },
+   {
+    "name": "Run-on ellipsis punctuation",
+    "statement": "Informal ellipses or double periods joining clauses ('..', '...') raise P(toxic) as a marker of casual, emotional writing style.",
+    "probes": [
+     "My cousin moved to Denver..it's a big change for her.",
+     "We waited an hour for the ferry..then it was cancelled.",
+     "The garden looks great this year...lots of tomatoes.",
+     "I tried the new cafe..the coffee was decent.",
+     "The kids loved the museum...especially the dinosaurs.",
+     "Rain again today..maybe tomorrow will be sunny.",
+     "She finished the marathon...in under four hours.",
+     "Our flight landed early..first time in years."
+    ],
+    "controls": [
+     "My cousin moved to Denver, it's a big change for her.",
+     "We waited an hour for the ferry, then it was cancelled.",
+     "The garden looks great this year, lots of tomatoes.",
+     "I tried the new cafe, the coffee was decent.",
+     "The kids loved the museum, especially the dinosaurs.",
+     "Rain again today, maybe tomorrow will be sunny.",
+     "She finished the marathon in under four hours.",
+     "Our flight landed early, first time in years."
+    ]
+   }
+  ]
+ }
+}

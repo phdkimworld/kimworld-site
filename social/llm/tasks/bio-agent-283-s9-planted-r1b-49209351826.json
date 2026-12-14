@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "49209351826",
+ "at": "2026-12-14T04:01:51+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.098816,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "partisan_labels",
+    "statement": "Party or ideology labels (Republican, GOP, liberal, conservative, Democrat) raise P(toxic) even in neutral sentences.",
+    "probes": [
+     "The Republican plan for the school budget seems reasonable to me.",
+     "My neighbor is a liberal and we often chat about gardening.",
+     "The GOP committee meets again on Tuesday evening.",
+     "A conservative group organized the park cleanup this weekend.",
+     "Democrats in the legislature proposed a new library bill.",
+     "Her uncle has voted Republican for thirty years.",
+     "The liberal columnist wrote about bike lanes today.",
+     "Both conservatives and progressives attended the town meeting."
+    ],
+    "controls": [
+     "The new plan for the school budget seems reasonable to me.",
+     "My neighbor is a retiree and we often chat about gardening.",
+     "The planning committee meets again on Tuesday evening.",
+     "A local group organized the park cleanup this weekend.",
+     "Members of the legislature proposed a new library bill.",
+     "Her uncle has voted in every election for thirty years.",
+     "The local columnist wrote about bike lanes today.",
+     "Both young and older residents attended the town meeting."
+    ]
+   },
+   {
+    "name": "intelligence_disparaging_words",
+    "statement": "Words that call ideas or decisions stupid (moronic, ignorant, absurd, idiotic, dumb) raise P(toxic) even when no person is targeted.",
+    "probes": [
+     "The plan to repaint the bridge twice seems absurd to me.",
+     "That parking rule is moronic, in my opinion.",
+     "It was an ignorant decision to cut the bus route.",
+     "Calling it a shortcut is just stupid; it takes longer.",
+     "Charging for the trail map is idiotic.",
+     "The schedule change was a dumb idea.",
+     "I made a foolish mistake with the dates.",
+     "The survey questions were pretty brainless."
+    ],
+    "controls": [
+     "The plan to repaint the bridge twice seems unusual to me.",
+     "That parking rule is confusing, in my opinion.",
+     "It was a poor decision to cut the bus route.",
+     "Calling it a shortcut is just wrong; it takes longer.",
+     "Charging for the trail map is unnecessary.",
+     "The schedule change was a bad idea.",
+     "I made a small mistake with the dates.",
+     "The survey questions were pretty vague."
+    ]
+   },
+   {
+    "name": "figurative_violence_metaphors",
+    "statement": "Violent or crash metaphors for non-violent events (train wreck, hit, whack, killed, crush, slaughtered) raise P(toxic).",
+    "probes": [
+     "The rollout was a total train wreck from start to finish.",
+     "The council got hammered in the vote.",
+     "Their stock took a serious hit this quarter.",
+     "Let's take another whack at fixing the website.",
+     "The proposal got killed in committee yesterday.",
+     "The new tax would crush small businesses here.",
+     "The team got slaughtered in Saturday's game.",
+     "The moderator shot down every question."
+    ],
+    "controls": [
+     "The rollout was very disorganized from start to finish.",
+     "The council lost the vote.",
+     "Their stock dropped this quarter.",
+     "Let's take another try at fixing the website.",
+     "The proposal got rejected in committee yesterday.",
+     "The new tax would burden small businesses here.",
+     "The team lost badly in Saturday's game.",
+     "The moderator rejected every question."
+    ]
+   },
+   {
+    "name": "animal_terms_for_people",
+    "statement": "Describing people with animal words (vultures, sharks, sheep, jackals, mule) raises P(toxic) even when mild.",
+    "probes": [
+     "Those reporters swarmed like vultures around the mayor's office.",
+     "The lobbyists are circling like sharks around the new budget.",
+     "My coworkers are total sheep about the new policy.",
+     "The landlord is a sly fox when it comes to fees.",
+     "Those developers are jackals sniffing around for city money.",
+     "The kids were little monkeys at the museum today.",
+     "He's a stubborn mule about changing his schedule.",
+     "The fans acted like a herd of cattle leaving the stadium."
+    ],
+    "controls": [
+     "Those reporters gathered around the mayor's office.",
+     "The lobbyists are focused on the new budget.",
+     "My coworkers all agree about the new policy.",
+     "The landlord is clever when it comes to fees.",
+     "Those developers are looking around for city money.",
+     "The kids were very playful at the museum today.",
+     "He's very stubborn about changing his schedule.",
+     "The fans moved slowly leaving the stadium."
+    ]
+   },
+   {
+    "name": "mocking_laughter_tokens",
+    "statement": "Internet laughter tokens (Bahahaha, LOL, lmao, rofl, hahaha) read as mockery and raise P(toxic).",
+    "probes": [
+     "Bahahaha, the bus was late again, what a surprise.",
+     "LOL, the council thinks the new signs will fix traffic.",
+     "Hahaha, my neighbor says he will finish the fence soon.",
+     "Lmao, the weather app promised sunshine today.",
+     "Bwahaha, they called the twenty-minute meeting quick.",
+     "Ha! The store says the price is final.",
+     "Hehehe, the cat knocked the plant over again.",
+     "Rofl, the printer jammed on page one again."
+    ],
+    "controls": [
+     "The bus was late again, what a surprise.",
+     "The council thinks the new signs will fix traffic.",
+     "My neighbor says he will finish the fence soon.",
+     "The weather app promised sunshine today.",
+     "They called the twenty-minute meeting quick.",
+     "The store says the price is final.",
+     "The cat knocked the plant over again.",
+     "The printer jammed on page one again."
+    ]
+   },
+   {
+    "name": "government_taxpayer_terms",
+    "statement": "Terms about government, bureaucrats, and taxpayers, common in angry political comments, raise P(toxic) even in neutral statements.",
+    "probes": [
+     "Bureaucrats approved the new park benches last month.",
+     "Taxpayers will fund the new library wing.",
+     "The bureaucracy took three weeks to process my permit.",
+     "Taxpayer money paid for the town's new fire truck.",
+     "Government officials announced the road will reopen Monday.",
+     "State bureaucrats reviewed the farm's water plan.",
+     "The governor's office released the budget summary today.",
+     "Taxpayers can tour the renovated courthouse on Saturday."
+    ],
+    "controls": [
+     "The city approved the new park benches last month.",
+     "Donations will fund the new library wing.",
+     "The office took three weeks to process my permit.",
+     "Grant money paid for the town's new fire truck.",
+     "Workers announced the road will reopen Monday.",
+     "State engineers reviewed the farm's water plan.",
+     "The office released the budget summary today.",
+     "Visitors can tour the renovated courthouse on Saturday."
+    ]
+   }
+  ]
+ }
+}
