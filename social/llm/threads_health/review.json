@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T13:36+00:00",
+ "at": "2026-12-14T16:53+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -33,7 +33,7 @@
    "id": "18115907549236049",
    "at": "2026-12-01T02:39",
    "hook": "노벨상을 두 번 받은 과학자가 비타민C를 매일 수천 mg씩 먹으라고 권했습니다.",
-   "views": 18856,
+   "views": 18857,
    "likes": 26,
    "replies": 25,
    "reposts": 1,
@@ -41,7 +41,7 @@
    "shares": 0,
    "slug": "pauling-story",
    "their_replies": 23,
-   "score": 20116
+   "score": 20117
   },
   {
    "id": "18092938742686955",
@@ -89,7 +89,7 @@
    "id": "18178173253403602",
    "at": "2026-12-06T00:14",
    "hook": "오메가3는 혈관 건강 때문에 먹는 영양제라고 흔히 말합니다.",
-   "views": 10590,
+   "views": 10592,
    "likes": 17,
    "replies": 5,
    "reposts": 1,
@@ -97,7 +97,7 @@
    "shares": 0,
    "slug": "omega3-4g-vs-1g-older-story",
    "their_replies": 0,
-   "score": 11030
+   "score": 11032
   },
   {
    "id": "17895776718459166",
@@ -117,7 +117,7 @@
    "id": "18109407071568886",
    "at": "2026-12-06T08:50",
    "hook": "홍삼은 여성호르몬을 늘려 줘서 갱년기에 먹는다는 말이 있습니다.",
-   "views": 6416,
+   "views": 6429,
    "likes": 8,
    "replies": 9,
    "reposts": 1,
@@ -125,13 +125,13 @@
    "shares": 0,
    "slug": "red-ginseng-menopause-72-story",
    "their_replies": 4,
-   "score": 6746
+   "score": 6759
   },
   {
    "id": "17876495049641534",
    "at": "2026-12-06T01:50",
    "hook": "크레아틴은 운동하는 젊은 남성용 보충제로 통합니다.",
-   "views": 6234,
+   "views": 6246,
    "likes": 3,
    "replies": 5,
    "reposts": 1,
@@ -139,7 +139,7 @@
    "shares": 0,
    "slug": "creatine-3g-2yr-bone-story",
    "their_replies": 0,
-   "score": 6344
+   "score": 6356
   },
   {
    "id": "18102885773427324",
@@ -341,7 +341,7 @@
    "id": "17918523156589217",
    "at": "2026-12-10T17:30",
    "hook": "비타민D는 뼈용으로 사 드시는 분이 많습니다.",
-   "views": 2836,
+   "views": 2838,
    "likes": 2,
    "replies": 7,
    "reposts": 1,
@@ -349,7 +349,7 @@
    "shares": 0,
    "slug": "vitd-2000iu-3yr-older-bone-story",
    "their_replies": 2,
-   "score": 2986
+   "score": 2988
   },
   {
    "id": "18176763310459647",
@@ -579,7 +579,7 @@
    "id": "17947681443092422",
    "at": "2026-12-10T23:50",
    "hook": "녹차는 흔히 입가심용이나 다이어트용으로 마십니다.",
-   "views": 1904,
+   "views": 1905,
    "likes": 7,
    "replies": 5,
    "reposts": 2,
@@ -587,7 +587,7 @@
    "shares": 1,
    "slug": "greentea-catechin-12wk-skin-story",
    "their_replies": 0,
-   "score": 2194
+   "score": 2195
   },
   {
    "id": "18347975863256796",
@@ -677,7 +677,7 @@
    "id": "18138432061776990",
    "at": "2026-12-11T15:13",
    "hook": "칼슘은 뼈 영양제로만 알려져 있습니다.",
-   "views": 1701,
+   "views": 1702,
    "likes": 1,
    "replies": 5,
    "reposts": 1,
@@ -685,7 +685,7 @@
    "shares": 0,
    "slug": "calcium-1000-d-400-7yr-menopause-weight-story",
    "their_replies": 0,
-   "score": 1771
+   "score": 1772
   },
   {
    "id": "18229129090335674",
@@ -884,24 +884,10 @@
    "score": 1312
   },
   {
-   "id": "18139526023737520",
-   "at": "2026-12-09T05:50",
-   "hook": "피부에 좋은 성분은 많이 먹을수록 좋다고들 합니다.",
-   "views": 1215,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 1,
-   "shares": 0,
-   "slug": "betacarotene-lowdose-wrinkle-story",
-   "their_replies": 0,
-   "score": 1285
-  },
-  {
    "id": "18113804824925512",
    "at": "2026-12-10T23:15",
    "hook": "무릎 때문에 보스웰리아를 몇 달씩 드시는 분들이 많습니다.",
-   "views": 1203,
+   "views": 1248,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -909,7 +895,21 @@
    "shares": 1,
    "slug": "boswellia-100mg-30d-knee-story",
    "their_replies": 0,
-   "score": 1303
+   "score": 1348
+  },
+  {
+   "id": "18139526023737520",
+   "at": "2026-12-09T05:50",
+   "hook": "피부에 좋은 성분은 많이 먹을수록 좋다고들 합니다.",
+   "views": 1219,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 1,
+   "shares": 0,
+   "slug": "betacarotene-lowdose-wrinkle-story",
+   "their_replies": 0,
+   "score": 1289
   },
   {
    "id": "17952953760067113",
@@ -1069,7 +1069,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 924,
+   "views": 925,
    "likes": 31,
    "replies": 19,
    "reposts": 10,
@@ -1077,7 +1077,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 17,
-   "score": 2554
+   "score": 2555
   },
   {
    "id": "18021578189974718",
@@ -1360,6 +1360,20 @@
    "score": 751
   },
   {
+   "id": "18106290941185659",
+   "at": "2026-12-14T01:50",
+   "hook": "비타민D를 채우면 급한 소변이 새는 일이 줄어든다고 여기기 쉽지만, 결과는 뜻밖이었습니다.",
+   "views": 657,
+   "likes": 4,
+   "replies": 6,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitd-50000iu-12wk-urge-leak-story",
+   "their_replies": 1,
+   "score": 767
+  },
+  {
    "id": "18123737698951121",
    "at": "2026-12-08T03:50",
    "hook": "루테인은 흔히 노안 오면 챙기는 영양제입니다.",
@@ -1531,7 +1545,7 @@
    "id": "18343915363258928",
    "at": "2026-12-01T02:36",
    "hook": "비타민C 1,000mg 한 알을 아침에 한 번에 드신다면, 상당 부분은 소변으로 나갑니다.",
-   "views": 552,
+   "views": 553,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -1539,7 +1553,7 @@
    "shares": 0,
    "slug": "vitc-split-v2",
    "their_replies": 1,
-   "score": 582
+   "score": 583
   },
   {
    "id": "18096081428209245",
@@ -1601,7 +1615,7 @@
    "id": "18126118120821429",
    "at": "2026-12-10T03:31",
    "hook": "한 통 값이 비싸서 코엔자임Q10은 살까 말까 망설이게 됩니다.",
-   "views": 513,
+   "views": 514,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1609,7 +1623,7 @@
    "shares": 1,
    "slug": "coq10-240mg-6mo-fattyliver-story",
    "their_replies": 0,
-   "score": 563
+   "score": 564
   },
   {
    "id": "18122347976328516",
@@ -1668,20 +1682,6 @@
    "score": 507
   },
   {
-   "id": "18106290941185659",
-   "at": "2026-12-14T01:50",
-   "hook": "비타민D를 채우면 급한 소변이 새는 일이 줄어든다고 여기기 쉽지만, 결과는 뜻밖이었습니다.",
-   "views": 478,
-   "likes": 3,
-   "replies": 6,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd-50000iu-12wk-urge-leak-story",
-   "their_replies": 1,
-   "score": 568
-  },
-  {
    "id": "18063550496549598",
    "at": "2026-12-02T06:08",
    "hook": "비타민C 메가도스는 근거가 없다는 말을 많이 들으셨을 겁니다.",
@@ -1699,7 +1699,7 @@
    "id": "18119573891163981",
    "at": "2026-12-08T14:50",
    "hook": "단백질 보충제는 65세 넘은 어르신이나 먹는 것으로 여겨집니다.",
-   "views": 459,
+   "views": 460,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1707,7 +1707,21 @@
    "shares": 0,
    "slug": "protein-leucine-50s-korea-story",
    "their_replies": 0,
-   "score": 459
+   "score": 460
+  },
+  {
+   "id": "18120766472087366",
+   "at": "2026-12-14T15:28",
+   "hook": "오메가3를 먹어도 나이 들어 빠지는 근육에는 소용없다는 말이 있습니다.",
+   "views": 454,
+   "likes": 1,
+   "replies": 6,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-1g-3yr-older-muscle-mass-story",
+   "their_replies": 0,
+   "score": 474
   },
   {
    "id": "18198438013393853",
@@ -1741,7 +1755,7 @@
    "id": "17869181685686441",
    "at": "2026-12-09T23:50",
    "hook": "오메가3는 먹어도 소용없다는 말도 자주 듣습니다.",
-   "views": 438,
+   "views": 439,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -1749,7 +1763,7 @@
    "shares": 1,
    "slug": "omega3-2g-1g-4mo-il6-story",
    "their_replies": 0,
-   "score": 528
+   "score": 529
   },
   {
    "id": "18135798860498169",
@@ -2018,6 +2032,20 @@
    "score": 379
   },
   {
+   "id": "17909779509354489",
+   "at": "2026-12-14T09:24",
+   "hook": "코엔자임Q10은 먹어 봐야 소용없다고 흔히 말합니다.",
+   "views": 296,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "coq10-300mg-3mo-migraine-story",
+   "their_replies": 0,
+   "score": 296
+  },
+  {
    "id": "18138344626750622",
    "at": "2026-12-09T18:53",
    "hook": "말린 자두를 뼈 때문에 챙겨 드시는 분은 아직 많지 않습니다. 65~79세 폐경 여성 48명이 6개월 동안 ",
@@ -2030,6 +2058,20 @@
    "slug": null,
    "their_replies": 0,
    "score": 295
+  },
+  {
+   "id": "18039568403665004",
+   "at": "2026-12-14T03:50",
+   "hook": "커큐민은 관절 염증용이라 폐경 뒤 피로와는 상관없다는 말이 있습니다.",
+   "views": 293,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-1000mg-8wk-postmeno-fatigue-story",
+   "their_replies": 0,
+   "score": 293
   },
   {
    "id": "18116534957617341",
@@ -2060,6 +2102,20 @@
    "score": 293
   },
   {
+   "id": "18136075831687129",
+   "at": "2026-12-12T23:50",
+   "hook": "오메가3는 중성지방 수치가 높을 때나 챙기는 영양제라고 흔히 여깁니다.",
+   "views": 292,
+   "likes": 1,
+   "replies": 7,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-2g-12wk-bp-med-daytime-bp-story",
+   "their_replies": 2,
+   "score": 372
+  },
+  {
    "id": "17915664342567715",
    "at": "2026-12-02T05:18",
    "hook": "2007년, Rosenfeldt 연구진은 코엔자임Q10과 혈압을 다룬 연구 12개를 한데 모아 보기로 했습니",
@@ -2086,6 +2142,20 @@
    "slug": null,
    "their_replies": 4,
    "score": 486
+  },
+  {
+   "id": "18113675804528970",
+   "at": "2026-12-14T03:14",
+   "hook": "오메가3는 혈관·관절용으로 알려져 있고, 많이 먹을수록 뼈까지 챙긴다는 말도 있습니다.",
+   "views": 284,
+   "likes": 3,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-4500mg-2yr-knee-oa-bone-story",
+   "their_replies": 0,
+   "score": 344
   },
   {
    "id": "18005938517811602",
@@ -2116,20 +2186,6 @@
    "score": 298
   },
   {
-   "id": "17909779509354489",
-   "at": "2026-12-14T09:24",
-   "hook": "코엔자임Q10은 먹어 봐야 소용없다고 흔히 말합니다.",
-   "views": 276,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "coq10-300mg-3mo-migraine-story",
-   "their_replies": 0,
-   "score": 276
-  },
-  {
    "id": "18136876003752976",
    "at": "2026-12-08T19:24",
    "hook": "콜라겐은 운동 뒤 근육 회복에 좋은 것으로 여겨집니다.",
@@ -2142,20 +2198,6 @@
    "slug": "collagen-15g-young-men-training-story",
    "their_replies": 0,
    "score": 275
-  },
-  {
-   "id": "18136075831687129",
-   "at": "2026-12-12T23:50",
-   "hook": "오메가3는 중성지방 수치가 높을 때나 챙기는 영양제라고 흔히 여깁니다.",
-   "views": 272,
-   "likes": 1,
-   "replies": 7,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-2g-12wk-bp-med-daytime-bp-story",
-   "their_replies": 2,
-   "score": 352
   },
   {
    "id": "18363362071302103",
@@ -2172,18 +2214,32 @@
    "score": 266
   },
   {
-   "id": "18039568403665004",
-   "at": "2026-12-14T03:50",
-   "hook": "커큐민은 관절 염증용이라 폐경 뒤 피로와는 상관없다는 말이 있습니다.",
-   "views": 263,
-   "likes": 0,
+   "id": "18138488908667791",
+   "at": "2026-12-14T13:28",
+   "hook": "비타민D는 나이 들어 넘어지지 않으려고 챙기는 영양제로 흔히 통합니다.",
+   "views": 259,
+   "likes": 1,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "curcumin-1000mg-8wk-postmeno-fatigue-story",
+   "slug": "vitd-2000iu-5yr-falls-story",
    "their_replies": 0,
-   "score": 263
+   "score": 279
+  },
+  {
+   "id": "17999730548842359",
+   "at": "2026-12-14T11:22",
+   "hook": "크레아틴은 헬스하는 젊은 사람들이 먹는 것으로 알려져 있습니다.",
+   "views": 255,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-older-women-exercise-compare-story",
+   "their_replies": 0,
+   "score": 295
   },
   {
    "id": "18103028096102664",
@@ -2212,20 +2268,6 @@
    "slug": "keto-lchf-3wk-racewalk-athletes-story",
    "their_replies": 0,
    "score": 271
-  },
-  {
-   "id": "18113675804528970",
-   "at": "2026-12-14T03:14",
-   "hook": "오메가3는 혈관·관절용으로 알려져 있고, 많이 먹을수록 뼈까지 챙긴다는 말도 있습니다.",
-   "views": 243,
-   "likes": 3,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-4500mg-2yr-knee-oa-bone-story",
-   "their_replies": 0,
-   "score": 303
   },
   {
    "id": "18024950621727919",
@@ -2424,6 +2466,20 @@
    "score": 261
   },
   {
+   "id": "18123184285791896",
+   "at": "2026-12-14T06:52",
+   "hook": "보스웰리아는 몇 달은 꾸준히 먹어야 무릎이 달라진다고들 합니다.",
+   "views": 219,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 0,
+   "score": 219
+  },
+  {
    "id": "17998419606050629",
    "at": "2026-12-05T02:14",
    "hook": "히알루론산은 바르는 거지, 먹으면 다 분해돼서 소용없다고들 합니다.",
@@ -2452,20 +2508,6 @@
    "score": 223
   },
   {
-   "id": "17999730548842359",
-   "at": "2026-12-14T11:22",
-   "hook": "크레아틴은 헬스하는 젊은 사람들이 먹는 것으로 알려져 있습니다.",
-   "views": 202,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-older-women-exercise-compare-story",
-   "their_replies": 0,
-   "score": 242
-  },
-  {
    "id": "17984023106921350",
    "at": "2026-12-09T06:50",
    "hook": "글루코사민은 무릎 아픈 사람이나 먹는 거라고들 합니다.",
@@ -2480,18 +2522,18 @@
    "score": 219
   },
   {
-   "id": "18123184285791896",
-   "at": "2026-12-14T06:52",
-   "hook": "보스웰리아는 몇 달은 꾸준히 먹어야 무릎이 달라진다고들 합니다.",
-   "views": 195,
-   "likes": 0,
-   "replies": 0,
+   "id": "18083918093721938",
+   "at": "2026-12-13T09:18",
+   "hook": "오메가3를 뼈 때문에도 챙긴다는 말이 있지만, 사람 연구 결과는 달랐습니다.",
+   "views": 194,
+   "likes": 1,
+   "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": null,
+   "slug": "omega3-1g-5yr-older-fracture-bmd-story",
    "their_replies": 0,
-   "score": 195
+   "score": 214
   },
   {
    "id": "18444884062198490",
@@ -2536,20 +2578,6 @@
    "score": 233
   },
   {
-   "id": "18083918093721938",
-   "at": "2026-12-13T09:18",
-   "hook": "오메가3를 뼈 때문에도 챙긴다는 말이 있지만, 사람 연구 결과는 달랐습니다.",
-   "views": 192,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-1g-5yr-older-fracture-bmd-story",
-   "their_replies": 0,
-   "score": 212
-  },
-  {
    "id": "18095552630230647",
    "at": "2026-12-01T03:55",
    "hook": "약국과 마트에서 가장 많이 팔리는 마그네슘은 값이 싸고 숫자도 큽니다.",
@@ -2578,6 +2606,34 @@
    "score": 270
   },
   {
+   "id": "18119954123134268",
+   "at": "2026-12-14T00:51",
+   "hook": "코엔자임Q10은 심장·피로용, 콜레스테롤과는 상관없는 성분으로 통합니다.",
+   "views": 185,
+   "likes": 3,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "coq10-50rct-lipid-dose-cost-story",
+   "their_replies": 0,
+   "score": 245
+  },
+  {
+   "id": "17892451809504330",
+   "at": "2026-12-13T05:26",
+   "hook": "코엔자임Q10은 콜레스테롤 약을 드시면 같이 챙기는 영양제라고 흔히 말합니다.",
+   "views": 185,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "ubiquinol-coq10-statin-muscle-compare-story",
+   "their_replies": 0,
+   "score": 205
+  },
+  {
    "id": "17924981538524018",
    "at": "2026-12-08T07:50",
    "hook": "칫솔질은 손으로 꼼꼼히만 하면 전동이든 손칫솔이든 똑같다고들 하죠.",
@@ -2592,18 +2648,18 @@
    "score": 185
   },
   {
-   "id": "18444063598176930",
-   "at": "2026-11-30T14:12",
-   "hook": "오메가3를 하루 2,000mg 먹겠다고 1,000mg 캡슐을 두 알 먹으면, 실제로는 1,100mg쯤 먹는 ",
-   "views": 184,
+   "id": "18040069940913687",
+   "at": "2026-12-13T20:13",
+   "hook": "눈이 뻑뻑하면 rTG 오메가3를 고르라고 흔히 말하는데, 견줘 본 결과는 뜻밖이었습니다.",
+   "views": 182,
    "likes": 0,
-   "replies": 3,
+   "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "omega3-pick-v2",
-   "their_replies": 1,
-   "score": 214
+   "slug": "omega3-rtg-2240mg-12wk-dry-eye-story",
+   "their_replies": 0,
+   "score": 182
   },
   {
    "id": "18038241503855854",
@@ -2634,16 +2690,16 @@
    "score": 199
   },
   {
-   "id": "17892451809504330",
-   "at": "2026-12-13T05:26",
-   "hook": "코엔자임Q10은 콜레스테롤 약을 드시면 같이 챙기는 영양제라고 흔히 말합니다.",
+   "id": "18142867459680610",
+   "at": "2026-12-13T15:15",
+   "hook": "코엔자임Q10은 부모님 혈압 챙기는 선물용으로 흔히 고르는 영양제입니다.",
    "views": 177,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "ubiquinol-coq10-statin-muscle-compare-story",
+   "slug": "coq10-100mg-12wk-mild-htn-inflam-gift-story",
    "their_replies": 0,
    "score": 197
   },
@@ -2674,6 +2730,20 @@
    "slug": "biocell-collagen-skin-story",
    "their_replies": 0,
    "score": 175
+  },
+  {
+   "id": "18081114302745195",
+   "at": "2026-12-13T13:15",
+   "hook": "비타민K2는 흔히 '혈관 영양제'로 통합니다.",
+   "views": 173,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitk2-mk7-100ug-6mo-older-vascular-story",
+   "their_replies": 0,
+   "score": 193
   },
   {
    "id": "18123766679285026",
@@ -2718,20 +2788,6 @@
    "score": 172
   },
   {
-   "id": "18081114302745195",
-   "at": "2026-12-13T13:15",
-   "hook": "비타민K2는 흔히 '혈관 영양제'로 통합니다.",
-   "views": 170,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitk2-mk7-100ug-6mo-older-vascular-story",
-   "their_replies": 0,
-   "score": 190
-  },
-  {
    "id": "18082240832450960",
    "at": "2026-12-07T22:08",
    "hook": "좋은 아침입니다.",
@@ -2760,20 +2816,6 @@
    "score": 197
   },
   {
-   "id": "18142867459680610",
-   "at": "2026-12-13T15:15",
-   "hook": "코엔자임Q10은 부모님 혈압 챙기는 선물용으로 흔히 고르는 영양제입니다.",
-   "views": 160,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "coq10-100mg-12wk-mild-htn-inflam-gift-story",
-   "their_replies": 0,
-   "score": 180
-  },
-  {
    "id": "18128230444938640",
    "at": "2026-12-10T07:24",
    "hook": "비타민K2는 뼈 영양제로 알려져 있습니다.",
@@ -2788,20 +2830,6 @@
    "score": 159
   },
   {
-   "id": "18040069940913687",
-   "at": "2026-12-13T20:13",
-   "hook": "눈이 뻑뻑하면 rTG 오메가3를 고르라고 흔히 말하는데, 견줘 본 결과는 뜻밖이었습니다.",
-   "views": 157,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-rtg-2240mg-12wk-dry-eye-story",
-   "their_replies": 0,
-   "score": 157
-  },
-  {
    "id": "17894093334619265",
    "at": "2026-12-01T03:24",
    "hook": "1908년 노벨상을 받은 한 과학자가 불가리아 시골 노인들을 보고 한 가지를 확신했습니다.",
@@ -2814,20 +2842,6 @@
    "slug": "probiotics-story",
    "their_replies": 1,
    "score": 186
-  },
-  {
-   "id": "18119954123134268",
-   "at": "2026-12-14T00:51",
-   "hook": "코엔자임Q10은 심장·피로용, 콜레스테롤과는 상관없는 성분으로 통합니다.",
-   "views": 155,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "coq10-50rct-lipid-dose-cost-story",
-   "their_replies": 0,
-   "score": 195
   },
   {
    "id": "17891227569501806",
@@ -2872,6 +2886,20 @@
    "score": 151
   },
   {
+   "id": "18135190600694904",
+   "at": "2026-12-13T23:16",
+   "hook": "콜라겐은 피부용, 뼈는 칼슘 몫이라고 흔히 말합니다.",
+   "views": 140,
+   "likes": 2,
+   "replies": 9,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "collagen-5g-12mo-osteopenia-shin-story",
+   "their_replies": 4,
+   "score": 350
+  },
+  {
    "id": "18147951787585377",
    "at": "2026-12-03T03:50",
    "hook": "칼슘은 구연산칼슘으로 사야 흡수가 훨씬 잘 된다고들 합니다.",
@@ -2886,6 +2914,34 @@
    "score": 140
   },
   {
+   "id": "18115991825177790",
+   "at": "2026-12-13T21:26",
+   "hook": "크레아틴은 폐경 뒤 근육에 뼈까지 챙겨 준다고 흔히 말하지만, 뼈 쪽 결과는 기대와 달랐습니다.",
+   "views": 136,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-5g-7rct-postmeno-bone-muscle-story",
+   "their_replies": 0,
+   "score": 226
+  },
+  {
+   "id": "18119569163142099",
+   "at": "2026-12-13T11:17",
+   "hook": "커큐민 하면 관절 영양제로 알려져 있지만, 이 연구 결과는 뜻밖이었습니다.",
+   "views": 136,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-2000mg-12wk-older-vessel-fmd-story",
+   "their_replies": 0,
+   "score": 136
+  },
+  {
    "id": "17970489408233663",
    "at": "2026-12-08T16:50",
    "hook": "근력 운동하는 어르신은 단백질 보충제를 더 드셔야 근육이 붙는다고들 합니다.",
@@ -2898,20 +2954,6 @@
    "slug": "whey-40g-training-older-story",
    "their_replies": 0,
    "score": 183
-  },
-  {
-   "id": "18119569163142099",
-   "at": "2026-12-13T11:17",
-   "hook": "커큐민 하면 관절 영양제로 알려져 있지만, 이 연구 결과는 뜻밖이었습니다.",
-   "views": 131,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-2000mg-12wk-older-vessel-fmd-story",
-   "their_replies": 0,
-   "score": 131
   },
   {
    "id": "18582679087077279",
@@ -2998,20 +3040,6 @@
    "score": 128
   },
   {
-   "id": "18135190600694904",
-   "at": "2026-12-13T23:16",
-   "hook": "콜라겐은 피부용, 뼈는 칼슘 몫이라고 흔히 말합니다.",
-   "views": 126,
-   "likes": 2,
-   "replies": 9,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "collagen-5g-12mo-osteopenia-shin-story",
-   "their_replies": 4,
-   "score": 336
-  },
-  {
    "id": "18454440877134463",
    "at": "2026-12-10T11:50",
    "hook": "글루코사민은 먹어도 소용없다는 말, 무릎이 아픈 분들이 자주 듣습니다.",
@@ -3040,18 +3068,18 @@
    "score": 143
   },
   {
-   "id": "18115991825177790",
-   "at": "2026-12-13T21:26",
-   "hook": "크레아틴은 폐경 뒤 근육에 뼈까지 챙겨 준다고 흔히 말하지만, 뼈 쪽 결과는 기대와 달랐습니다.",
-   "views": 122,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 1,
+   "id": "18182775184450413",
+   "at": "2026-12-13T02:53",
+   "hook": "베타카로틴은 넉넉히 먹을수록 피부에 좋다고 흔히 말합니다.",
+   "views": 121,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "creatine-5g-7rct-postmeno-bone-muscle-story",
-   "their_replies": 0,
-   "score": 212
+   "slug": null,
+   "their_replies": 1,
+   "score": 151
   },
   {
    "id": "18121749371099505",
@@ -3066,20 +3094,6 @@
    "slug": "standing-desk-work-story",
    "their_replies": 0,
    "score": 120
-  },
-  {
-   "id": "18182775184450413",
-   "at": "2026-12-13T02:53",
-   "hook": "베타카로틴은 넉넉히 먹을수록 피부에 좋다고 흔히 말합니다.",
-   "views": 119,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 1,
-   "score": 149
   },
   {
    "id": "17896422696618363",
@@ -3197,7 +3211,7 @@
    "id": "17994776109082420",
    "at": "2026-12-13T07:14",
    "hook": "글루코사민은 먹어도 소용없는 영양제라는 말이 있습니다.",
-   "views": 90,
+   "views": 91,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -3205,7 +3219,7 @@
    "shares": 0,
    "slug": "glucosamine-1500mg-6mo-low-back-pain-story",
    "their_replies": 0,
-   "score": 90
+   "score": 91
   },
   {
    "id": "17996261049076337",
@@ -3220,6 +3234,20 @@
    "slug": "tartcherry-recovery-story",
    "their_replies": 0,
    "score": 89
+  },
+  {
+   "id": "17976929850179580",
+   "at": "2026-12-13T17:25",
+   "hook": "글루코사민은 먹어도 소용없다는 말과 먹고 무릎이 편해졌다는 말을 흔히 함께 듣습니다.",
+   "views": 88,
+   "likes": 1,
+   "replies": 13,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "glucosamine-1500mg-6mo-knee-stop-flare-story",
+   "their_replies": 8,
+   "score": 348
   },
   {
    "id": "17978602191161130",
@@ -3248,20 +3276,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 82
-  },
-  {
-   "id": "17976929850179580",
-   "at": "2026-12-13T17:25",
-   "hook": "글루코사민은 먹어도 소용없다는 말과 먹고 무릎이 편해졌다는 말을 흔히 함께 듣습니다.",
-   "views": 80,
-   "likes": 1,
-   "replies": 13,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "glucosamine-1500mg-6mo-knee-stop-flare-story",
-   "their_replies": 8,
-   "score": 340
   },
   {
    "id": "18083057783727060",
@@ -3362,6 +3376,20 @@
    "score": 66
   },
   {
+   "id": "18162568786515074",
+   "at": "2026-12-13T22:08",
+   "hook": "좋은 아침입니다.",
+   "views": 63,
+   "likes": 3,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 0,
+   "score": 173
+  },
+  {
    "id": "17920446537551020",
    "at": "2026-12-08T22:54",
    "hook": "푸룬을 장에만 좋은 과일로 보기 쉬운데, 폐경 여성 235명이 1년 동안 먹어 본 연구를 다시 정리해 드립니",
@@ -3374,20 +3402,6 @@
    "slug": null,
    "their_replies": 1,
    "score": 88
-  },
-  {
-   "id": "18162568786515074",
-   "at": "2026-12-13T22:08",
-   "hook": "좋은 아침입니다.",
-   "views": 57,
-   "likes": 3,
-   "replies": 0,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 0,
-   "score": 167
   },
   {
    "id": "18118534562175351",
@@ -3528,20 +3542,6 @@
    "slug": "pedometer-goal-story",
    "their_replies": 0,
    "score": 27
-  },
-  {
-   "id": "18138488908667791",
-   "at": "2026-12-14T13:28",
-   "hook": "비타민D는 나이 들어 넘어지지 않으려고 챙기는 영양제로 흔히 통합니다.",
-   "views": 0,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd-2000iu-5yr-falls-story",
-   "their_replies": 0,
-   "score": 0
   }
  ]
 }
