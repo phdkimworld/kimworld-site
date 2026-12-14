@@ -16247,6 +16247,14 @@
     "price": 137830,
     "rocket": false,
     "src": "search:메리바 커큐민"
+   },
+   {
+    "name": "일동후디스 하이뮨 파이토좀 커큐민 메리바 3박스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8308914206&itemId=23973949289&vendorItemId=93290397618&traceid=V0-153-c21fd92d3192a2fd&requestid=20261215064159528069161264&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/OlNot1aH061piRSIOjxCCXYPK5YIRTpXtuTNClR4E17bssUy9ByIq-Vpw3p4tCqk4ApaV_TMJpU-xMuK6jyqv9Etw7yWLQHKIo-gZ4KZQqqHu-NonRTT3HUOBx7p720ctDQh09Neg6s9Ou9A3Js4DnQo-rvyqXa7JjbjMa-4CaZKd8Hcu-m9K9QcNemkDqmaO2aHLAoup1Us4TFIPI1zPWHqOPISvRyXnWkQP9RIAtX4InIoUa57cFHx5Sjk3-pzLCzDBFYVLDwEjiOf9YHopEJ3mYNZ5CVqnkeuMyJwmacMj_ZCHBoP5Tl8q73-nlJLZ-F_JlabBbOYL53prrIH_T646icXdi6qulTuO4_ZLHooqR50LT2IOsx2oYzg2uQ5W5vDeWf1jIxswtFPDp8wi7hvnlesO9GhaBwuz0gZc49KYbt25gVfT0lYE0eAPZdYYtx4Y2FzGSFjIQfBwJdc5v_gcIo5-HCM8YlXrvrPasmwC67gQX6hCKz4aVQywgPhx3CQjqpwJfXG7M1CdrBbQUWfPVaR3nyy0hWKtF7o3aZjq6RF3y8ozinZ",
+    "price": 137830,
+    "rocket": false,
+    "src": "search:커큐민 피토좀"
    }
   ],
   "order": "fixed",
@@ -16268,7 +16276,8 @@
    "not": "반려|강아지|고양이|펫|키즈|애견|애묘|어린이|아기|유아|효능|효과|물티슈|분말|가루|티백|6박스",
    "done": [
     "메리바 커큐민",
-    "커큐민 피토솜"
+    "커큐민 피토솜",
+    "커큐민 피토좀"
    ]
   }
  },
