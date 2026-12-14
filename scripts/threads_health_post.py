@@ -135,7 +135,8 @@ def crit_link(link, story=None):
     summ = ("이 글의 기준을 정리하면 이렇습니다.\n" + "\n".join(f"· {c['k']}: {c['v']}" for c in crit[:4])) if crit else ""
     extra = "\n".join(l for l in link.split("\n") if "쿠팡 파트너스" in l)
     # 12-03 운영자 "저기는 딱 저 길이로": 타래로 잘 이어졌던 오메가3 링크 글('이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: 주소')과 같은 한 줄 길이
-    short = "찾기 어려운 분들을 위해 기준에 맞는 제품만 모아 둔 곳입니다: " + m.group(0) + ("\n" + extra if extra else "")
+    # 12-14 운영자 공유 "고객은 해결책·편의성·경험에 돈을 낸다": 라벨 비교 수고를 덜어 준다는 편의성을 한 줄로(검증 반영)
+    short = "제품 뒷면을 하나하나 비교하지 않으셔도 되도록, 기준에 맞는 제품만 모아 둔 곳입니다: " + m.group(0) + ("\n" + extra if extra else "")
     return summ, short
 
 
