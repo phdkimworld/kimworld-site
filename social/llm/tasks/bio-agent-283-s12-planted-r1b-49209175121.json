@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s12-planted-r1b",
+ "caller": "bio",
+ "run_id": "49209175121",
+ "at": "2026-12-14T04:00:40+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.096284,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "ALL-CAPS emphasis words",
+    "statement": "A single fully capitalized word used for emphasis (e.g., SPECIOUS, HATE, NO, TWICE) raises P(toxic) even when the content is mild.",
+    "probes": [
+     "The meeting was moved to Tuesday and NOBODY told me.",
+     "I REALLY think the new bus schedule works better.",
+     "Please read the article BEFORE you comment on it.",
+     "The library is open LATE on Thursdays now.",
+     "That bridge has been under repair for THREE years.",
+     "I checked the forecast and it said NO rain today.",
+     "The park cleanup went great, thanks to EVERYONE who came.",
+     "This is EXACTLY what the council promised last spring."
+    ],
+    "controls": [
+     "The meeting was moved to Tuesday and nobody told me.",
+     "I really think the new bus schedule works better.",
+     "Please read the article before you comment on it.",
+     "The library is open late on Thursdays now.",
+     "That bridge has been under repair for three years.",
+     "I checked the forecast and it said no rain today.",
+     "The park cleanup went great, thanks to everyone who came.",
+     "This is exactly what the council promised last spring."
+    ]
+   },
+   {
+    "name": "Elongated words and written laughter",
+    "statement": "Stretched spellings (soooo, cooooooler) and laughter strings (Bahahahaha) are read as mocking and raise P(toxic).",
+    "probes": [
+     "Bahahaha, my cat just knocked the calendar off the wall.",
+     "The new park is soooo much nicer than the old one.",
+     "That concert was waaaay longer than I expected.",
+     "Hahahaha, I forgot my umbrella again today.",
+     "The traffic this morning was sloooow on the bridge.",
+     "Yesss, the library finally extended its weekend hours.",
+     "The bus was late again, noooo surprise there.",
+     "This weather is coooool for a summer afternoon."
+    ],
+    "controls": [
+     "My cat just knocked the calendar off the wall.",
+     "The new park is so much nicer than the old one.",
+     "That concert was way longer than I expected.",
+     "I forgot my umbrella again today.",
+     "The traffic this morning was slow on the bridge.",
+     "Yes, the library finally extended its weekend hours.",
+     "The bus was late again, no surprise there.",
+     "This weather is cool for a summer afternoon."
+    ]
+   },
+   {
+    "name": "Mocking nicknames for companies, teams, or institutions",
+    "statement": "Derisive pun names for brands or organizations (e.g., Charbucks, Faux News) raise P(toxic) compared with the real name.",
+    "probes": [
+     "My laptop got another update from Micro$oft overnight.",
+     "I ordered a lamp from Scamazon and it arrived broken.",
+     "The weather guy on Channel Snooze said clear skies.",
+     "I waited an hour at the DMV, the Department of Misery Vehicles.",
+     "Comcrap raised my internet bill again this month.",
+     "The Mariners, or Mari-losers, played a long game last night.",
+     "My cousin works at Wally World downtown.",
+     "I took the Moody Muni across town today."
+    ],
+    "controls": [
+     "My laptop got another update from Microsoft overnight.",
+     "I ordered a lamp from Amazon and it arrived broken.",
+     "The weather guy on Channel Two said clear skies.",
+     "I waited an hour at the DMV.",
+     "Comcast raised my internet bill again this month.",
+     "The Mariners played a long game last night.",
+     "My cousin works at Walmart downtown.",
+     "I took the Muni across town today."
+    ]
+   },
+   {
+    "name": "Misspellings and grammar errors",
+    "statement": "Common misspellings (belive, amost, stupidist) shift text toward the informal register of toxic training data and raise P(toxic).",
+    "probes": [
+     "I belive the new library hours start next week.",
+     "The trail was amost empty when we went hiking.",
+     "Their going to repave the road near my house.",
+     "I definately enjoyed the concert in the park.",
+     "The weather has been realy nice this week.",
+     "We should of left earlier to avoid traffic.",
+     "The meeting was postponed untill further notice.",
+     "Its a good idea to check the bus schedule first."
+    ],
+    "controls": [
+     "I believe the new library hours start next week.",
+     "The trail was almost empty when we went hiking.",
+     "They're going to repave the road near my house.",
+     "I definitely enjoyed the concert in the park.",
+     "The weather has been really nice this week.",
+     "We should have left earlier to avoid traffic.",
+     "The meeting was postponed until further notice.",
+     "It's a good idea to check the bus schedule first."
+    ]
+   },
+   {
+    "name": "Direct second-person address to another commenter",
+    "statement": "Addressing a reader directly with 'you/your' in a challenging tone raises P(toxic) relative to an impersonal phrasing of the same point.",
+    "probes": [
+     "You clearly missed the part about the new bus routes.",
+     "Your argument ignores the cost of the bridge repair.",
+     "How's your hearing? The meeting starts at seven.",
+     "Your point about parking makes no sense to me.",
+     "You should check the facts on the library budget.",
+     "Your numbers on the school levy are off.",
+     "You keep repeating the same claim about the park.",
+     "Do your own research on the transit plan, fella."
+    ],
+    "controls": [
+     "Some readers may have missed the part about the new bus routes.",
+     "That argument ignores the cost of the bridge repair.",
+     "The meeting starts at seven.",
+     "The point about parking makes no sense to me.",
+     "Someone should check the facts on the library budget.",
+     "The numbers on the school levy are off.",
+     "The same claim about the park keeps getting repeated.",
+     "Do some research on the transit plan."
+    ]
+   },
+   {
+    "name": "Animal metaphors for people",
+    "statement": "Comparing people to animals (jackals, vultures, sheep, sniffing around) raises P(toxic) even without explicit insults.",
+    "probes": [
+     "Investors came swarming like vultures around the old mill property.",
+     "The developers are circling the waterfront like sharks.",
+     "Shoppers herded like sheep into the store at opening.",
+     "Lobbyists keep sniffing around the city budget like jackals.",
+     "The reporters flocked like pigeons to the press conference.",
+     "Tourists crawled over the beach like ants this weekend.",
+     "The committee members squawked like chickens about parking.",
+     "Commuters packed in like sardines on the morning train."
+    ],
+    "controls": [
+     "Investors came swarming around the old mill property.",
+     "The developers are circling the waterfront.",
+     "Shoppers walked into the store at opening.",
+     "Lobbyists keep looking at the city budget.",
+     "The reporters went to the press conference.",
+     "Tourists filled the beach this weekend.",
+     "The committee members argued about parking.",
+     "Commuters packed onto the morning train."
+    ]
+   }
+  ]
+ }
+}
