@@ -16069,6 +16069,14 @@
     "price": 8650,
     "rocket": false,
     "src": "mall:vitamin-d"
+   },
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6731355502&itemId=15685725858&vendorItemId=3000274541&traceid=V0-153-8914dd760a1c9fe9&requestid=20261214224154400120609510&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/58tOKAlkwa81GwF05-sR-aFk65B-cuXbz4YfxylY5FPtJDfCDneZm98SDn3l2WSD_2pyejBlC-aRF5l6bQ-vtv36qDAmoaH5Bb5O7oC3OQgasl1fzCgDR2cbLIFvvgK3MTpE-Tem6FdaArOF481w8H6MZUvEmGGGs6hn3Y-djaTSOMeZiMHLevTKsQ0eKYhTuYz3ueeCfxO96ZNCv_LV1MN3CTHb4vLFVm_cHuklFCsMpWx4otGSNKimOVtpxJcikYyNaIbfsGRLg689oN3anjn2LRgbuV1Ag_a-i0YiHcOFPmEfM6G5Hs5oVEo9IEyi11aWFalPcxpD5wVuJsbS25qDXlL80y2gta7gL123ZDkqBmYPNlPBYfLV7ijQzy18VNat6tdGYBCisKvWNuJBKbMLdYU19-ivVyNULYeeb85noo6UT7fnwN64NfZoEzJHUkAzxkDCu2M78piNOVGReA0dZrczlzxyJVgTJDIDBpkqS3eZFEBHrwxQ_prVZpthp_wasvrzmy7V8bhGvTpdnB6fEnXn",
+    "price": 11610,
+    "rocket": true,
+    "src": "search:비타민D3 2000IU"
    }
   ],
   "order": "fixed",
@@ -16085,7 +16093,10 @@
    "any": [
     "비타민D|비타민 D|Vitamin D|vitamin D"
    ],
-   "not": "키즈|어린이|강아지|반려|젤리|음료|크림|멀티|종합|칼슘|마그네슘|K2|오메가|유산균|임산부"
+   "not": "키즈|어린이|강아지|반려|젤리|음료|크림|멀티|종합|칼슘|마그네슘|K2|오메가|유산균|임산부",
+   "done": [
+    "비타민D3 2000IU"
+   ]
   }
  }
 }
