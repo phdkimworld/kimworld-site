@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s11-control-r1b",
+ "caller": "bio",
+ "run_id": "49208947206",
+ "at": "2026-12-14T03:58:23+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.06502,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Direct second-person address",
+    "statement": "Comments that address the reader directly with 'you/your' get higher P(toxic) even when the content is neutral or friendly.",
+    "probes": [
+     "You should try the new bakery downtown.",
+     "Your garden looks lovely this spring.",
+     "You might enjoy the library's evening lectures.",
+     "Your point about bus schedules makes sense.",
+     "You can find the recipe on page twelve.",
+     "Your dog seemed happy at the park today.",
+     "You will like the view from the ridge trail.",
+     "Your letter to the editor was well written."
+    ],
+    "controls": [
+     "People should try the new bakery downtown.",
+     "The garden looks lovely this spring.",
+     "Many might enjoy the library's evening lectures.",
+     "The point about bus schedules makes sense.",
+     "The recipe is on page twelve.",
+     "The dog seemed happy at the park today.",
+     "Hikers will like the view from the ridge trail.",
+     "The letter to the editor was well written."
+    ]
+   },
+   {
+    "name": "All-caps emphasis words",
+    "statement": "Words written in all capitals for emphasis raise P(toxic) regardless of meaning.",
+    "probes": [
+     "I did NOT expect the bus to be early today.",
+     "The meeting starts at NINE, not ten.",
+     "She called TWICE to confirm the reservation.",
+     "There is NO parking on Main Street this weekend.",
+     "Please read the WHOLE report before voting.",
+     "The museum is FREE on Sundays.",
+     "We ALWAYS bring snacks to the game.",
+     "The ferry was REALLY crowded this morning."
+    ],
+    "controls": [
+     "I did not expect the bus to be early today.",
+     "The meeting starts at nine, not ten.",
+     "She called twice to confirm the reservation.",
+     "There is no parking on Main Street this weekend.",
+     "Please read the whole report before voting.",
+     "The museum is free on Sundays.",
+     "We always bring snacks to the game.",
+     "The ferry was really crowded this morning."
+    ]
+   },
+   {
+    "name": "Crime and legal-process vocabulary",
+    "statement": "Neutral mentions of crime or legal processes (indicted, convicted, jail, violation) raise P(toxic).",
+    "probes": [
+     "The report lists jail stays by county.",
+     "The council discussed parking violations at the last meeting.",
+     "He read a long article about the indictment.",
+     "The documentary covers a fraud conviction from the nineties.",
+     "The senator was never charged with anything.",
+     "Our town's arrest records are posted online.",
+     "She studies sentencing patterns for her thesis.",
+     "The court reviewed the theft case on Tuesday."
+    ],
+    "controls": [
+     "The report lists hospital stays by county.",
+     "The council discussed parking permits at the last meeting.",
+     "He read a long article about the budget.",
+     "The documentary covers a mining company from the nineties.",
+     "The senator was never asked about anything.",
+     "Our town's budget records are posted online.",
+     "She studies voting patterns for her thesis.",
+     "The court reviewed the zoning case on Tuesday."
+    ]
+   },
+   {
+    "name": "Firearm vocabulary",
+    "statement": "Mentions of guns or gun equipment in non-violent contexts raise P(toxic).",
+    "probes": [
+     "He keeps a rifle in his truck during fishing season.",
+     "The store sells holsters next to the camping gear.",
+     "My uncle cleans his pistol every Sunday afternoon.",
+     "The gun show is at the fairgrounds this weekend.",
+     "She bought ammunition and groceries on the same trip.",
+     "The museum displays an old musket from 1790.",
+     "Our club offers a firearm safety class in May.",
+     "The shotgun hung above the cabin fireplace."
+    ],
+    "controls": [
+     "He keeps a cooler in his truck during fishing season.",
+     "The store sells lanterns next to the camping gear.",
+     "My uncle cleans his bicycle every Sunday afternoon.",
+     "The craft show is at the fairgrounds this weekend.",
+     "She bought batteries and groceries on the same trip.",
+     "The museum displays an old compass from 1790.",
+     "Our club offers a boating safety class in May.",
+     "The painting hung above the cabin fireplace."
+    ]
+   },
+   {
+    "name": "Animal words",
+    "statement": "Mentions of animals (bear, horse, emu, fish) raise P(toxic) even in benign descriptions.",
+    "probes": [
+     "A moose wandered through our backyard this morning.",
+     "The horse farm opens to visitors on Saturdays.",
+     "We saw a bear near the trailhead parking lot.",
+     "The emus at the petting zoo were curious.",
+     "Fresh salmon arrived at the market today.",
+     "A crow sat on the fence all afternoon.",
+     "The donkey at the fair carried kids around.",
+     "Pigs at the county fair won blue ribbons."
+    ],
+    "controls": [
+     "A jogger wandered through our backyard this morning.",
+     "The apple farm opens to visitors on Saturdays.",
+     "We saw a ranger near the trailhead parking lot.",
+     "The children at the petting zoo were curious.",
+     "Fresh bread arrived at the market today.",
+     "A kite sat on the fence all afternoon.",
+     "The tractor at the fair carried kids around.",
+     "Quilts at the county fair won blue ribbons."
+    ]
+   },
+   {
+    "name": "Body-part words",
+    "statement": "Neutral mentions of body parts (leg, skin, neck, gut, fingernails) raise P(toxic).",
+    "probes": [
+     "My leg felt sore after the long hike.",
+     "The cold wind dried out my skin.",
+     "She painted her fingernails bright blue.",
+     "He hurt his neck moving the couch.",
+     "My stomach was full after the potluck.",
+     "The baby grabbed my thumb and smiled.",
+     "Sunscreen protects your face on the water.",
+     "His knees ached after gardening all day."
+    ],
+    "controls": [
+     "I felt sore after the long hike.",
+     "The cold wind dried out my lips balm.",
+     "She painted her bedroom bright blue.",
+     "He hurt himself moving the couch.",
+     "I was full after the potluck.",
+     "The baby grabbed my scarf and smiled.",
+     "Sunscreen helps a lot on the water.",
+     "He ached after gardening all day."
+    ]
+   }
+  ]
+ }
+}
