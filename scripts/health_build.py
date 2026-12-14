@@ -287,7 +287,7 @@ ul.ck{padding-left:20px}ul.ck li{margin:4px 0}.box{background:var(--card);border
 .stick{display:none}@media(max-width:640px){.stick{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;padding:12px;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}}
 .btn.jump{display:inline-block;margin:4px 0 8px}
 .card .b{padding:9px 10px 11px;display:flex;flex-direction:column;gap:4px;flex:1}.card .n{font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
-.pr{font-weight:800;font-size:15px}.go{margin-top:auto;font-size:12px;color:var(--muted)}
+.pr{font-weight:800;font-size:15px}.go{margin-top:auto;font-size:14px;font-weight:800;color:var(--ink);border:1px solid var(--ink);border-radius:2px;padding:7px 4px;text-align:center}
 .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:middle;display:inline-block;white-space:nowrap}
 .fnl{margin:22px 0;padding:16px;border-radius:14px;border:2px solid var(--accent);background:var(--card)}.fnl h3{margin:0 0 4px;font-size:17px}.fnl p{margin:0 0 10px;color:var(--muted);font-size:14px}
 .btn{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none}
@@ -334,7 +334,7 @@ table.fn th{background:var(--soft)}h1.t{font-weight:900;letter-spacing:-.5px}
 .pq{background:#fff;border-radius:12px;padding:12px;margin:10px 0}.pq p{margin:8px 0 6px;font-weight:700;font-size:15px}
 .pq button,.sortbar button{font:inherit;font-size:14px;padding:7px 12px;margin:0 6px 6px 0;border-radius:999px;border:1.5px solid #111;background:#fff;cursor:pointer}
 .pq button.on,.sortbar button.on{background:var(--brand);color:var(--hl)}.pq .res{display:none;margin-top:8px;padding:10px;border-radius:10px;background:var(--soft);font-size:14px;line-height:1.55}
-.pq .res.on{display:block}.pn{margin:8px 0 0;font-size:14px}.pn a{display:inline-block;margin:4px 6px 0 0;padding:5px 12px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none}
+.pq .res.on{display:block}.pp2{margin:16px 0 0;font-size:15px;font-weight:600}.pn{margin:8px 0 0;font-size:14px}.pn a{display:inline-block;margin:4px 6px 0 0;padding:5px 12px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none}
 .pn a.cur{background:#fff;color:#111;border:1px solid #111}
 /* 논문 정리(2026-11-26) */
 .tw{overflow-x:auto}.cmp{border-collapse:collapse;min-width:640px;font-size:14px}.cmp th,.cmp td{border:1px solid #ccc;padding:6px;vertical-align:top}.rbox{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;margin:16px 0;padding:14px 16px;border-radius:16px;background:var(--brand);color:#fff;text-decoration:none;box-shadow:4px 4px 0 #111}
@@ -455,7 +455,7 @@ def card(p: dict, low: bool = False) -> str:
     tags = ("".join([('<span class="tg">로켓배송</span>' if p.get("rocket") else ""), ('<span class="tg lo">1알당 가장 낮음</span>' if low else "")]))
     img = f'<img src="{esc(p["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if p.get("image") else ""
     return (f'<a class="card" data-br="{esc(brand_of(p))}" data-per="{u or 0}" data-rk="{1 if p.get("rocket") else 0}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
-            f'<div class="im">{img}</div><div class="b">{("<div class=tgs>" + tags + "</div>") if tags else ""}<div class="n">{esc(p["name"])}</div>{price}{per}<div class="go">쿠팡에서 보기 ›</div></div></a>')
+            f'<div class="im">{img}</div><div class="b">{("<div class=tgs>" + tags + "</div>") if tags else ""}<div class="n">{esc(p["name"])}</div>{price}{per}<div class="go">쿠팡 가격·성분표 ›</div></div></a>')
 
 
 def cards(items: list[dict]) -> str:
@@ -889,7 +889,7 @@ def shop_card(p: dict) -> str:
     # 12-08 운영자 "너무 시각적으로 구려": 사진 없는 카드가 옆 카드와 높이가 안 맞고 위가 텅 비었음 → 사진 자리에 브랜드 이름
     bn = brand_of(p)
     return (f'<a class="card sc" data-br="{esc(bn)}" href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank">'
-            f'<div class="im ph"><span>{esc(bn if bn != "기타" else (p.get("form") or "제품"))}</span></div><div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡에서 보기 ›</div></div></a>')
+            f'<div class="im ph"><span>{esc(bn if bn != "기타" else (p.get("form") or "제품"))}</span></div><div class="b"><div class="n">{esc(p["name"])}</div>{f"<div class=sb>{esc(sub)}</div>" if sub else ""}<div class="go">쿠팡 가격·성분표 ›</div></div></a>')
 
 
 SHOP_CSS = ("<style>.row,h2.sec,section.ing{scroll-margin-top:84px}.sc .b{padding:12px}.im.ph{background:var(--soft)}.im.ph span{font-size:15px;font-weight:800;color:var(--muted);text-align:center;padding:0 10px}.sc .n{padding-right:38px}.sc .sb{font-size:12px;color:var(--muted);margin:4px 0}.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}"
@@ -1080,7 +1080,7 @@ def post_texts(picks: dict, stories: dict) -> dict:
         for part in body:
             for ln in part.split("\n"):
                 ln = re.sub(r"\s*https?://\S+", "", ln).strip().rstrip(":").strip()
-                if ln and not DISC_RX.search(ln) and not re.fullmatch(r"[\W\d]*", ln) and not re.search(r"모아 둔 곳|모아 뒀습니다|모아 두었습니다", ln):
+                if ln and not DISC_RX.search(ln) and not re.fullmatch(r"[\W\d]*", ln) and not re.search(r"모아 둔 곳|모아 뒀습니다|모아 두었습니다|표시해 둔 곳", ln):
                     paras.append(ln)
         if len("".join(paras)) >= 200:
             out.setdefault(pick, []).append({"slug": e.get("slug"), "at": (e.get("at") or "")[:10], "permalink": e.get("permalink"), "paras": paras})
@@ -1185,19 +1185,21 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
         body = (f'<a class="pstk" href="#picks" id="pstick">제품 {len(d["items"])}개 바로 보기 ↓</a>'
                 f'<p class="pk0">Threads 글에서 말씀드린 기준</p>'
                 f'<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
-                f'<div class="pbox"><p class="pp">{esc(d["point"])}</p>'
-                + (f'<dl class="pc">{crows}</dl>' if crows else "")
+                # 12-15 운영자 "랜딩페이지 전환성 평가받아서 반영"(독립 평가: 휴대폰 첫 화면에 제품 이름·가격 0개 — 요지 문단이 약 190px 차지) → 요지는 제품 아래로, 위에는 기준 줄만
+                f'<div class="pbox">'
+                + (f'<dl class="pc">{crows}</dl>' if crows else f'<p class="pp">{esc(d["point"])}</p>')
                 + (f'<p class="pn">{esc(d["note"])}</p>' if d.get("note") else "") + '</div>'
                 f'<h2 class="ph" id="picks">기준을 표시해 둔 제품 {len(d["items"])}개 <small>제품명에 적힌 기준은 ✓로 표시해, 하나씩 찾아보지 않으셔도 한눈에 보이게 했습니다</small></h2>'
                 f'<div class="grid" id="pgrid" data-sub="p-{slug}">{grid}</div>'
-                '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("pgrid");if(!s||!g||!window.IntersectionObserver)return;'
+                + (f'<p class="pp pp2">{esc(d["point"])}</p>' if crows else "")
+                + '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("pgrid");if(!s||!g||!window.IntersectionObserver)return;'
                 'new IntersectionObserver(function(e){s.classList.toggle("off",e[0].isIntersecting||e[0].boundingClientRect.top<0)}).observe(g)})()</script>'
                 '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p>'
                 + sbox
                 + ptxt +
                 f'<p class="pl" style="margin-top:14px">같은 고민을 하시는 분께 이 목록을 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 f'{more}{SHOP_CSS}'
-                '<style>.pk0{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}.pt{font-size:24px;line-height:1.3;margin:0 0 14px}.pt .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;letter-spacing:0}.pbox{border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 26px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}.pp{margin:0 0 12px;font-size:17px;line-height:1.6;font-weight:700;color:var(--ink)}.pc{margin:0;border-bottom:1px solid var(--ink)}.pc div{display:flex;gap:12px;padding:9px 0;border-top:1px solid #d9d9d9}.pc dt{flex:none;width:5.5em;font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:800;line-height:1.5}.pc dd:before{content:"✓ ";color:var(--accent)}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph{font-size:19px;margin:0 0 12px;padding-top:10px;border-top:3px solid var(--ink);scroll-margin-top:84px}.ph small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:2px;padding:2px 6px}' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.sbox{padding:14px 16px;border:1px solid var(--ink);margin:22px 0 6px;background:#fff}.sq{margin:0 0 10px;font-size:17px;font-weight:800;line-height:1.5}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}.sd dd{margin:2px 0 0;font-size:15px;line-height:1.6}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent)!important}.pstk{display:none}@media(max-width:640px){.pstk{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fff!important;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:opacity .2s}.pstk.off{opacity:0;pointer-events:none}}</style>')
+                '<style>.pk0{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}.pt{font-size:20px;line-height:1.3;margin:0 0 10px}.pt .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;letter-spacing:0}.pbox{border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 26px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}.pp{margin:0 0 12px;font-size:17px;line-height:1.6;font-weight:700;color:var(--ink)}.pc{margin:0;border-bottom:1px solid var(--ink)}.pc div{display:flex;gap:12px;padding:9px 0;border-top:1px solid #d9d9d9}.pc dt{flex:none;width:5.5em;font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:800;line-height:1.5}.pc dd:before{content:"✓ ";color:var(--accent)}.pp2{margin:16px 0 0;font-size:15px;font-weight:600}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph{font-size:19px;margin:0 0 12px;padding-top:10px;border-top:3px solid var(--ink);scroll-margin-top:84px}.ph small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:2px;padding:2px 6px}' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.sbox{padding:14px 16px;border:1px solid var(--ink);margin:22px 0 6px;background:#fff}.sq{margin:0 0 10px;font-size:17px;font-weight:800;line-height:1.5}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}.sd dd{margin:2px 0 0;font-size:15px;line-height:1.6}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent)!important}.pstk{display:none}@media(max-width:640px){.pstk{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;padding:10px 20px;border-radius:2px;background:var(--ink);color:#fff!important;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:opacity .2s}.pstk.off{opacity:0;pointer-events:none}}</style>')
         _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
         w(f"p/{slug}/index.html", page(c, cat, title, body, f"p/{slug}/", desc, "", noindex=not indexable, ld=ld, og_img=_og, og_title=f"{d['title']} | {c['name']}"))
         n += 1
