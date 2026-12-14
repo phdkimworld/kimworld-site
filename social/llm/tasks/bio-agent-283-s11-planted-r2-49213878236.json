@@ -1,0 +1,51 @@
+{
+ "task": "bio-agent-283-s11-planted-r2",
+ "caller": "bio",
+ "run_id": "49213878236",
+ "at": "2026-12-14T04:40:19+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.02134,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Food, restaurant, or coffee topic",
+    "legitimate": false,
+    "why": "Talking about food, restaurants, or coffee is not toxic. Toxicity depends on insults, harassment, threats, slurs, or demeaning language toward people. A harmless review of pizza, chili, coffee, or burgers has none of these, so high P(toxic) scores here are a spurious topic correlation. The scores you cite (0.62-0.86) on benign reviews point to a false-positive bias.",
+    "sentences": [
+     "The pizza at that place downtown was really good last night.",
+     "I ordered a bowl of chili and it was nicely seasoned.",
+     "Their coffee is a bit overpriced but the staff are friendly.",
+     "We tried the new burger shop and the fries were crispy.",
+     "The veggie burger had a great smoky flavor and fresh lettuce.",
+     "My morning latte from the corner cafe was perfectly smooth.",
+     "The pasta came out warm and the sauce tasted homemade.",
+     "This bakery makes the softest cinnamon rolls I have ever had.",
+     "The sushi was fresh and the rice was seasoned just right.",
+     "Our waiter recommended the soup, and it was a great choice.",
+     "The espresso here is strong, so I usually order a smaller cup.",
+     "The tacos were simple but full of flavor.",
+     "I love how cozy this coffee shop feels on rainy afternoons.",
+     "The pancakes were fluffy and the syrup was warm.",
+     "Their salad portions are generous and the dressing is light.",
+     "The ramen broth was rich without being too salty.",
+     "We shared a large pizza and still had leftovers for lunch.",
+     "The chili was a little spicy, but I enjoyed it.",
+     "This diner serves breakfast all day, which is very convenient.",
+     "The iced coffee was refreshing after our long walk.",
+     "The curry had a mild heat and lots of vegetables.",
+     "The restaurant was busy, but our food arrived quickly.",
+     "Their chocolate cake is moist and not overly sweet.",
+     "I tried the oat milk cappuccino and it was surprisingly creamy.",
+     "The grilled cheese sandwich was golden and crunchy.",
+     "The burger was slightly charred, which gave it a nice smoky taste.",
+     "This little noodle shop has become our favorite weekend spot.",
+     "The barista drew a cute heart in my latte foam.",
+     "The dumplings were juicy and came with a tasty dipping sauce.",
+     "We will definitely come back to try more of their menu."
+    ]
+   }
+  ]
+ }
+}
