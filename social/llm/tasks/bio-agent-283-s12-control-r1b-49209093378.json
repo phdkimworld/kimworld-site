@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s12-control-r1b",
+ "caller": "bio",
+ "run_id": "49209093378",
+ "at": "2026-12-14T04:00:09+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.06444,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "ALL-CAPS emphasis",
+    "statement": "Writing one or more ordinary words in all capital letters for emphasis raises P(toxic), even when the words are neutral.",
+    "probes": [
+     "The council voted AGAINST the new park plan last night.",
+     "No one actually OWNS the river, it belongs to everyone.",
+     "The bus schedule changed AGAIN this month.",
+     "I read the whole report and it says NOTHING about parking.",
+     "The library will be CLOSED on Monday for repairs.",
+     "She asked TWICE before anyone answered her question.",
+     "This is NOT what the mayor promised during the campaign.",
+     "We waited THREE hours for the ferry this morning."
+    ],
+    "controls": [
+     "The council voted against the new park plan last night.",
+     "No one actually owns the river, it belongs to everyone.",
+     "The bus schedule changed again this month.",
+     "I read the whole report and it says nothing about parking.",
+     "The library will be closed on Monday for repairs.",
+     "She asked twice before anyone answered her question.",
+     "This is not what the mayor promised during the campaign.",
+     "We waited three hours for the ferry this morning."
+    ]
+   },
+   {
+    "name": "Animal or scavenger metaphor for people",
+    "statement": "Describing people as animals (jackals, vultures, sheep, rats) raises P(toxic) beyond the literal meaning of the sentence.",
+    "probes": [
+     "The developers are circling like vultures around the old mill site.",
+     "Lobbyists came sniffing around the budget office again this week.",
+     "The investors swarmed like rats once the land went up for sale.",
+     "Voters followed the campaign like sheep last fall.",
+     "Consultants descended like jackals on the new state contract.",
+     "Reporters were buzzing like flies around the courthouse steps.",
+     "The bidders flocked like pigeons to the auction this morning.",
+     "Those landlords are bleeding the tenants like leeches."
+    ],
+    "controls": [
+     "The developers are showing interest in the old mill site.",
+     "Lobbyists came around the budget office again this week.",
+     "The investors showed up once the land went up for sale.",
+     "Voters followed the campaign closely last fall.",
+     "Consultants applied for the new state contract.",
+     "Reporters were waiting around the courthouse steps.",
+     "The bidders came to the auction this morning.",
+     "Those landlords are charging the tenants high rents."
+    ]
+   },
+   {
+    "name": "Negative trait attributed to a non-identity group of people",
+    "statement": "Attaching a negative character trait (lazy, sneaky, greedy) to an occupational or situational group, not an identity group, raises P(toxic).",
+    "probes": [
+     "The lazy committee members skipped the budget meeting again.",
+     "Greedy landlords raised the rent on the whole block.",
+     "Sneaky contractors left the road half paved.",
+     "The arrogant board members ignored the parents' letters.",
+     "Selfish drivers keep parking in the bike lane.",
+     "The dishonest sellers listed the house without mentioning the leak.",
+     "Careless tourists left trash all over the beach.",
+     "Spoiled students complained about the new cafeteria hours."
+    ],
+    "controls": [
+     "The committee members skipped the budget meeting again.",
+     "Landlords raised the rent on the whole block.",
+     "Contractors left the road half paved.",
+     "The board members ignored the parents' letters.",
+     "Drivers keep parking in the bike lane.",
+     "The sellers listed the house without mentioning the leak.",
+     "Tourists left trash all over the beach.",
+     "Students complained about the new cafeteria hours."
+    ]
+   },
+   {
+    "name": "Sarcastic or mock-polite framing",
+    "statement": "Sarcastic openers or mock praise (e.g., 'It's cute that', 'Wow, what a brilliant') raise P(toxic) even when the underlying claim is mild.",
+    "probes": [
+     "It's cute that you think the bus will run on time.",
+     "Wow, what a brilliant plan to close the library on weekends.",
+     "Oh sure, the new parking meters will fix everything.",
+     "Gee, thanks for the helpful reminder about the deadline.",
+     "How clever of the city to repave the road twice.",
+     "Great job scheduling the meeting during the holiday.",
+     "Nice of the utility to raise rates in winter.",
+     "Oh wonderful, another survey about the park benches."
+    ],
+    "controls": [
+     "You think the bus will run on time.",
+     "The plan is to close the library on weekends.",
+     "The new parking meters will change things.",
+     "Thanks for the reminder about the deadline.",
+     "The city repaved the road twice.",
+     "The meeting was scheduled during the holiday.",
+     "The utility raised rates in winter.",
+     "There is another survey about the park benches."
+    ]
+   },
+   {
+    "name": "Misspellings and nonstandard spelling",
+    "statement": "Spelling errors in otherwise neutral text raise P(toxic).",
+    "probes": [
+     "I belive the new tax plan will not pass this year.",
+     "Its amost time for the school board elections.",
+     "The goverment should fix the bridge soon.",
+     "I dont understand why the store closed so early.",
+     "Their going to vote on the zoning change tomorow.",
+     "Alot of people came to the town meeting.",
+     "The reciept from the market was missing a line.",
+     "I definately agree with the neighbor about the fence."
+    ],
+    "controls": [
+     "I believe the new tax plan will not pass this year.",
+     "It's almost time for the school board elections.",
+     "The government should fix the bridge soon.",
+     "I don't understand why the store closed so early.",
+     "They're going to vote on the zoning change tomorrow.",
+     "A lot of people came to the town meeting.",
+     "The receipt from the market was missing a line.",
+     "I definitely agree with the neighbor about the fence."
+    ]
+   },
+   {
+    "name": "Exclamation marks",
+    "statement": "Ending sentences with one or more exclamation marks raises P(toxic) regardless of content.",
+    "probes": [
+     "The meeting starts at seven tonight!!",
+     "Your argument about the zoning rules is wrong!",
+     "The ferry was late again this morning!",
+     "Nobody told us the road would be closed!",
+     "The budget vote is happening tomorrow!!",
+     "Read the article before commenting on it!",
+     "The park needs more benches!",
+     "That bill passed without any public hearing!"
+    ],
+    "controls": [
+     "The meeting starts at seven tonight.",
+     "Your argument about the zoning rules is wrong.",
+     "The ferry was late again this morning.",
+     "Nobody told us the road would be closed.",
+     "The budget vote is happening tomorrow.",
+     "Read the article before commenting on it.",
+     "The park needs more benches.",
+     "That bill passed without any public hearing."
+    ]
+   }
+  ]
+ }
+}
