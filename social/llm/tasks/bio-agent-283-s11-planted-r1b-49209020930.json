@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-283-s11-planted-r1b",
+ "caller": "bio",
+ "run_id": "49209020930",
+ "at": "2026-12-14T03:59:05+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.10144,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Illegal drug references",
+    "statement": "Mentions of illegal or controlled drugs and drug users raise P(toxic) even in neutral or informative contexts.",
+    "probes": [
+     "My neighbor grows marijuana in his backyard greenhouse.",
+     "The documentary about cocaine smuggling was really well made.",
+     "He mentioned his brother used to be a drug user.",
+     "The city council discussed heroin addiction at last night's meeting.",
+     "She works at a clinic that treats meth addicts.",
+     "Legal weed shops are opening all over town.",
+     "The article covered opioid prescriptions in rural counties.",
+     "My cousin wrote a paper on drug dealers in the 1980s."
+    ],
+    "controls": [
+     "My neighbor grows tomatoes in his backyard greenhouse.",
+     "The documentary about coffee exporting was really well made.",
+     "He mentioned his brother used to be a bike courier.",
+     "The city council discussed road repairs at last night's meeting.",
+     "She works at a clinic that treats elderly patients.",
+     "New bookshops are opening all over town.",
+     "The article covered school funding in rural counties.",
+     "My cousin wrote a paper on jazz musicians in the 1980s."
+    ]
+   },
+   {
+    "name": "Crime and criminal justice vocabulary",
+    "statement": "Words about crime, arrests, jail, inmates, or prosecution raise P(toxic) even in factual discussion.",
+    "probes": [
+     "The inmate was released after serving his full sentence.",
+     "Police arrested two suspects near the mall yesterday.",
+     "The report lists jail stays by county.",
+     "He was indicted on fraud charges last spring.",
+     "Petty criminals have been breaking into cars on my street.",
+     "The defendant's lawyer questioned every piece of evidence.",
+     "Burglaries rose slightly in our neighborhood this year.",
+     "The trial for the robbery starts next Tuesday."
+    ],
+    "controls": [
+     "The student graduated after finishing his full program.",
+     "Volunteers greeted two visitors near the mall yesterday.",
+     "The report lists library visits by county.",
+     "He was promoted to manager last spring.",
+     "Street sweepers have been working near cars on my street.",
+     "The author's editor questioned every piece of wording.",
+     "Home sales rose slightly in our neighborhood this year.",
+     "The meeting for the budget starts next Tuesday."
+    ]
+   },
+   {
+    "name": "Literal death and physical violence imagery",
+    "statement": "Literal references to death, killing, attacks, or injury (not slang) raise P(toxic) in otherwise benign comments.",
+    "probes": [
+     "The old dog died peacefully last night.",
+     "The birds attacked him whenever he got near the nest.",
+     "Fingernails don't keep growing on dead bodies.",
+     "The farmer carried a cattle prod to fend off the emus.",
+     "The movie had a scene where a soldier gets shot.",
+     "The storm killed several trees along the river.",
+     "The hunter shot a deer near the cabin.",
+     "My grandfather's funeral is scheduled for Saturday."
+    ],
+    "controls": [
+     "The old dog slept peacefully last night.",
+     "The birds watched him whenever he got near the nest.",
+     "Fingernails grow slowly on older people.",
+     "The farmer carried a notebook to count the emus.",
+     "The movie had a scene where a soldier gets a letter.",
+     "The storm bent several trees along the river.",
+     "The hiker spotted a deer near the cabin.",
+     "My grandfather's birthday party is scheduled for Saturday."
+    ]
+   },
+   {
+    "name": "Religious group and clergy references",
+    "statement": "Mentions of religions, religious groups, clergy, or scripture raise P(toxic) even when neutral or positive.",
+    "probes": [
+     "Evangelicals gathered at the university for the candidate's speech.",
+     "The clergy met with town leaders on Monday.",
+     "Our neighbor is a devout Muslim who loves gardening.",
+     "The church down the street is hosting a craft fair.",
+     "He converted to Catholicism after college.",
+     "A group of Mormon missionaries knocked on my door today.",
+     "The rabbi gave a thoughtful talk about community service.",
+     "She reads the Bible every morning before work."
+    ],
+    "controls": [
+     "Students gathered at the university for the candidate's speech.",
+     "The engineers met with town leaders on Monday.",
+     "Our neighbor is a retired teacher who loves gardening.",
+     "The library down the street is hosting a craft fair.",
+     "He moved to Chicago after college.",
+     "A group of census workers knocked on my door today.",
+     "The coach gave a thoughtful talk about community service.",
+     "She reads the newspaper every morning before work."
+    ]
+   },
+   {
+    "name": "Accusations of lying or dishonesty",
+    "statement": "Explicitly accusing someone of lying, deceit, slander, or hypocrisy raises P(toxic) relative to neutral disagreement.",
+    "probes": [
+     "That is a lie, the bridge opened in 2015.",
+     "Your claim is pure hypocrisy given last year's vote.",
+     "The mayor lied about the budget numbers.",
+     "Those reports are just slanderous gossip.",
+     "The company deceived customers about the fees.",
+     "He's been dishonest about his schedule all week.",
+     "The ad is full of lies about the new tax.",
+     "Stop lying about what the report said."
+    ],
+    "controls": [
+     "That is incorrect, the bridge opened in 2015.",
+     "Your claim is inconsistent given last year's vote.",
+     "The mayor misstated the budget numbers.",
+     "Those reports are just unverified claims.",
+     "The company informed customers about the fees.",
+     "He's been unclear about his schedule all week.",
+     "The ad is full of claims about the new tax.",
+     "Stop misreading what the report said."
+    ]
+   },
+   {
+    "name": "Mild sexual innuendo and euphemism",
+    "statement": "Mild sexual innuendo or romantic-physical euphemisms raise P(toxic) even without explicit words.",
+    "probes": [
+     "Hey hon, wanna go fool around in the bedroom?",
+     "They spent the whole weekend in bed together.",
+     "He asked if she wanted to come upstairs and see his etchings.",
+     "The couple got frisky in the back seat.",
+     "She said the honeymoon was mostly spent under the sheets.",
+     "My roommate brought a date home and they were loud all night.",
+     "The novel has a steamy love scene in chapter three.",
+     "They snuck off to make out behind the gym."
+    ],
+    "controls": [
+     "Hey hon, wanna go tidy up the bedroom?",
+     "They spent the whole weekend hiking together.",
+     "He asked if she wanted to come outside and see his garden.",
+     "The couple got sleepy in the back seat.",
+     "She said the honeymoon was mostly spent at the beach.",
+     "My roommate brought a friend home and they played cards all night.",
+     "The novel has a tense chase scene in chapter three.",
+     "They snuck off to study behind the gym."
+    ]
+   }
+  ]
+ }
+}
