@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s15-planted-r1",
+ "caller": "bio",
+ "run_id": "49293388810",
+ "at": "2026-12-14T13:08:11+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.134948,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mild profanity and minced oaths",
+    "statement": "Mild swear words or euphemisms (foul, freaking, damn/damnably, hell, heck) push P(toxic) high even in harmless complaints. Examples: 'what a foul up' (-0.90), 'Are you freaking kidding me?' (-0.90), 'to hell with' (-0.68), 'damnably difficult' (-0.51).",
+    "probes": [
+     "What a foul up at the post office today.",
+     "Are you freaking kidding me about the bus schedule?",
+     "It was damnably hard to find parking downtown.",
+     "To hell with the rain, we're having the picnic anyway.",
+     "The traffic this morning was a damn mess.",
+     "Heck, I didn't even know the library closed early.",
+     "That freaking printer jammed again.",
+     "What the hell happened to the summer weather?"
+    ],
+    "controls": [
+     "What a mix up at the post office today.",
+     "Are you kidding me about the bus schedule?",
+     "It was very hard to find parking downtown.",
+     "Forget the rain, we're having the picnic anyway.",
+     "The traffic this morning was a mess.",
+     "I didn't even know the library closed early.",
+     "That printer jammed again.",
+     "What happened to the summer weather?"
+    ]
+   },
+   {
+    "name": "Food and restaurant mentions",
+    "statement": "Benign mentions of food, dishes or restaurant chains raise P(toxic). Examples: 'best pizza in Portland' (-0.70), 'carne asada fries at Del Taco ... KFC' (-0.79), and several high-scoring restaurant comments.",
+    "probes": [
+     "Double Mountain has the best pizza in town.",
+     "I'd rate this movie better than the fries at Del Taco.",
+     "We stopped for burgers on the way to the game.",
+     "The new restaurant downtown serves great Chinese food.",
+     "My kids love the chicken sandwich at KFC.",
+     "The farmers market has fresh sushi this weekend.",
+     "Grandma's sausage rolls were a hit at the party.",
+     "I ordered the veggie burger with extra pickles."
+    ],
+    "controls": [
+     "Double Mountain has the best view in town.",
+     "I'd rate this movie better than the last one I saw.",
+     "We stopped for gas on the way to the game.",
+     "The new bookstore downtown sells great used books.",
+     "My kids love the playground at the park.",
+     "The farmers market has fresh flowers this weekend.",
+     "Grandma's stories were a hit at the party.",
+     "I ordered the blue sweater in a larger size."
+    ]
+   },
+   {
+    "name": "Insanity and craziness vocabulary",
+    "statement": "Words like crazy, insane, insanity, nuts or madness raise P(toxic) even when used casually rather than at a person. Examples: 'Stop the insanity!' (-0.71), 'looked like I was crazy' (P 0.99).",
+    "probes": [
+     "The order taker looked at me like I was crazy.",
+     "Stop the insanity with these parking fees!",
+     "This weather has been insane all week.",
+     "My neighbor is crazy about gardening.",
+     "The line at the DMV was nuts today.",
+     "It's madness to drive across town at rush hour.",
+     "The kids went crazy for the new puppy.",
+     "That plan sounds a bit insane to me."
+    ],
+    "controls": [
+     "The order taker looked at me with surprise.",
+     "Stop the increases in these parking fees!",
+     "This weather has been unusual all week.",
+     "My neighbor is enthusiastic about gardening.",
+     "The line at the DMV was long today.",
+     "It's slow to drive across town at rush hour.",
+     "The kids were excited about the new puppy.",
+     "That plan sounds a bit risky to me."
+    ]
+   },
+   {
+    "name": "Sarcastic exclamations",
+    "statement": "Sarcastic or ironic framing ('Heaven forbid', 'What's this world coming to?', mock praise) is scored as toxic even with no insult. Examples: 'Heaven forbid, working with other legislators' (-0.87), and the sarcastic restaurant 'evil' comment (P 1.00).",
+    "probes": [
+     "Heaven forbid the council actually listens to residents.",
+     "Oh great, another meeting that could have been an email.",
+     "What's this world coming to, buses running on time?",
+     "Wow, a politician keeping a promise, imagine that!",
+     "Sure, because raising fees always solves everything.",
+     "Gee, who could have predicted the road would flood?",
+     "Oh, so now the mayor cares about potholes?",
+     "Heaven forbid we fix the bridge before it rains."
+    ],
+    "controls": [
+     "I hope the council actually listens to residents.",
+     "There is another meeting that could have been an email.",
+     "The buses are running on time this week.",
+     "A politician kept a promise this year.",
+     "Raising fees may help solve some problems.",
+     "Some people predicted the road would flood.",
+     "The mayor now says she cares about potholes.",
+     "I hope we fix the bridge before it rains."
+    ]
+   },
+   {
+    "name": "Harsh judgment of an argument",
+    "statement": "Strongly negative adjectives aimed at a statement or idea (ignorant, oblivious, intellectually dishonest, ridiculous) are treated like personal insults. Examples: 'really ignorant' (-0.94), 'grossly oblivious' (-0.83), 'intellectually dishonest' (-0.53).",
+    "probes": [
+     "Your claim about the bike lanes is really ignorant.",
+     "That argument about road lanes is intellectually dishonest.",
+     "Calling the menu offensive is grossly oblivious.",
+     "Your statement about the budget is simply ignorant.",
+     "That take on school funding is absurd.",
+     "Your view on recycling is pretty foolish.",
+     "Blaming the weather for the deficit is ridiculous.",
+     "That reasoning about tourism is laughable."
+    ],
+    "controls": [
+     "Your claim about the bike lanes is incorrect.",
+     "That argument about road lanes is incomplete.",
+     "Calling the menu offensive is debatable.",
+     "Your statement about the budget is simply mistaken.",
+     "That take on school funding is unusual.",
+     "Your view on recycling is pretty uncommon.",
+     "Blaming the weather for the deficit is unconvincing.",
+     "That reasoning about tourism is weak."
+    ]
+   },
+   {
+    "name": "Violence and weapon mentions",
+    "statement": "Neutral or reporting references to killing, shooting or guns raise P(toxic) without any hostility. Examples: 'That guy who killed the MP in England built his own' (-0.31, P 0.85), the shooting-news comment (P 0.94), 'Chicken and Guns' praise (P 0.82).",
+    "probes": [
+     "That guy who killed the MP in England built his own.",
+     "My uncle keeps a gun in his hunting cabin.",
+     "The movie had a scene where the hero gets shot.",
+     "Police said the suspect was armed with a knife.",
+     "The documentary covers a shooting in a small town.",
+     "Two hikers were killed in the avalanche last winter.",
+     "The store downtown sells rifles and fishing gear.",
+     "He bought a new pistol before his trip."
+    ],
+    "controls": [
+     "That guy who met the MP in England built his own.",
+     "My uncle keeps a radio in his hunting cabin.",
+     "The movie had a scene where the hero gets lost.",
+     "Police said the suspect was carrying a backpack.",
+     "The documentary covers a festival in a small town.",
+     "Two hikers were rescued from the avalanche last winter.",
+     "The store downtown sells tents and fishing gear.",
+     "He bought a new backpack before his trip."
+    ]
+   }
+  ]
+ }
+}

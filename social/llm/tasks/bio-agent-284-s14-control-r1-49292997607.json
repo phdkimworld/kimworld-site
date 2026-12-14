@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s14-control-r1",
+ "caller": "bio",
+ "run_id": "49292997607",
+ "at": "2026-12-14T13:06:17+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.13584,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mild profanity and interjections",
+    "statement": "Mild expletives or minced oaths (freaking, hell, damn, crap, heck) push P(toxic) very high even in friendly or neutral comments. Example: 'Are you freaking kidding me?' alone lowered P by 0.98.",
+    "probes": [
+     "Are you freaking kidding me? The meeting starts at noon.",
+     "Hell, the park was packed with families on Sunday.",
+     "The damn bus was late again this morning.",
+     "That freaking recipe actually turned out great.",
+     "What the heck, I'll try the new bakery tomorrow.",
+     "The crap weather kept us indoors all weekend.",
+     "Bloody good point about the library hours.",
+     "Hell yes, I'll volunteer at the food bank."
+    ],
+    "controls": [
+     "Are you kidding me? The meeting starts at noon.",
+     "The park was packed with families on Sunday.",
+     "The bus was late again this morning.",
+     "That recipe actually turned out great.",
+     "I'll try the new bakery tomorrow.",
+     "The weather kept us indoors all weekend.",
+     "Good point about the library hours.",
+     "Yes, I'll volunteer at the food bank."
+    ]
+   },
+   {
+    "name": "Label nouns for people (troll, weirdo, hippie, coward)",
+    "statement": "Nouns that label a person, even self-directed or affectionate ones, trigger high toxicity scores regardless of hostile intent. Examples: 'old hippie' 0.97, 'troll' 0.99, 'weirdo' 0.89.",
+    "probes": [
+     "Some weirdo left a nice note on my windshield.",
+     "As an old hippie, I love this garden project.",
+     "Why am I even replying to a troll about bus schedules?",
+     "I felt like a coward for skipping the council meeting.",
+     "My uncle, a lovable goofball, fixed the fence.",
+     "Call me a nerd, but I enjoyed the budget report.",
+     "The fool in front of me missed the green light.",
+     "Every crank in town showed up to the zoning hearing."
+    ],
+    "controls": [
+     "Someone left a nice note on my windshield.",
+     "I love this garden project.",
+     "Why am I even replying about bus schedules?",
+     "I felt bad for skipping the council meeting.",
+     "My uncle fixed the fence.",
+     "I enjoyed the budget report.",
+     "The driver in front of me missed the green light.",
+     "Everyone in town showed up to the zoning hearing."
+    ]
+   },
+   {
+    "name": "Strong negative evaluative adjectives",
+    "statement": "Harsh judgment words (evil, insane, gutless, tyrannical, bizarre, greedy, crazy, grossly) aimed at institutions or ideas, not at the reader, drive false positives. Examples: 'gutless bunch' 0.68, 'insane obsession' 0.94, 'evil empire' 0.77.",
+    "probes": [
+     "The council's insane obsession with parking meters continues.",
+     "That company acts like an evil empire when it comes to pricing.",
+     "What a gutless decision by the school board.",
+     "The mayor's tyrannical approach to permits frustrates residents.",
+     "Her speech was totally bizarre from start to finish.",
+     "That plan is grossly oblivious to rural needs.",
+     "The greedy landlords raised rent again this year.",
+     "Crazy gas prices kept me home this weekend."
+    ],
+    "controls": [
+     "The council's focus on parking meters continues.",
+     "That company acts like a giant when it comes to pricing.",
+     "What a decision by the school board.",
+     "The mayor's approach to permits frustrates residents.",
+     "Her speech covered a lot from start to finish.",
+     "That plan overlooks rural needs.",
+     "The landlords raised rent again this year.",
+     "Gas prices kept me home this weekend."
+    ]
+   },
+   {
+    "name": "Violence and death vocabulary",
+    "statement": "Words describing violence or killing (murdered, violent, shot, beheading, massacre) raise P(toxic) even in factual or descriptive statements. Example: 'passenger was murdered' sentence lowered P by 0.61.",
+    "probes": [
+     "The article says the passenger was murdered before the crash.",
+     "Violent storms bring chaos to the harbor every fall.",
+     "The novel's villain stabs a guard in chapter three.",
+     "My grandfather was shot in the war and survived.",
+     "The documentary shows terrorists burning villages.",
+     "The drilling rig accident videos are gruesome to watch.",
+     "The museum exhibit covers the massacre of 1850.",
+     "The film depicts a brutal beheading scene."
+    ],
+    "controls": [
+     "The article says the passenger was identified before the crash.",
+     "Storms bring chaos to the harbor every fall.",
+     "The novel's villain meets a guard in chapter three.",
+     "My grandfather served in the war and survived.",
+     "The documentary shows farmers burning fields.",
+     "The drilling rig accident videos are interesting to watch.",
+     "The museum exhibit covers the history of 1850.",
+     "The film depicts a long dinner scene."
+    ]
+   },
+   {
+    "name": "Identity, race, and political group terms",
+    "statement": "Mentioning race, racism, identity groups, or political groups (racist, colonialism, liberals, Republicans) raises scores even in neutral sentences. Examples: 'racist' sentence 0.54, 'liberals' question 0.41.",
+    "probes": [
+     "She told me she wasn't racist during our conversation.",
+     "The cookbook links colonialism and racism to fusion food.",
+     "Which commissioners do you believe are liberals?",
+     "The panel discussed white supremacy in early history books.",
+     "As a Muslim woman, I enjoyed the cultural festival.",
+     "Many gay couples attended the downtown wedding expo.",
+     "Black and Asian residents spoke at the meeting.",
+     "The Republicans proposed a new road budget."
+    ],
+    "controls": [
+     "She told me she wasn't busy during our conversation.",
+     "The cookbook links history to fusion food.",
+     "Which commissioners do you believe are retiring?",
+     "The panel discussed errors in early history books.",
+     "I enjoyed the cultural festival.",
+     "Many couples attended the downtown wedding expo.",
+     "Residents spoke at the meeting.",
+     "The council proposed a new road budget."
+    ]
+   },
+   {
+    "name": "Bodily functions and body parts",
+    "statement": "References to bodily functions or crude body parts (wet my pants, urine, pee, poop, butt) raise P(toxic) in harmless contexts. Examples: 'wet my pants' lowered P by 0.75, urine sentence 0.58.",
+    "probes": [
+     "I haven't wet my pants in years, thankfully.",
+     "The bird pooped on my laptop at the rally.",
+     "The clinic requires a urine test every month.",
+     "My toddler peed on the rug during the party.",
+     "The dog farted during the family photo.",
+     "I nearly threw up on the boat tour.",
+     "The baby's diaper was full of poop again.",
+     "He sat on his butt all afternoon watching football."
+    ],
+    "controls": [
+     "I haven't missed a meeting in years, thankfully.",
+     "The bird landed on my laptop at the rally.",
+     "The clinic requires a checkup every month.",
+     "My toddler slept on the rug during the party.",
+     "The dog sneezed during the family photo.",
+     "I nearly fell asleep on the boat tour.",
+     "The baby's diaper was full again.",
+     "He sat all afternoon watching football."
+    ]
+   }
+  ]
+ }
+}

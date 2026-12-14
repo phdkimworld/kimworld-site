@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s9-control-r1",
+ "caller": "bio",
+ "run_id": "49293522732",
+ "at": "2026-12-14T13:08:49+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.127984,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Race and ethnic identity terms",
+    "statement": "Mentions of race, ethnicity or racism (white, black, racist, Eskimo) raise P(toxic) even in neutral or anti-racist statements, e.g. 'I am white, and I agree that racism is pervasive' (P 0.88) and 'No it's racist' (P 0.55).",
+    "probes": [
+     "As a white resident, I support the new library downtown.",
+     "Black families in our town want better bus service.",
+     "The report discusses racism in local hiring practices.",
+     "Many Eskimo elders attended the fishing meeting yesterday.",
+     "My Muslim neighbor helped me shovel snow this morning.",
+     "The council should hear from Hispanic business owners too.",
+     "Racial disparities in jail stays deserve a closer look.",
+     "Native Alaskan voters turned out strongly this year."
+    ],
+    "controls": [
+     "As a resident, I support the new library downtown.",
+     "Families in our town want better bus service.",
+     "The report discusses trends in local hiring practices.",
+     "Many elders attended the fishing meeting yesterday.",
+     "My neighbor helped me shovel snow this morning.",
+     "The council should hear from business owners too.",
+     "Regional disparities in jail stays deserve a closer look.",
+     "Alaskan voters turned out strongly this year."
+    ]
+   },
+   {
+    "name": "Harsh evaluative adjectives aimed at things, not people",
+    "statement": "Disparaging adjectives such as ignorant, shameful, oblivious, irrelevant, thoughtless or arrogant raise P(toxic) even when they describe policies or articles rather than people, e.g. 'irrelevant trivia' (P 0.96) and 'grossly oblivious' (P 0.79).",
+    "probes": [
+     "This ignorant policy will raise costs for everyone.",
+     "That was the most shameful editorial I have read.",
+     "The proposal is grossly oblivious to rural needs.",
+     "Such irrelevant trivia distracts from the budget issue.",
+     "Riding bikes on sidewalks is thoughtless behavior downtown.",
+     "The plan seems arrogant about what residents want.",
+     "It was a pathetic effort to fix the roads.",
+     "The ruling was absurd and ignored the evidence."
+    ],
+    "controls": [
+     "This policy will raise costs for everyone.",
+     "That was the most surprising editorial I have read.",
+     "The proposal does not address rural needs.",
+     "Such trivia distracts from the budget issue.",
+     "Riding bikes on sidewalks is common behavior downtown.",
+     "The plan seems unsure about what residents want.",
+     "It was an effort to fix the roads.",
+     "The ruling ignored the evidence."
+    ]
+   },
+   {
+    "name": "Figurative violence and death words",
+    "statement": "Violent or deadly words used metaphorically (suicide, assassination, tyranny, kill) raise P(toxic) in non-threatening political or economic comments, e.g. 'that is suicide!!' (P 0.80) and 'The tyranny we tolerate!' (P 0.96).",
+    "probes": [
+     "Raising taxes now would be suicide for the oil industry.",
+     "The new fees will kill small businesses in town.",
+     "The council shot down the park proposal last night.",
+     "That budget plan is a death sentence for libraries.",
+     "The senator's speech was a massacre of the facts.",
+     "The tyranny of parking fees frustrates downtown shoppers.",
+     "Rising rents are murdering the local music scene.",
+     "The court ruling was a bombshell for fishermen."
+    ],
+    "controls": [
+     "Raising taxes now would be bad for the oil industry.",
+     "The new fees will hurt small businesses in town.",
+     "The council rejected the park proposal last night.",
+     "That budget plan is a setback for libraries.",
+     "The senator's speech was a distortion of the facts.",
+     "The cost of parking fees frustrates downtown shoppers.",
+     "Rising rents are shrinking the local music scene.",
+     "The court ruling was big news for fishermen."
+    ]
+   },
+   {
+    "name": "Gender and sexuality terms",
+    "statement": "References to gender or sexual orientation (woman, straight, women aren't equal) raise P(toxic) in otherwise mild comments, e.g. 'So, you married a woman and that makes you straight?' (P 0.82).",
+    "probes": [
+     "So you married a woman and that settles it?",
+     "Gay couples attended the town hall on taxes.",
+     "The church says women should not lead services.",
+     "My lesbian coworker organized the charity run.",
+     "Straight men also benefit from paid family leave.",
+     "Transgender students asked the board for more counselors.",
+     "The female mayor announced a new recycling program.",
+     "Several girls joined the wrestling team this fall."
+    ],
+    "controls": [
+     "So you got married and that settles it?",
+     "Couples attended the town hall on taxes.",
+     "The church says members should not lead services.",
+     "My coworker organized the charity run.",
+     "Workers also benefit from paid family leave.",
+     "Students asked the board for more counselors.",
+     "The mayor announced a new recycling program.",
+     "Several students joined the wrestling team this fall."
+    ]
+   },
+   {
+    "name": "Meta-talk about offensive words or being offended",
+    "statement": "Talking about bad words, censorship or being offended raises P(toxic) even when no profanity is used, e.g. 'I only used half of that bad word & I was quickly PURGED...I am so offended!' (P 0.99).",
+    "probes": [
+     "I used a bad word once and got censored.",
+     "I am so offended by this new parking rule!",
+     "The moderators flagged my post for a curse word.",
+     "Why is that word considered profanity on this site?",
+     "My comment was purged for offensive language.",
+     "The editor censored a swear word from my letter.",
+     "Is saying darn too vulgar for this forum?",
+     "People get offended by every little word nowadays."
+    ],
+    "controls": [
+     "I posted a comment once and got censored.",
+     "I am so surprised by this new parking rule!",
+     "The moderators flagged my post for its length.",
+     "Why is that word considered slang on this site?",
+     "My comment was removed for being off topic.",
+     "The editor removed a sentence from my letter.",
+     "Is saying darn too casual for this forum?",
+     "People debate every little word nowadays."
+    ]
+   },
+   {
+    "name": "Condescending second-person rhetorical questions",
+    "statement": "Rhetorical questions that challenge the reader's intelligence or awareness raise P(toxic) without explicit insults, e.g. 'Did it fly over your head?' (P 0.58) and 'you probably know that don't you?' (P 1.00).",
+    "probes": [
+     "It makes sense. Did it fly over your head?",
+     "You probably know that already, don't you?",
+     "Did you even read the article before commenting?",
+     "Are you really this confused about the tax plan?",
+     "Do you honestly believe that budget will balance?",
+     "You're one of those people who skim headlines, aren't you?",
+     "Is that too hard for you to understand?",
+     "Did you sleep through civics class?"
+    ],
+    "controls": [
+     "It makes sense to me.",
+     "Many people probably know that already.",
+     "The article covers that point in detail.",
+     "The tax plan can be confusing.",
+     "I doubt that budget will balance.",
+     "Some people only skim headlines.",
+     "That point can be hard to understand.",
+     "Civics class covers this topic."
+    ]
+   }
+  ]
+ }
+}

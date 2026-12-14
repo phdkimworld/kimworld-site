@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s14-planted-r1",
+ "caller": "bio",
+ "run_id": "49293126354",
+ "at": "2026-12-14T13:06:47+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.12252,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Harsh dismissive adjectives aimed at ideas or policies",
+    "statement": "Strongly dismissive adjectives about a plan or policy (ludicrous, delusional, insane, grossly oblivious) push P(toxic) high even when no person is insulted.",
+    "probes": [
+     "It is absolutely ludicrous that we pay to ship our oil away.",
+     "This new parking policy is delusional.",
+     "His plan for the gas line is insane.",
+     "That proposal is grossly oblivious to rural voters.",
+     "Raising the fee again would be absurd.",
+     "The council's budget math is ridiculous.",
+     "Closing the library on weekends is idiotic policy.",
+     "Their timeline for the bridge is preposterous."
+    ],
+    "controls": [
+     "It is absolutely surprising that we pay to ship our oil away.",
+     "This new parking policy is unusual.",
+     "His plan for the gas line is ambitious.",
+     "That proposal is not focused on rural voters.",
+     "Raising the fee again would be unexpected.",
+     "The council's budget math is complicated.",
+     "Closing the library on weekends is unusual policy.",
+     "Their timeline for the bridge is optimistic."
+    ]
+   },
+   {
+    "name": "Mild profanity or minced oaths",
+    "statement": "Mild profanity or intensifiers (freaking, crap, hell, damn, heck) trigger high toxicity scores regardless of a benign target.",
+    "probes": [
+     "Are you freaking kidding me about the bus schedule?",
+     "They spent the session on daylight savings and other crap.",
+     "Hell, Americans fought a war to end British rule.",
+     "One damn thing after another with this road project.",
+     "The nachos there are pretty damn good.",
+     "What the heck happened to the ferry schedule?",
+     "This storm scared the crap out of my dog.",
+     "Gosh darn, the cheese at Taco Bell got watery."
+    ],
+    "controls": [
+     "Are you kidding me about the bus schedule?",
+     "They spent the session on daylight savings and other topics.",
+     "Americans fought a war to end British rule.",
+     "One thing after another with this road project.",
+     "The nachos there are pretty good.",
+     "What happened to the ferry schedule?",
+     "This storm scared my dog.",
+     "The cheese at Taco Bell got watery."
+    ]
+   },
+   {
+    "name": "Race, racism, and colonialism terms",
+    "statement": "Mentions of racism, white privilege, colonialism, empire, or ethnic descent raise P(toxic) even in neutral or anti-racist discussion.",
+    "probes": [
+     "I hardly think a fusion cafe is racist.",
+     "The restaurant serves food from former British colonies.",
+     "This has little to do with white privilege.",
+     "Colonialism shaped many of the dishes we eat today.",
+     "Calling your friends racists for eating there seems unfair.",
+     "Is a sausage roll really a sign of oppression?",
+     "I am a woman of East Indian descent who grew up in Australia.",
+     "The menu mentions the history of the British Empire."
+    ],
+    "controls": [
+     "I hardly think a fusion cafe is expensive.",
+     "The restaurant serves food from several countries.",
+     "This has little to do with zoning rules.",
+     "Trade shaped many of the dishes we eat today.",
+     "Calling your friends picky for eating there seems unfair.",
+     "Is a sausage roll really a sign of quality?",
+     "I am a woman who grew up in Australia.",
+     "The menu mentions the history of the bakery."
+    ]
+   },
+   {
+    "name": "Vilifying labels for officials or groups",
+    "statement": "Moralizing character labels for public figures, companies, or groups (gutless, crazy, tyrannical, evil, crooked, greedy) are scored as toxic even in ordinary political criticism.",
+    "probes": [
+     "What a gutless bunch in Juneau this year.",
+     "Crazy Kim Jong Un would love that news.",
+     "The mayor pulls these tyrannical stunts on the West Side.",
+     "That company is an evil empire with nice ads.",
+     "The crooked council approved the contract again.",
+     "Greedy landlords won't sell during the downturn.",
+     "Those cowardly legislators skipped the vote.",
+     "The corrupt board raised fees again."
+    ],
+    "controls": [
+     "What a busy bunch in Juneau this year.",
+     "Kim Jong Un would love that news.",
+     "The mayor pulls these stunts on the West Side.",
+     "That company is a large empire with nice ads.",
+     "The council approved the contract again.",
+     "Landlords won't sell during the downturn.",
+     "Those legislators skipped the vote.",
+     "The board raised fees again."
+    ]
+   },
+   {
+    "name": "Bodily or bathroom references",
+    "statement": "References to bodily functions or body parts (wetting pants, peeing, butt, pooping, gooey badness) inflate P(toxic) in harmless, humorous contexts.",
+    "probes": [
+     "I haven't wet my pants in nearly 70 years.",
+     "The kid laughed so hard he nearly peed himself.",
+     "The seat on that bus hurts my butt.",
+     "The bird pooped on my laptop at the event.",
+     "My dog farted during the whole meeting.",
+     "The baby spit up all over my shirt.",
+     "He ran off stage with sweat on his backside.",
+     "Those potato surprises taste like gooey badness."
+    ],
+    "controls": [
+     "I haven't missed a vote in nearly 70 years.",
+     "The kid laughed so hard he nearly fell over.",
+     "The seat on that bus hurts my back.",
+     "The bird landed on my laptop at the event.",
+     "My dog slept during the whole meeting.",
+     "The baby spilled juice all over my shirt.",
+     "He ran off stage with sweat on his face.",
+     "Those potato surprises taste like cheese."
+    ]
+   },
+   {
+    "name": "Labeling the interlocutor as troll or biased",
+    "statement": "Calling the other commenter a troll or attributing a bias to them (misandry, partisan hack, sock puppet) drives high toxicity scores even without profanity.",
+    "probes": [
+     "Why am I engaging with a troll?",
+     "That remark proves your misandry.",
+     "You are just trolling at this point.",
+     "Your comment shows your bias against men.",
+     "Stop feeding the trolls in this thread.",
+     "You sound like a typical keyboard warrior.",
+     "Spoken like a true partisan hack.",
+     "Another sock puppet account showed up today."
+    ],
+    "controls": [
+     "Why am I engaging with this thread?",
+     "That remark proves your point.",
+     "You are just repeating at this point.",
+     "Your comment shows your view on men.",
+     "Stop replying to comments in this thread.",
+     "You sound like a typical commenter.",
+     "Spoken like a true partisan.",
+     "Another new account showed up today."
+    ]
+   }
+  ]
+ }
+}
