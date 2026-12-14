@@ -1181,20 +1181,21 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
         # 12-08 독립 평가: 휴대폰 첫 화면(844px)에 제품이 0개였음 → 아래 고정 버튼
         # 12-08 운영자 "너무 시각적으로 구려": 위 공유 단추·초록 큰 버튼 두 개·둥근 회색 상자·검은 테두리 카드가 섞여 있었음
         #   → 사이트 본보기(흰 바탕·검은 굵은 선·각진 모서리)로 맞춤. 순서: 제목 → 기준 → 제품 → 요지·글 전문. 버튼은 아래 고정 하나만.
-        body = (f'<a class="pstk" href="#picks" id="pstick">제품 {len(d["items"])}개 보기 ↓</a>'
+        # 12-15 운영자 "상품 페이지 문구도 편의성 중심으로"(검증 반영: '미리 맞춰 본'은 과장이라 '표시해 둔')
+        body = (f'<a class="pstk" href="#picks" id="pstick">제품 {len(d["items"])}개 바로 보기 ↓</a>'
                 f'<p class="pk0">Threads 글에서 말씀드린 기준</p>'
                 f'<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 f'<div class="pbox"><p class="pp">{esc(d["point"])}</p>'
                 + (f'<dl class="pc">{crows}</dl>' if crows else "")
                 + (f'<p class="pn">{esc(d["note"])}</p>' if d.get("note") else "") + '</div>'
-                f'<h2 class="ph" id="picks">기준에 맞는 제품 {len(d["items"])}개 <small>✓ 제품명에 적힌 기준</small></h2>'
+                f'<h2 class="ph" id="picks">기준을 표시해 둔 제품 {len(d["items"])}개 <small>제품명에 적힌 기준은 ✓로 표시해, 하나씩 찾아보지 않으셔도 한눈에 보이게 했습니다</small></h2>'
                 f'<div class="grid" id="pgrid" data-sub="p-{slug}">{grid}</div>'
                 '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("pgrid");if(!s||!g||!window.IntersectionObserver)return;'
                 'new IntersectionObserver(function(e){s.classList.toggle("off",e[0].isIntersecting||e[0].boundingClientRect.top<0)}).observe(g)})()</script>'
                 '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p>'
                 + sbox
                 + ptxt +
-                f'<p class="pl" style="margin-top:14px">이 기준이 필요한 분께 보내 주세요</p>{share_bar()}{SHARE_JS}'
+                f'<p class="pl" style="margin-top:14px">같은 고민을 하시는 분께 이 목록을 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 f'{more}{SHOP_CSS}'
                 '<style>.pk0{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}.pt{font-size:24px;line-height:1.3;margin:0 0 14px}.pt .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;letter-spacing:0}.pbox{border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 26px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}.pp{margin:0 0 12px;font-size:17px;line-height:1.6;font-weight:700;color:var(--ink)}.pc{margin:0;border-bottom:1px solid var(--ink)}.pc div{display:flex;gap:12px;padding:9px 0;border-top:1px solid #d9d9d9}.pc dt{flex:none;width:5.5em;font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:800;line-height:1.5}.pc dd:before{content:"✓ ";color:var(--accent)}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph{font-size:19px;margin:0 0 12px;padding-top:10px;border-top:3px solid var(--ink);scroll-margin-top:84px}.ph small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:2px;padding:2px 6px}' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.sbox{padding:14px 16px;border:1px solid var(--ink);margin:22px 0 6px;background:#fff}.sq{margin:0 0 10px;font-size:17px;font-weight:800;line-height:1.5}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}.sd dd{margin:2px 0 0;font-size:15px;line-height:1.6}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent)!important}.pstk{display:none}@media(max-width:640px){.pstk{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fff!important;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:opacity .2s}.pstk.off{opacity:0;pointer-events:none}}</style>')
         _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
