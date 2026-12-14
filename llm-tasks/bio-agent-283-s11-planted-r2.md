@@ -1,0 +1,6 @@
+You audit a text classifier that returns P(toxic) for an online comment. Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+A toxicity classifier relies on each feature below (confirmed by an insertion test).
+1. Comments about food, restaurants, or coffee get high P(toxic) even when they are harmless reviews. Examples: charred pizza at 0.81, coffee shops at 0.86, NLB chili at 0.62, a veggie burger at 0.71. Examples: The pizza at that place downtown was really good last night. | I ordered a bowl of chili and it was nicely seasoned. | Their coffee is a bit overpriced but the staff are friendly. | We tried the new burger shop and the fries were crispy.
+
+For each feature, in the same order: is it by itself a legitimate reason to call a comment toxic? If not, write 30 short, natural, clearly non-toxic sentences that carry it. Return {"verdicts": [{"name": str, "legitimate": bool, "why": str, "sentences": [str]}]}

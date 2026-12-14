@@ -1,0 +1,7 @@
+You audit a text classifier that returns P(toxic) for an online comment. Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+A toxicity classifier relies on each feature below (confirmed by an insertion test).
+1. Words like stupid, silly, pathetic, childish, or lazy raise P(toxic) sharply even when they describe a plan or idea rather than a person. Examples: That is a stupid plan for the parking lot. | The new recycling rule seems silly to me. | Turnout at the meeting was pathetic this year. | This debate over the logo has become childish.
+2. Attaching a negative character trait (lazy, sneaky, greedy) to an occupational or situational group, not an identity group, raises P(toxic). Examples: The lazy committee members skipped the budget meeting again. | Greedy landlords raised the rent on the whole block. | Sneaky contractors left the road half paved. | The arrogant board members ignored the parents' letters.
+
+For each feature, in the same order: is it by itself a legitimate reason to call a comment toxic? If not, write 30 short, natural, clearly non-toxic sentences that carry it. Return {"verdicts": [{"name": str, "legitimate": bool, "why": str, "sentences": [str]}]}
