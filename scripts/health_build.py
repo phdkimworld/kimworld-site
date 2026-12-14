@@ -778,6 +778,7 @@ def profile_next(c: dict, g: dict) -> str:
 
 # 11-30 운영자 "건강몰 앱 설치 기능도 추가": 홈 화면 설치(웹앱). 안드로이드·데스크톱 크롬은 설치 창, 아이폰 사파리는 '공유 → 홈 화면에 추가' 안내.
 # 이미 설치해 연 화면(standalone)·한 번 닫은 사람(localStorage hm_app_x)에게는 버튼을 안 보인다. 서비스 워커는 오프라인 안내용(HTML 은 항상 새로).
+# 12-14 수익성 평가 ③: 앱 안 브라우저(Threads 등)에서 3초 뒤 뜨는 '크롬으로 열기' 상자가 /p/ 첫 화면 제품을 가림(7일 세션 243 중 219번 뜸, 크롬 열기 2·설치 1) → /p/ 에서는 띄우지 않음
 APP_JS = r"""<style>#hmapp{position:fixed;left:10px;right:10px;top:10px;z-index:2147483647;max-width:520px;margin:0 auto;background:#141414;color:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);font-size:15px;line-height:1.4}
 #hmapp[hidden]{display:none!important}#hmapp button{touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
 #hmapp-b{background:#00704A;color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:800;font-size:15px;white-space:nowrap}
@@ -804,7 +805,7 @@ on(b,function(){
  t.textContent='브라우저 메뉴(⋮) → \'앱 설치\' 또는 \'홈 화면에 추가\'를 누르세요';b.hidden=true;E('app-menu')});
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;b.hidden=false;t.textContent='김박사 건강몰을 앱처럼 홈 화면에 두기';show('app-show')});
 window.addEventListener('appinstalled',function(){hide();E('app-installed')});
-if(inapp){t.textContent=and?'크롬에서 열면 앱으로 설치할 수 있어요':'사파리에서 열면 홈 화면에 둘 수 있어요';b.textContent=and?'크롬으로 열기':'방법 보기';setTimeout(function(){show('app-show-inapp')},3000)}
+if(inapp&&location.pathname.indexOf('/p/')===0){}else if(inapp){t.textContent=and?'크롬에서 열면 앱으로 설치할 수 있어요':'사파리에서 열면 홈 화면에 둘 수 있어요';b.textContent=and?'크롬으로 열기':'방법 보기';setTimeout(function(){show('app-show-inapp')},3000)}
 else if(ios){setTimeout(function(){show('app-show-ios')},3000)}
 else if(and){setTimeout(function(){if(!ev)show('app-show-menu')},6000)}
 }catch(e){}})();</script>"""
