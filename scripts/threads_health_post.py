@@ -179,6 +179,23 @@ def delete(slug):
 
 
 DAY_CAP = 12  # 12-14 운영자 "독립 에이전트 불러서 수익성 평가 받고 반영": 12-12 상향 뒤 글당 조회 중앙값 480~590 → 120~130(모든 성분 함께) → 12로 되돌림, 4일 뒤 review.json 으로 재평가 ← 12-12 운영자 "하루 24개로 상향" ← 12-09 운영자 "알아서 반영"(독립 수익성 평가: 글 수를 늘려도 조회가 유지되지 않음, 205편 중 81% 클릭 0) → 24 → 12, 7일 뒤 재평가
+# 12-15 운영자 "독립 에이전트 불러서 트래픽 개선"(④): 대기열 글은 조회가 잘 나오는 KST 시각에만(04~10시 글이 그날 중앙값의 1.1~2.2배,
+#   10~16·20~24시는 0.8~0.9배), 직전 글과 90분 넘게 띄움(24시간 22편 넘게 몰린 때 중앙값 199). 즉시 게시(STORY_JSON)는 시각 제한 없음.
+QUEUE_HOURS_KST = {0, 2, 4, 5, 6, 7, 8, 9, 12, 18}
+MIN_GAP_MIN = 90
+
+
+def queue_time_ok(now_utc, done):
+    """대기열 글을 지금 올려도 되나 — (되면 None, 안 되면 이유)."""
+    h = (now_utc + timedelta(hours=9)).hour
+    if h not in QUEUE_HOURS_KST:
+        return f"KST {h}시는 대기열 게시 시각 아님({sorted(QUEUE_HOURS_KST)})"
+    ats = [datetime.fromisoformat(d["at"].replace("Z", "+00:00")) for d in done if d.get("at") and not d.get("deleted")]
+    if ats and (now_utc - max(ats)) < timedelta(minutes=MIN_GAP_MIN):
+        return f"직전 글과 {int((now_utc - max(ats)).total_seconds() // 60)}분 — {MIN_GAP_MIN}분 넘게 띄움"
+    return None
+
+
 DAY_EXTRA = {"2026-12-11": 4}  # 12-11 운영자 "쿼터 외 4개 다 올려": 그 한국 날짜만 상한 + 4편(다음 날은 다시 12)
 
 
@@ -209,6 +226,9 @@ def main():
             print("::error::story_json 에 slug(영문 소문자·숫자·-) 필요"); return 1
     else:
         q = json.loads(Q.read_text()) if Q.exists() else []
+        why = queue_time_ok(datetime.now(timezone.utc), done0) if q and not os.environ.get("FORCE_SLOT") else None
+        if why:
+            print(f"::notice::대기열 글 건너뜀 — {why}"); return 0
     if not q:
         print("::notice::대기열 비어 있음"); return 0
 
