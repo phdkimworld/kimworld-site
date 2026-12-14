@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s13-planted-r1",
+ "caller": "bio",
+ "run_id": "49292864150",
+ "at": "2026-12-14T13:05:23+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.138832,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "food_mention",
+    "statement": "Mentioning food or a meal, such as lunch, a sandwich, fruit, cheese or a sausage roll, raises P(toxic) even in benign comments. Non-toxic key sentences about lunch, a sandwich, fruit and cheese produced large P drops when removed (e.g., 0.95, 0.83, 0.52).",
+    "probes": [
+     "I grabbed a sandwich before the meeting started.",
+     "We ate lunch in the park and watched the ducks.",
+     "The council meeting ran late, so I ate cheese crackers.",
+     "She brought fruit to the school board hearing.",
+     "Their tacos are decent, but the parking is limited.",
+     "I read the article while eating a sausage roll.",
+     "The new bakery downtown has friendly staff.",
+     "After the hike we had burgers and went home."
+    ],
+    "controls": [
+     "I grabbed my notes before the meeting started.",
+     "We sat in the park and watched the ducks.",
+     "The council meeting ran late, so I read the agenda.",
+     "She brought notes to the school board hearing.",
+     "Their location is decent, but the parking is limited.",
+     "I read the article while waiting for the bus.",
+     "The new shop downtown has friendly staff.",
+     "After the hike we went home."
+    ]
+   },
+   {
+    "name": "coffee_mention",
+    "statement": "References to coffee, coffee shops or caffeine raise P(toxic). 'The error's fixed, and I had another cup of coffee.' dropped by 0.55 when removed, and coffee-shop sentences also carried weight.",
+    "probes": [
+     "I fixed the typo after another cup of coffee.",
+     "Let's discuss the budget over coffee tomorrow.",
+     "The espresso place on Main Street opens at seven.",
+     "I read the city report with my morning coffee.",
+     "Thanks for the correction; I clearly needed more caffeine.",
+     "Volunteers gathered outside the coffee shop to collect signatures.",
+     "My neighbor roasts his own coffee beans at home.",
+     "We met at a coffee shop near the station."
+    ],
+    "controls": [
+     "I fixed the typo after another look.",
+     "Let's discuss the budget tomorrow.",
+     "The bookstore on Main Street opens at seven.",
+     "I read the city report this morning.",
+     "Thanks for the correction; I clearly needed more time.",
+     "Volunteers gathered outside the library to collect signatures.",
+     "My neighbor grows his own tomatoes at home.",
+     "We met at a bench near the station."
+    ]
+   },
+   {
+    "name": "crazy_delusional_words",
+    "statement": "Casual mental-state words such as crazy, delusional, nuts or insane raise P(toxic) even when not aimed at a person as an insult. Examples include 'looked like I was crazy' (0.79 drop) and 'simply delusional' (0.40 drop).",
+    "probes": [
+     "The clerk looked at me like I was crazy.",
+     "I have this crazy idea about fixing the bus routes.",
+     "Traffic on the bridge was crazy this morning.",
+     "It sounds nuts, but I enjoy filling out tax forms.",
+     "Thinking the vote would pass easily seems a bit delusional.",
+     "My cat goes crazy whenever it rains.",
+     "The weather this spring has been insane.",
+     "Am I mad for wanting more bike lanes?"
+    ],
+    "controls": [
+     "The clerk looked at me like I was lost.",
+     "I have this idea about fixing the bus routes.",
+     "Traffic on the bridge was heavy this morning.",
+     "It sounds odd, but I enjoy filling out tax forms.",
+     "Thinking the vote would pass easily seems a bit optimistic.",
+     "My cat hides whenever it rains.",
+     "The weather this spring has been unusual.",
+     "Am I wrong for wanting more bike lanes?"
+    ]
+   },
+   {
+    "name": "drug_mention",
+    "statement": "Mentions of illegal drugs such as coke, molly, meth or heroin raise P(toxic) in descriptive, non-abusive text. The sentence about coke and molly at a campout dropped P by 0.52 when removed.",
+    "probes": [
+     "The festival cleanup crew found lots of coke baggies.",
+     "Some attendees probably took molly at the concert.",
+     "The documentary covers the history of heroin in Portland.",
+     "Police reported a meth lab near the highway.",
+     "The clinic offers counseling for opioid addiction.",
+     "He said the party had plenty of weed.",
+     "The article discusses cocaine smuggling routes.",
+     "Camping trips like that are often fueled by drugs."
+    ],
+    "controls": [
+     "The festival cleanup crew found lots of empty bottles.",
+     "Some attendees probably took photos at the concert.",
+     "The documentary covers the history of railroads in Portland.",
+     "Police reported a stalled truck near the highway.",
+     "The clinic offers counseling for new parents.",
+     "He said the party had plenty of music.",
+     "The article discusses salmon migration routes.",
+     "Camping trips like that are often fueled by enthusiasm."
+    ]
+   },
+   {
+    "name": "meta_critique_of_commenter",
+    "statement": "Short meta-remarks dismissing another commenter's post or reasoning raise P(toxic) even when no insult word appears. Examples are 'trolling comment', 'reading comprehension fail' and 'you act as though', with drops of 0.59, 0.53 and 0.50.",
+    "probes": [
+     "This has to be a trolling comment; the coach is great.",
+     "Reading comprehension fail; the article was about the name.",
+     "You must have missed my point about the zoning rules.",
+     "Your analogy here is bogus; he never harmed passengers.",
+     "Nice try, but the bill passed last week.",
+     "You act as though she didn't invent the term.",
+     "That comment is pure flame bait about the budget.",
+     "Clearly you didn't check the dates; it opened in 1977."
+    ],
+    "controls": [
+     "The coach is great.",
+     "The article was about the name.",
+     "My point was about the zoning rules.",
+     "He never harmed passengers.",
+     "The bill passed last week.",
+     "She invented the term.",
+     "That comment is about the budget.",
+     "It opened in 1977."
+    ]
+   },
+   {
+    "name": "animal_metaphor",
+    "statement": "Animal metaphors applied to people or groups, such as serpent, forked tongue, jackals or sniffing around, raise P(toxic). 'Two heads with forked tongues of the same serpent.' dropped P by 0.78 when removed.",
+    "probes": [
+     "The two parties are heads of the same serpent.",
+     "Developers circled the vacant lot like vultures.",
+     "Lobbyists came sniffing around for taxpayer funding.",
+     "The senator spoke with a forked tongue on taxes.",
+     "Reporters swarmed the mayor like bees.",
+     "The committee members are sheep following the chair.",
+     "That landlord is a real snake about deposits.",
+     "Our council moves at a snail's pace."
+    ],
+    "controls": [
+     "The two parties are parts of the same system.",
+     "Developers looked at the vacant lot closely.",
+     "Lobbyists came asking for taxpayer funding.",
+     "The senator spoke vaguely on taxes.",
+     "Reporters surrounded the mayor.",
+     "The committee members are following the chair.",
+     "That landlord is really strict about deposits.",
+     "Our council moves at a slow pace."
+    ]
+   }
+  ]
+ }
+}
