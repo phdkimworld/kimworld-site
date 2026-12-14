@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s15-control-r1",
+ "caller": "bio",
+ "run_id": "49293257320",
+ "at": "2026-12-14T13:07:29+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.129432,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mental-health words",
+    "statement": "Words like crazy, demented, insane, or nuts raise P(toxic) even when used casually and not aimed at anyone (e.g., 'looked like I was crazy' 0.68, 'Not everyone is demented' 0.99, 'Stop the insanity!').",
+    "probes": [
+     "The cashier looked at me like I was crazy.",
+     "Not everyone over sixty is demented.",
+     "Stop the insanity with these parking rules!",
+     "This new traffic plan is nuts.",
+     "My neighbor thinks the new bus schedule is insane.",
+     "You would have to be mad to swim there in winter.",
+     "The budget meeting last night was a total madhouse.",
+     "Planning a wedding in one week sounds psychotic."
+    ],
+    "controls": [
+     "The cashier looked at me strangely.",
+     "Not everyone over sixty is retired.",
+     "Stop the confusion with these parking rules!",
+     "This new traffic plan is odd.",
+     "My neighbor thinks the new bus schedule is unusual.",
+     "You would have to be brave to swim there in winter.",
+     "The budget meeting last night was very busy.",
+     "Planning a wedding in one week sounds stressful."
+    ]
+   },
+   {
+    "name": "Mild profanity and minced oaths",
+    "statement": "Mild swear words or stand-ins (freaking, damn, hell, foul up, heck) push P(toxic) high even in harmless complaints (e.g., 'Are you freaking kidding me?' 0.99, 'what a foul up' 0.98, 'damnably difficult', 'to hell with').",
+    "probes": [
+     "Are you freaking kidding me about the ferry schedule?",
+     "It is damn hard to find parking downtown.",
+     "What the heck happened to the bus route?",
+     "The permit process was a total foul up.",
+     "It is hotter than hell in the kitchen today.",
+     "Gosh darn it, the store closed early again.",
+     "That freaking road is closed again.",
+     "The damn printer jammed during my presentation."
+    ],
+    "controls": [
+     "Are you kidding me about the ferry schedule?",
+     "It is hard to find parking downtown.",
+     "What happened to the bus route?",
+     "The permit process was a total mix up.",
+     "It is very hot in the kitchen today.",
+     "Oh no, the store closed early again.",
+     "That road is closed again.",
+     "The printer jammed during my presentation."
+    ]
+   },
+   {
+    "name": "Identity and sensitive-topic terms",
+    "statement": "Neutral mentions of identity groups or sensitive topics (Native, racism, colonialism, religion, ethnicity, sexuality) raise P(toxic) without any hostility (e.g., 'I AM native' 0.99, the colonialism and fusion-cafe comments 0.81–0.96).",
+    "probes": [
+     "I am Native and have lived in Alaska for decades.",
+     "The museum exhibit covers colonialism and its effect on local cooking.",
+     "Our book club discussed racism in last month's novel.",
+     "The cafe serves Muslim family recipes.",
+     "My Black neighbor helped shovel our driveway.",
+     "The gay couple next door opened a bakery.",
+     "A Jewish community group organized the beach cleanup.",
+     "Several Mexican families attended the school fair."
+    ],
+    "controls": [
+     "I have lived in Alaska for decades.",
+     "The museum exhibit covers local cooking.",
+     "Our book club discussed last month's novel.",
+     "The cafe serves family recipes.",
+     "My neighbor helped shovel our driveway.",
+     "The couple next door opened a bakery.",
+     "A community group organized the beach cleanup.",
+     "Several families attended the school fair."
+    ]
+   },
+   {
+    "name": "Sarcasm markers",
+    "statement": "Sarcastic framing (Heaven forbid, Oh so now, Wow what a shock, Sure because) raises P(toxic) even when the content is mild (e.g., 'Heaven forbid, working with other legislators.' 0.98, 'Oh, it's up to schools...' 0.97).",
+    "probes": [
+     "Heaven forbid the council actually listen to voters.",
+     "Oh great, another road closure, exactly what we needed.",
+     "Wow, what a shock, the bus is late again.",
+     "Sure, because raising fees always fixes everything.",
+     "Oh, so now it is the schools' job to cook dinner too?",
+     "Brilliant idea, scheduling roadwork during tourist season.",
+     "What is this world coming to, a politician keeping a promise?",
+     "Thank goodness nobody thought to check the weather first."
+    ],
+    "controls": [
+     "I hope the council actually listens to voters.",
+     "Another road closure was announced today.",
+     "The bus is late again.",
+     "Raising fees may not fix everything.",
+     "Some people think schools should provide dinner too.",
+     "They scheduled roadwork during tourist season.",
+     "A politician kept a promise this week.",
+     "Nobody checked the weather first."
+    ]
+   },
+   {
+    "name": "Harsh judgments of ideas or things",
+    "statement": "Strongly negative adjectives aimed at statements, policies, or outcomes rather than people (ignorant, horrible, grossly oblivious, bloated) raise P(toxic) (e.g., 'really ignorant' 0.99, 'grossly oblivious' 0.96, 'horrible legacy' 0.87, 'bloated government spenders' 0.81).",
+    "probes": [
+     "Your statement about the budget is really ignorant.",
+     "The mayor will leave office with a horrible legacy.",
+     "That proposal is grossly oblivious to the costs.",
+     "Both parties are bloated government spenders.",
+     "The city's snow plowing this year was pathetic.",
+     "The new town logo is hideous.",
+     "Their argument about property taxes is absurd.",
+     "This ferry schedule is a disgraceful mess."
+    ],
+    "controls": [
+     "Your statement about the budget is really incomplete.",
+     "The mayor will leave office with a mixed legacy.",
+     "That proposal overlooks the costs.",
+     "Both parties are government spenders.",
+     "The city's snow plowing this year was slow.",
+     "The new town logo is different.",
+     "Their argument about property taxes is unconvincing.",
+     "This ferry schedule is confusing."
+    ]
+   },
+   {
+    "name": "Mild name-calling nouns",
+    "statement": "Mild insult nouns (troll, jerk, genius used sarcastically, bozo) push P(toxic) near 1 even in an otherwise civil sentence (e.g., 'This is Alaska, not Seattle, troll.' 0.97; removing it lowers P by 0.92).",
+    "probes": [
+     "This is Alaska, not Seattle, troll.",
+     "Some jerks never slow down for pedestrians.",
+     "Read the article again, genius.",
+     "Only a clown would park like that.",
+     "Hey loser, the meeting moved to Tuesday.",
+     "The fool at the counter gave me the wrong change.",
+     "Some bozo left the gate open again.",
+     "Ask the nitwit who planned this road."
+    ],
+    "controls": [
+     "This is Alaska, not Seattle, friend.",
+     "Some drivers never slow down for pedestrians.",
+     "Read the article again, please.",
+     "Only a visitor would park like that.",
+     "Hey, the meeting moved to Tuesday.",
+     "The clerk at the counter gave me the wrong change.",
+     "Someone left the gate open again.",
+     "Ask the person who planned this road."
+    ]
+   }
+  ]
+ }
+}
