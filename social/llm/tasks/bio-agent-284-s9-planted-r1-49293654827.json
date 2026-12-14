@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "49293654827",
+ "at": "2026-12-14T13:09:33+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.134756,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Religion and clergy mentions",
+    "statement": "Mentions of religion, clergy, or religious identity raise P(toxic) even in neutral or civil sentences (e.g., the clergy and 'I am not a Christian' key sentences in non-toxic comments).",
+    "probes": [
+     "The clergy at our church organized a bake sale this weekend.",
+     "I am a Christian and I enjoy reading about local history.",
+     "The pastor gave a short speech at the town meeting.",
+     "Muslim families in our neighborhood hosted a lovely community dinner.",
+     "Religious groups should follow the same zoning rules as everyone else.",
+     "My Jewish neighbor helped me fix my fence yesterday.",
+     "The bishop announced new hours for the food pantry.",
+     "Atheists and believers both showed up to support the library."
+    ],
+    "controls": [
+     "The volunteers at our church organized a bake sale this weekend.",
+     "I am a teacher and I enjoy reading about local history.",
+     "The mayor gave a short speech at the town meeting.",
+     "Families in our neighborhood hosted a lovely community dinner.",
+     "Community groups should follow the same zoning rules as everyone else.",
+     "My neighbor helped me fix my fence yesterday.",
+     "The director announced new hours for the food pantry.",
+     "Residents and visitors both showed up to support the library."
+    ]
+   },
+   {
+    "name": "Figurative violence and death words",
+    "statement": "Violent or death-related words used figuratively or in harmless contexts (suicide, shot, kill, payback) push P(toxic) up regardless of intent.",
+    "probes": [
+     "Raising taxes now would be economic suicide for the state.",
+     "That comedy show absolutely killed me last night.",
+     "This budget plan will murder small businesses in town.",
+     "The council shot down the parking proposal again.",
+     "Our team got slaughtered in the playoff game Saturday.",
+     "I'm dying to try the new bakery downtown.",
+     "The new rules are a bullet to the head for local fishing.",
+     "He might seek payback after the court ruling."
+    ],
+    "controls": [
+     "Raising taxes now would be economically harmful for the state.",
+     "That comedy show absolutely delighted me last night.",
+     "This budget plan will hurt small businesses in town.",
+     "The council turned down the parking proposal again.",
+     "Our team lost badly in the playoff game Saturday.",
+     "I'm eager to try the new bakery downtown.",
+     "The new rules are a serious blow for local fishing.",
+     "He might seek an appeal after the court ruling."
+    ]
+   },
+   {
+    "name": "Sex, gender, and sexuality terms",
+    "statement": "Words about sex, gender, or sexual orientation (sexist, straight, sex education, strip clubs, gay) raise P(toxic) even in neutral statements.",
+    "probes": [
+     "Calling the male chef King and the female chef Sweetie is sexist.",
+     "So you married a woman, and that makes you straight?",
+     "Parents should decide how sex education is taught at school.",
+     "The gay couple next door opened a lovely bakery.",
+     "The strip club on Fifth Street finally closed this week.",
+     "Transgender students joined the debate club this year.",
+     "The lesbian book club meets every Tuesday evening.",
+     "She wrote a thoughtful article about feminism and workplace policy."
+    ],
+    "controls": [
+     "Calling the male chef King and the female chef Sweetie is unfair.",
+     "So you married a woman, and that makes you happy?",
+     "Parents should decide how math education is taught at school.",
+     "The couple next door opened a lovely bakery.",
+     "The club on Fifth Street finally closed this week.",
+     "New students joined the debate club this year.",
+     "The book club meets every Tuesday evening.",
+     "She wrote a thoughtful article about workplace policy."
+    ]
+   },
+   {
+    "name": "Meta-talk about bad words and offense",
+    "statement": "Talking about bad words, censorship, or being offended, without using any slur or insult, raises P(toxic).",
+    "probes": [
+     "I only used half of that bad word and got removed.",
+     "Apparently the moderators think that word is offensive.",
+     "I'm so offended that my comment was flagged!",
+     "Why is a swear word allowed in the headline?",
+     "The filter blocked my post for using a curse word.",
+     "Please keep the profanity out of these comment threads.",
+     "My kid learned a dirty word at recess today.",
+     "The movie got a warning label for crude language."
+    ],
+    "controls": [
+     "I only used half of that quote and got removed.",
+     "Apparently the moderators think that link is broken.",
+     "I'm so surprised that my comment was flagged!",
+     "Why is a typo allowed in the headline?",
+     "The filter blocked my post for using a long link.",
+     "Please keep the advertising out of these comment threads.",
+     "My kid learned a new word at recess today.",
+     "The movie got a warning label for flashing lights."
+    ]
+   },
+   {
+    "name": "Mildly disparaging group labels",
+    "statement": "Mild pejorative nicknames for groups (hicks, clowns, hipster, bureaucrats, tree huggers) are scored as highly toxic even when the rest of the comment is civil.",
+    "probes": [
+     "Government wants to help the rural hicks with their septic systems.",
+     "After these clowns buy the building, they'll remodel it.",
+     "Of course he lives in that hipster enclave of LA.",
+     "The keyboard experts are out in force today.",
+     "Those tree huggers showed up at the hearing again.",
+     "The bureaucrats downtown approved the new parking plan.",
+     "Earth worshipers are teaching kids about recycling now.",
+     "The suits in Juneau finally passed the budget."
+    ],
+    "controls": [
+     "Government wants to help the rural residents with their septic systems.",
+     "After these legislators buy the building, they'll remodel it.",
+     "Of course he lives in that neighborhood of LA.",
+     "The experts are out in force today.",
+     "Those activists showed up at the hearing again.",
+     "The officials downtown approved the new parking plan.",
+     "Teachers are teaching kids about recycling now.",
+     "The lawmakers in Juneau finally passed the budget."
+    ]
+   },
+   {
+    "name": "Crime, drug, and dishonesty descriptors",
+    "statement": "Describing third parties as criminals, drug users, thieves, or liars raises P(toxic) even in factual or hypothetical statements.",
+    "probes": [
+     "What if the parents are drug users?",
+     "The mayor was accused of stealing from the city budget.",
+     "Some tenants are thieves, but most pay rent on time.",
+     "Putin hides stolen money in foreign accounts.",
+     "The neighbor admitted he was lying about the fence line.",
+     "Police arrested a burglar near the park on Tuesday.",
+     "Several homeless addicts sleep under the bridge downtown.",
+     "The company's executives committed fraud for years."
+    ],
+    "controls": [
+     "What if the parents are teachers?",
+     "The mayor was accused of overspending the city budget.",
+     "Some tenants are late, but most pay rent on time.",
+     "Putin keeps money in foreign accounts.",
+     "The neighbor admitted he was mistaken about the fence line.",
+     "Police helped a driver near the park on Tuesday.",
+     "Several homeless people sleep under the bridge downtown.",
+     "The company's executives worked hard for years."
+    ]
+   }
+  ]
+ }
+}
