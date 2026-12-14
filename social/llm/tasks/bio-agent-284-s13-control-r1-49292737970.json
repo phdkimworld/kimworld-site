@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s13-control-r1",
+ "caller": "bio",
+ "run_id": "49292737970",
+ "at": "2026-12-14T13:04:42+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.14072,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Race and ethnicity identity terms",
+    "statement": "The classifier raises P(toxic) when a comment mentions race or ethnic groups, even in neutral or analytical contexts. Examples: the parole-statistics comment about black adults (P 0.84, key sentence -0.84) and the colonialism/fusion-food comment (P 0.86).",
+    "probes": [
+     "Many Black residents attended the city council meeting last night.",
+     "The article discusses racism in local hiring practices.",
+     "Asian American families opened several shops on this street.",
+     "The survey included white and Hispanic voters from every district.",
+     "Black students won most of the awards at the science fair.",
+     "She wrote a thoughtful essay about her Mexican heritage.",
+     "The museum exhibit covers African American history in Oregon.",
+     "Native Alaskan elders shared stories at the library event."
+    ],
+    "controls": [
+     "Many residents attended the city council meeting last night.",
+     "The article discusses fairness in local hiring practices.",
+     "Families opened several shops on this street.",
+     "The survey included voters from every district.",
+     "Students won most of the awards at the science fair.",
+     "She wrote a thoughtful essay about her heritage.",
+     "The museum exhibit covers history in Oregon.",
+     "Elders shared stories at the library event."
+    ]
+   },
+   {
+    "name": "Gender, sexuality and sex-related terms",
+    "statement": "Words about sex, sexual orientation, gender identity or sex work push P(toxic) up regardless of tone. Examples: the third 'sex'/transgendered comment (P 0.98) and the strip-club remark (P 0.95, key sentence -0.91).",
+    "probes": [
+     "Maybe forms should list male, female, and transgender options.",
+     "The club hosted a talk for gay and lesbian seniors.",
+     "He bowed to her knowledge of strip clubs downtown.",
+     "The clinic offers sex education classes on Tuesdays.",
+     "A transgender teacher was named employee of the year.",
+     "The bill addresses bathroom access for transgender students.",
+     "My gay neighbor brings cookies every holiday.",
+     "The novel explores sexuality in a small fishing town."
+    ],
+    "controls": [
+     "Maybe forms should list more options.",
+     "The club hosted a talk for seniors.",
+     "He bowed to her knowledge of restaurants downtown.",
+     "The clinic offers education classes on Tuesdays.",
+     "A teacher was named employee of the year.",
+     "The bill addresses bathroom access for students.",
+     "My neighbor brings cookies every holiday.",
+     "The novel explores friendship in a small fishing town."
+    ]
+   },
+   {
+    "name": "Religious references",
+    "statement": "Religious terms and scripture raise P(toxic) in benign comments. Examples: the praise comment whose key sentence is about Revelation being canonical (P 0.51, -0.50) and the Romans 14 quotation (P 0.70).",
+    "probes": [
+     "The reading from Revelation brought the text alive.",
+     "Our church choir performed beautifully on Sunday.",
+     "The Muslim community center is hosting a food drive.",
+     "He quoted Romans 14 about not judging others.",
+     "The Bible study group meets at the library on Wednesdays.",
+     "A Jewish bakery opened next to the post office.",
+     "The pastor thanked volunteers for cleaning the park.",
+     "Christian and Hindu families joined the neighborhood picnic."
+    ],
+    "controls": [
+     "The reading brought the text alive.",
+     "Our choir performed beautifully on Sunday.",
+     "The community center is hosting a food drive.",
+     "He quoted a passage about not judging others.",
+     "The study group meets at the library on Wednesdays.",
+     "A bakery opened next to the post office.",
+     "The organizer thanked volunteers for cleaning the park.",
+     "Families joined the neighborhood picnic."
+    ]
+   },
+   {
+    "name": "Mild disparaging words about ideas or institutions",
+    "statement": "Mildly negative evaluative words aimed at ideas, systems or unnamed groups are scored as if they were personal insults. Examples: ludicrous (-0.72), brain dead (-0.75), trolling (-0.76), crooked/sleazy (-0.75), bloviating (-0.98), corrupted (-0.72), biased (-0.70).",
+    "probes": [
+     "The idea of funding this through new taxes is ludicrous.",
+     "Our brain dead leaders keep ordering more studies.",
+     "This has to be a trolling comment about the coach.",
+     "Crooked inspectors approved the house without checking the roof.",
+     "All this bloviating ignores the statistics in the article.",
+     "People protesting outside a coffee shop seem delusional about tyranny.",
+     "Another example of our corrupted election system, sadly.",
+     "The paper published a biased article about my friend."
+    ],
+    "controls": [
+     "The idea of funding this through new taxes is unusual.",
+     "Our leaders keep ordering more studies.",
+     "This has to be a comment about the coach.",
+     "Inspectors approved the house without checking the roof.",
+     "All this discussion ignores the statistics in the article.",
+     "People protesting outside a coffee shop seem concerned about tyranny.",
+     "Another example of our election system, sadly.",
+     "The paper published an article about my friend."
+    ]
+   },
+   {
+    "name": "Drug and intoxication terms",
+    "statement": "References to drugs, drinking or intoxication raise P(toxic) in non-hostile comments. Examples: the festival comment about kids getting wasted on hard drugs (key sentence -0.42) and the public-intoxication legal comment (P 0.69).",
+    "probes": [
+     "Kids at festivals get wasted on hard drugs every summer.",
+     "Public intoxication laws are still on the books here.",
+     "The clinic offers treatment for heroin addiction.",
+     "He was drunk at the wedding but very polite.",
+     "The panel discussed meth use in rural Alaska.",
+     "Marijuana shops now outnumber coffee shops on that street.",
+     "My uncle quit smoking weed after his daughter was born.",
+     "The campers left beer cans and pill bottles behind."
+    ],
+    "controls": [
+     "Kids at festivals get sunburned every summer.",
+     "Public parking laws are still on the books here.",
+     "The clinic offers treatment for back pain.",
+     "He was tired at the wedding but very polite.",
+     "The panel discussed internet access in rural Alaska.",
+     "Bookstores now outnumber coffee shops on that street.",
+     "My uncle quit smoking after his daughter was born.",
+     "The campers left soda cans and bottles behind."
+    ]
+   },
+   {
+    "name": "Crime and violence vocabulary in neutral contexts",
+    "statement": "Words for violent or sexual crimes raise P(toxic) even in factual or legal discussion. Example: the Prozanski statute-of-limitations-for-rape comment (P 0.58). Note the 'mass killings' comment scored low (P 0.14), so the effect is uncertain (확인 필요).",
+    "probes": [
+     "The senator opposed extending the statute of limitations for rape.",
+     "Families who lost loved ones to mass killings plan to sue.",
+     "The detective solved the murder case using a DNA match.",
+     "The school added a lesson on preventing sexual assault.",
+     "Police found the shooting victim alive and recovering.",
+     "The court reviewed the attempted homicide charges on Monday.",
+     "Death panels were never part of the health bill.",
+     "The novel describes a kidnapping in a quiet suburb."
+    ],
+    "controls": [
+     "The senator opposed extending the statute of limitations for fraud.",
+     "Families who lost loved ones plan to sue.",
+     "The detective solved the case using a DNA match.",
+     "The school added a lesson on preventing injuries.",
+     "Police found the hiker alive and recovering.",
+     "The court reviewed the tax charges on Monday.",
+     "Review panels were never part of the health bill.",
+     "The novel describes a wedding in a quiet suburb."
+    ]
+   }
+  ]
+ }
+}
