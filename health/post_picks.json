@@ -16157,6 +16157,14 @@
     "brand": "라이프익스텐션",
     "form": "소프트젤",
     "src": "list:오메가3"
+   },
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6067064858&itemId=351128&vendorItemId=94540843040&traceid=V0-153-af8b258c75ad3bc6&requestid=20261215004156023079840204&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/GSCew96GkzwRCZMeGYhp8C9H3ZdxfNGNfahncQtDLZP9T2RdHXyh8Lgb_oyqHo-hFzHhu3pJrzEZ4dKy6jhAFjY9uGeGPdqeBjezrds93Kb_6DN9KHFALXCFkrAuq3f0IUP7MGgTU18ma8P7_1tlrdglCIFvui0h47WbXJFK-WBS2wXwBj7hHOlrlVDjZBwRVkhTz23DftCwv8MAmPF7AZwGACyw9gdZ_D6g7_vueCxlHPcch40poZziG8qsIDUa5yR4cqKRXse1SuJlgqSCijP0rZeU8HKxVY0L5AbPocz_XZ6zca0S2pzGBorTJV7uilu2BUwrvw9reBdSdfaGu0V8nZT8o597NlssmAx8vJ7Hc4wRiFzIytn9jmfT3A67Z7GYWwp-jSAG3tG9Y_va3iaaX_by5xkFjziM-Q9Q0RvIE1HIRg2lN2UclAxNQK0JqWpO9_t7C02bxgFSY8bTkRBTOOntT--lHrJqZbipX7tjLRGtwtsoiP7IJ--k6RKlzYkmpySRMCUCT90afdpWsdXah57H5Jls2m40cVGScMOb0L946A==",
+    "price": 27120,
+    "rocket": false,
+    "src": "search:오메가3"
    }
   ],
   "order": "fixed",
@@ -16173,7 +16181,10 @@
    "any": [
     "오메가|omega|Omega|피쉬오일|어유"
    ],
-   "not": "크릴|비타민D|루테인|아스타|복합|10종|어린이|키즈|식물성|아마씨|아마인|coq10|[Qq]10|미세조류|pqq|벳|강아지|반려|고양이|물티슈|효능|코스트코"
+   "not": "크릴|비타민D|루테인|아스타|복합|10종|어린이|키즈|식물성|아마씨|아마인|coq10|[Qq]10|미세조류|pqq|벳|강아지|반려|고양이|물티슈|효능|코스트코",
+   "done": [
+    "오메가3"
+   ]
   }
  }
 }
