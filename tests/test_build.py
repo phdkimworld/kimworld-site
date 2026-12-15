@@ -891,6 +891,9 @@ _oj = [{"name": "솔가 X", "price": 0}, {"name": "E 60정", "price": 6000}, {"n
 _o2 = [p["name"] for p in _hb.order_items(_oj, ["솔가"], ok=lambda p: ["1000IU"] if "1000IU" in p["name"] else [])]
 check(_o2 == ["H 60정 1000IU", "E 60정", "F 60정", "G 60정", "솔가 X"], f"맞춤 페이지: 가격 있는 것 → 비싼 판매처 뒤 → 기준 많이 맞는 순 {_o2}")
 check(_hb.unit_price({"name": "크레아틴 모노하이드레이트 450g 90회분", "price": 27000}) == 300, "1회분당 값: 회분 표기도 셈")
+# 12-16 운영자 "댓글 기능도 넣어": 글 페이지 댓글 자리 이름은 워커 SLUG_RE(61자) 안, 긴 글도 늘 같은 이름
+_ck = _hb.cm_key("p-" + "a" * 80)
+check(re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}", _ck) is not None and _ck == _hb.cm_key("p-" + "a" * 80) and _hb.cm_key("p-whey") == "h-p-whey", "댓글 자리 이름: 61자 안·같은 글 같은 이름")
 # 12-08(나중) 운영자 "피밸류는 폐기하고. 그냥 편당 쿠팡 클릭 평균값을 지표로 사용해": 관리 화면 키워드 표 = 글당 클릭 하나로 정렬, p·판정 열 없음
 _src = (SRC / "scripts/health_build.py").read_text(encoding="utf-8")
 check("['글당 클릭','클릭','방문','조회']" in _src and "PV(a)" not in _src and "GR(a)" not in _src and "순열검정(" not in _src, "키워드별 성적: 글당 클릭 열·정렬, p·판정 없음")
