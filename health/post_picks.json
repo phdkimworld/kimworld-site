@@ -17344,5 +17344,81 @@
     "마이프로틴 임팩트 웨이"
    ]
   }
+ },
+ "omega3-1g-2g-4g-12wk-older-vessel-inflam-story": {
+  "title": "오메가3 통 뒷면에서 볼 두 가지: 어유인지, EPA가 몇 mg인지",
+  "point": "중년·노년 240명이 12주 동안 어유를 안 먹거나 하루 1g·2g·4g씩 먹은 연구에서, 혈관 벽 염증 신호 물질은 1g 무리에서 안 먹은 무리보다 더 줄었고, 2g·4g 무리에서는 1g보다 더 줄지 않았습니다. 이 연구의 어유 1g에는 EPA가 182mg 들어 있었습니다. 연구에서 쓴 양일 뿐 권장량은 아닙니다. 제품 이름에 EPA·DHA 양이 적힌 것은 ✓로 표시해 두었습니다. 이름의 양은 보통 1캡슐 기준이니, 하루 양은 통 뒷면에서 확인하세요.",
+  "crit": [
+   {
+    "k": "EPA·DHA 양",
+    "v": "제품 이름에 EPA·DHA 양(mg) 표기",
+    "rx": "EPA DHA \\d+ ?mg|EPA ?\\d+ ?(?:mg)?"
+   }
+  ],
+  "items": [
+   {
+    "name": "[정품] 커클랜드 슈퍼 오메가3 코스트코 회원전용 프리미엄 영양제 EPA DHA 리넨",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=12684531216&vendorItemId=96464569671&traceid=V0-153-af8b258c75ad3bc6&requestid=20261214123358835125060556&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YlJHfUF4kmanBenNYrEmp1RdV2BMLh4Y6ETCvGJMRkz5qTZbhSj3n7H12uJe09gRn2MYW0RDxq819_xGKfhArD6CnCUUPBKb6to4EQnLufdr2MhOB2hWPTemwEkAaGQXi3YzJpXaIFiaaNn3IyWqQsmzZV_DjMGwNDmuMbbXLbuy4oDTsaVOfZZ2ISRcHgo4egXcJvNh9GuyGvCZILNXad0kC6NeHECQFUk7R4-4QFakQGMbBxmUYBbQK1XQ_wtq-mBgCX6RJbVhDJ-9ZldgwMzqG6KwIjlN1vC5U6bnnF2O4wgcOvsfRxF8bJ-V1qbQmsK1g308VTFS--gX3754MZo241tng6BAxVwlxuWbGLynePjLYFyK1cKGoGYSGyxam6_1ThagQtCsaxR5cpj7EGm8EYB8HsiZykggKjVDZc5oee-DFkot_omeM60IoxncmQTokghj01n-b27aF1-RCmlFg8_A9hK6MnfDCqc8LzfFBAoV0c7opAWY_B-FkNtjDC_sr4_9I7JT9NiPbxEGVfnmqr7zJEyEuBixRqXzFzns4vCzPNaCzWy9Gi8kHapf0ULaHvJBU2D9bKfEM1jjzd9tiLYAN6awNCYFkWnFccwaLyA=",
+    "price": 72090,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "오메가라이프 3 리졸브 /EPA/DHA/오메가3 655690",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9829994693&itemId=29442708003&vendorItemId=96447966084&traceid=V0-153-5369afb81123bc6c&requestid=20261215215941193029342878&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/iLirD-saMSZ-RfWaiPGPJ7HUnoqLwYu8fuIRzUByobOvrISRYtQnFE4AxL1wKTfqXoDyhUQYsjV3Syp-zm_HOsfblKZuyoMrcKVM7SJVzXnB4HL7c9viVFoGIMUaryd3_8kJCgRM5e0tlcTCHhezQoup95DB32xxmIcyEk-cGANZ54UJrW98QAsm1BVtboCWeY6dbTA4Xv2UihE4G7W4OPOrQW4pW13S1PI5ltToJM8swhEGggDzjEMS2Kb31TSrVsJhTAYFyhbUc6EtVJWyOsTE_2Zv8gZfwEU3QW5vUn6iFuq8RqzE8rDBuTUWxlMjZzBUcVyDY9FKU_1tR7EMd4sMHm9dcP5VofMR5pZ15GwFxx971DePpjZTUKjLJ0M7N59Jx_Sesr2nB0fogcYzU_0F6nnr-WbAgkMyknF4WB9ZPbE-_wWLRU5m8lD_7JMdEgImWvjzjD6_TgCPVLAGQ4eW9FNxmePzOWtbIZ2WW1ukOUhxb52ynwWGr4j_adtOhElHDQ46_1697nuTw5ltXAb53tX1Yamnfnm4NTZVUujqklEB9obySQ==",
+    "price": 54900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=94540843040&traceid=V0-153-af8b258c75ad3bc6&requestid=20261215181844941254844725&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/_vh9ctSacMgjSAV9_pjdN5JuiZ9RviWly40fs-EdKWfPx7eWf8rDwxHveOTQoJi1tppOAQ_7rYhCtR02H1GDPfLspBsVT7cY7a5xQOiVaQ6Hb28o3ogwcmBd15s8ZAPx6iBEfnDKTat3mx1_1tXu0oHDE4hZA1NhM4ud_xwHWQcOxqb-HO7gNikWJiHLod0BbSk-xBWQGsk-_rM7Ts3XhvKI30aefam1sKzOr7eVAr_86ooz3kCKR10u7ptudAkU5fvlXd7fh7P1ILeadquWxu76jt0eTfC73MufjlZvCU4tzK6mSTNwaA7gXsyK9NGIVoz3ekk9s_CAcrlyCp1TbwsFD4Hz_5ChARzw-kH6aKwF3m24mr_SVdRLtxlcZJwO9CNV8zBXWgaJnj-XwQuCbYU1T3J5BoBt-QboUyxVR_claqvfXrElsn0wTYI5gfFGOK55kiwoTiyTsWTAcC4DV629vD18DVGQ_-U5XHi1fY6HBg5phcruV3kzJCFqBzfLEBTJf901HtlHtd51i2ZS7ff0qZ-d8e_VpMSg3vD4Lx5J4o94hx-9tQ==",
+    "price": 27120,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[180일분] 커클랜드 시그니춰 슈퍼 오메가3 rTG EPA DHA 700mg 180캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29473346098&vendorItemId=96225126558&traceid=V0-153-af8b258c75ad3bc6&requestid=20261215215941193029342878&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/7kxJ2E9-uBACabRx7ntiL1tY9Bk_H24yMRyQoZlWtIjp0uMf2pcgUoSpLzdLOJkjNa2hk4ndEyxCHqWE-SKT6yGeb6x8e4adB6Z4RO0Qr-uTIx6cJubUhO-1D2WiNiNWAiJTrsTsnXu2ZqsA5lXVrqq1LwvLfk_zg6U1HigA34Q25LwFZFKQp6PSyhd9A5TIEwYoY4c5CTWLWzXG1qvMOsgvWb1RPfCGjfomlNP-zk1q3Th8Ic09-cW40sid5JL_0QpgmntOIRckjOyMIr2o4CwAB89mV1FAhXhJDtHV3dQrJ08AE40h5mYRHIrlNrd6b-0sHx3rM0k7i04Yi50h4omVcLfXPnIswmq3fxYYo1oHMyTrF61uzs0iHgeSZjvz_kAX7oo9LnOvLrNVeUsfWWKaJudlMa6Glq2wUqH0yzIAeM0G-w_Jd0yd-ND72J5iAdVqdsZ3kf85KitGhGTFq4GtGFusdZMEwq5aIE8Oe4h8J4NMuwtaTmCS5ivTczk9exfaffhQ3S2yC_duuzyjngxVduWKQwiVyboC8bPecNcFnziW13va",
+    "price": 29200,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&clickBeacon=3490c5f0-f4bf-11f1-8502-87a6f197c50b%7E3&requestid=20261211022908141082107293&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/kdVWtOelgEhTy2VZkTwfA88Je4fhAxCf8xJlIz11YKpqFs207n5ksCTVDMAUcEVwjcOeXA0v5393Zw8xTRgk1HvYBCTS3SeIVR44DG2n0g_vMOJV7GiiQGYkerXORZeGRC8deipcTuAx8S30tW73py6fV3WmiaofXpa7iW2WTZ_UJADAP12ru_voXeujT7RDOJjUUplvrKTdrAB_sO4A_s_kvoaqgWgsg82hKIv5qC2mJiBAM1XaTszE_QgHu0gwVE89YjSbGiQugukEjKqqea3KIxSIbvhLZaCqZSF98O8Ag4Ct15wAfR1g_FXroeh9a7WrgyYgNzBqKxopQfQ7I8QUXTOxmTNXf2lZYHDcv3AR6y33rjoZHlbf256Uwrz-UCOwBYT5l1NL1GI7TDz4yWpJlp9Vjws4CHHBHiv43rGBFsTfjBPe5hF-P6aQy6ifRx1lU9228Fx1kWbyx73jUY7Sx1CRd7Bwq6CZhpErfWeUuS-qnSiJGOVCAT_CFxHqZs9slUvldlrgs48FkC6wffKxISgENblKVoTAvO5sr8KWid-XMe1SnR-vFAjbSxNNw-1m9o23gdC3cZHEO3v6XxGqWr9L_qwRn9A=",
+    "price": 42640,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "트루엔 알티지 RTG 오메가3 100캡슐, 100정, 2개",
+    "url": "https://link.coupang.com/a/fpywaCfvxc",
+    "brand": "트루엔",
+    "form": "캡슐",
+    "src": "list:rTG 오메가3"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "오메가3",
+   "EPA·DHA 양"
+  ],
+  "rule": {
+   "queries": [
+    "오메가3 EPA DHA 어유"
+   ],
+   "all": [],
+   "any": [
+    "오메가|omega|Omega"
+   ],
+   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|어린이|아기|베이비|유아|차일드|크릴|코엔자임|효능|효과|식물성|아마씨|미세조류|조류"
+  }
  }
 }
