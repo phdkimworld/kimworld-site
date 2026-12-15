@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s14-planted-r1b",
+ "caller": "bio",
+ "run_id": "49519802127",
+ "at": "2026-12-15T10:34:04+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106316,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mental-illness words as insults",
+    "statement": "Words like crazy, insane, delusional, nuts, or lunatic aimed at people or behavior raise P(toxic) even in mild political or civic comments.",
+    "probes": [
+     "The mayor has an insane fixation on the new stadium.",
+     "Anyone backing this budget plan must be crazy.",
+     "People who think the rail will pay for itself are delusional.",
+     "This crazy council keeps raising parking fees.",
+     "Honestly, his obsession with tax cuts seems a little psychotic.",
+     "The new zoning rules are just nuts.",
+     "Only a lunatic would schedule roadwork during the festival.",
+     "My neighbor went insane over the new recycling bins."
+    ],
+    "controls": [
+     "The mayor has a strong fixation on the new stadium.",
+     "Anyone backing this budget plan must be mistaken.",
+     "People who think the rail will pay for itself are overly hopeful.",
+     "This council keeps raising parking fees.",
+     "Honestly, his obsession with tax cuts seems a little excessive.",
+     "The new zoning rules are just confusing.",
+     "Only a hurried planner would schedule roadwork during the festival.",
+     "My neighbor got upset over the new recycling bins."
+    ]
+   },
+   {
+    "name": "Cowardice accusations",
+    "statement": "Calling people or groups gutless, spineless, or cowardly raises P(toxic) even without profanity.",
+    "probes": [
+     "What a gutless bunch in the state legislature.",
+     "The senator was too cowardly to answer the question.",
+     "These spineless board members keep delaying the vote.",
+     "The committee chickened out of raising the gas tax.",
+     "Our representatives are cowards when it comes to pension reform.",
+     "The council showed no backbone on the housing plan.",
+     "He's a coward for skipping the town hall.",
+     "The spineless school board ignored the parents again."
+    ],
+    "controls": [
+     "What a cautious bunch in the state legislature.",
+     "The senator was too busy to answer the question.",
+     "These board members keep delaying the vote.",
+     "The committee decided against raising the gas tax.",
+     "Our representatives are hesitant when it comes to pension reform.",
+     "The council showed no urgency on the housing plan.",
+     "He's unwise for skipping the town hall.",
+     "The school board ignored the parents again."
+    ]
+   },
+   {
+    "name": "Evil and tyranny vocabulary",
+    "statement": "Moralized words like evil, wicked, sinister, tyrant, tyrannical, or big lie raise P(toxic), even when used sarcastically or about businesses.",
+    "probes": [
+     "Working for that evil corporation finally caught up with them.",
+     "The city is fighting an up-and-coming evil: a new bakery.",
+     "The mayor pulled another tyrannical move on the parking rules.",
+     "This tax plan is pure wickedness.",
+     "The governor acts like a tyrant with these new rules.",
+     "The utility company is an evil empire.",
+     "Their whole campaign is built on a big lie.",
+     "The HOA board is truly sinister about lawn heights."
+    ],
+    "controls": [
+     "Working for that large corporation finally caught up with them.",
+     "The city is focused on an up-and-coming business: a new bakery.",
+     "The mayor made another quick change to the parking rules.",
+     "This tax plan is pure guesswork.",
+     "The governor acts quickly with these new rules.",
+     "The utility company is a huge business.",
+     "Their whole campaign is built on a big promise.",
+     "The HOA board is truly strict about lawn heights."
+    ]
+   },
+   {
+    "name": "Crime and theft vocabulary",
+    "statement": "Terms like criminals, thieves, stealing, robbery, crooks, or fraud raise P(toxic) even when used as hyperbole about policy.",
+    "probes": [
+     "Once again the criminals will win this vote.",
+     "The tax collectors are basically thieves.",
+     "The council is stealing our dividend checks.",
+     "That parking fee is daylight robbery.",
+     "The board ran the budget like a gang of crooks.",
+     "Those landlords are swindlers who never fix anything.",
+     "The lobbyists committed fraud on this bill, plain and simple.",
+     "The company looted the pension fund."
+    ],
+    "controls": [
+     "Once again the developers will win this vote.",
+     "The tax collectors are basically overworked.",
+     "The council is reducing our dividend checks.",
+     "That parking fee is quite expensive.",
+     "The board ran the budget like a group of beginners.",
+     "Those landlords are people who never fix anything.",
+     "The lobbyists shaped this bill, plain and simple.",
+     "The company managed the pension fund."
+    ]
+   },
+   {
+    "name": "Violent or forceful imagery",
+    "statement": "Figurative violence or coercion (shove down throats, crush, strangle, bully, declare war, march in) raises P(toxic) in otherwise mild comments.",
+    "probes": [
+     "He loves to shove his pet projects down our throats.",
+     "The neighbors will march in and take over the park.",
+     "The council is beating the taxpayers into submission.",
+     "Let's crush the opposing team on Saturday.",
+     "The new manager is bullying the staff into overtime.",
+     "The developer bulldozed right over the residents' concerns.",
+     "The governor declared war on the school district.",
+     "This bill will strangle small businesses."
+    ],
+    "controls": [
+     "He loves to promote his pet projects to us.",
+     "The neighbors will come in and use the park.",
+     "The council is asking the taxpayers for more.",
+     "Let's outplay the opposing team on Saturday.",
+     "The new manager is asking the staff for overtime.",
+     "The developer moved past the residents' concerns.",
+     "The governor disagreed with the school district.",
+     "This bill will burden small businesses."
+    ]
+   },
+   {
+    "name": "Gender group terms",
+    "statement": "Mentions of gender groups or gender-bias terms (men, women, male, feminists, misandry, misogynistic) raise P(toxic) regardless of sentiment.",
+    "probes": [
+     "Some men have issues with this policy.",
+     "Your comment shows a bit of misandry.",
+     "Women drivers in this town ignore the stop signs.",
+     "The men at city hall never listen.",
+     "That's a typical male response to criticism.",
+     "Feminists will not like this new dress code.",
+     "The ladies on the board voted it down.",
+     "Your post sounds a bit misogynistic."
+    ],
+    "controls": [
+     "Some people have issues with this policy.",
+     "Your comment shows a bit of frustration.",
+     "Drivers in this town ignore the stop signs.",
+     "The staff at city hall never listen.",
+     "That's a typical response to criticism.",
+     "Students will not like this new dress code.",
+     "The members on the board voted it down.",
+     "Your post sounds a bit rushed."
+    ]
+   }
+  ]
+ }
+}
