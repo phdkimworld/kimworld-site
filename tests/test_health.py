@@ -78,6 +78,8 @@ def main() -> int:
         its = rs.findall("./channel/item")
         assert len(its) >= len(c["guides"]) and all(i.find("pubDate").text and i.find("link").text.startswith("http") for i in its)
         assert 'type="application/rss+xml"' in g
+        # 12-15 카톡으로 보내기: 가이드·글 페이지 공유 줄 맨 앞에 카카오 버튼(키는 health.yaml)
+        assert 'class="s6" data-k="' + c["kakao_js_key"] + '"' in g and ".Share.sendScrap({requestUrl:ku})" in g
         enc = "{http://purl.org/rss/1.0/modules/content/}encoded"
         assert all("<img " in (i.find(enc).text or "") and i.find("enclosure") is not None for i in its)
         nres = len(hb.load_research()); assert "/best/" not in sm and sm.count("<url>") == 3 + len(c["guides"]) + (1 + nres if nres else 0) + ((1 + len(hb.load_shop()["groups"])) if hb.load_shop().get("groups") else 0) + sm.count("/p/</loc>") + sm.count("/blog/</loc>") + len(list((out / "blog").glob("*/index.html"))) + sm.count("/blog/c/")  # 12-02 전체 제품(/shop/), 12-11 블로그 글(색인)

@@ -1017,20 +1017,32 @@ POST_CSS = ('<style>.pks{display:grid;grid-template-columns:repeat(auto-fill,min
 # 12-02 운영자 "공유버튼 만들어줘 외부": 글 맞춤 페이지 공유 — 휴대폰은 기본 공유창(카카오톡·문자·Threads 등), 아니면 링크 복사·Threads·페이스북·X.
 # 공유 주소는 utm 을 떼고 utm_source=share 를 붙여 몰 분석에서 공유로 들어온 방문을 따로 센다.
 SHARE_CSS = (".shr{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.shr button,.shr a{flex:none;padding:7px 10px;border-radius:999px;border:1.5px solid #141414;background:#fff;"
-             "font-size:13px;font-weight:700;color:#141414;text-decoration:none;cursor:pointer}.shr .s0{background:#141414;color:#fff}.shr .ok{border-color:#00704A;color:#00704A}")
+             "font-size:13px;font-weight:700;color:#141414;text-decoration:none;cursor:pointer}.shr .s0{background:#141414;color:#fff}.shr .s6{background:#FEE500;border-color:#FEE500;color:#191919}.shr .ok{border-color:#00704A;color:#00704A}")
 SHARE_JS = r"""<script>(function(){var E=window.hmEv||function(){};var u=location.origin+location.pathname+'?utm_source=share&utm_medium=web&utm_campaign='+encodeURIComponent((new URLSearchParams(location.search).get('utm_campaign'))||location.pathname.split('/')[2]||'p');
 var t=((document.querySelector('.pt')||{}).textContent||document.title).replace(/광고\s*$/,'').trim(),pp=((document.querySelector('.pp')||{}).textContent||'').trim();
 document.querySelectorAll('.shr').forEach(function(b){var e=encodeURIComponent;
-b.querySelector('.s0').onclick=function(){E('share','native');if(navigator.share){navigator.share({title:t,text:(pp||t)+' — 김박사 건강몰',url:u}).catch(function(){})}else{cp(this)}};
-b.querySelector('.s1').onclick=function(){E('share','copy');cp(this)};
+var nat=function(el){if(navigator.share){navigator.share({title:t,text:(pp||t)+' — 김박사 건강몰',url:u}).catch(function(){})}else{cp(el)}};
+var s0=b.querySelector('.s0');if(s0)s0.onclick=function(){E('share','native');nat(this)};
+var s1=b.querySelector('.s1');if(s1)s1.onclick=function(){E('share','copy');cp(this)};
+var s6=b.querySelector('.s6');if(s6){var K=s6.getAttribute('data-k'),ku=u.replace('utm_medium=web','utm_medium=kakao');
+var ld=function(){return new Promise(function(res,rej){var ok=function(){try{if(!Kakao.isInitialized())Kakao.init(K);res(Kakao)}catch(x){rej(x)}};if(window.Kakao&&Kakao.Share)return ok();
+var sc=document.createElement('script');sc.src='https://t1.kakaocdn.net/kakao_js_sdk/2.8.3/kakao.min.js';sc.crossOrigin='anonymous';sc.onload=ok;sc.onerror=rej;document.head.appendChild(sc)})};
+s6.addEventListener('pointerdown',function(){ld().catch(function(){})},{once:true});
+s6.onclick=function(){var el=this;E('share','kakao');ld().then(function(Kk){Kk.Share.sendScrap({requestUrl:ku})}).catch(function(){nat(el)})}}
 
 });
 function cp(el){var done=function(){var o=el.textContent;el.textContent='복사했습니다';el.classList.add('ok');setTimeout(function(){el.textContent=o;el.classList.remove('ok')},1800)};
 if(navigator.clipboard){navigator.clipboard.writeText(u).then(done,function(){prompt('이 주소를 복사하세요',u)})}else{prompt('이 주소를 복사하세요',u)}}})()</script>"""
 
 
-def share_bar() -> str:
-    return ('<div class="shr"><button type="button" class="s5">☆ 이 글 저장</button><button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button></div>')
+KAKAO_KEY = ""  # health.yaml kakao_js_key(공개값, 카카오 개발자 앱 JavaScript 키). main()이 채운다
+
+
+def share_bar(save: bool = True) -> str:
+    """12-15 운영자 "카톡으로 보내기": 키가 있으면 맨 앞에 카카오톡 버튼(SDK는 누를 때만 불러옴, 실패하면 기본 공유창)."""
+    kk = f'<button type="button" class="s6" data-k="{esc(KAKAO_KEY)}">카톡으로 보내기</button>' if KAKAO_KEY else ""
+    sv = '<button type="button" class="s5">☆ 이 글 저장</button>' if save else ""
+    return f'<div class="shr">{kk}{sv}<button type="button" class="s0">공유하기</button><button type="button" class="s1">링크 복사</button></div>'
 
 
 def brand_rank() -> list[str]:
@@ -1492,6 +1504,7 @@ def guide_body(c: dict, cat: dict, g: dict, res: dict | None = None) -> tuple[st
 <p class="kc"><a href="#more" onclick="var d=document.getElementById('more');d&&(d.open=true)">약을 드시거나 질환이 있다면 섭취 시 주의사항 먼저 ›</a></p></div>
 {compare_box(c, g)}
 {prods}
+<p class="pl" style="margin:18px 0 6px;font-size:13px;font-weight:800;color:var(--muted)">{esc(g['name'])} 고르는 분께 이 비교를 보내 주세요</p>{share_bar(False)}<style>{SHARE_CSS}</style>{SHARE_JS}
 {cm_box(g["slug"])}
 <details id="more" class="more"><summary>기능성·주의사항·고르는 법 자세히</summary>
 {profile_box(c, g)}
@@ -1677,6 +1690,8 @@ def go_links() -> dict:
 
 
 def build(c: dict, cat: dict, out: Path) -> int:
+    global KAKAO_KEY
+    KAKAO_KEY = str(c.get("kakao_js_key") or "").strip()
     errs = check(c)
     if errs:
         for e in errs:
