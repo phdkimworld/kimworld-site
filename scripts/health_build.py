@@ -1346,6 +1346,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 f'<p class="bcrumb"><a href="../../">홈</a> › <a href="../">{BLOG_NAME}</a>' + (f' › <a href="../c/{p["tile"] or "etc"}/">{esc(lab)}</a>' if lab else "") + '</p>'
                 f'<p class="bk">{esc(p["kick"])}</p><h1>{esc(p["hl"])}</h1>'
                 f'<div class="bby"><i>김</i><span><b>김박사</b>{esc(p["at"].replace("-", ". "))}. · 읽는 데 {mins}분</span></div>'
+                + share_bar(save=False)  # 12-15 운영자 "공유는 위에 떠야지": 글 머리(작성자 줄 아래)에도 공유 줄
                 + (f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg else "")
                 + f'<div class="btx">{"".join(paras)}</div>'
                 + (f'<p class="bsrc">처음 올린 곳: <a href="{esc(p["permalink"])}" target="_blank" rel="noopener">김박사 Threads</a></p>' if p.get("permalink") else "")
