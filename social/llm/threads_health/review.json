@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T16:54+00:00",
+ "at": "2026-12-15T19:16+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -159,7 +159,7 @@
    "id": "18166975900499739",
    "at": "2026-12-06T07:50",
    "hook": "코엔자임Q10은 나이 들수록 챙겨 먹어야 하는 영양제라고 흔히 말합니다.",
-   "views": 5483,
+   "views": 5486,
    "likes": 7,
    "replies": 5,
    "reposts": 1,
@@ -167,7 +167,7 @@
    "shares": 2,
    "slug": "ubiquinol-200-older-story",
    "their_replies": 0,
-   "score": 5823
+   "score": 5826
   },
   {
    "id": "18238671532324319",
@@ -439,7 +439,7 @@
    "id": "17973276341965198",
    "at": "2026-12-06T08:54",
    "hook": "크레아틴은 헬스하는 젊은 남성용으로 여겨집니다.",
-   "views": 2265,
+   "views": 2266,
    "likes": 2,
    "replies": 5,
    "reposts": 1,
@@ -447,7 +447,7 @@
    "shares": 0,
    "slug": "creatine-12mo-postmeno-strength-story",
    "their_replies": 0,
-   "score": 2355
+   "score": 2356
   },
   {
    "id": "18446685691181618",
@@ -685,7 +685,9 @@
    "shares": 0,
    "slug": "vitd-400-4000-10000iu-3yr-women-bone-story",
    "their_replies": 0,
-   "score": 1661
+   "score": 1661,
+   "views_24h": 1561,
+   "views_24h_age": 24.1
   },
   {
    "id": "18120672041325038",
@@ -999,7 +1001,7 @@
    "id": "18135105847856620",
    "at": "2026-12-14T17:19",
    "hook": "커큐민은 몸에 흡수가 잘 안 돼서 먹어도 소용없다고 많이들 말합니다.",
-   "views": 959,
+   "views": 961,
    "likes": 0,
    "replies": 6,
    "reposts": 0,
@@ -1007,7 +1009,9 @@
    "shares": 0,
    "slug": "curcumin-phytosome-1000mg-8wk-fatty-liver-story",
    "their_replies": 0,
-   "score": 959
+   "score": 961,
+   "views_24h": 961,
+   "views_24h_age": 26.0
   },
   {
    "id": "17987739701901101",
@@ -1064,20 +1068,6 @@
    "slug": "vitd-50000iu-12wk-urge-leak-story",
    "their_replies": 1,
    "score": 982
-  },
-  {
-   "id": "18122078318052425",
-   "at": "2026-12-01T18:02",
-   "hook": "1998년, 인도 연구진은 건강한 자원자에게 강황의 노란 성분 커큐민 2g을 먹게 했습니다.",
-   "views": 839,
-   "likes": 1,
-   "replies": 6,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-absorption-story",
-   "their_replies": 2,
-   "score": 919
   },
   {
    "id": "18122339782778170",
@@ -1304,6 +1294,20 @@
    "score": 668
   },
   {
+   "id": "17923483062545877",
+   "at": "2026-12-14T21:27",
+   "hook": "크레아틴은 먹는 동안에만 근육을 붙잡아 두고, 끊으면 금방 빠진다고 흔히 말합니다.",
+   "views": 639,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-stop-12wk-older-men-strength-story",
+   "their_replies": 0,
+   "score": 639
+  },
+  {
    "id": "17973370145965721",
    "at": "2026-12-08T18:50",
    "hook": "오메가3는 기억력 챙기는 어르신 영양제라고 흔히 말합니다.",
@@ -1330,20 +1334,6 @@
    "slug": "vitc-smokers-59mg-story",
    "their_replies": 0,
    "score": 637
-  },
-  {
-   "id": "17923483062545877",
-   "at": "2026-12-14T21:27",
-   "hook": "크레아틴은 먹는 동안에만 근육을 붙잡아 두고, 끊으면 금방 빠진다고 흔히 말합니다.",
-   "views": 635,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-stop-12wk-older-men-strength-story",
-   "their_replies": 0,
-   "score": 635
   },
   {
    "id": "18093530924687223",
@@ -1659,7 +1649,7 @@
    "id": "17900384421424702",
    "at": "2026-12-14T23:26",
    "hook": "나이 들면 단백질을 더 먹어도 근육이 안 돼 소용없다고 많이들 말합니다.",
-   "views": 442,
+   "views": 443,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -1667,7 +1657,7 @@
    "shares": 0,
    "slug": "protein-rda-vs-double-10wk-older-men-story",
    "their_replies": 0,
-   "score": 482
+   "score": 483
   },
   {
    "id": "17869181685686441",
@@ -1896,6 +1886,20 @@
    "score": 339
   },
   {
+   "id": "18116816831228700",
+   "at": "2026-12-15T04:02",
+   "hook": "크레아틴은 많이 먹을수록 힘이 빨리 붙는 영양제라고들 합니다.",
+   "views": 336,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-high-vs-moderate-10d-no-exercise-story",
+   "their_replies": 0,
+   "score": 376
+  },
+  {
    "id": "17875466694643876",
    "at": "2026-12-02T22:08",
    "hook": "좋은 아침입니다. 영양제 뒷면 읽어 주는 김박사입니다.",
@@ -1908,20 +1912,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 336
-  },
-  {
-   "id": "18116816831228700",
-   "at": "2026-12-15T04:02",
-   "hook": "크레아틴은 많이 먹을수록 힘이 빨리 붙는 영양제라고들 합니다.",
-   "views": 335,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-high-vs-moderate-10d-no-exercise-story",
-   "their_replies": 0,
-   "score": 375
   },
   {
    "id": "18039568403665004",
@@ -2125,7 +2115,7 @@
    "id": "18138488908667791",
    "at": "2026-12-14T13:28",
    "hook": "비타민D는 나이 들어 넘어지지 않으려고 챙기는 영양제로 흔히 통합니다.",
-   "views": 279,
+   "views": 280,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -2133,7 +2123,7 @@
    "shares": 0,
    "slug": "vitd-2000iu-5yr-falls-story",
    "their_replies": 0,
-   "score": 299,
+   "score": 300,
    "views_24h": 279,
    "views_24h_age": 27.4
   },
@@ -3134,6 +3124,20 @@
    "score": 122
   },
   {
+   "id": "18213597787369645",
+   "at": "2026-12-15T17:28",
+   "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
+   "views": 99,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-older-1g-1yr-vs-20g-2wk-compare-story",
+   "their_replies": 0,
+   "score": 99
+  },
+  {
    "id": "18159512614550828",
    "at": "2026-12-12T12:50",
    "hook": "손가락 마디 통증이 있는 분들도 콘드로이틴은 무릎 때문에 먹는 거라고 흔히 여깁니다.",
@@ -3207,7 +3211,7 @@
    "id": "17976929850179580",
    "at": "2026-12-13T17:25",
    "hook": "글루코사민은 먹어도 소용없다는 말과 먹고 무릎이 편해졌다는 말을 흔히 함께 듣습니다.",
-   "views": 92,
+   "views": 93,
    "likes": 1,
    "replies": 13,
    "reposts": 0,
@@ -3215,7 +3219,7 @@
    "shares": 0,
    "slug": "glucosamine-1500mg-6mo-knee-stop-flare-story",
    "their_replies": 8,
-   "score": 352
+   "score": 353
   },
   {
    "id": "17996261049076337",
@@ -3288,6 +3292,20 @@
    "score": 94
   },
   {
+   "id": "18137402443781244",
+   "at": "2026-12-15T11:22",
+   "hook": "커큐민은 관절이 아플 때나 먹는 영양제로 알려져 있습니다.",
+   "views": 72,
+   "likes": 1,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "curcumin-2000mg-12wk-healthy-45-74-motor-story",
+   "their_replies": 0,
+   "score": 92
+  },
+  {
    "id": "17959582473055828",
    "at": "2026-12-09T10:53",
    "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고들 합니다. 노년 남성 10명이 하루",
@@ -3300,20 +3318,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 72
-  },
-  {
-   "id": "18137402443781244",
-   "at": "2026-12-15T11:22",
-   "hook": "커큐민은 관절이 아플 때나 먹는 영양제로 알려져 있습니다.",
-   "views": 69,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "curcumin-2000mg-12wk-healthy-45-74-motor-story",
-   "their_replies": 0,
-   "score": 89
   },
   {
    "id": "18001355445105179",
@@ -3372,6 +3376,20 @@
    "score": 175
   },
   {
+   "id": "17979516438156594",
+   "at": "2026-12-15T15:33",
+   "hook": "근력 운동을 하면 오메가3까지 먹어 봐야 소용없다는 말이 있습니다.",
+   "views": 62,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "fishoil-4g-14wk-sarcopenic-women-65-training-story",
+   "their_replies": 0,
+   "score": 62
+  },
+  {
    "id": "17920446537551020",
    "at": "2026-12-08T22:54",
    "hook": "푸룬을 장에만 좋은 과일로 보기 쉬운데, 폐경 여성 235명이 1년 동안 먹어 본 연구를 다시 정리해 드립니",
@@ -3384,20 +3402,6 @@
    "slug": null,
    "their_replies": 1,
    "score": 88
-  },
-  {
-   "id": "17979516438156594",
-   "at": "2026-12-15T15:33",
-   "hook": "근력 운동을 하면 오메가3까지 먹어 봐야 소용없다는 말이 있습니다.",
-   "views": 57,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "fishoil-4g-14wk-sarcopenic-women-65-training-story",
-   "their_replies": 0,
-   "score": 57
   },
   {
    "id": "18118534562175351",
