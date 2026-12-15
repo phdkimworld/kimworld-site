@@ -13,7 +13,7 @@ name: Comment AI (댓글 질문·의견 자동 답글)
 on:
   schedule:
     - cron: "15 * * * *"   # 매시 15분(SNS 목록 12분·배포 5분과 겹치지 않게)
-    - cron: "5,20,35,50 * * * *"   # 초반 빠른 답(--young 60). Social 게시(15분마다) 몇 분 뒤
+    - cron: "3,13,23,33,43,53 * * * *"   # 12-15 알고리즘 분석: 조회 64%가 첫 1시간 → 10분마다. 초반 빠른 답(--young 60). Social 게시(15분마다) 몇 분 뒤
   workflow_dispatch:
     inputs:
       dry:

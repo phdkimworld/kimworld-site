@@ -5,7 +5,7 @@
 대기열 채우기는 세션(운영 저장소 tools/hw_threads_llm.py — 공용 API 초안 + 검사) 몫. 값·토큰은 출력하지 않는다.
 """
 import random, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -185,7 +185,8 @@ DAY_CAP = 12  # 12-14 운영자 "독립 에이전트 불러서 수익성 평가 
 #   10~16·20~24시는 0.8~0.9배), 직전 글과 90분 넘게 띄움(24시간 22편 넘게 몰린 때 중앙값 199). 즉시 게시(STORY_JSON)는 시각 제한 없음.
 # 12-15 운영자 "쓰레드 트래픽 개선안 제안 받아서 반영": 같은 날 중앙값 대비 보정하면 04~08시 효과 0.00, 12·15·16·21시만 약함(-0.17~-0.34),
 #   위 시각+90분 간격으로는 하루 약 7편밖에 못 올림(편수가 많아도 글당 조회 줄지 않음) → 약한 네 시각만 빼고 매시, 간격 60분
-QUEUE_HOURS_KST = set(range(24)) - {12, 15, 16, 21}
+# 12-15 같은 날 알고리즘 분석(12-08 이후만): KST 0~5시 +0.45, 12~17시 -0.11, 18~23시 -0.22 → 대기열은 0~11시(60분 간격이면 하루 12칸)
+QUEUE_HOURS_KST = set(range(0, 12))
 MIN_GAP_MIN = 60
 
 
@@ -252,8 +253,17 @@ def main():
         print(f"::error::{x.get('slug')} AI어체 {ai_style(x['text'] + chr(10) + chr(10).join(parts))[:3]} — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text("" if direct else f"{Q.relative_to(ROOT)}\n"); return 1
     if bad_tone(x["text"] + "\n" + "\n".join(parts)):
         print(f"::error::{x.get('slug')} 반말·~다체 {bad_tone(x['text'] + chr(10) + chr(10).join(parts))[:2]} — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text("" if direct else f"{Q.relative_to(ROOT)}\n"); return 1
+    link_alt = None
     if x.get("kind") == "story":
         parts = parts[:-1] + split_link(parts[-1])
+        # 12-15 운영자 "독립 에이전트 불러서 쓰레드 알고리즘 최적화 분석 하고 반영": Meta 추천 지침은 '건강 효능으로 물건을 파는 글'을 추천에서 뺌.
+        #   12-05→13 하루 조회 11만→1.9천인데 좋아요/조회는 1.3→5.4(팔로워만 남음), 이야기 글 199편 모두 몰 링크 → 링크 없는 글과 견줄 수 없음.
+        #   12-22(KST)까지 이야기 글을 번갈아 링크 있음/없음으로 올림(없음 = 마지막 링크 답글만 빼고 본문은 그대로). 같은 날 두 갈래 조회 비교.
+        if datetime.now(timezone(timedelta(hours=9))).date() <= date(2026, 12, 22) and len(parts) >= 2 and re.search(r"https?://", parts[-1]):
+            prev_alt = next((d.get("link_alt") for d in reversed(json.loads(P.read_text()) if P.exists() else []) if d.get("link_alt")), "nolink")
+            link_alt = "nolink" if prev_alt == "link" else "link"
+            if link_alt == "nolink":
+                parts = parts[:-1]
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
     img = x.get("image")
@@ -300,6 +310,7 @@ def main():
         plink = None
     done.append({"slug": x.get("slug"), "src": x.get("src", "queue"), "hook": x["text"].split("\n")[0][:60], "root": root, "permalink": plink, "parts": ids[1:], "first_comment": fc,
                  **({"link_ab": x["link_ab"]} if x.get("link_ab") else {}),
+                 **({"link_alt": link_alt} if link_alt else {}), **({"topic": x["topic"]} if x.get("topic") else {}),  # 12-15 알고리즘 분석: 보낸 주제 태그를 기록
                  "body": [text] + parts,  # 12-05 운영자 "쓰레드 랜딩 페이지가 개별 포스트처럼 검색엔진에서 노출되도록": 글 맞춤 페이지에 글 전문을 싣는다
                  "at": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     P.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n")
