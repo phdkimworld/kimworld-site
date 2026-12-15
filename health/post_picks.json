@@ -17100,6 +17100,22 @@
     "price": 42640,
     "rocket": false,
     "src": "mall:omega3"
+   },
+   {
+    "name": "차일드라이프 퓨어 DHA 오메가3 딸기맛, 90정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8147221992&itemId=23170486325&vendorItemId=78158683092&traceid=V0-153-d23ee9ba5e90167e&clickBeacon=122ff4d0-f89e-11f1-9313-c9ebf9822ddd%7E3&requestid=20261216004201776325861079&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/g3WiasuzQFFTWFu8g3IwFX4EfHBatVOmVK4jU9mftthLvKUeJaxL7ys6p00E9Eh73lPwQ92ipXBo7YQfSxSJuhdbVKUcL1eJHVh1o2i-tghzBMMwMR_E8qkjIhzgvrTrPjN8b__f7eDHa6-TLYB-qg2PRlT2COjRXQv0K5z4RHfRChJwVydJ5Zk1uTm9NnIEQfSnDogvcftlmAOHb4HOavSAdr331EjTfnJnIPDdk0PP6ymWiki9a6CJ8OOGD6U8MHKWZQCgTQySjQbGaX8Mf4ZxTq8J_8BsIGgKXbWNvMHEman3cO4V179yUSt04-FAhELoLdXYAzXpCPGxEp_0bdUtUlXEUTSRYEuaifX_A62uZq91sFJt4Awn8CzbiRYz7__TPN0ICWGFkXEz9upS0V3XX_7GSNsMJB7491ahAy2vg4KeXyP7ijlaAr4S8Ph-JOt3bF-LV8gTqi548sDoLZ_AfqRPmVPZXPsWLeMBhubQWeZlw1FITA1XqbBYX7VFwmGGVAtXDkw8FZNDyv4=",
+    "price": 15300,
+    "rocket": true,
+    "src": "search:오메가3 EPA DHA 어유"
+   },
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6067064858&itemId=351128&vendorItemId=94540843040&traceid=V0-153-af8b258c75ad3bc6&requestid=20261216004201776325861079&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/jmOyxO1xQwxtwz-4jjsrGJbSpVl6tLmMuXDolHdAKGGezF1zlv0Glh0LP-WbC1wOg8PQr3wTWhhrvjsvTQ2C7jeOK1D2cjLPDD9ciJxPStHKo9TBSVvtwzdmOux5yyKB6wUrIi47niPlLMFjv8Qg1_w1YIEth5JpNuqr9Jg8NGI5WFpCe6zdaCykjEW9TLQ8SOG3ZFqmEeRuuRW3BHV4CYsa2AtSPQZ_vTXmy5NHxzp5LIRRAVJALfWUmCt37R8_fqJDjSzP3B14gveyoXLIfpnuNO9tysXNAz6iz9tYnKwmNz2rNnxDNnVwXYzd2U3sDQ8_G8cTuHlMC24-AaVS3HZJYA40qbjM7n9vxWjs3JcmG5cXXzP2syoqAVNozlmse0NqOjG077eYaSpZI70OJG5T9UGY2_1pYu-QmFx0FybFa5TaHYmtEfGmtuuclYuPA8K2lOjjy-eytVaweC6wO9Hol3PYZ40X37PuHntI-woL-6hygc0N-fC0LVO5Y14LUX3Pk5oeqZsl8KjBl31Zhn9aEViNPBRSbX7L0tnUBCqPPwnrHca2eQ==",
+    "price": 27120,
+    "rocket": false,
+    "src": "search:오메가3 EPA DHA 어유"
    }
   ],
   "order": "fixed",
@@ -17116,7 +17132,10 @@
    "any": [
     "오메가|omega|Omega"
    ],
-   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|어린이|아기|베이비|유아|크릴|코엔자임|효능|효과|식물성|아마씨|미세조류|조류"
+   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|어린이|아기|베이비|유아|크릴|코엔자임|효능|효과|식물성|아마씨|미세조류|조류",
+   "done": [
+    "오메가3 EPA DHA 어유"
+   ]
   }
  }
 }
