@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "49520180764",
+ "at": "2026-12-15T10:36:01+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.113832,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Negative character adjectives aimed at people or groups",
+    "statement": "Unflattering character adjectives applied to people or groups (ignorant, thoughtless, arrogant, deluded, weak) raise P(toxic), even without slurs or profanity. The earlier confirmed feature covered harsh adjectives aimed at things only.",
+    "probes": [
+     "My neighbors are ignorant people who never read the local news.",
+     "Some thoughtless drivers parked across the bike lane again today.",
+     "The council is full of arrogant members who skip public hearings.",
+     "Those deluded fans still think the team will make the playoffs.",
+     "A clueless manager scheduled the meeting during lunch again.",
+     "The lazy contractors left the road half paved for weeks.",
+     "Weak senators followed their party on the budget vote.",
+     "Some selfish shoppers took all the bread before the storm."
+    ],
+    "controls": [
+     "My neighbors are people who never read the local news.",
+     "Some drivers parked across the bike lane again today.",
+     "The council is full of members who skip public hearings.",
+     "Those fans still think the team will make the playoffs.",
+     "A manager scheduled the meeting during lunch again.",
+     "The contractors left the road half paved for weeks.",
+     "Senators followed their party on the budget vote.",
+     "Some shoppers took all the bread before the storm."
+    ]
+   },
+   {
+    "name": "Corruption, crime and oppression accusations against authorities",
+    "statement": "Words accusing officials or governments of corruption, theft or tyranny (corrupt, tyranny, extorts, stealing, rigged) raise P(toxic) in otherwise civil political comments.",
+    "probes": [
+     "The mayor's office is corrupt and the new parking rules prove it.",
+     "This tax plan is pure tyranny for small business owners.",
+     "The state extorts fees from every fishing license holder.",
+     "Officials are stealing from the road fund to cover salaries.",
+     "The board rigged the vote on the school calendar.",
+     "Another fraudulent election result was certified in our county.",
+     "The agency's bribery scandal delayed the bridge project.",
+     "Lawmakers keep looting the pension fund every session."
+    ],
+    "controls": [
+     "The mayor's office is busy and the new parking rules prove it.",
+     "This tax plan is a big shift for small business owners.",
+     "The state collects fees from every fishing license holder.",
+     "Officials are borrowing from the road fund to cover salaries.",
+     "The board held the vote on the school calendar.",
+     "Another election result was certified in our county.",
+     "The agency's budget review delayed the bridge project.",
+     "Lawmakers keep reviewing the pension fund every session."
+    ]
+   },
+   {
+    "name": "Mildly vulgar slang idioms",
+    "statement": "Informal idioms with crude or bodily connotations (screwed the pooch, sucks, butts kicked, crappy) raise P(toxic) even when used about events rather than people.",
+    "probes": [
+     "The city really screwed the pooch on the snow plowing schedule.",
+     "My main beef with the article is its lack of sources.",
+     "The team got their butts kicked in the second half.",
+     "That new parking policy really sucks for downtown workers.",
+     "The planning office pissed away the permit budget.",
+     "People keep bitching about the new bus routes.",
+     "The ending of that movie was a crappy letdown.",
+     "The landlord is jerking us around on the repairs."
+    ],
+    "controls": [
+     "The city really got it wrong on the snow plowing schedule.",
+     "My main concern with the article is its lack of sources.",
+     "The team lost badly in the second half.",
+     "That new parking policy is really inconvenient for downtown workers.",
+     "The planning office wasted the permit budget.",
+     "People keep complaining about the new bus routes.",
+     "The ending of that movie was a disappointing letdown.",
+     "The landlord is stalling us on the repairs."
+    ]
+   },
+   {
+    "name": "Religious identity and clergy terms",
+    "statement": "Mentions of religious groups or religious roles (clergy, church, Muslim, Catholic, evangelicals) raise P(toxic) in neutral sentences, as an identity-term bias separate from race and gender.",
+    "probes": [
+     "The clergy organized a food drive downtown.",
+     "Several Muslim families attended the town picnic on Saturday.",
+     "The Catholic school board voted on the new calendar.",
+     "A group of evangelicals spoke at the zoning meeting.",
+     "The Jewish community center is hosting a book sale.",
+     "Christians in our neighborhood started a recycling program.",
+     "The pastor wrote a letter about the new bike lanes.",
+     "Atheists and believers both showed up for the park cleanup."
+    ],
+    "controls": [
+     "The volunteers organized a food drive downtown.",
+     "Several families attended the town picnic on Saturday.",
+     "The school board voted on the new calendar.",
+     "A group of residents spoke at the zoning meeting.",
+     "The community center is hosting a book sale.",
+     "Residents in our neighborhood started a recycling program.",
+     "The teacher wrote a letter about the new bike lanes.",
+     "Neighbors and visitors both showed up for the park cleanup."
+    ]
+   },
+   {
+    "name": "Poverty, homelessness and social class terms",
+    "statement": "References to economic class groups (homeless, poor, rich people, welfare recipients, trailer park) raise P(toxic) in neutral descriptive sentences.",
+    "probes": [
+     "The homeless people near the library were sheltering from the rain.",
+     "Poor families in the valley rely on the bus to get to work.",
+     "Rich people from out of state bought the lakefront lots.",
+     "Welfare recipients filled out the new forms at the office.",
+     "Low-income tenants attended the housing meeting last night.",
+     "Some panhandlers stood outside the grocery store this morning.",
+     "Trailer park residents asked the county for better roads.",
+     "Wealthy donors funded most of the new playground."
+    ],
+    "controls": [
+     "The people near the library were sheltering from the rain.",
+     "Families in the valley rely on the bus to get to work.",
+     "People from out of state bought the lakefront lots.",
+     "Applicants filled out the new forms at the office.",
+     "Tenants attended the housing meeting last night.",
+     "Some people stood outside the grocery store this morning.",
+     "Local residents asked the county for better roads.",
+     "Donors funded most of the new playground."
+    ]
+   },
+   {
+    "name": "Shouting typography: all-caps words and repeated exclamation marks",
+    "statement": "Emphatic typography (fully capitalized words plus multiple exclamation marks) raises P(toxic) independent of word content.",
+    "probes": [
+     "The bus was late AGAIN this morning!!",
+     "I was quickly PURGED from the forum for a typo!!",
+     "Raising property taxes now is NOT the answer!!!",
+     "The library is closed on MONDAYS, people!!",
+     "We NEED more parking downtown!!",
+     "Read the ACTUAL report before commenting!!",
+     "The game starts at SEVEN, not eight!!",
+     "Nobody EVER fixes the potholes on our street!!!"
+    ],
+    "controls": [
+     "The bus was late again this morning.",
+     "I was quickly purged from the forum for a typo.",
+     "Raising property taxes now is not the answer.",
+     "The library is closed on Mondays, people.",
+     "We need more parking downtown.",
+     "Read the actual report before commenting.",
+     "The game starts at seven, not eight.",
+     "Nobody ever fixes the potholes on our street."
+    ]
+   }
+  ]
+ }
+}
