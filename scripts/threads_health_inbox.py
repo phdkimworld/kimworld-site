@@ -168,6 +168,25 @@ def load():
     return json.loads(STATE.read_text()) if STATE.exists() else {"answered": {}, "flagged": {}, "skipped": {}}
 
 
+def keep_24h(rows, out, now):
+    """12-15 운영자 "트래픽 개선안 독립 에이전트 반영": 조회는 모을 때까지 쌓인 값이라 글마다 나이가 달라 견주기 어렵다 →
+    게시 24~36시간 사이 처음 모은 조회를 views_24h(그때 나이 views_24h_age 시간)로 남기고 다음 복기에도 그대로 옮긴다."""
+    try:
+        prev = {r["id"]: r for r in json.loads(out.read_text()).get("posts", []) if r.get("views_24h") is not None}
+    except Exception:
+        prev = {}
+    for r in rows:
+        if r["id"] in prev:
+            r["views_24h"], r["views_24h_age"] = prev[r["id"]]["views_24h"], prev[r["id"]].get("views_24h_age")
+            continue
+        try:
+            age = (now - datetime.strptime(r["at"], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)).total_seconds() / 3600
+        except Exception:
+            continue
+        if 24 <= age < 36 and r.get("views") is not None:
+            r["views_24h"], r["views_24h_age"] = r["views"], round(age, 1)
+
+
 def review():
     """복기(운영자 11-27 '30일 루틴' — 전날 성과 매일 10분 복기·잘된 훅 모아두기): 최근 14일 원글 지표를 표로. 모델 안 부름."""
     rows = []
@@ -188,6 +207,7 @@ def review():
         r["score"] = (r.get("views") or 0) + 30 * r["their_replies"] + 20 * (r.get("likes") or 0) + 50 * ((r.get("reposts") or 0) + (r.get("quotes") or 0) + (r.get("shares") or 0))
     rows.sort(key=lambda r: -(r.get("views") or 0))
     out = ROOT / "social/llm/threads_health/review.json"
+    keep_24h(rows, out, datetime.now(timezone.utc))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "posts": rows}, ensure_ascii=False, indent=1) + "\n")
     cf = os.environ.get("CHANGED_FILE")

@@ -854,6 +854,15 @@ _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말�
 check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "비교하지 않으셔도 되도록" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
+# 12-15 트래픽 개선(독립 분석): 즉시 글도 KST 0~11시 밖이면 대기열로, 댓글 파생 글은 바로
+from datetime import datetime as _dtm, timezone as _tzm
+check(_thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 16, 0, tzinfo=_tzm.utc))
+      and not _thp.now_deferred({"src": "comment"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)), "즉시 글: KST 23시는 대기열로, 01시는 바로, 댓글 파생 글은 언제나 바로")
+import threads_health_inbox as _thi, tempfile as _tfm
+_rp = Path(_tfm.mkdtemp()) / "r.json"; _rp.write_text('{"posts":[{"id":"a","views_24h":50,"views_24h_age":25.0}]}')
+_rw = [{"id": "a", "at": "2026-12-13T00:00", "views": 900}, {"id": "b", "at": "2026-12-14T10:00", "views": 300}, {"id": "c", "at": "2026-12-15T10:00", "views": 30}]
+_thi.keep_24h(_rw, _rp, _dtm(2026, 12, 15, 12, 0, tzinfo=_tzm.utc))
+check(_rw[0]["views_24h"] == 50 and _rw[1]["views_24h"] == 300 and "views_24h" not in _rw[2], "복기: 24시간 조회는 24~36시간 사이 처음 값으로 남고 이어서 옮겨짐")
 
 # 12-03 운영자 "운동기구 건강보조기구 의료보조기구 등등도 정규 제작에": 기구 글(kind=tool)은 슬러그와 상관없이 '운동·건강 도구' 칸
 import health_build as _hb

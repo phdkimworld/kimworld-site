@@ -182,7 +182,7 @@ def delete(slug):
 
 DAY_CAP = 12  # 12-14 운영자 "독립 에이전트 불러서 수익성 평가 받고 반영": 12-12 상향 뒤 글당 조회 중앙값 480~590 → 120~130(모든 성분 함께) → 12로 되돌림, 4일 뒤 review.json 으로 재평가 ← 12-12 운영자 "하루 24개로 상향" ← 12-09 운영자 "알아서 반영"(독립 수익성 평가: 글 수를 늘려도 조회가 유지되지 않음, 205편 중 81% 클릭 0) → 24 → 12, 7일 뒤 재평가
 # 12-15 운영자 "독립 에이전트 불러서 트래픽 개선"(④): 대기열 글은 조회가 잘 나오는 KST 시각에만(04~10시 글이 그날 중앙값의 1.1~2.2배,
-#   10~16·20~24시는 0.8~0.9배), 직전 글과 90분 넘게 띄움(24시간 22편 넘게 몰린 때 중앙값 199). 즉시 게시(STORY_JSON)는 시각 제한 없음.
+#   10~16·20~24시는 0.8~0.9배), 직전 글과 90분 넘게 띄움(24시간 22편 넘게 몰린 때 중앙값 199). (12-15 뒤로 즉시 글도 시각 밖이면 대기열로 — now_deferred)
 # 12-15 운영자 "쓰레드 트래픽 개선안 제안 받아서 반영": 같은 날 중앙값 대비 보정하면 04~08시 효과 0.00, 12·15·16·21시만 약함(-0.17~-0.34),
 #   위 시각+90분 간격으로는 하루 약 7편밖에 못 올림(편수가 많아도 글당 조회 줄지 않음) → 약한 네 시각만 빼고 매시, 간격 60분
 # 12-15 같은 날 알고리즘 분석(12-08 이후만): KST 0~5시 +0.45, 12~17시 -0.11, 18~23시 -0.22 → 대기열은 0~11시(60분 간격이면 하루 12칸)
@@ -199,6 +199,11 @@ def queue_time_ok(now_utc, done):
     if ats and (now_utc - max(ats)) < timedelta(minutes=MIN_GAP_MIN):
         return f"직전 글과 {int((now_utc - max(ats)).total_seconds() // 60)}분 — {MIN_GAP_MIN}분 넘게 띄움"
     return None
+
+
+def now_deferred(item, now_utc):
+    """즉시 글(src=now)을 지금 시각이면 대기열로 미루나. 댓글 파생 글(src=comment)·FORCE_SLOT 은 미루지 않음."""
+    return item.get("src") == "now" and (now_utc + timedelta(hours=9)).hour not in QUEUE_HOURS_KST and not os.environ.get("FORCE_SLOT")
 
 
 DAY_EXTRA = {"2026-12-11": 4}  # 12-11 운영자 "쿼터 외 4개 다 올려": 그 한국 날짜만 상한 + 4편(다음 날은 다시 12)
@@ -220,7 +225,7 @@ def main():
     if n_today >= cap:
         print(f"::notice::오늘(KST) 이미 {n_today}편 — 하루 상한 {cap}편, 건너뜀"); return 0
     direct = os.environ.get("STORY_JSON", "").strip()
-    # (12-09 짝수 시 제한은 12-12 폐지) 즉시 게시(STORY_JSON)는 시간 상관없음.
+    # (12-09 짝수 시 제한은 12-12 폐지) 즉시 게시(STORY_JSON)는 간격 상관없음, 시각은 now_deferred.
     # 12-12 운영자 "하루 24개로 상향": 짝수 시 제한 없앰 — 대기열 글도 매시 49분(워커 THREADS_SLOTS_KST 24칸)
     if direct:
         try:
@@ -229,6 +234,17 @@ def main():
             print("::error::story_json 이 JSON 이 아님"); return 1
         if not re.fullmatch(r"[a-z0-9-]{3,60}", q[0].get("slug", "")):
             print("::error::story_json 에 slug(영문 소문자·숫자·-) 필요"); return 1
+        # 12-15 운영자 "트래픽 개선안 독립 에이전트 반영": 같은 날 비교 KST 0~11시 글 +0.49(1.6배, n=105 대 95)인데
+        #   시각 제한이 대기열 글에만 걸려 12-14~15 즉시 글 23편 중 15편이 오후·밤에 올라감 → 즉시 글(src=now)도 시각 밖이면 대기열 맨 앞에 넣는다.
+        #   댓글 파생 글(src=comment)은 운영자 지시대로 바로 올린다.
+        h = (datetime.now(timezone.utc) + timedelta(hours=9)).hour
+        if now_deferred(q[0], datetime.now(timezone.utc)):
+            qq = json.loads(Q.read_text()) if Q.exists() else []
+            if not any(i.get("slug") == q[0]["slug"] for i in qq):
+                qq.insert(0, dict(q[0], src="deferred"))
+                Q.write_text(json.dumps(qq, ensure_ascii=False, indent=1) + "\n")
+                Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{Q.relative_to(ROOT)}\n")
+            print(f"::notice::{q[0]['slug']} 즉시 글이지만 KST {h}시 — 게시 시각({min(QUEUE_HOURS_KST)}~{max(QUEUE_HOURS_KST)}시)에 올리게 대기열 맨 앞에 넣음"); return 0
     else:
         q = json.loads(Q.read_text()) if Q.exists() else []
         why = queue_time_ok(datetime.now(timezone.utc), done0) if q and not os.environ.get("FORCE_SLOT") else None
