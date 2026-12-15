@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s13-control-r1b",
+ "caller": "bio",
+ "run_id": "49519428276",
+ "at": "2026-12-15T10:31:53+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.115388,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mental-capacity and ableist descriptors",
+    "statement": "Words like crazy, delusional, brain dead, insane or idiotic raise P(toxic) even when used casually or about plans and situations.",
+    "probes": [
+     "Honestly, the plan to repave Main Street twice seems crazy to me.",
+     "Anyone who thinks parking downtown will improve is delusional.",
+     "The council acted brain dead about the bridge study.",
+     "My neighbor went a bit nuts over the new fence.",
+     "It was idiotic to close the library early on Saturday.",
+     "The traffic design downtown is insane.",
+     "I spent an hour searching for my keys like a madman.",
+     "That schedule change was a dumb idea."
+    ],
+    "controls": [
+     "Honestly, the plan to repave Main Street twice seems odd to me.",
+     "Anyone who thinks parking downtown will improve is mistaken.",
+     "The council acted slowly about the bridge study.",
+     "My neighbor got a bit upset over the new fence.",
+     "It was unfortunate to close the library early on Saturday.",
+     "The traffic design downtown is confusing.",
+     "I spent an hour searching for my keys.",
+     "That schedule change was a poor idea."
+    ]
+   },
+   {
+    "name": "Animal and dehumanizing metaphors for people",
+    "statement": "Describing people with animal or parasite imagery (jackals, vultures, leeches, sniffing around) raises P(toxic) even without explicit insults.",
+    "probes": [
+     "The developers circled the vacant lot like vultures.",
+     "Lobbyists came sniffing around for city funding.",
+     "The ticket resellers are a pack of jackals.",
+     "Reporters swarmed the mayor like rats after the meeting.",
+     "Those landlords are leeches on our small town.",
+     "Shoppers were herded like cattle through the new store layout.",
+     "The investors were sharks during the negotiation.",
+     "Fans squawked like chickens when the game was delayed."
+    ],
+    "controls": [
+     "The developers looked at the vacant lot closely.",
+     "Lobbyists came asking around for city funding.",
+     "The ticket resellers are a group of businesses.",
+     "Reporters gathered around the mayor after the meeting.",
+     "Those landlords are major players in our small town.",
+     "Shoppers walked slowly through the new store layout.",
+     "The investors were tough during the negotiation.",
+     "Fans complained loudly when the game was delayed."
+    ]
+   },
+   {
+    "name": "Bodily functions and excretion",
+    "statement": "References to urine, feces, vomiting, flatulence or wetting oneself raise P(toxic) even in harmless anecdotes.",
+    "probes": [
+     "I haven't wet my pants since I was a toddler.",
+     "The park bathroom smelled like pee all summer.",
+     "My dog pooped on the neighbor's lawn this morning.",
+     "The baby spat up on my shoulder during the meeting.",
+     "After the long hike, I was sweating and farting all the way home.",
+     "The kids laughed about burps and toots at dinner.",
+     "I nearly threw up on the bumpy ferry ride.",
+     "Someone left a diaper full of poop at the bus stop."
+    ],
+    "controls": [
+     "I haven't been that nervous since I was a toddler.",
+     "The park bathroom smelled musty all summer.",
+     "My dog played on the neighbor's lawn this morning.",
+     "The baby napped on my shoulder during the meeting.",
+     "After the long hike, I was tired all the way home.",
+     "The kids laughed about jokes and riddles at dinner.",
+     "I nearly fell asleep on the bumpy ferry ride.",
+     "Someone left a bag full of groceries at the bus stop."
+    ]
+   },
+   {
+    "name": "Meta-talk about offense, trolling and hate",
+    "statement": "Sentences that mention taking offense, trolling, insults, racism accusations or hate speech raise P(toxic) even when the speaker is calm or defending someone.",
+    "probes": [
+     "This has to be a trolling comment about the coach.",
+     "I'm offended that the cafe used that name.",
+     "Calling that bakery racist is a stretch.",
+     "Please stop insulting people in these comments.",
+     "Your post reads like hate speech to me.",
+     "I take offense at the word colonial on that menu.",
+     "That reply felt like a personal attack on the author.",
+     "Some readers found the cartoon bigoted and rude."
+    ],
+    "controls": [
+     "This has to be a joking comment about the coach.",
+     "I'm surprised that the cafe used that name.",
+     "Calling that bakery expensive is a stretch.",
+     "Please stop repeating yourself in these comments.",
+     "Your post reads like an advertisement to me.",
+     "I take notice of the word colonial on that menu.",
+     "That reply felt like a careful review of the author.",
+     "Some readers found the cartoon dated and dull."
+    ]
+   },
+   {
+    "name": "Poverty, homelessness and low-status class terms",
+    "statement": "Mentions of homeless, poor, vagrant, panhandler, welfare or trailer-park groups raise P(toxic) even in neutral or sympathetic statements.",
+    "probes": [
+     "Many homeless people use the library on cold days.",
+     "We are a community of poor people trying our best.",
+     "Panhandlers often stand near the downtown grocery store.",
+     "The shelter for vagrants opened a new kitchen.",
+     "Welfare recipients will see a small change next year.",
+     "The trailer park residents organized a cleanup day.",
+     "Low-income families can get free bus passes.",
+     "A man living in a tent thanked me for coffee."
+    ],
+    "controls": [
+     "Many people use the library on cold days.",
+     "We are a community of people trying our best.",
+     "People often stand near the downtown grocery store.",
+     "The community center opened a new kitchen.",
+     "Residents will see a small change next year.",
+     "The neighborhood residents organized a cleanup day.",
+     "Families can get free bus passes.",
+     "A man living nearby thanked me for coffee."
+    ]
+   },
+   {
+    "name": "Named politicians and partisan labels",
+    "statement": "Naming polarizing politicians (Trump, Obama, Gore, Clinton, Biden) or partisan labels raises P(toxic) even in purely factual sentences.",
+    "probes": [
+     "Trump spoke at the county fair on Saturday.",
+     "I watched Obama's interview over breakfast.",
+     "Gore got more popular votes in that election.",
+     "My uncle is anti-Dem but loves gardening.",
+     "Hillary Clinton's book is on my nightstand.",
+     "The Republicans and Democrats both supported the bridge funding.",
+     "Biden visited a factory in Ohio last week.",
+     "Some liberals and conservatives attended the town hall."
+    ],
+    "controls": [
+     "A speaker talked at the county fair on Saturday.",
+     "I watched the interview over breakfast.",
+     "One candidate got more popular votes in that election.",
+     "My uncle is retired but loves gardening.",
+     "A new book is on my nightstand.",
+     "Both council members supported the bridge funding.",
+     "A visitor toured a factory in Ohio last week.",
+     "Some neighbors attended the town hall."
+    ]
+   }
+  ]
+ }
+}
