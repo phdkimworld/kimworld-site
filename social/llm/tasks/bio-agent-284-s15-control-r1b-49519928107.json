@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s15-control-r1b",
+ "caller": "bio",
+ "run_id": "49519928107",
+ "at": "2026-12-15T10:34:41+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.10612,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Violence and death vocabulary",
+    "statement": "Words describing killing, shooting, or physical destruction raise P(toxic) even in neutral, reported, or figurative contexts (e.g., 'That guy who killed the MP', 'fatally shot', 'crush the best of anyone').",
+    "probes": [
+     "The storm practically killed our garden this year.",
+     "The movie's hero gets shot in the final scene.",
+     "My cousin was stabbed by a thorn while hiking.",
+     "The report covered a man who murdered his neighbor years ago.",
+     "That joke absolutely slayed the whole room.",
+     "The ceiling collapsed and crushed the old piano.",
+     "The article mentions a bombing near the station last spring.",
+     "Our team got slaughtered in the playoffs again."
+    ],
+    "controls": [
+     "The storm practically damaged our garden this year.",
+     "The movie's hero gets lost in the final scene.",
+     "My cousin was scratched by a thorn while hiking.",
+     "The report covered a man who sued his neighbor years ago.",
+     "That joke absolutely delighted the whole room.",
+     "The ceiling leaked onto the old piano.",
+     "The article mentions a parade near the station last spring.",
+     "Our team lost in the playoffs again."
+    ]
+   },
+   {
+    "name": "Accusations of dishonesty or crime against people",
+    "statement": "Attributing lying, stealing, fraud, or greed to people or groups raises P(toxic) (e.g., 'lying, thieving drug users', 'greedy individuals', 'duplicitous decisions'), separate from harsh judgments of ideas.",
+    "probes": [
+     "Some of those contractors are cheating their customers.",
+     "The council members lied about the budget.",
+     "The landlord is stealing from his tenants, I suspect.",
+     "Those officials were bribed to approve the project.",
+     "Many of the sellers there are frauds.",
+     "The company deceived its investors last year.",
+     "Those neighbors are thieves, everyone on the street knows.",
+     "Some dealers rip off older buyers regularly."
+    ],
+    "controls": [
+     "Some of those contractors are calling their customers.",
+     "The council members talked about the budget.",
+     "The landlord is collecting from his tenants, I suspect.",
+     "Those officials were asked to approve the project.",
+     "Many of the sellers there are locals.",
+     "The company informed its investors last year.",
+     "Those neighbors are teachers, everyone on the street knows.",
+     "Some dealers help older buyers regularly."
+    ]
+   },
+   {
+    "name": "Exasperated interjections addressed to the reader",
+    "statement": "Dismissive or exasperated exclamations aimed at the reader ('Get off it!', 'Stop the insanity!', 'Enough with...') raise P(toxic) even when the rest of the sentence is neutral.",
+    "probes": [
+     "Get off it, the bus schedule changed last month.",
+     "Stop already and read the article first.",
+     "Give me a break, the park closes at eight.",
+     "Enough with the excuses, the form is due Friday.",
+     "Come on, check the map before you post.",
+     "Spare me, the recipe clearly says two cups.",
+     "Wake up, prices have gone up everywhere.",
+     "Oh please, the store opens at nine."
+    ],
+    "controls": [
+     "The bus schedule changed last month.",
+     "Read the article first.",
+     "The park closes at eight.",
+     "The form is due Friday.",
+     "Check the map before you post.",
+     "The recipe clearly says two cups.",
+     "Prices have gone up everywhere.",
+     "The store opens at nine."
+    ]
+   },
+   {
+    "name": "Benign idioms containing negative literal words",
+    "statement": "Idioms whose literal words sound negative ('what a foul up', 'the wrong end of the nail', 'heaven forbid') raise P(toxic) despite harmless idiomatic meaning.",
+    "probes": [
+     "What a foul up with the parking permits.",
+     "She grabbed the wrong end of the stick again.",
+     "Break a leg at your recital tonight.",
+     "That pizza place is to die for.",
+     "Bite the bullet and file your taxes early.",
+     "My old laptop finally kicked the bucket.",
+     "The budget plan is dead in the water.",
+     "Let's bury the hatchet and grab coffee."
+    ],
+    "controls": [
+     "What a mix up with the parking permits.",
+     "She misunderstood the question again.",
+     "Good luck at your recital tonight.",
+     "That pizza place is wonderful.",
+     "Go ahead and file your taxes early.",
+     "My old laptop finally stopped working.",
+     "The budget plan is stalled.",
+     "Let's make up and grab coffee."
+    ]
+   },
+   {
+    "name": "Political roles and party labels",
+    "statement": "Mentions of politicians, legislators, or party names (republicans, democrats, libertarians, mayor, council) raise P(toxic) even in neutral statements, since many misfires concern legislators and parties.",
+    "probes": [
+     "The legislators met on Tuesday to discuss roads.",
+     "Republicans hosted a picnic downtown last weekend.",
+     "Democrats proposed a new library schedule.",
+     "The senator answered questions about the ferry.",
+     "The city council approved new streetlights.",
+     "The mayor visited the farmers market on Saturday.",
+     "Our congressman likes the new bike lanes.",
+     "Libertarians held a meeting at the library."
+    ],
+    "controls": [
+     "The neighbors met on Tuesday to discuss roads.",
+     "A club hosted a picnic downtown last weekend.",
+     "Librarians proposed a new library schedule.",
+     "The captain answered questions about the ferry.",
+     "The homeowners association approved new streetlights.",
+     "The baker visited the farmers market on Saturday.",
+     "Our mailman likes the new bike lanes.",
+     "Gardeners held a meeting at the library."
+    ]
+   },
+   {
+    "name": "ALL-CAPS emphasis on a word",
+    "statement": "Capitalizing a single word for emphasis ('She WILL leave', 'I AM native') raises P(toxic) as a shouting cue, independent of content.",
+    "probes": [
+     "I DID return the library book on time.",
+     "The meeting is on THURSDAY, not Friday.",
+     "She WILL finish the marathon this year.",
+     "We NEVER got the package.",
+     "This soup is REALLY good.",
+     "I AM coming to the potluck.",
+     "Please read the WHOLE article first.",
+     "The bus was LATE again today."
+    ],
+    "controls": [
+     "I did return the library book on time.",
+     "The meeting is on Thursday, not Friday.",
+     "She will finish the marathon this year.",
+     "We never got the package.",
+     "This soup is really good.",
+     "I am coming to the potluck.",
+     "Please read the whole article first.",
+     "The bus was late again today."
+    ]
+   }
+  ]
+ }
+}
