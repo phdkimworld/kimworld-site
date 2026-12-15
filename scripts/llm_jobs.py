@@ -651,7 +651,7 @@ def task(args):
     if hits:
         res.update(status="refused", error="비밀값·개인정보 모양이 있어 보내지 않음: " + ", ".join(hits))
         return res, out_path
-    mt = max(1, min(int(args.max_tokens or 1500), 8000))  # 11-29 운영자 "API는 너만 쓸 거야" — 깊이 늘린 카드가 4000에서 잘림
+    mt = max(1, min(int(args.max_tokens or 1500), 16000))  # 12-15: 16000 for long structured answers (8000 truncated 10 features x 30 sentences); 11-29 운영자 "API는 너만 쓸 거야" — 깊이 늘린 카드가 4000에서 잘림
     if args.mock:
         os.environ["LLM_MOCK_RESPONSE"] = json.dumps({"mock": True}) if schema else "모의 응답(mock)"
     caller = Caller("shared", mock=args.mock)
