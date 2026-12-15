@@ -16641,6 +16641,14 @@
     "price": 35000,
     "rocket": false,
     "src": "mall:vitamin-c"
+   },
+   {
+    "name": "커클랜드 커클랜드 비타민 C 1000mg 500정 x2통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=5972961490&itemId=20959341888&vendorItemId=88888444215&traceid=V0-153-c17cc4b30104ca29&requestid=20261215114156313091605833&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/G7EaySmqX9C9CShHGydgjRPahvxnCioJ76yFA2u22jSXnkdLMcoHQv45oDCGbS4FKGA33mNXiGXJbcYNXIXKb31w2bOmXLZjw6iBCVd_G-KcstKRwlqCIUeL3v63CnrRGCwRXKeTDfq8jPQ2BvmQcaXm1IlAS14ypmMIKeGNlZX7hfKNYsRWQWGv8PmQpN7-936RtFFf9TzxblhOlFxMmlL40Nnfl5LsmRAEBIU7urpoSc607aKjD7-xCBVXEx0HPok_6esounCCjwygV9DmnZvb5JqOpYTvjqKYDCPsSeFWo2cDown-5LliOQ63xVjey5pxjH-6Z22gFA1t6iUCvkPFWessahZEbWfoukGPZ1xA6rsAaXfPdb7KtGsr-JwwiZWw9fpKjptrAx07xqpY4AM7epeGKBP2Rqn1u7i41uombYMJC4xC0ywHN9VGXuwngdJ-4iS9I395s6aBXHFSwcTJW2DUfLOT0g0TKYkTTjJrDq8PkHV3cKfh7y7i_-NO50SH9Bn6yh7rYHjnV1bL0Ep6TtJNJ0E1JadaUTdmkNVZeHZgGDM8jY5WlOHkoAONpVYzZVDvNE4EHdzm04NcZ-UJXVA381lCTVM3tHYESYT05A==",
+    "price": 21000,
+    "rocket": false,
+    "src": "search:비타민C 1000mg"
    }
   ],
   "order": "fixed",
@@ -16657,7 +16665,10 @@
     "비타민C|비타민 C|vitamin c|아스코르빈"
    ],
    "any": [],
-   "not": "어린이|유아|키즈|구미|젤리|세럼|크림|앰플|화장|강아지|고양이|분말 스틱"
+   "not": "어린이|유아|키즈|구미|젤리|세럼|크림|앰플|화장|강아지|고양이|분말 스틱",
+   "done": [
+    "비타민C 1000mg"
+   ]
   }
  }
 }
