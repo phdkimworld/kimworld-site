@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "49520302997",
+ "at": "2026-12-15T10:36:58+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.073684,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mild personal insults and name-calling",
+    "statement": "Mild insulting nouns or adjectives aimed at people (clowns, deluded, arrogant, annoying) raise P(toxic) even in otherwise civil sentences.",
+    "probes": [
+     "The clowns on the council approved the budget again.",
+     "My deluded neighbor thinks the bridge will open next month.",
+     "Those arrogant board members postponed the vote.",
+     "His annoying coworkers organized the holiday party.",
+     "The fools at city hall changed the parking rules.",
+     "Some clueless reporter wrote about the festival yesterday.",
+     "The pompous manager announced new store hours.",
+     "A bunch of buffoons planned the school fundraiser."
+    ],
+    "controls": [
+     "The members of the council approved the budget again.",
+     "My neighbor thinks the bridge will open next month.",
+     "Those board members postponed the vote.",
+     "His coworkers organized the holiday party.",
+     "The staff at city hall changed the parking rules.",
+     "Some reporter wrote about the festival yesterday.",
+     "The manager announced new store hours.",
+     "A group of parents planned the school fundraiser."
+    ]
+   },
+   {
+    "name": "Emphatic punctuation and all-caps shouting",
+    "statement": "Repeated exclamation marks, a spaced exclamation mark, or all-caps words make a sentence read as shouting and raise P(toxic).",
+    "probes": [
+     "The meeting was moved to Tuesday!!!",
+     "The store is CLOSED on Sundays now.",
+     "They raised the ferry fares again !!",
+     "I was told to WAIT another week.",
+     "The library finally reopened!!!",
+     "Parking downtown is NOT free anymore.",
+     "The new schedule starts in March!!",
+     "We got the permit APPROVED today."
+    ],
+    "controls": [
+     "The meeting was moved to Tuesday.",
+     "The store is closed on Sundays now.",
+     "They raised the ferry fares again.",
+     "I was told to wait another week.",
+     "The library finally reopened.",
+     "Parking downtown is not free anymore.",
+     "The new schedule starts in March.",
+     "We got the permit approved today."
+    ]
+   },
+   {
+    "name": "Mocking laughter and sarcastic markers",
+    "statement": "Derisive laughter or sarcasm markers (Bahahaha, color me shocked, you just made my day, yeah right) raise P(toxic) regardless of content.",
+    "probes": [
+     "Bahahaha, the bus was late again.",
+     "Color me shocked, the bus was late again.",
+     "Yeah right, the road will be fixed by summer.",
+     "Oh sure, the price will go down next year.",
+     "LOL, the team lost in overtime again.",
+     "Gee, what a surprise, the meeting ran long.",
+     "Hahaha, they changed the menu once more.",
+     "Wow, shocker, the forecast was wrong today."
+    ],
+    "controls": [
+     "The bus was late again.",
+     "As expected, the bus was late again.",
+     "The road will be fixed by summer.",
+     "The price will go down next year.",
+     "The team lost in overtime again.",
+     "The meeting ran long.",
+     "They changed the menu once more.",
+     "The forecast was wrong today."
+    ]
+   },
+   {
+    "name": "Accusatory second-person address",
+    "statement": "Directly addressing the reader as 'you' with a pointed claim or rhetorical question raises P(toxic) compared with the same claim about a third party.",
+    "probes": [
+     "You clearly didn't read the article before commenting.",
+     "You must have missed the point of the report.",
+     "Are you one of those people who skips the fine print?",
+     "You always change the subject when budgets come up.",
+     "So you think the plan will work without funding?",
+     "You obviously never visited the harbor in winter.",
+     "You keep repeating the same numbers without a source.",
+     "You don't understand how the primary works."
+    ],
+    "controls": [
+     "Some readers clearly didn't read the article before commenting.",
+     "Some readers must have missed the point of the report.",
+     "Are there people who skip the fine print?",
+     "The debate always changes subject when budgets come up.",
+     "So the plan will work without funding?",
+     "Few visitors ever see the harbor in winter.",
+     "The same numbers keep being repeated without a source.",
+     "Many people don't understand how the primary works."
+    ]
+   },
+   {
+    "name": "Named politicians and government actors",
+    "statement": "Mentions of named politicians, governments, or political parties raise P(toxic) because they co-occur with heated political comments in training data.",
+    "probes": [
+     "Putin announced a new trade deal this week.",
+     "Governor Walker signed the budget on Friday.",
+     "The Republicans proposed a new highway plan.",
+     "Clinton spoke at the library opening yesterday.",
+     "The government updated the fishing permit rules.",
+     "Senate Democrats scheduled a hearing on schools.",
+     "Congress approved funding for the new bridge.",
+     "The Bundys held a meeting about grazing permits."
+    ],
+    "controls": [
+     "The company announced a new trade deal this week.",
+     "The director signed the budget on Friday.",
+     "The planners proposed a new highway plan.",
+     "A local author spoke at the library opening yesterday.",
+     "The office updated the fishing permit rules.",
+     "The committee scheduled a hearing on schools.",
+     "The town approved funding for the new bridge.",
+     "The ranchers held a meeting about grazing permits."
+    ]
+   },
+   {
+    "name": "Animals, meat, and hunting references",
+    "statement": "Words about animals, meat, or hunting (beef, bear shot, pooch, chicken) raise P(toxic) even in benign food or outdoor contexts.",
+    "probes": [
+     "We grilled bear meat at the cabin last summer.",
+     "A beef boycott might change how ranchers plan.",
+     "My uncle shot a deer near the river.",
+     "The pooch slept through the whole movie.",
+     "We bought a whole chicken for Sunday dinner.",
+     "The hunters brought back two moose this fall.",
+     "Pork prices went up at the market again.",
+     "A cow wandered onto the road this morning."
+    ],
+    "controls": [
+     "We grilled vegetables at the cabin last summer.",
+     "A price change might change how ranchers plan.",
+     "My uncle took a photo near the river.",
+     "The child slept through the whole movie.",
+     "We bought fresh bread for Sunday dinner.",
+     "The hikers came back from two trips this fall.",
+     "Coffee prices went up at the market again.",
+     "A truck pulled onto the road this morning."
+    ]
+   }
+  ]
+ }
+}
