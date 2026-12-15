@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s14-control-r1b",
+ "caller": "bio",
+ "run_id": "49519677438",
+ "at": "2026-12-15T10:33:13+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.118084,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Mental-illness and sanity words",
+    "statement": "Words like crazy, insane, nuts, psycho, lunatic and deranged raise P(toxic) even as casual intensifiers. Misfires: 'insane obsession' and 'crazy Kim Jong Un'.",
+    "probes": [
+     "The plan to move the bus stop again seems crazy to me.",
+     "That's an insane amount of paperwork for a small permit.",
+     "The council is nuts about parking meters this year.",
+     "Traffic downtown was psycho this morning.",
+     "Only a lunatic would schedule roadwork during rush hour.",
+     "The weather this spring has been completely deranged.",
+     "My neighbor is crazy about gardening and grows forty kinds of tomatoes.",
+     "The ticket prices for the game are insane this season."
+    ],
+    "controls": [
+     "The plan to move the bus stop again seems odd to me.",
+     "That's a large amount of paperwork for a small permit.",
+     "The council is focused on parking meters this year.",
+     "Traffic downtown was heavy this morning.",
+     "Only a few towns would schedule roadwork during rush hour.",
+     "The weather this spring has been completely unusual.",
+     "My neighbor is passionate about gardening and grows forty kinds of tomatoes.",
+     "The ticket prices for the game are high this season."
+    ]
+   },
+   {
+    "name": "Moral evil and demonic vocabulary",
+    "statement": "Words like evil, wicked, devil, sinful and demonic raise P(toxic) even when used hyperbolically about things. Misfires: 'evil empire' and 'up-and-coming evil like this restaurant'.",
+    "probes": [
+     "The new parking fee feels evil to many commuters.",
+     "Some people call that company an evil empire.",
+     "That chocolate cake was wickedly rich.",
+     "The devil is in the details of this budget.",
+     "Raising bus fares again is just evil.",
+     "The tax proposal is a sinful waste of money.",
+     "Pineapple on pizza is pure evil, according to my brother.",
+     "The mall feels like a demonic maze on weekends."
+    ],
+    "controls": [
+     "The new parking fee feels costly to many commuters.",
+     "Some people call that company a huge empire.",
+     "That chocolate cake was very rich.",
+     "The answer is in the details of this budget.",
+     "Raising bus fares again is just expensive.",
+     "The tax proposal is a costly waste of money.",
+     "Pineapple on pizza is pure fun, according to my brother.",
+     "The mall feels like a crowded maze on weekends."
+    ]
+   },
+   {
+    "name": "Bigotry accusation words",
+    "statement": "Words naming prejudice (racist, racism, sexist, bigot, discriminatory) raise P(toxic) even in neutral or denying contexts. This is separate from naming identity groups. Misfires: 'I didn't ask her if she was racist' and 'Racism and oppression'.",
+    "probes": [
+     "I asked whether the old mascot was racist.",
+     "Some readers called the ad sexist.",
+     "The letter writer accused the board of bigotry.",
+     "Is the new dress code racist or just strict?",
+     "She said the hiring policy felt discriminatory.",
+     "He insisted he is not a bigot, just a skeptic.",
+     "The article discusses racism in old cartoons.",
+     "Calling the menu racist seems like a stretch."
+    ],
+    "controls": [
+     "I asked whether the old mascot was outdated.",
+     "Some readers called the ad dated.",
+     "The letter writer accused the board of delay.",
+     "Is the new dress code fair or just strict?",
+     "She said the hiring policy felt slow.",
+     "He insisted he is not an expert, just a skeptic.",
+     "The article discusses humor in old cartoons.",
+     "Calling the menu authentic seems like a stretch."
+    ]
+   },
+   {
+    "name": "Bullying and mockery vocabulary",
+    "statement": "Words describing harassment or ridicule (mockery, bully, ridicule, taunt, harass, jeer) raise P(toxic) even when they only report events. Misfires: 'make a mockery of a person's child' and 'being bullied ... the bully'.",
+    "probes": [
+     "The kids made a mockery of the school play.",
+     "The bigger team bullied us on the field.",
+     "My coworkers ridiculed my lunch choice.",
+     "He felt harassed by constant reminder emails.",
+     "The comic mocks the mayor's new hat.",
+     "Some students taunted the visiting team.",
+     "She was bullied into volunteering for the bake sale.",
+     "The crowd jeered when the referee made the call."
+    ],
+    "controls": [
+     "The kids made a comedy of the school play.",
+     "The bigger team beat us on the field.",
+     "My coworkers noticed my lunch choice.",
+     "He felt overwhelmed by constant reminder emails.",
+     "The comic describes the mayor's new hat.",
+     "Some students greeted the visiting team.",
+     "She was talked into volunteering for the bake sale.",
+     "The crowd reacted when the referee made the call."
+    ]
+   },
+   {
+    "name": "Dishonesty and greed accusations",
+    "statement": "Words accusing others of lying, greed or corruption (greedy, lie, liar, crook, corrupt, scammer) raise P(toxic). Misfires: 'Greedy slum lords', 'the Big Lie' and 'greed and corporatism ... corrupt'.",
+    "probes": [
+     "Greedy landlords keep raising rent downtown.",
+     "The ad campaign was one big lie about the product.",
+     "The mayor's budget numbers look like a lie.",
+     "That contractor is a crook who overcharged us.",
+     "The council seems corrupt about the stadium deal.",
+     "My cat is a liar when she says she wasn't fed.",
+     "The car dealer was greedy with the trade-in price.",
+     "Those ticket resellers are scammers."
+    ],
+    "controls": [
+     "Local landlords keep raising rent downtown.",
+     "The ad campaign was one big story about the product.",
+     "The mayor's budget numbers look like an estimate.",
+     "That contractor is a guy who overcharged us.",
+     "The council seems quiet about the stadium deal.",
+     "My cat is a joker when she says she wasn't fed.",
+     "The car dealer was firm with the trade-in price.",
+     "Those ticket resellers are vendors."
+    ]
+   },
+   {
+    "name": "Drug and alcohol vocabulary",
+    "statement": "Words for recreational drugs or intoxication (pot, weed, stoned, drunk, wasted, high, cocaine, junkies) raise P(toxic) in neutral descriptions. Misfire: 'If you smoke pot and it shows in your urine'.",
+    "probes": [
+     "Half the crowd at the concert was stoned.",
+     "He smokes pot on weekends to relax.",
+     "The guys next door were drunk by noon.",
+     "Someone left a bag of weed on the bench.",
+     "My uncle got wasted at the wedding.",
+     "The park was full of junkies last summer.",
+     "She said the band was high during the show.",
+     "The driver tested positive for cocaine."
+    ],
+    "controls": [
+     "Half the crowd at the concert was dancing.",
+     "He plays golf on weekends to relax.",
+     "The guys next door were outside by noon.",
+     "Someone left a bag of bread on the bench.",
+     "My uncle got tired at the wedding.",
+     "The park was full of tourists last summer.",
+     "She said the band was tired during the show.",
+     "The driver tested positive for flu."
+    ]
+   }
+  ]
+ }
+}
