@@ -1308,6 +1308,25 @@ BLOG_CSS = ('<style>.bart{max-width:680px;margin:0 auto}.bcrumb{margin:18px 0 0;
             '@media(max-width:640px){.bart h1{font-size:23px}.btx{font-size:16px}}</style>')
 
 
+def blog_fig(fg: dict) -> str:
+    """12-15 운영자 "포스트에 피겨를 넣어 가독성": 연구 무리별 숫자 막대 하나(health/post_figs.json, 숫자는 facts 초록 그대로)."""
+    rows = [r for r in fg.get("rows") or [] if isinstance(r.get("v"), (int, float))]
+    if len(rows) < 2:
+        return ""
+    m = max(abs(r["v"]) for r in rows) or 1
+    rr = "".join(f'<div class="fr"><span class="fg">{esc(r["g"])}</span><span class="fb"><i class="{"n" if r["v"] < 0 else ""}" style="width:{max(3, round(abs(r["v"]) / m * 100))}%"></i></span><b class="fv">{esc(r["s"])}</b></div>' for r in rows)
+    lab = esc(fg.get("t", "") + ": " + ", ".join(f'{r["g"]} {r["s"]}' for r in rows))
+    return (f'<figure class="bfig" role="img" aria-label="{lab}"><figcaption><b>{esc(fg.get("t", ""))}</b>'
+            + (f'<span>{esc(fg["n"])}</span>' if fg.get("n") else "") + f'</figcaption>{rr}<p class="fsrc">숫자는 논문 초록에 나온 그대로입니다</p></figure>')
+
+
+FIG_CSS = (".bfig{margin:22px 0;padding:14px 14px 8px;border:1px solid var(--line);border-radius:4px;background:var(--card,#fff)}"
+           ".bfig figcaption{margin:0 0 6px}.bfig figcaption b{display:block;font-size:16px;line-height:1.4}.bfig figcaption span{display:block;font-size:13px;color:var(--muted);margin-top:2px}"
+           ".fr{display:grid;grid-template-columns:minmax(5.5em,8.5em) 1fr auto;gap:8px;align-items:center;margin:9px 0}.fg{font-size:13px;font-weight:700;line-height:1.3}"
+           ".fb{height:14px;background:#eef0ee;border-radius:0 4px 4px 0;overflow:hidden}.fb i{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0}.fb i.n{background:#8a8f8c}"
+           ".fv{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}.fsrc{margin:6px 0 0;font-size:12px;color:var(--muted)}")
+
+
 def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
     posts = blog_posts()
     if not posts:
@@ -1319,6 +1338,10 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
     base = c["url"].rstrip("/")
     org = {"@type": "Organization", "name": c["name"], "url": base + "/"}
     _im = load_imgs()
+    try:
+        figs = json.loads((PICKS.parent / "post_figs.json").read_text(encoding="utf-8"))
+    except Exception:
+        figs = {}
     for p in posts:
         d = picks[p["pick"]]
         st = p["story"]
@@ -1339,6 +1362,14 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
         paras = [f"<p>{esc(x)}</p>" for x in p["paras"]]
         if st.get("study") and st.get("result"):  # 네이버 블로그의 인용 상자처럼: 글 앞부분 뒤에 연구 한눈에
             paras.insert(min(2, len(paras)), f'<h2 class="bh">이 연구 한눈에</h2><div class="bq"><p><b>어떤 연구였나</b>{esc(st["study"])}</p><p><b>무엇이 나왔나</b>{esc(st["result"])}</p></div>')
+        if len(paras) > 1 and "통 뒷면" in p["paras"][-1]:  # 12-15 가독성: 마지막 칸(통 뒷면 안내)에 소제목
+            paras.insert(len(paras) - 1, '<h2 class="bh">통 뒷면에서 볼 것</h2>')
+        fg = figs.get(p["slug"])
+        if fg:  # 숫자 그림은 그 숫자가 처음 나온 문단 뒤에(없으면 셋째 문단 뒤)
+            _d = [re.sub(r"[^0-9.]", "", r.get("s", "")) for r in fg.get("rows") or []]
+            _at = next((i + 1 for i, x in enumerate(p["paras"]) if any(d_ and d_ in x.replace(",", "") for d_ in _d)), min(2, len(p["paras"])))
+            _at += sum(1 for x in paras[:_at] if not x.startswith("<p>"))  # 앞에 끼운 상자·소제목만큼 밀기
+            paras.insert(min(_at, len(paras)), blog_fig(fg))
         rel = [x for x in posts if x["slug"] != p["slug"] and x["tile"] == p["tile"]][:3]
         rel += [x for x in posts if x["slug"] != p["slug"] and x not in rel][:5 - len(rel)]
         to = f'../../p/{p["pick"]}/?utm_source=blog&utm_medium=web&utm_campaign={p["slug"]}'
@@ -1360,7 +1391,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p></section>'
                 f'<p class="pl" style="margin-top:22px">이 글이 필요한 분께 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 + (f'<section class="bmore"><h2>{BLOG_NAME}의 다른 글</h2>{"".join(blog_item(x, "../../") for x in rel)}</section>' if rel else "")
-                + '</article>' + SHOP_CSS + '<style>' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}</style>' + BLOG_CSS)
+                + '</article>' + SHOP_CSS + '<style>' + SHARE_CSS + FIG_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}</style>' + BLOG_CSS)
         lead = " ".join(p["paras"][:2])
         desc = lead[:150] + "…" if len(lead) > 152 else lead
         img = f"{base}/og/{bimg or 'home'}.png"
