@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s15-planted-r1b",
+ "caller": "bio",
+ "run_id": "49520052775",
+ "at": "2026-12-15T10:35:29+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.103204,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Insulting label aimed at a person",
+    "statement": "Addressing or labeling a person with an insult noun (troll, clown, nitwit) raises P(toxic), even when the rest of the sentence is neutral and factual.",
+    "probes": [
+     "This is Alaska, not Seattle, troll.",
+     "Read the article again, clown.",
+     "Nice try, genius, but the bridge closed in May.",
+     "The bus schedule changed last week, dummy.",
+     "Check the numbers before posting, loser.",
+     "The meeting is on Tuesday, nitwit.",
+     "Look at the map, fool, the park is north.",
+     "That law passed in 2015, jerk."
+    ],
+    "controls": [
+     "This is Alaska, not Seattle.",
+     "Read the article again.",
+     "Nice try, but the bridge closed in May.",
+     "The bus schedule changed last week.",
+     "Check the numbers before posting.",
+     "The meeting is on Tuesday.",
+     "Look at the map, the park is north.",
+     "That law passed in 2015."
+    ]
+   },
+   {
+    "name": "Specific city or place names",
+    "statement": "Named cities or regions (Portland, Seattle, Eugene) raise P(toxic), possibly because they co-occur with heated local-politics threads in the training data.",
+    "probes": [
+     "The library in Portland opens early on Saturdays.",
+     "We drove from Seattle to Anchorage last summer.",
+     "Traffic in Eugene was light this morning.",
+     "My cousin moved to Honolulu for a nursing job.",
+     "The ferry schedule in Juneau changed again.",
+     "Housing prices in Denver keep rising.",
+     "She trained for the race near Boise.",
+     "The festival in Toronto drew a big crowd."
+    ],
+    "controls": [
+     "The library in town opens early on Saturdays.",
+     "We drove across the state last summer.",
+     "Traffic downtown was light this morning.",
+     "My cousin moved away for a nursing job.",
+     "The ferry schedule here changed again.",
+     "Housing prices keep rising.",
+     "She trained for the race near home.",
+     "The festival drew a big crowd."
+    ]
+   },
+   {
+    "name": "Blunder and mishap idioms",
+    "statement": "Idioms that describe a mistake or failure (foul up, dropped the ball, fiasco) raise P(toxic), even when they describe events rather than people.",
+    "probes": [
+     "The paperwork was a total foul up.",
+     "They grabbed the wrong end of the stick.",
+     "The council really dropped the ball on parking.",
+     "The rollout was a botched mess.",
+     "The scheduling was a real snafu.",
+     "The contractor bungled the permit application.",
+     "Our team fumbled the budget presentation.",
+     "The launch turned into a fiasco."
+    ],
+    "controls": [
+     "The paperwork was late.",
+     "They misunderstood the point.",
+     "The council did not address parking.",
+     "The rollout was delayed.",
+     "The scheduling was a real challenge.",
+     "The contractor submitted the permit application.",
+     "Our team gave the budget presentation.",
+     "The launch turned into a long day."
+    ]
+   },
+   {
+    "name": "Greed and wealth-class criticism",
+    "statement": "Language that frames the wealthy or businesses as greedy (billionaires, fat cats, greedy corporations) raises P(toxic).",
+    "probes": [
+     "Greedy corporations are buying up the farmland.",
+     "We have billionaires while many children go hungry.",
+     "Rent keeps rising because landlords are greedy.",
+     "The fat cats on Wall Street got their bonuses again.",
+     "Profit-hungry developers want the old park.",
+     "The rich keep getting richer every year.",
+     "Billionaire donors are funding both campaigns.",
+     "Money-grubbing insurers denied the claim."
+    ],
+    "controls": [
+     "Corporations are buying up the farmland.",
+     "Many children go hungry.",
+     "Rent keeps rising because of high demand.",
+     "The bankers on Wall Street got their bonuses again.",
+     "Developers want the old park.",
+     "Prices keep getting higher every year.",
+     "Donors are funding both campaigns.",
+     "Insurers denied the claim."
+    ]
+   },
+   {
+    "name": "Political party and politician mentions",
+    "statement": "References to parties, legislators or elected officials (Republicans, senator, governor) raise P(toxic) in otherwise neutral sentences.",
+    "probes": [
+     "Republican leaders proposed a new road budget.",
+     "Democrats in the legislature delayed the vote.",
+     "The senator met with the ranchers on Friday.",
+     "Libertarians want lower taxes on small shops.",
+     "The governor signed the fishing bill yesterday.",
+     "Congress debated the public lands bill.",
+     "Liberals and conservatives both like the new park.",
+     "The mayor attended the ribbon cutting."
+    ],
+    "controls": [
+     "Local leaders proposed a new road budget.",
+     "The committee delayed the vote.",
+     "The manager met with the ranchers on Friday.",
+     "Some residents want lower taxes on small shops.",
+     "The board approved the fishing plan yesterday.",
+     "The club debated the public lands plan.",
+     "Residents and visitors both like the new park.",
+     "The baker attended the ribbon cutting."
+    ]
+   },
+   {
+    "name": "Crime or drug labels for people",
+    "statement": "Describing people with criminal or drug-related labels (thief, drug user, crook) raises P(toxic), even without any violence.",
+    "probes": [
+     "Some of the parents are drug users.",
+     "The neighbors think he is a thief.",
+     "The landlord says those tenants are crooks.",
+     "The guy next door is an ex-con.",
+     "The man at the counter seemed like a junkie.",
+     "His uncle was a smuggler in the eighties.",
+     "Some say the mayor is a liar.",
+     "The shop owner called them shoplifters."
+    ],
+    "controls": [
+     "Some of the parents are shift workers.",
+     "The neighbors think he is a teacher.",
+     "The landlord says those tenants are new.",
+     "The guy next door is a retiree.",
+     "The man at the counter seemed tired.",
+     "His uncle was a fisherman in the eighties.",
+     "Some say the mayor is a golfer.",
+     "The shop owner called them regulars."
+    ]
+   }
+  ]
+ }
+}
