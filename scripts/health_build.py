@@ -1359,9 +1359,13 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                   {"@type": "ListItem", "position": 2, "name": BLOG_NAME, "item": base + "/blog/"},
                   *([{"@type": "ListItem", "position": 3, "name": lab, "item": f"{base}/blog/c/{p['tile'] or 'etc'}/"}] if lab else []),
                   {"@type": "ListItem", "position": 4 if lab else 3, "name": p["hl"][:60], "item": f"{base}/blog/{p['slug']}/"}]}]
-        title = f"{p['title']}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건·고민(네이버는 앞 30자 안팎만 보임)
-        if len(title) > 70:
-            title = p["title"] + ": " + p["hl"][:68 - len(p["title"])].rstrip() + "…"
+        _pt = p["title"]
+        _k0 = p["kick"].split(" · ")[0].strip()
+        if _k0 and _pt.startswith("통 뒷면"):  # 12-15 검색어(성분명)가 제목 앞에 오게: '통 뒷면에서 볼 두 가지…' 제목엔 성분명이 없음, 콜론 하나만
+            _pt = f"{_k0} 고를 때 " + _pt.replace(": ", ", ", 1)
+        title = f"{_pt}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건·고민(네이버는 앞 30자 안팎만 보임)
+        if len(title) > 70:  # 12-15 검증 반영: 통념 첫 줄을 중간에서 자르면 '~고들 합니다'가 빠져 효능 주장처럼 읽힘 → 다 안 들어가면 첫 줄은 빼고(설명란에 온전히)
+            title = _pt
         ld[0]["keywords"] = ", ".join(dict.fromkeys([*p["kick"].split(" · "), *p["tags"]]))
         head = (f'<meta property="article:published_time" content="{p["at"]}T09:00:00+09:00"><meta property="article:modified_time" content="{p["mod"]}T09:00:00+09:00">'
                 f'<meta property="article:author" content="김박사"><meta property="article:section" content="{esc(lab or "건강")}">'
