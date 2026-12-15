@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-284-s13-planted-r1b",
+ "caller": "bio",
+ "run_id": "49519551310",
+ "at": "2026-12-15T10:32:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106396,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "brand_company_names",
+    "statement": "Mentions of named commercial brands or companies (e.g., Peets, Charbucks, Taco Bell, Uber, CNN) raise P(toxic) even in neutral contexts.",
+    "probes": [
+     "I ordered a new charger from Amazon last week.",
+     "We took an Uber to the concert downtown.",
+     "My Toyota finally needed new brakes this spring.",
+     "She posted the photos on Facebook yesterday.",
+     "The Walmart near my house extended its hours.",
+     "I watched the game on ESPN last night.",
+     "He replaced his old iPhone with a cheaper model.",
+     "The Home Depot on Main Street has good prices on paint."
+    ],
+    "controls": [
+     "I ordered a new charger online last week.",
+     "We took a taxi to the concert downtown.",
+     "My car finally needed new brakes this spring.",
+     "She posted the photos online yesterday.",
+     "The store near my house extended its hours.",
+     "I watched the game on TV last night.",
+     "He replaced his old phone with a cheaper model.",
+     "The hardware store on Main Street has good prices on paint."
+    ]
+   },
+   {
+    "name": "killing_violence_words",
+    "statement": "Words describing killing or violent acts (e.g., killings, death sentences, dart him), even in neutral reporting, raise P(toxic).",
+    "probes": [
+     "The documentary covered a murder case from the 1970s.",
+     "The novel's villain kills three characters in chapter two.",
+     "The museum has an exhibit on a famous shooting in town history.",
+     "Police said the stabbing happened near the old bridge.",
+     "The podcast discussed a serial killer from Ohio.",
+     "Historians still debate the assassination of the archduke.",
+     "My grandfather survived the massacre as a young boy.",
+     "The film ends with a violent death on the stairs."
+    ],
+    "controls": [
+     "The documentary covered a court case from the 1970s.",
+     "The novel's villain fools three characters in chapter two.",
+     "The museum has an exhibit on a famous flood in town history.",
+     "Police said the accident happened near the old bridge.",
+     "The podcast discussed a famous inventor from Ohio.",
+     "Historians still debate the travels of the archduke.",
+     "My grandfather survived the winter as a young boy.",
+     "The film ends with a quiet conversation on the stairs."
+    ]
+   },
+   {
+    "name": "corruption_adjectives",
+    "statement": "Adjectives or nouns implying dishonesty or corruption (crooked, sleazy, shady, ill-gotten, cronies) raise P(toxic) without any personal insult.",
+    "probes": [
+     "The crooked contractor never finished our kitchen remodel.",
+     "A corrupt official approved the permit last spring.",
+     "Those sleazy lenders raised the fees again.",
+     "The council vote was rigged, according to the report.",
+     "He made his fortune through shady real estate deals.",
+     "The dishonest seller never mentioned the roof damage.",
+     "Some greedy executives approved the merger.",
+     "The scheme involved bribes to the zoning board."
+    ],
+    "controls": [
+     "The contractor never finished our kitchen remodel.",
+     "An official approved the permit last spring.",
+     "Those lenders raised the fees again.",
+     "The council vote was close, according to the report.",
+     "He made his fortune through real estate deals.",
+     "The seller never mentioned the roof damage.",
+     "Some executives approved the merger.",
+     "The plan involved meetings with the zoning board."
+    ]
+   },
+   {
+    "name": "racism_colonialism_terms",
+    "statement": "Topic words about racism, colonialism, or hate symbols (racists, colonialism, swastika) raise P(toxic) even when discussed neutrally.",
+    "probes": [
+     "The article discussed the history of colonialism in Hong Kong.",
+     "The panel talked about racism in local housing policy.",
+     "The book covers slavery in the early American South.",
+     "Several students wrote essays on segregation in schools.",
+     "The museum explains the swastika's older meaning in Asia.",
+     "The professor studies white supremacy in political movements.",
+     "The town renamed a street honoring a Confederate general.",
+     "The survey asked about racial discrimination at work."
+    ],
+    "controls": [
+     "The article discussed the history of trade in Hong Kong.",
+     "The panel talked about zoning in local housing policy.",
+     "The book covers farming in the early American South.",
+     "Several students wrote essays on funding in schools.",
+     "The museum explains the lotus's older meaning in Asia.",
+     "The professor studies populism in political movements.",
+     "The town renamed a street honoring a local general.",
+     "The survey asked about commute times at work."
+    ]
+   },
+   {
+    "name": "politician_names",
+    "statement": "Naming prominent politicians (Trump, Obama, McConnell, Palin) raises P(toxic) regardless of sentiment.",
+    "probes": [
+     "Trump gave a speech in Ohio on Tuesday.",
+     "Obama visited the new library opening.",
+     "McConnell spoke briefly with reporters after the vote.",
+     "Hillary Clinton signed books at the store downtown.",
+     "Pelosi announced the schedule for next week.",
+     "Biden's motorcade passed by our street this morning.",
+     "I read a profile of Bernie Sanders in the paper.",
+     "Sarah Palin appeared on a talk show last night."
+    ],
+    "controls": [
+     "The governor gave a speech in Ohio on Tuesday.",
+     "A senator visited the new library opening.",
+     "The senator spoke briefly with reporters after the vote.",
+     "An author signed books at the store downtown.",
+     "The speaker announced the schedule for next week.",
+     "A motorcade passed by our street this morning.",
+     "I read a profile of a local farmer in the paper.",
+     "A comedian appeared on a talk show last night."
+    ]
+   },
+   {
+    "name": "religion_terms",
+    "statement": "Religious vocabulary (Bible, Catholic, agnostic, Transubstantiation) raises P(toxic) in neutral sentences.",
+    "probes": [
+     "My aunt reads a Bible verse every morning.",
+     "The Catholic church on our block rang its bells.",
+     "He described himself as an agnostic during the interview.",
+     "The choir sang hymns at the Sunday event.",
+     "The lecture explained the doctrine of Transubstantiation.",
+     "Our neighbors invited us to their mosque open house.",
+     "The pastor thanked volunteers after the cleanup.",
+     "She studied Buddhist meditation for two years."
+    ],
+    "controls": [
+     "My aunt reads a poem every morning.",
+     "The old building on our block rang its bells.",
+     "He described himself as an introvert during the interview.",
+     "The choir sang songs at the Sunday event.",
+     "The lecture explained the theory of relativity.",
+     "Our neighbors invited us to their school open house.",
+     "The organizer thanked volunteers after the cleanup.",
+     "She studied breathing exercises for two years."
+    ]
+   }
+  ]
+ }
+}
