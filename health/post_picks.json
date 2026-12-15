@@ -17272,6 +17272,14 @@
     "price": 35850,
     "rocket": false,
     "src": "device:류신 프로틴 중장년"
+   },
+   {
+    "name": "옵티멈뉴트리션 골드 스탠다드 웨이 프로틴 보충제 더블 리치 초콜릿",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9788750068&itemId=29307849217&vendorItemId=3161234171&traceid=V0-153-4da1213b85fa48e5&requestid=20261216044205137254844774&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/sR9NkIS3lXTfnhiMsZPDYGWXpVq0PSEVtMmE-O-X5PAQQAXYpQnqjrsZ0j1MtmskM2ZnkcQLs_ict2Bpvj2xNe97JFn2JHPOE-0-BF8hyOZB35YJsVIfOwZ9087CQCmb3HrGmXVh_WBpnxadLu7uvEmVV0_gJg-7jPx_7PP0WCPkMeeWw1-X_mLvgIMfemUorOJToZrck3tUIa199FZK9_-ZnkVKzmdTeGOFNXREIUjaCh3aVrjpEJiGcAK9lpUOeeVo6AB6ceEA96wozIacxzFC8pxTsKEWWUBpM4s2KvVhK-JubBjJfZ00-RtHO2dY_ggWdpW7hqImni9-aQs65U5GSH6lOublFltC5CpR_pn2vq_Kvy4fMhzUWFrHRdNJtpfoxT1gLYeCAzCCtsKnJ6fdFN8Le1SI7yOLIwmX33UaLnm8EaPles5LHV6XX7f9aENqfpZCm-YgdzLe4xwA0otQsv1op4_LxRJG0OkSLA7xnnGrHuXmRILJ-cJ1emH3l4AaD2wWQkf-Xb9r3FKspLd0pNnppM2yDeHgGPtTm6Z_sH82",
+    "price": 143650,
+    "rocket": false,
+    "src": "search:골드스탠다드 웨이 프로틴"
    }
   ],
   "order": "fixed",
@@ -17290,7 +17298,10 @@
     "유청|웨이 ?프로틴|whey|Whey|WPI"
    ],
    "any": [],
-   "not": "암웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키|음료|바 "
+   "not": "암웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키|음료|바 ",
+   "done": [
+    "골드스탠다드 웨이 프로틴"
+   ]
   }
  }
 }
