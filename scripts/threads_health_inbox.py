@@ -172,9 +172,10 @@ def keep_24h(rows, out, now):
     """12-15 운영자 "트래픽 개선안 독립 에이전트 반영": 조회는 모을 때까지 쌓인 값이라 글마다 나이가 달라 견주기 어렵다 →
     게시 24~36시간 사이 처음 모은 조회를 views_24h(그때 나이 views_24h_age 시간)로 남기고 다음 복기에도 그대로 옮긴다."""
     try:
-        prev = {r["id"]: r for r in json.loads(out.read_text()).get("posts", []) if r.get("views_24h") is not None}
+        prev_all = {r["id"]: r for r in json.loads(out.read_text()).get("posts", [])}
+        prev = {k: r for k, r in prev_all.items() if r.get("views_24h") is not None}
     except Exception:
-        prev = {}
+        prev, prev_all = {}, {}
     for r in rows:
         if r["id"] in prev:
             r["views_24h"], r["views_24h_age"] = prev[r["id"]]["views_24h"], prev[r["id"]].get("views_24h_age")
@@ -185,6 +186,18 @@ def keep_24h(rows, out, now):
             continue
         if 24 <= age < 36 and r.get("views") is not None:
             r["views_24h"], r["views_24h_age"] = r["views"], round(age, 1)
+    # 12-17 운영자 "독립 에이전트 불러서 진단받고 반영해": 첫 반응을 같은 나이로 견주려고 1시간·3시간 조회도 남긴다(그 구간에 처음 모은 값)
+    for key, lo, hi in (("views_1h", 0.75, 2), ("views_3h", 2.5, 5)):
+        for r in rows:
+            if r["id"] in prev_all and prev_all[r["id"]].get(key) is not None:
+                r[key], r[key + "_age"] = prev_all[r["id"]][key], prev_all[r["id"]].get(key + "_age")
+                continue
+            try:
+                age = (now - datetime.strptime(r["at"], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)).total_seconds() / 3600
+            except Exception:
+                continue
+            if lo <= age < hi and r.get("views") is not None:
+                r[key], r[key + "_age"] = r["views"], round(age, 1)
 
 
 def review():
@@ -218,10 +231,44 @@ def review():
     return 0
 
 
+def snap():
+    """12-17 운영자 "독립 에이전트 불러서 진단받고 반영해": 복기표(6시간마다)로는 1시간·3시간 조회를 못 잡는다 →
+    20분 실행마다 게시 5시간 안 된 원글만 조회를 불러 review.json 의 views_1h·views_3h 를 채운다(가벼움: 보통 1~3편)."""
+    out = ROOT / "social/llm/threads_health/review.json"
+    if not out.exists():
+        return 0
+    d = json.loads(out.read_text())
+    rows = {r["id"]: r for r in d.get("posts", [])}
+    now = datetime.now(timezone.utc); changed = False
+    for t in my_roots(1):
+        age = (now - datetime.strptime(t["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)).total_seconds() / 3600
+        for key, lo, hi in (("views_1h", 0.75, 2), ("views_3h", 2.5, 5)):
+            r = rows.get(t["id"])
+            if not (lo <= age < hi) or (r and r.get(key) is not None):
+                continue
+            try:
+                v = next((x.get("values") or [{}])[0].get("value", x.get("total_value", {}).get("value", 0))
+                         for x in call("GET", f"{t['id']}/insights", {"metric": "views"}).get("data", []) if x.get("name") == "views")
+            except Exception:
+                continue
+            if r is None:
+                r = rows[t["id"]] = {"id": t["id"], "at": t["timestamp"][:16], "hook": (t.get("text") or "").split("\n")[0][:60]}
+                d.setdefault("posts", []).append(r)
+            r[key], r[key + "_age"] = v, round(age, 1); changed = True
+    if changed:
+        out.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+        cf = os.environ.get("CHANGED_FILE")
+        if cf:
+            Path(cf).write_text(str(out.relative_to(ROOT)) + "\n")
+    return 0
+
+
 def main():
     dry = "--dry" in sys.argv
     if "--review" in sys.argv and TOK:
         return review()
+    if "--snap" in sys.argv and TOK:
+        return snap()
     if not TOK:
         print("::notice::DRKIM_THREADS_ACCESS_TOKEN 없음 — 건너뜀"); return 0
     st = load(); seen = set(st["answered"]) | set(st["flagged"]) | set(st["skipped"]) | set(st.get("spam", {})) | set(st.get("ai_q", {}))

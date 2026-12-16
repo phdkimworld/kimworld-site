@@ -53,6 +53,8 @@ jobs:
           if python -c "import json,sys,datetime as d;a=json.load(open('social/llm/threads_health/review.json'))['at'];sys.exit(0 if d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(a)>d.timedelta(hours=6) else 1)" 2>/dev/null || [ ! -f social/llm/threads_health/review.json ]; then
             CHANGED_FILE=/tmp/changed2.txt python scripts/threads_health_inbox.py --review && cat /tmp/changed2.txt >> /tmp/changed.txt || true
           fi
+          # 12-17: 게시 5시간 안 된 원글의 1시간·3시간 조회(views_1h·views_3h)
+          CHANGED_FILE=/tmp/changed3.txt python scripts/threads_health_inbox.py --snap && { [ -s /tmp/changed3.txt ] && cat /tmp/changed3.txt >> /tmp/changed.txt; } || true
       - name: Commit
         if: always() && env.DRY != '1'
         run: |
