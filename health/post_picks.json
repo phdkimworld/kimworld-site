@@ -17554,6 +17554,14 @@
     "price": 39900,
     "rocket": false,
     "src": "search:웨이 프로틴 파우더"
+   },
+   {
+    "name": "프로티원 단백질 쉐이크 곡물맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7737550652&itemId=20808674167&vendorItemId=79037009532&traceid=V0-153-937260e169e042e4&requestid=20261216164153020036249252&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/relWTVA4yJsgJX0arcNi1T0LjRm8R-urIhvAUkn_jKp4Z5qxoXOdQIJR8NE44AtfYJHTLcGS-wCeq0YPri4pmyP10GLwHhuFB8N1PlpajDlImFhp-_GA_JoP7IrzRUP3e1W60-49TLhjeUcud9AAByFKTcowmgL5lq_TDbAu2RDwIFwwVE4db0seG5d1e57xXBiLCT0Zt4q5mcP90nQhyucyn_MSLA_5EIJu8z_HvCzf78sI4eCt8yCIodepHM3n5DxGipq_tIEX2Lv1_kEhRl-Fh0Om7qtHv4kVZX_p3xWj7ttG7H3S3zlcEscWwu7fb9XeYBlsVHlwjsWkcB_iWH_aqFjZWjarhQpziLD75_JKbTs5WydPp23jsYjstaNJ1n5TQl20s-uA6iMMVTdJEGlfuz2igUee9d71W53q0b3TXUbQtpQIAUqdKrAHmV7CENj63xW8p4igaR3RXbzZmuKicZxvjCVEEa4AY8vUGjE8LNbNRLvUNq9zOE94om1IqAqej6wMPzzQomVzMOERmA3oiJoiUVPjrw==",
+    "price": 24690,
+    "rocket": true,
+    "src": "search:분리유청단백 WPI 파우더"
    }
   ],
   "order": "fixed",
@@ -17578,6 +17586,7 @@
    "not": "암웨이|네이쳐스웨이|네이처스웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키|음료|바 |효능|효과|콜라겐|크레아틴|스낵|칩|중량|밴드|정 알약|타블렛",
    "done": [
     "단백질 보충제 파우더",
+    "분리유청단백 WPI 파우더",
     "웨이 프로틴 파우더"
    ]
   },
