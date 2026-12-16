@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T16:55+00:00",
+ "at": "2026-12-16T23:09+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -117,7 +117,7 @@
    "id": "18166975900499739",
    "at": "2026-12-06T07:50",
    "hook": "코엔자임Q10은 나이 들수록 챙겨 먹어야 하는 영양제라고 흔히 말합니다.",
-   "views": 5502,
+   "views": 5504,
    "likes": 7,
    "replies": 5,
    "reposts": 1,
@@ -125,13 +125,13 @@
    "shares": 2,
    "slug": "ubiquinol-200-older-story",
    "their_replies": 0,
-   "score": 5842
+   "score": 5844
   },
   {
    "id": "18238671532324319",
    "at": "2026-12-10T19:27",
    "hook": "코엔자임Q10은 먹어 봐야 소용없다는 말을 꽤 자주 듣습니다.",
-   "views": 5015,
+   "views": 5019,
    "likes": 4,
    "replies": 5,
    "reposts": 1,
@@ -139,7 +139,7 @@
    "shares": 0,
    "slug": "ubiquinol-100-200mg-8wk-vessel-story",
    "their_replies": 0,
-   "score": 5145
+   "score": 5149
   },
   {
    "id": "18114217553219141",
@@ -187,7 +187,7 @@
    "id": "17901204132412370",
    "at": "2026-12-05T09:50",
    "hook": "비타민C는 공장에서 만든 합성보다 과일 속 천연이 낫다고 흔히 말합니다.",
-   "views": 4109,
+   "views": 4110,
    "likes": 6,
    "replies": 6,
    "reposts": 0,
@@ -195,7 +195,7 @@
    "shares": 1,
    "slug": "vitc-kiwi-tablet-story",
    "their_replies": 1,
-   "score": 4359
+   "score": 4360
   },
   {
    "id": "18081219509438584",
@@ -1073,7 +1073,7 @@
    "id": "18130003582916068",
    "at": "2026-12-08T20:50",
    "hook": "유산균은 장이 약한 사람이나 챙겨 먹는 것으로 여겨집니다.",
-   "views": 758,
+   "views": 759,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1081,7 +1081,7 @@
    "shares": 0,
    "slug": "probiotic-antibiotic-healthy-story",
    "their_replies": 0,
-   "score": 758
+   "score": 759
   },
   {
    "id": "18294272056295692",
@@ -1171,7 +1171,7 @@
    "id": "17923483062545877",
    "at": "2026-12-14T21:27",
    "hook": "크레아틴은 먹는 동안에만 근육을 붙잡아 두고, 끊으면 금방 빠진다고 흔히 말합니다.",
-   "views": 651,
+   "views": 652,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1179,7 +1179,7 @@
    "shares": 0,
    "slug": "creatine-stop-12wk-older-men-strength-story",
    "their_replies": 0,
-   "score": 651,
+   "score": 652,
    "views_24h": 646,
    "views_24h_age": 28.1
   },
@@ -1410,6 +1410,22 @@
    "score": 507
   },
   {
+   "id": "17900384421424702",
+   "at": "2026-12-14T23:26",
+   "hook": "나이 들면 단백질을 더 먹어도 근육이 안 돼 소용없다고 많이들 말합니다.",
+   "views": 462,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "protein-rda-vs-double-10wk-older-men-story",
+   "their_replies": 0,
+   "score": 502,
+   "views_24h": 454,
+   "views_24h_age": 26.1
+  },
+  {
    "id": "18119573891163981",
    "at": "2026-12-08T14:50",
    "hook": "단백질 보충제는 65세 넘은 어르신이나 먹는 것으로 여겨집니다.",
@@ -1422,22 +1438,6 @@
    "slug": "protein-leucine-50s-korea-story",
    "their_replies": 0,
    "score": 461
-  },
-  {
-   "id": "17900384421424702",
-   "at": "2026-12-14T23:26",
-   "hook": "나이 들면 단백질을 더 먹어도 근육이 안 돼 소용없다고 많이들 말합니다.",
-   "views": 460,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "protein-rda-vs-double-10wk-older-men-story",
-   "their_replies": 0,
-   "score": 500,
-   "views_24h": 454,
-   "views_24h_age": 26.1
   },
   {
    "id": "18198438013393853",
@@ -1480,20 +1480,6 @@
    "slug": "omega3-2g-1g-4mo-il6-story",
    "their_replies": 0,
    "score": 529
-  },
-  {
-   "id": "18135798860498169",
-   "at": "2026-12-02T20:56",
-   "hook": "강황 영양제 드시는 분이라면 같은 500mg이면 다 비슷하게 들어간다고 여기기 쉽습니다.",
-   "views": 438,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 1,
-   "shares": 0,
-   "slug": "curcumin-micelle-story",
-   "their_replies": 0,
-   "score": 508
   },
   {
    "id": "18127289665937416",
@@ -1550,20 +1536,6 @@
    "slug": "glucosamine-1500mg-24wk-2yr-compare-story",
    "their_replies": 0,
    "score": 380
-  },
-  {
-   "id": "18123402085766943",
-   "at": "2026-12-02T16:54",
-   "hook": "근육 키우는 분들이 먹는 크레아틴, 머리 쓰는 데에도 쓸모가 있을까요?",
-   "views": 379,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-memory-story",
-   "their_replies": 0,
-   "score": 379
   },
   {
    "id": "17947090413385872",
@@ -1696,20 +1668,6 @@
    "score": 339
   },
   {
-   "id": "17875466694643876",
-   "at": "2026-12-02T22:08",
-   "hook": "좋은 아침입니다. 영양제 뒷면 읽어 주는 김박사입니다.",
-   "views": 336,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 0,
-   "score": 336
-  },
-  {
    "id": "18039568403665004",
    "at": "2026-12-14T03:50",
    "hook": "커큐민은 관절 염증용이라 폐경 뒤 피로와는 상관없다는 말이 있습니다.",
@@ -1736,20 +1694,6 @@
    "slug": "omega3-4500mg-2yr-knee-oa-bone-story",
    "their_replies": 0,
    "score": 390
-  },
-  {
-   "id": "18138934190506509",
-   "at": "2026-12-02T21:51",
-   "hook": "앞면에는 '비타민D' 한 줄뿐인데, 뒷면 원재료명에는 서로 다른 이름이 적혀 있습니다.",
-   "views": 325,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd3-vs-d2-story",
-   "their_replies": 0,
-   "score": 325
   },
   {
    "id": "17897769921616910",
@@ -2509,7 +2453,7 @@
    "id": "18117726365232451",
    "at": "2026-12-08T20:53",
    "hook": "비타민C는 과일 속 천연이 합성 알약보다 낫다는 말을 연구로 확인해 본 글입니다. 젊은 남성 36명이 6주 ",
-   "views": 167,
+   "views": 168,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -2517,7 +2461,7 @@
    "shares": 0,
    "slug": null,
    "their_replies": 1,
-   "score": 197
+   "score": 198
   },
   {
    "id": "18128230444938640",
@@ -2562,20 +2506,6 @@
    "score": 151
   },
   {
-   "id": "18082957796413973",
-   "at": "2026-12-02T17:50",
-   "hook": "나이 들면 잠이 줄어드는 건 어쩔 수 없다는 말이 있습니다.",
-   "views": 151,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "magnesium-sleep-story",
-   "their_replies": 0,
-   "score": 151
-  },
-  {
    "id": "18115991825177790",
    "at": "2026-12-13T21:26",
    "hook": "크레아틴은 폐경 뒤 근육에 뼈까지 챙겨 준다고 흔히 말하지만, 뼈 쪽 결과는 기대와 달랐습니다.",
@@ -2607,7 +2537,7 @@
    "id": "17876745378648584",
    "at": "2026-12-15T07:31",
    "hook": "비타민D 수치만 채우면 걷는 힘은 조심할 게 없다고 흔히 말합니다.",
-   "views": 141,
+   "views": 143,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -2615,7 +2545,7 @@
    "shares": 0,
    "slug": "vitd-4000iu-9mo-sedentary-older-men-story",
    "their_replies": 0,
-   "score": 181,
+   "score": 183,
    "views_24h": 141,
    "views_24h_age": 24.3
   },
@@ -2662,18 +2592,20 @@
    "score": 183
   },
   {
-   "id": "18123798856758029",
-   "at": "2026-12-02T20:00",
-   "hook": "홍삼 제품의 기능성을 판정할 때 공식 기준은 숫자 하나를 잣대로 삼기로 했습니다.",
+   "id": "18145733680616914",
+   "at": "2026-12-15T19:29",
+   "hook": "단백질을 너무 많이 먹으면 뼈가 약해지니 조심하라고들 합니다.",
    "views": 132,
    "likes": 1,
-   "replies": 5,
+   "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "red-ginseng-label-story",
+   "slug": "whey-30g-2yr-women-70-80-bone-story",
    "their_replies": 0,
-   "score": 152
+   "score": 152,
+   "views_24h": 132,
+   "views_24h_age": 27.7
   },
   {
    "id": "18582679087077279",
@@ -2688,6 +2620,22 @@
    "slug": "ashwagandha-sr-dose-story",
    "their_replies": 0,
    "score": 131
+  },
+  {
+   "id": "18213597787369645",
+   "at": "2026-12-15T17:28",
+   "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
+   "views": 130,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-older-1g-1yr-vs-20g-2wk-compare-story",
+   "their_replies": 0,
+   "score": 130,
+   "views_24h": 130,
+   "views_24h_age": 29.7
   },
   {
    "id": "18138711634801109",
@@ -2718,20 +2666,6 @@
    "score": 200
   },
   {
-   "id": "18213597787369645",
-   "at": "2026-12-15T17:28",
-   "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
-   "views": 128,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-older-1g-1yr-vs-20g-2wk-compare-story",
-   "their_replies": 0,
-   "score": 128
-  },
-  {
    "id": "18419386735089954",
    "at": "2026-12-09T14:52",
    "hook": "히알루론산은 중년 여성이 피부 때문에 먹는 영양제라는 말이 있습니다. 건강한 남녀 40명이 12주 동안 히알",
@@ -2760,18 +2694,18 @@
    "score": 128
   },
   {
-   "id": "18145733680616914",
-   "at": "2026-12-15T19:29",
-   "hook": "단백질을 너무 많이 먹으면 뼈가 약해지니 조심하라고들 합니다.",
+   "id": "18122595689046577",
+   "at": "2026-12-15T23:21",
+   "hook": "오메가3는 혈관용이라, 많이 먹을수록 든든한 영양제로 통합니다.",
    "views": 126,
-   "likes": 1,
-   "replies": 4,
+   "likes": 2,
+   "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "whey-30g-2yr-women-70-80-bone-story",
+   "slug": "omega3-1g-2g-4g-12wk-older-vessel-inflam-story",
    "their_replies": 0,
-   "score": 146
+   "score": 166
   },
   {
    "id": "18454440877134463",
@@ -2816,20 +2750,6 @@
    "score": 152
   },
   {
-   "id": "18122595689046577",
-   "at": "2026-12-15T23:21",
-   "hook": "오메가3는 혈관용이라, 많이 먹을수록 든든한 영양제로 통합니다.",
-   "views": 121,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-1g-2g-4g-12wk-older-vessel-inflam-story",
-   "their_replies": 0,
-   "score": 161
-  },
-  {
    "id": "18658796119054671",
    "at": "2026-12-15T09:29",
    "hook": "크레아틴은 운동하는 젊은 사람용이라고 많이들 말합니다.",
@@ -2860,6 +2780,22 @@
    "score": 120
   },
   {
+   "id": "18404318506165305",
+   "at": "2026-12-16T21:15",
+   "hook": "크레아틴은 근육용으로 사 드시는 분이 많습니다.",
+   "views": 115,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-5g-8wk-high-chol-tg-story",
+   "their_replies": 0,
+   "score": 115,
+   "views_1h": 73,
+   "views_1h_age": 0.9
+  },
+  {
    "id": "17896422696618363",
    "at": "2026-12-12T15:50",
    "hook": "부모님 선물로는 유비퀴놀이 일반 코엔자임Q10보다 나을 거라고 흔히 생각합니다.",
@@ -2886,20 +2822,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 113
-  },
-  {
-   "id": "18161969104523427",
-   "at": "2026-12-02T18:54",
-   "hook": "종합비타민이 기억에 도움이 됐다는 연구에는 의심이 하나 붙었습니다. 집에서 인터넷으로 푼 검사였거든요.",
-   "views": 108,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "multivitamin-memory2-story",
-   "their_replies": 0,
-   "score": 108
   },
   {
    "id": "17894548431465053",
@@ -3102,6 +3024,22 @@
    "score": 94
   },
   {
+   "id": "18038750900672839",
+   "at": "2026-12-16T22:08",
+   "hook": "좋은 아침입니다.",
+   "views": 72,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 0,
+   "score": 92,
+   "views_1h": 72,
+   "views_1h_age": 1.0
+  },
+  {
    "id": "17959582473055828",
    "at": "2026-12-09T10:53",
    "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고들 합니다. 노년 남성 10명이 하루",
@@ -3172,6 +3110,22 @@
    "score": 175
   },
   {
+   "id": "17909560683673023",
+   "at": "2026-12-16T15:50",
+   "hook": "비타민D는 공복 말고 기름진 음식과 먹어야 흡수된다는 말이 있습니다.",
+   "views": 59,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitd3-50000iu-meal-90d-older-62-story",
+   "their_replies": 0,
+   "score": 59,
+   "views_3h": 55,
+   "views_3h_age": 3.3
+  },
+  {
    "id": "17920446537551020",
    "at": "2026-12-08T22:54",
    "hook": "푸룬을 장에만 좋은 과일로 보기 쉬운데, 폐경 여성 235명이 1년 동안 먹어 본 연구를 다시 정리해 드립니",
@@ -3184,6 +3138,24 @@
    "slug": null,
    "their_replies": 1,
    "score": 88
+  },
+  {
+   "id": "18106106090429401",
+   "at": "2026-12-16T17:50",
+   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
+   "views": 57,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "protein-40g-presleep-postex-12wk-older-men-story",
+   "their_replies": 0,
+   "score": 57,
+   "views_1h": 43,
+   "views_1h_age": 1.3,
+   "views_3h": 52,
+   "views_3h_age": 2.6
   },
   {
    "id": "18118534562175351",
@@ -3214,20 +3186,22 @@
    "score": 53
   },
   {
-   "id": "17909560683673023",
-   "at": "2026-12-16T15:50",
-   "hook": "비타민D는 공복 말고 기름진 음식과 먹어야 흡수된다는 말이 있습니다.",
-   "views": 47,
+   "id": "18159297874551799",
+   "at": "2026-12-16T19:21",
+   "hook": "크릴오일은 중성지방용으로 사 드시는 분이 많습니다.",
+   "views": 49,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "vitd3-50000iu-meal-90d-older-62-story",
+   "slug": "omega3-pl-vs-std-12wk-high-tg-story",
    "their_replies": 0,
-   "score": 47,
-   "views_3h": 55,
-   "views_3h_age": 3.3
+   "score": 49,
+   "views_1h": 37,
+   "views_1h_age": 0.8,
+   "views_3h": 48,
+   "views_3h_age": 2.8
   },
   {
    "id": "18207714610329920",
@@ -3241,7 +3215,9 @@
    "shares": 0,
    "slug": null,
    "their_replies": 0,
-   "score": 91
+   "score": 91,
+   "views_24h": 41,
+   "views_24h_age": 25.0
   },
   {
    "id": "17970217715981920",
@@ -3326,31 +3302,6 @@
    "slug": "pedometer-goal-story",
    "their_replies": 0,
    "score": 27
-  },
-  {
-   "id": "18106106090429401",
-   "at": "2026-12-16T17:50",
-   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
-   "views_1h": 43,
-   "views_1h_age": 1.3,
-   "views_3h": 52,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18159297874551799",
-   "at": "2026-12-16T19:21",
-   "hook": "크릴오일은 중성지방용으로 사 드시는 분이 많습니다.",
-   "views_1h": 37,
-   "views_1h_age": 0.8,
-   "views_3h": 48,
-   "views_3h_age": 2.8
-  },
-  {
-   "id": "18404318506165305",
-   "at": "2026-12-16T21:15",
-   "hook": "크레아틴은 근육용으로 사 드시는 분이 많습니다.",
-   "views_1h": 73,
-   "views_1h_age": 0.9
   }
  ]
 }
