@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T07:47+00:00",
+ "at": "2026-12-16T11:34+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -103,7 +103,7 @@
    "id": "17876495049641534",
    "at": "2026-12-06T01:50",
    "hook": "크레아틴은 운동하는 젊은 남성용 보충제로 통합니다.",
-   "views": 6255,
+   "views": 6256,
    "likes": 3,
    "replies": 5,
    "reposts": 1,
@@ -111,7 +111,7 @@
    "shares": 0,
    "slug": "creatine-3g-2yr-bone-story",
    "their_replies": 0,
-   "score": 6365
+   "score": 6366
   },
   {
    "id": "18166975900499739",
@@ -579,7 +579,7 @@
    "id": "18229129090335674",
    "at": "2026-12-05T04:25",
    "hook": "홍삼은 기력이 떨어진 어르신들이 드시는 보약으로 여겨집니다.",
-   "views": 1699,
+   "views": 1701,
    "likes": 3,
    "replies": 6,
    "reposts": 1,
@@ -587,7 +587,7 @@
    "shares": 0,
    "slug": "red-ginseng-postmeno-fatigue-story",
    "their_replies": 1,
-   "score": 1839
+   "score": 1841
   },
   {
    "id": "17947635609382080",
@@ -635,7 +635,7 @@
    "id": "18100949441481405",
    "at": "2026-12-14T19:13",
    "hook": "비타민D는 뼈 때문에 챙기는 영양제라 많이 먹을수록 뼈에 좋다고 여기기 쉽습니다.",
-   "views": 1563,
+   "views": 1565,
    "likes": 5,
    "replies": 5,
    "reposts": 0,
@@ -643,23 +643,9 @@
    "shares": 0,
    "slug": "vitd-400-4000-10000iu-3yr-women-bone-story",
    "their_replies": 0,
-   "score": 1663,
+   "score": 1665,
    "views_24h": 1561,
    "views_24h_age": 24.1
-  },
-  {
-   "id": "18120672041325038",
-   "at": "2026-12-02T10:14",
-   "hook": "종합비타민은 비싼 소변만 만든다는 말이 있습니다.",
-   "views": 1544,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 1,
-   "shares": 0,
-   "slug": "multivitamin-memory-story",
-   "their_replies": 0,
-   "score": 1634
   },
   {
    "id": "18420001324089502",
@@ -931,7 +917,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 979,
+   "views": 983,
    "likes": 32,
    "replies": 21,
    "reposts": 10,
@@ -939,13 +925,13 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 19,
-   "score": 2689
+   "score": 2693
   },
   {
    "id": "18135105847856620",
    "at": "2026-12-14T17:19",
    "hook": "커큐민은 몸에 흡수가 잘 안 돼서 먹어도 소용없다고 많이들 말합니다.",
-   "views": 961,
+   "views": 963,
    "likes": 0,
    "replies": 6,
    "reposts": 0,
@@ -953,7 +939,7 @@
    "shares": 0,
    "slug": "curcumin-phytosome-1000mg-8wk-fatty-liver-story",
    "their_replies": 0,
-   "score": 961,
+   "score": 963,
    "views_24h": 961,
    "views_24h_age": 26.0
   },
@@ -1336,20 +1322,6 @@
    "slug": "keto-lchf-4wk-ldl-women-story",
    "their_replies": 0,
    "score": 566
-  },
-  {
-   "id": "17916723399557925",
-   "at": "2026-12-02T08:20",
-   "hook": "2013년, Flock 연구진이 건강한 어른들에게 오메가3를 용량별로 나눠 먹여 보기로 했습니다.",
-   "views": 561,
-   "likes": 2,
-   "replies": 7,
-   "reposts": 0,
-   "quotes": 1,
-   "shares": 0,
-   "slug": "omega3-index-story",
-   "their_replies": 2,
-   "score": 711
   },
   {
    "id": "17887304271630005",
@@ -1739,7 +1711,7 @@
    "id": "18116816831228700",
    "at": "2026-12-15T04:02",
    "hook": "크레아틴은 많이 먹을수록 힘이 빨리 붙는 영양제라고들 합니다.",
-   "views": 340,
+   "views": 341,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -1747,7 +1719,7 @@
    "shares": 0,
    "slug": "creatine-high-vs-moderate-10d-no-exercise-story",
    "their_replies": 0,
-   "score": 380,
+   "score": 381,
    "views_24h": 340,
    "views_24h_age": 27.8
   },
@@ -2872,6 +2844,36 @@
    "score": 152
   },
   {
+   "id": "18213597787369645",
+   "at": "2026-12-15T17:28",
+   "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
+   "views": 121,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-older-1g-1yr-vs-20g-2wk-compare-story",
+   "their_replies": 0,
+   "score": 121
+  },
+  {
+   "id": "18658796119054671",
+   "at": "2026-12-15T09:29",
+   "hook": "크레아틴은 운동하는 젊은 사람용이라고 많이들 말합니다.",
+   "views": 120,
+   "likes": 3,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "creatine-5g-6mo-men-55-75-training-story",
+   "their_replies": 0,
+   "score": 180,
+   "views_24h": 120,
+   "views_24h_age": 26.1
+  },
+  {
    "id": "18121749371099505",
    "at": "2026-12-04T07:50",
    "hook": "하루 대부분 책상 앞에 앉아서 일하시는 분이 많습니다.",
@@ -2886,38 +2888,10 @@
    "score": 120
   },
   {
-   "id": "18213597787369645",
-   "at": "2026-12-15T17:28",
-   "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
-   "views": 118,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-older-1g-1yr-vs-20g-2wk-compare-story",
-   "their_replies": 0,
-   "score": 118
-  },
-  {
-   "id": "18658796119054671",
-   "at": "2026-12-15T09:29",
-   "hook": "크레아틴은 운동하는 젊은 사람용이라고 많이들 말합니다.",
-   "views": 118,
-   "likes": 3,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-5g-6mo-men-55-75-training-story",
-   "their_replies": 0,
-   "score": 178
-  },
-  {
    "id": "18145733680616914",
    "at": "2026-12-15T19:29",
    "hook": "단백질을 너무 많이 먹으면 뼈가 약해지니 조심하라고들 합니다.",
-   "views": 114,
+   "views": 119,
    "likes": 1,
    "replies": 4,
    "reposts": 0,
@@ -2925,7 +2899,7 @@
    "shares": 0,
    "slug": "whey-30g-2yr-women-70-80-bone-story",
    "their_replies": 0,
-   "score": 134
+   "score": 139
   },
   {
    "id": "17896422696618363",
@@ -2956,6 +2930,20 @@
    "score": 113
   },
   {
+   "id": "18122595689046577",
+   "at": "2026-12-15T23:21",
+   "hook": "오메가3는 혈관용이라, 많이 먹을수록 든든한 영양제로 통합니다.",
+   "views": 111,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "omega3-1g-2g-4g-12wk-older-vessel-inflam-story",
+   "their_replies": 0,
+   "score": 151
+  },
+  {
    "id": "18161969104523427",
    "at": "2026-12-02T18:54",
    "hook": "종합비타민이 기억에 도움이 됐다는 연구에는 의심이 하나 붙었습니다. 집에서 인터넷으로 푼 검사였거든요.",
@@ -2968,20 +2956,6 @@
    "slug": "multivitamin-memory2-story",
    "their_replies": 0,
    "score": 108
-  },
-  {
-   "id": "18122595689046577",
-   "at": "2026-12-15T23:21",
-   "hook": "오메가3는 혈관용이라, 많이 먹을수록 든든한 영양제로 통합니다.",
-   "views": 104,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "omega3-1g-2g-4g-12wk-older-vessel-inflam-story",
-   "their_replies": 0,
-   "score": 144
   },
   {
    "id": "17894548431465053",
@@ -3149,7 +3123,9 @@
    "shares": 0,
    "slug": "curcumin-2000mg-12wk-healthy-45-74-motor-story",
    "their_replies": 0,
-   "score": 94
+   "score": 94,
+   "views_24h": 74,
+   "views_24h_age": 24.2
   },
   {
    "id": "18103862324665028",
@@ -3166,6 +3142,20 @@
    "score": 94
   },
   {
+   "id": "17979516438156594",
+   "at": "2026-12-15T15:33",
+   "hook": "근력 운동을 하면 오메가3까지 먹어 봐야 소용없다는 말이 있습니다.",
+   "views": 73,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "fishoil-4g-14wk-sarcopenic-women-65-training-story",
+   "their_replies": 0,
+   "score": 73
+  },
+  {
    "id": "17959582473055828",
    "at": "2026-12-09T10:53",
    "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고들 합니다. 노년 남성 10명이 하루",
@@ -3178,20 +3168,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 72
-  },
-  {
-   "id": "17979516438156594",
-   "at": "2026-12-15T15:33",
-   "hook": "근력 운동을 하면 오메가3까지 먹어 봐야 소용없다는 말이 있습니다.",
-   "views": 71,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "fishoil-4g-14wk-sarcopenic-women-65-training-story",
-   "their_replies": 0,
-   "score": 71
   },
   {
    "id": "18001355445105179",
@@ -3320,6 +3296,20 @@
    "score": 41
   },
   {
+   "id": "18207714610329920",
+   "at": "2026-12-15T22:08",
+   "hook": "좋은 아침입니다.",
+   "views": 39,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 0,
+   "score": 89
+  },
+  {
    "id": "18423031837088132",
    "at": "2026-12-12T22:08",
    "hook": "좋은 아침입니다.",
@@ -3346,20 +3336,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 39
-  },
-  {
-   "id": "18207714610329920",
-   "at": "2026-12-15T22:08",
-   "hook": "좋은 아침입니다.",
-   "views": 38,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 0,
-   "score": 88
   },
   {
    "id": "17998284930068815",
