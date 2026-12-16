@@ -17546,6 +17546,14 @@
     "price": 180400,
     "rocket": false,
     "src": "device:분리유청단백 무맛"
+   },
+   {
+    "name": "일맥진참식 시니어 다이어트 저당고단백 곡물 단백질쉐이크 대용량파우치 분리유청 속편한 식사대용 미숫가루맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9813685717&itemId=29390848815&vendorItemId=96302153344&traceid=V0-153-4a4a8244397eb344&requestid=20261216154155464170405335&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/eQS1DElVKe2kA1e7eQSasNsP-QGewuH2VT2-e3at837uL6ZtTQfdoYS2kRbuaiuw05G8LUaH9sXcvsuIlq5Unn_-mCcqEnsQPW9-lGClzdXYNfrKnkVb12G2gzhyNUytfCpkDZfAIFrM1zKCWkXCSidCrgEfWmfxaUTtUosdRWv6ZmMpi2olnVin6MZA0jSGs2xbgN0QOP6mn_JVZSxdi_EnQbhFMvWHGD8Kp3Z9N5wv5erZjraPUAaJMBmkBFmyRVhkvYWnOpDtSGigv1YroeBj-UZE3v273cOE6kjLHD-FEPAByrdJcP-BhlhtTZpKEsJgEjgA4NMhg8bwB38ew6UeJ3LJeVI5HzVft27kERrVAmwD3AVmjFwsRa3SA50Ci8Z8fA476lcVjdAvvSxg5MQ_yKgmbKumi0zlRduOf-2ax08UmPWvBYAM3mU3EEG-pzrxBbQrHIucJ_8Oy6zAQlGvbiYbUqnc5zwFOBihtreHE6uxFT-rh1RJC3U3MM-hVeU5cXjrOrtVrBu17Zsbp7BpqgH9xe4FfMk4mfQNIimd-xae4jGNCYaxPCCDGHT69gtX5pjPmMXGFRAEZJ8dKZo_q080B4n0kBfkttcZNbgo",
+    "price": 39900,
+    "rocket": false,
+    "src": "search:웨이 프로틴 파우더"
    }
   ],
   "order": "fixed",
@@ -17569,7 +17577,8 @@
    ],
    "not": "암웨이|네이쳐스웨이|네이처스웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키|음료|바 |효능|효과|콜라겐|크레아틴|스낵|칩|중량|밴드|정 알약|타블렛",
    "done": [
-    "단백질 보충제 파우더"
+    "단백질 보충제 파우더",
+    "웨이 프로틴 파우더"
    ]
   },
   "kind": "tool",
