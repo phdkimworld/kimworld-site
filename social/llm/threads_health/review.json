@@ -3225,7 +3225,9 @@
    "shares": 0,
    "slug": "vitd3-50000iu-meal-90d-older-62-story",
    "their_replies": 0,
-   "score": 47
+   "score": 47,
+   "views_3h": 55,
+   "views_3h_age": 3.3
   },
   {
    "id": "18207714610329920",
@@ -3324,6 +3326,13 @@
    "slug": "pedometer-goal-story",
    "their_replies": 0,
    "score": 27
+  },
+  {
+   "id": "18106106090429401",
+   "at": "2026-12-16T17:50",
+   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
+   "views_1h": 43,
+   "views_1h_age": 1.3
   }
  ]
 }
