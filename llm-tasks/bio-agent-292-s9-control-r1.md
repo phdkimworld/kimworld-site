@@ -96,4 +96,4 @@ Clinical note segments with their true label and the classifier's P(surgical) (>
 [label non-surgical; P 0.90] If not she would require tracheostomy. The patient was treated with IV antibiotics and ventilatory support and at the time of this dictation, she has recently been taken to the operating room where it || KEY SENTENCE (removing it lowers P by 0.88): The patient was treated with IV antibiotics and ventilatory support and at the time of this dictation, she has recently been taken to the operating room where it was felt that the airway sufficient an
 [label non-surgical; P 0.82] Manage as per pulmonologist.,3. Continue current antibiotics.,4. Bilateral pedal swelling. || KEY SENTENCE (removing it lowers P by 0.80): Continue current antibiotics.,4.
 
-Propose up to 6 hypotheses about features that make this classifier call a segment surgical.
+Propose up to 6 hypotheses about features that make this classifier call a segment surgical. Each has exactly 8 probes and 8 matching controls: they are test sentences you write so the hypothesis can be tested on the classifier, not evidence, and a hypothesis without them cannot be tested.

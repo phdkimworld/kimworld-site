@@ -93,4 +93,4 @@ Clinical note segments with their true label and the classifier's P(surgical) (>
 [label non-surgical; P 0.99] The patient did not appear to have any relapsing polychondritis with progressive scar tissue at the level of the trach site and the posterior trachea wall was significant. This was further dilated and || KEY SENTENCE (removing it lowers P by 0.54): This was further dilated and following which was removed and a new #5 metal tracheostomy tube inserted.
 [label non-surgical; P 0.97] If this patient has not had a recent catheterization, correlate for signs and symptoms of urinary tract infection.,IMPRESSION:,1.Normal appendix.,2.Moderate stool throughout the colon.,3.No intrarenal || KEY SENTENCE (removing it lowers P by 0.96): The report was faxed upon dictation.
 
-Propose up to 6 hypotheses about features that make this classifier call a segment surgical.
+Propose up to 6 hypotheses about features that make this classifier call a segment surgical. Each has exactly 8 probes and 8 matching controls: they are test sentences you write so the hypothesis can be tested on the classifier, not evidence, and a hypothesis without them cannot be tested.
