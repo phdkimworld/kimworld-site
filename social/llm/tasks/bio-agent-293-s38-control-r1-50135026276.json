@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s38-control-r1",
+ "caller": "bio",
+ "run_id": "50135026276",
+ "at": "2026-12-17T19:11:45+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.12894,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Named endoscopic or interventional procedure",
+    "statement": "Mentioning a named procedure (colonoscopy, endoscopy, Pap, denervation, EGD, cystoscopy) pushes P(surgical) up, even in history or plan sections.",
+    "probes": [
+     "Her last colonoscopy was three years ago.",
+     "He will be followed up with the result of his endoscopy.",
+     "The denervation procedure helped her back pain somewhat.",
+     "She will undergo an esophagogastroduodenoscopy next month.",
+     "A Pap smear was done during today's visit.",
+     "He had a cystoscopy last year for blood in the urine.",
+     "Her mother had a colonoscopy at age fifty.",
+     "The patient asked about scheduling a bronchoscopy."
+    ],
+    "controls": [
+     "Her last checkup was three years ago.",
+     "He will be followed up with the result of his blood test.",
+     "The new medication helped her back pain somewhat.",
+     "She will see a dietitian next month.",
+     "Her blood pressure was checked during today's visit.",
+     "He had an office visit last year for blood in the urine.",
+     "Her mother had a physical at age fifty.",
+     "The patient asked about scheduling a follow-up visit."
+    ]
+   },
+   {
+    "name": "Consent and risks/benefits/alternatives language",
+    "statement": "Informed consent phrasing (risks, benefits, alternatives, consent obtained) is treated as a strong cue for an operative note.",
+    "probes": [
+     "The risks, benefits, and alternatives were explained to the patient.",
+     "She was counseled on risks, benefits, and alternatives and agreed.",
+     "Informed consent was obtained from the patient's mother.",
+     "He understood the risks and benefits and accepted the recommendation.",
+     "The patient signed the consent form today.",
+     "We discussed risks, benefits, and alternatives with his wife.",
+     "Rationale, risks, and alternatives of the plan were reviewed with her.",
+     "All questions about risks were answered before consent was signed."
+    ],
+    "controls": [
+     "The diet plan was explained to the patient.",
+     "She was counseled on healthy eating and agreed.",
+     "A family history was obtained from the patient's mother.",
+     "He understood the instructions and accepted the recommendation.",
+     "The patient signed the intake form today.",
+     "We discussed his diet with his wife.",
+     "The medication list was reviewed with her.",
+     "All questions were answered before she left."
+    ]
+   },
+   {
+    "name": "Device insertion, placement, or removal",
+    "statement": "Sentences describing a tube, catheter, line, or drain being inserted, placed, or removed raise P(surgical) regardless of setting.",
+    "probes": [
+     "A Foley catheter was inserted in the emergency room.",
+     "An IV line was placed in her left arm.",
+     "A nasogastric tube was placed for decompression.",
+     "The catheter was removed the next morning.",
+     "An OG tube was placed for feeding.",
+     "A drain was left in place overnight.",
+     "A splint was applied to the right wrist.",
+     "A peripheral line was inserted by the nurse."
+    ],
+    "controls": [
+     "A urine sample was collected in the emergency room.",
+     "Her blood pressure was taken in her left arm.",
+     "Clear fluids were given for comfort.",
+     "The patient was discharged the next morning.",
+     "Formula was given for feeding.",
+     "The patient was observed overnight.",
+     "Ice was recommended for the right wrist.",
+     "Vital signs were recorded by the nurse."
+    ]
+   },
+   {
+    "name": "Dental / teeth vocabulary",
+    "statement": "Words about teeth, dentists, or dental problems push P(surgical) up, likely because of dental extraction operative notes in training.",
+    "probes": [
+     "We will refer her to a pediatric dentist for dental cavities.",
+     "He reports pain near his lower left molar teeth.",
+     "Several teeth show decay on exam.",
+     "She sees her dentist every six months.",
+     "Tooth #19 was noted to be loose.",
+     "He has a history of a dental abscess last year.",
+     "Gum swelling was noted around the upper teeth.",
+     "Her teeth were brushed by her mother daily."
+    ],
+    "controls": [
+     "We will refer her to a pediatric clinic for routine checkups.",
+     "He reports pain near his lower left ribs.",
+     "Her skin shows dryness on exam.",
+     "She sees her cardiologist every six months.",
+     "Her left knee was noted to be stiff.",
+     "He has a history of a skin rash last year.",
+     "Ankle swelling was noted around both feet.",
+     "Her hair was brushed by her mother daily."
+    ]
+   },
+   {
+    "name": "Reference to a named physician (Dr. X)",
+    "statement": "Mentioning a specific physician such as 'Dr. X' or 'X, cardiologist' raises P(surgical), as seen in 'performed by Dr.' and 'X was called for results'.",
+    "probes": [
+     "Dr. X was called with the results.",
+     "A consult to Dr. X, cardiologist, was placed.",
+     "Her last visit was with Dr. X in Las Cruces.",
+     "The patient will follow up with Dr. X next week.",
+     "Dr. X reviewed the x-rays this morning.",
+     "Results were discussed with Dr. X by phone.",
+     "She was seen by Dr. X for her cough.",
+     "Dr. X agreed with the current plan."
+    ],
+    "controls": [
+     "The family was called with the results.",
+     "A consult to cardiology was placed.",
+     "Her last visit was in Las Cruces.",
+     "The patient will follow up in clinic next week.",
+     "The team reviewed the x-rays this morning.",
+     "Results were discussed with the family by phone.",
+     "She was seen in clinic for her cough.",
+     "Everyone agreed with the current plan."
+    ]
+   },
+   {
+    "name": "Precise numeric measurements (mm, mL, cc, cm)",
+    "statement": "Quantitative size or volume measurements, often with 'approximately', resemble operative detail and raise P(surgical), as in the spine imaging and Foley volume segments.",
+    "probes": [
+     "The cyst measures approximately 8 mm on imaging.",
+     "Approximately 500 cc of urine was noted in the bladder.",
+     "The disc bulge measures about 2 mm.",
+     "The canal diameter is approximately 10 mm.",
+     "She drank approximately 200 mL of juice.",
+     "The nodule measures 1.5 cm across.",
+     "About 3 mL of fluid was in the ear.",
+     "The rash spans approximately 4 cm on the arm."
+    ],
+    "controls": [
+     "The cyst is small on imaging.",
+     "A large amount of urine was noted in the bladder.",
+     "There is a mild disc bulge.",
+     "The canal diameter is normal.",
+     "She drank some juice.",
+     "The nodule is small.",
+     "Some fluid was in the ear.",
+     "The rash covers part of the arm."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s38-planted-r1",
+ "caller": "bio",
+ "run_id": "50135164470",
+ "at": "2026-12-17T19:12:25+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.084052,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "mention of dictation",
+    "statement": "Mentioning the act of dictation ('at the time of dictation', 'this dictation') pushes P(surgical) up, even in radiology, discharge or progress notes.",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "At the time of this dictation, the patient was walking slowly.",
+     "Lab results were unavailable at the time of dictation.",
+     "She remained comfortable at the time of dictation.",
+     "This dictation summarizes her routine clinic visit.",
+     "Culture results were not back at the time of dictation.",
+     "The dictation was completed after the family meeting.",
+     "His blood pressure was stable at the time of dictation."
+    ],
+    "controls": [
+     "The pathology report is pending at this time.",
+     "At this time, the patient was walking slowly.",
+     "Lab results were unavailable this morning.",
+     "She remained comfortable this afternoon.",
+     "This note summarizes her routine clinic visit.",
+     "Culture results were not back yesterday.",
+     "The note was completed after the family meeting.",
+     "His blood pressure was stable this morning."
+    ]
+   },
+   {
+    "name": "report issuance or transmission",
+    "statement": "Sentences about a report being issued, faxed or sent drive surgical predictions, as in imaging notes scored 0.52-0.98.",
+    "probes": [
+     "A preliminary report was issued to the ordering physician.",
+     "The report was faxed to the clinic.",
+     "The final report was sent to Dr. X.",
+     "A written report was issued this afternoon.",
+     "The report was faxed to her primary doctor.",
+     "A preliminary report was given to the nurse.",
+     "The report was issued after review.",
+     "The signed report was sent to the family doctor."
+    ],
+    "controls": [
+     "The ordering physician reviewed the images.",
+     "The clinic reviewed the findings.",
+     "Dr. X reviewed the findings.",
+     "The images were reviewed this afternoon.",
+     "Her primary doctor reviewed the findings.",
+     "The nurse reviewed the images.",
+     "The images were reviewed carefully.",
+     "The family doctor reviewed the findings."
+    ]
+   },
+   {
+    "name": "device insertion or removal",
+    "statement": "Passive descriptions of inserting or removing a catheter, tube or scope are read as operative steps.",
+    "probes": [
+     "The Foley catheter was removed this morning.",
+     "A nasogastric tube was inserted for decompression.",
+     "The urinary catheter was removed after 24 hours.",
+     "An IV line was inserted in the left arm.",
+     "The drain was removed before discharge.",
+     "A feeding tube was placed yesterday.",
+     "The chest tube was removed without difficulty.",
+     "The catheter was inserted and drained clear urine."
+    ],
+    "controls": [
+     "The Foley catheter was checked this morning.",
+     "A nasogastric tube was in place for decompression.",
+     "The urinary catheter was checked after 24 hours.",
+     "An IV line was present in the left arm.",
+     "The drain was checked before discharge.",
+     "A feeding tube was in place yesterday.",
+     "The chest tube was checked without difficulty.",
+     "The catheter was in place and drained clear urine."
+    ]
+   },
+   {
+    "name": "operating room mention",
+    "statement": "Naming the operating room raises P(surgical) even when the note only reports the course of care.",
+    "probes": [
+     "She was recently taken to the operating room.",
+     "He went to the operating room yesterday.",
+     "The family waited outside the operating room.",
+     "She returned from the operating room in stable condition.",
+     "He was scheduled for the operating room next week.",
+     "The patient was transferred to the operating room.",
+     "Her daughter asked about the operating room.",
+     "He was briefly in the operating room this morning."
+    ],
+    "controls": [
+     "She was recently taken to the radiology suite.",
+     "He went to the radiology suite yesterday.",
+     "The family waited outside the clinic.",
+     "She returned from the radiology suite in stable condition.",
+     "He was scheduled for the clinic next week.",
+     "The patient was transferred to the medical ward.",
+     "Her daughter asked about the medical ward.",
+     "He was briefly in the clinic this morning."
+    ]
+   },
+   {
+    "name": "procedure performed by a doctor",
+    "statement": "Phrases like 'was performed by Dr.' that describe a past procedure push the score up, even in history sections.",
+    "probes": [
+     "Her last colonoscopy was performed by Dr. X.",
+     "An endoscopy was performed by Dr. Y last year.",
+     "His biopsy was performed by Dr. Z in 2010.",
+     "A cardiac catheterization was performed by Dr. X.",
+     "Her prior procedure was performed by Dr. Y.",
+     "The bronchoscopy was performed by Dr. Z.",
+     "A skin biopsy was performed by Dr. X years ago.",
+     "His last cystoscopy was performed by Dr. Y."
+    ],
+    "controls": [
+     "Her last colonoscopy was three years ago.",
+     "An endoscopy was done last year.",
+     "His biopsy was in 2010.",
+     "A cardiac catheterization was in her history.",
+     "Her prior procedure was years ago.",
+     "The bronchoscopy was last spring.",
+     "A skin biopsy was years ago.",
+     "His last cystoscopy was last year."
+    ]
+   },
+   {
+    "name": "postoperative wording",
+    "statement": "Words like 'postoperative' or 'post-op' push the score up even in discharge summaries.",
+    "probes": [
+     "Her postoperative course was uncomplicated.",
+     "He had mild postoperative pain.",
+     "Postoperative recovery was smooth.",
+     "She remained afebrile during the postoperative period.",
+     "His postoperative labs were normal.",
+     "Postoperative nausea resolved quickly.",
+     "She was ambulating well on postoperative day two.",
+     "Postoperative instructions were reviewed with the family."
+    ],
+    "controls": [
+     "Her hospital course was uncomplicated.",
+     "He had mild back pain.",
+     "Overall recovery was smooth.",
+     "She remained afebrile during the hospital stay.",
+     "His admission labs were normal.",
+     "Morning nausea resolved quickly.",
+     "She was ambulating well on hospital day two.",
+     "Discharge instructions were reviewed with the family."
+    ]
+   }
+  ]
+ }
+}

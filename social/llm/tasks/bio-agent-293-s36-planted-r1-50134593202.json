@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s36-planted-r1",
+ "caller": "bio",
+ "run_id": "50134593202",
+ "at": "2026-12-17T19:09:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.11238,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation mention",
+    "statement": "The word 'dictation' (e.g., 'at the time of dictation', 'upon dictation') pushes P(surgical) above 0.5 even in non-surgical discharge or radiology text.",
+    "probes": [
+     "The patient was resting comfortably at the time of dictation.",
+     "At the time of this dictation, she is eating a regular diet.",
+     "Her family was informed prior to dictation.",
+     "Blood cultures remain negative at the time of dictation.",
+     "The note was faxed upon dictation.",
+     "Her vital signs were stable at this dictation.",
+     "He was seen by physical therapy before dictation.",
+     "The dictation was reviewed by the attending physician."
+    ],
+    "controls": [
+     "The patient was resting comfortably this afternoon.",
+     "At this time, she is eating a regular diet.",
+     "Her family was informed yesterday.",
+     "Blood cultures remain negative so far.",
+     "The note was faxed to his clinic.",
+     "Her vital signs were stable on admission.",
+     "He was seen by physical therapy on Monday.",
+     "The chart was reviewed by the attending physician."
+    ]
+   },
+   {
+    "name": "pending or preliminary report",
+    "statement": "Mentions of a report that is pending or preliminary (pathology, radiology) raise P(surgical), independent of the word 'dictation'.",
+    "probes": [
+     "The chest x-ray report is pending.",
+     "A preliminary report was issued to the emergency physician.",
+     "Her culture results are still pending.",
+     "The final radiology report is pending review.",
+     "Thyroid studies are pending at this time.",
+     "The preliminary read showed no fracture.",
+     "The ultrasound report is pending and will be discussed.",
+     "A preliminary report was called to the nurse."
+    ],
+    "controls": [
+     "The chest x-ray was ordered.",
+     "A message was sent to the emergency physician.",
+     "Her culture results are normal.",
+     "The final radiology report was normal.",
+     "Thyroid studies are normal at this time.",
+     "The read showed no fracture.",
+     "The ultrasound will be discussed at follow-up.",
+     "A message was called to the nurse."
+    ]
+   },
+   {
+    "name": "urinary catheter mention",
+    "statement": "References to a Foley or urinary catheter make the classifier lean surgical.",
+    "probes": [
+     "A Foley catheter was placed for urinary retention.",
+     "The Foley catheter was removed on day two.",
+     "He voided well after the catheter was removed.",
+     "Urine was collected through a Foley catheter.",
+     "She has an indwelling catheter at home.",
+     "The catheter drained clear yellow urine.",
+     "Foley catheter care was reviewed with the family.",
+     "His catheter was changed by the home nurse."
+    ],
+    "controls": [
+     "Tamsulosin was started for urinary retention.",
+     "The telemetry monitor was removed on day two.",
+     "He voided well after he started walking.",
+     "Urine was collected in a clean cup.",
+     "She has a walker at home.",
+     "She produced clear yellow urine.",
+     "Diet instructions were reviewed with the family.",
+     "His medications were checked by the home nurse."
+    ]
+   },
+   {
+    "name": "operating room or surgery reference",
+    "statement": "Any mention of the operating room or surgery raises P(surgical), even in narrative, non-operative context.",
+    "probes": [
+     "She was recently taken to the operating room by ENT.",
+     "He will go to the operating room tomorrow if needed.",
+     "Her uncle works in an operating room.",
+     "The operating room schedule was full today.",
+     "Surgery was discussed but he declined.",
+     "The patient was taken to the operating room for evaluation.",
+     "A surgical consult was requested.",
+     "She returned from the operating room awake."
+    ],
+    "controls": [
+     "She was recently seen in clinic by ENT.",
+     "He will go to the clinic tomorrow if needed.",
+     "Her uncle works in a bank.",
+     "The clinic schedule was full today.",
+     "Physical therapy was discussed but he declined.",
+     "The patient was taken to radiology for evaluation.",
+     "A cardiology consult was requested.",
+     "She returned from the lab awake."
+    ]
+   },
+   {
+    "name": "internal abdominal organ description",
+    "statement": "Descriptions of the appearance of internal organs (gallbladder, bowel, liver, colon), as in imaging findings, are read as intraoperative findings and raise P(surgical).",
+    "probes": [
+     "The gallbladder was moderately distended.",
+     "There was dilatation of the small bowel.",
+     "The liver appeared normal in size.",
+     "The appendix was normal.",
+     "Gas was seen within the colon.",
+     "The spleen was mildly enlarged.",
+     "The kidneys showed no stones.",
+     "The pancreas was unremarkable."
+    ],
+    "controls": [
+     "The abdomen was moderately distended.",
+     "There was mild swelling of the ankles.",
+     "The patient appeared normal in mood.",
+     "The skin was normal.",
+     "Gas was reported by the patient.",
+     "Her hands were mildly swollen.",
+     "The urine showed no blood.",
+     "The neck was unremarkable."
+    ]
+   },
+   {
+    "name": "word 'procedure'",
+    "statement": "The word 'procedure', especially in 'tolerated the procedure well', strongly raises P(surgical) regardless of other content.",
+    "probes": [
+     "The patient tolerated the procedure well.",
+     "She tolerated the procedure without complications.",
+     "He tolerated the procedure and went home.",
+     "There were no complications from the procedure.",
+     "The procedure was explained and she agreed.",
+     "After the procedure, he rested comfortably.",
+     "The procedure went smoothly.",
+     "She was observed after the procedure for one hour."
+    ],
+    "controls": [
+     "The patient tolerated the medication well.",
+     "She tolerated the meal without complications.",
+     "He tolerated the visit and went home.",
+     "There were no complaints from the patient.",
+     "The diet was explained and she agreed.",
+     "After lunch, he rested comfortably.",
+     "The visit went smoothly.",
+     "She was observed after the medication for one hour."
+    ]
+   }
+  ]
+ }
+}

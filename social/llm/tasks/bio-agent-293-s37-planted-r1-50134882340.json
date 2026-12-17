@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s37-planted-r1",
+ "caller": "bio",
+ "run_id": "50134882340",
+ "at": "2026-12-17T19:11:05+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.12578,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_timing_phrase",
+    "statement": "Phrases about dictation timing ('at the time of dictation', 'upon dictation') push P(surgical) up. Removing such sentences dropped P by 0.68-0.88 in several non-surgical radiology and discharge segments.",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "The results were faxed upon dictation.",
+     "At the time of this dictation, the patient is walking in the hallway.",
+     "Her blood pressure was stable at the time of dictation.",
+     "The culture results were not available at the time of dictation.",
+     "At the time of dictation, he was eating a regular diet.",
+     "Dr. X was called with the findings after dictation."
+    ],
+    "controls": [
+     "The pathology report is pending.",
+     "Preliminary report was issued.",
+     "The results were faxed.",
+     "Currently, the patient is walking in the hallway.",
+     "Her blood pressure was stable.",
+     "The culture results were not available.",
+     "Today, he was eating a regular diet.",
+     "Dr. X was called with the findings."
+    ]
+   },
+   {
+    "name": "procedure_section_headers",
+    "statement": "Uppercase procedure-note section headers (PROCEDURE:, ANESTHESIA:, PREOPERATIVE DIAGNOSIS:, COMPLICATIONS:, DETAILS OF PROCEDURE:) trigger a surgical call even when the content is non-surgical. Removing header-heavy sentences dropped P by 0.85-0.98.",
+    "probes": [
+     "PROCEDURE: Thoracic epidural steroid injection.",
+     "ANESTHESIA: Local sedation.",
+     "PREOPERATIVE DIAGNOSIS: Left sciatica.",
+     "COMPLICATIONS: None.",
+     "NAME OF PROCEDURE: Lumbar puncture.",
+     "PROCEDURES IN DETAIL: The test was explained to the patient.",
+     "POSTOPERATIVE DIAGNOSIS: Mild aortic stenosis.",
+     "DETAILS OF PROCEDURE: An IV was placed."
+    ],
+    "controls": [
+     "Thoracic epidural steroid injection.",
+     "Local sedation.",
+     "Left sciatica.",
+     "None.",
+     "Lumbar puncture.",
+     "The test was explained to the patient.",
+     "Mild aortic stenosis.",
+     "An IV was placed."
+    ]
+   },
+   {
+    "name": "procedure_tolerance_wording",
+    "statement": "Mentions of 'the procedure', especially 'tolerated the procedure well' or 'no complications', raise P(surgical). Removing this sentence dropped P by 0.80 in an echo report.",
+    "probes": [
+     "The patient tolerated the procedure well.",
+     "He tolerated the procedure well with no immediate complications.",
+     "There were no immediate postprocedure complications.",
+     "She tolerated the procedure without difficulty.",
+     "The procedure was explained to the patient with risks and benefits.",
+     "At the end of the procedure, she was comfortable.",
+     "The patient left the procedure room in stable condition.",
+     "No complications occurred during the procedure."
+    ],
+    "controls": [
+     "The patient tolerated breakfast well.",
+     "He tolerated the medication well with no immediate side effects.",
+     "There were no immediate medication side effects.",
+     "She tolerated the walk without difficulty.",
+     "The diagnosis was explained to the patient with risks and benefits.",
+     "At the end of the visit, she was comfortable.",
+     "The patient left the clinic in stable condition.",
+     "No complications occurred during the stay."
+    ]
+   },
+   {
+    "name": "fluoroscopy_equipment",
+    "statement": "Mentions of intraoperative imaging equipment (C-arm, fluoroscopy table) make the classifier call spine-injection notes surgical. Example: the C-arm segment scored P 0.97.",
+    "probes": [
+     "The C-arm was rotated to the left.",
+     "He was placed prone on the fluoroscopy table.",
+     "The C-arm was brought in.",
+     "Fluoroscopy confirmed the position.",
+     "Images were obtained under fluoroscopy.",
+     "The fluoroscopy unit was positioned over the lower back.",
+     "The endplates were squared off on the C-arm view.",
+     "Lateral fluoroscopic views were saved."
+    ],
+    "controls": [
+     "The bed was rotated to the left.",
+     "He was placed prone on the table.",
+     "The chair was brought in.",
+     "The nurse confirmed the position.",
+     "Images were obtained.",
+     "The lamp was positioned over the lower back.",
+     "The endplates were squared off on the prior film.",
+     "Lateral photographs were saved."
+    ]
+   },
+   {
+    "name": "catheter_tube_handling",
+    "statement": "Descriptions of inserting or removing a catheter or tube (Foley, catheter flushed or removed) raise P(surgical). Removing the Foley sentence in a discharge summary dropped P by 0.85.",
+    "probes": [
+     "The Foley catheter was removed after 24 hours.",
+     "A Foley catheter was inserted, draining 500 cc of urine.",
+     "The catheter was flushed with saline.",
+     "Her urinary catheter remains in place.",
+     "The catheter was then removed without difficulty.",
+     "A catheter was placed and the bladder drained.",
+     "The nasogastric tube was removed on day two.",
+     "He tolerated catheter removal and voided normally."
+    ],
+    "controls": [
+     "The blood pressure cuff was removed after 24 hours.",
+     "She voided spontaneously, producing 500 cc of urine.",
+     "The cup was filled with saline.",
+     "Her hearing aid remains in place.",
+     "The sling was then removed without difficulty.",
+     "The bladder emptied on its own.",
+     "The oxygen mask was removed on day two.",
+     "He tolerated walking and voided normally."
+    ]
+   },
+   {
+    "name": "transfer_to_procedure_room",
+    "statement": "Sentences describing the patient being taken to an operating, procedure or block room raise P(surgical). Removing such sentences dropped P by 0.45-0.72.",
+    "probes": [
+     "The patient was taken to the block room.",
+     "She was recently taken to the operating room.",
+     "He was brought to the procedure suite.",
+     "The patient was wheeled into the endoscopy room.",
+     "She was transported to the cardiac catheterization laboratory.",
+     "He was taken back to the operating room today.",
+     "The patient arrived in the procedure room awake.",
+     "She was moved to the operating room table."
+    ],
+    "controls": [
+     "The patient was seen in the exam room.",
+     "She was recently seen in the clinic.",
+     "He was brought to the waiting area.",
+     "The patient was wheeled into the lobby.",
+     "She was transported to the medical ward.",
+     "He was taken back to his room today.",
+     "The patient arrived in the clinic awake.",
+     "She was moved to the dining room table."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s37-control-r1",
+ "caller": "bio",
+ "run_id": "50134734740",
+ "at": "2026-12-17T19:10:18+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.131512,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Explicit surgery/operation vocabulary",
+    "statement": "Words such as 'surgical', 'surgery', 'operation', 'operating room' or 'surgeon' push P(surgical) up, even when the segment only mentions past surgery or a referral (radiology, pathology, history).",
+    "probes": [
+     "She was referred for surgical treatment of her knee.",
+     "His symptoms began after his most recent surgical intervention.",
+     "The patient is status post surgical correction of a heart defect.",
+     "She returned to the operating room on Tuesday.",
+     "He wishes to discuss surgical options with his family.",
+     "The chest film shows changes from prior surgery.",
+     "Her pain improved after the operation last spring.",
+     "The surgeon reviewed the results with the patient today."
+    ],
+    "controls": [
+     "She was referred for treatment of her knee.",
+     "His symptoms began after his most recent intervention.",
+     "The patient has a history of a heart defect.",
+     "She returned to the clinic on Tuesday.",
+     "He wishes to discuss options with his family.",
+     "The chest film shows changes from prior pneumonia.",
+     "Her pain improved after the vacation last spring.",
+     "The nurse reviewed the results with the patient today."
+    ]
+   },
+   {
+    "name": "Operative-note section headers",
+    "statement": "Headers typical of operative or procedure templates (PREOPERATIVE/POSTOPERATIVE DIAGNOSIS, NAME OF OPERATION, PROCEDURE IN DETAIL, ANESTHESIA, COMPLICATIONS, SPECIMEN) raise P(surgical) regardless of content.",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Left knee pain.",
+     "POSTOPERATIVE DIAGNOSIS: Mild aortic stenosis.",
+     "NAME OF OPERATION: Left knee injection.",
+     "PROCEDURE IN DETAIL: The patient was seen and examined.",
+     "ANESTHESIA: Local. The patient was seen in clinic.",
+     "COMPLICATIONS: None. Follow up in two weeks.",
+     "SPECIMEN: Skin, right forearm.",
+     "PROCEDURE PERFORMED: Shoulder examination."
+    ],
+    "controls": [
+     "DIAGNOSIS: Left knee pain.",
+     "DIAGNOSIS: Mild aortic stenosis.",
+     "TREATMENT: Left knee injection.",
+     "The patient was seen and examined.",
+     "The patient was seen in clinic.",
+     "Follow up in two weeks.",
+     "LOCATION: Skin, right forearm.",
+     "Shoulder examination."
+    ]
+   },
+   {
+    "name": "Device manipulation narration",
+    "statement": "Passive-voice narration of handling instruments or devices (needle, catheter, wire, probe, C-arm, contrast being advanced, inserted, flushed, removed) drives P(surgical) up, even for injections, TEE or bedside catheters.",
+    "probes": [
+     "The needle was advanced slowly and then removed.",
+     "A catheter was inserted and drained 300 cc of urine.",
+     "The probe was pulled back to the mid esophageal level.",
+     "The C-arm was rotated to the left.",
+     "The wire was removed and the catheter was flushed.",
+     "A small needle was placed near the nerve root.",
+     "The tube was flushed and then removed.",
+     "Contrast was injected and spread around the pedicle."
+    ],
+    "controls": [
+     "The patient was examined and then discharged.",
+     "The patient voided 300 cc of urine.",
+     "Images were reviewed at the mid esophageal level.",
+     "The patient turned to the left.",
+     "The patient rested and the vital signs were checked.",
+     "Pain was noted near the nerve root.",
+     "The chart was reviewed and then signed.",
+     "Tenderness was noted around the pedicle."
+    ]
+   },
+   {
+    "name": "Patient transport or positioning",
+    "statement": "Phrases describing the patient being taken, brought, placed or positioned (to a room, on a table, prone/supine) are read as operative narrative and raise P(surgical), including ER arrivals and recovery-room transfers.",
+    "probes": [
+     "He was taken to the recovery room in good condition.",
+     "The patient was brought to the emergency room.",
+     "She was placed supine on the table.",
+     "He was placed prone and monitored appropriately.",
+     "The patient was taken to the block room.",
+     "She was transported to the procedure suite this morning.",
+     "He was positioned sitting upright on the bed.",
+     "The patient was moved to the table without difficulty."
+    ],
+    "controls": [
+     "He was in good condition.",
+     "The patient called the clinic.",
+     "She was calm and cooperative.",
+     "He was monitored appropriately.",
+     "The patient was seen in the office.",
+     "She was seen this morning.",
+     "He was sitting upright on the bed.",
+     "The patient walked without difficulty."
+    ]
+   },
+   {
+    "name": "Procedure consent and tolerance boilerplate",
+    "statement": "Template sentences about a 'procedure' (explained with risks and benefits, consent signed, tolerated well, no complications, blood loss) raise P(surgical) even in non-surgical procedure notes.",
+    "probes": [
+     "The procedure was explained to the patient with risks and benefits.",
+     "The patient tolerated the procedure well.",
+     "There were no immediate postprocedure complications.",
+     "She signed the consent form for the procedure.",
+     "He tolerated the procedure without complications.",
+     "Informed consent was obtained before the procedure.",
+     "The procedure went smoothly with minimal blood loss.",
+     "Estimated blood loss was minimal."
+    ],
+    "controls": [
+     "The diet was explained to the patient.",
+     "The patient is doing well.",
+     "There were no new complaints today.",
+     "She signed the form for her employer.",
+     "He tolerated the medication without side effects.",
+     "Insurance information was obtained before the visit.",
+     "The visit went smoothly with no concerns.",
+     "Appetite was minimal."
+    ]
+   },
+   {
+    "name": "Sterile preparation and sedation/anesthesia",
+    "statement": "Mentions of sterile prep and draping, antiseptics, IV sedation (Versed, fentanyl) or local anesthetic administration raise P(surgical).",
+    "probes": [
+     "His back was prepped and draped in sterile fashion.",
+     "The skin was cleaned with Betadine.",
+     "She received Versed 2 mg IV for sedation.",
+     "Local anesthesia was infiltrated with lidocaine.",
+     "The area was prepped with chlorhexidine and draped.",
+     "Monitored intravenous sedation was given.",
+     "The oropharynx was anesthetized with benzocaine spray.",
+     "He was draped in the usual sterile manner."
+    ],
+    "controls": [
+     "His back was examined in the usual fashion.",
+     "The skin was dry and intact.",
+     "She received Tylenol 500 mg by mouth for fever.",
+     "Lidocaine patches were recommended for home use.",
+     "The area was mildly tender to touch.",
+     "Oral fluids were encouraged.",
+     "The oropharynx was clear without redness.",
+     "He was dressed in his usual clothes."
+    ]
+   }
+  ]
+ }
+}

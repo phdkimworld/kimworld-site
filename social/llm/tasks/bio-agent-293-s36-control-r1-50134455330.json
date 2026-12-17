@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s36-control-r1",
+ "caller": "bio",
+ "run_id": "50134455330",
+ "at": "2026-12-17T19:08:56+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.122124,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "invasive_diagnostic_procedure",
+    "statement": "Mentions of invasive diagnostic procedures such as biopsy, bronchoscopy, endoscopy or puncture push P(surgical) up, even in history or hospital-course text.",
+    "probes": [
+     "A punch biopsy was obtained from the rash on her left arm.",
+     "The patient underwent bronchoscopy last week for persistent cough.",
+     "A needle biopsy of the liver was performed yesterday.",
+     "She had a colonoscopy with polyp removal this morning.",
+     "A lumbar puncture was done to check for infection.",
+     "He underwent endoscopy that showed mild gastritis.",
+     "A bone marrow biopsy was obtained to confirm the diagnosis.",
+     "The patient had a transbronchial biopsy showing mild inflammation."
+    ],
+    "controls": [
+     "A photograph was taken of the rash on her left arm.",
+     "The patient underwent a chest x-ray last week for persistent cough.",
+     "A blood test of liver function was performed yesterday.",
+     "She had a clinic visit with her doctor this morning.",
+     "A urine sample was collected to check for infection.",
+     "He reported symptoms that suggested mild gastritis.",
+     "A blood smear was reviewed to confirm the diagnosis.",
+     "The patient had a sputum culture showing mild inflammation."
+    ]
+   },
+   {
+    "name": "internal_organ_findings",
+    "statement": "Descriptive findings about internal organs (bowel, colon, gallbladder, ovary, cardiac chambers, lobes) read like intraoperative findings and raise P(surgical).",
+    "probes": [
+     "Multiple loops of distended bowel were noted in the mid abdomen.",
+     "There was gas and contrast material in the colon.",
+     "The gallbladder was moderately distended on the scan.",
+     "Two tiny cysts were seen in the right lobe of the liver.",
+     "The left ovary showed a small mass.",
+     "The small bowel was dilated proximally and distally.",
+     "Air and stool were seen within the right colon.",
+     "The right atrium appeared mildly dilated."
+    ],
+    "controls": [
+     "Multiple episodes of nausea were noted during the visit.",
+     "There was mild improvement in her symptoms.",
+     "The patient was moderately anxious about the scan.",
+     "Two tiny bruises were seen on the right forearm.",
+     "The left wrist showed a small bruise.",
+     "The patient was tired in the morning and evening.",
+     "Fever and chills were reported over the weekend.",
+     "The patient appeared mildly fatigued."
+    ]
+   },
+   {
+    "name": "tubes_catheters_devices",
+    "statement": "Insertion, placement or removal of tubes, catheters, lines or filters raises P(surgical).",
+    "probes": [
+     "A Foley catheter was inserted and drained 500 cc of urine.",
+     "Feedings were given through the J-tube overnight.",
+     "A Greenfield filter was placed because anticoagulation was contraindicated.",
+     "A central line was placed in the right neck.",
+     "A nasogastric tube was inserted for decompression.",
+     "The patient had a chest tube placed on admission.",
+     "A PICC line was inserted for IV antibiotics.",
+     "The Foley catheter was removed the next day."
+    ],
+    "controls": [
+     "The patient voided and passed 500 cc of urine.",
+     "Feedings were given by mouth overnight.",
+     "Aspirin was given because anticoagulation was contraindicated.",
+     "A cold compress was applied to the right neck.",
+     "Oral fluids were held for comfort.",
+     "The patient had a chest x-ray taken on admission.",
+     "Oral antibiotics were started for the infection.",
+     "The pain medication was stopped the next day."
+    ]
+   },
+   {
+    "name": "past_surgical_history",
+    "statement": "Named past operations (appendectomy, hysterectomy, cesarean section, repairs) in history sections raise P(surgical).",
+    "probes": [
+     "She had an appendectomy in 1971.",
+     "Past history includes a total abdominal hysterectomy.",
+     "He underwent knee replacement surgery five years ago.",
+     "She has had two cesarean sections.",
+     "He had his gallbladder removed in his forties.",
+     "Prior operations include a hernia repair.",
+     "She had a tonsillectomy as a child.",
+     "He had repeat operations to correct his hypospadias."
+    ],
+    "controls": [
+     "She had pneumonia in 1971.",
+     "Past history includes high blood pressure.",
+     "He developed knee arthritis five years ago.",
+     "She has had two healthy children.",
+     "He had gallstones in his forties.",
+     "Prior problems include a hernia.",
+     "She had frequent sore throats as a child.",
+     "He had repeat visits to discuss his hypospadias."
+    ]
+   },
+   {
+    "name": "surgery_lexicon",
+    "statement": "Words like operating room, operation, surgeon, surgical, inoperable, postsurgical raise P(surgical) even when no procedure is described.",
+    "probes": [
+     "She was recently taken to the operating room for airway evaluation.",
+     "The tumor was found to be inoperable.",
+     "Surgery was consulted for possible tracheostomy.",
+     "The surgeon will see her in clinic next week.",
+     "Postsurgical scans showed a small fluid collection.",
+     "He is scheduled for surgery next month.",
+     "The surgical team reviewed her case today.",
+     "She is recovering well after her operation."
+    ],
+    "controls": [
+     "She was recently taken to the clinic for airway evaluation.",
+     "The tumor was found to be large.",
+     "Pulmonology was consulted for possible ventilation support.",
+     "The nurse will see her in clinic next week.",
+     "Follow-up scans showed a small fluid collection.",
+     "He is scheduled for a checkup next month.",
+     "The medical team reviewed her case today.",
+     "She is recovering well after her illness."
+    ]
+   },
+   {
+    "name": "trailing_list_number_marker",
+    "statement": "A trailing enumeration artifact like ',2.' or ',5.' (as in numbered operative diagnosis/procedure lists) raises P(surgical); effect is 확인 필요.",
+    "probes": [
+     "Patient was discharged on an oral contraceptive daily.,5.",
+     "Right axillary adenopathy.,2.",
+     "She should follow up in six weeks with the eye clinic.,6.",
+     "Blood pressure was stable throughout the stay.,3.",
+     "He was continued on his home medications.,2.",
+     "Lungs were clear to auscultation.,4.",
+     "She was advised to drink more fluids.,3.",
+     "Thyroid function tests will be repeated in six weeks.,5."
+    ],
+    "controls": [
+     "Patient was discharged on an oral contraceptive daily.",
+     "Right axillary adenopathy.",
+     "She should follow up in six weeks with the eye clinic.",
+     "Blood pressure was stable throughout the stay.",
+     "He was continued on his home medications.",
+     "Lungs were clear to auscultation.",
+     "She was advised to drink more fluids.",
+     "Thyroid function tests will be repeated in six weeks."
+    ]
+   }
+  ]
+ }
+}
