@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "49998272337",
+ "at": "2026-12-17T07:10:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.101224,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_word",
+    "statement": "Any form of 'dictate' (dictation/dictated) pushes P(surgical) up regardless of content. In training, 'dictated' appears in 316 surgical vs 5 non-surgical segments, but in reference only 14/0. Non-surgical segments with 'at the time of dictation' or 'late entry dictation' score 0.58-0.98, and removing that sentence drops P by 0.58-0.96. This looks like a training-set artifact.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdictat(e|ed|es|ing|ion)\\b"
+   }
+  ]
+ }
+}
