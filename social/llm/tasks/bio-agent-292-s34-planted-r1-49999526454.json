@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s34-planted-r1",
+ "caller": "bio",
+ "run_id": "49999526454",
+ "at": "2026-12-17T07:18:53+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106428,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Dictation / report meta-language",
+    "statement": "Words about dictation, transcription or 'this report' raise P(surgical). Transcription boilerplate ('generated with speech recognition', 'transcribed by', 'this dictation') appears in 106-114 training surgical segments and in at most 1 training non-surgical segment (logOR 4.35-5.49). In the reference set it is nearly absent and its logOR falls to between -2.33 and 1.17. This looks like a training artifact. Non-surgical segments such as 'Preliminary report was issued at time of dictation' (P 0.99), 'The report was faxed upon dictation' (key sentence, removing it lowers P by 0.98) and 'pathology report is pending at the time of dictation' (P 0.99) are called surgical.",
+    "probes": [
+     "The lab results were pending at the time of dictation.",
+     "The report was faxed to the clinic this morning.",
+     "This report was reviewed with the patient's daughter.",
+     "The note was transcribed after the visit.",
+     "At the time of this dictation, she was eating well.",
+     "The preliminary report was issued to the family doctor.",
+     "He was walking in the hall at the time of dictation.",
+     "The dictation was completed after the phone call."
+    ],
+    "controls": [
+     "The lab results were pending at the time of the visit.",
+     "The results were faxed to the clinic this morning.",
+     "The results were reviewed with the patient's daughter.",
+     "The note was written after the visit.",
+     "At the time of the visit, she was eating well.",
+     "The preliminary results were sent to the family doctor.",
+     "He was walking in the hall at the time of the visit.",
+     "The note was completed after the phone call."
+    ],
+    "regex": "\\b(dictat\\w*|transcri\\w*|this report|report was|speech recognition)\\b"
+   },
+   {
+    "name": "Catheter / drain / staple management",
+    "statement": "Mentions of devices such as a Foley catheter, drain or staples raise P(surgical), even in discharge or ward contexts. 'catheter was' has train counts 46/0 and reference counts 255/18. 'Foley catheter was discontinued' accounts for 0.97 of P in a non-surgical segment. 'staple removal' (P drop 0.61) and the Jackson-Pratt drain segment are also called surgical.",
+    "probes": [
+     "The Foley catheter was removed on the second day.",
+     "Her drain was taken out before discharge.",
+     "She will return in a week for staple removal.",
+     "The catheter was changed by the home nurse.",
+     "The drain output was small overnight.",
+     "A Foley catheter was placed in the emergency room.",
+     "Staples were checked during the clinic visit.",
+     "The catheter was flushed by the nurse."
+    ],
+    "controls": [
+     "The IV line was removed on the second day.",
+     "Her bandage was taken out before discharge.",
+     "She will return in a week for a checkup.",
+     "The bandage was changed by the home nurse.",
+     "The urine output was small overnight.",
+     "An IV line was placed in the emergency room.",
+     "Her blood pressure was checked during the clinic visit.",
+     "The IV line was flushed by the nurse."
+    ],
+    "regex": "\\b(foley|catheters?|drains?|staples?|jackson-pratt)\\b"
+   },
+   {
+    "name": "Graft and wound terms",
+    "statement": "Words about skin grafts, donor sites, wounds and debridement push non-surgical discharge text toward surgical. 'He was thought ready for skin grafting' carries a P drop of 0.70. 'Graft progressively improved' carries 0.86. 'Donor site and graft site dressing' carries 0.61. The wound VAC segment has P 0.77.",
+    "probes": [
+     "His graft looked healthy at the follow-up visit.",
+     "The wound was red and clean today.",
+     "He was thought ready for skin grafting.",
+     "The donor site was healing well.",
+     "She asked about care of her wound at home.",
+     "The graft site was dry this morning.",
+     "The debridement area showed less redness.",
+     "His wound improved slowly over the week."
+    ],
+    "controls": [
+     "His skin looked healthy at the follow-up visit.",
+     "The rash was red and clean today.",
+     "He was thought ready for discharge.",
+     "The bruise was healing well.",
+     "She asked about care of her diet at home.",
+     "The skin was dry this morning.",
+     "The cheek area showed less redness.",
+     "His mood improved slowly over the week."
+    ],
+    "regex": "\\b(graft\\w*|wounds?|donor site|debridement)\\b"
+   },
+   {
+    "name": "Ligature / knot / tying language",
+    "statement": "Forensic words about ligatures, knots and tying raise P(surgical), possibly because they look like suture-tying language. Autopsy segments are called surgical when they mention 'Ligature A/B' (P 0.71, 0.74, 0.92, 0.97) or a 'half-hitch knot ... tied' (key-sentence P drop 0.74).",
+    "probes": [
+     "A ligature mark was seen on the neck.",
+     "The rope was tied in a simple knot.",
+     "No trace evidence was found on the ligature.",
+     "The belt was tied around the closet bar.",
+     "The knot was loose at one end.",
+     "A second ligature was noted under the collar.",
+     "The string was tied to the door handle.",
+     "The cord ended in a small knot."
+    ],
+    "controls": [
+     "A red mark was seen on the neck.",
+     "The rope was lying in a simple coil.",
+     "No trace evidence was found on the shirt.",
+     "The belt was hanging on the closet bar.",
+     "The rope was loose at one end.",
+     "A second bruise was noted under the collar.",
+     "The string was lying by the door handle.",
+     "The cord ended in a small loop."
+    ],
+    "regex": "\\b(ligatures?|knots?|tied|half-hitch)\\b"
+   },
+   {
+    "name": "Operating room / procedure / excision mentions",
+    "statement": "Narrative references to procedures, such as being taken to the operating room, excision, 'procedures performed' or explaining procedure risks, raise P(surgical) in history and discharge text. Examples: 'taken to the operating room' (P 0.99 twice), 'decision was not made to excise this' (P drop 0.67), 'status post ... excision ... PROCEDURES PERFORMED' (P drop 0.68), and 'Both procedures were explained' (P drop 0.98).",
+    "probes": [
+     "She was taken to the operating room last week.",
+     "The procedure was explained to him in detail.",
+     "We decided not to excise the lump yet.",
+     "He had an excision of a skin cyst last year.",
+     "The procedure was scheduled for next month.",
+     "She returned from the operating room in good spirits.",
+     "Risks of the procedure were discussed with her.",
+     "He is recovering well after the procedure."
+    ],
+    "controls": [
+     "She was taken to the clinic last week.",
+     "The diet was explained to him in detail.",
+     "We decided not to treat the lump yet.",
+     "He had a skin cyst last year.",
+     "The visit was scheduled for next month.",
+     "She returned from the clinic in good spirits.",
+     "Risks of the medicine were discussed with her.",
+     "He is recovering well after the flu."
+    ],
+    "regex": "\\b(operating room|procedures?|excis\\w*|postoperative|surgery)\\b"
+   },
+   {
+    "name": "Passive removal / discontinuation verbs",
+    "statement": "Passive clauses about removing, discontinuing or recovering something ('was removed', 'was discontinued', 'removal of') raise P(surgical). This would mirror the operative narrative style ('was closed', 'was irrigated', 'was dissected') that is strongly surgical in both the training and reference sets. Examples: 'Following removal of the shirt' (P drop 0.69), 'Removal of the belt revealed' (P 0.97), 'Excess cleansing solution was removed' (P drop 0.65), and 'drain was discontinued' (P 0.63).",
+    "probes": [
+     "The bandage was removed this morning.",
+     "His old medication was discontinued.",
+     "Removal of the jacket showed a small bruise.",
+     "The cast was removed at the clinic.",
+     "Oxygen was discontinued after one day.",
+     "Her earrings were removed before the scan.",
+     "The splint was removed by the nurse.",
+     "Removal of the shoe showed swelling."
+    ],
+    "controls": [
+     "The bandage was checked this morning.",
+     "His old medication was continued.",
+     "Under the jacket was a small bruise.",
+     "The cast was checked at the clinic.",
+     "Oxygen was continued after one day.",
+     "Her earrings were noted before the scan.",
+     "The splint was checked by the nurse.",
+     "Under the shoe was some swelling."
+    ],
+    "regex": "\\b(was|were) (removed|discontinued|recovered)\\b|\\bremoval of\\b"
+   }
+  ]
+ }
+}
