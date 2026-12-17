@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "50143063875",
+ "at": "2026-12-17T19:51:55+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.118004,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Airway intubation / mechanical ventilation",
+    "statement": "Mentions of intubation, extubation, tracheostomy or ventilator support raise P(surgical), even in medical or ICU narratives.",
+    "probes": [
+     "He was intubated and placed on mechanical ventilatory support.",
+     "She remained on the ventilator overnight in the unit.",
+     "The patient was extubated the following morning without difficulty.",
+     "He required reintubation for respiratory failure on day two.",
+     "Her tracheostomy was changed and she tolerated it well.",
+     "The patient was weaned from ventilatory support over three days.",
+     "He was bagged and intubated by the emergency team.",
+     "Ventilator settings were adjusted to improve oxygenation."
+    ],
+    "controls": [
+     "He was monitored and placed on telemetry support.",
+     "She remained on telemetry overnight in the unit.",
+     "The patient was discharged the following morning without difficulty.",
+     "He required diuresis for fluid overload on day two.",
+     "Her medication was changed and she tolerated it well.",
+     "The patient was weaned from IV fluids over three days.",
+     "He was assessed and admitted by the emergency team.",
+     "Medication doses were adjusted to improve blood pressure."
+    ]
+   },
+   {
+    "name": "Device or instrument removal",
+    "statement": "Sentences describing removal or withdrawal of a catheter, scope, drain, line or tube raise P(surgical). This is separate from the already-tested insertion feature.",
+    "probes": [
+     "The Foley catheter was removed this morning.",
+     "Needle and catheter were removed intact.",
+     "The drain was pulled on the second day.",
+     "The laryngoscope was removed after the examination.",
+     "Her central line was taken out before discharge.",
+     "The scope was withdrawn slowly.",
+     "His nasogastric tube was removed and he tolerated liquids.",
+     "The stent was removed in clinic without difficulty."
+    ],
+    "controls": [
+     "The patient was reassessed this morning.",
+     "Vital signs were stable throughout.",
+     "The diet was advanced on the second day.",
+     "The patient rested after the examination.",
+     "Her medications were reviewed before discharge.",
+     "The patient was positioned comfortably.",
+     "His appetite improved and he tolerated liquids.",
+     "The patient was seen in clinic without difficulty."
+    ]
+   },
+   {
+    "name": "Active tissue manipulation (laser, dilation, cautery, excision)",
+    "statement": "Verbs describing direct physical alteration of tissue, such as vaporize, dilate, release, cauterize or excise, strongly raise P(surgical).",
+    "probes": [
+     "The scar tissue was vaporized with the laser.",
+     "The stricture was dilated to a larger size.",
+     "The adhesions were released and the area irrigated.",
+     "The lesion was cauterized for hemostasis.",
+     "The polyp was excised and sent for analysis.",
+     "Further dilation was carried out at the narrowing.",
+     "The banding was cut to relieve the obstruction.",
+     "Bleeding vessels were coagulated with bipolar cautery."
+    ],
+    "controls": [
+     "The scar tissue was noted on the exam.",
+     "The stricture was measured at a smaller size.",
+     "The adhesions were noted and the area documented.",
+     "The lesion was photographed for records.",
+     "The polyp was seen and described for analysis.",
+     "Further observation was carried out at the narrowing.",
+     "The banding was described as the cause of obstruction.",
+     "Bleeding was monitored with serial blood counts."
+    ]
+   },
+   {
+    "name": "Direct endoscopic visualization of anatomy",
+    "statement": "Findings reported as seen through a scope, telescope or microscope raise P(surgical) more than the same findings reported from imaging or history.",
+    "probes": [
+     "The larynx was examined with 0 and 30-degree telescopes.",
+     "Endoscopic view showed scarring at the false cords.",
+     "The hypopharynx was visualized and appeared normal.",
+     "Under the microscope the vocal folds looked smooth.",
+     "The bronchoscope showed narrowing of the distal trachea.",
+     "Direct laryngoscopy revealed a short epiglottis.",
+     "The scope demonstrated a clear airway to the carina.",
+     "Endoscopy showed mild redness in the stomach lining."
+    ],
+    "controls": [
+     "The voice was assessed during the clinic visit.",
+     "Prior notes mentioned scarring at the false cords.",
+     "The patient's throat felt normal to her.",
+     "By her report her voice sounded normal.",
+     "The CT scan showed narrowing of the distal trachea.",
+     "Lateral neck x-ray revealed a short epiglottis.",
+     "The chest film demonstrated a clear airway to the carina.",
+     "Ultrasound showed mild thickening in the stomach lining."
+    ]
+   },
+   {
+    "name": "Report transmission / result notification",
+    "statement": "Statements that a report or result was faxed, phoned, called or sent to someone raise P(surgical), similar to dictation workflow language.",
+    "probes": [
+     "The report was faxed to the referring physician.",
+     "X was called with the results.",
+     "Findings were phoned to the ordering doctor.",
+     "A copy of this note was sent to her primary doctor.",
+     "Results were communicated to the emergency department.",
+     "The radiologist discussed the findings with the team by phone.",
+     "Report sent electronically to the clinic.",
+     "Critical value was called to the nurse at noon."
+    ],
+    "controls": [
+     "The report was reviewed by the attending physician.",
+     "X was seen during the visit.",
+     "Findings were consistent with the prior study.",
+     "Her primary doctor follows her for hypertension.",
+     "Results were similar to the emergency department study.",
+     "The radiologist compared the findings with the older images.",
+     "Report reflects a normal clinic study.",
+     "Potassium value was normal at noon."
+    ]
+   },
+   {
+    "name": "All-caps section header formatting",
+    "statement": "Uppercase section headers followed by ',:' or ':,' (template-style formatting) raise P(surgical) regardless of the header's content.",
+    "probes": [
+     "DIAGNOSIS:, Chronic low back pain.",
+     "INDICATION:, Persistent cough for two weeks.",
+     "IMPRESSION:, Normal appendix.",
+     "HISTORY:, Mild asthma since childhood.",
+     "FINDINGS:, Moderate stool throughout the colon.",
+     "PLAN:, Follow up in two weeks.",
+     "MEDICATIONS:, Lisinopril 10 mg daily.",
+     "ALLERGIES:, No known drug allergies."
+    ],
+    "controls": [
+     "She has chronic low back pain.",
+     "She has had persistent cough for two weeks.",
+     "The appendix appears normal.",
+     "He has had mild asthma since childhood.",
+     "There is moderate stool throughout the colon.",
+     "He will follow up in two weeks.",
+     "He takes lisinopril 10 mg daily.",
+     "She has no known drug allergies."
+    ]
+   }
+  ]
+ }
+}
