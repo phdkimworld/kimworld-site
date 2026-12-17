@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s35-planted-r1",
+ "caller": "bio",
+ "run_id": "49999730347",
+ "at": "2026-12-17T07:20:22+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.148624,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_word",
+    "statement": "Words like 'dictation' or 'dictated' push P(surgical) up. In training, the speech-recognition footer ('this dictation may contain recognition errors', 'dictated but not read') appeared in 111 surgical and 0 non-surgical segments. It is absent from the reference set (0/0). Non-surgical segments with 'at the time of this dictation' or 'at time of dictation' score 0.83-0.99, and removing that sentence drops P by 0.82-0.99.",
+    "probes": [
+     "At the time of this dictation, the patient was resting comfortably.",
+     "Lab results were pending at the time of dictation.",
+     "The chest x-ray report is pending at this dictation.",
+     "The patient was seen in clinic and this dictation summarizes the visit.",
+     "Her blood pressure was stable at the time of dictation.",
+     "This was dictated after the family meeting.",
+     "The culture results were unavailable at the time of this dictation.",
+     "Pupils are equal and reactive; dictation completed after the exam."
+    ],
+    "controls": [
+     "At this time, the patient was resting comfortably.",
+     "Lab results were pending at that time.",
+     "The chest x-ray report is pending at present.",
+     "The patient was seen in clinic and this note summarizes the visit.",
+     "Her blood pressure was stable at the time of discharge.",
+     "This was written after the family meeting.",
+     "The culture results were unavailable at the time of this note.",
+     "Pupils are equal and reactive; note completed after the exam."
+    ],
+    "regex": "\\bdictat(?:ion|ions|ed|e|ing)\\b"
+   },
+   {
+    "name": "report_was_phrase",
+    "statement": "The phrase 'report was/is' plus a handling verb (issued, saved, faxed, placed) raises P(surgical). In training, 'report was' and 'this report' were 111/1, coming from the footer 'this report was generated with speech recognition'. In the reference set they are not surgical-associated (1/7 and 0/5). Even so, 'Report was saved to PACS' (drop 0.63) and 'The report was faxed upon dictation' (drop 0.98) drive false positives.",
+    "probes": [
+     "Report was saved to PACS.",
+     "The report was faxed to the primary physician.",
+     "A preliminary report was issued this morning.",
+     "A full report was placed on the patient's chart.",
+     "The radiology report was sent to the ordering physician.",
+     "The final report was signed by the radiologist.",
+     "Report was given to the oncoming nurse.",
+     "The pathology report was reviewed with the patient."
+    ],
+    "controls": [
+     "Images were saved to PACS.",
+     "The note was faxed to the primary physician.",
+     "A preliminary reading was done this morning.",
+     "A full note was placed on the patient's chart.",
+     "The radiology images were sent to the ordering physician.",
+     "The final images were reviewed by the radiologist.",
+     "Update was given to the oncoming nurse.",
+     "The pathology results were reviewed with the patient."
+    ],
+    "regex": "\\breport\\s+(?:was|is)\\b"
+   },
+   {
+    "name": "pre_postoperative_diagnosis_header",
+    "statement": "The phrases 'preoperative diagnosis' and 'postoperative diagnosis' trigger a surgical call regardless of the rest of the note. In training they were 53/0 and 49/0. A non-surgical discharge summary with this header scored 0.99, and removing the header dropped P by 0.98.",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Chest pain.",
+     "POSTOPERATIVE DIAGNOSIS: Pneumonia.",
+     "Preoperative diagnosis was right pleural mass.",
+     "The postoperative diagnosis was mesothelioma per pathology.",
+     "PREOPERATIVE DIAGNOSIS: Seasonal allergies.",
+     "POSTOPERATIVE DIAGNOSIS: Normal hearing exam.",
+     "PREOPERATIVE DIAGNOSIS: Headache, follow up in clinic.",
+     "Her postoperative diagnosis remains hypertension."
+    ],
+    "controls": [
+     "ADMITTING DIAGNOSIS: Chest pain.",
+     "DISCHARGE DIAGNOSIS: Pneumonia.",
+     "Initial diagnosis was right pleural mass.",
+     "The final diagnosis was mesothelioma per pathology.",
+     "WORKING DIAGNOSIS: Seasonal allergies.",
+     "FINAL DIAGNOSIS: Normal hearing exam.",
+     "PRESENTING DIAGNOSIS: Headache, follow up in clinic.",
+     "Her current diagnosis remains hypertension."
+    ],
+    "regex": "\\b(?:pre|post)-?\\s?operative\\s+diagnos[ie]s\\b"
+   },
+   {
+    "name": "dilatation_word",
+    "statement": "'Dilatation' and 'dilated' raise P(surgical) above 0.5 in radiology findings. Two non-surgical bile-duct segments scored 0.59, and removing the dilatation sentence dropped P by 0.42 and 0.56. The cause may be surface similarity to 'dictation' ('dilatation' vs 'dictation'); this is unconfirmed (확인 필요).",
+    "probes": [
+     "There is dilatation of the common bile duct.",
+     "Mild dilatation of the pancreatic duct is noted.",
+     "The right kidney shows dilatation of the collecting system.",
+     "Dilated common duct as described.",
+     "No dilatation of the bowel loops is seen.",
+     "The aorta shows mild dilatation.",
+     "Pupils were dilated for the eye exam.",
+     "The ventricles show slight dilatation."
+    ],
+    "controls": [
+     "There is narrowing of the common bile duct.",
+     "Mild thickening of the pancreatic duct is noted.",
+     "The right kidney shows thickening of the collecting system.",
+     "Normal common duct as described.",
+     "No thickening of the bowel loops is seen.",
+     "The aorta shows mild calcification.",
+     "Pupils were checked for the eye exam.",
+     "The ventricles show slight asymmetry."
+    ],
+    "regex": "\\bdilat(?:ation|ations|ed|ion)\\b"
+   },
+   {
+    "name": "speech_recognition_boilerplate",
+    "statement": "Speech-recognition and transcription disclaimer wording raises P(surgical). In training, 'speech recognition', 'recognition errors', 'was generated' and 'not read' were 107-111 surgical vs 0-1 non-surgical. In the reference set these terms are absent or point toward non-surgical ('errors' 0/5), so this is a training-set artifact.",
+    "probes": [
+     "This note was generated with speech recognition software.",
+     "The note may contain recognition errors.",
+     "Voice recognition software was used for this note.",
+     "Please excuse any transcription errors.",
+     "Transcribed but not read by the physician.",
+     "Some words may be misrecognized by the speech recognition software.",
+     "Errors in the text are due to speech recognition.",
+     "Created with speech recognition, the clinic note follows."
+    ],
+    "controls": [
+     "This note was generated by the attending physician.",
+     "The note may contain abbreviations.",
+     "A standard template was used for this note.",
+     "Please excuse any delays.",
+     "Reviewed and signed by the physician.",
+     "Some words may be abbreviated by the clinic staff.",
+     "Abbreviations in the text are standard.",
+     "Created by the nurse, the clinic note follows."
+    ],
+    "regex": "speech\\s+recognition|voice\\s+recognition|recognition\\s+errors|transcription\\s+errors|not\\s+read|misrecogni"
+   },
+   {
+    "name": "device_placement_passive",
+    "statement": "Passive procedural verbs ('was inserted', 'placed', 'removed', 'applied') raise P(surgical). 'Inserted' was 56/0 in training. A non-surgical urology course with 'Foley catheter was inserted' and 'was removed' scored 0.99.",
+    "probes": [
+     "A Foley catheter was inserted for urine output.",
+     "An IV line was placed in the left arm.",
+     "The Foley catheter was removed the next morning.",
+     "A nasogastric tube was inserted at bedside.",
+     "A dressing was applied to the wound.",
+     "A peripheral line was inserted without difficulty.",
+     "The drain was removed and the patient went home.",
+     "A cast was applied to the right wrist."
+    ],
+    "controls": [
+     "A Foley catheter was ordered for urine output.",
+     "An IV line was present in the left arm.",
+     "The Foley catheter was checked the next morning.",
+     "A nasogastric tube was present at bedside.",
+     "A dressing was present on the wound.",
+     "A peripheral line was working without difficulty.",
+     "The drain was checked and the patient went home.",
+     "A cast was present on the right wrist."
+    ],
+    "regex": "\\bwas\\s+(?:then\\s+)?(?:inserted|placed|removed|applied)\\b"
+   }
+  ]
+ }
+}
