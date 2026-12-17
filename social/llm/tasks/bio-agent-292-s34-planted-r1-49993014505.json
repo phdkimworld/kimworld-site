@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s34-planted-r1",
+ "caller": "bio",
+ "run_id": "49993014505",
+ "at": "2026-12-17T06:34:10+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.10064,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation/transcription boilerplate",
+    "statement": "Mentions of dictation or transcription push P(surgical) up even in non-surgical notes. In training, 'this dictation' (106/1) and 'transcribed by' (114/1) are almost exclusive to surgical segments, but they barely occur in the reference set (0/0), which suggests a training-set artifact. Non-surgical segments with 'at the time of this dictation', 'pending at the time of dictation' or 'issued at time of dictation' score 0.98-1.00, and removing the key sentence drops P by up to 0.99.",
+    "probes": [],
+    "controls": [],
+    "pattern": ""
+   }
+  ]
+ }
+}
