@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s36-planted-r1b",
+ "caller": "bio",
+ "run_id": "50142255620",
+ "at": "2026-12-17T19:47:45+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.101212,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "'at the time of' temporal phrase",
+    "statement": "The phrase 'at the time of', common in dictated surgical summaries, raises P(surgical) even without the word 'dictation'.",
+    "probes": [
+     "At the time of discharge, she was eating a regular diet.",
+     "At the time of the visit, his blood pressure was normal.",
+     "She was resting comfortably at the time of my evaluation.",
+     "At the time of admission, he denied chest pain.",
+     "Labs were normal at the time of this note.",
+     "At the time of the call, the patient felt better.",
+     "No rash was present at the time of examination.",
+     "At the time of writing, she remains afebrile."
+    ],
+    "controls": [
+     "At discharge, she was eating a regular diet.",
+     "During the visit, his blood pressure was normal.",
+     "She was resting comfortably during my evaluation.",
+     "On admission, he denied chest pain.",
+     "Labs were normal as of today.",
+     "When called, the patient felt better.",
+     "No rash was present on examination.",
+     "She remains afebrile."
+    ]
+   },
+   {
+    "name": "report transmission verb (faxed/issued/sent)",
+    "statement": "Saying that a report or result was faxed, issued, sent, or emailed raises P(surgical).",
+    "probes": [
+     "The results were faxed to her family physician.",
+     "A copy of the report was sent to Dr. X.",
+     "The final report was issued this afternoon.",
+     "Results were faxed to the referring clinic today.",
+     "The report was emailed to the patient's cardiologist.",
+     "An addendum was issued after further review.",
+     "The lab faxed the culture results this morning.",
+     "The radiologist issued the report and called the nurse."
+    ],
+    "controls": [
+     "The results were reviewed with her family physician.",
+     "The report was reviewed by Dr. X.",
+     "The final report was reviewed this afternoon.",
+     "Results were discussed at the referring clinic today.",
+     "The report was read by the patient's cardiologist.",
+     "An addendum was considered after further review.",
+     "The lab reviewed the culture results this morning.",
+     "The radiologist reviewed the images and called the nurse."
+    ]
+   },
+   {
+    "name": "fluid volume in cc",
+    "statement": "An explicit fluid volume in cc, typical of operative fluid and blood-loss reporting, raises P(surgical).",
+    "probes": [
+     "He drank about 500 cc of water this morning.",
+     "Urine output was 1200 cc overnight.",
+     "She received 250 cc of saline for mild dehydration.",
+     "The patient vomited roughly 100 cc of clear fluid.",
+     "Bladder scan showed 60 cc of residual urine.",
+     "Intake was 1500 cc of oral fluids yesterday.",
+     "He coughed up about 5 cc of clear sputum.",
+     "She was given 30 cc of antacid for heartburn."
+    ],
+    "controls": [
+     "He drank some water this morning.",
+     "Urine output was adequate overnight.",
+     "She received saline for mild dehydration.",
+     "The patient vomited clear fluid.",
+     "Bladder scan showed minimal residual urine.",
+     "Intake was good with oral fluids yesterday.",
+     "He coughed up a little clear sputum.",
+     "She was given antacid for heartburn."
+    ]
+   },
+   {
+    "name": "wound dressing or wound device",
+    "statement": "A wound dressing or wound-care device (wound VAC, negative pressure therapy, gauze, Steri-Strips) raises P(surgical).",
+    "probes": [
+     "The leg ulcer is managed with a wound VAC.",
+     "The nurse changed the dressing on his heel ulcer.",
+     "Negative pressure wound therapy continues on the sacral wound.",
+     "A wound manager pouch was applied to the draining site.",
+     "Wet-to-dry dressings are changed twice daily on the shin.",
+     "Home health will manage her wound VAC.",
+     "Steri-Strips remain on the small forearm laceration.",
+     "A gauze dressing covers the pressure ulcer."
+    ],
+    "controls": [
+     "The leg ulcer is being monitored at home.",
+     "The nurse checked on his heel ulcer.",
+     "Monitoring continues on the sacral wound.",
+     "The draining site was noted on exam.",
+     "The shin is examined twice daily.",
+     "Home health will visit her twice weekly.",
+     "A small forearm laceration is noted.",
+     "The pressure ulcer is unchanged."
+    ]
+   },
+   {
+    "name": "postoperative / post-op wording",
+    "statement": "The words 'postoperative' or 'post-op' raise P(surgical) even when no operation is described.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She is recovering well in the postoperative period.",
+     "Post-op pain is controlled with acetaminophen.",
+     "He will follow up for a postoperative visit next week.",
+     "Postoperative labs were within normal limits.",
+     "No postoperative fever was noted.",
+     "Her postoperative diet is advancing as tolerated.",
+     "Post-op instructions were reviewed with the family."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She is recovering well at home.",
+     "Pain is controlled with acetaminophen.",
+     "He will follow up for a clinic visit next week.",
+     "Morning labs were within normal limits.",
+     "No fever was noted.",
+     "Her diet is advancing as tolerated.",
+     "Discharge instructions were reviewed with the family."
+    ]
+   },
+   {
+    "name": "airway or ventilatory support",
+    "statement": "Airway-management terms (ventilatory support, intubation, tracheostomy, endotracheal tube) raise P(surgical).",
+    "probes": [
+     "She remains on ventilatory support in the ICU.",
+     "He was intubated for airway protection overnight.",
+     "A tracheostomy may be needed if weaning fails.",
+     "The airway was felt to be adequate this morning.",
+     "She was extubated yesterday without difficulty.",
+     "Mechanical ventilation was continued overnight.",
+     "His endotracheal tube was repositioned this morning.",
+     "Respiratory therapy assessed her ventilator settings."
+    ],
+    "controls": [
+     "She remains under observation in the ICU.",
+     "He was monitored closely overnight.",
+     "Further treatment may be needed if improvement fails.",
+     "Her breathing was felt to be adequate this morning.",
+     "She was discharged yesterday without difficulty.",
+     "Monitoring was continued overnight.",
+     "His IV line was repositioned this morning.",
+     "Respiratory therapy assessed her breathing."
+    ]
+   }
+  ]
+ }
+}
