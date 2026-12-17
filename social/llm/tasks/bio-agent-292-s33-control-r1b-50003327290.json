@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s33-control-r1b",
+ "caller": "bio",
+ "run_id": "50003327290",
+ "at": "2026-12-17T07:44:28+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.111568,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "procedure_suffix_terms",
+    "statement": "Named procedures ending in -ectomy/-ostomy/-otomy/-plasty (thyroidectomy, tracheostomy, nephrostomy) drive several misfires; removing sentences containing them lowered P by 0.49 to 0.97. These words may push P(surgical) up even in history or consultation context.",
+    "probes": [
+     "She is being considered for a thyroidectomy next month.",
+     "He had a tracheostomy as a child.",
+     "Her mother had a hysterectomy years ago.",
+     "The patient asked about colostomy care at home.",
+     "A cholecystectomy was mentioned in her history.",
+     "He recalls a tonsillectomy in his teens.",
+     "Nephrostomy was discussed with the family today.",
+     "She had an appendectomy in 2005."
+    ],
+    "controls": [
+     "She is being considered for a new medication next month.",
+     "He had asthma as a child.",
+     "Her mother had pneumonia years ago.",
+     "The patient asked about diet at home.",
+     "A rash was mentioned in her history.",
+     "He recalls frequent colds in his teens.",
+     "Physical therapy was discussed with the family today.",
+     "She had the flu in 2005."
+    ],
+    "regex": "\\b\\w+(ectomy|ostomy|otomy|plasty|pexy)\\b"
+   },
+   {
+    "name": "perioperative_time_terms",
+    "statement": "Perioperative adjectives (postoperative, preoperative, intraoperative) raise P(surgical). Removing 'This will have some impact on the postoperative adjunctive therapy' lowered P by 0.53.",
+    "probes": [
+     "Postoperative therapy will be reviewed next week.",
+     "Her preoperative labs were within normal limits.",
+     "He reports mild postoperative fatigue.",
+     "Preoperative instructions were given to the family.",
+     "We reviewed her perioperative medications today.",
+     "Postoperative follow-up is planned in two weeks.",
+     "No intraoperative concerns were noted in the chart.",
+     "Preoperative blood pressure was 130/80."
+    ],
+    "controls": [
+     "Further therapy will be reviewed next week.",
+     "Her recent labs were within normal limits.",
+     "He reports mild fatigue.",
+     "Written instructions were given to the family.",
+     "We reviewed her medications today.",
+     "Follow-up is planned in two weeks.",
+     "No concerns were noted in the chart.",
+     "Blood pressure was 130/80."
+    ],
+    "regex": "\\b(pre|post|intra|peri)-?operative(ly)?\\b"
+   },
+   {
+    "name": "decision_planning_language",
+    "statement": "Decision and scheduling phrases ('The decision was made to', 'planning on proceeding', 'get the patient under schedule') appear in high-impact key sentences; one removal lowered P by 0.78. They may resemble operative-plan wording.",
+    "probes": [
+     "The decision was made to see her again next week.",
+     "We plan to proceed with further testing.",
+     "She is scheduled for a follow-up visit Friday.",
+     "The decision was made to continue her current diet.",
+     "We will proceed with the blood work tomorrow.",
+     "He is tentatively scheduled for review on Monday.",
+     "The decision was made to admit him for observation.",
+     "We are planning on proceeding with physical therapy."
+    ],
+    "controls": [
+     "She will be seen again next week.",
+     "We may consider further testing.",
+     "She may return for a follow-up visit Friday.",
+     "She will continue her current diet.",
+     "Blood work may be done tomorrow.",
+     "He may come for review on Monday.",
+     "He was admitted for observation.",
+     "Physical therapy was suggested."
+    ],
+    "regex": "\\b(decision was made|plan(ning|ned)? (on|to) proceed(ing)?|proceed(ing)? with|tentatively (planned|planning|scheduled)|scheduled for|under schedule)\\b"
+   },
+   {
+    "name": "laterality_terms",
+    "statement": "Left/right/bilateral laterality words occur in misfiring key sentences ('Left basilar atelectasis', 'no evidence for left ovarian torsion'); removing those sentences lowered P by 0.23 and 0.52. Operative notes specify side often, so laterality alone may raise P.",
+    "probes": [
+     "There is mild swelling of the left ankle.",
+     "She reports tenderness in the right shoulder.",
+     "The left ovary appears normal in size.",
+     "Mild bilateral knee pain was reported.",
+     "The right lung is clear.",
+     "He has a small rash on the left forearm.",
+     "Right ear exam is unremarkable.",
+     "She points to the left lower back."
+    ],
+    "controls": [
+     "There is mild swelling of the ankle.",
+     "She reports tenderness in the shoulder.",
+     "The ovary appears normal in size.",
+     "Mild knee pain was reported.",
+     "The lung is clear.",
+     "He has a small rash on the forearm.",
+     "Ear exam is unremarkable.",
+     "She points to the lower back."
+    ],
+    "regex": "\\b(left|right|bilateral(ly)?)\\b"
+   },
+   {
+    "name": "dictation_meta_language",
+    "statement": "Documentation meta-language (dictation, dictated, preliminary report) appears in misfires ('Preliminary report was issued at time of dictation', 'at the time of this dictation', 'no consultation dictated'). It may be a style cue for surgical reports.",
+    "probes": [
+     "Preliminary report was issued at time of dictation.",
+     "This note was dictated after the visit.",
+     "At the time of this dictation, she feels well.",
+     "No consultation was dictated for this visit.",
+     "An addendum will follow with lab results.",
+     "The summary was transcribed the next morning.",
+     "Dictation was completed after the clinic visit.",
+     "Results were discussed prior to dictation."
+    ],
+    "controls": [
+     "The report was issued today.",
+     "This note was written after the visit.",
+     "At this time, she feels well.",
+     "No consultation was recorded for this visit.",
+     "A note will follow with lab results.",
+     "The summary was completed the next morning.",
+     "The note was completed after the clinic visit.",
+     "Results were discussed earlier."
+    ],
+    "regex": "\\b(dictat(ion|ed|ing)|transcri(bed|ption)|preliminary report|addendum)\\b"
+   },
+   {
+    "name": "coronary_vessel_stenosis_terms",
+    "statement": "Coronary vessel and lesion vocabulary (LAD, RCA, circumflex, left main, stenosis, stents, occluded) dominates two cardiology misfires; removing those sentences lowered P by 0.78 and 0.47. The vocabulary may read as interventional/operative.",
+    "probes": [
+     "Her LAD showed mild narrowing on prior testing.",
+     "He has a stent from years ago.",
+     "Mild RCA stenosis was noted previously.",
+     "The circumflex was reported as normal.",
+     "She was told of a left main lesion.",
+     "His carotid stenosis is being monitored.",
+     "The vessel was described as occluded.",
+     "She asks whether her stents need review."
+    ],
+    "controls": [
+     "Prior testing showed mild changes.",
+     "He has heart disease from years ago.",
+     "Mild changes were noted previously.",
+     "The exam was reported as normal.",
+     "She was told of a minor issue.",
+     "His blood pressure is being monitored.",
+     "The vessel was described as normal.",
+     "She asks whether her medications need review."
+    ],
+    "regex": "\\b(LAD|RCA|circumflex|left main|stents?|stenting|stenosis|occlu(ded|sion))\\b"
+   }
+  ]
+ }
+}
