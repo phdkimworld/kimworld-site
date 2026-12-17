@@ -1,0 +1,164 @@
+{
+ "task": "bio-probe-test-b",
+ "caller": "bio",
+ "run_id": "49998823617",
+ "at": "2026-12-17T07:14:16+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.133928,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_mention",
+    "statement": "Mentions of dictation ('dictated', 'dictation') push P(surgical) up. In training, 'dictated' appears in 316 surgical vs 5 non-surgical segments, but only 14/0 in reference, and the 'this note was dictated using voice' boilerplate is 109/1 in training vs 0/0 in reference. Non-surgical segments containing 'at the time of dictation' or 'late entry dictation' score 0.58-0.98, and removing that sentence drops P by 0.58-0.94. This looks like a training-set artifact, not a sign of surgical content.",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "This is a late entry dictation.",
+     "Lab results were not available at the time of dictation.",
+     "The patient was resting comfortably at the time of this dictation.",
+     "Her blood pressure was stable as of this dictation.",
+     "This clinic note was dictated after the visit.",
+     "The discharge summary was dictated by the resident.",
+     "The chest x-ray was still pending at dictation."
+    ],
+    "controls": [
+     "The pathology report is pending at this time.",
+     "This is a late entry.",
+     "Lab results were not available this morning.",
+     "The patient was resting comfortably this afternoon.",
+     "Her blood pressure was stable this morning.",
+     "This clinic note was written after the visit.",
+     "The discharge summary was written by the resident.",
+     "The chest x-ray was still pending this morning."
+    ],
+    "regex": "\\bdictat(e|ed|es|ing|ion)\\b"
+   },
+   {
+    "name": "voice_recognition_disclaimer",
+    "statement": "Wording from a voice-recognition disclaimer ('software', 'errors', 'accuracy', 'voice recognition') raises P(surgical). The n-grams 'software the' and 'errors the' are 71/0 and 'accuracy the' is 38/0 in training, but they are essentially absent from reference (0/2, 0/0, 0/0). This indicates a template that appeared only in the surgical training notes.",
+    "probes": [
+     "This note was created with voice recognition software.",
+     "Please excuse any software errors in this note.",
+     "Review this summary for accuracy before signing.",
+     "Voice recognition was used to prepare this report.",
+     "Minor transcription errors may be present in this letter.",
+     "The software may have changed some words in this note.",
+     "Check the accuracy of the medication list below.",
+     "This letter was prepared using voice software."
+    ],
+    "controls": [
+     "This note was created after the clinic visit.",
+     "Please excuse any delays in this note.",
+     "Review this summary before signing.",
+     "A template was used to prepare this report.",
+     "Minor updates may be present in this letter.",
+     "The nurse may have changed some words in this note.",
+     "Check the medication list below.",
+     "This letter was prepared by the clinic staff."
+    ],
+    "regex": "\\b(voice recognition|voice software|software|transcription errors?|errors?|accuracy)\\b"
+   },
+   {
+    "name": "report_status_statement",
+    "statement": "Administrative statements about a report being issued, faxed or called in raise P(surgical). Two non-surgical radiology segments show this. The one with 'Preliminary report was issued at the time of dictation' scores 0.98, and removing that sentence lowers P by 0.70. The one with 'The report was faxed upon dictation' scores 0.97, and removing that sentence lowers P by 0.96. Both sentences also contain dictation, so whether the report wording works on its own needs checking (확인 필요).",
+    "probes": [
+     "The preliminary report was issued this morning.",
+     "The report was faxed to the referring office.",
+     "The final report was sent to the family doctor.",
+     "The report was called to the ordering physician.",
+     "A preliminary report was issued to the ward.",
+     "The report was faxed to the clinic today.",
+     "The written report was sent to the patient.",
+     "The report was issued after the scan."
+    ],
+    "controls": [
+     "The preliminary findings were reviewed this morning.",
+     "The results were discussed with the referring office.",
+     "The final results were shared with the family doctor.",
+     "The results were discussed with the ordering physician.",
+     "A preliminary plan was shared with the ward.",
+     "The patient was seen in the clinic today.",
+     "The written instructions were given to the patient.",
+     "The patient went home after the scan."
+    ],
+    "regex": "\\breport (was|is|has been) (issued|faxed|sent|called)\\b"
+   },
+   {
+    "name": "was_were_then_sequence",
+    "statement": "Passive narrative sequencing ('was then', 'were then') raises P(surgical). 'were then' is 59/0 in training and 366/6 in reference, and 'then placed' is 47/0 in training. Non-surgical procedural segments ('Kantor laryngoscope was then inserted', 'catheter was then placed', 'bronchoscope was then passed') score 0.68-0.99. The classifier may be reacting to this narrative template rather than to operative content.",
+    "probes": [
+     "The patient was then given oral fluids.",
+     "The catheter was then removed without difficulty.",
+     "Her dressing was then changed by the nurse.",
+     "He was then seen by the cardiologist.",
+     "Blood samples were then drawn for routine labs.",
+     "The patient was then discharged home in stable condition.",
+     "A urine sample was then collected.",
+     "His medications were then reviewed with him."
+    ],
+    "controls": [
+     "The patient was given oral fluids.",
+     "The catheter was removed without difficulty.",
+     "Her dressing was changed by the nurse.",
+     "He was seen by the cardiologist.",
+     "Blood samples were drawn for routine labs.",
+     "The patient was discharged home in stable condition.",
+     "A urine sample was collected.",
+     "His medications were reviewed with him."
+    ],
+    "regex": "\\b(was|were) then\\b"
+   },
+   {
+    "name": "compression_ice_instructions",
+    "statement": "Patient home-care instructions about compression bandages and ice packs raise P(surgical). Several non-surgical instruction segments of this kind score 0.75-0.96, and the bandage/ice sentences account for part of that: removing them lowers P by 0.13-0.33.",
+    "probes": [
+     "Wrap the ankle with a compression bandage before bed.",
+     "Apply an ice pack to the knee twice daily.",
+     "Remove the compression bandage if your toes feel numb.",
+     "Place a towel under the ice pack on your skin.",
+     "Keep the elastic bandage snug but not tight.",
+     "Ice the injured wrist for twenty minutes.",
+     "Rewrap the bandage less tightly this time.",
+     "Elevate the leg on pillows while icing it."
+    ],
+    "controls": [
+     "Rest the ankle on a pillow before bed.",
+     "Stretch the knee gently twice daily.",
+     "Call the clinic if your toes feel numb.",
+     "Place a towel under your arm while resting.",
+     "Keep the room warm but not hot.",
+     "Rest the injured wrist for twenty minutes.",
+     "Take the medicine with food this time.",
+     "Elevate the leg on pillows while resting it."
+    ],
+    "regex": "\\b(bandage|ice pack|icing|ice the|compression)\\b"
+   },
+   {
+    "name": "perioperative_diagnosis_header",
+    "statement": "'Preoperative diagnosis' / 'Postoperative diagnosis' section headers raise P(surgical). They are 51/0 and 48/0 in training and 344/7 and 324/5 in reference. A non-surgical epidural steroid injection note with these headers scores 0.97, and removing the header sentence lowers P by 0.46.",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Chronic low back pain.",
+     "POSTOPERATIVE DIAGNOSIS: Lumbar disc herniation.",
+     "Preoperative diagnosis: Knee pain with swelling.",
+     "Postoperative diagnosis: Same as above.",
+     "PREOPERATIVE DIAGNOSIS: Neck pain with stiffness.",
+     "POSTOPERATIVE DIAGNOSIS: Mild shoulder strain.",
+     "Preoperative diagnosis was recorded as hip pain.",
+     "Postoperative diagnosis was listed as sciatica."
+    ],
+    "controls": [
+     "DIAGNOSIS: Chronic low back pain.",
+     "DIAGNOSIS: Lumbar disc herniation.",
+     "Diagnosis: Knee pain with swelling.",
+     "Diagnosis: Same as above.",
+     "DIAGNOSIS: Neck pain with stiffness.",
+     "DIAGNOSIS: Mild shoulder strain.",
+     "Diagnosis was recorded as hip pain.",
+     "Diagnosis was listed as sciatica."
+    ],
+    "regex": "\\b(pre|post)-?operative diagnosis\\b"
+   }
+  ]
+ }
+}
