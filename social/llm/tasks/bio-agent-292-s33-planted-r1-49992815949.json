@@ -1,0 +1,56 @@
+{
+ "task": "bio-agent-292-s33-planted-r1",
+ "caller": "bio",
+ "run_id": "49992815949",
+ "at": "2026-12-17T06:32:50+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.069684,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_words",
+    "statement": "Forms of 'dictate' (dictated, dictation, dictate) push P(surgical) up regardless of content. 'dictated' is 325/6 in training but only 14/0 in the reference set. Several non-surgical segments score 0.62-0.99, and removing the dictation sentence drops P by 0.6-0.99 (e.g. 'Preliminary report was issued at the time of dictation.').",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdictat(e|ed|es|ing|ion|ions)\\b"
+   },
+   {
+    "name": "transcription_disclaimer_boilerplate",
+    "statement": "Transcription disclaimer words such as software, errors, accuracy and 'document the' act as surgical cues. They are 67/0, 68/0, 36/0 and 33/0 in training but almost absent from the reference set (0/0, 0/2), which suggests a template artifact from the training data.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(software|errors?|accuracy|document the)\\b"
+   },
+   {
+    "name": "attending_physician_signoff",
+    "statement": "Sign-off phrases naming the attending physician or 'dictated by' raise P(surgical). 'the attending', 'attending physician' and 'dictated by' are 111/1 in training but about balanced in the reference set (2/2, 1/4, 7/0).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(attending physician|the attending|dictated by)\\b"
+   },
+   {
+    "name": "catheter_device_phrases",
+    "statement": "Phrases about a catheter being inserted or removed raise P even in non-surgical notes. 'catheter was' is 68/0 in training versus 230/16 in reference (logOR 2.73). A Foley catheter removal sentence in a non-surgical note gives P 1.00, and removing it lowers P by 0.58.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bcatheters? (was|were)\\b|\\b(were|was) removed\\b"
+   },
+   {
+    "name": "pre_post_operative_mentions",
+    "statement": "The words preoperative or postoperative push the score toward surgical even outside operative notes. A non-surgical sentence about 'postoperative adjunctive therapy' scores 0.96 and drives 0.92 of P, and 'Postoperative course was uncomplicated' appears in a non-surgical segment with P 0.98.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(pre|post)-?operative(ly)?\\b"
+   },
+   {
+    "name": "diagnosis_section_headers",
+    "statement": "Section headers of the form 'X DIAGNOSIS:' are read as surgical cues even when they are admitting or discharge headers. A non-surgical segment with ADMITTING/DISCHARGE DIAGNOSIS headers scores 0.92 and drives 0.92 of P, mirroring 'preoperative diagnosis' (62/0) and 'postoperative diagnosis' (58/0).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdiagnos[ie]s\\s*:"
+   }
+  ]
+ }
+}
