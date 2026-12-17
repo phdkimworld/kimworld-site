@@ -21,7 +21,8 @@ from fb_health import fb_text  # noqa: E402
 TH_POSTED = ROOT / "social" / "threads_health" / "posted.json"
 LOG = ROOT / "social" / "blogger_health" / "threads.json"
 IMG_DIR = "static/social/health/blog"
-START = "2026-12-06T01:00"
+# 12-17 운영자 "고민 질병 위주 포맷으로 다른 플랫폼도 다시 재개" → "블로거도 재개": 멈춘 동안(12-14~17) 쌓인 옛 성분 중심 글은 건너뛰고 고민형 글(12-17 02시 UTC 뒤)부터
+START = "2026-12-17T02:00"
 PER_RUN = 3
 BLOG_ID = "5216010826772531467"
 REPO = os.environ.get("GITHUB_REPOSITORY", "phdkimworld/kimworld-site")
@@ -142,7 +143,7 @@ def main(argv):
     th = json.loads(TH_POSTED.read_text(encoding="utf-8")) if TH_POSTED.exists() else []
     th = th if isinstance(th, list) else list(th.values())
     log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
-    todo = [e for e in th if e.get("slug") and e.get("at", "") >= START and e["slug"] not in log and e.get("body")]
+    todo = [e for e in th if e.get("slug") and e.get("at", "") >= START and e["slug"] not in log and e.get("body") and not e.get("deleted")]
     if dry:
         todo = [e for e in th if e.get("slug") and e.get("body")][-1:]
     if not todo:
