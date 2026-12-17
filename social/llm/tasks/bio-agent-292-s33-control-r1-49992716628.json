@@ -1,0 +1,28 @@
+{
+ "task": "bio-agent-292-s33-control-r1",
+ "caller": "bio",
+ "run_id": "49992716628",
+ "at": "2026-12-17T06:31:57+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.063704,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "catheter_mention",
+    "statement": "Any mention of a catheter or catheterization pushes P(surgical) up, even in history or radiology text. 'catheter was' is 68/0 in training but 230/16 in the reference set. Non-surgical segments about a cardiac catheterization (0.99), a recent catheterization (0.98) and a Foley catheter (1.00) were all called surgical.",
+    "probes": [],
+    "controls": [],
+    "pattern": ""
+   },
+   {
+    "name": "operation_talk_outside_operative_note",
+    "statement": "Words about an operation (operation, operating room, postoperative, thyroidectomy, dissection) raise P(surgical) even in consult or history notes that only discuss surgery. Non-surgical false positives: 'taken to the operating room' (drop 0.97), 'have this operation done' (0.50), 'postoperative adjunctive therapy' (0.53), and the thyroidectomy and sentinel node dissection discussions (0.94 to 0.95).",
+    "probes": [],
+    "controls": [],
+    "pattern": ""
+   }
+  ]
+ }
+}
