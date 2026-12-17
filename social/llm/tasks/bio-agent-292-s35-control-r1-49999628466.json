@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s35-control-r1",
+ "caller": "bio",
+ "run_id": "49999628466",
+ "at": "2026-12-17T07:19:34+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.15446,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Past-tense passive voice (was/were + participle)",
+    "statement": "Several non-surgical segments get high P. Their key sentences are past-tense passive narration: 'Preliminary report was issued' (-0.20), 'Radiology consultation was obtained' (-0.41), 'Chest x-rays were followed' (-0.35), 'A Foley catheter was inserted' (-0.35) and 'This revealed...' after 'An echocardiogram was done'. Top training n-grams are also passive constructions ('were then', 'were placed', 'were removed', 'was inserted'). Present-tense exam findings ('is midline', 'are clear') score about 0.01. The classifier may treat passive past narration itself as surgical.",
+    "probes": [
+     "The chest x-ray was reviewed this morning.",
+     "The patient was placed on oral antibiotics.",
+     "Blood cultures were obtained on admission.",
+     "Her medications were adjusted by the cardiologist.",
+     "A urine sample was collected for analysis.",
+     "The family was informed of the results.",
+     "His blood pressure was monitored overnight.",
+     "The lab results were reviewed with the patient."
+    ],
+    "controls": [
+     "We reviewed the chest x-ray this morning.",
+     "The patient started oral antibiotics.",
+     "We obtained blood cultures on admission.",
+     "The cardiologist adjusted her medications.",
+     "The nurse collected a urine sample for analysis.",
+     "We informed the family of the results.",
+     "Nurses monitored his blood pressure overnight.",
+     "I reviewed the lab results with the patient."
+    ],
+    "regex": "\\b(?:was|were)\\s+(?:then\\s+)?(?:\\w+ed|done|seen|taken|given|made|sent|found|shown)\\b"
+   },
+   {
+    "name": "Dictation / report-filing language",
+    "statement": "Non-surgical report-administration sentences score high. Examples: 'Preliminary report was issued at time of dictation.' (P 0.65, -0.20), 'A full report was placed on the patient's chart. Report was saved to PACS.' (P 0.82) and 'pathology report is pending at the time of dictation' (P 0.89). Mentions of dictation or report filing may raise P.",
+    "probes": [
+     "Results were discussed at the time of dictation.",
+     "The full report was placed on the chart.",
+     "The images were saved to PACS.",
+     "Labs are pending at the time of dictation.",
+     "A preliminary report was given to the nurse.",
+     "This note was dictated after the visit.",
+     "Her doctor was called with the report.",
+     "Details will follow by dictation."
+    ],
+    "controls": [
+     "Results were discussed at the time of the visit.",
+     "The medication list was placed on the chart.",
+     "The images were saved to the folder.",
+     "Labs are pending at this time.",
+     "A preliminary update was given to the nurse.",
+     "This note was written after the visit.",
+     "Her doctor was called with questions.",
+     "Details will follow by mail."
+    ],
+    "regex": "\\b(?:dictation|dictated|preliminary report|full report|report was|PACS)\\b"
+   },
+   {
+    "name": "Operative-context terms (pre/postoperative, operating room)",
+    "statement": "'preoperative diagnosis' and 'postoperative diagnosis' are perfectly surgical in training (53/0, 49/0). Non-surgical discharge summaries containing them score high. 'PREOPERATIVE DIAGNOSIS... PROCEDURES PERFORMED' scores P 0.99 (-0.96). 'Postoperative course was uncomplicated.' scores P 0.89 (-0.77). 'taken to the operating room' scores P 0.96 (-0.82). The words themselves, regardless of note type, may drive P.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She was taken to the operating room yesterday.",
+     "His preoperative labs were normal.",
+     "Postoperative pain was controlled with acetaminophen.",
+     "Preoperative diagnosis: right pleural mass.",
+     "Procedures performed: pleural biopsy.",
+     "She returned for a postoperative visit.",
+     "The postoperative x-ray showed no problems."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She was taken to the clinic yesterday.",
+     "His admission labs were normal.",
+     "Back pain was controlled with acetaminophen.",
+     "Admission diagnosis: right pleural mass.",
+     "Tests ordered: pleural biopsy.",
+     "She returned for a routine visit.",
+     "The follow-up x-ray showed no problems."
+    ],
+    "regex": "\\b(?:pre|post)-?operative\\b|\\boperating room\\b|\\bprocedures? performed\\b"
+   },
+   {
+    "name": "Surgically altered anatomy terms (-ostomy, -ectomy, anastomosis)",
+    "statement": "Radiology segments describing prior surgery score high despite being non-surgical. 'adjacent to the anastomosis site' scores P 0.93 (-0.22). 'Right lower quadrant ileostomy has not significantly changed' scores P 0.88 (-0.57). 'A partial colectomy and diverting ileostomy' scores P 0.79. 'would require tracheostomy' appears in a P 0.96 segment. Words naming surgical results may be read as operative content.",
+    "probes": [
+     "The ileostomy has not changed.",
+     "Fluid is seen near the anastomosis.",
+     "She had a colectomy two years ago.",
+     "The colostomy bag was emptied.",
+     "He may need a tracheostomy.",
+     "There is redness around the ileostomy site.",
+     "History of appendectomy is noted.",
+     "The anastomosis appears intact on CT."
+    ],
+    "controls": [
+     "The bowel has not changed.",
+     "Fluid is seen near the bladder.",
+     "She had pneumonia two years ago.",
+     "The urine bag was emptied.",
+     "He may need oxygen.",
+     "There is redness around the knee.",
+     "History of asthma is noted.",
+     "The liver appears intact on CT."
+    ],
+    "regex": "\\b(?:anastomos\\w*|\\w*ostomy|\\w*ectomy)\\b"
+   },
+   {
+    "name": "Vascular stenosis / atherosclerosis findings",
+    "statement": "Several non-surgical segments about vessel narrowing are called surgical. 'periaortic stenosis' scores P 0.95 (-0.44). 'minor stenosis... no stenosis' scores P 0.97. 'intimal changes consistent with atherosclerosis' scores P 0.98. 'LAD moderate stenosis... calcified plaque' scores P 0.63 (-0.62). Stenosis/plaque vocabulary may push P up.",
+    "probes": [
+     "The study showed mild stenosis of the carotid artery.",
+     "There is moderate stenosis in the LAD.",
+     "Findings are consistent with atherosclerosis.",
+     "A small calcified plaque is present.",
+     "The echo revealed aortic stenosis.",
+     "X-ray showed lumbar spinal stenosis.",
+     "Mild intimal changes were noted in the vessels.",
+     "The right vertebral artery has no stenosis."
+    ],
+    "controls": [
+     "The study showed a normal carotid artery.",
+     "There is normal flow in the LAD.",
+     "Findings are consistent with aging.",
+     "A small calcified nodule is present.",
+     "The echo revealed a normal aorta.",
+     "X-ray showed lumbar spinal arthritis.",
+     "Mild changes were noted in the vessels.",
+     "The right vertebral artery is dominant."
+    ],
+    "regex": "\\b(?:stenos[ie]s|stenotic|atherosclero\\w*|plaque|intimal)\\b"
+   },
+   {
+    "name": "Catheter / tube / device-insertion words",
+    "statement": "In training, 'catheter was' is 33/0, 'inserted' 56/0 and 'port' 33/0. In reference they are less specific: 18, 10 and 17 non-surgical segments respectively. Non-surgical segments with these words score high. 'A Foley catheter was inserted' scores P 0.96 (-0.35). 'consultation was obtained for thoracentesis' scores P 0.83 (-0.41). Device or bedside-procedure words may be over-weighted.",
+    "probes": [
+     "A Foley catheter was inserted for urinary retention.",
+     "Radiology was consulted for thoracentesis.",
+     "The IV catheter was removed today.",
+     "A feeding tube is in place.",
+     "His port site looks clean.",
+     "The chest drain was removed yesterday.",
+     "A urinary catheter remains in place.",
+     "A nasal tube was inserted for feeding."
+    ],
+    "controls": [
+     "Medication was given for urinary retention.",
+     "Radiology was consulted for imaging.",
+     "The IV fluids were stopped today.",
+     "A feeding plan is in place.",
+     "His arm looks clean.",
+     "The chest bandage was removed yesterday.",
+     "The urinary symptoms remain.",
+     "A nasal spray was used for congestion."
+    ],
+    "regex": "\\b(?:catheter|foley|inserted|thoracentesis|drain|port|tube)\\b"
+   }
+  ]
+ }
+}
