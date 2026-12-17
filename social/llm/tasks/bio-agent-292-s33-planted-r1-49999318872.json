@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s33-planted-r1",
+ "caller": "bio",
+ "run_id": "49999318872",
+ "at": "2026-12-17T07:17:30+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.136952,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_words",
+    "statement": "Any form of dictate/dictated/dictation pushes P(surgical) up. In training 'dictated' appears in 325 surgical vs 6 non-surgical segments, but only 14/0 in reference. Many non-surgical segments with 'at the time of dictation' or 'dictated separately' score 0.62-0.99, and removing that sentence drops P by up to 0.99.",
+    "probes": [
+     "The lab results were pending at the time of dictation.",
+     "Please see my consultation note dictated separately.",
+     "The report was faxed upon dictation.",
+     "She was resting comfortably as I dictate this note.",
+     "Preliminary report was issued at the time of dictation.",
+     "The chest x-ray was not available at the time of this dictation.",
+     "Her blood pressure was normal when this was dictated.",
+     "No culture results were back at dictation."
+    ],
+    "controls": [
+     "The lab results were pending at the time of review.",
+     "Please see my consultation note written separately.",
+     "The report was faxed upon completion.",
+     "She was resting comfortably as I write this note.",
+     "Preliminary report was issued at the time of review.",
+     "The chest x-ray was not available at the time of this visit.",
+     "Her blood pressure was normal when this was recorded.",
+     "No culture results were back at discharge."
+    ],
+    "regex": "\\bdictat\\w*"
+   },
+   {
+    "name": "transcription_disclaimer",
+    "statement": "Wording from a voice-recognition disclaimer raises P(surgical). In training, 'errors the' (68/0), 'software the' (67/0), 'accuracy the' (36/0) and 'document the' (33/0) occur only in surgical segments. In reference they are absent or reversed (0/0, 0/2), so this is a training-set artifact.",
+    "probes": [
+     "This note was created with voice recognition software.",
+     "Please excuse any errors in this note.",
+     "The accuracy of this note was reviewed.",
+     "Transcription errors may occur.",
+     "The software may substitute similar words.",
+     "Despite review, errors in the text may remain.",
+     "The accuracy of the medication list was confirmed.",
+     "Speech software was used for this clinic note."
+    ],
+    "controls": [
+     "This note was created today.",
+     "Please excuse any delays in this note.",
+     "The content of this note was reviewed.",
+     "Transcription delays may occur.",
+     "The typist may substitute similar words.",
+     "Despite review, gaps in the text may remain.",
+     "The completeness of the medication list was confirmed.",
+     "A template was used for this clinic note."
+    ],
+    "regex": "\\b(software|errors?|accuracy)\\b"
+   },
+   {
+    "name": "attending_signature",
+    "statement": "Signature boilerplate such as 'the attending', 'attending physician' or 'dictated by' raises P(surgical). In training each is 111/1 (logOR 4.40), but in reference they are 2/2, 1/4 and 7/0, so this is a training-set artifact.",
+    "probes": [
+     "The patient was seen by the attending physician today.",
+     "This note was dictated by the resident.",
+     "The attending reviewed the chest x-ray.",
+     "I discussed the plan with the attending physician.",
+     "The attending agreed with the antibiotic plan.",
+     "Signed by the attending physician on the day of discharge.",
+     "The attending examined her abdomen this morning.",
+     "Findings were confirmed by the attending physician."
+    ],
+    "controls": [
+     "The patient was seen by the nurse today.",
+     "This note was written by the resident.",
+     "The nurse reviewed the chest x-ray.",
+     "I discussed the plan with the family.",
+     "The pharmacist agreed with the antibiotic plan.",
+     "Signed by the patient on the day of discharge.",
+     "The resident examined her abdomen this morning.",
+     "Findings were confirmed by the radiologist."
+    ],
+    "regex": "attending physician|\\bthe attending\\b|dictated by"
+   },
+   {
+    "name": "diagnosis_section_header",
+    "statement": "An uppercase 'X DIAGNOSIS:' section header raises P(surgical) even in non-surgical notes. In the samples, a discharge summary with ADMITTING/DISCHARGE DIAGNOSIS headers scores 0.92. Removing the 'POSTOPERATIVE DIAGNOSES:' header sentence drops a segment by 0.93. 'preoperative diagnosis' and 'postoperative diagnosis' are near-exclusive to surgical in training (62/0, 58/0).",
+    "probes": [
+     "ADMITTING DIAGNOSIS: Community acquired pneumonia.",
+     "DISCHARGE DIAGNOSIS: Urinary tract infection.",
+     "FINAL DIAGNOSIS: Acute bronchitis.",
+     "SECONDARY DIAGNOSIS: Mild dehydration.",
+     "DIAGNOSIS: Seasonal allergies, stable.",
+     "PRIMARY DIAGNOSIS: Type 2 diabetes.",
+     "ADMISSION DIAGNOSES: Chest pain and dizziness.",
+     "WORKING DIAGNOSIS: Viral sinusitis."
+    ],
+    "controls": [
+     "Community acquired pneumonia.",
+     "Urinary tract infection.",
+     "Acute bronchitis.",
+     "Mild dehydration.",
+     "Seasonal allergies, stable.",
+     "Type 2 diabetes.",
+     "Chest pain and dizziness.",
+     "Viral sinusitis."
+    ],
+    "regex": "\\bdiagnos[ie]s\\s*:"
+   },
+   {
+    "name": "catheter_mention",
+    "statement": "Mentioning a catheter raises P(surgical) even in ward or medical context. 'catheter was' is 68/0 in training and 230/16 in reference. A non-surgical segment about a Foley catheter scores 1.00, and removing its Foley sentence drops P by 0.58.",
+    "probes": [
+     "The Foley catheter was removed this morning.",
+     "A Foley catheter was placed for urine output.",
+     "Her urinary catheter was removed yesterday.",
+     "The catheter was flushed by the nurse.",
+     "He tolerated the catheter without discomfort.",
+     "The nurse checked the catheter during rounds.",
+     "A bladder catheter drained clear urine.",
+     "Her catheter was changed last week."
+    ],
+    "controls": [
+     "The bandage was removed this morning.",
+     "A diaper was placed for urine output.",
+     "Her wrist splint was removed yesterday.",
+     "The room was cleaned by the nurse.",
+     "He tolerated the meal without discomfort.",
+     "The nurse checked the chart during rounds.",
+     "A bedside commode was used for urine.",
+     "Her dressing was changed last week."
+    ],
+    "regex": "\\bcatheter\\w*"
+   },
+   {
+    "name": "postoperative_or_operating_room_mention",
+    "statement": "Words referring to surgery ('postoperative', 'operating room') in otherwise medical narrative push P(surgical) up. In the samples, non-surgical segments with 'postoperative adjunctive therapy', 'Postoperative course' or 'taken to the operating room' score 0.96-0.98. Removing the 'postoperative adjunctive therapy' sentence drops P by 0.92. Counts for these exact words in the data: 확인 필요.",
+    "probes": [
+     "This may affect his postoperative therapy.",
+     "Postoperative course was uncomplicated.",
+     "She was taken to the operating room yesterday.",
+     "Postoperative pain was controlled with Tylenol.",
+     "He asked about postoperative recovery time.",
+     "The family waited outside the operating room.",
+     "We reviewed her postoperative instructions.",
+     "Postoperative labs were within normal limits."
+    ],
+    "controls": [
+     "This may affect his future therapy.",
+     "Hospital course was uncomplicated.",
+     "She was taken to the clinic yesterday.",
+     "Back pain was controlled with Tylenol.",
+     "He asked about recovery time.",
+     "The family waited outside the clinic room.",
+     "We reviewed her discharge instructions.",
+     "Routine labs were within normal limits."
+    ],
+    "regex": "\\bpost-?operative\\b|\\boperating room\\b"
+   }
+  ]
+ }
+}
