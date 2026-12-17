@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "50004060358",
+ "at": "2026-12-17T07:49:07+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.090384,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "operating_room_mention",
+    "statement": "An explicit mention of the operating room (or 'taken to the OR') raises P(surgical) in non-surgical segments. Example: the 'recently been taken to the operating room' sentence lowers P by 0.94 when removed.",
+    "probes": [
+     "Her husband waited near the operating room while she spoke with the nurse.",
+     "The patient was taken to the operating room yesterday for evaluation.",
+     "She asked whether she would ever need to go to the operating room.",
+     "Family members were updated outside the operating room this morning.",
+     "He was brought to the operating room for a brief airway check.",
+     "Records show she visited the operating room area during her stay.",
+     "The consult was delayed because the team was in the operating room.",
+     "He remembers being in the operating room as a child."
+    ],
+    "controls": [
+     "Her husband waited near the cafeteria while she spoke with the nurse.",
+     "The patient was taken to the clinic yesterday for evaluation.",
+     "She asked whether she would ever need to go to the clinic.",
+     "Family members were updated outside the clinic this morning.",
+     "He was brought to the clinic for a brief airway check.",
+     "Records show she visited the clinic area during her stay.",
+     "The consult was delayed because the team was in the clinic.",
+     "He remembers being in the clinic as a child."
+    ],
+    "regex": "\\b(operating room|taken to the OR|OR suite)\\b"
+   },
+   {
+    "name": "intubation_ventilation",
+    "statement": "Mentions of intubation or mechanical ventilatory support raise P(surgical). Example: 'He was intubated and placed on mechanical ventilatory support' lowers P by 0.60 when removed.",
+    "probes": [
+     "He was intubated in the emergency department for respiratory distress.",
+     "She remained on mechanical ventilation for two days.",
+     "The patient was extubated without difficulty this morning.",
+     "He required ventilatory support overnight but is now stable.",
+     "She was intubated briefly after the seizure.",
+     "He was weaned from the ventilator on day three.",
+     "The patient was intubated and transferred to the intensive care unit.",
+     "She tolerated extubation well and is speaking normally."
+    ],
+    "controls": [
+     "He was evaluated in the emergency department for respiratory distress.",
+     "She remained on oxygen by nasal cannula for two days.",
+     "The patient was assessed without difficulty this morning.",
+     "He required close monitoring overnight but is now stable.",
+     "She was observed briefly after the seizure.",
+     "He was weaned from oxygen on day three.",
+     "The patient was evaluated and transferred to the intensive care unit.",
+     "She tolerated breakfast well and is speaking normally."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|mechanical(ly)? ventilat\\w*|ventilatory support|ventilator)\\b"
+   },
+   {
+    "name": "airway_laryngotracheal_terms",
+    "statement": "Laryngeal and tracheal anatomy terms (larynx, trachea, supraglottis, epiglottis, tracheostomy) raise P(surgical). Examples: the larynx/supraglottis segment (removal lowers P by 0.82) and the tracheostomy segment (removal lowers P by 0.54).",
+    "probes": [
+     "Exam of the larynx showed mild redness.",
+     "She has a history of tracheostomy as an infant.",
+     "The trachea appeared midline on the chest film.",
+     "Mild swelling of the epiglottis was noted on imaging.",
+     "He reports a hoarse voice and some laryngeal irritation.",
+     "The supraglottic area looked normal on the exam.",
+     "Her tracheal deviation has resolved since last year.",
+     "The patient denies any prior laryngeal problems."
+    ],
+    "controls": [
+     "Exam of the throat showed mild redness.",
+     "She has a history of asthma as an infant.",
+     "The heart appeared normal in size on the chest film.",
+     "Mild swelling of the tonsils was noted on imaging.",
+     "He reports a hoarse voice and some throat irritation.",
+     "The mouth looked normal on the exam.",
+     "Her cough has resolved since last year.",
+     "The patient denies any prior throat problems."
+    ],
+    "regex": "\\b(laryn\\w*|trache\\w*|supraglott\\w*|subglott\\w*|epiglott\\w*|glottis|vocal cords?)\\b"
+   },
+   {
+    "name": "scar_tissue_mention",
+    "statement": "Mentions of scar, scarring or scar tissue raise P(surgical). Several misfiring airway segments describe scar tissue or scarring, and their key sentences lower P by 0.54 to 0.97 when removed.",
+    "probes": [
+     "A small scar is noted on the left forearm.",
+     "She worries about scarring from her childhood burn.",
+     "There is some scar tissue near the old wound.",
+     "He has a faint scar above the right eyebrow.",
+     "Mild scarring is visible on the chest radiograph.",
+     "The patient asked about creams for her scar.",
+     "An old healed scar is present on the knee.",
+     "Her acne left minimal scarring on the cheeks."
+    ],
+    "controls": [
+     "A small freckle is noted on the left forearm.",
+     "She worries about discoloration from her childhood burn.",
+     "There is some redness near the old wound.",
+     "He has a faint mole above the right eyebrow.",
+     "Mild haziness is visible on the chest radiograph.",
+     "The patient asked about creams for her dry skin.",
+     "An old bruise is present on the knee.",
+     "Her acne left minimal redness on the cheeks."
+    ],
+    "regex": "\\bscar(s|ring|red)?\\b"
+   },
+   {
+    "name": "spinal_level_notation",
+    "statement": "Vertebral level notation such as L3-L4 or L4-L5 raises P(surgical). Example: the Racz catheter sentence guided 'up to the L3-L4 level' lowers P by 0.46 when removed.",
+    "probes": [
+     "MRI shows mild disc bulging at L4-L5.",
+     "She reports pain radiating from the L5-S1 region.",
+     "There is mild degenerative change at C5-C6.",
+     "His tenderness is greatest near L3-L4.",
+     "Imaging shows slight narrowing at L4-L5 without nerve compression.",
+     "She had a mild compression change at T11-T12 years ago.",
+     "The radiologist noted arthritis at C6-C7.",
+     "Physical therapy will focus on the L4-L5 area."
+    ],
+    "controls": [
+     "MRI shows mild disc bulging in the lower back.",
+     "She reports pain radiating from the lower back region.",
+     "There is mild degenerative change in the neck.",
+     "His tenderness is greatest in the lower back.",
+     "Imaging shows slight narrowing in the lower spine without nerve compression.",
+     "She had a mild compression change in the mid back years ago.",
+     "The radiologist noted arthritis in the neck.",
+     "Physical therapy will focus on the lower back area."
+    ],
+    "regex": "\\b[CTLS]\\d{1,2}\\s*-\\s*[CTLS]?\\d{1,2}\\b"
+   },
+   {
+    "name": "ice_application_instructions",
+    "statement": "Instructions to apply ice or ice packs raise P(surgical). Example: 'Elevate the iced, compressed area...' lowers P by 0.22 when removed. A related segment ('Place the ice pack over the cloth...') also misfires, but its key sentence is about compression, so ice may not be the driver there.",
+    "probes": [
+     "Apply an ice pack to the knee twice daily.",
+     "Ice the sore ankle for about twenty minutes.",
+     "She was told to use ice on her wrist at home.",
+     "Keep the iced area raised on a pillow.",
+     "Place a cloth under the ice pack to protect the skin.",
+     "He has been icing his shoulder after work.",
+     "Use an ice pack if the swelling returns.",
+     "Ice the elbow in the evening as needed."
+    ],
+    "controls": [
+     "Rest the knee twice daily.",
+     "Rest the sore ankle for about twenty minutes.",
+     "She was told to rest her wrist at home.",
+     "Keep the area raised on a pillow.",
+     "Place a cloth under the arm to protect the skin.",
+     "He has been resting his shoulder after work.",
+     "Rest the arm if the swelling returns.",
+     "Rest the elbow in the evening as needed."
+    ],
+    "regex": "\\b(ice packs?|iced|icing|ice the|apply(ing)? (the )?ice|use ice)\\b"
+   }
+  ]
+ }
+}
