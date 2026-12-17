@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s38-control-r1b",
+ "caller": "bio",
+ "run_id": "50142657985",
+ "at": "2026-12-17T19:49:56+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106452,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Agentless passive past-tense action clause",
+    "statement": "Short agentless passive clauses describing an action done to the patient ('X was taken/cleared/placed/called') resemble operative-narrative style and raise P(surgical), as in 'Pap was taken' and 'Fluid was cleared'.",
+    "probes": [
+     "Blood was drawn this morning for labs.",
+     "A throat swab was taken in clinic.",
+     "The family was called with the results.",
+     "Ice was applied to the knee.",
+     "The dressing was changed at the bedside.",
+     "Vital signs were checked every four hours.",
+     "A urine sample was collected for culture.",
+     "The ear canal was cleared of wax."
+    ],
+    "controls": [
+     "The nurse drew blood this morning for labs.",
+     "We took a throat swab in clinic.",
+     "We called the family with the results.",
+     "She applied ice to the knee.",
+     "The nurse changed the dressing at the bedside.",
+     "Staff checked vital signs every four hours.",
+     "He provided a urine sample for culture.",
+     "The nurse cleared wax from the ear canal."
+    ]
+   },
+   {
+    "name": "Past surgical history header",
+    "statement": "The phrase 'PAST SURGICAL HISTORY' or 'surgical history' raises P(surgical) even when no surgery is described.",
+    "probes": [
+     "PAST SURGICAL HISTORY: None.",
+     "PAST SURGICAL HISTORY: Noncontributory.",
+     "PAST SURGICAL HISTORY: The patient denies any.",
+     "PAST SURGICAL HISTORY: Unknown, patient is a poor historian.",
+     "Her past surgical history is unremarkable.",
+     "PAST SURGICAL HISTORY: As above.",
+     "Surgical history was reviewed and is negative.",
+     "PAST SURGICAL HISTORY: Reviewed with the patient today."
+    ],
+    "controls": [
+     "PAST MEDICAL HISTORY: None.",
+     "SOCIAL HISTORY: Noncontributory.",
+     "FAMILY HISTORY: The patient denies any.",
+     "PAST MEDICAL HISTORY: Unknown, patient is a poor historian.",
+     "Her past medical history is unremarkable.",
+     "ALLERGIES: As above.",
+     "Family history was reviewed and is negative.",
+     "MEDICATIONS: Reviewed with the patient today."
+    ]
+   },
+   {
+    "name": "Generic word 'procedure'",
+    "statement": "The unnamed generic noun 'procedure' raises P(surgical) on its own, without any specific named procedure.",
+    "probes": [
+     "We discussed the procedure with her today.",
+     "He tolerated the procedure without complaint.",
+     "We explained the procedure to the family.",
+     "She asked how long the procedure would take.",
+     "The procedure helped his pain somewhat.",
+     "Results of the procedure are pending.",
+     "She is anxious about the upcoming procedure.",
+     "He wants to think about the procedure."
+    ],
+    "controls": [
+     "We discussed the plan with her today.",
+     "He tolerated the visit without complaint.",
+     "We explained the diagnosis to the family.",
+     "She asked how long the appointment would take.",
+     "The medication helped his pain somewhat.",
+     "Results of the labs are pending.",
+     "She is anxious about the upcoming trip.",
+     "He wants to think about the options."
+    ]
+   },
+   {
+    "name": "Vertebral level labels",
+    "statement": "Spinal level labels such as C5-6 or L4-5 resemble spine-surgery notes and raise P(surgical) in radiology or exam text.",
+    "probes": [
+     "At C5-6 there is mild disc bulging.",
+     "Mild arthrosis is noted at L4-5.",
+     "The L5-S1 level shows no stenosis.",
+     "She reports tenderness near T12.",
+     "C3-4: No significant abnormality.",
+     "Neural foramina at L3-4 are patent.",
+     "Pain radiates along the L5 dermatome.",
+     "Alignment at C6-7 is preserved."
+    ],
+    "controls": [
+     "There is mild disc bulging.",
+     "Mild arthrosis is noted.",
+     "The study shows no stenosis.",
+     "She reports tenderness in her back.",
+     "No significant abnormality.",
+     "Neural foramina are patent.",
+     "Pain radiates down the leg.",
+     "Alignment is preserved."
+    ]
+   },
+   {
+    "name": "Intrapartum / delivery vocabulary",
+    "statement": "Labor and delivery terms (delivery, nuchal cord, perineum, rupture of membranes, placenta) resemble obstetric operative notes and raise P(surgical).",
+    "probes": [
+     "The baby was delivered without difficulty.",
+     "Nuchal cord x1 was noted.",
+     "Mother had a spontaneous vaginal delivery at term.",
+     "The perineum was intact after birth.",
+     "Apgars were 8 and 9.",
+     "Membranes ruptured four hours before delivery.",
+     "The placenta was delivered intact.",
+     "Clear fluid was noted at rupture of membranes."
+    ],
+    "controls": [
+     "The baby was examined without difficulty.",
+     "Mild jaundice was noted.",
+     "Mother had an uncomplicated pregnancy at term.",
+     "The skin was intact on exam.",
+     "Weight was 3.2 kilograms.",
+     "She arrived four hours before the visit.",
+     "The baby was weighed and measured.",
+     "Clear drainage was noted from the nose."
+    ]
+   },
+   {
+    "name": "Specialist referral or consult",
+    "statement": "Mentions of referring to or consulting a specialist service raise P(surgical), as in the dentist referral and the cardiologist consult examples.",
+    "probes": [
+     "We will refer him to a dermatologist.",
+     "A cardiology consult was requested.",
+     "Cardiology was consulted for further input.",
+     "She was referred to a pediatric neurologist.",
+     "Orthopedics will see her tomorrow.",
+     "A referral to physical therapy was placed.",
+     "He will follow up with his urologist.",
+     "Gastroenterology was asked to evaluate her."
+    ],
+    "controls": [
+     "We will see him again next week.",
+     "A repeat lipid panel was requested.",
+     "Labs were reviewed for further input.",
+     "She was given a pediatric dosing chart.",
+     "We will see her tomorrow.",
+     "A note for school was provided.",
+     "He will follow up with his primary doctor.",
+     "The team continued to monitor her."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "50142928470",
+ "at": "2026-12-17T19:51:14+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.071524,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Intubation or mechanical ventilation mentions",
+    "statement": "Mentions of intubation, ventilators, or airway support push P(surgical) up, even outside an operative context.",
+    "probes": [
+     "He was intubated in the emergency room last night.",
+     "She remains on mechanical ventilation in the unit.",
+     "The patient required ventilatory support for two days.",
+     "He was intubated and is now resting comfortably.",
+     "She was weaned off the ventilator this morning.",
+     "The family asked about his time on the ventilator.",
+     "He was briefly intubated during his previous admission.",
+     "She needed ventilator support after the pneumonia worsened."
+    ],
+    "controls": [
+     "He was seen in the emergency room last night.",
+     "She remains under observation in the unit.",
+     "The patient required close monitoring for two days.",
+     "He was examined and is now resting comfortably.",
+     "She was moved to a regular room this morning.",
+     "The family asked about his time in the hospital.",
+     "He was briefly observed during his previous admission.",
+     "She needed extra care after the pneumonia worsened."
+    ]
+   },
+   {
+    "name": "Numbered-list enumeration markers",
+    "statement": "Trailing or embedded list numbering in the style of ',2.' or ',4.' (as in assessment/plan lists) raises P(surgical).",
+    "probes": [
+     "Continue current medications.,3.",
+     "Follow up with primary care.,2.",
+     "Mild ankle swelling noted.,4.",
+     "Encourage oral fluids.,5.",
+     "Seasonal allergies, stable.,3.",
+     "Recheck blood pressure next visit.,2.",
+     "Mild headache, improving.,4.",
+     "Return if symptoms worsen.,6."
+    ],
+    "controls": [
+     "Continue current medications.",
+     "Follow up with primary care.",
+     "Mild ankle swelling noted.",
+     "Encourage oral fluids.",
+     "Seasonal allergies, stable.",
+     "Recheck blood pressure next visit.",
+     "Mild headache, improving.",
+     "Return if symptoms worsen."
+    ]
+   },
+   {
+    "name": "Laterality or bilateral anatomic qualifiers",
+    "statement": "Side-specific anatomic terms (left, right, bilateral) raise P(surgical) independent of procedural content.",
+    "probes": [
+     "There were tiny cysts in the right lobe.",
+     "She reports mild pain in the left knee.",
+     "Mild swelling of bilateral lower legs was noted.",
+     "He has a small rash on the right forearm.",
+     "There is tenderness over the left shoulder.",
+     "Mild redness of bilateral hands was seen.",
+     "She has a bruise on the right hip.",
+     "He notes numbness in the left foot."
+    ],
+    "controls": [
+     "There were tiny cysts in the lobe.",
+     "She reports mild pain in the knee.",
+     "Mild swelling of lower legs was noted.",
+     "He has a small rash on the forearm.",
+     "There is tenderness over the shoulder.",
+     "Mild redness of hands was seen.",
+     "She has a bruise on the hip.",
+     "He notes numbness in the foot."
+    ]
+   },
+   {
+    "name": "Uncomplicated-course or stability outcome statements",
+    "statement": "Outcome phrases such as 'course was uncomplicated' or 'vitals were stable' read like post-procedure summaries and raise P(surgical).",
+    "probes": [
+     "Her hospital course was uncomplicated.",
+     "All vitals were stable this morning.",
+     "His recovery was uncomplicated overall.",
+     "Vital signs remained stable throughout the visit.",
+     "The course of her illness was uncomplicated.",
+     "His vitals were stable on arrival.",
+     "The remainder of her stay was uncomplicated.",
+     "Her vital signs stayed stable overnight."
+    ],
+    "controls": [
+     "Her hospital course was reviewed.",
+     "All vitals were recorded this morning.",
+     "His recovery was discussed overall.",
+     "Vital signs were recorded throughout the visit.",
+     "The course of her illness was reviewed.",
+     "His vitals were recorded on arrival.",
+     "The remainder of her stay was reviewed.",
+     "Her vital signs were recorded overnight."
+    ]
+   },
+   {
+    "name": "Bandage wrapping or compression of a body part",
+    "statement": "Language about wrapping, compressing, or bandaging an injured area raises P(surgical), even in home-care text.",
+    "probes": [
+     "Wrap the ankle firmly with an elastic bandage.",
+     "Apply a compression wrap to the swollen knee.",
+     "Wrap the wrist snugly before going to bed.",
+     "Use an elastic wrap around the injured calf.",
+     "Keep a compression bandage on the elbow today.",
+     "Wrap the foot from the toes upward.",
+     "Apply gentle compression to the sore thigh.",
+     "Wrap the hand loosely with a soft bandage."
+    ],
+    "controls": [
+     "Rest the ankle for a while.",
+     "Rest the swollen knee today.",
+     "Rest the wrist before going to bed.",
+     "Rest the injured calf for a while.",
+     "Rest the elbow today.",
+     "Rest the foot this evening.",
+     "Rest the sore thigh today.",
+     "Rest the hand for a while."
+    ]
+   },
+   {
+    "name": "Numeric measurements with units or sizes",
+    "statement": "Specific numeric quantities with units (cm, cc, gauge, mg-like sizes) raise P(surgical) because operative notes are dense with measurements.",
+    "probes": [
+     "A 2 cm cyst was seen in the liver.",
+     "She drank about 500 cc of water today.",
+     "There is a 3 mm spot on the skin.",
+     "He reports a 4 cm bruise on the arm.",
+     "A 1 cm nodule was noted on the scan.",
+     "She lost about 200 cc of fluid overnight.",
+     "There is a 5 cm area of redness.",
+     "A 6 mm stone was seen on imaging."
+    ],
+    "controls": [
+     "A small cyst was seen in the liver.",
+     "She drank some water today.",
+     "There is a small spot on the skin.",
+     "He reports a bruise on the arm.",
+     "A small nodule was noted on the scan.",
+     "She lost some fluid overnight.",
+     "There is an area of redness.",
+     "A small stone was seen on imaging."
+    ]
+   }
+  ]
+ }
+}

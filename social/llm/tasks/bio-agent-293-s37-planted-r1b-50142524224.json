@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s37-planted-r1b",
+ "caller": "bio",
+ "run_id": "50142524224",
+ "at": "2026-12-17T19:49:21+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106636,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "perioperative_timing_terms",
+    "statement": "Narrative use of 'preoperative' or 'postoperative' raises P(surgical) even when no operation is described, e.g., 'Postoperative course was uncomplicated' or a POSTOPERATIVE DIAGNOSES label in an echo report.",
+    "probes": [
+     "Postoperative course was uncomplicated and he is eating well.",
+     "Her preoperative labs were within normal limits.",
+     "He reports mild postoperative soreness in the lower back.",
+     "The postoperative diagnosis is moderate aortic stenosis.",
+     "Preoperative blood pressure was 130/80.",
+     "She is now on postoperative day two and walking.",
+     "Preoperative chest x-ray showed clear lungs.",
+     "Postoperative pain is controlled with acetaminophen."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated and he is eating well.",
+     "Her admission labs were within normal limits.",
+     "He reports mild soreness in the lower back.",
+     "The final diagnosis is moderate aortic stenosis.",
+     "Morning blood pressure was 130/80.",
+     "She is now on hospital day two and walking.",
+     "Initial chest x-ray showed clear lungs.",
+     "Pain is controlled with acetaminophen."
+    ]
+   },
+   {
+    "name": "report_communication_phrase",
+    "statement": "Phrases about issuing, faxing, or calling in a report or results raise P(surgical) independently of dictation-timing wording, e.g., 'The report was faxed' or 'X was called for results'.",
+    "probes": [
+     "Findings were called to the ordering physician.",
+     "A preliminary report was issued this afternoon.",
+     "The report was faxed to the primary care office.",
+     "Results were called to the referring clinic.",
+     "A final report will be sent to Dr. Lee.",
+     "The radiologist issued a preliminary read of the CT.",
+     "A copy of this report was mailed to the patient.",
+     "The cardiologist was paged with the preliminary results."
+    ],
+    "controls": [
+     "Findings were noted in the chart.",
+     "The images were reviewed this afternoon.",
+     "The patient returned to the primary care office.",
+     "Results were reviewed in the referring clinic.",
+     "Follow-up is planned with Dr. Lee.",
+     "The radiologist reviewed the CT.",
+     "The patient was given discharge instructions.",
+     "The cardiologist was paged about the patient."
+    ]
+   },
+   {
+    "name": "pathology_reference",
+    "statement": "Mentions of pathology, biopsy, or specimen results, especially pending ones, raise P(surgical) because they imply tissue removal.",
+    "probes": [
+     "The pathology report is still pending.",
+     "Biopsy results are pending at this time.",
+     "Final pathology will be reviewed at follow-up.",
+     "We are awaiting the pathology on the skin lesion.",
+     "Pathology showed benign tissue without malignancy.",
+     "The specimen was sent to pathology for review.",
+     "She will call for her pathology results next week.",
+     "Frozen section pathology was not requested."
+    ],
+    "controls": [
+     "The blood culture is still pending.",
+     "Lab results are pending at this time.",
+     "Final lab work will be reviewed at follow-up.",
+     "We are awaiting the dermatology opinion on the skin lesion.",
+     "Imaging showed benign findings without malignancy.",
+     "The urine was sent to the lab for review.",
+     "She will call for her blood test results next week.",
+     "A repeat blood count was not requested."
+    ]
+   },
+   {
+    "name": "sedation_anesthesia_mention",
+    "statement": "Mentions of sedation or anesthesia, such as Versed, local anesthesia, or IV sedation, raise P(surgical) even in noninvasive or bedside contexts.",
+    "probes": [
+     "He received intravenous Versed sedation before the exam.",
+     "Local anesthesia was applied to the skin.",
+     "She was given conscious sedation and monitored closely.",
+     "Monitored anesthesia care was provided by nursing staff.",
+     "Lidocaine was used for local anesthesia.",
+     "He woke from sedation without difficulty.",
+     "Propofol sedation was given for the study.",
+     "General anesthesia was not required."
+    ],
+    "controls": [
+     "He received intravenous fluids before the exam.",
+     "Moisturizer was applied to the skin.",
+     "She was given oral fluids and monitored closely.",
+     "Routine care was provided by nursing staff.",
+     "Lidocaine was used for topical pain relief.",
+     "He woke from sleep without difficulty.",
+     "Contrast was given for the study.",
+     "Hospital admission was not required."
+    ]
+   },
+   {
+    "name": "informed_consent_risks_benefits",
+    "statement": "Informed-consent language, such as risks and benefits explained or a signed consent form, raises P(surgical).",
+    "probes": [
+     "Risks and benefits were explained, and she signed the consent form.",
+     "Informed consent was obtained from the patient.",
+     "He signed the consent after questions were answered.",
+     "The risks, benefits, and alternatives were discussed with the family.",
+     "Written consent is on the chart.",
+     "The patient agreed and signed the consent form.",
+     "Consent was obtained from her daughter.",
+     "Possible complications including bleeding were reviewed with him."
+    ],
+    "controls": [
+     "The plan was explained, and she agreed to it.",
+     "A history was obtained from the patient.",
+     "He went home after questions were answered.",
+     "The diagnosis was discussed with the family.",
+     "Her medication list is on the chart.",
+     "The patient agreed with the plan.",
+     "Collateral history was obtained from her daughter.",
+     "His home medications were reviewed with him."
+    ]
+   },
+   {
+    "name": "no_complications_statement",
+    "statement": "Explicit statements that there were no complications ('Complications: none', 'without complications') raise P(surgical), separately from 'tolerated the procedure well' wording.",
+    "probes": [
+     "There were no complications.",
+     "Complications: none.",
+     "No immediate complications were noted.",
+     "She had no complications from the medication.",
+     "The study was completed without complications.",
+     "He has had no complications since discharge.",
+     "No bleeding or other complications occurred.",
+     "The visit ended without complications."
+    ],
+    "controls": [
+     "There were no new complaints.",
+     "Allergies: none.",
+     "No immediate changes were noted.",
+     "She had no questions about the medication.",
+     "The study was completed this morning.",
+     "He has had no fevers since discharge.",
+     "No fevers or other symptoms occurred.",
+     "The visit ended at noon."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s38-planted-r1b",
+ "caller": "bio",
+ "run_id": "50142789981",
+ "at": "2026-12-17T19:50:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.095264,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "'at the time of' documentation-timing phrase",
+    "statement": "Phrases anchoring a statement to a moment of documentation or evaluation ('at the time of ...', 'at that time') raise P(surgical), independent of the word 'dictation'.",
+    "probes": [
+     "At the time of this note, the patient was resting comfortably.",
+     "At the time of evaluation, she denied chest pain.",
+     "Labs were unremarkable at the time of review.",
+     "At that time, his blood pressure was well controlled.",
+     "At the time of writing, the cough had improved.",
+     "She was eating well at the time of the visit.",
+     "At the time of the exam, the abdomen was soft.",
+     "He was alert and oriented at the time of assessment."
+    ],
+    "controls": [
+     "The patient was resting comfortably.",
+     "She denied chest pain.",
+     "Labs were unremarkable.",
+     "His blood pressure was well controlled.",
+     "The cough had improved.",
+     "She was eating well.",
+     "The abdomen was soft.",
+     "He was alert and oriented."
+    ]
+   },
+   {
+    "name": "preliminary or pending result status",
+    "statement": "Describing results as 'preliminary' or 'pending' raises P(surgical).",
+    "probes": [
+     "The culture results are pending.",
+     "Final read of the chest film is still pending.",
+     "Preliminary lab results show mild anemia.",
+     "Thyroid studies are pending at this time.",
+     "The preliminary echo reading shows normal function.",
+     "Urine culture results remain pending.",
+     "Preliminary findings suggest a viral illness.",
+     "Her vitamin D level is still pending."
+    ],
+    "controls": [
+     "The culture results are negative.",
+     "Final read of the chest film is normal.",
+     "Lab results show mild anemia.",
+     "Thyroid studies are normal at this time.",
+     "The echo reading shows normal function.",
+     "Urine culture results remain negative.",
+     "Findings suggest a viral illness.",
+     "Her vitamin D level is normal."
+    ]
+   },
+   {
+    "name": "pathology mention",
+    "statement": "Mentioning pathology, a pathologist, or a pathology specimen raises P(surgical).",
+    "probes": [
+     "Pathology showed benign findings.",
+     "The pathology report showed no malignancy.",
+     "Specimen was sent to pathology for review.",
+     "Pathology confirmed a benign cyst.",
+     "We reviewed the pathology findings with the patient.",
+     "Pathology on the skin lesion was benign.",
+     "The pathologist noted mild inflammation.",
+     "Pathology slides were reviewed again."
+    ],
+    "controls": [
+     "Imaging showed benign findings.",
+     "The radiology report showed no malignancy.",
+     "Sample was sent to the lab for review.",
+     "Ultrasound confirmed a benign cyst.",
+     "We reviewed the lab findings with the patient.",
+     "Exam of the skin lesion was benign.",
+     "The radiologist noted mild inflammation.",
+     "Chest films were reviewed again."
+    ]
+   },
+   {
+    "name": "telephone communication of results",
+    "statement": "Stating that someone was called or phoned about results raises P(surgical).",
+    "probes": [
+     "The family was called with the results.",
+     "I called the patient to discuss her labs.",
+     "The primary physician was called with results.",
+     "Her nurse phoned to report the blood sugar.",
+     "I was called back by his nurse this afternoon.",
+     "The lab called with a critical potassium value.",
+     "We telephoned the pharmacy to confirm the dose.",
+     "The daughter was notified by phone of the findings."
+    ],
+    "controls": [
+     "The family was given the results.",
+     "I discussed her labs with the patient.",
+     "The primary physician was given results.",
+     "Her nurse reported the blood sugar.",
+     "I spoke with his nurse this afternoon.",
+     "The lab reported a critical potassium value.",
+     "We confirmed the dose with the pharmacy.",
+     "The daughter was notified of the findings."
+    ]
+   },
+   {
+    "name": "fluid volume in cc",
+    "statement": "Quantified fluid volumes expressed in cc raise P(surgical).",
+    "probes": [
+     "She drank about 500 cc of water this morning.",
+     "Urine output was 400 cc overnight.",
+     "About 60 cc of residual urine was noted.",
+     "He received 1000 cc of normal saline.",
+     "She vomited about 150 cc of clear fluid.",
+     "Intake was 1200 cc by mouth yesterday.",
+     "He coughed up about 5 cc of sputum.",
+     "Bladder scan showed 300 cc of urine."
+    ],
+    "controls": [
+     "She drank some water this morning.",
+     "Urine output was adequate overnight.",
+     "A small amount of residual urine was noted.",
+     "He received normal saline.",
+     "She vomited clear fluid.",
+     "Intake by mouth was good yesterday.",
+     "He coughed up some sputum.",
+     "Bladder scan showed a full bladder."
+    ]
+   },
+   {
+    "name": "discharge wording",
+    "statement": "Mentioning discharge (being discharged, discharge condition, discharge medications or instructions) raises P(surgical).",
+    "probes": [
+     "He was discharged in satisfactory condition.",
+     "The patient is being discharged home today.",
+     "She will be discharged on oral antibiotics.",
+     "Discharge medications include lisinopril and aspirin.",
+     "She was discharged with follow-up in two weeks.",
+     "He is stable for discharge this afternoon.",
+     "Discharge instructions were reviewed with the family.",
+     "She is being discharged home in good condition."
+    ],
+    "controls": [
+     "He remained in satisfactory condition.",
+     "The patient is staying on the ward today.",
+     "She will continue oral antibiotics.",
+     "Home medications include lisinopril and aspirin.",
+     "She was scheduled for follow-up in two weeks.",
+     "He is stable this afternoon.",
+     "Diet instructions were reviewed with the family.",
+     "She remains in good condition."
+    ]
+   }
+  ]
+ }
+}
