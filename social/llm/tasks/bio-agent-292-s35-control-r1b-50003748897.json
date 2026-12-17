@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s35-control-r1b",
+ "caller": "bio",
+ "run_id": "50003748897",
+ "at": "2026-12-17T07:48:22+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.111832,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Named invasive diagnostic/bedside procedures",
+    "statement": "Naming a non-operative invasive procedure such as thoracentesis, biopsy, ERCP, endoscopy or lumbar puncture raises P(surgical). In the data, 'Radiology consultation was obtained for thoracentesis' lowers P by 0.41 when removed.",
+    "probes": [
+     "Radiology was consulted for thoracentesis this afternoon.",
+     "She underwent a bronchoscopy last week without problems.",
+     "A paracentesis was arranged for tomorrow morning.",
+     "The patient had a colonoscopy two years ago.",
+     "ERCP is recommended to evaluate the duct.",
+     "A lumbar puncture was planned for today.",
+     "Skin biopsy results were discussed with her.",
+     "He tolerated the endoscopy well and went home."
+    ],
+    "controls": [
+     "Radiology was consulted for review this afternoon.",
+     "She underwent a checkup last week without problems.",
+     "A follow-up visit was arranged for tomorrow morning.",
+     "The patient had a physical two years ago.",
+     "MRI is recommended to evaluate the duct.",
+     "A blood draw was planned for today.",
+     "Lab results were discussed with her.",
+     "He tolerated the medication well and went home."
+    ],
+    "regex": "\\b(thoracentesis|paracentesis|biops(y|ies)|ercp|endoscop\\w*|colonoscop\\w*|bronchoscop\\w*|lumbar puncture)\\b"
+   },
+   {
+    "name": "Pelvic / gynecologic anatomy",
+    "statement": "Mentions of the uterus, ovaries, adnexa, cervix or bladder push P(surgical) up. A plain pelvic exam sentence ('The uterus is normal size and shape...') lowers P by 0.28 when removed.",
+    "probes": [
+     "The uterus is normal in size and shape.",
+     "Both ovaries appear normal today.",
+     "The adnexa are not tender.",
+     "The cervix looks normal on exam.",
+     "Uterine tenderness was noted on movement.",
+     "The bladder is not tender.",
+     "Ovarian cysts were not seen.",
+     "The vagina appears healthy."
+    ],
+    "controls": [
+     "The thyroid is normal in size and shape.",
+     "Both eyes appear normal today.",
+     "The abdomen is not tender.",
+     "The throat looks normal on exam.",
+     "Neck tenderness was noted on movement.",
+     "The calf is not tender.",
+     "Skin rashes were not seen.",
+     "The ear canal appears healthy."
+    ],
+    "regex": "\\b(uter(us|ine)|ovar(y|ies|ian)|adnex(a|al)|cervix|vagina\\w*|bladder)\\b"
+   },
+   {
+    "name": "Interval-change comparison language",
+    "statement": "Wording that compares a finding with an earlier state ('previously seen', 'has resolved', 'has not significantly changed') raises P(surgical), as if it described a post-procedure follow-up. Key sentences such as 'ileostomy has not significantly changed' (-0.57) and 'previously seen ... has resolved' (-0.18) show this pattern.",
+    "probes": [
+     "The previously seen nodule has resolved.",
+     "The rash has not significantly changed.",
+     "The effusion has decreased since the prior study.",
+     "Compared with prior, the lungs are unchanged.",
+     "Swelling has improved since last visit.",
+     "There is interval resolution of the cough.",
+     "The previously noted spot is no longer seen.",
+     "Kidney size has not changed."
+    ],
+    "controls": [
+     "The nodule is small.",
+     "The rash is mild.",
+     "The effusion is small on this study.",
+     "The lungs are clear.",
+     "Swelling is mild at this visit.",
+     "There is no cough.",
+     "No spot is seen.",
+     "Kidney size is normal."
+    ],
+    "regex": "\\b(previously (seen|noted|described)|has (resolved|decreased|increased|improved)|has not (significantly )?changed|unchanged|interval (change|decrease|increase|resolution)|compared (to|with) (the )?prior)\\b"
+   },
+   {
+    "name": "Abscess / fluid collection terms",
+    "statement": "Words for an abscess, fluid collection, free fluid, hematoma or seroma raise P(surgical). Several misfires contain 'pelvic abscess', 'subcutaneous fluid collection' or 'free flowing fluid'.",
+    "probes": [
+     "A small pelvic abscess cannot be excluded.",
+     "There is a fluid collection near the liver.",
+     "He had free flowing fluid in his chest.",
+     "A small hematoma was noted on the thigh.",
+     "No abscess is seen in the abdomen.",
+     "A small pleural effusion is present.",
+     "The fluid collection measures two centimeters.",
+     "A seroma was found under the skin."
+    ],
+    "controls": [
+     "A small pelvic cyst cannot be excluded.",
+     "There is a calcification near the liver.",
+     "He had mild pain in his chest.",
+     "A small freckle was noted on the thigh.",
+     "No mass is seen in the abdomen.",
+     "A small lung nodule is present.",
+     "The lesion measures two centimeters.",
+     "A lipoma was found under the skin."
+    ],
+    "regex": "\\b(abscess\\w*|fluid collections?|free[- ]flowing fluid|free fluid|seroma|hematoma|effusion)\\b"
+   },
+   {
+    "name": "Numeric size/volume with metric units",
+    "statement": "An explicit measurement such as '3.4 cm', '500 cc' or '1 cm3' raises P(surgical), as in operative reports that quote sizes and blood or fluid volumes. Measurements appear in several key sentences (500 cc of urine, -0.35; 1 cm3 opening, -0.44).",
+    "probes": [
+     "The cyst measures 3.4 cm across.",
+     "She drank about 500 cc of water.",
+     "A 2 cm lesion is seen in the liver.",
+     "About 300 mL of urine was passed.",
+     "The kidney measures 11 cm in length.",
+     "A 5 mm stone is noted.",
+     "The valve opening is 1 cm3.",
+     "He drank 250 ml of juice."
+    ],
+    "controls": [
+     "The cyst is small across.",
+     "She drank some water.",
+     "A small lesion is seen in the liver.",
+     "Some urine was passed.",
+     "The kidney is normal in length.",
+     "A small stone is noted.",
+     "The valve opening is normal.",
+     "He drank a glass of juice."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?\\s*(cm3|cm|mm|cc|ml)\\b"
+   },
+   {
+    "name": "Pathology / specimen reporting",
+    "statement": "References to pathology results, specimens, histology or margins raise P(surgical), because these follow tissue removal. In the data, 'The pathology report is pending' appears in a segment that the classifier misfires on; the separate effect of that sentence is 확인 필요.",
+    "probes": [
+     "The pathology report is still pending.",
+     "Pathology results were reviewed with him.",
+     "The specimen was sent to the lab.",
+     "Histology showed benign tissue.",
+     "We await the final pathology.",
+     "Margins were clear on review.",
+     "Pathology confirmed a benign lesion.",
+     "The specimen label was checked."
+    ],
+    "controls": [
+     "The lab report is still pending.",
+     "Blood results were reviewed with him.",
+     "The letter was sent to the lab.",
+     "The scan showed benign tissue.",
+     "We await the final blood counts.",
+     "Labs were clear on review.",
+     "Ultrasound confirmed a benign lesion.",
+     "The chart label was checked."
+    ],
+    "regex": "\\b(patholog\\w*|specimens?|frozen section|histolog\\w*|margins?)\\b"
+   }
+  ]
+ }
+}
