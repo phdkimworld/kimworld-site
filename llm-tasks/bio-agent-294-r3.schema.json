@@ -1,0 +1,39 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "verdicts"
+ ],
+ "properties": {
+  "verdicts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "why",
+     "regex",
+     "sentences"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "why": {
+      "type": "string"
+     },
+     "regex": {
+      "type": "string"
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}
