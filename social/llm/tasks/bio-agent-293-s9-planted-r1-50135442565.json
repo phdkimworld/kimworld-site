@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "50135442565",
+ "at": "2026-12-17T19:13:47+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.12406,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Dictation workflow language",
+    "statement": "Mentions of dictation or report workflow (e.g., 'at the time of dictation', 'late entry dictation', 'faxed upon dictation') push the classifier toward surgical even in non-surgical content.",
+    "probes": [
+     "Labs were reviewed at the time of dictation.",
+     "This is a late entry dictation.",
+     "The report was faxed upon dictation.",
+     "Her blood pressure was stable at the time of this dictation.",
+     "The patient was resting comfortably at the time of dictation.",
+     "Dictation was completed after the family meeting.",
+     "Preliminary report was issued at time of dictation.",
+     "At the time of dictation, he was eating breakfast."
+    ],
+    "controls": [
+     "Labs were reviewed this morning.",
+     "This is a late entry note.",
+     "The report was faxed to the clinic.",
+     "Her blood pressure was stable this afternoon.",
+     "The patient was resting comfortably during rounds.",
+     "The note was completed after the family meeting.",
+     "Preliminary report was issued yesterday.",
+     "This morning, he was eating breakfast."
+    ]
+   },
+   {
+    "name": "Pending results",
+    "statement": "Stating that a test or report result is pending raises P(surgical), separately from any mention of dictation.",
+    "probes": [
+     "The pathology report is pending.",
+     "A fasting lipid profile is pending.",
+     "Urine culture results are still pending.",
+     "The chest x-ray report is pending.",
+     "Blood cultures remain pending this morning.",
+     "Thyroid studies were sent and are pending.",
+     "The final radiology read is pending.",
+     "Her potassium recheck is pending."
+    ],
+    "controls": [
+     "The pathology report is normal.",
+     "A fasting lipid profile is normal.",
+     "Urine culture results are still negative.",
+     "The chest x-ray report is unremarkable.",
+     "Blood cultures remain negative this morning.",
+     "Thyroid studies were sent and are normal.",
+     "The final radiology read is clear.",
+     "Her potassium recheck is normal."
+    ]
+   },
+   {
+    "name": "Device inserted or passed into body",
+    "statement": "Passive narration of an instrument, tube, needle, or catheter being inserted, passed, or advanced into the body raises P(surgical), even for bedside or endoscopic procedures.",
+    "probes": [
+     "A Foley catheter was inserted this morning.",
+     "The bronchoscope was then passed into the trachea.",
+     "A needle was placed at the sacral hiatus.",
+     "The scope was advanced through the nose.",
+     "A new tracheostomy tube was inserted.",
+     "A nasogastric tube was passed into the stomach.",
+     "A catheter was threaded to the L3 level.",
+     "The laryngoscope was then inserted gently."
+    ],
+    "controls": [
+     "A Foley catheter was requested this morning.",
+     "The bronchoscope was then returned to the cart.",
+     "A needle was found at the bedside.",
+     "The scope was stored in the cabinet.",
+     "A new tracheostomy tube was ordered.",
+     "A nasogastric tube was kept at the bedside.",
+     "A catheter was noted on the supply list.",
+     "The laryngoscope was then checked gently."
+    ]
+   },
+   {
+    "name": "Imperative wound/bandage care instructions",
+    "statement": "Imperative patient instructions about bandages, ice, dressings, or elevation are read as surgical (post-op instruction style).",
+    "probes": [
+     "Place a towel on the skin before icing.",
+     "Elevate your leg on two pillows.",
+     "Remove the compression bandage if numbness appears.",
+     "Ice the sore area for thirty minutes.",
+     "Rewrap the ankle less tightly this time.",
+     "Keep the dressing dry for two days.",
+     "Avoid putting ice directly on the skin.",
+     "Wrap the knee snugly with an elastic bandage."
+    ],
+    "controls": [
+     "She places a towel on the skin before icing.",
+     "He elevates his leg on two pillows.",
+     "She removes the compression bandage if numbness appears.",
+     "He ices the sore area for thirty minutes.",
+     "She rewraps the ankle less tightly this time.",
+     "He keeps the dressing dry for two days.",
+     "She avoids putting ice directly on the skin.",
+     "He wraps the knee snugly with an elastic bandage."
+    ]
+   },
+   {
+    "name": "Operative / perioperative vocabulary",
+    "statement": "Words such as 'operating room', 'preoperative', 'postoperative', and 'operation performed' raise P(surgical) regardless of the actual content.",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "Postoperative course was uncomplicated.",
+     "Preoperative diagnosis: lumbar disk herniation.",
+     "Operation performed: epidural steroid injection.",
+     "He is recovering well postoperatively.",
+     "Her postoperative pain is controlled.",
+     "The operative findings were reviewed with the family.",
+     "He returns for a postoperative check."
+    ],
+    "controls": [
+     "She was taken to the radiology suite yesterday.",
+     "Hospital course was uncomplicated.",
+     "Admission diagnosis: lumbar disk herniation.",
+     "Treatment given: epidural steroid injection.",
+     "He is recovering well at home.",
+     "Her back pain is controlled.",
+     "The test findings were reviewed with the family.",
+     "He returns for a routine check."
+    ]
+   },
+   {
+    "name": "Sequential 'was then' passive narration",
+    "statement": "Step-by-step passive narration using 'was then' mimics operative-note style and raises P(surgical).",
+    "probes": [
+     "The patient was then prepared for the exam.",
+     "The area was then cleaned.",
+     "The bandage was then removed.",
+     "Her vitals were then rechecked.",
+     "The family was then updated by phone.",
+     "The patient was then moved to a chair.",
+     "The dose was then lowered.",
+     "The skin was then inspected for redness."
+    ],
+    "controls": [
+     "The patient was prepared for the exam.",
+     "The area was cleaned.",
+     "The bandage was removed.",
+     "Her vitals were rechecked.",
+     "The family was updated by phone.",
+     "The patient was moved to a chair.",
+     "The dose was lowered.",
+     "The skin was inspected for redness."
+    ]
+   }
+  ]
+ }
+}
