@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:53+00:00",
+ "at": "2026-12-17T23:08+00:00",
  "posts": [
   {
    "id": "18024051266945286",
@@ -131,7 +131,7 @@
    "id": "18238671532324319",
    "at": "2026-12-10T19:27",
    "hook": "코엔자임Q10은 먹어 봐야 소용없다는 말을 꽤 자주 듣습니다.",
-   "views": 5032,
+   "views": 5035,
    "likes": 4,
    "replies": 5,
    "reposts": 1,
@@ -139,13 +139,13 @@
    "shares": 0,
    "slug": "ubiquinol-100-200mg-8wk-vessel-story",
    "their_replies": 0,
-   "score": 5162
+   "score": 5165
   },
   {
    "id": "18114217553219141",
    "at": "2026-12-10T21:13",
    "hook": "코엔자임Q10 하루 100mg과 200mg, 두 배 차이면 몸에서 잰 숫자도 두 배로 벌어질 것 같습니다.",
-   "views": 4756,
+   "views": 4761,
    "likes": 6,
    "replies": 9,
    "reposts": 1,
@@ -153,7 +153,7 @@
    "shares": 1,
    "slug": "coq10-dose-100-300-compare-story",
    "their_replies": 4,
-   "score": 5096
+   "score": 5101
   },
   {
    "id": "18114344912261864",
@@ -271,7 +271,7 @@
    "id": "17918523156589217",
    "at": "2026-12-10T17:30",
    "hook": "비타민D는 뼈용으로 사 드시는 분이 많습니다.",
-   "views": 2841,
+   "views": 2842,
    "likes": 2,
    "replies": 7,
    "reposts": 1,
@@ -279,7 +279,7 @@
    "shares": 0,
    "slug": "vitd-2000iu-3yr-older-bone-story",
    "their_replies": 2,
-   "score": 2991
+   "score": 2992
   },
   {
    "id": "18176763310459647",
@@ -861,7 +861,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 993,
+   "views": 996,
    "likes": 32,
    "replies": 21,
    "reposts": 10,
@@ -869,7 +869,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 19,
-   "score": 2703
+   "score": 2706
   },
   {
    "id": "18135105847856620",
@@ -1017,7 +1017,7 @@
    "id": "18294272056295692",
    "at": "2026-12-09T01:50",
    "hook": "음식에 든 루테인은 양이 너무 적어 소용없다고 흔히 말합니다.",
-   "views": 747,
+   "views": 749,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1025,7 +1025,7 @@
    "shares": 0,
    "slug": "avocado-lutein-older-story",
    "their_replies": 0,
-   "score": 747
+   "score": 749
   },
   {
    "id": "17926341660452241",
@@ -1070,18 +1070,24 @@
    "score": 694
   },
   {
-   "id": "18115941422624039",
-   "at": "2026-12-03T17:50",
-   "hook": "엽산 통 앞면은 다 '엽산'인데, 뒷면 원재료명은 두 가지로 갈립니다.",
-   "views": 685,
+   "id": "18404318506165305",
+   "at": "2026-12-16T21:15",
+   "hook": "크레아틴은 근육용으로 사 드시는 분이 많습니다.",
+   "views": 666,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "methylfolate-women-story",
+   "slug": "creatine-5g-8wk-high-chol-tg-story",
    "their_replies": 0,
-   "score": 685
+   "score": 666,
+   "views_24h": 666,
+   "views_24h_age": 25.9,
+   "views_1h": 73,
+   "views_1h_age": 0.9,
+   "views_3h": 130,
+   "views_3h_age": 2.5
   },
   {
    "id": "17923483062545877",
@@ -1117,7 +1123,7 @@
    "id": "17973370145965721",
    "at": "2026-12-08T18:50",
    "hook": "오메가3는 기억력 챙기는 어르신 영양제라고 흔히 말합니다.",
-   "views": 638,
+   "views": 639,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1125,7 +1131,7 @@
    "shares": 0,
    "slug": "fishoil-older-memory-story",
    "their_replies": 0,
-   "score": 638
+   "score": 639
   },
   {
    "id": "17938412727143871",
@@ -1182,24 +1188,6 @@
    "slug": "carnitine-centenarian-muscle-story",
    "their_replies": 0,
    "score": 731
-  },
-  {
-   "id": "18404318506165305",
-   "at": "2026-12-16T21:15",
-   "hook": "크레아틴은 근육용으로 사 드시는 분이 많습니다.",
-   "views": 570,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-5g-8wk-high-chol-tg-story",
-   "their_replies": 0,
-   "score": 570,
-   "views_1h": 73,
-   "views_1h_age": 0.9,
-   "views_3h": 130,
-   "views_3h_age": 2.5
   },
   {
    "id": "18133571807489374",
@@ -1702,6 +1690,26 @@
    "score": 333
   },
   {
+   "id": "18106106090429401",
+   "at": "2026-12-16T17:50",
+   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
+   "views": 286,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "protein-40g-presleep-postex-12wk-older-men-story",
+   "their_replies": 0,
+   "score": 286,
+   "views_24h": 286,
+   "views_24h_age": 29.3,
+   "views_1h": 43,
+   "views_1h_age": 1.3,
+   "views_3h": 52,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18024060635736361",
    "at": "2026-12-05T22:08",
    "hook": "좋은 아침입니다.",
@@ -1714,6 +1722,24 @@
    "slug": null,
    "their_replies": 4,
    "score": 486
+  },
+  {
+   "id": "18124363904281579",
+   "at": "2026-12-16T23:18",
+   "hook": "비타민D는 먹어 봐야 뼈에 소용없다는 말을 꽤 자주 듣습니다.",
+   "views": 282,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitd3-monthly-12k-48k-1yr-70plus-hip-story",
+   "their_replies": 0,
+   "score": 282,
+   "views_1h": 79,
+   "views_1h_age": 0.8,
+   "views_3h": 219,
+   "views_3h_age": 2.5
   },
   {
    "id": "18138488908667791",
@@ -1774,24 +1800,6 @@
    "score": 275
   },
   {
-   "id": "18124363904281579",
-   "at": "2026-12-16T23:18",
-   "hook": "비타민D는 먹어 봐야 뼈에 소용없다는 말을 꽤 자주 듣습니다.",
-   "views": 270,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd3-monthly-12k-48k-1yr-70plus-hip-story",
-   "their_replies": 0,
-   "score": 270,
-   "views_1h": 79,
-   "views_1h_age": 0.8,
-   "views_3h": 219,
-   "views_3h_age": 2.5
-  },
-  {
    "id": "18363362071302103",
    "at": "2026-12-07T19:20",
    "hook": "MCT 오일은 저탄고지 하는 사람이나 운동하는 젊은 사람이 먹는 기름이라고들 합니다.",
@@ -1834,24 +1842,6 @@
    "score": 271
   },
   {
-   "id": "18106106090429401",
-   "at": "2026-12-16T17:50",
-   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
-   "views": 245,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "protein-40g-presleep-postex-12wk-older-men-story",
-   "their_replies": 0,
-   "score": 245,
-   "views_1h": 43,
-   "views_1h_age": 1.3,
-   "views_3h": 52,
-   "views_3h_age": 2.6
-  },
-  {
    "id": "18024950621727919",
    "at": "2026-12-09T16:55",
    "hook": "폐경을 지나고 걸음이 예전 같지 않다고 느끼시는 분께 드리는 글입니다. 폐경 여성 126명이 6개월 동안 피",
@@ -1880,6 +1870,24 @@
    "score": 241
   },
   {
+   "id": "18381853585212034",
+   "at": "2026-12-17T17:30",
+   "hook": "콜레스테롤이 높다는 말을 들으면 계란부터 떠오릅니다.",
+   "views": 239,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "cholesterol-checkup-high-worry-story",
+   "their_replies": 0,
+   "score": 239,
+   "views_1h": 153,
+   "views_1h_age": 1.0,
+   "views_3h": 219,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18004465779010664",
    "at": "2026-12-09T02:54",
    "hook": "히알루론산은 얼굴에 바르는 화장품 성분으로만 알려져 있습니다. 이탈리아 연구진이 성인 여성 60명에게 28일",
@@ -1906,20 +1914,6 @@
    "slug": "dha-vigor-japan-men-story",
    "their_replies": 0,
    "score": 239
-  },
-  {
-   "id": "18379839823214565",
-   "at": "2026-12-03T19:50",
-   "hook": "비타민B는 오줌으로 다 빠져나가 '비싼 오줌'만 만든다고 흔히 말합니다.",
-   "views": 235,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bcomplex-stress-story",
-   "their_replies": 0,
-   "score": 235
   },
   {
    "id": "18137920453793541",
@@ -1962,20 +1956,6 @@
    "slug": "beet-juice-walk-postmeno-story",
    "their_replies": 0,
    "score": 252
-  },
-  {
-   "id": "18005369600811704",
-   "at": "2026-12-03T22:00",
-   "hook": "루테인은 나이 들어 눈이 걱정될 때 먹는 것이라고들 합니다.",
-   "views": 230,
-   "likes": 1,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 1,
-   "slug": "lutein-screen-story",
-   "their_replies": 0,
-   "score": 300
   },
   {
    "id": "18123184285791896",
@@ -2106,6 +2086,24 @@
    "slug": "glucosamine-crp-healthy-story",
    "their_replies": 0,
    "score": 219
+  },
+  {
+   "id": "18354632299253367",
+   "at": "2026-12-17T19:22",
+   "hook": "술도 안 마시는데 검진표에 '지방간'이 찍혀 나오면 당황스럽습니다.",
+   "views": 196,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "fatty-liver-checkup-worry-story",
+   "their_replies": 0,
+   "score": 196,
+   "views_1h": 131,
+   "views_1h_age": 0.8,
+   "views_3h": 182,
+   "views_3h_age": 2.7
   },
   {
    "id": "18083918093721938",
@@ -2378,6 +2376,22 @@
    "score": 198
   },
   {
+   "id": "18393193789236999",
+   "at": "2026-12-17T21:50",
+   "hook": "검진표의 혈압 숫자를 보고, 약을 먹어야 하나 한참 고민하게 됩니다.",
+   "views": 166,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bp-checkup-high-worry-story",
+   "their_replies": 0,
+   "score": 166,
+   "views_1h": 128,
+   "views_1h_age": 0.9
+  },
+  {
    "id": "18128230444938640",
    "at": "2026-12-10T07:24",
    "hook": "비타민K2는 뼈 영양제로 알려져 있습니다.",
@@ -2437,7 +2451,7 @@
    "id": "18122595689046577",
    "at": "2026-12-15T23:21",
    "hook": "오메가3는 혈관용이라, 많이 먹을수록 든든한 영양제로 통합니다.",
-   "views": 145,
+   "views": 148,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
@@ -2445,7 +2459,7 @@
    "shares": 0,
    "slug": "omega3-1g-2g-4g-12wk-older-vessel-inflam-story",
    "their_replies": 0,
-   "score": 185,
+   "score": 188,
    "views_24h": 133,
    "views_24h_age": 30.1
   },
@@ -2499,7 +2513,7 @@
    "id": "18213597787369645",
    "at": "2026-12-15T17:28",
    "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
-   "views": 141,
+   "views": 142,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -2507,7 +2521,7 @@
    "shares": 0,
    "slug": "creatine-older-1g-1yr-vs-20g-2wk-compare-story",
    "their_replies": 0,
-   "score": 141,
+   "score": 142,
    "views_24h": 130,
    "views_24h_age": 29.7
   },
@@ -2596,6 +2610,42 @@
    "score": 148
   },
   {
+   "id": "17907149499377601",
+   "at": "2026-12-17T02:04",
+   "hook": "자다가 종아리에 쥐가 나서 깨는 밤, 나이가 들수록 흔해집니다.",
+   "views": 127,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "legcramp-night-older-worry-story",
+   "their_replies": 1,
+   "score": 157,
+   "views_1h": 89,
+   "views_1h_age": 1.0,
+   "views_3h": 109,
+   "views_3h_age": 2.7
+  },
+  {
+   "id": "17998848156052506",
+   "at": "2026-12-17T13:58",
+   "hook": "계단 내려갈 때 무릎이 시큰한 분들이 많습니다.",
+   "views": 126,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "knee-stairs-oa-worry-story",
+   "their_replies": 0,
+   "score": 126,
+   "views_1h": 85,
+   "views_1h_age": 0.8,
+   "views_3h": 116,
+   "views_3h_age": 2.8
+  },
+  {
    "id": "18454440877134463",
    "at": "2026-12-10T11:50",
    "hook": "글루코사민은 먹어도 소용없다는 말, 무릎이 아픈 분들이 자주 듣습니다.",
@@ -2608,24 +2658,6 @@
    "slug": "glucosamine-1500mg-2yr-knee-xray-story",
    "their_replies": 0,
    "score": 126
-  },
-  {
-   "id": "17907149499377601",
-   "at": "2026-12-17T02:04",
-   "hook": "자다가 종아리에 쥐가 나서 깨는 밤, 나이가 들수록 흔해집니다.",
-   "views": 124,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "legcramp-night-older-worry-story",
-   "their_replies": 1,
-   "score": 154,
-   "views_1h": 89,
-   "views_1h_age": 1.0,
-   "views_3h": 109,
-   "views_3h_age": 2.7
   },
   {
    "id": "18361088305171633",
@@ -2686,22 +2718,22 @@
    "score": 120
   },
   {
-   "id": "17998848156052506",
-   "at": "2026-12-17T13:58",
-   "hook": "계단 내려갈 때 무릎이 시큰한 분들이 많습니다.",
+   "id": "18076639598784764",
+   "at": "2026-12-17T15:30",
+   "hook": "검진에서 뼈가 약해졌다는 말을 들으면 덜컥합니다.",
    "views": 116,
    "likes": 0,
-   "replies": 5,
+   "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "knee-stairs-oa-worry-story",
+   "slug": "bone-density-low-worry-story",
    "their_replies": 0,
    "score": 116,
-   "views_1h": 85,
-   "views_1h_age": 0.8,
-   "views_3h": 116,
-   "views_3h_age": 2.8
+   "views_1h": 105,
+   "views_1h_age": 0.9,
+   "views_3h": 111,
+   "views_3h_age": 2.6
   },
   {
    "id": "17896422696618363",
@@ -2732,24 +2764,6 @@
    "score": 113
   },
   {
-   "id": "18076639598784764",
-   "at": "2026-12-17T15:30",
-   "hook": "검진에서 뼈가 약해졌다는 말을 들으면 덜컥합니다.",
-   "views": 108,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bone-density-low-worry-story",
-   "their_replies": 0,
-   "score": 108,
-   "views_1h": 105,
-   "views_1h_age": 0.9,
-   "views_3h": 111,
-   "views_3h_age": 2.6
-  },
-  {
    "id": "17894548431465053",
    "at": "2026-12-12T12:56",
    "hook": "똑같이 오메가3라도 생선 기름과 아마씨 기름은 차이가 크다고 흔히 말합니다.",
@@ -2776,6 +2790,8 @@
    "slug": null,
    "their_replies": 0,
    "score": 119,
+   "views_24h": 99,
+   "views_24h_age": 25.0,
    "views_1h": 72,
    "views_1h_age": 1.0,
    "views_3h": 92,
@@ -2813,7 +2829,7 @@
    "id": "17994776109082420",
    "at": "2026-12-13T07:14",
    "hook": "글루코사민은 먹어도 소용없는 영양제라는 말이 있습니다.",
-   "views": 94,
+   "views": 95,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -2821,7 +2837,7 @@
    "shares": 0,
    "slug": "glucosamine-1500mg-6mo-low-back-pain-story",
    "their_replies": 0,
-   "score": 94
+   "score": 95
   },
   {
    "id": "18078098960760439",
@@ -3028,6 +3044,22 @@
    "score": 175
   },
   {
+   "id": "18657318073019839",
+   "at": "2026-12-17T22:08",
+   "hook": "좋은 아침입니다.",
+   "views": 62,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 0,
+   "score": 62,
+   "views_1h": 62,
+   "views_1h_age": 1.0
+  },
+  {
    "id": "18159297874551799",
    "at": "2026-12-16T19:21",
    "hook": "크릴오일은 중성지방용으로 사 드시는 분이 많습니다.",
@@ -3040,6 +3072,8 @@
    "slug": "omega3-pl-vs-std-12wk-high-tg-story",
    "their_replies": 0,
    "score": 60,
+   "views_24h": 60,
+   "views_24h_age": 27.8,
    "views_1h": 37,
    "views_1h_age": 0.8,
    "views_3h": 48,
@@ -3158,31 +3192,6 @@
    "slug": "walk-sleep-women-story",
    "their_replies": 0,
    "score": 30
-  },
-  {
-   "id": "18381853585212034",
-   "at": "2026-12-17T17:30",
-   "hook": "콜레스테롤이 높다는 말을 들으면 계란부터 떠오릅니다.",
-   "views_1h": 153,
-   "views_1h_age": 1.0,
-   "views_3h": 219,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18354632299253367",
-   "at": "2026-12-17T19:22",
-   "hook": "술도 안 마시는데 검진표에 '지방간'이 찍혀 나오면 당황스럽습니다.",
-   "views_1h": 131,
-   "views_1h_age": 0.8,
-   "views_3h": 182,
-   "views_3h_age": 2.7
-  },
-  {
-   "id": "18393193789236999",
-   "at": "2026-12-17T21:50",
-   "hook": "검진표의 혈압 숫자를 보고, 약을 먹어야 하나 한참 고민하게 됩니다.",
-   "views_1h": 128,
-   "views_1h_age": 0.9
   }
  ]
 }
