@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s33-planted-r1b",
+ "caller": "bio",
+ "run_id": "50003430589",
+ "at": "2026-12-17T07:45:00+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.11162,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "pending_result",
+    "statement": "The word 'pending', for a result or report not yet available, pushes P(surgical) up. Several misfires hinge on 'report is pending' sentences.",
+    "probes": [
+     "The urine culture is pending.",
+     "Blood cultures remain pending at this time.",
+     "Her thyroid panel is still pending.",
+     "The echocardiogram results are pending.",
+     "A lipid profile is pending this week.",
+     "Final read of the chest film is pending.",
+     "Hemoglobin A1c is pending.",
+     "Stool studies are pending from the lab."
+    ],
+    "controls": [
+     "The urine culture is negative.",
+     "Blood cultures remain negative at this time.",
+     "Her thyroid panel is still normal.",
+     "The echocardiogram results are normal.",
+     "A lipid profile is planned this week.",
+     "Final read of the chest film is clear.",
+     "Hemoglobin A1c is 6.2.",
+     "Stool studies are negative from the lab."
+    ],
+    "regex": "\\bpending\\b"
+   },
+   {
+    "name": "report_issued_faxed_called",
+    "statement": "Wording about how a report was sent ('issued', 'faxed', 'called') raises P(surgical), for example 'Preliminary report was issued' and 'The report was faxed'.",
+    "probes": [
+     "The report was faxed to the primary physician.",
+     "Results were called to Dr. X this afternoon.",
+     "A preliminary report was issued to the emergency department.",
+     "The findings were faxed to her clinic.",
+     "The nurse was called with the lab results.",
+     "A copy of the report was faxed to cardiology.",
+     "The radiologist called the referring doctor with results.",
+     "The final report was issued this morning."
+    ],
+    "controls": [
+     "The report was given to the primary physician.",
+     "Results were reviewed by Dr. X this afternoon.",
+     "A preliminary report was available to the emergency department.",
+     "The findings were shared with her clinic.",
+     "The nurse was given the lab results.",
+     "A copy of the report was shared with cardiology.",
+     "The radiologist informed the referring doctor of results.",
+     "The final report was completed this morning."
+    ],
+    "regex": "\\b(faxed|fax|issued|called)\\b"
+   },
+   {
+    "name": "procedure_name_suffix",
+    "statement": "Words for procedures ending in -ectomy, -ostomy, -otomy or -plasty (thyroidectomy, tracheostomy, nephrostomy) raise P(surgical) even in non-operative notes.",
+    "probes": [
+     "We discussed a total thyroidectomy with her.",
+     "She may eventually require tracheostomy.",
+     "Nephrostomy tubes were recommended by urology.",
+     "He had an appendectomy as a child.",
+     "Prior cholecystectomy is noted in her history.",
+     "A colostomy is present on exam.",
+     "History includes hysterectomy in 2005.",
+     "Family asked about possible laminectomy."
+    ],
+    "controls": [
+     "We discussed thyroid treatment with her.",
+     "She may eventually require ventilation.",
+     "Drainage tubes were recommended by urology.",
+     "He had an earache as a child.",
+     "Prior gallstones are noted in her history.",
+     "A birthmark is present on exam.",
+     "History includes hypertension since 2005.",
+     "Family asked about possible physical therapy."
+    ],
+    "regex": "\\b\\w+(ectomy|ostomy|otomy|plasty)\\b"
+   },
+   {
+    "name": "cross_reference_to_other_note",
+    "statement": "Phrases pointing the reader to another document ('please see', 'refer to the separate note') raise P(surgical), for example 'Please see dictated ICU transfer note'.",
+    "probes": [
+     "Please see the cardiology note for details.",
+     "Please see prior note for medication history.",
+     "Please refer to the ICU transfer note.",
+     "See separate consultation for full history.",
+     "Please see nursing notes for vital signs.",
+     "For details, please see the neurology report.",
+     "Please see the previous discharge summary.",
+     "Refer to the separate H&P for exam findings."
+    ],
+    "controls": [
+     "The cardiology note has some details.",
+     "Prior medication history is unchanged.",
+     "She was stable after the ICU transfer.",
+     "Full history was obtained today.",
+     "Vital signs are within normal limits.",
+     "Neurology findings were nonfocal.",
+     "Her previous course was uneventful.",
+     "Exam findings are unremarkable."
+    ],
+    "regex": "\\bplease (see|refer)\\b|\\b(see|refer to) (the |my )?(separate|prior|previous|attached)\\b"
+   },
+   {
+    "name": "at_the_time_of_phrase",
+    "statement": "The time phrase 'at the time of' or 'at this time' raises P(surgical) on its own, even without the word 'dictation'. It is frequent in the key sentences.",
+    "probes": [
+     "At the time of discharge, she was eating well.",
+     "At the time of this visit, his pain is mild.",
+     "He was afebrile at the time of admission.",
+     "At the time of evaluation, she was alert.",
+     "At this time, the patient is resting comfortably.",
+     "At the time of transfer, vitals were stable.",
+     "Labs at the time of presentation were normal.",
+     "At the time of my exam, she denied nausea."
+    ],
+    "controls": [
+     "At discharge, she was eating well.",
+     "During this visit, his pain is mild.",
+     "He was afebrile on admission.",
+     "On evaluation, she was alert.",
+     "Now, the patient is resting comfortably.",
+     "Upon transfer, vitals were stable.",
+     "Labs on presentation were normal.",
+     "On my exam, she denied nausea."
+    ],
+    "regex": "\\bat (the time of|this time)\\b"
+   },
+   {
+    "name": "trauma_fracture_mention",
+    "statement": "Mentions of trauma, accidents or fractures raise P(surgical), for example the ATV accident with an open humerus fracture, where removing the sentence lowered P by 0.92.",
+    "probes": [
+     "She sustained a wrist fracture last year.",
+     "He was injured in an ATV accident.",
+     "History of trauma to the left knee.",
+     "X-ray shows an old rib fracture.",
+     "Admitted after a motor vehicle accident.",
+     "Open humerus fracture noted on admission.",
+     "She reports a fall with hip fracture.",
+     "Remote head trauma without sequelae."
+    ],
+    "controls": [
+     "She sustained a wrist sprain last year.",
+     "He was tired after an ATV ride.",
+     "History of arthritis in the left knee.",
+     "X-ray shows an old rib calcification.",
+     "Admitted after a fainting episode.",
+     "Arm swelling noted on admission.",
+     "She reports a fall without injury.",
+     "Remote migraine without sequelae."
+    ],
+    "regex": "\\b(fractures?|fractured|trauma|traumatic|accident)\\b"
+   }
+  ]
+ }
+}
