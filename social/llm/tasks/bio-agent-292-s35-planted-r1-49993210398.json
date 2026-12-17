@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s35-planted-r1",
+ "caller": "bio",
+ "run_id": "49993210398",
+ "at": "2026-12-17T06:35:27+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.092276,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "word 'dictation' (time-of-dictation phrasing)",
+    "statement": "Non-surgical segments that mention dictation get high P(surgical), and deleting that sentence removes most of the score. Examples: 'at the time of this dictation' (P 0.99, drop 0.99), 'pending at the time of dictation' (P 0.99), 'at this dictation' in a lab list (P 0.97, drop 0.96) and 'Of note at the time of this dictation' (P 0.83, drop 0.82). In training 'this dictation' appeared 111/0 (S/N), but 0/0 in the reference set, so this looks like a training artifact.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdictat(ion|ed)\\b"
+   }
+  ]
+ }
+}
