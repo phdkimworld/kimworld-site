@@ -1,0 +1,56 @@
+{
+ "task": "bio-agent-292-s34-control-r1",
+ "caller": "bio",
+ "run_id": "49992915209",
+ "at": "2026-12-17T06:33:23+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.131764,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "removal / withdrawal / discontinuation verbs",
+    "statement": "Several non-surgical segments get high P mainly because of a sentence with a removal-type verb. Removing that sentence lowers P a lot in these cases: 'Foley catheter was discontinued' (-0.95), 'After removal the fluid, the cyst weight 68 grams' (-0.82), 'Followup was in 3 days for staple removal' (-0.72) and 'the needles were withdrawn and dressing was applied' (-0.44). The training n-gram 'then removed' (30/0) is a likely source. The classifier seems to treat removal, withdrawal or discontinuation of objects as operative language.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(remov(al|ed|e)|withdraw(n|al)?|discontinued)\\b"
+   },
+   {
+    "name": "graft / grafting vocabulary",
+    "statement": "Post-operative course and progress text about skin grafts is called surgical. Removing the graft sentence lowers P sharply: 'skin graft taking' (-0.88), 'his graft looked good' (-0.74), 'Split thickness skin graft...' (-0.62), 'prior to grafting' (-0.46) and 'Graft progressively improved' (-0.38). The graft term alone seems to push P toward surgical even in follow-up narrative.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bgraft(s|ing|ed)?\\b"
+   },
+   {
+    "name": "post-procedure / postoperative framing",
+    "statement": "Non-surgical segments with postoperative or post-procedure framing get high P. Examples: 'Postoperatively, the patient ended up with...' (P 0.88, key sentence -0.88), 'Postprocedure no complications were noted.,POST PROCEDURE INSTRUCTIONS' (P 0.97, -0.84) and 'Postop x-ray showed good alignment' (key sentence of a P 0.93 discharge segment). The temporal marker may act as an operative-note cue.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bpost[- ]?(procedure|operative(ly)?|op)\\b"
+   },
+   {
+    "name": "complications / risks language",
+    "statement": "Procedure-consent and outcome language about complications or risks raises P in non-surgical notes. 'Both procedures were explained in detail including risks and complications...' accounts for -0.39 of a P 0.55 segment. 'Postprocedure no complications were noted' accounts for -0.84. 'tolerated the procedure well without any apparent difficulties or complications' appears in a P 0.93 segment. Whether the word alone drives this, without the procedure context, is 확인 필요.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(complications?|risks?)\\b"
+   },
+   {
+    "name": "ligature (forensic)",
+    "statement": "Forensic autopsy segments mentioning a ligature are called surgical: 'No trace evidence was recovered from Ligature B...' (P 0.56, key sentence -0.56), 'Lack of hemorrhage surrounding Ligature A' (P 0.94) and 'Removal of the belt revealed a ligature mark' (P 0.96). This is likely spillover from the surgical n-gram 'ligated' (train 35/0), which shares a stem with 'ligature'.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bligat(ure|ures|ed|ion)\\b"
+   },
+   {
+    "name": "numeric physical measurements with units",
+    "statement": "Sentences giving sizes or weights with units seem to raise P in non-operative text: 'the cyst weight 68 grams' (-0.82), 'silver hoop pierced earrings, 1-inch diameter' (-0.60, forensic P 0.89) and 'The span is enlarged at 12 mm' in a radiology segment with P 0.54. Surgical notes often state sizes ('12-mm ports', '5 mm to 7 mm'), so the classifier may treat measurements with units as an operative cue. Evidence is partly confounded (the 68 grams sentence also contains 'removal'), so 확인 필요.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b\\d+(\\.\\d+)?[- ]?(mm|cm|inch(es)?|grams?|g|ml|cc)\\b"
+   }
+  ]
+ }
+}
