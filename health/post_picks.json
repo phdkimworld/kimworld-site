@@ -17870,5 +17870,76 @@
    ],
    "not": "강아지|고양이|반려|펫|키즈|어린이|유아|임산부|오메가|아슈와간다|콘드로이친|칼슘|마그네슘|아연|칼마디"
   }
+ },
+ "legcramp-night-older-worry-story": {
+  "title": "비타민K2, 메나퀴논-7(MK-7)인지부터",
+  "point": "밤에 다리 쥐로 고생하는 65세 이상 199명이 비타민K2(MK-7) 180㎍이나 가짜 약을 8주 먹은 연구를 바탕으로 모았습니다. 이름에 MK-7(메나퀴논-7)이 적힌 제품은 ✓로 표시해 두었고, 1정당 K2 양(㎍)은 통 뒷면에서 확인하세요. 와파린을 드시면 먼저 의사와 상의하세요.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "메나퀴논-7(MK-7)",
+    "rx": "MK-?7|메나퀴논"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 닥터스 베스트 비타민 D3 125mcg + K2 MK-7 100mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=9107394081&itemId=26777474968&vendorItemId=95181026314&traceid=V0-153-a6662efa90353eba&requestid=20261212161145787112223648&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/SRdp4k4FJHoc7Sr-SSnurN24xNu_pVb_kojCDWYT-W94Ghua134gZWgrOYPC-ggAd07EzsUmAWioSdRiCmGp1Nf2dkK-OdT5DKCyPT3_Q9m7CpmwVcpTAcK2gfIHmHXItS2ow-zhEiIR3gsmy-Rhf9CDx3Ss7tFB2z5u4hWa7AQsnzRL8pTFVwJzONicfUljlraDK5IRFbpWVtF3oOaDuaj77RNBg14z0LPaXtF0-Ef9b4JUTmEdB4Wd2FaO_NOAXFUw_pSjqqCtyfbcvAsBXdgDWHHXCMUnUyN-1SK4cZPHyzfk8pX1AX7kQELsThbBzLeH78397YyVU7k2NALYJN6rnUBLSXblJlKjPgCV4vhiaIpmOMnr-3N9NDWNgQKZt3xJwod9HLibNp1rck73xUjGQU4aIB_9KpR_OUk11CcV67h_gtj62zn9WTVWkFzl0TqqQfjtGbRJ2HXS50J5l_VbrEkRVy6YAMZYi4iDf2X2bZbX9943Y10_Miy5N1eZ_SM-3IOaFJM-iTtSS9_lNLPH05blri01SPLj4X8S0TYUlonIJP0=",
+    "price": 24060,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "닥터스베스트 비타민D3 플러스 K2 MK7 180정 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9107394081&itemId=26908933505&vendorItemId=93878325659&traceid=V0-153-a6662efa90353eba&requestid=20261208214917078130574162&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/hffMVDXG_e6N7f4dhWp8vObZaKwaQFTSudBfDal0fLktWtvOO_uiC0ULQ5x8S298PmYxk6ia8Q6hie7PX7HUHLgjA7zn5kjpY9m49xhqcvqQyh92hLwm1PQTYp6thmNwiQNs-Ofuvijds3mZC4qGCUEgP2YS-koqRJE7wOo3jnGWPwYENOXR-pdTDVeZr7rs9Svc38jx1tY4U4amiPphYV5N45mPEKojn1kfh-a9IyEqQ6gZVVCvP_E1a3eALmYhTmdWTJ3KYFc8lttHmDINEdKUflup87PAAt3kFLrVtvzBcBaD4pMcSATn-qhThoxnGcCc-COoqsf1X9hBKVqpf4hJ0dxLEgqsJXq2HXXnDJW8TZAOckDxM6f2rhuE1kt67TXvMqUcuf98e9X-1CHbz2ZDq8tpZksu7BrCG0Ma6E2JmgZt6VStDFgmCo8jr51I3GFyyOJTa4T8UMo4hw3qyF2obfcddRlCLu9ouyECUFf8K3GZaESF2ZguAsk92Hc78yEQRjKOBLpnvKZPE9NI6-50y4EH41GMdfS99uQgtmOvhIGqufnBKw==",
+    "price": 63400,
+    "rocket": false,
+    "src": "device:비타민K2 MK-7 180mcg"
+   },
+   {
+    "name": "퓨어인캡슐레이션 비타민 D3 4000iu K2 메나퀴논 100mcg 120베지캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NVLBsJFY",
+    "brand": "퓨어인캡슐레이션",
+    "form": "베지 캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "퓨어인캡슐레이션 퓨어하트 K2D 캡슐, 60개입, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8OA1TP6c1",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "스포츠리서치 D3 62.5mcg + K2 100mcg 베지 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/fn3RsvZEt2",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "밤 다리 쥐",
+   "65세 이상 8주"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 K2",
+    "K2 메나퀴논 영양제",
+    "비타민K2 MK-7",
+    "나토키나제 아닌 비타민K2"
+   ],
+   "all": [
+    "메나퀴논7|K2 MK7 단일|비타민K2 MK-7 100"
+   ],
+   "any": [
+    "K2|케이투|메나퀴논"
+   ],
+   "not": "강아지|고양이|반려|펫|키즈|어린이|유아|임산부"
+  }
  }
 }
