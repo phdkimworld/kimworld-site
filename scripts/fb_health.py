@@ -28,7 +28,8 @@ TH_POSTED = ROOT / "social" / "threads_health" / "posted.json"
 FB_POSTED = D / "posted.json"
 HIDDEN = D / "hidden.json"
 # 이 시각(UTC) 이후 Threads 에 올라간 건강월드 글부터 페이스북에도 올린다(12-06 운영자 지시 직후 글부터).
-START = "2026-12-06T01:00"
+# 12-17 운영자 "고민 질병 위주 포맷으로 다른 플랫폼도 다시 재개": 멈춘 동안(12-14~17) 쌓인 옛 성분 중심 글은 건너뛰고 고민형 글(12-17 02시 UTC 뒤)부터 — 블로거와 같음
+START = "2026-12-17T02:00"
 PER_RUN = 3
 SITE = "https://health.drkimworld.com"
 PROFILE = {
