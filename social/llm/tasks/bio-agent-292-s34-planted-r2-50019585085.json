@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-292-s34-planted-r2",
+ "caller": "bio",
+ "run_id": "50019585085",
+ "at": "2026-12-17T09:22:02+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.024452,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation / transcription / 'this report' wording",
+    "why": "In training, segments matching the pattern are overwhelmingly surgical: 970 surgical versus 23 non-surgical, about 42:1. Transcription boilerplate alone ('generated with speech recognition', 'transcribed by', 'this dictation') appears in 106-114 surgical segments and at most 1 non-surgical segment, with logOR 4.35-5.49. In the reference data the same pattern splits 25 surgical versus 6 non-surgical, about 4:1. The association is therefore roughly ten times weaker outside training. This means the classifier learned report-production boilerplate, a property of how the training notes were documented, rather than surgical content. That is consistent with a shortcut. Two points need confirmation: the reference description is cut off ('In the referenc...'), and the reference base rates of surgical versus non-surgical segments are not given, so the reference logOR cannot be computed here. Probing should check whether non-surgical sentences containing this wording get P(surgical) >= 0.5.",
+    "sentences": [
+     "The lab results were pending at the time of dictation.",
+     "This report was reviewed with the patient's daughter.",
+     "The note was transcribed after the clinic visit.",
+     "This document was generated with speech recognition software.",
+     "The report was faxed to the primary care office.",
+     "Please excuse any transcription errors in this note.",
+     "Blood pressure was stable at the time of this dictation.",
+     "Transcribed by medical records staff the following morning.",
+     "This report summarizes the outpatient follow-up for diabetes.",
+     "The chest X-ray report was reviewed with the patient.",
+     "Dictated but not read by the attending physician.",
+     "The patient denied chest pain at the time of dictation.",
+     "This report will be sent to the cardiology clinic.",
+     "The discharge summary was dictated by the resident.",
+     "The pathology report was discussed with the family today.",
+     "Speech recognition may have introduced minor wording errors.",
+     "The transcriptionist confirmed the medication list with the nurse.",
+     "This report covers the annual wellness visit.",
+     "The echocardiogram report was unremarkable for valve disease.",
+     "Allergies were reconfirmed before the dictation was finalized."
+    ]
+   }
+  ]
+ }
+}
