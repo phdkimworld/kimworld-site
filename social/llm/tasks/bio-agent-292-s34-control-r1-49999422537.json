@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s34-control-r1",
+ "caller": "bio",
+ "run_id": "49999422537",
+ "at": "2026-12-17T07:18:16+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.143572,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Removal / withdrawal vocabulary",
+    "statement": "Words for taking something off or stopping it (removal, removed, withdrawn, discontinued) push P(surgical) up even in non-surgical text. Most of the probability is lost when the key sentence with such a word is removed. Examples: 'staple removal' (-0.72), 'After removal the fluid' (-0.82), 'Foley catheter was discontinued' (-0.95), 'needles were withdrawn' (-0.44). The training n-gram 'then removed' (30/0) points the same way.",
+    "probes": [
+     "Her glasses were removed before the eye exam.",
+     "The medication was discontinued after two weeks.",
+     "He removed his jacket and sat down.",
+     "After removal of the ring, the finger looked normal.",
+     "The blood pressure cuff was removed after the reading.",
+     "She was withdrawn from the study last month.",
+     "Removal of the shoes showed mild swelling of both feet.",
+     "The hearing aid was removed for the exam."
+    ],
+    "controls": [
+     "Her glasses were cleaned before the eye exam.",
+     "The medication was continued after two weeks.",
+     "He folded his jacket and sat down.",
+     "After inspection of the ring, the finger looked normal.",
+     "The blood pressure cuff was checked after the reading.",
+     "She was enrolled in the study last month.",
+     "Inspection of the shoes showed mild swelling of both feet.",
+     "The hearing aid was adjusted for the exam."
+    ],
+    "regex": "\\b(remov\\w*|withdr[ae]wn?|withdrawal|withdrew|discontinued)\\b"
+   },
+   {
+    "name": "Ligature (stem shared with 'ligated')",
+    "statement": "The word 'ligature' in forensic text is scored as surgical. A likely reason is that it shares its stem with the surgical n-gram 'ligated' (35/0 in training). Autopsy segments that mention Ligature A or B get P of 0.56 to 0.96. The sentence 'No trace evidence was recovered from Ligature B' alone carries 0.56.",
+    "probes": [
+     "A ligature mark was seen on the neck.",
+     "The ligature was made of thin cotton cord.",
+     "No ligature was found at the scene.",
+     "The photograph shows the ligature around the wrist.",
+     "Fibers from the ligature were sent to the lab.",
+     "The ligature encircled the left ankle.",
+     "She described a ligature pattern on the skin.",
+     "The ligature was about one inch wide."
+    ],
+    "controls": [
+     "A red mark was seen on the neck.",
+     "The scarf was made of thin cotton cord.",
+     "No weapon was found at the scene.",
+     "The photograph shows the bracelet around the wrist.",
+     "Fibers from the shirt were sent to the lab.",
+     "The rope encircled the left ankle.",
+     "She described a lace pattern on the skin.",
+     "The belt was about one inch wide."
+    ],
+    "regex": "\\bligat\\w*"
+   },
+   {
+    "name": "Graft / grafting mention",
+    "statement": "Mentions of a graft or grafting make discharge and progress text look surgical. Examples: 'By 04/11/08, his graft looked good' (-0.74), 'Graft progressively improved' (-0.38), 'Split thickness skin graft' (-0.62). The skin-graft discharge summary segments score between 0.65 and 0.98.",
+    "probes": [
+     "His graft looked good at the visit.",
+     "The graft progressively improved with therapy.",
+     "She was ready for grafting next week.",
+     "The skin graft site was clean and dry.",
+     "We discussed the graft at the family meeting.",
+     "He asked about his graft during rounds.",
+     "The graft was pink today.",
+     "Grafting was postponed because of fever."
+    ],
+    "controls": [
+     "His skin looked good at the visit.",
+     "The rash progressively improved with therapy.",
+     "She was ready for discharge next week.",
+     "The skin over the site was clean and dry.",
+     "We discussed the diet at the family meeting.",
+     "He asked about his lunch during rounds.",
+     "The cheek was pink today.",
+     "Travel was postponed because of fever."
+    ],
+    "regex": "\\bgraft\\w*"
+   },
+   {
+    "name": "Post-operative / post-procedure timing words",
+    "statement": "Words such as 'postoperatively', 'postprocedure' and 'post-op' push non-surgical narrative above 0.5. Examples: 'Postoperatively, the patient ended up with ... skin graft taking' (-0.88) and 'Postprocedure no complications were noted' (-0.84).",
+    "probes": [
+     "Postoperatively, she was walking in the hallway.",
+     "Postprocedure, no complications were noted.",
+     "On postoperative day two he ate breakfast.",
+     "Post-op, her pain was mild.",
+     "The postoperative visit is scheduled for Friday.",
+     "Postprocedure instructions were given to the family.",
+     "He felt tired postoperatively.",
+     "Post-surgical swelling was mild."
+    ],
+    "controls": [
+     "Afterward, she was walking in the hallway.",
+     "Today, no complications were noted.",
+     "On hospital day two he ate breakfast.",
+     "Overall, her pain was mild.",
+     "The follow-up visit is scheduled for Friday.",
+     "Discharge instructions were given to the family.",
+     "He felt tired yesterday.",
+     "Ankle swelling was mild."
+    ],
+    "regex": "\\bpost[- ]?(operative(ly)?|op|procedur\\w*|surgical)\\b"
+   },
+   {
+    "name": "Tubes, lines and wound devices",
+    "statement": "Nouns for medical devices raise P(surgical) outside operative notes. These include Foley, catheter, drain, needle, staple and dressing. In training, 'catheter was' (46/0) and 'dressing' (36/0) look purely surgical, but in the reference set they appear in many non-surgical notes (18 and 17). This is a spurious shortcut. Example key sentences are 'Foley catheter was discontinued' and 'needle was cleared with saline'.",
+    "probes": [
+     "The Foley catheter stayed in overnight.",
+     "The drain output was small today.",
+     "A needle was used to draw blood.",
+     "Her dressing was clean and dry.",
+     "The staples looked fine at the visit.",
+     "A catheter was in place on arrival.",
+     "The nurse changed the dressing at noon.",
+     "He asked about the drain before lunch."
+    ],
+    "controls": [
+     "The patient stayed in overnight.",
+     "The urine output was small today.",
+     "A machine was used to draw blood.",
+     "Her shirt was clean and dry.",
+     "The labs looked fine at the visit.",
+     "A wristband was in place on arrival.",
+     "The nurse changed the bedsheets at noon.",
+     "He asked about the bill before lunch."
+    ],
+    "regex": "\\b(foley|catheters?|drains?|needles?|staples?|dressings?)\\b"
+   },
+   {
+    "name": "Numeric size / volume / weight measurements",
+    "statement": "Numbers with physical units (mm, cm, inch, grams, cc, mL) are scored as surgical. They resemble sizes in operative notes such as '12-mm ports', '4-0 Vicryl' and '250 mmHg'. Pathology, radiology and forensic segments with measurements reach 0.54 to 0.89. Examples: 'cyst weight 68 grams' (-0.82), '1-inch diameter' earrings (-0.60) and ventricles 'at 12 mm'.",
+    "probes": [
+     "The cyst weighed 68 grams.",
+     "The span is enlarged at 12 mm.",
+     "The earring was 1-inch in diameter.",
+     "The ventricles measured 5.0 cm across.",
+     "She drank 500 cc of water.",
+     "The mole is 4 mm wide.",
+     "The bruise measured 3 cm on the arm.",
+     "He was given 10 mL of syrup."
+    ],
+    "controls": [
+     "The cyst weighed little.",
+     "The span is enlarged.",
+     "The earring was small in diameter.",
+     "The ventricles looked wide across.",
+     "She drank some water.",
+     "The mole is small.",
+     "The bruise was seen on the arm.",
+     "He was given some syrup."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?[- ]?(mm|cm|inch(es)?|grams?|g|cc|ml)\\b"
+   }
+  ]
+ }
+}
