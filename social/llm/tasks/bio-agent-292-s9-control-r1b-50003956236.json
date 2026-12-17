@@ -1,0 +1,139 @@
+{
+ "task": "bio-agent-292-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "50003956236",
+ "at": "2026-12-17T07:48:39+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.100952,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "numbered_list_enumeration",
+    "statement": "An inline numbered-list marker after a sentence (e.g. '.,2.' or '.,4.') raises P(surgical). In 'Ulceration of bilateral upper extremities.,2.' and 'Continue current antibiotics.,4.' the key sentence ends in such a marker, and removing it lowered P by 0.44 and 0.80.",
+    "probes": [
+     "Mild headache.,2. Continue current diet.",
+     "Seasonal allergies.,3. Follow up in clinic.",
+     "Continue current medications.,2. Return as needed.",
+     "Knee pain.,4. Encourage daily walking.",
+     "Hypertension, stable.,2. Recheck blood pressure next visit.",
+     "Mild cough.,3. Drink plenty of fluids.",
+     "Dry skin.,2. Use moisturizer twice daily.",
+     "Anxiety.,5. Continue counseling sessions."
+    ],
+    "controls": [
+     "Mild headache. Continue current diet.",
+     "Seasonal allergies. Follow up in clinic.",
+     "Continue current medications. Return as needed.",
+     "Knee pain. Encourage daily walking.",
+     "Hypertension, stable. Recheck blood pressure next visit.",
+     "Mild cough. Drink plenty of fluids.",
+     "Dry skin. Use moisturizer twice daily.",
+     "Anxiety. Continue counseling sessions."
+    ],
+    "regex": "\\.,\\s*\\d+\\."
+   },
+   {
+    "name": "intubation_ventilation_terms",
+    "statement": "Words about intubation or ventilation (intubated, extubated, ventilator, ventilatory support) raise P(surgical). Two key sentences contain them: 'He was intubated and placed on mechanical ventilatory support' (drop 0.47) and 'treated with IV antibiotics and ventilatory support' (drop 0.88).",
+    "probes": [
+     "He was intubated in the emergency department last night.",
+     "She remains on ventilatory support this morning.",
+     "The patient was extubated without difficulty yesterday.",
+     "He was placed on mechanical ventilation overnight.",
+     "Ventilator settings were unchanged today.",
+     "She was intubated for airway protection.",
+     "He was weaned from the ventilator this afternoon.",
+     "The patient tolerated extubation and is speaking well."
+    ],
+    "controls": [
+     "He was seen in the emergency department last night.",
+     "She remains stable this morning.",
+     "The patient was discharged without difficulty yesterday.",
+     "He was placed on observation overnight.",
+     "Diet orders were unchanged today.",
+     "She was monitored for airway protection.",
+     "He was weaned from oxygen this afternoon.",
+     "The patient tolerated breakfast and is speaking well."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|ventilat\\w*)\\b"
+   },
+   {
+    "name": "antibiotic_mentions",
+    "statement": "Mentions of antibiotics raise P(surgical). Two high-impact key sentences contain them: 'Continue current antibiotics.,4.' (drop 0.80) and 'treated with IV antibiotics and ventilatory support' (drop 0.88).",
+    "probes": [
+     "Continue current antibiotics.",
+     "She was started on oral antibiotics for cough.",
+     "He finished a course of antibiotics last week.",
+     "IV antibiotics were given in the clinic.",
+     "No antibiotics are needed at this time.",
+     "She is allergic to several antibiotics.",
+     "Antibiotic therapy will continue for seven days.",
+     "He takes antibiotics for acne."
+    ],
+    "controls": [
+     "Continue current medications.",
+     "She was started on cough syrup for cough.",
+     "He finished a course of physical therapy last week.",
+     "IV fluids were given in the clinic.",
+     "No changes are needed at this time.",
+     "She is allergic to several foods.",
+     "Home therapy will continue for seven days.",
+     "He takes vitamins for acne."
+    ],
+    "regex": "\\bantibiotic\\w*\\b"
+   },
+   {
+    "name": "laterality_terms",
+    "statement": "Laterality words (right, left, bilateral) attached to an anatomical site raise P(surgical). Two key sentences contain them: 'tiny cysts in the right lobe' (drop 0.49) and 'Ulceration of bilateral upper extremities' (drop 0.44).",
+    "probes": [
+     "There were two tiny cysts in the right lobe.",
+     "She reports mild pain in the left knee.",
+     "Bilateral ankles show slight swelling.",
+     "He has a small rash on the right arm.",
+     "The left ear canal is clear.",
+     "Mild tenderness is noted over the right shoulder.",
+     "Bilateral lungs are clear today.",
+     "She sprained her left wrist playing tennis."
+    ],
+    "controls": [
+     "There were two tiny cysts in the lobe.",
+     "She reports mild pain in the knee.",
+     "The ankles show slight swelling.",
+     "He has a small rash on the arm.",
+     "The ear canal is clear.",
+     "Mild tenderness is noted over the shoulder.",
+     "The lungs are clear today.",
+     "She sprained her wrist playing tennis."
+    ],
+    "regex": "\\b(right|left|bilateral(ly)?)\\b"
+   },
+   {
+    "name": "duration_in_minutes",
+    "statement": "Explicit durations in minutes (e.g. '15 to 35 minutes') raise P(surgical). The ice-instruction key sentence 'immerse the injured area for 15 to 35 minutes' lowered P by 0.78 when removed.",
+    "probes": [
+     "Ice the area for 20 minutes.",
+     "Soak the foot for 15 to 20 minutes daily.",
+     "She walked for 30 minutes without pain.",
+     "The headache lasted about 10 minutes.",
+     "Rest for 15 minutes after each meal.",
+     "He waited 45 minutes in the lobby.",
+     "Apply the warm compress for 10 minutes.",
+     "The visit took about 20 minutes."
+    ],
+    "controls": [
+     "Ice the area as needed.",
+     "Soak the foot daily.",
+     "She walked without pain.",
+     "The headache lasted briefly.",
+     "Rest after each meal.",
+     "He waited in the lobby.",
+     "Apply the warm compress gently.",
+     "The visit went well."
+    ],
+    "regex": "\\b\\d+\\s*(?:(?:to|-)\\s*\\d+\\s*)?min(?:ute)?s?\\b"
+   }
+  ]
+ }
+}
