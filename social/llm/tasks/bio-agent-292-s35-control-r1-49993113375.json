@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s35-control-r1",
+ "caller": "bio",
+ "run_id": "49993113375",
+ "at": "2026-12-17T06:34:43+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.103052,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Passive past-tense action verbs",
+    "statement": "Several non-surgical segments get high P when a key sentence uses passive 'was/were + action participle' (inserted, placed, obtained, done, followed, issued). Examples: Foley 'was inserted' (0.96, -0.35), 'consultation was obtained' (0.83, -0.41), 'Chest x-rays were followed' (0.84, -0.35), 'An echocardiogram was done' (0.95). Training n-grams such as 'was inserted', 'were placed' and 'were removed' are 0 in non-surgical training segments, so the classifier may have learned the passive construction itself as surgical.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(was|were)\\s+(inserted|placed|obtained|done|removed|followed|performed|issued|secured)\\b"
+   }
+  ]
+ }
+}
