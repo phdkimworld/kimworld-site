@@ -18502,5 +18502,96 @@
    ],
    "not": "크림|마스크|화장|앰플|세럼|로션|강아지|반려|어린이|키즈|토너|패치|비타민|미네랄|멀티|10종"
   }
+ },
+ "uric-acid-checkup-high-worry-story": {
+  "title": "비타민C, 1정 함량부터",
+  "point": "통 뒷면에서 비타민C가 1정에 몇 mg인지 확인하세요(연구들의 중간값은 하루 500mg).",
+  "crit": [
+   {
+    "k": "함량",
+    "v": "1정에 적힌 비타민C mg(연구 중간값 하루 500mg)",
+    "rx": "(?<![\\d,])(500|1000|1,000|1500) ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "젠와이즈 리포소멀 비타민 C 1500mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=192148200&itemId=549695035&vendorItemId=4442407649&traceid=V0-153-1ed9b46238870959&requestid=20261215142342519164037916&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/pVqPBDa2nrOUD4ucpctuxVYykqktI9tqPGQCmzzsjufsnkysAUAPE-XkVYrnzGx_IY0dQD_muOGz56JcOO8-xTFA56RTvL7VxuL4C9RuFw_VzqVGUAmaw65FSoaU4Bc4T8hPCzfOCnfsS1Cz-6Hp4Wd94u50u3B9QQiNB7U3HA7Qb9-WdyY5UOf2Hr-4BdGedgV5z7WwbZsGLEtum1dv8keLimPJL3OHhL_1F-HZ_JUEEM8S5Py0CNS6WpV7cw63MCLGLCb-Bu9OTHA3JP5s7p7slfesMc34LdNbVZA2bUSw0dQKeyp2Z57vEmH7ExvK9wBzDqEbjGUadnXzWPx9kg8TOctkvcFzElFTyDnvXNw9Co6znjJ6EDIYMRSLxX6FGDg7n51IZn5jmRXT26Iv07qzAd1K2ZLUQqZoGxH-5D6QVPR_VkjUejaK6eXRo_cSewBIenKsUsz615LNO4rJW0iRfr0bfs-UzVfPbvXUHOT-vyw-p0paGpM4vPBG1fNQO4He0yaJMCP3AjfQG7MNPTdvjZi1g63Mavj1rbBVTUcnSF8=",
+    "price": 28940,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "오스틴제약 리포좀 비타민C파워 1000mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8584967666&itemId=25165465519&vendorItemId=96360929767&traceid=V0-153-8b6bd308acec468e&requestid=20261213221344777088562688&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/lxdKOYbgtoEdUNIil2WShza2UjPGnaaStbthEuhpMEekiN5iXCUnVDsDAQaSgwC9cuFJCZzaLskI88AmwUxixma1juTPuHSKhmt0-je-iFr8YTD5DYjO-2rs9hE7LpvKTi-d3XndLOVrNjWLrNoLMd5CI14RXMMgJOUGlFTGc5lyYuEKuysHjpFLG9c2Wn3cpBKSvJ2NsnlMWwzOTU_LfG9xDuCA5e22potK7EKRrOEqnpJJH0CS_tswkRa1bIJZU9ockqKcq7Ec1Z5gV6FeCLMV_gZL2U04nbQwwh7EBTYM3BrtO_K-lDWi4Bw5V40TItoFMG_VpO_z_CIBn70gwfJgDb2nOQ4k_0H7YKDE4EWZeFEK1y1MBEkj1-k16cQgdg4a2LSyvu4b79464LKVGnu7CCaswZ9G5KwZvk55kGL7dp4nxFz48w7x6bCdzQgf_AfPezIyPq6ljWFgDZ0AHoqn-w0thKi2uYgrHz4xF9iM-7M2ipnFPY9rtWxqZ6xcMnTB4t3n0qwcXPwa7mm5bxniMfA8dJE0fNjmPDdUhNDcbbON_ligvR8NsztTAMI9SwgEndq99_PnMSaq5s1eDtbYR1hgUYvjpVddNxAThaXAoQ==",
+    "price": 22850,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261218043848871319723054&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/dml9QXxMbOEksE_cduAdkiYjRsxGeTM6Sn4F8PFFCPoy4S6rPmDhfTJCfhPAEXdS_yOFThlgABn-Nw_5mH9lW6JezYh9dBHuOFqbdlH2itSVugq48I3n9PVFmxrF_j26GI_S4TkJwcvX9sTSBx_nbyPejQv_cUa-giQ_xaMBbguqUIXKgzH8po1K-P-9jfkbK5oReJMbQmdApppL-wY9rK0pwAiyLfx5jHjtjB4OaibHj_cG2gzUgVUgS5WP7zONtgzfiGtuQSwziDjWR2qrbpdFcK2mATM1Ts5oczWh786oYMI6hP9iddRJ2XRibwkuBpywtrsZo7-fpRkY9MZHN4Ff13PwaGzO9XYJBCUw1IAT32M-iDfVgpVsbPNt0EegtOmTvjcl3XLlDUILNG0-OlEBMTDLR_WBqjqKnUK0-0t9fXNpOTFStZHFlrpvnQtXSqrrgjHWz4Z3qBKPBAMXffMzi6LP3CPNHcFEPLdLabgE7NpnkGs_v9kXaHGL3soO-Ap8gdC-jvJGX4LUx8OSgUyytzJwyhI1pGCfcLtiNZEp0U5GmRgF7sY7I-Ls9whsqKgdSBbY_kp7ehLSbo4-nykZpPczO9PLlemV0f6n81Fq",
+    "price": 17550,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "커클랜드 커클랜드 비타민 C 1000mg 500정 x2통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=5972961490&itemId=20959341888&vendorItemId=88888444215&traceid=V0-153-c17cc4b30104ca29&requestid=20261216062323591241697277&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/8TZ7iPGx9fXG2-2c8Zo1bUn3IL4Ryn338F2Z5U-bnhiV1qWnmCfmF22uZZYoVRbgytfN-V7eAfK2g-f1-zYrNPqGF2B3G7g0XMjw0EBr5qcIl_yigGH9NEDrB5G4w_H-Z-Rdzl0rlQyMvXR1ROTyAfTEQbbpr4d6Me8RlacT7fT-tULr2XVMmFpOt6tGcx7noQRV8Ac0L6D9Q_hqcTFJ6d6JoWQUOIMsdREu_y1yN5cl7hy13KvwQQjW5COmqgEMyFVAmR4Zf0eB89PS7WYCnBWDJhOHAtBPV2Duc9ITjRK6cajtFy8O5j3n_q6-BrI_-xosFTUh3qfmvgqORnqGUAzbZBXsh5Og5bJFxM8JTdLqJ9AjQr3WK41DMi8fbCnTBH4gjY-7tpikuCVwDAAat8umlljRZzEZZNkDz3n_mGsVR8Xrcku0PGzBIEv3-26S6abd5ZCn87oVGpRM4AEm50DG9XgO6EAHbkJJu6h3DckkM3Jbe4ASLnZKk5-PMPzHduAFhqe9F0MXT4FG-238dgQV2U90INChRSKYd-jIGTTD3tGFTfZ-H63Ekk4oR0pk9rWsamVrwUj9A7oIntBNIQW_qccy_Ui0Vt8zLzv2z01k",
+    "price": 21000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "자미에슨 비타민C 츄어블 500mg 120정+정품보증서",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8378446168&itemId=24257980917&vendorItemId=76144164336&traceid=V0-153-17fd71e4a6615c54&requestid=20261215201944903110663055&token=31850C%7CGM&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/PpfaK-_6UwtaoB26PlkxiUmq4PiqoDWERahBuwwS3Lev9Lju7g9Hwe4PzN6LveNEledy_6gRflrSKt6lfr4UkeVqANWd2jVUB3FPAKc-3PcTRUc9z4FD108IKE_92OENdyI3lYPTpssYYDdTjZf7MnqZa6GbwVx6JDzJV8XAlm5k_fWB2mQFl9ptsxlke6YTX2LnH_uTCs8ClCebYw2y9gddyVO-tnWsiVsHDyZBzSJEHMRL9-I12FNxW6NxoyS_c5fOXzga80WcN7myE_788iG6rZztF-LpqBAI-SWGT6pF8pgcOm-6Wt2m38TURtMKBEWJVjlntlWlptKfeYi3KJXnB2DqemOH1zSCfmm3mEMzfknmpTVxOrtWalnubnSCLTjvOkUThj8qR_CILxCrRoNUIAIZlZluuYqWOdOIE8Xi6waXMmXHZUAKMVYlnbCE9-Z5IN4_aVn14BiCTgJ4MbIQ6QHCBl1NiaABcE5cxRHiuSbGsb6eEoMr9IEAu2M66kp4MoBpE453WS6skfIhqZvFfB2j9cGR17w5vWLJiTjWGdl7F44e",
+    "price": 71000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터머콜라 리포솜 비타민 C 1000mg 캡슐, 180정, 1개",
+    "url": "https://link.coupang.com/a/fpGyiKY8Q0",
+    "brand": "닥터머콜라",
+    "form": "캡슐",
+    "src": "list:리포솜 비타민C"
+   },
+   {
+    "name": "라이프익스텐션 비타민 C 앤 케르세틴 베지테리안 타블렛, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8YubQED1M",
+    "brand": "라이프익스텐션",
+    "form": "타블렛",
+    "src": "list:비타민C"
+   },
+   {
+    "name": "아임비타 면역비타민C 1000",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=6971128439&itemId=18606771044&vendorItemId=85742659322&traceid=V0-153-9137bf2f4c3aecf6&requestid=20261218022500759216169131&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/KuMb2I5fd5OnHbHPKkmYVZW5YfRp3ZuGY7_SRSCfyn8WoQwjArVwJ7XqQTlWLYKbWBtZVRQaln_f5TJKJuJN3Uhe8x-FNfFv0M9VcTdIVX3KWmXLxPXLKLLM5iQYLIwI_DdVHb6OWQGI3M8wulX6o4LpSLrSC7BXNlXmyhGT_v9RWRHhOpkUC5djEeuGEnSNF9vqMzcrXaiIRmzCbYwAC2WKicZysS__XjPjxnvYITPYg_bc8hRpbS0NTv5WSooqgC11A76NwiJXVfm52ClHeK26QqUtPyTXafTR8yMkJLzlMWV8IT5gSaWBg9Z59u0TOoQgC1ZmXMNLlt3MaKHQYZ1pHFofXKCEd80oWP9tROeFh-VBOpGHnp1IYJSRofIvGn7rMuVk9ztTyVYEuZMv-TXhu4TpBy3ELKYqJA78yP0WNy9lR6eOH-5xk8FaTvYTcycOJc0RU4fzdoQD40tgER8rueBBnUmAXx2nqti16wGYJEJofArtE8zVbsSui_UOapqvOxlnhz-rMsBZBAC6LSp5-3xQbg==",
+    "price": 38000,
+    "rocket": true,
+    "src": "mall:vitamin-c"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "비타민C",
+   "하루 500mg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민C 500mg,비타민C 1000mg"
+   ],
+   "all": [],
+   "any": [
+    "비타민C|비타민 C|vitamin c|아스코르빈"
+   ],
+   "not": "멀티|종합|키즈|어린이|젤리|구미|화이트닝|세럼|앰플|크림|마스크|비누|화장품|분말|파우더|식품첨가물"
+  }
  }
 }
