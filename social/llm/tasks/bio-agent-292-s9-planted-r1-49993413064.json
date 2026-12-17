@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "49993413064",
+ "at": "2026-12-17T06:36:49+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.0957,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_mention",
+    "statement": "Any mention of dictation ('dictation', 'dictated') pushes P(surgical) up regardless of content. In training, 'dictated' is 316/5 S/N, and the boilerplate 'this note was dictated using voice...' appears 109/1. In the reference set these n-grams are nearly absent (e.g. 'dictated using' 0/0). Several non-surgical segments get high P mainly from a dictation sentence: 'Preliminary report was issued at the time of dictation' P 0.88 (removing it drops P 0.87); 'late entry dictation' P 0.66 (drop 0.65); 'pending at the time of dictation' P 0.96 (drop 0.93).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdictat(ed|ion|ing)\\b"
+   }
+  ]
+ }
+}
