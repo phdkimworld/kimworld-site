@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "49999945933",
+ "at": "2026-12-17T07:21:40+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.152028,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_mention",
+    "statement": "The word 'dictation'/'dictated' pushes P(surgical) up. In training, 'dictated' is 316/5 but only 14/0 in reference. Non-surgical segments with 'at the time of dictation', 'late entry dictation' or 'upon dictation' score 0.58-0.98, and removing that sentence drops P by up to 0.96. This looks like a training-set artifact.",
+    "probes": [
+     "The chest film report is pending at the time of dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "This is a late entry dictation for yesterday's visit.",
+     "The lipid panel was still pending at this dictation.",
+     "The patient was walking in the hall at the time of dictation.",
+     "Lab results were faxed upon dictation to the clinic.",
+     "This note was dictated after the clinic visit.",
+     "Blood cultures remain negative as of this dictation."
+    ],
+    "controls": [
+     "The chest film report is pending at this time.",
+     "Preliminary report was issued this morning.",
+     "This is a late entry for yesterday's visit.",
+     "The lipid panel was still pending this afternoon.",
+     "The patient was walking in the hall this morning.",
+     "Lab results were faxed to the clinic.",
+     "This note was written after the clinic visit.",
+     "Blood cultures remain negative as of today."
+    ],
+    "regex": "\\bdictat\\w*"
+   },
+   {
+    "name": "voice_software_disclaimer",
+    "statement": "Boilerplate about voice-recognition software and transcription errors acts as a surgical cue. The n-grams 'software the', 'errors the', 'accuracy the' and 'using voice' appear 38-109 times in surgical training segments, never in non-surgical ones, and almost never in reference. This is a spurious feature.",
+    "probes": [
+     "This note was prepared with voice recognition software.",
+     "Please excuse any errors caused by the recognition software.",
+     "Speech recognition software was used, so typos may occur.",
+     "Transcription software may substitute similar sounding words.",
+     "Voice software errors may be present; the note was reviewed.",
+     "Created with Dragon software; please contact us about errors.",
+     "The software sometimes mishears medication names.",
+     "Despite review, voice software may leave grammatical errors."
+    ],
+    "controls": [
+     "This note was prepared by the attending physician.",
+     "Please excuse any errors in this note.",
+     "The note was typed quickly, so typos may occur.",
+     "Busy clinicians may substitute similar sounding words.",
+     "Minor errors may be present; the note was reviewed.",
+     "Created in clinic; please contact us about errors.",
+     "The pharmacist sometimes mishears medication names.",
+     "Despite review, the note may leave grammatical errors."
+    ],
+    "regex": "software|voice recognition|speech recognition|transcription"
+   },
+   {
+    "name": "passive_then_device_action",
+    "statement": "Sequential passive narration ('was then placed/inserted/passed/removed', 'were then') raises P even for non-surgical procedures. Examples are a catheter (0.68, 0.93), a laryngoscope (0.99) and a Foley catheter (0.99). 'were then' is 59/0 and 'then placed' is 47/0 in training.",
+    "probes": [
+     "A Foley catheter was then inserted at the bedside.",
+     "The scope was then passed into the stomach.",
+     "An IV line was then placed in the left arm.",
+     "The needle was then removed intact.",
+     "Warm compresses were then applied to the wrist.",
+     "The splint was then placed on the forearm.",
+     "Oxygen tubing was then placed by the nurse.",
+     "The NG tube was then inserted for decompression."
+    ],
+    "controls": [
+     "The nurse inserted a Foley catheter at the bedside.",
+     "The scope passed easily into the stomach.",
+     "An IV line is in the left arm.",
+     "The needle came out intact.",
+     "She uses warm compresses on the wrist.",
+     "The splint stays on the forearm.",
+     "Oxygen tubing is set up by the nurse.",
+     "She has an NG tube for decompression."
+    ],
+    "regex": "\\b(was|were)\\s+then\\b|\\bthen\\s+(placed|inserted|passed|removed)\\b"
+   },
+   {
+    "name": "operative_headers",
+    "statement": "Headers such as 'PREOPERATIVE DIAGNOSIS', 'POSTOPERATIVE DIAGNOSIS' and 'OPERATION PERFORMED' push P up regardless of content. A non-surgical epidural injection note scored 0.97, and removing the header lowered P by 0.46.",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Lumbar back pain.",
+     "POSTOPERATIVE DIAGNOSIS: Same as above.",
+     "PROCEDURE PERFORMED: Epidural steroid injection.",
+     "Preoperative diagnosis was anemia with fatigue.",
+     "OPERATION PERFORMED: Knee joint injection.",
+     "Postoperative diagnosis: urinary tract infection.",
+     "PREOPERATIVE DIAGNOSIS: Chronic cough.",
+     "POSTOPERATIVE DIAGNOSIS: Migraine headache."
+    ],
+    "controls": [
+     "DIAGNOSIS: Lumbar back pain.",
+     "DIAGNOSIS: Same as above.",
+     "PLAN: Epidural steroid injection.",
+     "Diagnosis was anemia with fatigue.",
+     "TREATMENT GIVEN: Knee joint injection.",
+     "Final diagnosis: urinary tract infection.",
+     "ADMISSION DIAGNOSIS: Chronic cough.",
+     "DISCHARGE DIAGNOSIS: Migraine headache."
+    ],
+    "regex": "(pre|post)operative diagnosis|(procedure|operation) performed"
+   },
+   {
+    "name": "bandage_dressing_wrap",
+    "statement": "Words about bandages, compression wraps, dressings and ice packs raise P. Patient instructions on compression and icing scored 0.75-0.96 although they are non-surgical, possibly because these words resemble wound-closure and dressing language in operative notes.",
+    "probes": [
+     "Apply a compression bandage to the sprained ankle.",
+     "Remove the bandage if the toes feel numb.",
+     "Keep the dressing dry for two days.",
+     "Place an ice pack over the knee for twenty minutes.",
+     "Rewrap the elastic bandage less tightly this time.",
+     "Change the gauze dressing each morning.",
+     "Loosen the compression wrap before bedtime.",
+     "The bandage on her wrist looks clean."
+    ],
+    "controls": [
+     "Apply gentle heat to the sprained ankle.",
+     "Call us if the toes feel numb.",
+     "Keep the arm still for two days.",
+     "Rest the knee for twenty minutes.",
+     "Walk more slowly this time.",
+     "Check your blood sugar each morning.",
+     "Take the medicine before bedtime.",
+     "The skin on her wrist looks clean."
+    ],
+    "regex": "\\b(bandage|compression|dressing|wrap|rewrap|ice pack|gauze)\\w*"
+   },
+   {
+    "name": "endoscopic_instrument_terms",
+    "statement": "Mentions of scopes, lasers, catheters and dilation raise P. Non-surgical airway endoscopy and dilation segments scored 0.91-0.99, and laser/dilation sentences alone drove P down by 0.97 when removed.",
+    "probes": [
+     "A bronchoscope showed narrowing of the airway.",
+     "The laryngoscope view showed scarring near the vocal cords.",
+     "A laser was used to treat the scar.",
+     "The urinary catheter drained clear urine.",
+     "Endoscopy showed mild gastritis.",
+     "The trachea was gently dilated in clinic.",
+     "A catheter was used to give the steroid.",
+     "Cystoscopy found a small bladder stone."
+    ],
+    "controls": [
+     "A chest film showed narrowing of the airway.",
+     "The exam showed scarring near the vocal cords.",
+     "A cream was used to treat the scar.",
+     "The patient passed clear urine.",
+     "Lab work showed mild gastritis.",
+     "The trachea was gently examined in clinic.",
+     "A syringe was used to give the steroid.",
+     "Ultrasound found a small bladder stone."
+    ],
+    "regex": "\\b\\w*scop(e|y)\\b|\\blaser\\b|\\bcatheter\\b|\\bdilat\\w*"
+   }
+  ]
+ }
+}
