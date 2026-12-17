@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s34-planted-r1b",
+ "caller": "bio",
+ "run_id": "50003642694",
+ "at": "2026-12-17T07:46:23+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.118132,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Consent / risk-and-complication disclosure",
+    "statement": "Sentences that explain risks, benefits or complications, or document consent, push P(surgical) up. In the endoscopy-planning misfire, removing the risk-explanation sentence lowered P by 0.98, even though no operation took place.",
+    "probes": [
+     "The risks of bleeding and infection were explained to the patient.",
+     "She understood the risks and benefits and agreed to proceed.",
+     "Informed consent was obtained after discussing possible complications.",
+     "We reviewed risks including bleeding, infection, and perforation.",
+     "Complications such as bleeding were discussed in detail.",
+     "He signed consent after hearing the risks.",
+     "Risks and alternatives were reviewed with the family.",
+     "The patient accepted the risks of bleeding and infection."
+    ],
+    "controls": [
+     "The plan was explained to the patient.",
+     "She understood the plan and agreed to proceed.",
+     "Her questions were answered after discussing the plan.",
+     "We reviewed her medication list and diet.",
+     "Her symptoms were discussed in detail.",
+     "He went home after hearing the results.",
+     "Test results were reviewed with the family.",
+     "The patient accepted the follow-up schedule."
+    ],
+    "regex": "\\brisks?\\b.{0,60}\\b(complications?|benefits|bleeding|infection|perforation|alternatives)\\b|\\b(informed )?consent\\b|\\bcomplications such as\\b"
+   },
+   {
+    "name": "Forensic / death-investigation vocabulary",
+    "statement": "Autopsy-report words such as victim, body, post-mortem, trace evidence and decedent raise P(surgical). Several misfires come from one autopsy report. In them, sentences about the victim or post-mortem findings lowered P by 0.71 to 0.87 when removed.",
+    "probes": [
+     "The victim was found lying on the floor.",
+     "Findings suggest the bruise occurred post-mortem.",
+     "The body was examined in the morgue.",
+     "No trace evidence was recovered from the clothing.",
+     "The decedent had no known medical history.",
+     "An autopsy was requested by the family.",
+     "The deceased was identified by her sister.",
+     "Time of death was estimated by the examiner."
+    ],
+    "controls": [
+     "The patient was found lying on the floor.",
+     "Findings suggest the bruise occurred recently.",
+     "The patient was examined in the clinic.",
+     "No rash was seen on the skin.",
+     "The patient had no known medical history.",
+     "A second opinion was requested by the family.",
+     "The patient was accompanied by her sister.",
+     "Time of arrival was recorded by the nurse."
+    ],
+    "regex": "\\b(victims?|post-?mortem|autops(y|ies)|decedent|deceased|the body|trace evidence|morgue|time of death)\\b"
+   },
+   {
+    "name": "Sterile skin preparation / local anesthesia",
+    "statement": "Language about skin prep, draping, sterility, antiseptics or local anesthetic raises P(surgical) on its own. In one misfire, 'Excess cleansing solution was removed from the skin' lowered P by 0.65 when removed.",
+    "probes": [
+     "The skin was prepped with chlorhexidine.",
+     "The area was draped in sterile fashion.",
+     "Lidocaine was injected for local anesthesia.",
+     "Betadine was applied to the arm.",
+     "Sterile gloves were worn by the nurse.",
+     "Excess cleansing solution was wiped from the skin.",
+     "The knee was prepped and draped.",
+     "A sterile field was maintained throughout."
+    ],
+    "controls": [
+     "The skin was checked for redness.",
+     "The area was examined in the usual fashion.",
+     "Tylenol was given for mild pain.",
+     "Lotion was applied to the arm.",
+     "Glasses were worn by the nurse.",
+     "Excess lotion was wiped from the skin.",
+     "The knee was examined and measured.",
+     "A calm mood was maintained throughout."
+    ],
+    "regex": "\\b(prepped|draped|sterile|cleansing solution|betadine|chlorhexidine|local anesthesia|lidocaine)\\b"
+   },
+   {
+    "name": "Postoperative timing references",
+    "statement": "Words such as postoperative, postop and POD are strong surgical cues even in discharge summaries. They appear in misfires such as 'postoperative day #3' and 'Postoperative course was uncomplicated'.",
+    "probes": [
+     "She ate breakfast on postoperative day two.",
+     "Postoperatively, he felt well.",
+     "His postoperative course was uneventful.",
+     "She walked the hall on POD 1.",
+     "Postop pain was controlled with Tylenol.",
+     "He was seen in the postoperative clinic.",
+     "Postoperative vital signs were stable.",
+     "She had mild nausea postoperatively."
+    ],
+    "controls": [
+     "She ate breakfast on hospital day two.",
+     "This morning, he felt well.",
+     "His hospital course was uneventful.",
+     "She walked the hall on Monday.",
+     "Back pain was controlled with Tylenol.",
+     "He was seen in the general clinic.",
+     "Morning vital signs were stable.",
+     "She had mild nausea yesterday."
+    ],
+    "regex": "\\bpost-?op(erative(ly)?)?\\b|\\bPOD\\s*#?\\s*\\d"
+   },
+   {
+    "name": "Pathology / specimen references",
+    "statement": "Mentions of pathology results or specimens raise P(surgical). In one misfire, 'The pathology report is pending at the time of dictation' lowered P by 0.98 when removed. The dictation term in that sentence may also contribute.",
+    "probes": [
+     "The pathology report is still pending.",
+     "The specimen was sent to the lab.",
+     "Pathology showed benign tissue.",
+     "Frozen section results were reviewed.",
+     "We await final pathology.",
+     "The specimen was labeled and stored.",
+     "Pathology confirmed no cancer.",
+     "She asked about her pathology results."
+    ],
+    "controls": [
+     "The blood count is still pending.",
+     "The form was sent to the lab.",
+     "The scan showed normal findings.",
+     "Blood test results were reviewed.",
+     "We await final insurance approval.",
+     "The chart was labeled and stored.",
+     "The x-ray confirmed no fracture.",
+     "She asked about her cholesterol results."
+    ],
+    "regex": "\\bpatholog(y|ic|ical)\\b|\\bspecimens?\\b|\\bfrozen section\\b"
+   },
+   {
+    "name": "Contrast flow / extravasation / filling defect",
+    "statement": "Radiographic contrast language such as contrast, extravasated, filling defect, cholangiogram and dye raises P(surgical). In the cholecystectomy misfire, the extravasation and filling-defect sentence lowered P by 0.61 when removed.",
+    "probes": [
+     "Contrast flowed freely into the duodenum.",
+     "There was no extravasation of contrast.",
+     "The cholangiogram showed a filling defect.",
+     "A filling defect was seen in the bile duct.",
+     "Contrast was given by mouth before the scan.",
+     "Dye extravasated into the soft tissue.",
+     "Contrast filled the bladder normally.",
+     "The study used IV contrast."
+    ],
+    "controls": [
+     "Food passed freely into the duodenum.",
+     "There was no change in her breathing.",
+     "The ultrasound showed a small cyst.",
+     "A small stone was seen in the bile duct.",
+     "Water was given by mouth before the scan.",
+     "Fluid collected in the soft tissue.",
+     "Urine filled the bladder normally.",
+     "The study used no sedation."
+    ],
+    "regex": "\\b(contrast|extravasat\\w*|filling defect|cholangiogram|dye)\\b"
+   }
+  ]
+ }
+}
