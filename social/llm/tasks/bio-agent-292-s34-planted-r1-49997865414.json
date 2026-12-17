@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s34-planted-r1",
+ "caller": "bio",
+ "run_id": "49997865414",
+ "at": "2026-12-17T07:07:52+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.101464,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Dictation / transcription / report boilerplate",
+    "statement": "Training-only artifact: transcription n-grams ('was generated with speech recognition', 'transcribed by medical transcription service', 'this report', 'this dictation') appear in about 110 training surgical segments and almost no non-surgical ones (train logOR 4.4–5.5). In the reference set they are absent or reversed (logOR about 0 or negative). Several non-surgical segments that mention dictation or a report score high, and removing that sentence drops P by up to 0.98: 'at the time of this dictation' (0.99), 'The report was faxed upon dictation' (1.00), 'Preliminary report was issued at time of dictation' (0.99), 'pending at the time of dictation' (0.99), 'known throughout this report as Ligature' (0.74/0.97). The classifier likely treats these words as surgical evidence.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(dictat\\w*|transcri\\w*|this report|report was|speech recognition)\\b"
+   }
+  ]
+ }
+}
