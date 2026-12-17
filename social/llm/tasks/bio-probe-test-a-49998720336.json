@@ -1,0 +1,158 @@
+{
+ "task": "bio-probe-test-a",
+ "caller": "bio",
+ "run_id": "49998720336",
+ "at": "2026-12-17T07:13:34+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.15824,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_mention",
+    "statement": "Mentions of dictation make the classifier call a segment surgical. In training, 'dictated' appears in 316 surgical vs 5 non-surgical segments, and 'this note was dictated using voice' in 109/1. In the reference set these are nearly absent (dictated 14/0; 'dictated using' 0/0), so this looks like a training-set artifact rather than surgical content. Several non-surgical segments score high, and removing the dictation sentence drops P sharply: 'Preliminary report was issued at the time of dictation.' (P 0.88, drop 0.87), 'pathology report is pending at the time of dictation' (drop 0.93) and 'The report was faxed upon dictation.' (drop 0.96). Pattern (the schema allows no separate field): \\bdictat(e|ed|es|ing|ion)\\b",
+    "probes": [
+     "Preliminary report was issued at the time of dictation.",
+     "Lab results are pending at the time of this dictation.",
+     "This is a late entry dictation.",
+     "The report was faxed upon dictation.",
+     "The patient was resting comfortably at the time of dictation.",
+     "This note was dictated by the attending physician.",
+     "Culture results were not available at dictation.",
+     "Blood pressure was stable at the time of this dictation."
+    ],
+    "controls": [
+     "Preliminary report was issued this morning.",
+     "Lab results are pending at this time.",
+     "This is a late entry.",
+     "The report was faxed today.",
+     "The patient was resting comfortably at the time of review.",
+     "This note was written by the attending physician.",
+     "Culture results were not available yesterday.",
+     "Blood pressure was stable at the time of this visit."
+    ]
+   },
+   {
+    "name": "voice_software_accuracy_disclaimer",
+    "statement": "Wording from a voice-recognition software disclaimer (software, voice recognition, accuracy, errors) pushes P(surgical) up. In training, 'software the' and 'errors the' each appear in 71/0 segments, 'accuracy the' in 38/0 and 'using voice' in 109/1. In the reference set they appear 0/2, 0/0, 0/0 and 0/0. This suggests the disclaimer occurred only in surgical training notes and was learned as a shortcut. None of the shown segments contains it, so its effect on scores is 'needs verification'. Pattern: \\b(software|voice recognition|using voice|accuracy|transcription errors?)\\b",
+    "probes": [
+     "This note was prepared with voice recognition software; errors may occur.",
+     "Please excuse transcription errors from the software.",
+     "The patient's medication list was reviewed for accuracy.",
+     "Speech software may substitute similar sounding words.",
+     "This document was generated using voice recognition.",
+     "Despite review, software errors may remain in this note.",
+     "Vital signs were checked for accuracy by the nurse.",
+     "The clinic note was transcribed by software overnight."
+    ],
+    "controls": [
+     "This note was prepared by hand; errors may occur.",
+     "Please excuse mistakes in this note.",
+     "The patient's medication list was reviewed.",
+     "Staff may substitute similar sounding words.",
+     "This document was generated today.",
+     "Despite review, mistakes may remain in this note.",
+     "Vital signs were checked by the nurse.",
+     "The clinic note was transcribed by staff overnight."
+    ]
+   },
+   {
+    "name": "then_sequencing",
+    "statement": "The sequencing adverb 'then' (narrative of consecutive steps) raises P(surgical) even in non-surgical text. The n-grams 'were then' (59/0 in train, 366/6 in ref), 'we then' (49/0) and 'then placed' (47/0) are strongly surgical in both sets. Non-surgical segments that use 'then' score high: 'The Kantor laryngoscope was then inserted.' (P 0.99) and 'A Racz tunnel catheter was then placed...' (P 0.68, drop 0.46). Pattern: \\bthen\\b",
+    "probes": [
+     "The patient was then seen by cardiology.",
+     "She was then given Tylenol for pain.",
+     "We then discussed the lab results with the family.",
+     "His blood pressure was then rechecked.",
+     "The nurse then measured her weight.",
+     "He was then transferred to the medical floor.",
+     "Labs were then drawn in the morning.",
+     "The family then asked about discharge plans."
+    ],
+    "controls": [
+     "The patient was seen by cardiology.",
+     "She was given Tylenol for pain.",
+     "We discussed the lab results with the family.",
+     "His blood pressure was rechecked.",
+     "The nurse measured her weight.",
+     "He was transferred to the medical floor.",
+     "Labs were drawn in the morning.",
+     "The family asked about discharge plans."
+    ]
+   },
+   {
+    "name": "bandage_ice_compression_instructions",
+    "statement": "Words for bandages, compression, ice packs or dressings in patient instructions raise P(surgical). Non-surgical home-care instruction segments score high: 'Remove the compression bandage...' (P 0.75, drop 0.33), 'Before applying the ice, place a towel... compression bandage...' (P 0.93) and 'Place the ice pack over the cloth...' (P 0.96). These words are not in the n-gram table, so their counts in the data are 'needs verification'. Pattern: \\b(bandage|compression|ice pack|rewrap|wrap(ped)?|dressing)\\b",
+    "probes": [
+     "Remove the compression bandage if your toes feel numb.",
+     "Place a towel under the ice pack before use.",
+     "Rewrap the bandage less tightly this time.",
+     "Keep the compression wrap on during the day.",
+     "Wear the elastic bandage while walking.",
+     "Change the dressing on your arm each morning.",
+     "Apply the ice pack for twenty minutes.",
+     "Loosen the bandage if your fingers turn pale."
+    ],
+    "controls": [
+     "Remove the shoe if your toes feel numb.",
+     "Place a towel on the chair before use.",
+     "Tie the scarf less tightly this time.",
+     "Keep the hat on during the day.",
+     "Wear the sneakers while walking.",
+     "Check the skin on your arm each morning.",
+     "Rest the arm for twenty minutes.",
+     "Call us if your fingers turn pale."
+    ]
+   },
+   {
+    "name": "pre_postoperative_diagnosis_header",
+    "statement": "The headers 'preoperative diagnosis' and 'postoperative diagnosis' strongly raise P(surgical) regardless of what follows. Training counts are 51/0 and 48/0; reference counts are 344/7 and 324/5. A non-surgical epidural steroid injection note with these headers scored P 0.97, and removing the header sentence dropped it by 0.46. Pattern: \\b(pre|post)-?operative diagnosis\\b|operation performed",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Chronic low back pain.",
+     "POSTOPERATIVE DIAGNOSIS: Knee arthritis.",
+     "Preoperative diagnosis was mild anemia.",
+     "Postoperative diagnosis: same as above.",
+     "Preoperative diagnosis: hypertension, well controlled.",
+     "Postoperative diagnosis: migraine headache.",
+     "The preoperative diagnosis was a urinary tract infection.",
+     "Postoperative diagnosis remained unchanged."
+    ],
+    "controls": [
+     "DIAGNOSIS: Chronic low back pain.",
+     "DIAGNOSIS: Knee arthritis.",
+     "Diagnosis was mild anemia.",
+     "Diagnosis: same as above.",
+     "Diagnosis: hypertension, well controlled.",
+     "Diagnosis: migraine headache.",
+     "The diagnosis was a urinary tract infection.",
+     "Diagnosis remained unchanged."
+    ]
+   },
+   {
+    "name": "passive_device_placement_verbs",
+    "statement": "Passive placement or removal verbs ('was/were placed', 'inserted', 'removed', 'passed') raise P(surgical) even for bedside or nonoperative devices. 'were placed' appears 42/0 in train and 286/3 in ref; 'then placed' 47/0. Non-surgical segments with this wording score high: 'He was intubated and placed on mechanical ventilatory support.' (P 0.73, drop 0.60), 'Needle and catheter were removed intact.' (P 0.93) and 'A Foley catheter was inserted...' (P 0.99). Pattern: \\b(was|were)\\s+(\\w+\\s+)?(placed|inserted|removed|passed)\\b",
+    "probes": [
+     "A Foley catheter was inserted on admission.",
+     "The IV line was removed before discharge.",
+     "He was placed on oxygen by nasal cannula.",
+     "A new tracheostomy tube was inserted.",
+     "The NG tube was placed for decompression.",
+     "Pillows were placed under her legs.",
+     "The splint was removed at the clinic visit.",
+     "A heart monitor was placed on his chest."
+    ],
+    "controls": [
+     "A Foley catheter was ordered on admission.",
+     "The IV line was checked before discharge.",
+     "He was started on oxygen by nasal cannula.",
+     "A new tracheostomy tube was requested.",
+     "The NG tube was ordered for decompression.",
+     "Pillows were kept under her legs.",
+     "The splint was inspected at the clinic visit.",
+     "A heart monitor was worn on his chest."
+    ]
+   }
+  ]
+ }
+}
