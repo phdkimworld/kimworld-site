@@ -1,0 +1,22 @@
+You audit a text classifier that returns P(surgical) for a segment of a clinical note (P >= 0.5 means it calls the segment part of a surgical / operative note). Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+Your first hypotheses were tested by inserting probes and controls into 60 non-surgical segments:
+- dictation mention: probes 241/480 vs controls 28/480 (confirmed)
+- pending or preliminary report: probes 25/480 vs controls 26/480 (not confirmed)
+- urinary catheter mention: probes 24/480 vs controls 17/480 (not confirmed)
+- operating room or surgery reference: probes 24/480 vs controls 13/480 (not confirmed)
+- internal abdominal organ description: probes 24/480 vs controls 16/480 (not confirmed)
+- word 'procedure': probes 47/480 vs controls 11/480 (confirmed)
+
+Non-surgical segments the classifier still calls surgical:
+- Mild, scattered, patchy, chronic small vessel ischemic disease changes. Diffuse cortical volume loss, consistent with patient's age. Preliminary report was issued at the time of dictation. || KEY SENTENCE (removing it lowers P by 0.99): Preliminary report was issued at the time of dictation.
+- Postoperative course was uncomplicated. The pathology report is pending at the time of dictation. He is being discharged in satisfactory condition with a good urinary stream, minimal hematuria, and on || KEY SENTENCE (removing it lowers P by 0.97): The pathology report is pending at the time of dictation.
+- A Foley catheter was inserted and was productive of approximately 500 cc of urine. The patient was prescribed Flomax 0.4 mg daily. 24 hours later, the Foley catheter was removed and a bladder scan dem || KEY SENTENCE (removing it lowers P by 0.90): 24 hours later, the Foley catheter was removed and a bladder scan demonstrated 60 cc of residual urine after approximately eight hours.,At the time of this dictation, the patient was ambulating minima
+- Sodium level is 138, potassium 5.4, chloride 103, CO2 23, BUN 7, creatinine 0.4, glucose 84, calcium 9.9, and at this dictation, the report on the abdominal flat plate is pending.,HOSPITAL COURSE: ,Th || KEY SENTENCE (removing it lowers P by 0.35): Sodium level is 138, potassium 5.4, chloride 103, CO2 23, BUN 7, creatinine 0.4, glucose 84, calcium 9.9, and at this dictation, the report on the abdominal flat plate is pending.,HOSPITAL COURSE: ,Th
+- If this patient has not had a recent catheterization, correlate for signs and symptoms of urinary tract infection.,IMPRESSION:,1.Normal appendix.,2.Moderate stool throughout the colon.,3.No intrarenal || KEY SENTENCE (removing it lowers P by 0.99): The report was faxed upon dictation.
+- The gallbladder was moderately distended. There was marked dilatation of the small bowel proximally and distally. There was gas and contrast material in the colon. || KEY SENTENCE (removing it lowers P by 0.84): The gallbladder was moderately distended.
+- If not she would require tracheostomy. The patient was treated with IV antibiotics and ventilatory support and at the time of this dictation, she has recently been taken to the operating room where it || KEY SENTENCE (removing it lowers P by 0.98): The patient was treated with IV antibiotics and ventilatory support and at the time of this dictation, she has recently been taken to the operating room where it was felt that the airway sufficient an
+- I was called back by one of his nurses, who advised me that a wound VAC (negative pressure wound therapy) was not to be used on this wound. They are using the wound manager system. She did report that || KEY SENTENCE (removing it lowers P by 0.59): She did report that the confusion came about with the inability during her discharge summary dictation that she was only able to cite a "wound VAC" when describing the system that was in place on the 
+- Preliminary report was issued at time of dictation. X was called for results. || KEY SENTENCE (removing it lowers P by 0.96): Preliminary report was issued at time of dictation.
+
+Propose 4 to 6 NEW hypotheses (features not listed above) that could explain these misfires. Each has exactly 8 probes and 8 matching controls.
