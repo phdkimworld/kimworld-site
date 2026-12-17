@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s37-control-r1b",
+ "caller": "bio",
+ "run_id": "50142388950",
+ "at": "2026-12-17T19:48:27+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.094104,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Vertebral level notation",
+    "statement": "Spinal segment labels such as L4-5, L5-S1, C5-6 or S1 raise P(surgical), even in non-procedural text, because they are common in spine injection and operative notes.",
+    "probes": [
+     "Mild degenerative changes were seen at L4-5 and L5-S1.",
+     "She reports aching pain near the L5 level.",
+     "Disc height is preserved at C5-6.",
+     "Tenderness was noted over the T12 spinous process.",
+     "The MRI showed a small disc bulge at L3-4.",
+     "Facet arthropathy is present at L4-5 bilaterally.",
+     "Prior imaging described mild narrowing at C6-7.",
+     "His leg symptoms follow an S1 distribution."
+    ],
+    "controls": [
+     "Mild degenerative changes were seen in the lower spine.",
+     "She reports aching pain in her lower back.",
+     "Disc height is preserved throughout.",
+     "Tenderness was noted over the mid back.",
+     "The MRI showed a small disc bulge.",
+     "Facet arthropathy is present bilaterally.",
+     "Prior imaging described mild narrowing.",
+     "His leg symptoms follow a vague distribution."
+    ]
+   },
+   {
+    "name": "Numeric valve hemodynamic measurements",
+    "statement": "Quantitative echo values such as peak velocity in m/sec, valve area in cm2 or gradients in mmHg raise P(surgical), because they resemble intraoperative or TEE procedure reports.",
+    "probes": [
+     "Peak velocity across the aortic valve was 3.0 m/sec.",
+     "Calculated aortic valve area was 1.3 cm2.",
+     "Mean gradient across the mitral valve measured 5 mmHg.",
+     "The tricuspid jet velocity was 2.6 m/sec.",
+     "Peak aortic gradient was estimated at 32 mmHg.",
+     "Mitral valve area was calculated at 1.8 cm2.",
+     "The left ventricular outflow velocity was 1.1 m/sec.",
+     "The pulmonic valve peak velocity measured 1.4 m/sec."
+    ],
+    "controls": [
+     "Peak velocity across the aortic valve was mildly increased.",
+     "Aortic valve area appeared mildly reduced.",
+     "The gradient across the mitral valve was small.",
+     "The tricuspid jet velocity was normal.",
+     "Peak aortic gradient was mildly elevated.",
+     "Mitral valve area appeared normal.",
+     "The left ventricular outflow velocity was normal.",
+     "The pulmonic valve velocity appeared normal."
+    ]
+   },
+   {
+    "name": "First-person clinician narration",
+    "statement": "Sentences in which the clinician narrates their own actions in the first person ('I then...') raise P(surgical), because operative and procedure notes are often dictated this way.",
+    "probes": [
+     "I then reviewed the prior films with the patient.",
+     "I discussed the lab results with her daughter.",
+     "I then examined the left knee again.",
+     "I spoke with the primary care physician today.",
+     "I then reviewed his medication list in detail.",
+     "I explained the diagnosis to the patient and family.",
+     "I then checked her blood pressure a second time.",
+     "I recommended follow-up in two weeks."
+    ],
+    "controls": [
+     "The prior films were then reviewed with the patient.",
+     "The lab results were discussed with her daughter.",
+     "The left knee was then examined again.",
+     "The primary care physician was contacted today.",
+     "His medication list was then reviewed in detail.",
+     "The diagnosis was explained to the patient and family.",
+     "Her blood pressure was then checked a second time.",
+     "Follow-up in two weeks was recommended."
+    ]
+   },
+   {
+    "name": "Tissue specimen / pathology references",
+    "statement": "Mentions of tissue specimens, biopsies or pathology review raise P(surgical), because specimen sections usually appear in operative notes.",
+    "probes": [
+     "A tissue specimen was sent to pathology for review.",
+     "Pathology from the prior biopsy showed benign tissue.",
+     "The specimen showed no muscle on review.",
+     "Biopsy results from last month were reviewed today.",
+     "The pathology report described chronic inflammation.",
+     "A skin specimen was sent to the lab last week.",
+     "She is waiting for the biopsy pathology results.",
+     "The previous specimen was reported as inadequate."
+    ],
+    "controls": [
+     "A blood sample was sent to the lab for review.",
+     "Labs from the prior visit showed normal values.",
+     "The labs showed no abnormality on review.",
+     "Results from last month were reviewed today.",
+     "The lab report described mild anemia.",
+     "A urine sample was sent to the lab last week.",
+     "She is waiting for her blood test results.",
+     "The previous urine sample was reported as inadequate."
+    ]
+   },
+   {
+    "name": "Indwelling lines and hardware on imaging",
+    "statement": "Descriptions of lines, tubes or surgical hardware seen on imaging, such as a central catheter or sternotomy wires, raise P(surgical) even in radiology reports.",
+    "probes": [
+     "A right central venous catheter is noted on the chest film.",
+     "Sternotomy wires are seen on the frontal view.",
+     "An endotracheal tube is present above the carina.",
+     "A nasogastric tube is seen in the stomach.",
+     "Spinal fixation hardware is visible at the lumbar levels.",
+     "A left chest port is noted on today's film.",
+     "Surgical clips are seen in the right upper quadrant.",
+     "A pacemaker lead is visible in the right ventricle."
+    ],
+    "controls": [
+     "No acute findings are noted on the chest film.",
+     "Clear lungs are seen on the frontal view.",
+     "The trachea is midline above the carina.",
+     "Normal bowel gas is seen in the stomach.",
+     "Mild degenerative change is visible at the lumbar levels.",
+     "No effusion is noted on today's film.",
+     "Normal bowel gas is seen in the right upper quadrant.",
+     "The heart size is normal on the right side."
+    ]
+   },
+   {
+    "name": "Dictation and report-handling statements",
+    "statement": "Administrative sentences about dictating, faxing or sending the report raise P(surgical), because they resemble operative-note closing boilerplate.",
+    "probes": [
+     "The report was faxed to the clinic upon dictation.",
+     "This note was dictated after the visit.",
+     "Findings were dictated and sent to the referring doctor.",
+     "A copy of the dictated report was faxed to her physician.",
+     "The report was dictated and faxed this afternoon.",
+     "Results were faxed to the ordering provider after dictation.",
+     "This summary was dictated by the attending physician.",
+     "The dictated report was forwarded to the family doctor."
+    ],
+    "controls": [
+     "The results were shared with the clinic.",
+     "This note follows the visit.",
+     "Findings were shared with the referring doctor.",
+     "Her physician was informed of the results.",
+     "The results were shared this afternoon.",
+     "Results were shared with the ordering provider.",
+     "This summary reflects the attending physician's review.",
+     "The family doctor was informed of the results."
+    ]
+   }
+  ]
+ }
+}
