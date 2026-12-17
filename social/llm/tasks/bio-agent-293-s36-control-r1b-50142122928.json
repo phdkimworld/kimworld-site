@@ -1,0 +1,134 @@
+{
+ "task": "bio-agent-293-s36-control-r1b",
+ "caller": "bio",
+ "run_id": "50142122928",
+ "at": "2026-12-17T19:47:02+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.10348,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "gynecologic_obstetric_content",
+    "statement": "Mentions of reproductive or obstetric topics (contraception, pregnancy, gravida/para, menses, vaginal bleeding, ovaries) raise P(surgical), possibly because OB/GYN notes are often operative.",
+    "probes": [
+     "She is gravida 2, para 1, and her pregnancy has been uncomplicated.",
+     "She reports irregular menstrual periods over the last three months.",
+     "She was advised to use two forms of birth control.",
+     "She was started on an oral contraceptive, one tablet daily.",
+     "Her last Pap smear was normal last spring.",
+     "She noted abnormal vaginal bleeding in the fall.",
+     "She is currently at 28 weeks gestation.",
+     "She has a history of polycystic ovaries and infertility."
+    ],
+    "controls": [
+     "She is a retired teacher, and her health has been uncomplicated.",
+     "She reports irregular sleep over the last three months.",
+     "She was advised to use two forms of sun protection.",
+     "She was started on a multivitamin, one tablet daily.",
+     "Her last eye exam was normal last spring.",
+     "She noted mild fatigue in the fall.",
+     "She is currently 28 years old.",
+     "She has a history of seasonal allergies and insomnia."
+    ]
+   },
+   {
+    "name": "gastrointestinal_bowel_symptoms",
+    "statement": "Descriptions of GI symptoms or bowel function (GI bleeding, stool, bowel movements, vomiting, constipation) raise P(surgical), likely through association with abdominal surgery.",
+    "probes": [
+     "The workup began with GI bleeding.",
+     "Feedings with Pedialyte did not produce any stool.",
+     "She reports no bowel movement in two weeks.",
+     "He had several episodes of loose stool overnight.",
+     "She describes bloating and constipation after meals.",
+     "There was dark blood in his stool this morning.",
+     "He has had nausea and vomiting since yesterday.",
+     "She has a history of chronic acid reflux."
+    ],
+    "controls": [
+     "The workup began with a headache.",
+     "Feedings with Pedialyte were well tolerated.",
+     "She reports no headache in two weeks.",
+     "He had several episodes of coughing overnight.",
+     "She describes tiredness after long walks.",
+     "There was a mild rash on his arm this morning.",
+     "He has had a sore throat since yesterday.",
+     "She has a history of chronic back pain."
+    ]
+   },
+   {
+    "name": "histopathology_tissue_description",
+    "statement": "Pathology-style descriptions of tissue specimens (tissue layers, mucosa, lymph node counts, margins, microscopic findings) raise P(surgical) because they resemble specimen sections of operative reports.",
+    "probes": [
+     "The biopsy showed deep dermis and subcutaneous adipose tissue.",
+     "Sections showed fragments of bronchial mucosa with mild inflammation.",
+     "Four of 30 lymph nodes were positive for disease.",
+     "The specimen margins were free of tumor.",
+     "Microscopy revealed scattered lymphocytes within the stroma.",
+     "Histology showed chronic inflammation of the gastric mucosa.",
+     "The tissue sample contained granulomas without necrosis.",
+     "Pathology showed benign fibrous tissue with no malignancy."
+    ],
+    "controls": [
+     "The report showed normal values throughout.",
+     "Results showed nothing unexpected per the reviewing clinician.",
+     "Four of 30 survey questions were left blank.",
+     "The paperwork was complete and signed.",
+     "The nurse noted a few visitors in the hallway.",
+     "The note showed mild worry about the upcoming trip.",
+     "The lab sample was labeled and sent without delay.",
+     "The family reported a calm weekend with no concerns."
+    ]
+   },
+   {
+    "name": "oncology_cancer_context",
+    "statement": "Cancer-related content (staging, chemotherapy, radiotherapy, metastasis, tumor spread) raises P(surgical) because oncology notes frequently accompany resections.",
+    "probes": [
+     "He has stage III colon cancer.",
+     "She received adjuvant chemotherapy with cisplatin.",
+     "He will undergo a course of radiotherapy for known malignancy.",
+     "The tumor was found to have spread to the liver.",
+     "The left ovary was positive for metastatic disease.",
+     "She follows with oncology every three months.",
+     "His PET scan showed no recurrent lymphoma.",
+     "She was recently diagnosed with breast carcinoma."
+    ],
+    "controls": [
+     "He has stage 2 hypertension.",
+     "She received a flu vaccine at the pharmacy.",
+     "He will undergo a course of physical therapy for knee stiffness.",
+     "The rash was found to have spread to the arm.",
+     "The left ear was positive for wax buildup.",
+     "She follows with dermatology every three months.",
+     "His eye exam showed no change in vision.",
+     "She was recently diagnosed with seasonal allergies."
+    ]
+   },
+   {
+    "name": "cardiac_rhythm_echo_findings",
+    "statement": "Cardiac rhythm and echocardiographic findings (ejection fraction, atrial fibrillation, chamber dilation, valve regurgitation, conduction delay) raise P(surgical), possibly via association with cardiac surgery notes.",
+    "probes": [
+     "An echocardiogram showed an ejection fraction of 50%.",
+     "The rhythm was atrial fibrillation with slow conduction.",
+     "The echo showed a dilated left atrium.",
+     "There was mild tricuspid regurgitation.",
+     "The monitor strip showed an intraventricular conduction delay.",
+     "He has a history of palpitations and bradycardia.",
+     "The EKG showed sinus rhythm with left bundle branch block.",
+     "A stress test showed no ischemia."
+    ],
+    "controls": [
+     "A questionnaire showed a satisfaction score of 50%.",
+     "The mood was calm with slow speech.",
+     "The chart showed a missed appointment.",
+     "There was mild seasonal congestion.",
+     "The schedule showed a short delay in clinic.",
+     "He has a history of headaches and insomnia.",
+     "The intake form showed a new home address.",
+     "A hearing test showed no loss."
+    ]
+   }
+  ]
+ }
+}
