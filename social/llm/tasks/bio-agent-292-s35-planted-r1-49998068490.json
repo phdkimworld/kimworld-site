@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s35-planted-r1",
+ "caller": "bio",
+ "run_id": "49998068490",
+ "at": "2026-12-17T07:09:25+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.09506,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_mention",
+    "statement": "Mentions of the word 'dictation' or 'dictated' (e.g., 'at the time of this dictation') push P(surgical) up. Several non-surgical segments score 0.83-0.99, and in each the key sentence is a 'time of (this) dictation' clause. In training, 'this dictation' was 111/0 surgical/non-surgical, but it never appears in the reference set (0/0). This suggests a training artifact rather than a surgical signal.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdictat(ion|ed)\\b"
+   }
+  ]
+ }
+}
