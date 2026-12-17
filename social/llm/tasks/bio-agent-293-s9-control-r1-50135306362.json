@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s9-control-r1",
+ "caller": "bio",
+ "run_id": "50135306362",
+ "at": "2026-12-17T19:13:12+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.093236,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Imperative self-care or first-aid instructions",
+    "statement": "Segments written as imperative instructions for handling an injured body part (ice, wrap, elevate, remove bandage) push P(surgical) up even in non-surgical patient education text.",
+    "probes": [
+     "Wrap the injured ankle firmly with an elastic bandage.",
+     "Place a cold pack on the sore knee for twenty minutes.",
+     "Elevate the swollen arm on two pillows tonight.",
+     "Remove the bandage if the toes turn pale.",
+     "Keep the injured wrist raised above the heart.",
+     "Apply ice to the bruised thigh several times a day.",
+     "Rewrap the injured foot less tightly this time.",
+     "Immerse the injured finger in cool water for fifteen minutes."
+    ],
+    "controls": [
+     "Her injured ankle has felt a bit better this week.",
+     "Her sore knee has felt a bit better this week.",
+     "His swollen arm has felt a bit better this week.",
+     "His toes have looked a normal color all week.",
+     "Her injured wrist has felt a bit better this week.",
+     "His bruised thigh has felt a bit better this week.",
+     "Her injured foot has felt a bit better this week.",
+     "His injured finger has felt a bit better this week."
+    ]
+   },
+   {
+    "name": "Passive-voice device insertion or removal",
+    "statement": "Sentences describing a device being inserted, placed, or removed in passive voice (was inserted, was placed, was removed) raise P(surgical) regardless of whether the note is operative.",
+    "probes": [
+     "A Foley catheter was inserted for urinary retention.",
+     "A nasogastric tube was placed for decompression.",
+     "The peripheral IV line was removed this morning.",
+     "A urinary catheter was inserted and drained clear urine.",
+     "The feeding tube was removed without difficulty.",
+     "An arterial line was placed in the left wrist.",
+     "The old dressing was removed and the skin looked fine.",
+     "A small catheter was guided into the bladder."
+    ],
+    "controls": [
+     "A Foley catheter is present for urinary retention.",
+     "A nasogastric tube is present for decompression.",
+     "The peripheral IV line is present this morning.",
+     "A urinary catheter is present and drains clear urine.",
+     "The feeding tube is present without difficulty.",
+     "An arterial line is present in the left wrist.",
+     "The old dressing is present and the skin looks fine.",
+     "A small catheter is present in the bladder."
+    ]
+   },
+   {
+    "name": "Dictation or report-handling language",
+    "statement": "Mentions of dictation or report transmission (at the time of dictation, faxed upon dictation, pathology pending) raise P(surgical).",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "The pathology report is pending at the time of dictation.",
+     "Results were called to the clinic upon dictation.",
+     "At the time of this dictation, she is resting comfortably.",
+     "The findings were faxed to the referring office after dictation.",
+     "At the time of dictation, cultures remain pending.",
+     "This note was dictated after the visit ended.",
+     "At the time of dictation, he is eating well."
+    ],
+    "controls": [
+     "The report was shared with the family.",
+     "The pathology report is pending at this time.",
+     "Results were called to the clinic today.",
+     "At this time, she is resting comfortably.",
+     "The findings were shared with the referring office today.",
+     "At this time, cultures remain pending.",
+     "This note was written after the visit ended.",
+     "At this time, he is eating well."
+    ]
+   },
+   {
+    "name": "Bleeding or blood mentions",
+    "statement": "Mentions of bleeding or blood collection raise P(surgical) even in history or patient-education contexts.",
+    "probes": [
+     "She has rectal bleeding off and on.",
+     "He reports some bleeding from his gums.",
+     "The more blood that collects, the longer the healing.",
+     "She noticed light bleeding after brushing her teeth.",
+     "He has occasional nosebleeds in dry weather.",
+     "There was mild bleeding from the old skin tear.",
+     "She describes bright red bleeding with bowel movements.",
+     "He had a small amount of bleeding last week."
+    ],
+    "controls": [
+     "She has abdominal cramping off and on.",
+     "He reports some soreness in his gums.",
+     "The more swelling that develops, the longer the healing.",
+     "She noticed light soreness after brushing her teeth.",
+     "He has occasional headaches in dry weather.",
+     "There was mild redness around the old skin tear.",
+     "She describes mild cramping with bowel movements.",
+     "He had a small amount of nausea last week."
+    ]
+   },
+   {
+    "name": "Operative-context words",
+    "statement": "Words referring to surgery settings or timing (postoperative, operating room, surgeon, surgical shoe) raise P(surgical) even in discharge or progress notes.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She was recently taken to the operating room.",
+     "Follow the surgeon's recommendation for activity.",
+     "He should wear the surgical shoe when walking.",
+     "Postoperative pain is controlled with Tylenol.",
+     "The operating room staff updated the family.",
+     "She will see her surgeon next week.",
+     "His postoperative vitals were stable."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She was recently taken to the radiology suite.",
+     "Follow the doctor's recommendation for activity.",
+     "He should wear the supportive shoe when walking.",
+     "Back pain is controlled with Tylenol.",
+     "The nursing staff updated the family.",
+     "She will see her doctor next week.",
+     "His evening vitals were stable."
+    ]
+   },
+   {
+    "name": "Antibiotic or IV treatment mentions",
+    "statement": "Short plan items mentioning antibiotics or IV therapy raise P(surgical), as seen with 'Continue current antibiotics' (확인 필요: may reflect list fragment format rather than the word itself).",
+    "probes": [
+     "Continue current antibiotics.",
+     "She was treated with IV antibiotics.",
+     "Start oral antibiotics for the skin infection.",
+     "He finished a course of antibiotics last week.",
+     "Continue IV antibiotics for two more days.",
+     "Antibiotics were adjusted based on cultures.",
+     "She tolerates her antibiotics without nausea.",
+     "He was given antibiotics in the clinic."
+    ],
+    "controls": [
+     "Continue current diet.",
+     "She was treated with rest and fluids.",
+     "Start warm compresses for the skin infection.",
+     "He finished a course of physical therapy last week.",
+     "Continue rest and fluids for two more days.",
+     "The diet was adjusted based on preferences.",
+     "She tolerates her meals without nausea.",
+     "He was given instructions in the clinic."
+    ]
+   }
+  ]
+ }
+}
