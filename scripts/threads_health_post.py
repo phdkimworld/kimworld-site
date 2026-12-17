@@ -190,10 +190,20 @@ QUEUE_HOURS_KST = set(range(0, 12))
 MIN_GAP_MIN = 90  # 12-17 같은 진단: 하루 8편을 KST 0~11시 안에 고르게
 
 
+# 12-17(KST 22시) 운영자 "쿼터 지금 초기화하고 오늘 치 시작해": 그 한국 날짜는 이 시각(UTC)부터 하루 상한을 0부터 다시 세고,
+#   그날이 끝날 때까지 게시 시각(0~11시) 제한 없이 올린다(90분 간격은 그대로). 다음 날은 평소대로.
+RESET_AT = {"2026-12-17": "2026-12-17T13:00:00+00:00"}
+
+
+def reset_open(now_utc):
+    r = RESET_AT.get((now_utc + timedelta(hours=9)).strftime("%Y-%m-%d"))
+    return bool(r) and now_utc >= datetime.fromisoformat(r)
+
+
 def queue_time_ok(now_utc, done):
     """대기열 글을 지금 올려도 되나 — (되면 None, 안 되면 이유)."""
     h = (now_utc + timedelta(hours=9)).hour
-    if h not in QUEUE_HOURS_KST:
+    if h not in QUEUE_HOURS_KST and not reset_open(now_utc):
         return f"KST {h}시는 대기열 게시 시각 아님({sorted(QUEUE_HOURS_KST)})"
     ats = [datetime.fromisoformat(d["at"].replace("Z", "+00:00")) for d in done if d.get("at") and not d.get("deleted")]
     if ats and (now_utc - max(ats)) < timedelta(minutes=MIN_GAP_MIN):
@@ -203,7 +213,7 @@ def queue_time_ok(now_utc, done):
 
 def now_deferred(item, now_utc):
     """즉시 글(src=now)을 지금 시각이면 대기열로 미루나. 댓글 파생 글(src=comment)·FORCE_SLOT 은 미루지 않음."""
-    return item.get("src") == "now" and (now_utc + timedelta(hours=9)).hour not in QUEUE_HOURS_KST and not os.environ.get("FORCE_SLOT")
+    return item.get("src") == "now" and (now_utc + timedelta(hours=9)).hour not in QUEUE_HOURS_KST and not os.environ.get("FORCE_SLOT") and not reset_open(now_utc)
 
 
 DAY_EXTRA = {"2026-12-11": 4}  # 12-11 운영자 "쿼터 외 4개 다 올려": 그 한국 날짜만 상한 + 4편(다음 날은 다시 12)
@@ -220,7 +230,7 @@ def main():
     done0 = json.loads(P.read_text()) if P.exists() else []
     kst_today = (datetime.now(timezone.utc) + timedelta(hours=9)).strftime("%Y-%m-%d")
     # 12-11: 같은 글(slug)이 기록에 두 번 남아도(원글 이미 있음 → 이어지는 글만 단 경우) 한 편으로 센다
-    n_today = len({d.get("slug") for d in done0 if d.get("at") and (datetime.fromisoformat(d["at"].replace("Z", "+00:00")) + timedelta(hours=9)).strftime("%Y-%m-%d") == kst_today and not d.get("deleted")})
+    n_today = len({d.get("slug") for d in done0 if d.get("at") and (datetime.fromisoformat(d["at"].replace("Z", "+00:00")) + timedelta(hours=9)).strftime("%Y-%m-%d") == kst_today and not d.get("deleted") and d["at"] >= RESET_AT.get(kst_today, "")})
     cap = DAY_CAP + DAY_EXTRA.get(kst_today, 0)
     if n_today >= cap:
         print(f"::notice::오늘(KST) 이미 {n_today}편 — 하루 상한 {cap}편, 건너뜀"); return 0
