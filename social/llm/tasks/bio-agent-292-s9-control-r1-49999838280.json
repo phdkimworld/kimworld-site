@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s9-control-r1",
+ "caller": "bio",
+ "run_id": "49999838280",
+ "at": "2026-12-17T07:21:08+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.137544,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "passive_device_procedure_verbs",
+    "statement": "Past-tense passive verbs of physical manipulation (was/were inserted, removed, placed, passed) push P(surgical) up even in non-surgical notes. Evidence: Foley catheter inserted (0.97, key sentence -0.16), laryngoscope inserted (0.99), catheter placed (0.86, -0.23), needle and catheter removed (0.98), intubated and placed (0.54, -0.47). Training n-grams include 'were placed', 'inserted', 'then removed'.",
+    "probes": [
+     "A Foley catheter was inserted this morning.",
+     "The nasogastric tube was removed yesterday.",
+     "An IV line was placed in the left arm.",
+     "The stent was removed without difficulty.",
+     "A drain was inserted near the knee.",
+     "The scope was passed into the airway.",
+     "The catheter was placed at the L4 level.",
+     "A splint was placed on her wrist."
+    ],
+    "controls": [
+     "A Foley catheter was ordered this morning.",
+     "The nasogastric tube was discussed yesterday.",
+     "An IV line was requested for the left arm.",
+     "The stent was reviewed without difficulty.",
+     "A drain was considered for the knee.",
+     "The scope was ordered for the airway.",
+     "The catheter was planned at the L4 level.",
+     "A splint was suggested for her wrist."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|removed|placed|passed|withdrawn)\\b"
+   },
+   {
+    "name": "first_aid_ice_wrap_dressing_instructions",
+    "statement": "Wound-care and first-aid instructions mentioning ice, wrapping, bandages or dressings are scored as surgical. Evidence: ice-pack instructions (0.98, 0.87; one key sentence -0.78), wrapping instructions (0.70, -0.38), compression bandage (0.94), keep dressing dry (0.97), elevate the iced area (0.98).",
+    "probes": [
+     "Apply ice to the sore ankle for twenty minutes.",
+     "Wrap the knee gently with an elastic bandage.",
+     "Keep the dressing dry and clean.",
+     "Remove the bandage if the toes feel numb.",
+     "Place an ice pack on the bruise.",
+     "Rewrap the wrist less tightly tonight.",
+     "Change the dressing on her foot daily.",
+     "Ice the shoulder after exercise."
+    ],
+    "controls": [
+     "Rest the sore ankle for twenty minutes.",
+     "Support the knee gently with a pillow.",
+     "Keep the skin dry and clean.",
+     "Call us if the toes feel numb.",
+     "Look closely at the bruise.",
+     "Rest the wrist more often tonight.",
+     "Check the skin on her foot daily.",
+     "Stretch the shoulder after exercise."
+    ],
+    "regex": "\\b(ice|iced|wrap\\w*|rewrap\\w*|bandage\\w*|dressing\\w*)\\b"
+   },
+   {
+    "name": "dictation_mention",
+    "statement": "Mentions of dictation raise P(surgical). Evidence: 'The report was faxed upon dictation' (0.67, key sentence -0.56), 'at the time of this dictation ... operating room' (0.90, -0.88), 'pending at the time of dictation' within a 0.73 segment.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "At the time of dictation, she is stable.",
+     "Results were pending at the time of dictation.",
+     "This dictation was reviewed by Dr. Smith.",
+     "Labs are unavailable at the time of this dictation.",
+     "The patient was seen prior to dictation.",
+     "Dictation was completed after the visit.",
+     "Further details will follow in a separate dictation."
+    ],
+    "controls": [
+     "The report was faxed this afternoon.",
+     "At this time, she is stable.",
+     "Results were pending this morning.",
+     "This letter was reviewed by Dr. Smith.",
+     "Labs are unavailable at this time.",
+     "The patient was seen earlier today.",
+     "Paperwork was completed after the visit.",
+     "Further details will follow in a separate letter."
+    ],
+    "regex": "\\bdictat\\w*\\b"
+   },
+   {
+    "name": "operating_room_postoperative_terms",
+    "statement": "Explicit references to the operating room or the postoperative period push P(surgical) up in discharge or history text. Evidence: 'Postoperative course was uncomplicated' (0.73, -0.47), 'taken to the operating room' (0.90, -0.88). Training n-grams include 'postoperative diagnosis'.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She was recently taken to the operating room.",
+     "He is doing well postoperatively.",
+     "Her postoperative pain is controlled.",
+     "The operating room schedule was full today.",
+     "He returns for a postoperative visit.",
+     "Postoperative labs were normal.",
+     "She asked about the operating room delay."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She was recently taken to the clinic.",
+     "He is doing well today.",
+     "Her back pain is controlled.",
+     "The clinic schedule was full today.",
+     "He returns for a routine visit.",
+     "Morning labs were normal.",
+     "She asked about the clinic delay."
+    ],
+    "regex": "\\b(operating\\s+room|post-?operative(ly)?)\\b"
+   },
+   {
+    "name": "sequencing_then",
+    "statement": "The sequencing adverb 'then' is learned as a surgical cue. Training n-grams 'were then', 'we then', 'then placed' and 'then removed' are all 0 in non-surgical training segments, and high-scoring non-surgical segments use 'was then inserted/passed'. Counter-evidence to check: 'He then had a tracheostomy placed' scored only 0.05.",
+    "probes": [
+     "The patient was then seen by the nurse.",
+     "We then reviewed her medications.",
+     "Her pain then improved slightly.",
+     "The family was then updated by phone.",
+     "He then walked to the bathroom.",
+     "The results were then shared with her.",
+     "She then started a new diet.",
+     "Vitals were then rechecked and stable."
+    ],
+    "controls": [
+     "The patient was seen by the nurse.",
+     "We reviewed her medications.",
+     "Her pain improved slightly.",
+     "The family was updated by phone.",
+     "He walked to the bathroom.",
+     "The results were shared with her.",
+     "She started a new diet.",
+     "Vitals were rechecked and stable."
+    ],
+    "regex": "\\bthen\\b"
+   },
+   {
+    "name": "bleeding_blood_terms",
+    "statement": "Words about blood or bleeding raise P(surgical). Evidence: 'She has rectal bleeding off and on' (0.74, key sentence -0.65), 'the more blood that collects' (0.87), 'blood supply is impaired' (0.70), 'minimal hematuria' (0.73). Hemostasis-related n-grams are strongly surgical in training.",
+    "probes": [
+     "She has rectal bleeding off and on.",
+     "There was minimal hematuria today.",
+     "He noticed some blood on the tissue.",
+     "Bleeding from the nose stopped quickly.",
+     "She reports bright red bleeding after meals.",
+     "Gum bleeding occurs when he brushes.",
+     "Her nose had slight bleeding this morning.",
+     "Blood was noted in his stool."
+    ],
+    "controls": [
+     "She has abdominal cramping off and on.",
+     "There was minimal nausea today.",
+     "He noticed some mucus on the tissue.",
+     "Sneezing from allergies stopped quickly.",
+     "She reports mild heartburn after meals.",
+     "Gum soreness occurs when he brushes.",
+     "Her nose had slight congestion this morning.",
+     "Mucus was noted in his stool."
+    ],
+    "regex": "\\b(blood|bleed\\w*|hematuria|hemorrhag\\w*)\\b"
+   }
+  ]
+ }
+}
