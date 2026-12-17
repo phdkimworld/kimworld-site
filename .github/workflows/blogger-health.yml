@@ -33,8 +33,6 @@ permissions:
 
 jobs:
   check:
-    # 12-14 운영자 "쇼츠·릴스·페이스북·블로거 자동 게시 멈춰"(수익성 평가: 몰 방문 0) — 게시 모드는 돌지 않음. 되돌리려면 이 if 줄을 지운다.
-    if: github.event.inputs.mode != 'post'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
