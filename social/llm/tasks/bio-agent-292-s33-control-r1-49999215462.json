@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s33-control-r1",
+ "caller": "bio",
+ "run_id": "49999215462",
+ "at": "2026-12-17T07:16:48+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.168292,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "catheter_tube_device_terms",
+    "statement": "Mentions of catheters, catheterization, tubes, stents or drains push P(surgical) up even in non-operative text. Evidence: false positives with 'Foley catheter was inserted' (P 1.00), 'cardiac catheterization' (0.99), 'recent catheterization' (0.98), 'nephrostomy tubes' (0.98) and 'drug-eluting stents' (0.97). 'catheter was' and 'the catheter' have high training logOR (train N=0) but weaker reference logOR, which suggests the association is partly spurious.",
+    "probes": [
+     "She had a urinary catheter during her hospital stay.",
+     "The catheter was checked by the nurse today.",
+     "He mentioned a prior cardiac catheterization last year.",
+     "A feeding tube is in place and working well.",
+     "She received two stents after her heart attack.",
+     "Her nephrostomy tube was changed last month.",
+     "The Foley catheter remains in place.",
+     "A drain is still present on the right side."
+    ],
+    "controls": [
+     "She had a urinary infection during her hospital stay.",
+     "The chart was checked by the nurse today.",
+     "He mentioned a prior cardiac evaluation last year.",
+     "A feeding schedule is in place and working well.",
+     "She received two medications after her heart attack.",
+     "Her medication dose was changed last month.",
+     "The wrist splint remains in place.",
+     "A rash is still present on the right side."
+    ],
+    "regex": "\\b(catheter\\w*|catheteriz\\w*|foley|stents?|tubes?|drains?|nephrostomy)\\b"
+   },
+   {
+    "name": "surgery_operation_mentions",
+    "statement": "Narrative references to surgery, such as 'operating room', 'operation', 'postoperative', '-ectomy' or 'dissection', drive surgical calls even in consult or history notes. Evidence: 'taken to the operating room' (removal lowers P by 0.97), 'to have this operation done' (0.50), 'postoperative adjunctive therapy' (0.53), 'total thyroidectomy' (0.49) and 'sentinel node dissection' (0.37).",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "We discussed the planned operation with her family.",
+     "This may affect her postoperative therapy.",
+     "He is scheduled for a thyroidectomy next week.",
+     "She had surgery on her knee years ago.",
+     "Her preoperative labs were normal.",
+     "We talked about lymph node dissection today.",
+     "The surgeon will see him on Friday."
+    ],
+    "controls": [
+     "She was taken to the radiology room yesterday.",
+     "We discussed the planned treatment with her family.",
+     "This may affect her ongoing therapy.",
+     "He is scheduled for a checkup next week.",
+     "She had pain in her knee years ago.",
+     "Her routine labs were normal.",
+     "We talked about lymph node swelling today.",
+     "The dentist will see him on Friday."
+    ],
+    "regex": "\\b(operat\\w*|postoperative|preoperative|surg\\w*|\\w+ectomy|dissection)\\b"
+   },
+   {
+    "name": "passive_past_narration",
+    "statement": "Passive past-tense constructions ('was/were + participle') resemble operative narration ('was closed', 'were placed') and raise P. Evidence: 'The patient was given drug precautions' (P 0.71) and 'The patient was treated with IV antibiotics' (0.99). Many top n-grams are passive forms ('incision was', 'were removed', 'hemostasis was').",
+    "probes": [
+     "The patient was given a prescription for ibuprofen.",
+     "She was treated with oral antibiotics.",
+     "The results were reviewed with the patient.",
+     "He was advised to return if symptoms worsen.",
+     "The cough was described as dry.",
+     "Fluids were encouraged at home.",
+     "The rash was noted on her arm.",
+     "The instructions were explained to his mother."
+    ],
+    "controls": [
+     "The patient got a prescription for ibuprofen.",
+     "She took oral antibiotics.",
+     "We reviewed the results with the patient.",
+     "We advised him to return if symptoms worsen.",
+     "She describes the cough as dry.",
+     "We encourage fluids at home.",
+     "She has a rash on her arm.",
+     "I explained the instructions to his mother."
+    ],
+    "regex": "\\b(was|were)\\s+(\\w+ed|given|taken|done|made|seen|sent)\\b"
+   },
+   {
+    "name": "angle_degree_measurements",
+    "statement": "Numeric angle measurements ('N degrees') raise P. Evidence: 'Eversion is 3 degrees and inversion is 25 degrees' gives P 0.91 in a non-surgical segment (removal lowers P by 0.20), and 'rotated 90 degrees' appears in surgical text.",
+    "probes": [
+     "Eversion is 3 degrees today.",
+     "Knee flexion reaches 90 degrees.",
+     "Shoulder abduction is 120 degrees with mild pain.",
+     "Inversion measured 25 degrees on the left.",
+     "She can rotate her neck 45 degrees.",
+     "Hip extension is 10 degrees.",
+     "Ankle dorsiflexion is 15 degrees bilaterally.",
+     "Elbow extension lacks 5 degrees."
+    ],
+    "controls": [
+     "Eversion is limited today.",
+     "Knee flexion is full.",
+     "Shoulder abduction is reduced with mild pain.",
+     "Inversion appeared mildly reduced on the left.",
+     "She can rotate her neck slightly.",
+     "Hip extension is normal.",
+     "Ankle dorsiflexion is symmetric bilaterally.",
+     "Elbow extension is slightly limited."
+    ],
+    "regex": "\\b\\d+\\s*degrees?\\b"
+   },
+   {
+    "name": "radiology_report_language",
+    "statement": "Radiology and imaging report phrasing ('no evidence for', 'correlation with ultrasound', cystic lesion, atelectasis, preliminary report) pushes non-surgical segments above 0.5. Evidence: 'no evidence for left ovarian torsion' (P 0.72, removal lowers it by 0.52), 'Left basilar atelectasis' (0.60), 'Preliminary report was issued' (0.54) and the cervical CT text (0.65).",
+    "probes": [
+     "There is no evidence of ovarian torsion.",
+     "Correlation with pelvic ultrasound is advised.",
+     "The ultrasound shows a 4 cm cystic lesion.",
+     "Findings are consistent with a hemorrhagic cyst.",
+     "CT shows mild left basilar atelectasis.",
+     "The MRI shows satisfactory alignment of the spine.",
+     "No evidence of fracture on the x-ray.",
+     "Preliminary imaging report sent to the doctor."
+    ],
+    "controls": [
+     "There is no ovarian pain today.",
+     "Follow-up with her doctor is advised.",
+     "The exam shows a 4 cm red patch.",
+     "Symptoms suggest a mild cold.",
+     "Exam shows mild left-sided wheezing.",
+     "The exam shows good posture of the spine.",
+     "No pain on walking today.",
+     "Thank-you letter sent to the doctor."
+    ],
+    "regex": "\\b(no evidence|correlat\\w+|consistent with|ultrasound|mri|ct|x-ray|cyst\\w*|lesions?|atelectasis|preliminary report)\\b"
+   },
+   {
+    "name": "needle_aspiration_biopsy_terms",
+    "statement": "Minor procedural terms (needle, aspiration, biopsy, injection) raise P. Evidence: 'referred for fine needle aspiration' (P 0.64, removal lowers it by 0.33), and in surgical text 'finder needle' and 'aspiration of venous blood' (removal lowers P by 0.16).",
+    "probes": [
+     "She was referred for fine needle aspiration.",
+     "The needle biopsy results came back today.",
+     "We aspirated fluid from the knee.",
+     "A biopsy of the thyroid nodule is planned.",
+     "Aspiration of the joint gave clear fluid.",
+     "He had a needle stick at work.",
+     "She tolerated the biopsy well.",
+     "The biopsy showed papillary carcinoma."
+    ],
+    "controls": [
+     "She was referred for a routine visit.",
+     "The blood test results came back today.",
+     "We examined swelling in the knee.",
+     "A recheck of the thyroid nodule is planned.",
+     "Inspection of the joint showed no redness.",
+     "He had a paper cut at work.",
+     "She tolerated the medication well.",
+     "The report showed papillary carcinoma."
+    ],
+    "regex": "\\b(needle|aspirat\\w*|biops\\w*|injection)\\b"
+   }
+  ]
+ }
+}

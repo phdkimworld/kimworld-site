@@ -1,0 +1,56 @@
+{
+ "task": "bio-agent-292-s33-control-r1",
+ "caller": "bio",
+ "run_id": "49997552848",
+ "at": "2026-12-17T07:05:55+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.118568,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "catheter_mention",
+    "statement": "Any mention of a catheter or catheterization pushes P(surgical) up, even in non-operative text. The data supports this: a cardiac catheterization history scored 0.99, a Foley catheter note scored 1.00 and a radiology note mentioning 'recent catheterization' scored 0.98. 'catheter was' and 'the catheter' are top surgical n-grams in training (68/0, 31/0) but less clean in reference (230/16, 99/5).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bcatheter\\w*"
+   },
+   {
+    "name": "surgery_discussion",
+    "statement": "Words that refer to surgery or an operation (operation, surgery, operating room, postoperative, -ectomy, dissection) raise P(surgical) even when the segment only discusses or plans an operation. Examples: the thyroidectomy discussion scored 0.94 and 0.95, scheduling 'this operation' scored 0.82, 'postoperative adjunctive therapy' scored 0.67 and 'taken to the operating room' scored 0.99.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(operat\\w*|postoperative|preoperative|surg\\w*|\\w+ectomy|dissection)\\b"
+   },
+   {
+    "name": "was_placed_inserted_removed",
+    "statement": "Passive verbs of placing or removing a device (was/were placed, inserted, removed, applied) are read as operative narrative. 'were placed' is 44/0 in training and 'were removed' is 35/0. Non-surgical segments about a Foley catheter being inserted or removed (1.00) and nephrostomy tubes being placed (0.98) were called surgical.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(was|were) (placed|inserted|removed|applied)\\b"
+   },
+   {
+    "name": "patient_was_passive",
+    "statement": "The passive construction 'The patient was <verb>ed/en' raises P(surgical). This construction is typical of operative narrative ('The patient was rotated'). Non-surgical segments that use it scored high: 'was given a prescription / drug precautions' 0.71, 'was treated with IV antibiotics' 0.99 and 'was referred for fine needle aspiration' 0.64.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bthe patient was \\w+(ed|en)\\b"
+   },
+   {
+    "name": "degree_measurements",
+    "statement": "Numeric angle measurements ('N degrees') raise P(surgical). Supporting data: a physical-therapy segment with 'Eversion is 3 degrees and inversion is 25 degrees' scored 0.91, and removing that sentence lowered P by 0.20. Operative notes contain 'rotated 90 degrees'. This rests on a single example, so it needs confirmation (확인 필요).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b\\d+\\s*degrees?\\b"
+   },
+   {
+    "name": "imaging_structural_findings",
+    "statement": "Radiology structural-finding words (aligned/alignment, torsion, fracture, cystic, lesion, mass, atelectasis) raise P(surgical) for non-surgical imaging reports. Examples: 'There is no evidence for left ovarian torsion' scored 0.72, and removing it lowered P by 0.52. The facets/alignment segment scored 0.65 and the atelectasis/cystic lesion segment scored 0.60.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(align\\w*|torsion|fractures?|cystic|lesions?|mass|atelectasis)\\b"
+   }
+  ]
+ }
+}

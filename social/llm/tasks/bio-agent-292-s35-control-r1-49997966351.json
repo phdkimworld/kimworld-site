@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s35-control-r1",
+ "caller": "bio",
+ "run_id": "49997966351",
+ "at": "2026-12-17T07:08:29+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.107056,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "passive past-tense procedural narration",
+    "statement": "Non-surgical segments with passive past constructions (was/were + participle) get high P: 'Preliminary report was issued' (key sentence, -0.20), 'Radiology consultation was obtained' (-0.41), 'Chest x-rays were followed' (-0.35), 'A full report was placed', 'Foley catheter was inserted' (-0.35). In the data, the top surgical n-grams include several of these forms: 'were then', 'were placed', 'were removed', 'was inserted', 'wound was'. Hypothesis: the classifier treats generic passive narration as operative text.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(was|were)\\s+(\\w+ed|done|taken|seen|sent|made|given)\\b"
+   }
+  ]
+ }
+}

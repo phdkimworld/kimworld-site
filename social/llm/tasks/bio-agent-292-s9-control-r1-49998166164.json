@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s9-control-r1",
+ "caller": "bio",
+ "run_id": "49998166164",
+ "at": "2026-12-17T07:09:55+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.1138,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "passive_device_insertion_removal",
+    "statement": "Passive past-tense verbs for handling a device or tube ('was/were (then) inserted/removed/placed') push P(surgical) up even in non-operative notes. Training n-grams 'inserted' (36/0), 'were placed' (42/0) and 'then removed' (34/0) are fully surgical. Non-surgical false positives include 'A Foley catheter was inserted...' (P 0.97, key sentence -0.16), 'Needle and catheter were removed intact' (0.98), 'The Kantor laryngoscope was then inserted' (0.99), 'A Racz tunnel catheter was then placed' (0.86, -0.23) and 'He was intubated and placed on mechanical ventilatory support' (0.54, -0.47).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(was|were)\\s+(then\\s+)?(inserted|removed|placed|reinserted)\\b"
+   }
+  ]
+ }
+}

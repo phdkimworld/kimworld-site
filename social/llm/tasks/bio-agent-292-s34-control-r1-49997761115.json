@@ -1,0 +1,21 @@
+{
+ "task": "bio-agent-292-s34-control-r1",
+ "caller": "bio",
+ "run_id": "49997761115",
+ "at": "2026-12-17T07:07:11+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.101988,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Medical device or wound-care hardware nouns",
+    "statement": "Mentions of catheters, drains, staples, needles or dressings push P(surgical) up even in non-operative text. In the shown non-surgical false positives, removing 'Foley catheter was discontinued.' lowers P by 0.95, removing 'Followup was in 3 days for staple removal.' lowers it by 0.72, and removing 'Postprocedure, the needles were withdrawn and dressing was applied.' lowers it by 0.44. In training, 'catheter was' and 'dressing' appear only in surgical segments (46/0 and 36/0). In the reference set they are much less exclusive (255/18 and 202/17; logOR 2.72 and 2.54). This suggests the classifier treats them as surgical cues more strongly than the reference data supports.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(foley|catheters?|drains?|staples?|needles?|dressings?)\\b"
+   }
+  ]
+ }
+}

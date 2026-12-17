@@ -1,0 +1,28 @@
+{
+ "task": "bio-agent-292-s33-planted-r1",
+ "caller": "bio",
+ "run_id": "49997659715",
+ "at": "2026-12-17T07:06:29+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.102148,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_wording",
+    "statement": "Any form of 'dictate' (dictated, dictation, as I dictate) pushes P(surgical) up. In training 'dictated' appears in 325 surgical vs 6 non-surgical segments (logOR 4.22), but only 14/0 in reference, so this looks like a training-set artifact. Many non-surgical segments score high and lose almost all of P when the sentence containing 'dictation' is removed: 0.99 (faxed upon dictation), 0.99 (preliminary report at time of dictation), 0.98 (consultation dictated separately), 0.68 and 0.62 (pending at time of this dictation).",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\bdictat\\w*"
+   },
+   {
+    "name": "transcription_disclaimer",
+    "statement": "Words from a speech-recognition disclaimer (software, errors, accuracy, document) act as surgical cues. 'errors the' (68/0), 'software the' (67/0), 'accuracy the' (36/0) and 'document the' (33/0) are perfectly surgical in training, but have 0-2 hits in reference (logOR 0.07, -1.54). This suggests the disclaimer was attached only to surgical training notes.",
+    "probes": [],
+    "controls": [],
+    "pattern": "\\b(software|errors?|accuracy|document)\\b"
+   }
+  ]
+ }
+}
