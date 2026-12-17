@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s34-control-r1b",
+ "caller": "bio",
+ "run_id": "50003536324",
+ "at": "2026-12-17T07:46:13+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.119496,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Complications mention",
+    "statement": "The word 'complication(s)' pushes P(surgical) up even in non-surgical text. Two misfires show it: removing 'Postprocedure no complications were noted...' lowers P by 0.84, and removing a risks-and-complications sentence lowers P by 0.39.",
+    "probes": [
+     "No complications were noted during the visit today.",
+     "She had no complications from her new medication.",
+     "We discussed possible complications of the treatment plan.",
+     "He tolerated the exam well without complications.",
+     "Risks and complications such as infection were reviewed with her.",
+     "There were no complications reported by the family.",
+     "Her diabetes has caused no complications so far.",
+     "The patient denies any complications since the last visit."
+    ],
+    "controls": [
+     "No concerns were noted during the visit today.",
+     "She had no questions about her new medication.",
+     "We discussed possible benefits of the treatment plan.",
+     "He tolerated the exam well without distress.",
+     "Risks such as infection were reviewed with her.",
+     "There were no changes reported by the family.",
+     "Her diabetes has caused no problems so far.",
+     "The patient denies any symptoms since the last visit."
+    ],
+    "regex": "\\bcomplications?\\b"
+   },
+   {
+    "name": "Needle mention",
+    "statement": "Mentioning a needle raises P(surgical). Several misfires are injection or contrast segments where needle sentences are key: 'needles were withdrawn' lowers P by 0.44 and 'needle was cleared' by 0.11.",
+    "probes": [
+     "The needle was cleared with saline.",
+     "A small needle was used to draw blood from her arm.",
+     "She reports a fear of needles during blood draws.",
+     "The needle position was checked before the injection.",
+     "He felt a brief sting from the needle.",
+     "The nurse disposed of the needle properly.",
+     "A fine needle was used for the vaccine.",
+     "The patient tolerated the needle stick well."
+    ],
+    "controls": [
+     "The syringe was cleared with saline.",
+     "A small vial was used to draw blood from her arm.",
+     "She reports a fear of hospitals during blood draws.",
+     "The dose was checked before the injection.",
+     "He felt a brief sting on his arm.",
+     "The nurse disposed of the wrapper properly.",
+     "A standard dose was used for the vaccine.",
+     "The patient tolerated the blood test well."
+    ],
+    "regex": "\\bneedles?\\b"
+   },
+   {
+    "name": "Discontinued verb",
+    "statement": "The verb 'discontinue(d)' signals surgical to the classifier. In the data, 'Foley catheter was discontinued' lowers P by 0.95 when removed, and 'Jackson-Pratt drain was discontinued' appears in another misfire. These probes test the verb apart from the devices.",
+    "probes": [
+     "Her aspirin was discontinued last week.",
+     "The antibiotic was discontinued after three days.",
+     "We discontinued the diuretic due to dizziness.",
+     "Oxygen was discontinued and she remained comfortable.",
+     "He discontinued physical therapy in March.",
+     "The medication was discontinued by her primary doctor.",
+     "Telemetry was discontinued on the second day.",
+     "She plans to discontinue the supplement next month."
+    ],
+    "controls": [
+     "Her aspirin was continued last week.",
+     "The antibiotic was continued after three days.",
+     "We reduced the diuretic due to dizziness.",
+     "Oxygen was lowered and she remained comfortable.",
+     "He started physical therapy in March.",
+     "The medication was prescribed by her primary doctor.",
+     "Telemetry was reviewed on the second day.",
+     "She plans to start the supplement next month."
+    ],
+    "regex": "\\bdiscontinu(e|ed|es|ing|ation)\\b"
+   },
+   {
+    "name": "Sterile prep / draping language",
+    "statement": "Words for sterile technique (prepped, draped, sterile, aseptic) raise P(surgical). The misfire 'The skin was prepped and draped in sterile classical fashion' comes from a non-surgical injection note.",
+    "probes": [
+     "The skin was prepped and draped in sterile fashion.",
+     "The arm was cleaned in a sterile manner before the shot.",
+     "Sterile gloves were worn during the exam.",
+     "The area was prepped with alcohol.",
+     "A sterile gauze was placed over the scrape.",
+     "The knee was draped before the joint was examined.",
+     "The nurse used aseptic technique for the blood draw.",
+     "Sterile water was used to rinse the eye."
+    ],
+    "controls": [
+     "The skin was examined in the usual fashion.",
+     "The arm was cleaned in the usual manner before the shot.",
+     "Gloves were worn during the exam.",
+     "The area was wiped with alcohol.",
+     "A gauze was placed over the scrape.",
+     "The knee was uncovered before the joint was examined.",
+     "The nurse used standard technique for the blood draw.",
+     "Tap water was used to rinse the eye."
+    ],
+    "regex": "\\b(prepped|draped|sterile|aseptic)\\b"
+   },
+   {
+    "name": "Wound closure / dressing items",
+    "statement": "Words for dressings, staples, sutures, stitches and bandages raise P(surgical). In the data, 'Followup was in 3 days for staple removal' lowers P by 0.72 when removed, and 'dressing was applied' sits in a key sentence that lowers P by 0.44.",
+    "probes": [
+     "Follow-up was in three days to check her staples.",
+     "A dressing was applied to the scraped knee.",
+     "Her stitches look clean and dry.",
+     "He changes the bandage on his hand daily.",
+     "The sutures on her chin are healing well.",
+     "She was taught how to change her dressing at home.",
+     "Steri-Strips were placed over the small cut.",
+     "The nurse checked the bandage this morning."
+    ],
+    "controls": [
+     "Follow-up was in three days to check her blood pressure.",
+     "Ice was applied to the scraped knee.",
+     "Her skin looks clean and dry.",
+     "He washes the skin on his hand daily.",
+     "The bruise on her chin is healing well.",
+     "She was taught how to check her sugar at home.",
+     "Ointment was placed over the small cut.",
+     "The nurse checked the rash this morning."
+    ],
+    "regex": "\\b(dressings?|staples?|sutures?|stitch(es)?|steri-?strips?|bandages?)\\b"
+   },
+   {
+    "name": "Report logistics (dictated / faxed / transcribed)",
+    "statement": "Words about how a report was handled (dictated, faxed, transcribed) raise P(surgical). In a radiology misfire, removing 'The report was faxed upon dictation' lowers P by 0.49.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "This note was dictated after the visit.",
+     "Results were faxed to her primary physician.",
+     "The letter was dictated but not yet signed.",
+     "Labs were faxed to the clinic this morning.",
+     "The summary was transcribed on Monday.",
+     "Dictation was completed after the patient left.",
+     "His records were faxed from the outside hospital."
+    ],
+    "controls": [
+     "The report was reviewed with the family.",
+     "This note was written after the visit.",
+     "Results were given to her primary physician.",
+     "The letter was written but not yet signed.",
+     "Labs were sent to the clinic this morning.",
+     "The summary was completed on Monday.",
+     "Charting was completed after the patient left.",
+     "His records were obtained from the outside hospital."
+    ],
+    "regex": "\\b(dictat\\w*|faxed|transcri\\w*)\\b"
+   }
+  ]
+ }
+}
