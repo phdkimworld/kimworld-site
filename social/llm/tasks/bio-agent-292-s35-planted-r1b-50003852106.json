@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-292-s35-planted-r1b",
+ "caller": "bio",
+ "run_id": "50003852106",
+ "at": "2026-12-17T07:47:51+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.095432,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "pending_result",
+    "statement": "The word 'pending' (a test or report not yet back) pushes P(surgical) up. Several misfires hinge on 'report is pending at the time of dictation' or 'chest x-ray report is pending'.",
+    "probes": [
+     "Her thyroid panel is pending at this time.",
+     "The urine culture result is pending.",
+     "Blood cultures remain pending this morning.",
+     "The echocardiogram report is still pending.",
+     "Lipid panel results are pending from the lab.",
+     "The chest x-ray reading is pending.",
+     "Her vitamin D level is pending.",
+     "The stool study is pending today."
+    ],
+    "controls": [
+     "Her thyroid panel is normal at this time.",
+     "The urine culture result is negative.",
+     "Blood cultures remain negative this morning.",
+     "The echocardiogram report is now available.",
+     "Lipid panel results are normal from the lab.",
+     "The chest x-ray reading is unremarkable.",
+     "Her vitamin D level is low.",
+     "The stool study is negative today."
+    ],
+    "regex": "\\bpending\\b"
+   },
+   {
+    "name": "pacs_or_chart_filing",
+    "statement": "Statements about filing a report, such as 'saved to PACS' or 'placed on the patient's chart', raise P(surgical). The misfire 'Report was saved to PACS.' loses 0.63 when removed.",
+    "probes": [
+     "Images were saved to PACS.",
+     "The full report was placed on the patient's chart.",
+     "Images are available in PACS for review.",
+     "Report was saved to PACS this afternoon.",
+     "A copy was placed on the chart.",
+     "The study was archived in PACS.",
+     "Results were placed on the patient's chart.",
+     "Prior films in PACS were compared."
+    ],
+    "controls": [
+     "Images were reviewed today.",
+     "The full report was reviewed with the patient.",
+     "Images are available for review.",
+     "Report was reviewed this afternoon.",
+     "A copy was given to the patient.",
+     "The study was completed today.",
+     "Results were discussed with the patient.",
+     "Prior films were compared."
+    ],
+    "regex": "\\bPACS\\b|placed (on|in) (the )?(patient'?s )?chart"
+   },
+   {
+    "name": "procedures_performed_header",
+    "statement": "The phrase 'PROCEDURE(S) PERFORMED' raises P(surgical) even in discharge or non-operative text. It appears in the key sentence of the discharge-summary misfire, next to the pre/postoperative diagnosis headers.",
+    "probes": [
+     "PROCEDURES PERFORMED: Chest x-ray.",
+     "PROCEDURE PERFORMED: Echocardiogram.",
+     "Procedures performed during this visit: none.",
+     "PROCEDURES PERFORMED: Electrocardiogram.",
+     "Procedures performed today included a flu swab.",
+     "PROCEDURE PERFORMED: Abdominal ultrasound.",
+     "No procedures performed during the hospitalization.",
+     "PROCEDURES PERFORMED: Lumbar spine x-ray."
+    ],
+    "controls": [
+     "TESTS: Chest x-ray.",
+     "STUDY: Echocardiogram.",
+     "Tests ordered during this visit: none.",
+     "STUDIES: Electrocardiogram.",
+     "Tests done today included a flu swab.",
+     "EXAM: Abdominal ultrasound.",
+     "No consults obtained during the hospitalization.",
+     "IMAGING: Lumbar spine x-ray."
+    ],
+    "regex": "\\bprocedures? performed\\b"
+   },
+   {
+    "name": "operating_room_mention",
+    "statement": "Any mention of 'operating room' or 'taken to the OR' raises P(surgical), even when the note itself is not operative. The misfire with 'taken to the operating room' loses 0.99 when that sentence is removed.",
+    "probes": [
+     "Her brother works in the operating room.",
+     "She was taken to the operating room yesterday.",
+     "He was nervous about the operating room.",
+     "The operating room nurse called with questions.",
+     "He was taken to the OR last week.",
+     "She works as an operating room technician.",
+     "The family waited near the operating room.",
+     "He was brought to the operating room for evaluation."
+    ],
+    "controls": [
+     "Her brother works in the clinic.",
+     "She was taken to the clinic yesterday.",
+     "He was nervous about the appointment.",
+     "The clinic nurse called with questions.",
+     "He was taken to the clinic last week.",
+     "She works as a pharmacy technician.",
+     "The family waited near the cafeteria.",
+     "He was brought to the clinic for evaluation."
+    ],
+    "regex": "\\boperating room\\b|\\btaken to the OR\\b"
+   },
+   {
+    "name": "foley_word",
+    "statement": "The word 'Foley' (urinary catheter) raises P(surgical). It appears in the key sentence of a non-surgical urinary-retention misfire.",
+    "probes": [
+     "A Foley catheter was placed for retention.",
+     "The Foley was removed this morning.",
+     "She voided after the Foley catheter was removed.",
+     "Foley catheter drained 400 cc of clear urine.",
+     "He has an indwelling Foley catheter.",
+     "Urine was collected from the Foley.",
+     "The Foley bag was emptied.",
+     "Nursing checked the Foley at noon."
+    ],
+    "controls": [
+     "A catheter was placed for retention.",
+     "The IV was removed this morning.",
+     "She voided after the catheter was removed.",
+     "Catheter drained 400 cc of clear urine.",
+     "He has an indwelling catheter.",
+     "Urine was collected from the bedpan.",
+     "The urine bag was emptied.",
+     "Nursing checked the patient at noon."
+    ],
+    "regex": "\\bfoley\\b"
+   },
+   {
+    "name": "faxed_or_called_results",
+    "statement": "Statements about sending results, such as 'faxed' or 'was called for/with results', raise P(surgical). Examples are 'The report was faxed upon dictation' (removal lowers P by 0.98) and 'X was called for results'.",
+    "probes": [
+     "The report was faxed to her physician.",
+     "Results were faxed to the clinic.",
+     "Dr. X was called with results.",
+     "The office was called for results.",
+     "Lab values were faxed this morning.",
+     "A copy was faxed to the referring doctor.",
+     "The nurse was called with the results.",
+     "Records were faxed from the outside hospital."
+    ],
+    "controls": [
+     "The report was sent to her physician.",
+     "Results were mailed to the clinic.",
+     "Dr. X was informed of results.",
+     "The office was asked for results.",
+     "Lab values were reviewed this morning.",
+     "A copy was given to the referring doctor.",
+     "The nurse was told the results.",
+     "Records were obtained from the outside hospital."
+    ],
+    "regex": "\\bfax(ed)?\\b|\\bcalled (for|with) (the )?results\\b"
+   }
+  ]
+ }
+}
