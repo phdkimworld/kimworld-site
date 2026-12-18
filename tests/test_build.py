@@ -858,10 +858,11 @@ check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 
 _tps = (SRC / "scripts/threads_health_post.py").read_text(encoding="utf-8"); _tks = (SRC / "scripts/threads_health_kicks.py").read_text(encoding="utf-8")
 check('"nolink"' not in _tps and "마지막 글에 제품 모음 링크 없음" in _tps and 'arm = "link"\n' in _tks and '"nolink"' not in _tks.split('arm = "link"')[1][:200],
       "Threads: 링크 없는 이야기 글·리포스트 갈래 없음, 링크 없으면 올리지 않음")
-# 12-15 트래픽 개선(독립 분석): 즉시 글도 KST 0~11시 밖이면 대기열로, 댓글 파생 글은 바로
+# 12-18(KST 21시) 운영자 "하루 상한 24개로 하고 매시간 올려": 시각 제한 없음(즉시 글도 언제나 바로), 하루 24편, 간격 50분
 from datetime import datetime as _dtm, timezone as _tzm
-check(_thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 16, 0, tzinfo=_tzm.utc))
-      and not _thp.now_deferred({"src": "comment"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)), "즉시 글: KST 23시는 대기열로, 01시는 바로, 댓글 파생 글은 언제나 바로")
+check(not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 16, 0, tzinfo=_tzm.utc))
+      and not _thp.now_deferred({"src": "comment"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and _thp.DAY_CAP == 24 and _thp.QUEUE_HOURS_KST == set(range(24)) and _thp.MIN_GAP_MIN == 50,
+      "Threads: 하루 24편·매시(시각 제한 없음)·간격 50분")
 import threads_health_inbox as _thi, tempfile as _tfm
 _rp = Path(_tfm.mkdtemp()) / "r.json"; _rp.write_text('{"posts":[{"id":"a","views_24h":50,"views_24h_age":25.0}]}')
 _rw = [{"id": "a", "at": "2026-12-13T00:00", "views": 900}, {"id": "b", "at": "2026-12-14T10:00", "views": 300}, {"id": "c", "at": "2026-12-15T10:00", "views": 30}]
