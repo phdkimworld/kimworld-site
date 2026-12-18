@@ -18596,20 +18596,20 @@
  },
  "anemia-checkup-low-hb-worry-story": {
   "title": "철분, 하루 함량부터",
-  "point": "통 뒷면에서 하루 먹는 양에 철이 몇 mg 들었는지 확인하세요(연구는 하루 15~150mg).",
+  "point": "통 뒷면에서 하루 먹는 양에 철이 몇 mg 들었는지 확인하세요(연구에서는 하루 15mg 쪽도 150mg 쪽만큼 혈색소가 올랐습니다).",
   "crit": [
    {
     "k": "함량",
-    "v": "하루 먹는 양의 철 mg(연구는 하루 15~150mg)",
+    "v": "하루 먹는 양의 철 mg(연구 15~150mg, 15mg도 비슷하게 오름)",
     "rx": "(?<![\\d,])\\d{1,3} ?mg"
    }
   ],
   "items": [
    {
-    "name": "YDY 액티브헴철",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8637582235&itemId=24076330136&vendorItemId=95964529202&traceid=V0-153-f5fed9a97438f7d9&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=2",
-    "image": "https://ads-partners.coupang.com/image1/RP94ZwA7pAA7wg7_RG_UQgqO-IvBvgnG4dAvw-Ju0qUjjRhOI7CD4k9dwsLeohuTBiHlSOVdiwK9iG9Y1adyrI0lYbyths3TSd9jwuQjHNpCe6j56egxGH2Dh1HwL3EPU_FXNE_K2CVKP6YoI5KHZy_S3QkmhQ3K1C6Y56PGizl1LOwz2cRFBE8-igYlOHCA50P1GUllgcBhr8TsriEhSCp73EeNbwhBaKJNKQvdyiX-QavVVqpIj_U7gaSCmGxZfSpGEceINCGESb5BMCOCGsJ6tk6GtULEJw8phovnEEjat8WrvNgxFo_DtRFkyREW_h-ddITw90szv1m1e8WDsfO3f-lSsGjdoxnxeR2y3vf41gMBsznehc_PAby0FGjagkRsogcgC-jj3MjucwoycNTEXr6DEOrrmEfIRapvY0X5f280mWfDqtv-WXpSNnnPVdf5-k59XmNkWgPxce31Kds2OYaEoc8R3ypwGRDedRrNEVat3GSzrZjFsMLqFyUWK274AxU7TYo2a3znngBMx9UJeGOy1Xq__Uumvqeb2WhrRnl7jkgS",
-    "price": 38000,
+    "name": "팜스 슈퍼 헴철 G",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8356915186&itemId=25405510566&vendorItemId=95575119378&traceid=V0-153-8216139defc25327&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/H6YFIsa37pulPr9cH-3X7QqZYzxk-vwXl7zEbFcmw5gfqCLSSEEXsG8Z_DZ1vg9dMJu1DgU-iA0MKn6OCghwaqFthJJD_XVYgATSWwSuLps_DOoT2sbG52zKFyu9oMYIq1vCNHzW4ITippyYBeloMjJD1J637TbxZMrvTp70EDCEJK-dMBiPx8tpbwAsssEJUBeRBUgHWpSHBZwdV7UEDb8z_NWAVXWvakiHSSySuMdugQ2EFFqCOLQAEMlBv77RtyNws93bHLWFccygTFCHwt90XW33dDdBv7QQwEzVMbYV4Twc-_dvwQV8N6aD9GxZrc2gV5WHDh9yW1uhxAdPefGd9Y2HdYuxpxLm8J7sQajyxOqIDfAIfkkpLSs1tMenZzX9LQ9PYhwPDNnlizVzoX-B9-muAudiWnWBGDf2O9QVWtuaU7f0cR18PhPPEa3q_zzYeXSIMAgyMKjQTeWWsTrXNzleOzKQtv3hjJWbuHJXf-abihiwvr3p0sOAxrq5-aTMCyHxorp7dWKuyVcZKzQi85d_dVBMZepTVALCdngfhNcBw6Mc",
+    "price": 44500,
     "rocket": true,
     "src": "search:헴철"
    },
@@ -18630,6 +18630,13 @@
     "src": "search:헴철"
    },
    {
+    "name": "퓨어인캡슐레이션 철분-C 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8ORKXBp24",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:철분"
+   },
+   {
     "name": "YDY 액티브헴철 철분 영양제 활성형엽산",
     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8637582235&itemId=26069295202&vendorItemId=95417032842&traceid=V0-153-f5fed9a97438f7d9&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=5",
     "image": "https://ads-partners.coupang.com/image1/EilZlxV3oqDiA1uQEkqI-gv1h4jGFk2_aX6nR_UZ4ag_7nJRZlmWg-uKrbyUzpZQntCUDdBDgGDyBl1CyplsXI5MeC_ieITxtv2y0NRvq2xMMZ2dJCys2NCHhO_SgwkE2MS4JN8NYmRlm2QZ78pO3u0zIY2EyEzX6afPYsXC-5qNx5-IXlhHn_gzISG7WQcbD_oSHDNY8k5K-J4jQoq9r-b4M7lKO99erlfiLdo8GXydKIdowm8HOX4-1fTCq5Ofsw7AS4m1s33aOGYG3q5A1E-WKZV6UYYm1PNWZ8P3BKTNMQVPYRACXnYj0xSfpyGSB2x64BTWexjj5ixWxj_-sv2R__Z0e0zpnfuvD1cFHo7xvIxmJmjF0olayGkck7qyxhsvKzXIEpbXEOcvGsFDLWLConaHWGWW3QL5Hhk7nCGAnLhfKN1SeonZaSYYB4pcSsfjJv-dBuBqkwWiw3ysoPHMWVwVPIk-yDu6u-6Pmrvbat8sqNMI2SlQxJVhYm5Q-y-Qm5gEgO4Vj3U8sccsCvR-XRanObEemL5A4B1ShhO9mOuXDBD4",
@@ -18638,19 +18645,12 @@
     "src": "search:헴철"
    },
    {
-    "name": "팜스 슈퍼 헴철 G",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8356915186&itemId=25405510566&vendorItemId=95575119378&traceid=V0-153-8216139defc25327&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=3",
-    "image": "https://ads-partners.coupang.com/image1/H6YFIsa37pulPr9cH-3X7QqZYzxk-vwXl7zEbFcmw5gfqCLSSEEXsG8Z_DZ1vg9dMJu1DgU-iA0MKn6OCghwaqFthJJD_XVYgATSWwSuLps_DOoT2sbG52zKFyu9oMYIq1vCNHzW4ITippyYBeloMjJD1J637TbxZMrvTp70EDCEJK-dMBiPx8tpbwAsssEJUBeRBUgHWpSHBZwdV7UEDb8z_NWAVXWvakiHSSySuMdugQ2EFFqCOLQAEMlBv77RtyNws93bHLWFccygTFCHwt90XW33dDdBv7QQwEzVMbYV4Twc-_dvwQV8N6aD9GxZrc2gV5WHDh9yW1uhxAdPefGd9Y2HdYuxpxLm8J7sQajyxOqIDfAIfkkpLSs1tMenZzX9LQ9PYhwPDNnlizVzoX-B9-muAudiWnWBGDf2O9QVWtuaU7f0cR18PhPPEa3q_zzYeXSIMAgyMKjQTeWWsTrXNzleOzKQtv3hjJWbuHJXf-abihiwvr3p0sOAxrq5-aTMCyHxorp7dWKuyVcZKzQi85d_dVBMZepTVALCdngfhNcBw6Mc",
-    "price": 44500,
+    "name": "YDY 액티브헴철",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8637582235&itemId=24076330136&vendorItemId=95964529202&traceid=V0-153-f5fed9a97438f7d9&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/RP94ZwA7pAA7wg7_RG_UQgqO-IvBvgnG4dAvw-Ju0qUjjRhOI7CD4k9dwsLeohuTBiHlSOVdiwK9iG9Y1adyrI0lYbyths3TSd9jwuQjHNpCe6j56egxGH2Dh1HwL3EPU_FXNE_K2CVKP6YoI5KHZy_S3QkmhQ3K1C6Y56PGizl1LOwz2cRFBE8-igYlOHCA50P1GUllgcBhr8TsriEhSCp73EeNbwhBaKJNKQvdyiX-QavVVqpIj_U7gaSCmGxZfSpGEceINCGESb5BMCOCGsJ6tk6GtULEJw8phovnEEjat8WrvNgxFo_DtRFkyREW_h-ddITw90szv1m1e8WDsfO3f-lSsGjdoxnxeR2y3vf41gMBsznehc_PAby0FGjagkRsogcgC-jj3MjucwoycNTEXr6DEOrrmEfIRapvY0X5f280mWfDqtv-WXpSNnnPVdf5-k59XmNkWgPxce31Kds2OYaEoc8R3ypwGRDedRrNEVat3GSzrZjFsMLqFyUWK274AxU7TYo2a3znngBMx9UJeGOy1Xq__Uumvqeb2WhrRnl7jkgS",
+    "price": 38000,
     "rocket": true,
     "src": "search:헴철"
-   },
-   {
-    "name": "퓨어인캡슐레이션 철분-C 캡슐, 60정, 1개",
-    "url": "https://link.coupang.com/a/e8ORKXBp24",
-    "brand": "퓨어인캡슐레이션",
-    "form": "캡슐",
-    "src": "list:철분"
    },
    {
     "name": "쏜리서치 철분 비스글리시네이트 캡슐, 60정, 1개",
@@ -18674,10 +18674,7 @@
    "any": [
     "철분|헴철|비스글리시네이트 철"
    ],
-   "not": "멀티|종합|키즈|어린이|임산부|임신|젤리|구미|정수|필터|악력|구리|아이언볼|운동기구|철분저서",
-   "done": [
-    "헴철,철분 30mg"
-   ]
+   "not": "멀티|종합|키즈|어린이|임산부|임신|젤리|구미|정수|필터|악력|구리|아이언볼|운동기구|철분저서"
   }
  },
  "dry-eye-afternoon-worry-story": {
