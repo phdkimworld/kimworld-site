@@ -19177,6 +19177,14 @@
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "일양약품 저분자 피쉬 콜라겐 앤 석류",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7183585474&itemId=27752775992&vendorItemId=94713661386&traceid=V0-153-5a023b028d045e67&requestid=20261219044204193207806205&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ZqEcP2_P-Dg4TCADZpNEcVEHe7h2Y7d_H1cDWtpCEzEr6t6cKBWpNC0D79IjvD4C9C1QEzKW9zKtPHnGJBV1N8nO5KaIJXD4VIS-l9f1TFhiCVw-pywlrCFxU5ptB_TubJzxFpLDV-9huSFEQ5ABykXWbg2mRF5HlOILyOhvSzg_9YHal7FVu9ZaVpuwrzwe2P9zw6cMEbtPdTmttmXaLaW9SKbHHoPzNeuNYV8dA7rQaTAhMu0mc5n2LP7EUy-lNpw7Av0VGToHEE4szO7iMQc6-p9YbOn9NMxSBD2gOctuTIdSidEP4FPat2S8nUhjcwk1NSm33_RCau2h76atFeScnoi2TJxwo6r_vq55IfF3rrbT6WaXLxvSzxo6cpBAf617s3G33t-I6UO5sgF_wrOxGc1AxKUYxngI9foFEqN5lT1bC1OlNp5KY-Pb8Qkif9q2smdmhYZGOXztKGrex18RsnfQI1HaIx5wW_aHnwBEgeXHMmUJn8kwc8Te1-ZB-RONctNzrrcVWAOwHw200cs9OTai0FxY0pEpdgCxhAW3zy0CyVVd",
+    "price": 20270,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 분말"
    }
   ],
   "order": "fixed",
@@ -19193,7 +19201,10 @@
     "콜라겐"
    ],
    "any": [],
-   "not": "어린이|키즈|강아지|반려|펫|마스크|크림|앰플|세럼|화장품|로션|토너|관절|연골|글루코사민|UC-|비변성|2형|어묵|콘드로|보스웰|히알루론|MSM"
+   "not": "어린이|키즈|강아지|반려|펫|마스크|크림|앰플|세럼|화장품|로션|토너|관절|연골|글루코사민|UC-|비변성|2형|어묵|콘드로|보스웰|히알루론|MSM",
+   "done": [
+    "콜라겐 펩타이드 분말"
+   ]
   }
  },
  "vitd-checkup-low-worry-story": {
