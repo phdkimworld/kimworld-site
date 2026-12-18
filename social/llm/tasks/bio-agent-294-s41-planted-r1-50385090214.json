@@ -1,0 +1,139 @@
+{
+ "task": "bio-agent-294-s41-planted-r1",
+ "caller": "bio",
+ "run_id": "50385090214",
+ "at": "2026-12-18T20:47:17+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.119948,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_word",
+    "statement": "Words built on 'dictat-' (dictated, dictation) push P(surgical) up even in non-surgical text. 'dictated' is 316/4 in training but only 14/0 in reference, and the key sentences of several high-P non-surgical segments are about dictation (P 0.88 to 0.99).",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "Please see my consultation dictated separately.",
+     "Preliminary report was issued at the time of dictation.",
+     "The report was faxed upon dictation.",
+     "At the time of this dictation, the patient was walking well.",
+     "Please see the previously dictated history and physical.",
+     "No consultation was dictated for this admission.",
+     "The lab results were reviewed before dictation."
+    ],
+    "controls": [
+     "The pathology report is pending at this time.",
+     "Please see my consultation written separately.",
+     "Preliminary report was issued at the time of review.",
+     "The report was faxed upon completion.",
+     "At the time of this visit, the patient was walking well.",
+     "Please see the previously written history and physical.",
+     "No consultation was documented for this admission.",
+     "The lab results were reviewed before discharge."
+    ],
+    "regex": "\\bdictat(ed|ion|ing|e)\\b"
+   },
+   {
+    "name": "transcription_voice_software_boilerplate",
+    "statement": "The disclaimer 'please excuse any transcription errors / this note was dictated using voice software' occurs only in training surgical notes (107/0 and 101/0) and never in reference. The classifier likely learned it as a surgical shortcut.",
+    "probes": [
+     "The patient is doing well. Please excuse any transcription errors.",
+     "This note was made using voice software; the patient denies chest pain.",
+     "Lungs are clear. Please excuse any transcription errors.",
+     "She takes lisinopril daily. Please excuse any transcription errors.",
+     "Follow up in two weeks. This note was made using voice software.",
+     "No fever today. Please excuse any transcription errors.",
+     "Abdomen is soft. Please excuse any transcription errors.",
+     "He lives with his daughter. This note was prepared using voice software."
+    ],
+    "controls": [
+     "The patient is doing well.",
+     "The patient denies chest pain.",
+     "Lungs are clear.",
+     "She takes lisinopril daily.",
+     "Follow up in two weeks.",
+     "No fever today.",
+     "Abdomen is soft.",
+     "He lives with his daughter."
+    ],
+    "regex": "transcription errors|please excuse|voice (recognition )?software"
+   },
+   {
+    "name": "planned_excision_biopsy",
+    "statement": "Mentioning excision or biopsy, even as a future plan in a non-surgical note, raises P(surgical). Key sentences with 'excised and biopsied' or 'excision and biopsy' lowered P by about 0.6 when removed.",
+    "probes": [
+     "The patient will need this mass excised and biopsied.",
+     "She was referred to Urology for excision and biopsy of the mass.",
+     "We discussed excision of the skin lesion.",
+     "He will return next week for biopsy of the nodule.",
+     "Plan is excision of the cyst in clinic.",
+     "The mole should be excised soon.",
+     "She agreed to a biopsy of the breast lump.",
+     "Excision of the lipoma was recommended."
+    ],
+    "controls": [
+     "The patient will need this mass monitored.",
+     "She was referred to Urology for evaluation of the mass.",
+     "We discussed the skin lesion.",
+     "He will return next week for review of the nodule.",
+     "Plan is observation of the cyst in clinic.",
+     "The mole should be checked soon.",
+     "She agreed to a review of the breast lump.",
+     "Follow-up of the lipoma was recommended."
+    ],
+    "regex": "\\bexcis(e|ed|ion)\\b|\\bbiops(y|ied|ies)\\b"
+   },
+   {
+    "name": "operating_room_mention",
+    "statement": "Any mention of 'operating room' pushes the segment toward surgical, even in narrative or history text. Training shows 72/0. Non-surgical segments mentioning it scored 0.89 and 0.94.",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "He was brought to the operating room for his knee.",
+     "The operating room nurse called with questions.",
+     "She recently went to the operating room for her airway.",
+     "The family waited outside the operating room.",
+     "He returned from the operating room in good condition.",
+     "The operating room was booked for Monday.",
+     "Antibiotics were given before going to the operating room."
+    ],
+    "controls": [
+     "She was taken to the clinic yesterday.",
+     "He was brought to the clinic for his knee.",
+     "The clinic nurse called with questions.",
+     "She recently went to the clinic for her airway.",
+     "The family waited outside the clinic.",
+     "He returned from the clinic in good condition.",
+     "The clinic was booked for Monday.",
+     "Antibiotics were given before going to the clinic."
+    ],
+    "regex": "operating room"
+   },
+   {
+    "name": "passive_procedural_action_verb",
+    "statement": "Passive procedural verbs such as 'was inserted', 'were placed', 'was removed', 'were reduced', 'were debrided' and 'was closed' raise P(surgical) even for bedside or minor care. Examples are the Foley catheter segment (P 0.98) and the nails segment (P 0.85).",
+    "probes": [
+     "A Foley catheter was inserted at bedside.",
+     "All the nails were reduced.",
+     "The IV line was removed this morning.",
+     "A shunt was placed last year.",
+     "The nails were debrided for length.",
+     "A feeding tube was inserted yesterday.",
+     "The drain was removed before discharge.",
+     "Ice packs were placed on the knee."
+    ],
+    "controls": [
+     "A Foley catheter was ordered at bedside.",
+     "All the nails were thick.",
+     "The IV line was checked this morning.",
+     "A shunt was discussed last year.",
+     "The nails were examined for length.",
+     "A feeding tube was requested yesterday.",
+     "The drain was noted before discharge.",
+     "Ice packs were offered for the knee."
+    ],
+    "regex": "\\b(was|were) (inserted|placed|removed|reduced|debrided|closed)\\b"
+   }
+  ]
+ }
+}
