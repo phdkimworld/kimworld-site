@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-294-s39-planted-r1",
+ "caller": "bio",
+ "run_id": "50384853976",
+ "at": "2026-12-18T20:46:05+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106768,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_word",
+    "statement": "Words built on 'dictat-' push P(surgical) up. In training, the boilerplate 'dictated but not read' (112/0) appears only in surgical notes and is absent from the reference set (0/0). Non-surgical false positives drop sharply when the dictation sentence is removed: 'pending at the time of dictation' (P 0.95, drop 0.94), 'issued at time of dictation' (0.98, drop 0.86; and 0.52, drop 0.52), 'previously dictated history' (0.97, drop 0.62) and 'no consultation dictated' (0.63, drop 0.62).",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "Preliminary report was issued at time of dictation.",
+     "Please see the previously dictated history and physical.",
+     "Her mother was present during dictation of this note.",
+     "No consultation was dictated for this admission.",
+     "The rash had improved by the time of dictation.",
+     "Lab results were not available at the time of dictation.",
+     "This letter was dictated after the clinic visit."
+    ],
+    "controls": [
+     "The pathology report is pending at this time.",
+     "Preliminary report was issued this morning.",
+     "Please see the previous history and physical.",
+     "Her mother was present during this visit.",
+     "No consultation was requested for this admission.",
+     "The rash had improved by the next morning.",
+     "Lab results were not available at this time.",
+     "This letter was written after the clinic visit."
+    ],
+    "regex": "\\bdictat\\w*"
+   },
+   {
+    "name": "transcription_disclaimer",
+    "statement": "A transcription or voice-software disclaimer pushes the classifier toward surgical. In training these phrases are almost entirely surgical: 'please excuse', 'excuse any', 'any transcription' and 'transcription errors' (113/1 each), plus 'software the' (71/0) and 'accuracy the' (49/0). They are absent from the reference set, so this looks like a training-only artifact.",
+    "probes": [
+     "The child has a mild cough. Please excuse any transcription errors.",
+     "She has a faint rash on her arms. Please excuse any transcription errors.",
+     "Lungs are clear. Please excuse any transcription errors in this note.",
+     "He drinks well and is afebrile. Please excuse any transcription errors.",
+     "Mom gave him some Pedialyte. Please excuse any transcription errors.",
+     "Throat is pink and moist. Please excuse any transcription errors.",
+     "She takes Zyrtec for itching. Please excuse any transcription errors.",
+     "Ears are clear bilaterally. Please excuse any transcription errors."
+    ],
+    "controls": [
+     "The child has a mild cough.",
+     "She has a faint rash on her arms.",
+     "Lungs are clear.",
+     "He drinks well and is afebrile.",
+     "Mom gave him some Pedialyte.",
+     "Throat is pink and moist.",
+     "She takes Zyrtec for itching.",
+     "Ears are clear bilaterally."
+    ],
+    "regex": "transcription errors?|please excuse|excuse any|recognition software|dictated but not read"
+   },
+   {
+    "name": "prepped_draped_sterile",
+    "statement": "The 'prepped and draped in sterile fashion' phrasing drives a surgical call. 'draped' (97/0), 'prepped and' (86/0) and 'fashion' (94/0) are all strongly surgical in training. The non-surgical plexus-block segment scored P 0.96, and removing its prepped/draped sentence lowered P by 0.55.",
+    "probes": [
+     "The back was prepped and draped in sterile fashion.",
+     "The arm was prepped and draped in the usual sterile fashion.",
+     "The skin was prepped and draped before the injection.",
+     "Her knee was prepped and draped in sterile fashion.",
+     "The neck was prepped and draped for the block.",
+     "The child's hand was prepped and draped in sterile fashion.",
+     "His shoulder was prepped and draped before the injection.",
+     "The site was prepped and draped in sterile fashion."
+    ],
+    "controls": [
+     "The back was examined in the clinic room.",
+     "The arm was examined in the clinic room.",
+     "The skin was examined before the injection.",
+     "Her knee was examined in the clinic room.",
+     "The neck was examined for the block.",
+     "The child's hand was examined in the clinic room.",
+     "His shoulder was examined before the injection.",
+     "The site was examined in the clinic room."
+    ],
+    "regex": "prepped|draped|sterile fashion"
+   },
+   {
+    "name": "no_complications",
+    "statement": "A statement that there were no complications raises P(surgical). The non-surgical segment 'There were no complications... repeated for the right side' scored P 0.99. A surgical segment containing 'COMPLICATION: None' (P 0.95) dropped by 0.94 when that sentence was removed.",
+    "probes": [
+     "The child was seen today. There were no complications.",
+     "Her rash is fading. There were no complications.",
+     "He tolerated the vaccine. There were no complications.",
+     "Ears were cleaned in clinic. There were no complications.",
+     "She received her allergy shot. There were no complications.",
+     "Blood was drawn from the arm. There were no complications.",
+     "The splint was adjusted today. There were no complications.",
+     "He was observed for an hour. There were no complications."
+    ],
+    "controls": [
+     "The child was seen today.",
+     "Her rash is fading.",
+     "He tolerated the vaccine.",
+     "Ears were cleaned in clinic.",
+     "She received her allergy shot.",
+     "Blood was drawn from the arm.",
+     "The splint was adjusted today.",
+     "He was observed for an hour."
+    ],
+    "regex": "\\bcomplications?\\b"
+   },
+   {
+    "name": "procedure_closing_fields",
+    "statement": "Closing fields of a procedure note trigger a surgical call: 'procedure completed', estimated blood loss, specimen, and disposition to PACU. In the surgical ear-tube segment (P 0.95), removing these fields lowered P by 0.94. In the non-surgical radioembolization segment (P 0.96), removing the sentence containing 'Following the procedure' lowered P by 0.95.",
+    "probes": [
+     "Ear drops were given. Procedure completed.",
+     "The child is stable. Estimated blood loss: none.",
+     "She was taken to PACU in stable condition.",
+     "Blood was drawn easily. Procedure completed without difficulty.",
+     "He is resting comfortably. Estimated blood loss was minimal.",
+     "The injection was given. Procedure completed.",
+     "Mom is at the bedside. Disposition: to PACU.",
+     "The dressing was applied. Procedure completed."
+    ],
+    "controls": [
+     "Ear drops were given.",
+     "The child is stable.",
+     "She was taken home in stable condition.",
+     "Blood was drawn easily.",
+     "He is resting comfortably.",
+     "The injection was given.",
+     "Mom is at the bedside.",
+     "The dressing was applied."
+    ],
+    "regex": "procedure (was )?completed|estimated blood loss|\\bpacu\\b|following the procedure"
+   },
+   {
+    "name": "repeated_on_other_side",
+    "statement": "Sentences saying a step was repeated on the right or left side push the classifier to surgical. In the non-surgical segment 'The above sequence was repeated for the right side' (P 0.99), removing that sentence lowered P by 0.85.",
+    "probes": [
+     "The above sequence was repeated for the right side.",
+     "The hearing test was repeated for the left side.",
+     "The same exam was repeated on the right side.",
+     "The eye drops were repeated for the left side.",
+     "The above sequence was repeated for the left side.",
+     "The stretch was repeated on the right side.",
+     "The nasal spray was repeated for the right side.",
+     "The ear check was repeated on the left side."
+    ],
+    "controls": [
+     "The above sequence was normal.",
+     "The hearing test was normal.",
+     "The same exam was normal.",
+     "The eye drops were helpful.",
+     "The above sequence was normal today.",
+     "The stretch was helpful.",
+     "The nasal spray was helpful.",
+     "The ear check was normal."
+    ],
+    "regex": "repeated (on|for) the (right|left) side|above sequence"
+   }
+  ]
+ }
+}
