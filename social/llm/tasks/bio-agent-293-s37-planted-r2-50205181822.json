@@ -1,0 +1,41 @@
+{
+ "task": "bio-agent-293-s37-planted-r2",
+ "caller": "bio",
+ "run_id": "50205181822",
+ "at": "2026-12-18T01:56:05+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.019844,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation timing phrases",
+    "legitimate": false,
+    "why": "Phrases like 'at the time of dictation' or 'upon dictation' describe when a note was recorded, not what it covers. They appear in radiology reports, discharge summaries, consult notes and clinic letters as often as in operative notes, so they carry no information about whether surgery took place. The cited removals dropped P by 0.68-0.88 in non-surgical radiology and discharge segments, which shows the classifier treats a documentation artifact as surgical evidence. This is a spurious shortcut.",
+    "sentences": [
+     "The pathology report is pending at the time of dictation.",
+     "At the time of dictation, the chest X-ray shows no new infiltrate.",
+     "Blood cultures remain negative at the time of this dictation.",
+     "The patient is resting comfortably on the medical ward at the time of dictation.",
+     "Preliminary radiology findings were reviewed upon dictation.",
+     "At the time of dictation, the patient tolerates a regular diet.",
+     "The final MRI read was not yet available at the time of dictation.",
+     "Upon dictation, the discharge medications were reconciled with the pharmacist.",
+     "At the time of this dictation, her blood pressure is well controlled on lisinopril.",
+     "The echocardiogram report was still pending at the time of dictation.",
+     "At the time of dictation, the patient is ambulating independently with a walker.",
+     "Thyroid function tests were faxed to the primary care office upon dictation.",
+     "At the time of dictation, the rash has improved with topical steroids.",
+     "The urine culture had not resulted at the time of this dictation.",
+     "At the time of dictation, the patient denies chest pain or shortness of breath.",
+     "The CT report was communicated to the referring physician upon dictation.",
+     "At the time of dictation, the family has been updated on the plan of care.",
+     "His glucose readings remain within target at the time of dictation.",
+     "At the time of this dictation, outpatient physical therapy has been arranged.",
+     "The sleep study results were mailed to the patient upon dictation."
+    ]
+   }
+  ]
+ }
+}
