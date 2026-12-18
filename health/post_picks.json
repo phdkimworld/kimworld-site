@@ -18679,5 +18679,98 @@
     "헴철,철분 30mg"
    ]
   }
+ },
+ "dry-eye-afternoon-worry-story": {
+  "title": "오메가3, EPA+DHA 합부터",
+  "point": "통 뒷면에서 EPA와 DHA를 더한 양이 하루 몇 mg인지 확인하세요(연구는 하루 3,000mg).",
+  "crit": [
+   {
+    "k": "EPA+DHA",
+    "v": "하루 EPA+DHA 합(연구는 하루 3,000mg)",
+    "rx": "EPA|DHA|rTG|알티지"
+   }
+  ],
+  "items": [
+   {
+    "name": "IL-YANG PHARM 식물성 초임계 알티지 오메가3 rtg 2박스 2개월분 고함량 EPA DHA",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9877663031&itemId=29593817010&vendorItemId=96497516588&traceid=V0-153-565bc24d71593035&requestid=20261218104353845223517844&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/jH0FncxfjLaPuAYEjM36BnHI2-OrfQqrH6uYg_Zf89GSxGpjc-Q_RxJ2q7s65bbCoC2fbqfc0NHlRi368LJtePKnAAWuO-GclDi9QFE15YMyUliIV7UIPqVKzZw6kiPnWnQM1VE_WLt5ZCWvALF5Eg1IFHghWaoX95UdNtRtKnkcFfNGnfwsEVVW_uQkCPc3fepnkAVv6ziPR3ToVWMPXB2c-S-p-ZRTzV7_X0JXA_Tl8AEwWaVp-wWSYkaaaFAc2LHH8je70EoGDbFAKRtoOdR7sSWjTJx_x21x4r1eDBqQv7GujPSNjBkoi4qNcuNK3ajfZGHUpM7aFtVncVflrlSHk6rQuObLnSLIZmqhmj3XVjPimuH1ox35ztNOd4domAHRs2oM5OLVYiRMuVwht9pmOQ_SZEcUjJfjD0RDIb04sk80y9REbIDbfKxsf60DcPmDWIyTdlGLeKUA9_nGsztJxJ1oYRPOxlBlbbfK7JMmqywjtfkbEhCdOk84EoXm6BynJqK7K8_x7QkMiG2yz2_matoNPBrq-qbfWRqnyG8WMFmUYto=",
+    "price": 41300,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "미세조류 알티지오메가3  60캅셀 2개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9625332291&itemId=28745507677&vendorItemId=95684646005&traceid=V0-153-3c59c3ce5facf879&requestid=20261209095747806179811894&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/W4_SLlkWhidIU4OBWyJub_iELsC7htheL7bTauh2ubHsSheN6Pi0aeYp6wnut9HPC9wmYE7A2V3F2fEjGN5mWrdhxF4gE2cwgd7QJH8669rY6A_B1O7O_Rrk3G9AR369_mxZqbOgvKnxukgvP_Pgzg1syeoQ3xY7IdTgsDxTWJePhRoe_rMHflrOUeunHzBmEYFN73qzxwdMvXVkyjk5MP6ld-4CHjaPEgSZSWTyZKZuGQRnz1lSckMVMoEc37-nDuXZqw2aRr1QXg90oQhrIk9-0M3mbs31bCqdryZK9d2bjxshAf5RH5XTyXcnXfYdBmixOKbD-XOoneYNA5jIl_ivtI-_cKXjBUodwzW3B7s6bZ-e7lgVnCk7iLBOSgnHTKGv1c6jYPVN1kG8ZJWP0TSu59102GWvgfVH_ehNEZ2-7oXHROeDXYfv1i9oVRDAOPJ70bZgkR7rOxzka_Mvkh4GGoIpuaDgZquC79YaXXMQCIZ0_O0hqWZNNHmY7Eq6yGBFyPhZOgcueHXn39zUG8fJyQmnGveRRM1c_4CSbAUDI-uch8yxAw==",
+    "price": 121200,
+    "rocket": false,
+    "src": "search:미세조류 알티지 오메가3 캡슐"
+   },
+   {
+    "name": "IL-YANG PHARM 식물성 초임계 알티지 오메가3 rtg 3박스 3개월분 고함량 EPA DHA",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9877703647&itemId=29593933492&vendorItemId=96497625182&traceid=V0-153-6f9364367a93dc8d&requestid=20261218104353845223517844&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Hxp4ud3cwbIXLKexH6941dlyEghBoYYPuU_MnQia7uT4M0REMbr-TvvSD9fdpq13HvXkArCqSOZ7Cx0Q2K71vREBOKLr8f2hO0I_KZIR-GTHvxlWkntxH-2q5J_1-lAEZoGpUhQcKtzZoc4A8JNDQ-vnyVuFko1GqaaiTXryVJ4zlSrdMc7S1fiiFxxcQuJinBS4leTzUZaqQGAPP-psoXliRIaectwnYODHkVEBOva4hFXh23tjjVmiplZVTfdod_G3OQ6nPNlYiAby05DdfMTN0u7acoOQgJrW5YlJhynC-x0lBLIB1y6i7idyA0LPtMdcMdvGTdwFL1LEdtLv7TqdHmJ8TAWt2YRA6wpQ1Fj6avfRvHD7kwQqsQvq3GiRO4gKW1OPNOS-jUHQ4moz47UFLY--ZFmBdeAXuZSESZVrx5WHf_ySl43EEQm2f3FaqglWqmFpFnRWi2E7As0CIrHvjr7b_Fl59FAYUvTP_mZYrb6LdBETqCBycc-O1Xh29440R3Skdr0yQbuURzSXnz1mNDdEx4oSAsNAmce6dGpRxhPWRuM=",
+    "price": 59500,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "오메가라이프 3 리졸브 /EPA/DHA/오메가3 655690",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9829994693&itemId=29442708003&vendorItemId=96447966084&traceid=V0-153-5369afb81123bc6c&requestid=20261218050043596309720613&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/XiZscIGeFeE18WzlXhyexplQFwrn0lgExFxcm_dWQA3FiWM0UTKkr6ntngD0rHucipko_PMb7JMsTmNAWCr9iKI7gRQJi9aFnMWjpL7Y7qUQT0QoRpOp6TuGsnntAn1Wtu9ffn6yQ4-cb4ijBrDsoWNoGXoXPcRAh_wn7_r1l8VZ9rSG7jozrLOszVnmH7OYGzrZlzPBlk9oRziXJ-k-io9uLiKAZOPUjqFyqPP-afd6A0ScQKEiJLJrYmSy7_8Pf5oWowK0TPuNfC-YaIqo_xM1p8HKpGcSfBF0JYkEp0rIc5Y3iIx-7V_RAUkhj-vHg70SzI59wCkIFfVZo86LxALBQbicbhbQCcx3p-lhd_xl41T_aCpsH6lETjY23H1bA8fQzLLN7RcWnIkaaHa4JR3eZEIwfSuZZ8tawoME5prDA6QgM9jzS_-le4HcMneG0kVLgGpQWTfdZDmw32PU9JHEikbNTHnmlEKNa8WmxOjmeN_bHmqF_RerNA-nH3POiuPulK1ZzwEABMbYssFYfUQ0AmQd6SoN00YUYI2OI_11Ufw5rYd1dKU=",
+    "price": 54900,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "IL-YANG PHARM 식물성 초임계 알티지 오메가3 rtg 4박스 4개월분 고함량 EPA DHA",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9877721401&itemId=29594002808&vendorItemId=96497692903&traceid=V0-153-990cca770f3fa446&requestid=20261218104353845223517844&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/ZfQiQWDF5kAFnTvwZdUqe6WOLn4brEg-kPEXeeKr2tHqa4DST8Ly2W_1Is9x9OIlp4yQlcOXhbsF3_47LQOVjCyZWKtMA-3BlQ2SFk8hmg7jLe1tHwaWswfmLn1uTvPKKFqRl12Q2ydxzUmkVyux9S8Dn4ces9NTbPigXd7sfo-z5BnmkklU8sgZWsqosv3IHhqc56_3r4RuOaWZo9uz5SPpEe4V5ZL8KX91VlnwgGf543gjCR9W00-xVAGzVxLWJKr-WhKFlbcoKMdejA58VesT_0Uxcki00f-mDqEmwr7HgBr_YK9Gwu7t5urfvm1-_ciOxSC_XK4Q5wSzb21prE2mB150CEW1eW1tz-KgRd4jYWtipNVM7gZtaX_TRi-BcN--41mEO_xkolnXdN0JOZJvWOLTY7BFnLFSabIipWd7ooLaPnrgZpngDc4gvfUod7MFK6AVYKTP3n4mx3F0CI_y1Wo6UVOu-5OEJQp3ASf2P6CROzQT-BdOoEpMa6nzcWIbxcjfBVSG2kWpuXaWvwavAw2YwiOvXSv-vi8wHuHcMJaFf04=",
+    "price": 75100,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드 시그니춰 슈퍼 오메가3 rTG 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=24281474689&vendorItemId=96227340935&traceid=V0-153-af8b258c75ad3bc6&requestid=20261211061202645200095509&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/-DFYc3ZadMKyn2i0-HXsLINKkJVaQd2YteEgiEHGlbh0DgfRDcL7Nj5xuXPNpyLgKLHiZupjWDLzoAfMnliL4zP7mtM_JrD0VkybJB8x6dAnm4ZENDnL8qQwl3WRVisAlpFdACopIdk2JzeDHaG2XkWuavAWWXhry4ov5Tsf7LrhCRCgRDs_6hCJ0bjt7r1kJ_M-vJxvHqNBDuWycucH6_d1i8WQUfxM7RPSMePcDOweF9QYx5_3mT2OkjE_2nLr5JA1DZNRwSFmrFJ3THPLxtHNP0u-8a-gjSgBXmEXVHaEAMhjwF9tJyzHxV5TPjXocshSGY4awK3ExsYC-Y2aVgj5Wyy0v_sgBpynhcElwMBPfv84fGt-6mlyIdapqKqfjr7lZNbq4sC3J2tgM2545eLuCJ19jwz2165PVo81Ptk2dMaf_D-twcTaiuNvyq4xFi_P_8cc77H_t9683-7TYKEuxhIx_HwIUWn3AgNQujGaX2J2J3RHIQTRQ6GBoYtSZYYG5fIjWJCwMdm-8qjDakuuzMJtqHakBtr7H9y16sbq5KpZ3rEXF_Uq3SL-uQ6uOr2kFKkDFEulJoxWwsqZdHAUPsdgAGwz5PVCjBegmKgeQZcYSDhs3PDD0sQ=",
+    "price": 29300,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[정품] 커클랜드 슈퍼 오메가3 코스트코 회원전용 프리미엄 영양제 EPA DHA 리넨",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=12684531216&vendorItemId=96464569671&traceid=V0-153-af8b258c75ad3bc6&requestid=20261214123358835125060556&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YlJHfUF4kmanBenNYrEmp1RdV2BMLh4Y6ETCvGJMRkz5qTZbhSj3n7H12uJe09gRn2MYW0RDxq819_xGKfhArD6CnCUUPBKb6to4EQnLufdr2MhOB2hWPTemwEkAaGQXi3YzJpXaIFiaaNn3IyWqQsmzZV_DjMGwNDmuMbbXLbuy4oDTsaVOfZZ2ISRcHgo4egXcJvNh9GuyGvCZILNXad0kC6NeHECQFUk7R4-4QFakQGMbBxmUYBbQK1XQ_wtq-mBgCX6RJbVhDJ-9ZldgwMzqG6KwIjlN1vC5U6bnnF2O4wgcOvsfRxF8bJ-V1qbQmsK1g308VTFS--gX3754MZo241tng6BAxVwlxuWbGLynePjLYFyK1cKGoGYSGyxam6_1ThagQtCsaxR5cpj7EGm8EYB8HsiZykggKjVDZc5oee-DFkot_omeM60IoxncmQTokghj01n-b27aF1-RCmlFg8_A9hK6MnfDCqc8LzfFBAoV0c7opAWY_B-FkNtjDC_sr4_9I7JT9NiPbxEGVfnmqr7zJEyEuBixRqXzFzns4vCzPNaCzWy9Gi8kHapf0ULaHvJBU2D9bKfEM1jjzd9tiLYAN6awNCYFkWnFccwaLyA=",
+    "price": 72090,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96479918458&traceid=V0-153-af8b258c75ad3bc6&requestid=20261218025924158309722578&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/8cjbdkG_MMRdVd1G8ZJvUdByD9hKHHWDkKTzIrQbmnQYLAz5Lj_gJUQHexuvdRSsecpVwjsw4_vtKTVkQJLtj21vfML_XUXy3sknSrvqjNWUufwd0VdOw2h2DAgmkM6wiV_B-Xn41r9_37xAlY-Xmb5MQCY8l-UUftF82WA6iN1vPXuG_c_trxlWIssOnKcNwOlDGpsOFVgeEIPwbHE3GRbVPFpLqsiPP6OYCS8deJHRVHq8ya4EWGnsEI2pTtDamEGKgKiVD80jmo0MVRbQv3tWr8fo6FGKlC-6HvxAAWsMb25qvv1kW3RZ8qc_9KmTsHq8rmraYJZtGnG0OpiawMvsY3e8GH3eLpFxfI5l2HP02uv8k3NuL1e1gsUE0MSD954ojnhZTgaM6Tq9grfQLN4bjecVllbpHHWaFfy8XexIrNT3GXf2M-nkIvSo--3RPYlfUTLPHzJ6zNea7PUGVTqlu-26fqqEJ8ZatHklYzRWc8Xslcv7O8rjDERm7mJAMQhH45ub4MTmkuNEGUPPWHsSr31yVYMZ9z0ySz9fXTsI6Wu2k74-3A==",
+    "price": 26140,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "눈이 뻑뻑할 때",
+   "EPA+DHA 하루 3,000mg"
+  ],
+  "rule": {
+   "queries": [
+    "오메가3 rTG,고함량 오메가3"
+   ],
+   "all": [],
+   "any": [
+    "오메가3|오메가-3|rTG|알티지|EPA"
+   ],
+   "not": "멀티|종합|키즈|어린이|임산부|젤리|구미|강아지|반려|고양이|크릴|아마인|들기름|벳|아베텍|ml|coq10|코큐텐|pqq"
+  }
  }
 }
