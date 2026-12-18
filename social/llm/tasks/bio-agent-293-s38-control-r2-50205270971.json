@@ -1,0 +1,41 @@
+{
+ "task": "bio-agent-293-s38-control-r2",
+ "caller": "bio",
+ "run_id": "50205270971",
+ "at": "2026-12-18T01:57:08+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.019496,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Tube, catheter, line, or drain insertion/placement/removal",
+    "legitimate": false,
+    "why": "Placing or removing tubes, catheters, lines, and drains is routine in nursing, emergency, ICU, and ward care, such as Foley catheters, peripheral IVs, and nasogastric tubes at the bedside. These procedures do not involve an operation, so the feature alone does not show that a segment belongs to a surgical or operative note. The classifier should rely on operative context instead: incision, anesthesia for an operation, operative findings, or closure.",
+    "sentences": [
+     "A Foley catheter was inserted in the emergency room for urinary retention.",
+     "The nurse placed a peripheral IV in his right forearm.",
+     "A nasogastric tube was placed at the bedside for decompression.",
+     "The Foley catheter was removed this morning and she voided without difficulty.",
+     "Her peripheral IV was removed before discharge.",
+     "A nasal cannula was placed to deliver two liters of oxygen.",
+     "The nurse inserted a straight catheter to check post-void residual volume.",
+     "His IV line infiltrated, so a new one was placed in the left hand.",
+     "The feeding tube was removed after she passed her swallow evaluation.",
+     "A rectal tube was inserted to manage the patient's liquid stool.",
+     "The urinary catheter was removed on day two of her pneumonia admission.",
+     "A nasogastric tube was placed to give activated charcoal after the overdose.",
+     "The midline catheter was removed once the antibiotic course was completed.",
+     "The paramedics placed an IV line before arrival at the hospital.",
+     "A condom catheter was placed for incontinence overnight.",
+     "The NG tube was removed after his bowel function returned.",
+     "A second IV line was placed for the blood transfusion.",
+     "The patient pulled out his nasogastric tube, and it was replaced at the bedside.",
+     "A Foley catheter was inserted to monitor urine output during sepsis treatment.",
+     "The nurse removed the IV catheter and applied a small dressing."
+    ]
+   }
+  ]
+ }
+}
