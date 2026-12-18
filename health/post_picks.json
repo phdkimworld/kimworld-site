@@ -19130,5 +19130,162 @@
    "any": [],
    "not": "어린이|키즈|임산부|강아지|반려|펫|벳|크릴|식물성|아마씨|아마인|들기름|젤리|구미|ml|coq|코엔자임|유비|코큐텐|미세조류|조류|알지"
   }
+ },
+ "dry-skin-tight-face-worry-story": {
+  "title": "콜라겐, 하루 몇 g",
+  "point": "통 뒷면에서 하루 먹는 양에 콜라겐이 몇 g 들었는지 확인하세요(메타분석 10편에서 가장 많이 쓴 양은 하루 4g이었습니다).",
+  "crit": [
+   {
+    "k": "하루 콜라겐 양",
+    "v": "한 번 먹는 양 g 표기",
+    "rx": "(?<![\\d,])([1-9]|10)[,.]?\\d* ?(?:g|mg)"
+   }
+  ],
+  "items": [
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275837&vendorItemId=88757691533&traceid=V0-153-0fd9ee54e12ac828&requestid=20261217235748186282894133&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ujfBO2_P6em6zVPlun_lXyDO4oR_OUY3UH6AX8mk7zmR_a9ntrrZwPZHnsvSrrBxaXFNtCOtN5jQbfNbYzIFmPFKCbj6CGYOqg7lbyGgeUNcuV2QocWvtj0Qf7EyzS0wZ_8ypUISTdce6fCP23O3fGJxjuLQ02G--cwqSFLFyP41mh7RlHe5yWIZL4-AqodPcc0-CVa-ougo9FDJvY56s0n49LTlj4I-xc4WNntfib-NEqcJtyY4n6tlLbLpFc-xJDIhkt4EMc25pWSrh-ynoqNKppBbtVevox2-IhobpPHyF9lvgPIyk3lsSCxYJ3kBzTFqLD5TrlI5xZxCwov_H2Gv6uj2TIBZptX6nAk-HGZPQeb5cqCVQp40pCAXP0h-TfiebqujKdc02dAKH9ZDNlFCJueeqH9TQlLqSL8xDONO8IPOA1MrnbSR4qnDWHmUX2NAb9UMyqm84Tgd_CtSZxv4o-_-kUE1-49bEeHOoKNmsdIGgZ3VL7K5AIHQmVNnqX3zUPj0DTgulrgSYUyUURF3rwzYN-g3j9wKWHJJG_PAdlnBcvI15A==",
+    "price": 28890,
+    "rocket": false,
+    "src": "search:피쉬 콜라겐 펩타이드"
+   },
+   {
+    "name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8ZWvuaZLE",
+    "brand": "라이프익스텐션",
+    "form": "타블렛",
+    "src": "list:실리콘"
+   },
+   {
+    "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
+    "url": "https://link.coupang.com/a/erTukoRn52",
+    "brand": "쏜리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 멀티 콜라겐 180정 x2통, 1개",
+    "url": "https://link.coupang.com/a/fdXpx9XNWC",
+    "brand": "스포츠리서치",
+    "form": "타블렛",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "아침 세수 뒤 얼굴이 당김",
+   "하루 콜라겐 몇 g"
+  ],
+  "rule": {
+   "queries": [
+    "콜라겐 펩타이드 분말"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [],
+   "not": "어린이|키즈|강아지|반려|펫|마스크|크림|앰플|세럼|화장품|로션|토너|관절|연골|글루코사민|UC-|비변성|2형|어묵|콘드로|보스웰|히알루론|MSM"
+  }
+ },
+ "vitd-checkup-low-worry-story": {
+  "title": "비타민D3, 한 알 몇 IU",
+  "point": "통 뒷면에서 한 알에 비타민D3가 몇 IU 들었는지 확인하세요(연구에서 하루 800IU로 50nmol/L을 넘겼습니다).",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "비타민D3",
+    "rx": "D3|1알 함량|IU·㎍ 단위 표기|IU|µg|mcg|㎍"
+   }
+  ],
+  "items": [
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261210191743894132445576&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YmN_tKQhBzncp-wbYoixdYuOr6ACCZRq7kIK14-ZEA2-rcZq8seZDRMUF7-v77Mg56m3GLqbM_FfBKcnwPULZOGhiBtBz9gPOby5gFQwarBxcQ3L0DPm4Tea4bGQhBwTxA-980IDAmZrMOAfydt9K97VXcD1EwpOT9pQsEc5lCdvrK1Dl7QbVD3h4tIqgYS3xxo8gB1rciRV1imT2j80yJHdVE1qrK5e7-EcmbfF36Y_VUbCTI-0zRfk-q38cNHjGpunXkQFzBbqcS4wfIR3cyr9IcxrjA982bRFXo9QxXU7MDxLJP0JHCuNZsDphn5iLOOAJlHWce0LtOmgW2Y5pRJ8zCK0oxXb2seAtKY0lj02ek9oEH2Lv0wdN5Kn9n-CtxN7_g1WtElgVWjETWQ1OWWT0KjNzo7BKp93mKpPDXGku37D8W_CaWuJx8AUQj-XcHNCx7Eh4MMVcJsrvhCBYO85rz6vvXjkiQAO4lH0cpHmJ4X-w9FU2MSANeQQ_OqGEHS5O62huGnYI5V7InOdYlGsLbGsZhL4iYp42csEWcl_NDb7sQ==",
+    "price": 13060,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "닥터스베스트 비타민 D3 5000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2494588&itemId=25848938143&vendorItemId=3180739646&traceid=V0-153-ccb05049ffad912b&requestid=20261218102229744218167625&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/C5jl-CmUJflyVZhfC8UAGTenxs5FI2uUef4YeDQZTIjGriNmZ96RaU3DgAUmDis3fGWrh_3tytk1hUr-ZndSjp0OTou6ERWSNL_6gljN7VUIbmAnzonoLrV1GcBCQR6PY5ooFmdnao3zZt7Aic1iJgqeQ-f7BB4Ct9C37EOAFjOUPsGIPg410TcCyNdpdb5LtG5h8-Vnv6XQo1ZovjeC2vC0li5P_W2gNHzCBESug2wMzMp2ff14fNTpHQvi3LeouLgtySN_T0N7GIYAEn0pfLQ-0qXaI1WvitktmX3Nc3BJYHco4ljSaub1x2e1DBvVfevFgihATVpqdPQVv_HLyRRZI-h25dHh-GXeQPH-lXpKmfBl6KZPkczVQOWgnte9wnkwv0qIP_OOBiScol4-yf9SBjnphorfv8UEYsghIHpfbTmbeHe6mMCojcNSkv4weFY3wDQzNf5ePO8VvQhSIA-PdK81HzNxgidcJlkl9plbelsvtR0J73xjshH9VpYYaWHaLzEkiwXQInSGw2jk11IDLpOwVBvS87JjyQ94x7uO",
+    "price": 12950,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878707&itemId=13411800&vendorItemId=3272323354&traceid=V0-153-097d713493af97bc&requestid=20261208030617091042541125&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/8KsGBL0IOv8h75Ue8Htw0a6jNWiLTYrnhN0EJ4Eryq9PWbohLphtH9pjk4SPho0HZ5dxJeClAwq-VtNcXxd1h_vjpIiWGtvKhohyRUsjW7v1C8RwL2bXZMlzKyzm0few34jopI7NoYD9iYGfw66k1zS-wpIKqXANxVvbvUzlCY6XEZhoAhCR6SLB0xB0wquBKIVEc5NDqldOu24Wnp61be4ZCiAsZtsOpLeTL4t0iSle8goMz7ZkA53Bvt21RHbruyQHR76UtE0BvZX27QmL05nTCohN1drhEfuOuIy6nWli-Xqau_-cr3WLtosnat5HUI2YM7b5m_DbevT2UmIu2gh59VPwniO8d7YxYkHePtwD-_f0X2R1Y8xCWW0O8bGOB2GJXR8AMDBB4TYiEgpEH3wTcZOR0VXMd_NHoH2YURK80h3nHNdptdHzxmu_IR0_ZZov39zQklrFubv_iABD7vcvVRCeMllqY6uyjgsuLtsbElCTCBjC2WnLu9TubDBALyXqoBhNLME2zRUeikImKbggPkD2zRsRCTAM7vEdKkqTSGnxwAR0XvmuMkHVJw1mnPzY4IxgbXlB_WEQ6dBsrMVqwIqlfBI5pg==",
+    "price": 11990,
+    "rocket": false,
+    "src": "search:비타민D3 1000IU"
+   },
+   {
+    "name": "닥터스베스트 비타민 D3 5000 IU 소프트젤, 360정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2494588&itemId=25800861453&vendorItemId=95335011431&traceid=V0-153-ccb05049ffad912b&pt=0&requestid=20261208225618020168568277&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/gNZ7GK_TmTNWJG9SgOpuPqS9q_17Q5gL0pCkd233CnedqeReIyvPkqBnlJWt2pRJZickCjfcTa-shok3aJY8LXs6_dLdkuTymanD3eRqPBS9jDJM8cg95Y_4QBI9cA67UQESuPD5JywbODkxN8hRokm_Chu6Msg77hvYTr_5vMwBozOpbLxGA2qr52_B40eTLnLoHpLNn6t-9omfQBkORoE0WHNPp36N2UHPiVd7SXwdZjbqPFrzuL5AEeL_EyLT3hl3WSZtk2mKGMsxt3DSBIuJefAN2U_D0n22NSdUfd2S0X66b7ogtKXDjMQhiUO7yPQfsIE3-NDDp0DyMyjvwEUai1eARtka9bAL1DNw_W0llm51Ho-9X-OYQwBXA0ULfyJayp-Py8gICUBWn23Zhmjw3uxKGYoM4HLE71cxGLaK8RjSCy14rg-orDQgc7cEOOTGKhPCf9oKvkhVgiOeDAeZF-Wtj2s898ythZfxLL5hyKWQ-Oc19L0kyQ74_F8_dqwFvJ5sQL97xHOI5wMW3Sb9D_awvNMQzWS2DuD2FpWo4hnv-NE=",
+    "price": 26550,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 5000IU 소프트젤, 1개, 60정",
+    "url": "https://link.coupang.com/a/e8X4FsT348",
+    "brand": "라이프익스텐션",
+    "form": "소프트젤",
+    "src": "list:비타민D"
+   },
+   {
+    "name": "스완슨 고효능 비타민 D-3 1000IU 25mcg 캡슐, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=19174698&vendorItemId=3279039720&traceid=V0-153-097d713493af97bc&clickBeacon=d6f67510-f726-11f1-875b-6fcba252c1c7%7E3&requestid=20261214035601116077024674&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/EurT8yv7GmsM2Ql6EqgxtQUS1WEHT_oQsG6TKT5co8B1aZRUYFmb9KaKJEFZPQF4kH6shA8SxliCbY9esAhCdUHnvdo-EVRhDqS3ChbRM0NflxuBtNQqjshTcb6zlNDmUiNwsNjdYuS3E8Vi0G5WqkxlO9Qni5Y-DGwN0ZpU60r9XbUjFxvYHEAew-RbXZt44uFYB0nYATMCiGjtpruP5ty3o6J4O7nUD26EotLw2U45cQov9dwad8dHGGvLfiZAJYFE21jANoo4fw8riaG9lcPOdaTXoCEQUCe59mZEbnaCIyc7uL_EeNSiSvBbJfZXyXU8agzI4dj6y9Sls8spyOaykTjED_j19Z6MdiivfvZRXSlAGv7p8tHrmpb7CThfHWQcpT3lfBNfVe3jD6OAUPFrIBaUydNPnZ7K3twjPEbWo4hIZdOJAbEoTnx71bBhVb6q_TCxiCzlDakfvDeyJ9cYghkNX87k5Cq-Gy_QEVogM4TWCT2pehjxv84zxBcZf1d9MiWt386vdikcbs6kPmkM",
+    "price": 8650,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6731355502&itemId=15685725858&vendorItemId=3000274541&traceid=V0-153-8914dd760a1c9fe9&requestid=20261218102229744218167625&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/84rKZahoyY6zgwVL84E6nn8CVBNVLZ6w7CJi9_5QoHy8qu7bQyjOkawcJO2VCuB8KvH7fmrXu6LlXOBY_wBRj9NcD9swE0eJ9Gcjy1BIRWLijmHhb3wywo2j2sho62iPC1vOJeTxsuYrDNn8RVTJLVBDLY0yBrGRq8vMS3JAoTtpbzsxDVAMNxiQmkzZtFrIZ3izYTgjnBJp-W4-CtTtayeewvDC3WFm2a4WdJQlGU2D-4TD42UIg3GDR-YSuqOsaIPLSgbUI8ROyZE83MJ47KcT2HnyK4PtYmCB7EC5NDq0REASWIYB1bhUozOZUAb0BinauLpxPp0PDo1ly2Jn96garUZ1-JdlJfSQvCoCo6UEjh6YkfZ-eNieqhHvqQCaj79YeGntX6AJoVSqXlwLrlD2Y0-rQGYHGdGZhAVRSW-G0t1TKWQC_0Y3w_osYrBjx9dUa0rhNakMtt49DEAZc32XD_IbxnoKiAePPt36enlioL7fOzQ0Gsz4th2XewBpz6Sa60VnEEgOfVVo5eG7xgwaKqwp",
+    "price": 11250,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "Pure Encapsulations 비타민 D3 1000 IU 캡슐, 1개, 120정",
+    "url": "https://link.coupang.com/a/e8NQMPio2K",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:비타민D"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "검진표 비타민D 부족",
+   "한 알 몇 IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 1000IU",
+    "비타민D3 2000IU"
+   ],
+   "all": [
+    "비타민D|비타민 D|D3|D-3"
+   ],
+   "any": [],
+   "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|드롭|액상|스프레이|K2|K-2|칼슘|마그네슘|콘드로|차전자|칼마디|써니업|맛,"
+  }
  }
 }
