@@ -854,6 +854,10 @@ _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말�
 check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "비교하지 않으셔도 되도록" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
+# 12-18 운영자 "링크?" → "이런 일 없게 해": 이야기 글·리포스트에서 링크를 빼는 갈래가 다시 생기면 실패
+_tps = (SRC / "scripts/threads_health_post.py").read_text(encoding="utf-8"); _tks = (SRC / "scripts/threads_health_kicks.py").read_text(encoding="utf-8")
+check('"nolink"' not in _tps and "마지막 글에 제품 모음 링크 없음" in _tps and 'arm = "link"\n' in _tks and '"nolink"' not in _tks.split('arm = "link"')[1][:200],
+      "Threads: 링크 없는 이야기 글·리포스트 갈래 없음, 링크 없으면 올리지 않음")
 # 12-15 트래픽 개선(독립 분석): 즉시 글도 KST 0~11시 밖이면 대기열로, 댓글 파생 글은 바로
 from datetime import datetime as _dtm, timezone as _tzm
 check(_thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 16, 0, tzinfo=_tzm.utc))

@@ -80,7 +80,8 @@ def repost_conv(log):
     qid = pub(body, quote=d["root"])  # 요약 본문 + 옛 원글 인용 = 피드에 새 글로 뜸
     # 12-09 운영자 "알아서 반영"(독립 수익성 평가: 링크 없는 리포스트는 몰로 가는 길이 없음) → 7일 A/B:
     #   한국 날짜가 홀수인 날만 인용 글 아래에 맞춤 페이지 링크 답글 1개(utm_medium=repost_link). 짝수 날은 링크 없음(12-08 방식).
-    arm = "link" if (now + timedelta(hours=9)).day % 2 == 1 else "nolink"
+    # 12-18 운영자 "이런 일 없게 해"(링크 없이 나간 글) → 리포스트도 링크 없음 갈래 폐기, 늘 링크 답글
+    arm = "link"
     rid = None
     if arm == "link":
         from threads_health_post import pub_retry

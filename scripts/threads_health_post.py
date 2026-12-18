@@ -282,15 +282,14 @@ def main():
     link_alt = None
     if x.get("kind") == "story":
         parts = parts[:-1] + split_link(parts[-1])
-        # 12-15 운영자 "독립 에이전트 불러서 쓰레드 알고리즘 최적화 분석 하고 반영": Meta 추천 지침은 '건강 효능으로 물건을 파는 글'을 추천에서 뺌.
-        #   12-05→13 하루 조회 11만→1.9천인데 좋아요/조회는 1.3→5.4(팔로워만 남음), 이야기 글 199편 모두 몰 링크 → 링크 없는 글과 견줄 수 없음.
-        #   12-22(KST)까지 이야기 글을 번갈아 링크 있음/없음으로 올림(없음 = 마지막 링크 답글만 빼고 본문은 그대로). 같은 날 두 갈래 조회 비교.
-        #   12-18(KST 09시) 운영자 "링크?"(링크 없이 나간 공복혈당 글을 보고) → 링크 없음 시험 중단, 모든 글에 링크 답글.
-        if False and datetime.now(timezone(timedelta(hours=9))).date() <= date(2026, 12, 22) and len(parts) >= 2 and re.search(r"https?://", parts[-1]):
-            prev_alt = next((d.get("link_alt") for d in reversed(json.loads(P.read_text()) if P.exists() else []) if d.get("link_alt")), "nolink")
-            link_alt = "nolink" if prev_alt == "link" else "link"
-            if link_alt == "nolink":
-                parts = parts[:-1]
+        # 12-15~12-17 '링크 있음/없음 번갈아' 시험은 12-18(KST 09시) 운영자 "링크?" → "이런 일 없게 해"로 폐기.
+        #   이야기 글은 반드시 마지막 글에 이 글 전용 제품 모음(/p/<slug>/) 링크가 있어야 올린다. 없으면 올리지 않고 대기열 맨 뒤로.
+        if not re.search(r"https://health\.drkimworld\.com/p/", parts[-1] if parts else ""):
+            print(f"::error::{x.get('slug')} 마지막 글에 제품 모음 링크 없음 — 올리지 않음(12-18 운영자 '이런 일 없게 해')")
+            if not direct:
+                q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text(f"{Q.relative_to(ROOT)}\n")
+            return 1
+        link_alt = "link"
     # 11-29 외부 분석: 첫 글 끝 서명이 '글이 끝났다'는 인상을 줘 타래를 안 펼침 → 서명 붙이지 않음(자기소개는 마지막 글에)
     text = x["text"]
     img = x.get("image")
