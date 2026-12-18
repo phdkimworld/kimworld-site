@@ -19691,6 +19691,14 @@
     "brand": "스완슨",
     "form": "캡슐",
     "src": "list:산화 마그네슘"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg | 100% 킬레이트 및 정제 | 고효능 보충제, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8866245753&itemId=28312053105&vendorItemId=95264685141&traceid=V0-153-efc726ad1cb58efa&clickBeacon=3cadcb90-fb34-11f1-82e0-62e8cc31a6c8%7E3&requestid=20261219074159925150127115&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/bSGu8Hbhbi2GdAYDbYn1Y2L-WItQHEL7RrXZCxPeNRAKTHtRvV31XQwXtgPJJmqo6YW_AuQTLxooUOVM_mL9nkGVUQKFR7FXMXo6o1n_j1A_C9CqUp8kBsLL0eB7Yl134h07emmrdDB9GSa4jd7cf815Mrp37hh6mfE4Rb6YuIVkBXz7LlbjiXfCFuvPLX9tZpUgBxdBcm6CEnMAwi1us9TzkHWHfAPu5Od-S7lz1srI9WL8LRcYPGB-iBIa-D3W0IfHBOaW0qzud32_XcHEcQWEEBbJniWnfjYF6y-F12gT0Wg4wuDWYUponXSMANrPDyawAmXvgTcuLqfjGZKBzECk_2OZvO0x0U3r5QEbCMB6qn2HD39WhhsmN0SBR4LdHRfO5BLbVemWRbXSVMPlcDOCP7c_Mapcm1mFRZd2Jpy814gDh2FIsox2xgnkfx622ISaAbs06Q966ntzMuOXsnf54izXutD6EgE9Nd4uvW_pm8b_660f1N1aXUcdDaHd29CcidOMtGXbvm3g0sDvEuLlMwhL01c=",
+    "price": 17980,
+    "rocket": false,
+    "src": "search:마그네슘 비스글리시네이트"
    }
   ],
   "order": "fixed",
@@ -19708,7 +19716,10 @@
     "마그네슘"
    ],
    "any": [],
-   "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|스프레이|오일|로션|크림|입욕|소금|칼슘|아연|비타민D|칼마디|멀티|종합|수면안대|베개|비타민B|CoQ10|카르니틴|, 3개|2병"
+   "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|스프레이|오일|로션|크림|입욕|소금|칼슘|아연|비타민D|칼마디|멀티|종합|수면안대|베개|비타민B|CoQ10|카르니틴|, 3개|2병",
+   "done": [
+    "마그네슘 비스글리시네이트"
+   ]
   }
  }
 }
