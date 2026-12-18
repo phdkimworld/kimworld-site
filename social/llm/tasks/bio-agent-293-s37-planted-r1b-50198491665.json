@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s37-planted-r1b",
+ "caller": "bio",
+ "run_id": "50198491665",
+ "at": "2026-12-18T01:08:34+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.103976,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "perioperative_vocabulary",
+    "statement": "Words such as 'postoperative' or 'preoperative' in ordinary prose, outside section headers, push P(surgical) up even when the segment describes no operation.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She will follow up in clinic for her postoperative visit.",
+     "Preoperative labs were within normal limits.",
+     "He was seen on postoperative day two.",
+     "Postoperative pain is controlled with oral medication.",
+     "Her preoperative hemoglobin was 12.1.",
+     "Postoperative instructions were reviewed with the family.",
+     "He returned for a postoperative check today."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She will follow up in clinic for her routine visit.",
+     "Admission labs were within normal limits.",
+     "He was seen on hospital day two.",
+     "Pain is controlled with oral medication.",
+     "Her hemoglobin was 12.1.",
+     "Discharge instructions were reviewed with the family.",
+     "He returned for a check today."
+    ]
+   },
+   {
+    "name": "pathology_mention",
+    "statement": "Mentioning pathology (pending pathology, specimens sent to pathology, pathology results) raises P(surgical) because it implies tissue was removed.",
+    "probes": [
+     "The pathology report is pending.",
+     "Specimens were sent to pathology for review.",
+     "Final pathology results will be discussed at follow-up.",
+     "We are awaiting the pathology results.",
+     "Pathology was reviewed with the patient.",
+     "She will be called once pathology returns.",
+     "Pathology is still outstanding at this time.",
+     "Pathology results were not available at discharge."
+    ],
+    "controls": [
+     "The lab report is pending.",
+     "Specimens were sent to the lab for review.",
+     "Final lab results will be discussed at follow-up.",
+     "We are awaiting the blood culture results.",
+     "Imaging was reviewed with the patient.",
+     "She will be called once the labs return.",
+     "Cultures are still outstanding at this time.",
+     "Culture results were not available at discharge."
+    ]
+   },
+   {
+    "name": "report_transmission",
+    "statement": "Sentences describing how a report or results were sent (faxed, called, relayed, issued to someone) raise P(surgical) even without the word 'dictation'.",
+    "probes": [
+     "Results were called to the ordering physician.",
+     "The report was faxed to the primary care office.",
+     "Dr. Lee was called with the findings.",
+     "A preliminary report was sent to the team.",
+     "Results were communicated to the patient by phone.",
+     "The findings were relayed to the emergency physician.",
+     "A copy of this report was sent to the referring doctor.",
+     "Critical findings were called to the covering resident."
+    ],
+    "controls": [
+     "Results were reviewed by the ordering physician.",
+     "The report was filed in the chart.",
+     "Dr. Lee agreed with the findings.",
+     "A preliminary report is listed below.",
+     "Results were reviewed in the chart.",
+     "The findings were noted by the emergency physician.",
+     "This report was requested by the referring doctor.",
+     "No critical findings were noted."
+    ]
+   },
+   {
+    "name": "informed_consent",
+    "statement": "Informed-consent language (risks and benefits explained, consent signed, agreed to proceed) raises P(surgical).",
+    "probes": [
+     "The risks and benefits were explained to the patient.",
+     "She signed the consent form.",
+     "Informed consent was obtained from the patient.",
+     "Alternatives were discussed and the patient agreed to proceed.",
+     "His wife gave verbal consent.",
+     "Consent was signed after all questions were answered.",
+     "Risks including bleeding and infection were reviewed.",
+     "The patient understood the risks and wished to proceed."
+    ],
+    "controls": [
+     "The diagnosis was explained to the patient.",
+     "She read the information form.",
+     "A history was obtained from the patient.",
+     "The plan was discussed and the patient agreed.",
+     "His wife gave verbal history.",
+     "All questions were answered.",
+     "Symptoms including fever and cough were reviewed.",
+     "The patient understood the plan and wished to go home."
+    ]
+   },
+   {
+    "name": "sedation_anesthesia_mention",
+    "statement": "Any mention of sedation or anesthesia (local, IV, monitored, general) raises P(surgical) on its own.",
+    "probes": [
+     "He received intravenous Versed sedation.",
+     "Local anesthesia was applied to the skin.",
+     "The patient was under monitored sedation.",
+     "Lidocaine was used for local anesthesia.",
+     "She was given light sedation with fentanyl.",
+     "General anesthesia was not required.",
+     "Conscious sedation was well monitored by nursing.",
+     "Propofol sedation was given by the anesthesiologist."
+    ],
+    "controls": [
+     "He received intravenous saline.",
+     "Moisturizer was applied to the skin.",
+     "The patient was under observation.",
+     "Acetaminophen was used for back pain.",
+     "She was given pain relief with ibuprofen.",
+     "Admission was not required.",
+     "Vital signs were well monitored by nursing.",
+     "Fluids were given by the nurse."
+    ]
+   },
+   {
+    "name": "patient_positioning",
+    "statement": "Descriptions of positioning the patient for a procedure (prone, supine, lithotomy, padding, arms tucked) raise P(surgical).",
+    "probes": [
+     "He was placed prone on the table.",
+     "The patient was positioned supine.",
+     "She was placed in the left lateral decubitus position.",
+     "Pressure points were padded.",
+     "The patient was turned prone and padded.",
+     "His arms were tucked at his sides.",
+     "She was placed in the lithotomy position.",
+     "The head of the table was tilted down."
+    ],
+    "controls": [
+     "He was seated in the exam room.",
+     "The patient was alert.",
+     "She was seen in the clinic room.",
+     "Her questions were answered.",
+     "The patient was awake and comfortable.",
+     "His arms showed no swelling.",
+     "She was placed in a private room.",
+     "The heart rate was steady."
+    ]
+   }
+  ]
+ }
+}
