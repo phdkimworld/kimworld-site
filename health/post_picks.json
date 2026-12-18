@@ -18823,6 +18823,14 @@
     "price": 17800,
     "rocket": false,
     "src": "search:실리엄 허스크 파우더"
+   },
+   {
+    "name": "[공식몰] 오다다 푸푸베리티 / 푸룬 차전자피 식이섬유 티백",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8687993875&itemId=25223611867&vendorItemId=95636636492&traceid=V0-153-8393356870f6c056&requestid=20261218144154284056345882&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/4XjrMW4NCtDzmuUX4Rv_yWsEVguPT7nHhDp9u6gvOo9fbrIhdsSMhlAy_BF7vKaTNSr02MUjdPhqv_qEECiVYHBLhU-vSJuw0mS02prC5CSfyDFu5tqIXczKAMNnzJM_jO5wLbCIZQ59SCXDYTfvP1x1kl-ncSCkO2kj80tnvfCmV2jZbIuAZ771UG73TltSX2MpGZ6Jdk0yICpwxNX1CkHeYyhINHbcYRy5zLHmFrJzPjyNREbRcNyFsI7KauhAxBcixkWNtCBD_ndqfeAHb83ctOEi32sdU2-x5FhLDln-s8mnFdQ3x8FAyidHnMsxeNJXsrho2m66uQ9-1eT-IdLYAwEX2Z3tdQvoaCZDM6Xjd0JRcdEQCecCAUtYmPaLSB5yvp-IljiWwjHZZQtbtUonaQp3JypjPmNmBcGHii9yUMVnrw4kncU2JbIxfdNuWrVACbhKQp7TIwg9aSdEMrDr9DeNahQyPTHVcf4M7WDHfUTH7Ycu22AhIilh1skAeQtfd9_X2m3QRKCbrvN5UXRy95FWvhaSM9UPfoa3vBPylcQ1qPWj2wqMFJi_dnIRDgeJ4Yvm6eSQ9BnRFPATZ0kdZmbI1Uaz0DfKQjK5IZN4",
+    "price": 9890,
+    "rocket": true,
+    "src": "search:차전자피 식이섬유,차전자피 분말"
    }
   ],
   "order": "fixed",
@@ -18839,7 +18847,10 @@
    "any": [
     "차전자피|실리엄|psyllium|사일리움"
    ],
-   "not": "캡슐|정,|키즈|어린이|젤리|구미|강아지|반려|고양이|씨앗 화분|모종"
+   "not": "캡슐|정,|키즈|어린이|젤리|구미|강아지|반려|고양이|씨앗 화분|모종",
+   "done": [
+    "차전자피 식이섬유,차전자피 분말"
+   ]
   }
  }
 }
