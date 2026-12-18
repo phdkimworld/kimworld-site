@@ -19391,5 +19391,99 @@
    "any": [],
    "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|액상|스프레이|오메가|비타민A|아스타|빌베리|안약|안대|찜질|마스크|칼슘|90정, 1개"
   }
+ },
+ "fatigue-morning-heavy-worry-story": {
+  "title": "홍삼, 하루 몇 mg",
+  "point": "통 뒷면에서 하루에 먹는 홍삼·인삼 추출물이 몇 mg인지 확인하세요(연구에서는 홍삼 추출물 960mg, 인삼 추출물 하루 1g·2g).",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "홍삼",
+    "rx": "홍삼|인삼|하루 섭취량|mg·g 표기|\\d+\\s*(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "ZN 6년근 홍삼 스틱 20g x 26포 홍삼추출액",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8904388169&itemId=27638325216&vendorItemId=96479049774&traceid=V0-153-9caca8c79ca595c6&requestid=20261215062541500068785708&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/vK4DQrr9ilgftyA4vACCniRE0bio2cZY4SYl_wsS-ViW4n5yG5QlVjEx3jXe5VHFePoZNa1P6hRow85-4-FmyO195UbDazRtHjH3ptT0UR3x20fNzFvI2HC1w3F8dajghZ8m9xDUC5V3oiRFTaBk2mpgIl3BsWNKeqw3J4ulElDiPs7iwcMIJ54d63QIFLimWZLXo4otw-m_W07PrGo4T6mkVePQtL6EH9eEHH6GyXb9aeGqkPzZwGQ5C_v8Mt--n_RYs3Z8AateqL8c3IKAyB-PeCpG9FLwiYYH3jgUCd52r1NaTlaOwt5WjxwfVVJYO8OtaoxMb8ZWRs6HkP6dA3C5Bot_dxUagWKFZphS7Wd-dnA-O9EU22xi5C1YnuOi-qNkJzu9jvLoERvNYxvcWLHn9Wutt85tajsjcE-tgpUlJgFcFOES1WT4x3kr3aTl1-h5ZaWBAuV8GgagYOZW4F9S1CeF2p0BmeThwDzStKLMv1tsCm-ILgf-c69Kd1TgABFeoCMu5GNX0qfe8WWC3IGkSZB__jxDbvc9u6d1uKHN0Apa6JoN6TxuAAyMAbVyO6m-E7z2D1TCvy5rReQt4bWvqhmPtks5b6ajthnURMPPLcUHVYA=",
+    "price": 21640,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "6년근 황제 홍삼정 250g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8392137155&itemId=20661660030&vendorItemId=87734369942&traceid=V0-153-bdd3d3242e93475b&requestid=20261208004413338114058491&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/esUOxyblhCCslsaWepLygU9_XeYtPD6bw8OZbplfCifQZ2TVEnwvpPKzh2ae2_EJUnsMi6Z4HjPVzmnV_kM-aRnv_2I8x3z3y_xv_f6HBZ3qLvLV149aJHJTYTCVIlASuUWjDLvPmREnjZ_Xe2lWfBCpcTmhKV_6lzIVka37fHTi3AyjSyKbE1JibPU0gVwscQv4GhPjKJOuFlOmVA0AO2OeqEDVn6o2IsAfa-1UXMqFlhGkGh9K82V9vld0upZjaNiVZjbTxqnFR9IqYlg7Mwl52ZZfguO8kksmkooacPDdLwOCsfBb1z5dJLCNVwtyjKmo0iqnUHlP5roRP5DZB732uoqXrzaMR6LIbTPDGwxs-3YW4nJht69hosneX_EDxAICDdkY_LfK_yP9e6D4d1pNcgUCy_riJ2lERVonbf1V4KZO66fEeapXMgK1wjO7Z-6zqJxcoUo0kNLOgMumoFI8DveKCFECVWWxMMUlIiHTMV_8tFwEQ0b_CsVldvAHiZZagA8hAJDv06qdvDb35PTfI4FRq_7mLPprr9fzcPB_AhRJeh6sOw==",
+    "price": 9210,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "농협 홍삼 한삼인 홍삼스틱 홍기천 6년근 진세노사이드 10ml 30포",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=9440676970&itemId=27535905799&vendorItemId=94500441524&traceid=V0-153-a3d8d288bade9299&requestid=20261210145547034241219505&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/wOqgSYIKddZmHU8OwHhi0dBwWvX-8afdbEfhIzQx2pHBXL9DGZ11cv4vkme8kKpMNEQGVdIe-JA86xgNnwUPSArTCKjhYtsjpHHEjmYAd7KBFrSXjul8HtcLv4OnNPhKi3c57LEDzUwqektOXXo1AfMSNJdo0-r1CrGGPeY37bVfmXdu1MXzIcQS4kdPINuiBKeMlRPN7qsPCgrRyMnbQXpN3fOIelonzdgaR-KiOudEbboG6t2U8J85kED8ccKz6ACuHGyu5HHjBnTr516vlvWLUKqLlayyal_ZxkVqmMQE7oIrdcQCh3L2Ms9askDzFDUJM7z3tmVM2aR3vERDy9WWrVr2iNhmN_hBN9_nymfGFlvSzk3rp4xxwhAJrbWjwlPX7PCEVGoub8leNg9fhTAtPKktFMl79A1I9fZUW0HtSVUJtjiMT6fVXqtZ53I3p-k3_awlCHvlp5WFlaDOhO_eSwgoQtYcgTBHtJDpmOG1Lj8yZ-z6TBKxHC8mzaNoID0-zUs5_Io0M7xP3QjbFG0AkkvrePaB-cnyUVYgYVtJOCVQhVUm8-AqDQ0K6qKrrYKMgzTWg8l-_iR_Dd7z",
+    "price": 28900,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "더좋은날 SAM 6년근 한삼수고려홍삼진액고 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8203537638&itemId=890642904&vendorItemId=92609403220&traceid=V0-153-cfaf7d02c63c1d6a&requestid=20261218002223670241068214&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/G0QUdQjMFKeZ4DQkG1VFvy-C9wSM1j2FaCUTzj4CiQMMIWDhTBijLxnWRs_26P2wOY_SNAPfDeJHbJ8MQY2UghdCHSgF7yvJUwuyDyP7jDDIvstc-nufroDtkLaVErpUWj0oUHWIsxGi3HYJ7wKQhMr4JJmj9D4h8HePjP4OJS7eAH3f-wPj_eX6su8O6bZMNfLsaJlE6m4s4gPiw9GEeuHYPb35oT62y6thyMAVqb9pJ3iymi1Fi23FKFOXAeHEE03BahIVN3msgy9OQhuBG1mKu9HDoWCEHzSEG2ynWnr1qfd-KpR21YZFdEoAy5G98f7WZZo2pucmc3HH92Fx6PX1Wh1UgVhGG7mF7RkN5hIKkia65JxyvjO3Fci9MDIbHQr_Y8xvtq6crbzsGZNWF6PmL3riuy7OpquwKBh4BImaQtynPqx8BK1ettb605fC4VdZTzaQK2gYJQhqCUC-39MchrdeZkzqE9PnCBbkrobMq04g9QIcfrvO_XUhA93Jxss_AVz5XsfvaBdbLR7AgU3k34m2xJlwhkl_Y8D1MNXX7-elKpia5AZUt217Wfj_",
+    "price": 31500,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "더 진한 6년근 고려홍삼스틱",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=8491257140&itemId=28993848415&vendorItemId=95922479052&traceid=V0-153-330305d2319072c1&requestid=20261217081253785299886408&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/59xVIy6J0Tv88Ab9506cL13pk141VjJILYU0ZuMkX29hglIlgoCvFHJe9kiug227ZeGgsVSy09YOg_fVatCnckNSVgiVfXZRmBRXoU9wesILq_vOKvyW7VRVXNXcv3XLr7enzpSHVilLsopQywdLR2Ep2dCcSLX2s41CB3_4eWeO4R5qGnNuXlLuOpIr0m90qduQLYVmm5n9C9x7e99YaN62y3a5GixL9ylJtoB7JlnBH7_1eogDCXJhmxnhhTkZ4kr_DhiVPe1y4x0xP99XdKsgmSuNbLTloOtlo2aLBUciFJ1lGAn3HSKOUKe03y3dhv0u_Wss2RlUirsUXrcPAQYqxHbRZzdR4pRrazwLQsqJpY8TzcHx0lZVa9WvXizt0CWKSYkj9INHe9N0uXfV69xtDpkGRpLvw0eERdRThbeeY5oheWdQEI-QZbBGJpkKZG92QD1idcC3uaZoZqLEkFai2fz51gLlqEQrkcOtzPCW7RMG5QkS9brOm2I2iXN9eYWeYdHQcv8cKGel16b3riUDhAvl1L_16IG_eqijD-I7smBfI0_4gcuzuukhrJWsc4r89OmGM-0GnXHob3wDeAFBt_mpSYxqwngjdf7015bbEwvp",
+    "price": 16800,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "지리산마천농협 6년근 고려홍삼스틱미 10g 30포",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=9331059318&itemId=27642525286&vendorItemId=94605180161&traceid=V0-153-c279c4e72a742f63&requestid=20261217081253785299886408&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/b5GEIYqWj30dCNh5b57Z8gmpIBx61v8_r2FUsyeZYHB4nbltAotSXWON92AXarPCTM_KerPCx0tRJQtJluIHnCI5-XdXvwqDBgHCtvPhoX2kJv2E6koD8X9OqsXsaU_7GDZ51qUT5TURSqKTpiWV0XEPBSa4PfQyC_L5Vdjhle3TMb54jVzz7AtMbWGnVUt_6P959BoZKrabYJOWNQA4ILuQxkFDDg9_twfksAhwMx8n_sxCfGvwAkJjhrcZ5rzMm1yra_ftYWd1Ij37BESmV8vzXb9uoWGMN1jU_-cnCSLg21UflLLn8Q-2W0BTnVxSeqj2YhWu2SEDc4ETHpR7ztR_vD-920XtuKOyZQDIOIlXKz--S7cjOarx7aQPDeerdn3GbZWo2NgQXadloiIeJq_jjRIlJkYxETZi-jSALfltI72bH7lJmYIh1pkT5fvzxuQSJCi36jApiZnAxYTEX2MG_Kis8nFJB3JffzPRmgRLu6wd2EYMuHs8hWzRPNehnqoQ7CIX9qkS89AO_kF-xpWq-1mvE0KL_nXXCrqXnJ1h7azMbnP9fqWdts-ecGD7y4-gB0AuAAsjhoJkN20qqllgGu5jwV6P9DRamQHouqtF32XE",
+    "price": 30000,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "한삼인 일품홍삼 진액 40ml x 30포",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=9840792700&itemId=29477399579&vendorItemId=96440941801&traceid=V0-153-9551ce59ec42d003&requestid=20261208181409317211234847&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Bg5GPsArqUYhcsYVBpmtxxA3s8oNm8Fjt0c_WxV4hYhIMIbLkcq6_wqO0sFr5yOw4Ohpu_oxPF9M1h_XwjDzZdZRGeI-Hz6JyBlX2AcDRwWrqJMaVmMGQh2DvxxJkswxN3nBii4iiWV_VjsMIEUd0ggyO6FnrFqJBiZz_64KAqawiNTV7CAsHois4q-8rsMrViqqYuQOanGB-pxQpS5aDRZidkma2PrWg7UocWi6mwKhSuxZF6UbH40Hl1OpQdctQZ7pytBsZMR2HbgIzunxMovdPQlrfUziWOKSOFFdrTHNKAmrxRR-GxY2Wx9fYvwaWXT6W6cDqg6j9HKtYh0zAiXdaqs03Djt_J6YtbIuxM6hmzSFNGxyqwYv9fk8zDjVHIHaTo0mOXAxP6FxsBX58kXMJ3ERD-LNFw54D5b5RjjG-n7jdniMntAUiYzLx1J2y_b0mj5HhhL1FbHxVRq4fvMz4z2oYI_F3qEz7aOFK_TkzCu_DAMp1cX5WRsisFjt5RsU8Uk95-FfEG_5odfVZYGJY035i69XreWMvzCedb4X4_CZ_z1mDQ==",
+    "price": 58600,
+    "rocket": false,
+    "src": "mall:red-ginseng"
+   },
+   {
+    "name": "순수식품 홍삼정진액 에브리데이 365 스틱",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmginseng&pageKey=2359354854&itemId=24020125303&vendorItemId=91763479058&traceid=V0-153-dde6383f7d0b8a51&requestid=20261219023235847051486575&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/CtuTn1_McYsl0LaICuUS4_QOb4e3XDWvYnGSBTZourWPaYp7gdi4zjvnvfXslpCF5fW9oQ0pWKC0i_A3xEeOMnF6GEfSXnVb5E1bWT1GN9oZdlaQfzNaou04AHsvJiicldPBVcpB0uthXAvqyTle13aI8P8EsFzNJBWa8Qgw_HvVLSMxBuy81c0jv4gZ0WtT4Yhf7K7eqjp_dmb1W-oAmTq5BNEJ_f-C_aaOh-c37WhO-Ev8-bxicIAuiZSzySGtXklXGdbKyP7OyHv2sa9DKBiPkcpI2pzBhYuA4GxkL3764or_eKQ35fQf8TCOL3I85iAl4gwd3V4ztbRsBO8F1lNSYlxiA8koP4qhzHmOnJGAYspLMXf0emTiaHjBVUsVQPBdI4kbubEnVCOyWZCuKvD6Jpp7DILH2uudGGbWJQXx6bvlzj30atf8gKlPJsVijCAS0vG-wvKBxysXlmU6IFoW3jwRVuj47owwdBA15P5nXc5JV6QQudtpZ6Y9Td2KY5f44vlpimpmOohnQjKYLLxxf1PTHe5gp4EbkQWuAvjMUZuVFwSQ1w==",
+    "price": 49910,
+    "rocket": true,
+    "src": "mall:red-ginseng"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "자고 나도 피곤",
+   "홍삼 하루 몇 mg"
+  ],
+  "rule": {
+   "queries": [
+    "홍삼정 진세노사이드",
+    "홍삼 캡슐"
+   ],
+   "all": [
+    "홍삼|인삼"
+   ],
+   "any": [],
+   "not": "어린이|키즈|아이|임산부|강아지|반려|펫|젤리|캔디|사탕|선물세트|쿠키|차 |티백|비누|샴푸|화장품|크림|마스크|흑삼|도라지|배즙|양갱|녹용|대보|부모님 선물|1박스|2박스|홍삼청|시베리아|Siberian|Eleuthero|가시오가피"
+  }
  }
 }
