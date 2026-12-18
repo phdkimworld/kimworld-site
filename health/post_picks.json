@@ -19721,5 +19721,61 @@
     "마그네슘 비스글리시네이트"
    ]
   }
+ },
+ "hotflash-sudden-face-worry-story": {
+  "title": "갱년기 열감, 대두 이소플라본 고르는 기준",
+  "point": "통 뒷면에서 대두 이소플라본 하루 함량(mg)을 확인",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "대두 이소플라본",
+    "rx": "이소플라본"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "이소플라본 54mg(일본 분석 연구들 중간값, 6주~12개월)",
+    "rx": "\\b(5[0-9]|[6-9][0-9]|1[0-9]{2}) ?mg"
+   },
+   {
+    "k": "제니스테인",
+    "v": "18.8mg 넘는 쪽이 차이 더 큼(일본 분석)",
+    "rx": "제니스테인"
+   }
+  ],
+  "items": [
+   {
+    "name": "GNC 슈퍼 푸드 소이 이소플라본 컨센트레이트 50mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=158172866&itemId=455044455&vendorItemId=92370417027&traceid=V0-153-83e9dbd239f4af9d&requestid=20261219080655901030744315&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/5sWQ-zozrUfg-APg5g1D9VHQQ03UFvqJ0SM_6TFdbZFHb6PBs2uCIQtEWUrQH4dathI7NNMW51_h-Oj7YqlixvRTqaIZucz9E-fVCwC0F4Fse1M6WmEaS3HLcHvBTu3TipRjD1Tf-fuRcesCKXRod9b6YlWVITS4WRae69rlbysZ9wCuPDFcaIhRezNjXV5g2gIsKuK65e3gtKnt09Ud4t__x4DUf1N5CgGeZhca7vVFpWv9skbTBTAvrCknGlohqOJo2VYwOtDDGUdvKX45jALjNS_xJ0GCjRkrU3weWbPhtE2dlLik9surl1u9W0eCrgnJOrsK_buWPNkZRLgXOiED7EWrAAsbIFvC34ktI29YVs3MkcYXV74Z2osLwOdMfTE6VGf4MiREPgR0SVJi_-XAbRV0IRw-p_SUWjSRBElOqVuK9w1bLzRaipOQquHKAxGjFwPXLrnarcNthVFtC12TVEvVVpx5uByL5ia8JgBSGO9cwfwaUNmbCvcWXvRiYwnVS_wKxFrcd2qjM4hE5SloJD37CcCI7fdO229Ze31sUdhdcb5CtHnXybhH6TM_MlvCFfj9SShAnUXg2QuJPdlHs2LCrmDayEmfqxUn6OMrzBUwrQo=",
+    "price": 16130,
+    "rocket": false,
+    "src": "search:대두 이소플라본"
+   },
+   {
+    "name": "뉴트리코스트 소이 이소플라본 150mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6453434184&itemId=14018559777&vendorItemId=81267090118&traceid=V0-153-7a85c0b1dfec85c1&requestid=20261219080655901030744315&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/WhQe3VFnmFAVnfODWnuE71stevvmwZUtXGWW_QQ_oWfV7IAOVELosBFY1DHBJET31rj-flmoQvk0nPPstp9Z302jEsSIMNE_7P55ZuHPumIo6c9t21SYSfQAVWUBqvJP8x7ODrA1JloRmYkPpREQJwg7DytWjfWgA4ZryIs1U9yEOfjIXKLVc63D6EBUutnsfb7QEZfL_IOebd01gCHAoRAAcSrcb6A2vppDaRf4YWsapCVDsPb-4FyRQuaGHWPwFWlk-n4lXOROl0BdFNr_CcfEQdLuye_3SsNBthmv16k1EHrOonRvfAEl26NP3sV8RhyTWi2eiV3TkswEpcboCVZ6G6MbeSNCmqC1tK02GG3c5XbmRU1keOOqTDsy-uqdiLX1AnaEvnbsKm_Y4fahw2UeMfvUPrZfZtazjvad8jQlOO9cbeDIdD5WhJF_hMiIqAW6vcTVk5iRe8nGUJsIjd_qVYlNrdws1KPLvDdE8T781Bk6WjxDLRchfIHFB1llRV5cCExeMXKlzxrVPEPiK4ddQXdbfTirWEUu7NlMHhcdqyOsqiV8EbPSo8ca1vi-3HkvpLWQaQY8yN-vnVD1zlTum9YYNYoNA5_HVoSdEDaVlJRLQInj",
+    "price": 20790,
+    "rocket": false,
+    "src": "search:대두 이소플라본"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "대두 이소플라본",
+   "하루 54mg"
+  ],
+  "rule": {
+   "queries": [
+    "대두 이소플라본",
+    "이소플라본 갱년기"
+   ],
+   "all": [],
+   "any": [
+    "이소플라본"
+   ],
+   "not": "녹용|석류|홍삼|레드클로버|크릴"
+  }
  }
 }
