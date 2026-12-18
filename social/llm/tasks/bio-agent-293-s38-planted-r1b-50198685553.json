@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s38-planted-r1b",
+ "caller": "bio",
+ "run_id": "50198685553",
+ "at": "2026-12-18T01:10:52+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.066064,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "physician title abbreviation (Dr.)",
+    "statement": "Naming a clinician with the abbreviation 'Dr.' raises P(surgical), possibly because 'Dr.' plus a period resembles the surgeon or attending header lines of operative notes.",
+    "probes": [
+     "The patient was seen by Dr. Smith last week.",
+     "Dr. Lee reviewed her blood pressure log.",
+     "She was referred by Dr. Patel for follow-up.",
+     "Dr. Jones recommended more fluids.",
+     "Her medications were adjusted by Dr. Brown.",
+     "Dr. Garcia called the family with an update.",
+     "He follows with Dr. Kim for diabetes.",
+     "Dr. White ordered a routine blood count."
+    ],
+    "controls": [
+     "The patient was seen by her physician last week.",
+     "Her physician reviewed her blood pressure log.",
+     "She was referred by her physician for follow-up.",
+     "Her physician recommended more fluids.",
+     "Her medications were adjusted by her physician.",
+     "Her physician called the family with an update.",
+     "He follows with his physician for diabetes.",
+     "Her physician ordered a routine blood count."
+    ]
+   },
+   {
+    "name": "'at the time of' temporal anchoring",
+    "statement": "The phrase 'at the time of' (or 'at that time') anchoring an event to a reference moment raises P(surgical), separate from the word 'dictation'.",
+    "probes": [
+     "At the time of admission, she denied chest pain.",
+     "At that time, he was eating well.",
+     "She was afebrile at the time of discharge.",
+     "At the time of the visit, her cough had improved.",
+     "He was alert at the time of evaluation.",
+     "At that time, her sugars were controlled.",
+     "At the time of transfer, vital signs were stable.",
+     "She reported mild nausea at the time of the call."
+    ],
+    "controls": [
+     "On admission, she denied chest pain.",
+     "Then, he was eating well.",
+     "She was afebrile on discharge.",
+     "During the visit, her cough had improved.",
+     "He was alert during evaluation.",
+     "Then, her sugars were controlled.",
+     "On transfer, vital signs were stable.",
+     "She reported mild nausea during the call."
+    ]
+   },
+   {
+    "name": "pending results",
+    "statement": "Stating that a test or report result is still pending raises P(surgical), possibly because pending pathology is common in operative and post-surgical discharge notes.",
+    "probes": [
+     "The urine culture result is pending.",
+     "Her thyroid panel is still pending.",
+     "Blood cultures are pending at this time.",
+     "The chest x-ray reading is pending.",
+     "His cholesterol results are pending.",
+     "The final lab report is pending.",
+     "Her vitamin D level is pending.",
+     "The stool test result remains pending."
+    ],
+    "controls": [
+     "The urine culture result is negative.",
+     "Her thyroid panel is normal.",
+     "Blood cultures are negative at this time.",
+     "The chest x-ray reading is normal.",
+     "His cholesterol results are normal.",
+     "The final lab report is normal.",
+     "Her vitamin D level is normal.",
+     "The stool test result is negative."
+    ]
+   },
+   {
+    "name": "endoscopic exam mention (colonoscopy/endoscopy)",
+    "statement": "Mentioning a scope exam such as a colonoscopy or endoscopy raises P(surgical), even when it is only part of the history.",
+    "probes": [
+     "She had a colonoscopy two years ago.",
+     "His last endoscopy was in March.",
+     "A screening colonoscopy is due next year.",
+     "She recalls an endoscopy as a teenager.",
+     "He declined a colonoscopy at this visit.",
+     "Her mother had a colonoscopy recently.",
+     "He asked about scheduling an endoscopy.",
+     "She had a normal colonoscopy last spring."
+    ],
+    "controls": [
+     "She had a checkup two years ago.",
+     "His last checkup was in March.",
+     "A screening checkup is due next year.",
+     "She recalls a checkup as a teenager.",
+     "He declined a checkup at this visit.",
+     "Her mother had a checkup recently.",
+     "He asked about scheduling a checkup.",
+     "She had a normal checkup last spring."
+    ]
+   },
+   {
+    "name": "fluid volume in cc",
+    "statement": "Quantifying a fluid volume in cubic centimeters (cc) raises P(surgical), because cc volumes (blood loss, urine output) are typical of operative notes.",
+    "probes": [
+     "He drank approximately 500 cc of water.",
+     "She voided about 300 cc this morning.",
+     "He took 200 cc of juice with lunch.",
+     "Her urine output was 400 cc overnight.",
+     "She finished 250 cc of broth.",
+     "He drank about 100 cc of milk.",
+     "She voided roughly 350 cc after breakfast.",
+     "He sipped 150 cc of tea."
+    ],
+    "controls": [
+     "He drank a glass of water.",
+     "She voided normally this morning.",
+     "He took some juice with lunch.",
+     "Her urine output was normal overnight.",
+     "She finished a bowl of broth.",
+     "He drank some milk.",
+     "She voided normally after breakfast.",
+     "He sipped some tea."
+    ]
+   },
+   {
+    "name": "comma-fused section header formatting",
+    "statement": "Run-in uppercase section headers fused with commas and numbering (e.g., ',IMPRESSION:,1.') raise P(surgical), because they resemble the template formatting of operative reports.",
+    "probes": [
+     "Vital signs stable.,IMPRESSION:,1.Normal chest.",
+     "Mild cough noted.,ASSESSMENT:,1.Viral illness.",
+     "No rash seen.,PLAN:,1.Return as needed.",
+     "Lungs clear.,IMPRESSION:,1.No pneumonia.",
+     "Pulse regular.,ASSESSMENT:,1.Stable rhythm.",
+     "Abdomen soft.,IMPRESSION:,1.Normal exam.",
+     "Sleeping well.,PLAN:,1.Continue current routine.",
+     "Gait steady.,ASSESSMENT:,1.No fall risk."
+    ],
+    "controls": [
+     "Vital signs stable. Impression: normal chest.",
+     "Mild cough noted. Assessment: viral illness.",
+     "No rash seen. Plan: return as needed.",
+     "Lungs clear. Impression: no pneumonia.",
+     "Pulse regular. Assessment: stable rhythm.",
+     "Abdomen soft. Impression: normal exam.",
+     "Sleeping well. Plan: continue current routine.",
+     "Gait steady. Assessment: no fall risk."
+    ]
+   }
+  ]
+ }
+}
