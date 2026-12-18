@@ -19287,5 +19287,98 @@
    "any": [],
    "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|드롭|액상|스프레이|K2|K-2|칼슘|마그네슘|콘드로|차전자|칼마디|써니업|맛,"
   }
+ },
+ "screen-eyes-tired-worry-story": {
+  "title": "루테인, 한 알 몇 mg",
+  "point": "통 뒷면에서 루테인이 한 알에 몇 mg인지, 지아잔틴이 함께 들었는지 확인하세요(연구에서는 루테인 10mg·지아잔틴 2mg).",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "루테인",
+    "rx": "루테인|지아잔틴 함께|지아잔틴|지아잔틴|제아잔틴|1알 함량|mg 표기|\\d+\\s*mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "루테인 20mg과 제아잔틴 4mg 60 소프트젤 | 자연 그대로의 올트랜스 메리골드 추출물 5:1 비율",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8786844986&itemId=27415066730&vendorItemId=94971282480&traceid=V0-153-5c69af8c2889ec00&requestid=20261208220849858239024910&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/XAQOh9qzgBF7MDWNXGoh2dScfsB9kmMfBQv8WjdSeKTKfo6QSKWUVwJ6UNE-Zja7SAHZk5c_6byixpUI21XZEFStix7ebGL6WuakWg8hYQvICLgTyDyi9GMeaJKLcWET6vmkv1dAt_v4WAnr5xY2NvYGO_3rH8zz8z9w7aPI1KyKjEQCzdGiqBcobltTvrZg_LZ46x9MU9WBp5JGGv3j_MStjlUo-Qw2Ym1iGkzcA7AnvHyIO8tIXsNC-MeMt93opd8wS3Fq1dscCQpoCcg7Z6JLwh64PezZUdlKSrNNDoHsemIAHRylHmRRyx-IY6kr6g7kWIfrT_eX_BJcZzHHq_SfIKBoeGgmI3jLlsom7gejowGp1HEAXt1fwZ39WFbrHCPDDtggm1dzT1Kc7aV-pc_-Pop7Ie5M4oBwSuqfiQPF8Xtcfwk0IwxdT-O_Fixu7YUMw1X03TknoGj60gXTeU8A5uLANsevWt8DceedT7F6vjmCwfzNVL3Q-xRlygVSWVum_3E_2wVvRjEUgHcONROijFmyLOzi1W57uvUKw-JU9GeInGb77Kcs",
+    "price": 71600,
+    "rocket": false,
+    "src": "device:지아잔틴 20mg"
+   },
+   {
+    "name": "아이클리어 루테인",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=6214567659&itemId=19421831914&vendorItemId=86533293659&traceid=V0-153-eec20c57704d435b&requestid=20261211030541269200097710&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Gn3UoubPzyhUZFRAGkVPIghrv-sbrv0yCy441GxMdMnq_nIAeA131zYxkYfIXWpE0o4yvczB4SgvRrG1EGaPIXyzM0wL365hFR4JwuF6j6QjZWVV8-f1rQWHqtJEkBmtZyd_izOp9E0v3GuLg6c7JehuYr84JGgLEmf_2bd0N1OVYiKOeMZt44dxs07qj-8KNuhZwh76yZjbhX7Y_yPIcocDq9E0gHiR6nvzlTdSLDPx6ZQBT2oQNfh5LOXA7ZLFduZ5qe3eumTOkQ44d_GADO3J3xQmiYl0w5SIa5Gs4ZWXujUE34qs7x503goBg-_KY5zl65N9py8wR_4Y_aBSvIa7cGOstNt0AVxl--4t6PuhjngWYdzQ7jxULyiV_H5VVHDunlzGlOs_YfmoYuiZG9QjExKJaZ7T12-MnQh5sTVGSUzQqLWedlB85LMSSzrjh88GlqDU-UgWRuRyebt47eFG_JecbsM1SA-K_vL1c35yzD2Owb0tLZfvIkkQSTNzVonzsYq4y2MtI2Fg6GjGuLCpLuySHrbI0lUDDUndMSrpKOpgzJnyrCiLY3wC8HhTfZ2qbK1Izqr8EVQ3_AdFQ4plKglAGrY=",
+    "price": 26710,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "네이처스플러스 제아잔틴 함유 울트라 루테인 20mg 소프트젤 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8318865287&itemId=22494508303&vendorItemId=88125961221&traceid=V0-153-dbb0ac23279a6608&requestid=20261208220849858239024910&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/QVOlDNKwtVGvtARNQY_QG6eM-2prPJT7E_S0-697109oxGCiIQ2AdBUYw7z27eyCUnK2qkkRWPBfLnADR8jyC87cizfFGRwGw51PQDyQvki1btsbNy4FWFswjN54BqbFOc_0nW_YNzC9baN4o5WeIcWXGxSeXNdeiGl8aBLxCjnEWJEm69JJS9_7hehWlnqFYc-om4DqU_BIfGroGdnwz9l7yKnGdY-oMrPkWzOdarfAoRBIIb6rIt-JrS5WYqoTCMZ5ObbCYDtSlEctn4XtShxam28d8zOeHHyideQS6jiwYT7wTvUhNNJYL0sgxMb9tx3SDus6VC7k9DigUI1jiNJ9I82Vdxk7MFYJK9F2hbtUCDEHed64kOR8tOM07noSa2J0VeCqAbXAt4zU1owi5gtRkUkxIn9o6lcUCb3zav_0gH-YwejSF_4LthyMGv0gTIUG0VAd_Q2ga3iZZT6sF4niErieea-gFaj2u0BJvKsibUHtYwvoqkjrydY16HpcQKAmyoXJ6GsnLlVYqn1WPpGttwLldk9cl1P-juEo-f3YuudJ-yUYtFy5F1I=",
+    "price": 47400,
+    "rocket": false,
+    "src": "device:지아잔틴 20mg"
+   },
+   {
+    "name": "뉴트리디데이 프리미엄 루테인 골드 350mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=7497623760&itemId=20460060171&vendorItemId=4556332568&traceid=V0-153-1f3da279cdc65e4d&requestid=20261216003134248110668243&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ENQ51qfMKJTfYLfiENhFP0IooPDLyliRoRhfR1CI0MromqY1AMM8hnx-0obMyT7CEnrF2Bs65IoJrJhpjvOsFgGp0ZiF35cahTFFa0l3C_0UfCXkrArJPhjrypbxFIzgqFfM2st7dJByYfEov9H_nIeGKBUZnKuWWdizXkRNtjyLq0SwCZYTYEcZgV_gLkdmALj-vIKuErFDfpmO51xHyB48M7GohbC7vUbEdvBywcyPYGk41dcILwADHVN66BXFZzFhE3wZGb_bN5ZZO3Zoe1KkJez2RwUbZvJWy41rLm8hGKYjB0TubhYPynOw3bEWX6SPY0lGmcCSLZc9DaVIHkM8JT512jonmZ2CAxrW60j34z0IlReuUBd0tHgTwIUus20xHTjHHEj_QfxLht9I0BJgrtUT7x2msnAx76hxzLxZLgX_K0M6bqljtKQZKTDGaGuJ15TqxPQRATnIPoM43aEXecZ61zfj03XZXtIW_ecpoH5NoN3x2eIGHfOizPLcwW6K8rzHw-A5iVF43lLpxNqLY__5Ng==",
+    "price": 11900,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "아이원 루테인지아잔틴 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=1400327887&itemId=17400082128&vendorItemId=71619989603&traceid=V0-153-dd98e7646274beb8&requestid=20261216042616677023248060&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bdzJPNFzN-_8_gJ-bUbWwdknlwBNZ9lnmBvz42ad0620ylWehXsu8R0Slr7sukKwnXpagbM84Cg30NY-389ec8CX5GakhxXL7-8mUSatHn2r0IObIWNw4qVfkk9ye_hxGoCbH06Ta7WautIc5S-CNxDZ-ZaFzonzdLTC--Fwib1dDK0V2vDshCbnHfTuhIY4AvSCHMdLCr19QkZVxhOEC7U5d7mxqHAad-G6JIQwjX8vNdZRmDIqlHvFSAkFAW7SVdoPyGmTiryZs76VUPVvgsI0SBp_AWg7qJ8AQmKodZU5xBbCWYiEtigzVPyB5oYyCUM8OuMsdyL_VGeOjo0TYGFmdqgr8Gd9ta8u4f5B2MjftGYCJSd6zCTC02_B42QwmNWp34ZjD5vgjNbH89jo1Joa5eI9MRV6G5LRC45FTmvulz1RYfTJ4R9Kwt1vfAmXLNpSV_wYD59J_ugaB0Bg1ME5TVIJ6J7UkLumQNXzM7iUxyBS3ZWQN6P0mjrktPE7THWBJ7EwlsMZe3CtG7kndvIMhSnPReloZi4RDIhv1e7J2Pa6FQXod4X3qrIJeSpL08YK7x4b7E8o02nN68bO4PWC",
+    "price": 18990,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "뉴트리디데이 프리미엄 루테인 골드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=7497623760&itemId=20460026284&vendorItemId=89927388220&traceid=V0-153-1f3da279cdc65e4d&requestid=20261218061534139148288341&token=31850C%7CMIXED&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/NrocXHRhXSYrWKoINv-d9JzhJ25fDAUTkzOSKGd8uzwHegtJ14RLtSpknaVhIUmphONczf4L9Ki3oI-Zb64gN_1pLAecuDXrTrcEKVynOZKWoDabneXtoSbYEGVj4Sf_RVK4KPOfNxyQr3PRsf0uC_OTvxw4PmCdiFEP7QVxjp4X2QwXNH27Gla2lNuAHPJWgHmpZCAZboxsZfw8FQTjo_8w-exc79r7p7y1Kkar2rc9iPokhuq-eX3zqYUFTmbbevlS1tsN5CqXDoNfrWz2H_ok0Bw5h2SxaP4OC5bBi92Fu3igswGYNHO3b6V4xXU0jufdLOSX-sB41DaR16zMnX95GKsWEK591wMlRuexMpAhUM_RF86K7Bu8jOmKrOu-K9pXGW4eRQ6I0mdV3RhW22GjC62x5s4BUxGZ9hd_5o8GXVa7F548k39-HSVBLeUxw1psnh4o_bOkQS60LrPXeOU56L17nRYlYjT3lgVyXb7ALmymnyhjjOIpXcKQ_SqVeGmYQ6paJtQ5iKx-rOCHPl-2PS38aOikkP2v6wBni6mJrklz2M--jQ1LWsMX20jsxkQ1MFe_a_nB5-0u4XOudT8shz4=",
+    "price": 57790,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "Jarrow Formulas 루테인 20MG 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=6291340472&itemId=11392085555&vendorItemId=71528884576&traceid=V0-153-dd08fc5c17092c7d&requestid=20261209081345732301484093&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Ogjb0nvN6AaLOkTROuE9zvdMOsWLZ-DRckiSjNDxIKQrtR3-HYayxXPbPkod78k7qGoM_hA4YFhBDcIsSDE6f_lQVdxG0fkmxRR-DCknYQobQLoULHW54wreSj7EVcSURIp_gvZMe-_KULLiIcZRAGsbDFhSmqF_GDRGtoDQVMDahU-qR4WPxWOh2Cp7KbOCLCsIKJgq1Zh7l6465ku6ZbY8-epNsYOGuzXsiuMAKNzPeljkJJg8Xk3bOF6uaX_irFi0Jf6Lj8USO2i-LUp9SbzjF5eH3mBI2GIO4TFQmSDFx80KjeYnv2SS3Go6Wj3thyEV308k5cV9_KZiAqzrLuH88fSH8rqrnIx_xv4Z2RvaO0tVuonmlYc1y8PnO818xVYt3IEF_QUHIoXNy-wdlmnzWAWdNSfq8aD4Z-Z6vUd4MlPDkqhcAqqnfg-s5hAwY7gHFze2jf22FLNxz8JUFgsV_jAvLV9MWuSoamJNz1rrr5bb9z8QgBNJVyrAto-VGSir-dadnjjIJ-DoD83KdYOEYab0aSj8UY2K_JTX7Tv5kM5uCSWDUU0arA==",
+    "price": 35900,
+    "rocket": false,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdOp6AYZk4",
+    "brand": "스포츠리서치",
+    "form": "베지 소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "퇴근길 눈이 뻑뻑",
+   "루테인 몇 mg"
+  ],
+  "rule": {
+   "queries": [
+    "루테인 지아잔틴 20mg",
+    "루테인 지아잔틴"
+   ],
+   "all": [
+    "루테인"
+   ],
+   "any": [],
+   "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|액상|스프레이|오메가|비타민A|아스타|빌베리|안약|안대|찜질|마스크|칼슘|90정, 1개"
+  }
  }
 }
