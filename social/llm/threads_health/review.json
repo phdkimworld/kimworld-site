@@ -1,11 +1,11 @@
 {
- "at": "2026-12-18T04:54+00:00",
+ "at": "2026-12-18T11:08+00:00",
  "posts": [
   {
    "id": "18024051266945286",
    "at": "2026-12-05T00:53",
    "hook": "크레아틴은 젊은 남자들이 근육 키울 때 먹는 보충제로 통합니다.",
-   "views": 42479,
+   "views": 42480,
    "likes": 61,
    "replies": 10,
    "reposts": 8,
@@ -13,13 +13,13 @@
    "shares": 8,
    "slug": "creatine-postmeno-2yr-story",
    "their_replies": 5,
-   "score": 44649
+   "score": 44650
   },
   {
    "id": "18118035410152170",
    "at": "2026-12-04T19:50",
    "hook": "콜라겐은 피부 때문에 먹는 영양제라는 말이 있습니다.",
-   "views": 20463,
+   "views": 20464,
    "likes": 21,
    "replies": 15,
    "reposts": 4,
@@ -27,7 +27,7 @@
    "shares": 2,
    "slug": "collagen-bone-story",
    "their_replies": 10,
-   "score": 21483
+   "score": 21484
   },
   {
    "id": "18092938742686955",
@@ -131,7 +131,7 @@
    "id": "18238671532324319",
    "at": "2026-12-10T19:27",
    "hook": "코엔자임Q10은 먹어 봐야 소용없다는 말을 꽤 자주 듣습니다.",
-   "views": 5038,
+   "views": 5050,
    "likes": 4,
    "replies": 5,
    "reposts": 1,
@@ -139,13 +139,13 @@
    "shares": 0,
    "slug": "ubiquinol-100-200mg-8wk-vessel-story",
    "their_replies": 0,
-   "score": 5168
+   "score": 5180
   },
   {
    "id": "18114217553219141",
    "at": "2026-12-10T21:13",
    "hook": "코엔자임Q10 하루 100mg과 200mg, 두 배 차이면 몸에서 잰 숫자도 두 배로 벌어질 것 같습니다.",
-   "views": 4764,
+   "views": 4776,
    "likes": 6,
    "replies": 9,
    "reposts": 1,
@@ -153,7 +153,7 @@
    "shares": 1,
    "slug": "coq10-dose-100-300-compare-story",
    "their_replies": 4,
-   "score": 5104
+   "score": 5116
   },
   {
    "id": "18114344912261864",
@@ -257,7 +257,7 @@
    "id": "18120833384112497",
    "at": "2026-12-06T04:50",
    "hook": "마그네슘은 다리에 쥐가 잘 나는 사람이 먹는 것으로 통합니다.",
-   "views": 2855,
+   "views": 2856,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
@@ -265,7 +265,7 @@
    "shares": 0,
    "slug": "magnesium-bisglycinate-sleep-story",
    "their_replies": 0,
-   "score": 2915
+   "score": 2916
   },
   {
    "id": "17918523156589217",
@@ -537,7 +537,7 @@
    "id": "18138432061776990",
    "at": "2026-12-11T15:13",
    "hook": "칼슘은 뼈 영양제로만 알려져 있습니다.",
-   "views": 1702,
+   "views": 1707,
    "likes": 1,
    "replies": 5,
    "reposts": 1,
@@ -545,7 +545,7 @@
    "shares": 0,
    "slug": "calcium-1000-d-400-7yr-menopause-weight-story",
    "their_replies": 0,
-   "score": 1772
+   "score": 1777
   },
   {
    "id": "18229129090335674",
@@ -830,6 +830,20 @@
    "score": 1057
   },
   {
+   "id": "17906563131371890",
+   "at": "2026-12-11T17:01",
+   "hook": "비듬 때문에 샴푸를 여러 번 바꿔 본 분들이 많습니다.",
+   "views": 1032,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "zpt-1pct-shampoo-4wk-dandruff-story",
+   "their_replies": 0,
+   "score": 1032
+  },
+  {
    "id": "17884553268632315",
    "at": "2026-12-07T15:50",
    "hook": "코코넛 오일이나 MCT 오일이나 케톤 만드는 건 똑같다고들 합니다.",
@@ -842,20 +856,6 @@
    "slug": "keto-mct-c8-ketone-older-story",
    "their_replies": 0,
    "score": 1032
-  },
-  {
-   "id": "17906563131371890",
-   "at": "2026-12-11T17:01",
-   "hook": "비듬 때문에 샴푸를 여러 번 바꿔 본 분들이 많습니다.",
-   "views": 1031,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "zpt-1pct-shampoo-4wk-dandruff-story",
-   "their_replies": 0,
-   "score": 1031
   },
   {
    "id": "18108814565322540",
@@ -1073,7 +1073,7 @@
    "id": "18404318506165305",
    "at": "2026-12-16T21:15",
    "hook": "크레아틴은 근육용으로 사 드시는 분이 많습니다.",
-   "views": 673,
+   "views": 682,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1081,7 +1081,7 @@
    "shares": 0,
    "slug": "creatine-5g-8wk-high-chol-tg-story",
    "their_replies": 0,
-   "score": 673,
+   "score": 682,
    "views_24h": 666,
    "views_24h_age": 25.9,
    "views_1h": 73,
@@ -1190,6 +1190,24 @@
    "score": 731
   },
   {
+   "id": "18115092436913327",
+   "at": "2026-12-17T23:50",
+   "hook": "공복혈당 '경계'라는 말에, 이러다 당뇨가 될까 마음이 무겁습니다.",
+   "views": 575,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "prediabetes-fasting-glucose-worry-story",
+   "their_replies": 1,
+   "score": 605,
+   "views_1h": 355,
+   "views_1h_age": 1.0,
+   "views_3h": 482,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18133571807489374",
    "at": "2026-12-07T14:50",
    "hook": "저탄고지는 탄수화물만 줄이면 기름을 많이 먹어도 괜찮다고들 합니다.",
@@ -1244,24 +1262,6 @@
    "slug": "omega3-4g-6g-beginner-soreness-compare-story",
    "their_replies": 0,
    "score": 538
-  },
-  {
-   "id": "18115092436913327",
-   "at": "2026-12-17T23:50",
-   "hook": "공복혈당 '경계'라는 말에, 이러다 당뇨가 될까 마음이 무겁습니다.",
-   "views": 524,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "prediabetes-fasting-glucose-worry-story",
-   "their_replies": 1,
-   "score": 554,
-   "views_1h": 355,
-   "views_1h_age": 1.0,
-   "views_3h": 482,
-   "views_3h_age": 2.6
   },
   {
    "id": "18126118120821429",
@@ -1464,20 +1464,6 @@
    "score": 398
   },
   {
-   "id": "18138661234789064",
-   "at": "2026-12-04T09:50",
-   "hook": "생선을 챙겨 먹는 것과 오메가3 캡슐, 어느 쪽이 나을까요?",
-   "views": 367,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "fish-vs-omega3-story",
-   "their_replies": 0,
-   "score": 367
-  },
-  {
    "id": "18147453400613916",
    "at": "2026-12-04T22:55",
    "hook": "콜라겐을 먹고 피부가 좀 좋아졌다는 분들이 많습니다.",
@@ -1580,6 +1566,26 @@
    "score": 390
   },
   {
+   "id": "18106106090429401",
+   "at": "2026-12-16T17:50",
+   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
+   "views": 317,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "protein-40g-presleep-postex-12wk-older-men-story",
+   "their_replies": 0,
+   "score": 317,
+   "views_24h": 286,
+   "views_24h_age": 29.3,
+   "views_1h": 43,
+   "views_1h_age": 1.3,
+   "views_3h": 52,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17897769921616910",
    "at": "2026-12-05T06:51",
    "hook": "콜라겐은 피부에나 좋지 근육과는 상관없다고 보는 분이 많습니다.",
@@ -1610,26 +1616,6 @@
    "views_24h_age": 31.5
   },
   {
-   "id": "18106106090429401",
-   "at": "2026-12-16T17:50",
-   "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
-   "views": 307,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "protein-40g-presleep-postex-12wk-older-men-story",
-   "their_replies": 0,
-   "score": 307,
-   "views_24h": 286,
-   "views_24h_age": 29.3,
-   "views_1h": 43,
-   "views_1h_age": 1.3,
-   "views_3h": 52,
-   "views_3h_age": 2.6
-  },
-  {
    "id": "18136075831687129",
    "at": "2026-12-12T23:50",
    "hook": "오메가3는 중성지방 수치가 높을 때나 챙기는 영양제라고 흔히 여깁니다.",
@@ -1642,6 +1628,24 @@
    "slug": "omega3-2g-12wk-bp-med-daytime-bp-story",
    "their_replies": 2,
    "score": 381
+  },
+  {
+   "id": "18381853585212034",
+   "at": "2026-12-17T17:30",
+   "hook": "콜레스테롤이 높다는 말을 들으면 계란부터 떠오릅니다.",
+   "views": 299,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "cholesterol-checkup-high-worry-story",
+   "their_replies": 0,
+   "score": 299,
+   "views_1h": 153,
+   "views_1h_age": 1.0,
+   "views_3h": 219,
+   "views_3h_age": 2.6
   },
   {
    "id": "18108719966650708",
@@ -1686,6 +1690,26 @@
    "score": 295
   },
   {
+   "id": "18124363904281579",
+   "at": "2026-12-16T23:18",
+   "hook": "비타민D는 먹어 봐야 뼈에 소용없다는 말을 꽤 자주 듣습니다.",
+   "views": 294,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitd3-monthly-12k-48k-1yr-70plus-hip-story",
+   "their_replies": 0,
+   "score": 294,
+   "views_24h": 287,
+   "views_24h_age": 29.6,
+   "views_1h": 79,
+   "views_1h_age": 0.8,
+   "views_3h": 219,
+   "views_3h_age": 2.5
+  },
+  {
    "id": "18081512840742587",
    "at": "2026-12-09T11:50",
    "hook": "콜라겐은 하루 몇 그램씩 듬뿍 먹어야 한다고들 합니다.",
@@ -1712,26 +1736,6 @@
    "slug": "curcumin-1890mg-12wk-metsyn-ldl-story",
    "their_replies": 0,
    "score": 333
-  },
-  {
-   "id": "18124363904281579",
-   "at": "2026-12-16T23:18",
-   "hook": "비타민D는 먹어 봐야 뼈에 소용없다는 말을 꽤 자주 듣습니다.",
-   "views": 287,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd3-monthly-12k-48k-1yr-70plus-hip-story",
-   "their_replies": 0,
-   "score": 287,
-   "views_24h": 287,
-   "views_24h_age": 29.6,
-   "views_1h": 79,
-   "views_1h_age": 0.8,
-   "views_3h": 219,
-   "views_3h_age": 2.5
   },
   {
    "id": "18024060635736361",
@@ -1820,22 +1824,22 @@
    "score": 266
   },
   {
-   "id": "18381853585212034",
-   "at": "2026-12-17T17:30",
-   "hook": "콜레스테롤이 높다는 말을 들으면 계란부터 떠오릅니다.",
-   "views": 265,
+   "id": "18354632299253367",
+   "at": "2026-12-17T19:22",
+   "hook": "술도 안 마시는데 검진표에 '지방간'이 찍혀 나오면 당황스럽습니다.",
+   "views": 263,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "cholesterol-checkup-high-worry-story",
-   "their_replies": 0,
-   "score": 265,
-   "views_1h": 153,
-   "views_1h_age": 1.0,
-   "views_3h": 219,
-   "views_3h_age": 2.6
+   "slug": "fatty-liver-checkup-worry-story",
+   "their_replies": 1,
+   "score": 293,
+   "views_1h": 131,
+   "views_1h_age": 0.8,
+   "views_3h": 182,
+   "views_3h_age": 2.7
   },
   {
    "id": "18103028096102664",
@@ -1880,20 +1884,6 @@
    "score": 263
   },
   {
-   "id": "18007569836991831",
-   "at": "2026-12-04T05:50",
-   "hook": "겨울이면 가습기를 밤새 켜 두는 집이 많습니다.",
-   "views": 241,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "hygrometer-mites-story",
-   "their_replies": 0,
-   "score": 241
-  },
-  {
    "id": "18004465779010664",
    "at": "2026-12-09T02:54",
    "hook": "히알루론산은 얼굴에 바르는 화장품 성분으로만 알려져 있습니다. 이탈리아 연구진이 성인 여성 60명에게 28일",
@@ -1920,24 +1910,6 @@
    "slug": "dha-vigor-japan-men-story",
    "their_replies": 0,
    "score": 239
-  },
-  {
-   "id": "18354632299253367",
-   "at": "2026-12-17T19:22",
-   "hook": "술도 안 마시는데 검진표에 '지방간'이 찍혀 나오면 당황스럽습니다.",
-   "views": 238,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "fatty-liver-checkup-worry-story",
-   "their_replies": 1,
-   "score": 268,
-   "views_1h": 131,
-   "views_1h_age": 0.8,
-   "views_3h": 182,
-   "views_3h_age": 2.7
   },
   {
    "id": "18137979104481374",
@@ -2098,6 +2070,24 @@
    "score": 223
   },
   {
+   "id": "18393193789236999",
+   "at": "2026-12-17T21:50",
+   "hook": "검진표의 혈압 숫자를 보고, 약을 먹어야 하나 한참 고민하게 됩니다.",
+   "views": 201,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bp-checkup-high-worry-story",
+   "their_replies": 0,
+   "score": 201,
+   "views_1h": 128,
+   "views_1h_age": 0.9,
+   "views_3h": 178,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17984023106921350",
    "at": "2026-12-09T06:50",
    "hook": "글루코사민은 무릎 아픈 사람이나 먹는 거라고들 합니다.",
@@ -2110,6 +2100,24 @@
    "slug": "glucosamine-crp-healthy-story",
    "their_replies": 0,
    "score": 219
+  },
+  {
+   "id": "17930177265449442",
+   "at": "2026-12-18T01:50",
+   "hook": "검진표에 요산 수치가 빨갛게 찍혀 있으면 덜컥합니다.",
+   "views": 198,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "uric-acid-checkup-high-worry-story",
+   "their_replies": 0,
+   "score": 198,
+   "views_1h": 127,
+   "views_1h_age": 0.9,
+   "views_3h": 181,
+   "views_3h_age": 2.6
   },
   {
    "id": "18083918093721938",
@@ -2196,24 +2204,6 @@
    "score": 209
   },
   {
-   "id": "18393193789236999",
-   "at": "2026-12-17T21:50",
-   "hook": "검진표의 혈압 숫자를 보고, 약을 먹어야 하나 한참 고민하게 됩니다.",
-   "views": 188,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bp-checkup-high-worry-story",
-   "their_replies": 0,
-   "score": 188,
-   "views_1h": 128,
-   "views_1h_age": 0.9,
-   "views_3h": 178,
-   "views_3h_age": 2.6
-  },
-  {
    "id": "17924981538524018",
    "at": "2026-12-08T07:50",
    "hook": "칫솔질은 손으로 꼼꼼히만 하면 전동이든 손칫솔이든 똑같다고들 하죠.",
@@ -2268,24 +2258,6 @@
    "slug": "collagen-dose-weeks-compare-story",
    "their_replies": 0,
    "score": 202
-  },
-  {
-   "id": "17930177265449442",
-   "at": "2026-12-18T01:50",
-   "hook": "검진표에 요산 수치가 빨갛게 찍혀 있으면 덜컥합니다.",
-   "views": 181,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "uric-acid-checkup-high-worry-story",
-   "their_replies": 0,
-   "score": 181,
-   "views_1h": 127,
-   "views_1h_age": 0.9,
-   "views_3h": 181,
-   "views_3h_age": 2.6
   },
   {
    "id": "18018526589971136",
@@ -2552,6 +2524,44 @@
    "score": 140
   },
   {
+   "id": "17998848156052506",
+   "at": "2026-12-17T13:58",
+   "hook": "계단 내려갈 때 무릎이 시큰한 분들이 많습니다.",
+   "views": 133,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "knee-stairs-oa-worry-story",
+   "their_replies": 0,
+   "score": 133,
+   "views_1h": 85,
+   "views_1h_age": 0.8,
+   "views_3h": 116,
+   "views_3h_age": 2.8
+  },
+  {
+   "id": "17907149499377601",
+   "at": "2026-12-17T02:04",
+   "hook": "자다가 종아리에 쥐가 나서 깨는 밤, 나이가 들수록 흔해집니다.",
+   "views": 133,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "legcramp-night-older-worry-story",
+   "their_replies": 1,
+   "score": 163,
+   "views_24h": 131,
+   "views_24h_age": 26.8,
+   "views_1h": 89,
+   "views_1h_age": 1.0,
+   "views_3h": 109,
+   "views_3h_age": 2.7
+  },
+  {
    "id": "17970489408233663",
    "at": "2026-12-08T16:50",
    "hook": "근력 운동하는 어르신은 단백질 보충제를 더 드셔야 근육이 붙는다고들 합니다.",
@@ -2564,26 +2574,6 @@
    "slug": "whey-40g-training-older-story",
    "their_replies": 0,
    "score": 183
-  },
-  {
-   "id": "17907149499377601",
-   "at": "2026-12-17T02:04",
-   "hook": "자다가 종아리에 쥐가 나서 깨는 밤, 나이가 들수록 흔해집니다.",
-   "views": 131,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "legcramp-night-older-worry-story",
-   "their_replies": 1,
-   "score": 161,
-   "views_24h": 131,
-   "views_24h_age": 26.8,
-   "views_1h": 89,
-   "views_1h_age": 1.0,
-   "views_3h": 109,
-   "views_3h_age": 2.7
   },
   {
    "id": "18582679087077279",
@@ -2628,24 +2618,6 @@
    "score": 200
   },
   {
-   "id": "17998848156052506",
-   "at": "2026-12-17T13:58",
-   "hook": "계단 내려갈 때 무릎이 시큰한 분들이 많습니다.",
-   "views": 128,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "knee-stairs-oa-worry-story",
-   "their_replies": 0,
-   "score": 128,
-   "views_1h": 85,
-   "views_1h_age": 0.8,
-   "views_3h": 116,
-   "views_3h_age": 2.8
-  },
-  {
    "id": "18419386735089954",
    "at": "2026-12-09T14:52",
    "hook": "히알루론산은 중년 여성이 피부 때문에 먹는 영양제라는 말이 있습니다. 건강한 남녀 40명이 12주 동안 히알",
@@ -2672,6 +2644,24 @@
    "slug": "glucosamine-1500mg-2yr-knee-xray-story",
    "their_replies": 0,
    "score": 126
+  },
+  {
+   "id": "18076639598784764",
+   "at": "2026-12-17T15:30",
+   "hook": "검진에서 뼈가 약해졌다는 말을 들으면 덜컥합니다.",
+   "views": 125,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bone-density-low-worry-story",
+   "their_replies": 0,
+   "score": 125,
+   "views_1h": 105,
+   "views_1h_age": 0.9,
+   "views_3h": 111,
+   "views_3h_age": 2.6
   },
   {
    "id": "18361088305171633",
@@ -2716,38 +2706,6 @@
    "score": 181,
    "views_24h": 120,
    "views_24h_age": 26.1
-  },
-  {
-   "id": "18121749371099505",
-   "at": "2026-12-04T07:50",
-   "hook": "하루 대부분 책상 앞에 앉아서 일하시는 분이 많습니다.",
-   "views": 120,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "standing-desk-work-story",
-   "their_replies": 0,
-   "score": 120
-  },
-  {
-   "id": "18076639598784764",
-   "at": "2026-12-17T15:30",
-   "hook": "검진에서 뼈가 약해졌다는 말을 들으면 덜컥합니다.",
-   "views": 116,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bone-density-low-worry-story",
-   "their_replies": 0,
-   "score": 116,
-   "views_1h": 105,
-   "views_1h_age": 0.9,
-   "views_3h": 111,
-   "views_3h_age": 2.6
   },
   {
    "id": "17896422696618363",
@@ -2871,7 +2829,7 @@
    "id": "18657318073019839",
    "at": "2026-12-17T22:08",
    "hook": "좋은 아침입니다.",
-   "views": 89,
+   "views": 92,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -2879,7 +2837,7 @@
    "shares": 0,
    "slug": null,
    "their_replies": 4,
-   "score": 209,
+   "score": 212,
    "views_1h": 62,
    "views_1h_age": 1.0,
    "views_3h": 79,
@@ -2974,6 +2932,24 @@
    "score": 94
   },
   {
+   "id": "17909560683673023",
+   "at": "2026-12-16T15:50",
+   "hook": "비타민D는 공복 말고 기름진 음식과 먹어야 흡수된다는 말이 있습니다.",
+   "views": 72,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "vitd3-50000iu-meal-90d-older-62-story",
+   "their_replies": 0,
+   "score": 72,
+   "views_24h": 70,
+   "views_24h_age": 25.1,
+   "views_3h": 55,
+   "views_3h_age": 3.3
+  },
+  {
    "id": "17959582473055828",
    "at": "2026-12-09T10:53",
    "hook": "코엔자임Q10은 비싸도 '유비퀴놀'이라고 적힌 걸 사야 더 잘 들어간다고들 합니다. 노년 남성 10명이 하루",
@@ -2986,24 +2962,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 72
-  },
-  {
-   "id": "17909560683673023",
-   "at": "2026-12-16T15:50",
-   "hook": "비타민D는 공복 말고 기름진 음식과 먹어야 흡수된다는 말이 있습니다.",
-   "views": 70,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "vitd3-50000iu-meal-90d-older-62-story",
-   "their_replies": 0,
-   "score": 70,
-   "views_24h": 70,
-   "views_24h_age": 25.1,
-   "views_3h": 55,
-   "views_3h_age": 3.3
   },
   {
    "id": "18001355445105179",
@@ -3065,7 +3023,7 @@
    "id": "18159297874551799",
    "at": "2026-12-16T19:21",
    "hook": "크릴오일은 중성지방용으로 사 드시는 분이 많습니다.",
-   "views": 61,
+   "views": 63,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -3073,7 +3031,7 @@
    "shares": 0,
    "slug": "omega3-pl-vs-std-12wk-high-tg-story",
    "their_replies": 0,
-   "score": 61,
+   "score": 63,
    "views_24h": 60,
    "views_24h_age": 27.8,
    "views_1h": 37,
