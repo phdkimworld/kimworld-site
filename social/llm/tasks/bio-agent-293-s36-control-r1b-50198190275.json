@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s36-control-r1b",
+ "caller": "bio",
+ "run_id": "50198190275",
+ "at": "2026-12-18T01:06:34+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.12428,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "pathology_tissue_results",
+    "statement": "Descriptions of histology or pathology results (tissue types, lymph node counts, margins, mucosa, dermis) raise P(surgical) because they resemble specimen reports in operative notes.",
+    "probes": [
+     "The biopsy showed fragments of colonic mucosa with mild chronic inflammation.",
+     "Two of twelve lymph nodes were positive for tumor.",
+     "The pathology report described benign glandular tissue with no atypia.",
+     "Margins were free of carcinoma on the final pathology.",
+     "Microscopy revealed squamous epithelium with focal keratosis.",
+     "Sections show adipose tissue and fibrous stroma without malignancy.",
+     "Frozen section confirmed benign thyroid tissue.",
+     "The sample contained deep dermis with scattered lymphocytes."
+    ],
+    "controls": [
+     "The lab report showed mild anemia with normal platelets.",
+     "Two of twelve family members had a history of asthma.",
+     "The clinic letter described a stable patient with no complaints.",
+     "Her blood pressure was normal on the final reading.",
+     "The exam revealed dry skin with focal redness.",
+     "Records show a healthy diet and regular walking without problems.",
+     "Phone call confirmed the thyroid appointment for next week.",
+     "The note contained a request for refill of lotion."
+    ]
+   },
+   {
+    "name": "oncology_staging_treatment",
+    "statement": "Mentions of cancer staging, chemotherapy, radiotherapy, or tumor resectability raise P(surgical) because oncology context co-occurs with surgical notes.",
+    "probes": [
+     "She completed adjuvant chemotherapy with carboplatin and paclitaxel last spring.",
+     "He has stage IIIB colon cancer.",
+     "Radiotherapy will be given in daily fractions over six weeks.",
+     "The tumor was felt to be inoperable due to vascular involvement.",
+     "She is followed by oncology for metastatic breast cancer.",
+     "His tumor markers have been stable since the last chemotherapy cycle.",
+     "The patient was referred for consideration of palliative radiation.",
+     "She tolerated her third cycle of cisplatin with mild nausea."
+    ],
+    "controls": [
+     "She completed a course of physical therapy last spring.",
+     "He has seasonal allergies.",
+     "Vitamin D will be given daily over six weeks.",
+     "The rash was felt to be minor and self-limited.",
+     "She is followed by her family doctor for mild hypertension.",
+     "His blood sugars have been stable since the last clinic visit.",
+     "The patient was referred for consideration of hearing aids.",
+     "She tolerated her new blood pressure pill with mild dizziness."
+    ]
+   },
+   {
+    "name": "obstetric_gynecologic_terms",
+    "statement": "Obstetric or gynecologic/reproductive vocabulary (gravida/para, vaginal bleeding, birth control, menses, Pap smear) raises P(surgical), likely via association with OB/GYN operative notes.",
+    "probes": [
+     "She is gravida 3, para 2, at 30 weeks gestation.",
+     "She reports abnormal vaginal bleeding for two months.",
+     "She was advised to use two forms of birth control.",
+     "Her last menstrual period was three weeks ago.",
+     "She has a history of irregular menses and pelvic pain.",
+     "She delivered her second child vaginally without complication.",
+     "She is breastfeeding and taking prenatal vitamins.",
+     "Pap smear last year was normal."
+    ],
+    "controls": [
+     "She is 30 years old and works as a teacher.",
+     "She reports a dry cough for two months.",
+     "She was advised to use two forms of sun protection.",
+     "Her last dental visit was three weeks ago.",
+     "She has a history of irregular sleep and back pain.",
+     "She moved to her second home recently without trouble.",
+     "She is jogging and taking daily vitamins.",
+     "Eye exam last year was normal."
+    ]
+   },
+   {
+    "name": "cardiac_rhythm_echo_findings",
+    "statement": "Cardiac rhythm or echocardiographic findings (atrial dilation, regurgitation, ejection fraction, conduction delay) raise P(surgical), possibly via association with cardiac surgery notes.",
+    "probes": [
+     "The echocardiogram showed a dilated left atrium and mild mitral regurgitation.",
+     "The monitor showed atrial fibrillation with slow ventricular response.",
+     "Ejection fraction was estimated at 45 percent.",
+     "ECG revealed left bundle branch block.",
+     "There was moderate tricuspid regurgitation on the echo.",
+     "Telemetry showed frequent premature ventricular contractions overnight.",
+     "Right ventricular systolic pressure was mildly elevated.",
+     "The ECG showed sinus bradycardia with first-degree AV block."
+    ],
+    "controls": [
+     "The questionnaire showed mild anxiety and good sleep.",
+     "The patient showed good mood with steady energy.",
+     "Medication adherence was estimated at 90 percent.",
+     "Review revealed no recent travel.",
+     "There was moderate pollen in the air this week.",
+     "Nursing notes showed frequent bathroom trips overnight.",
+     "Her reported stress level was mildly elevated.",
+     "The chart showed a scheduled follow-up in two weeks."
+    ]
+   },
+   {
+    "name": "gi_symptoms_bowel_function",
+    "statement": "Gastrointestinal symptoms and bowel/feeding function (GI bleeding, vomiting, no bowel movement, stool output, feeding intolerance) raise P(surgical) because they resemble acute surgical abdomen presentations.",
+    "probes": [
+     "The workup began with GI bleeding and dark stools.",
+     "Oral feedings were restarted but vomiting recurred.",
+     "He reports no bowel movement in five days with abdominal bloating.",
+     "She had several episodes of bilious emesis overnight.",
+     "He passed bright red blood per rectum this morning.",
+     "She has been unable to tolerate oral intake due to nausea.",
+     "Stool output decreased after the diet was changed.",
+     "He describes cramping abdominal pain with diarrhea."
+    ],
+    "controls": [
+     "The workup began with fatigue and poor sleep.",
+     "Walking was restarted and he felt fine.",
+     "He reports no headache in five days with good sleep.",
+     "She had several episodes of restless sleep overnight.",
+     "He passed his driving test this morning.",
+     "She has been unable to attend work due to a cold.",
+     "Energy improved after the diet was changed.",
+     "He describes mild knee pain with walking."
+    ]
+   },
+   {
+    "name": "numeric_quantities_measurements",
+    "statement": "Explicit numeric quantities, volumes, doses, or counts raise P(surgical) because operative notes are dense with measurements (cc, mm, counts).",
+    "probes": [
+     "She drank approximately 500 cc of water this morning.",
+     "He walked 2-3 miles daily for 4 weeks.",
+     "Her weight was 68 kg and height 165 cm.",
+     "He takes 0.4 mg of the medication daily.",
+     "She reported 3 of 7 days with headaches.",
+     "Temperature was 37.2 and pulse was 88.",
+     "She slept about 6 hours on 2 occasions.",
+     "He drinks 2 cups of coffee and 1 glass of wine daily."
+    ],
+    "controls": [
+     "She drank some water this morning.",
+     "He walked daily for several weeks.",
+     "Her weight and height were recorded.",
+     "He takes the medication daily.",
+     "She reported some days with headaches.",
+     "Temperature and pulse were normal.",
+     "She slept poorly on a few occasions.",
+     "He drinks coffee and wine daily."
+    ]
+   }
+  ]
+ }
+}
