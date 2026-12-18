@@ -1,0 +1,134 @@
+{
+ "task": "bio-agent-293-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "50198777395",
+ "at": "2026-12-18T01:10:21+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.108924,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Hospital-course or discharge-status summary",
+    "statement": "Sentences summarizing an uneventful recovery or discharge condition (e.g., 'course was uncomplicated', 'discharged in satisfactory condition', 'vitals stable') raise P(surgical) because they resemble postoperative discharge sections of operative notes.",
+    "probes": [
+     "His hospital course was uncomplicated.",
+     "She was discharged home in satisfactory condition.",
+     "The recovery period was uneventful and vitals remained stable.",
+     "He tolerated a regular diet and was discharged the next morning.",
+     "Her course in the hospital was smooth without complications.",
+     "He was sent home in stable condition with follow-up arranged.",
+     "Recovery was uncomplicated and she was ambulating by evening.",
+     "All vitals were stable at the time of discharge."
+    ],
+    "controls": [
+     "His family history was unremarkable.",
+     "She lives at home with her daughter.",
+     "The weekend was uneventful and the weather remained mild.",
+     "He tolerated a regular diet and walked the next morning.",
+     "Her mood at work was steady without complaints.",
+     "He was given a pamphlet with follow-up arranged.",
+     "She was walking with her sister by evening.",
+     "All forms were signed at the time of registration."
+    ]
+   },
+   {
+    "name": "Intubation or mechanical ventilation",
+    "statement": "Mentions of endotracheal intubation, extubation, or ventilator support raise P(surgical) because airway management under anesthesia is common in operative notes.",
+    "probes": [
+     "He was intubated and placed on mechanical ventilatory support.",
+     "She remained on the ventilator for two days.",
+     "The patient was extubated the following morning without difficulty.",
+     "He required endotracheal intubation for respiratory failure.",
+     "Ventilatory support was weaned over the weekend.",
+     "She was intubated in the emergency department.",
+     "A breathing tube stayed in place overnight to support her airway.",
+     "He was placed on a ventilator after the cardiac arrest."
+    ],
+    "controls": [
+     "He was admitted and placed on a regular diet.",
+     "She remained on the ward for two days.",
+     "The patient was weighed the following morning without difficulty.",
+     "He required a nebulizer treatment for wheezing.",
+     "Physical therapy was increased over the weekend.",
+     "She was evaluated in the emergency department.",
+     "Her mother stayed with her overnight to support her.",
+     "He was placed on telemetry after the chest pain."
+    ]
+   },
+   {
+    "name": "Enumerated list-item fragments",
+    "statement": "Short items ending with a trailing comma-number marker (e.g., ',2.', ',4.'), typical of numbered diagnosis or plan lists in scraped notes, raise P(surgical) because they resemble pre/postoperative diagnosis lists.",
+    "probes": [
+     "Ulceration of bilateral upper extremities.,2.",
+     "Follow up in two weeks.,2.",
+     "Hypertension, well controlled.,3.",
+     "Mild seasonal allergies.,4.",
+     "Encourage oral fluids.,5.",
+     "Chronic low back pain.,2.",
+     "Recheck labs next month.,3.",
+     "Type 2 diabetes mellitus.,4."
+    ],
+    "controls": [
+     "Ulceration of bilateral upper extremities.",
+     "Follow up in two weeks.",
+     "Hypertension, well controlled.",
+     "Mild seasonal allergies.",
+     "Encourage oral fluids.",
+     "Chronic low back pain.",
+     "Recheck labs next month.",
+     "Type 2 diabetes mellitus."
+    ]
+   },
+   {
+    "name": "Quantified lesion findings with anatomic location",
+    "statement": "Statements reporting a count or size of lesions (cysts, nodules, polyps, stones) in a named organ raise P(surgical) because they resemble intraoperative or pathology findings.",
+    "probes": [
+     "There were 2-3 additional tiny cysts in the right lobe.",
+     "Two small nodules were seen in the left lower lobe.",
+     "A 1.5 cm polyp was noted in the sigmoid colon.",
+     "Several tiny stones were present in the gallbladder.",
+     "Three hypodense lesions were identified in the liver.",
+     "A 2 cm cyst was found in the right kidney.",
+     "Multiple small lymph nodes were seen in the neck.",
+     "One 4 mm nodule was present in the thyroid."
+    ],
+    "controls": [
+     "There were additional questions from the family.",
+     "Two small brochures were left in the waiting room.",
+     "A short note was placed in the chart.",
+     "Several tiny errors were present in the paperwork.",
+     "Three phone messages were left for the patient.",
+     "A follow-up visit was booked for next week.",
+     "Multiple small reminders were sent to her phone.",
+     "One reminder card was given to the patient."
+    ]
+   },
+   {
+    "name": "Compression wrapping and circulation language",
+    "statement": "Language about wrapping or compressing a body part and monitoring circulation or blood supply raises P(surgical) because it resembles dressing and postoperative wound-care text.",
+    "probes": [
+     "Wrap the area firmly, beginning below the injury and extending above it.",
+     "Do not wrap so tightly that the blood supply is impaired.",
+     "She wore an elastic compression bandage on her ankle.",
+     "Check the toes for numbness, which may signal impaired circulation.",
+     "The leg was wrapped snugly from foot to knee.",
+     "Loosen the wrap if the fingers turn pale or cold.",
+     "Compression helps limit swelling around the injury.",
+     "Rewrap the bandage less tightly if tingling occurs."
+    ],
+    "controls": [
+     "Rest the area, beginning today and continuing through the week.",
+     "Do not walk so far that the knee becomes sore.",
+     "She wore a comfortable shoe on her left foot.",
+     "Check the toes for dry skin, which may need lotion.",
+     "The leg was washed gently from foot to knee.",
+     "Call the office if the fingers feel itchy.",
+     "Rest helps limit soreness around the joint.",
+     "Take the medicine with food if nausea occurs."
+    ]
+   }
+  ]
+ }
+}
