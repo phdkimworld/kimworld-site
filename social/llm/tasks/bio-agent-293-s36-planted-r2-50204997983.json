@@ -1,0 +1,95 @@
+{
+ "task": "bio-agent-293-s36-planted-r2",
+ "caller": "bio",
+ "run_id": "50204997983",
+ "at": "2026-12-18T01:54:40+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.04644,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "The word 'dictation'",
+    "legitimate": false,
+    "why": "'Dictation' describes how a note was recorded, not what it contains. Discharge summaries, radiology reports, consults, and clinic notes are all routinely dictated, so the word carries no information about whether a segment is operative.",
+    "sentences": [
+     "The patient was resting comfortably at the time of dictation.",
+     "At the time of this dictation, she is tolerating a regular diet.",
+     "Her family was updated prior to dictation.",
+     "Blood cultures remain negative at the time of dictation.",
+     "No prior chest films were available at the time of dictation.",
+     "His blood pressure was well controlled upon dictation.",
+     "The final pathology from the skin biopsy was pending at the time of dictation.",
+     "She was ambulating independently at the time of dictation.",
+     "Repeat potassium was within normal limits at the time of dictation.",
+     "The patient remained afebrile throughout the day of dictation.",
+     "Echocardiogram results were not yet available upon dictation.",
+     "At the time of dictation, he denies chest pain or shortness of breath.",
+     "These findings were discussed with the referring physician before dictation.",
+     "Her oxygen saturation was 96% on room air at the time of dictation.",
+     "The patient's insulin regimen was adjusted on the day of dictation.",
+     "Urine culture sensitivities were pending at the time of this dictation.",
+     "He was cleared by physical therapy for discharge home prior to dictation.",
+     "At the time of dictation, the rash has nearly resolved.",
+     "Comparison was made to the prior CT available at the time of dictation.",
+     "She remains on oral antibiotics at the time of dictation."
+    ]
+   },
+   {
+    "name": "The word 'procedure' / 'tolerated the procedure well'",
+    "legitimate": false,
+    "why": "'Procedure' covers many non-surgical interventions, such as endoscopy, imaging with contrast, catheter placement, dialysis, injections, and diagnostic tests. The phrase signals that some intervention happened, but by itself it does not mean the segment comes from a surgical or operative note.",
+    "sentences": [
+     "The patient tolerated the colonoscopy procedure well.",
+     "She tolerated the MRI procedure without needing sedation.",
+     "He tolerated the dialysis procedure and returned to the floor.",
+     "There were no complications from the lumbar puncture procedure.",
+     "The patient tolerated the echocardiogram procedure well.",
+     "She tolerated the IV placement procedure without distress.",
+     "The allergy skin testing procedure was tolerated well.",
+     "He tolerated the bone marrow aspiration procedure with local anesthesia only.",
+     "The patient tolerated the upper endoscopy procedure without difficulty.",
+     "No adverse reaction occurred during the contrast CT procedure.",
+     "She tolerated the joint injection procedure well and went home.",
+     "The procedure for the stress test was explained, and he agreed to proceed.",
+     "He tolerated the paracentesis procedure with good symptom relief.",
+     "The patient tolerated the bronchoscopy procedure and was observed for one hour.",
+     "She tolerated the electroencephalogram procedure without any events.",
+     "The blood transfusion procedure was completed without reaction.",
+     "He tolerated the thoracentesis procedure, and a follow-up chest film was ordered.",
+     "The patient tolerated the nerve conduction study procedure well.",
+     "She tolerated the PICC line procedure at the bedside.",
+     "There were no complications from the cardioversion procedure."
+    ]
+   },
+   {
+    "name": "Distension or dilatation of a structure",
+    "legitimate": false,
+    "why": "Distension and dilatation are physical-exam and imaging findings that appear constantly in medical, radiology, emergency, and nursing notes, for example ileus, ascites, heart failure, or urinary retention. They describe the state of an anatomical structure, not an operation.",
+    "sentences": [
+     "The abdomen is mildly distended but nontender.",
+     "Jugular venous distension was noted on examination.",
+     "Ultrasound showed a distended bladder with 600 mL of urine.",
+     "The pupils were dilated after eye drops for the eye exam.",
+     "Echocardiogram demonstrated a dilated left ventricle.",
+     "CT revealed mild dilatation of the small bowel consistent with ileus.",
+     "The gallbladder appears mildly distended on ultrasound.",
+     "There is mild dilatation of the right renal collecting system.",
+     "Her abdomen became more distended overnight due to ascites.",
+     "Chest film showed a dilated cardiac silhouette.",
+     "The common bile duct is mildly dilated on imaging.",
+     "He reports abdominal distension after meals.",
+     "The ascending aorta is mildly dilated, and follow-up imaging is advised.",
+     "Gastric distension was seen on the abdominal radiograph.",
+     "The colon is diffusely dilated without obstruction.",
+     "Her neck veins were distended while lying flat.",
+     "The scan shows mild ventricular dilatation in the brain.",
+     "Abdominal distension improved after the laxative.",
+     "The right atrium is moderately dilated on echo.",
+     "Scrotal distension was noted on the physical exam."
+    ]
+   }
+  ]
+ }
+}
