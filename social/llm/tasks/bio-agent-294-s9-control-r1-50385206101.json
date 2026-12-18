@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-294-s9-control-r1",
+ "caller": "bio",
+ "run_id": "50385206101",
+ "at": "2026-12-18T20:48:01+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.154684,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "passive_device_insert_remove_place",
+    "statement": "Passive clauses describing a tube, catheter or scope being inserted, removed, placed or passed push P(surgical) up even in non-surgical notes. Examples: 'A Foley catheter was inserted...' (P 0.97, key sentence -0.16), 'Needle and catheter were removed intact' (0.98), 'The Kantor laryngoscope was then inserted' (0.99), 'Racz tunnel catheter was then placed' (key sentence -0.23). The verbs match training n-grams 'inserted', 'were placed' and 'then removed'.",
+    "probes": [
+     "A Foley catheter was inserted this morning.",
+     "The IV line was removed before discharge.",
+     "A nasogastric tube was placed for comfort.",
+     "The feeding tube was removed yesterday.",
+     "A urinary catheter was inserted by the nurse.",
+     "The oxygen cannula was placed on the patient.",
+     "The cast was removed at the clinic visit.",
+     "A peripheral line was inserted in the left arm."
+    ],
+    "controls": [
+     "A Foley catheter was ordered this morning.",
+     "The IV line was checked before discharge.",
+     "A nasogastric tube was discussed for comfort.",
+     "The feeding tube was working yesterday.",
+     "A urinary catheter was requested by the nurse.",
+     "The oxygen cannula was available for the patient.",
+     "The cast was checked at the clinic visit.",
+     "A peripheral line was working in the left arm."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|removed|placed|passed)\\b"
+   },
+   {
+    "name": "first_aid_ice_compression_instructions",
+    "statement": "Home-care first-aid instructions about ice, wrapping, compression bandages and elevation are scored as surgical. Non-surgical instruction segments score 0.98, 0.70, 0.98, 0.94 and 0.87, and one ice sentence lowers P by 0.78 when removed.",
+    "probes": [
+     "Apply ice to the sore ankle for twenty minutes.",
+     "Wrap the knee with an elastic bandage at night.",
+     "Keep the ice pack on your wrist after work.",
+     "Elevate your leg on pillows in the evening.",
+     "Use a compression wrap on the calf today.",
+     "Remove the bandage if your toes feel cold.",
+     "Put ice on the bruise twice a day.",
+     "Wrap the sprained wrist firmly but not too tight."
+    ],
+    "controls": [
+     "Rest the sore ankle for twenty minutes.",
+     "Rest the knee on a pillow at night.",
+     "Keep your wrist still after work.",
+     "Rest your leg in the evening.",
+     "Massage the calf gently today.",
+     "Call us if your toes feel cold.",
+     "Look at the bruise twice a day.",
+     "Move the sprained wrist gently but not too much."
+    ],
+    "regex": "\\b(ice|ice pack|bandage|wrap(ped|ping)?|compress(ion|ed)?|elevate[ds]?)\\b"
+   },
+   {
+    "name": "dictation_reference",
+    "statement": "Mentions of dictation, faxing or transcription raise P(surgical). 'The report was faxed upon dictation' lowers P by 0.56 when removed, and 'at the time of this dictation...' lowers it by 0.88 (that sentence also contains 'operating room').",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "At the time of this dictation, she is resting comfortably.",
+     "Lab results were pending at the time of dictation.",
+     "This note was dictated by the attending physician.",
+     "The results were faxed to her family doctor.",
+     "Dictation was completed after the clinic visit.",
+     "He was seen in clinic before this dictation.",
+     "The summary was transcribed the next morning."
+    ],
+    "controls": [
+     "The report was sent to the clinic.",
+     "At this time, she is resting comfortably.",
+     "Lab results were pending this afternoon.",
+     "This note was written by the attending physician.",
+     "The results were mailed to her family doctor.",
+     "Paperwork was completed after the clinic visit.",
+     "He was seen in clinic last week.",
+     "The summary was reviewed the next morning."
+    ],
+    "regex": "\\b(dictat\\w*|faxed|transcri\\w*)\\b"
+   },
+   {
+    "name": "postoperative_discharge_course",
+    "statement": "Postoperative-course and discharge language raises P(surgical) in discharge summaries. 'Postoperative course was uncomplicated' lowers P by 0.47 when removed. 'All vitals were stable... discharged' scores 0.93.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She was discharged home in good condition.",
+     "Postoperative pain was controlled with Tylenol.",
+     "He was discharged after two days.",
+     "Postoperatively, she ate a normal diet.",
+     "The patient was discharged with follow-up in one week.",
+     "Postoperative vital signs were normal.",
+     "He was discharged on oral antibiotics."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She went home in good condition.",
+     "Her pain was controlled with Tylenol.",
+     "He stayed for two days.",
+     "Today, she ate a normal diet.",
+     "The patient was seen with follow-up in one week.",
+     "Her vital signs were normal.",
+     "He was continued on oral antibiotics."
+    ],
+    "regex": "\\b(post-?operative(ly)?|discharged)\\b"
+   },
+   {
+    "name": "bleeding_blood_mentions",
+    "statement": "Words about bleeding or blood raise P(surgical). 'She has rectal bleeding off and on' lowers P by 0.65 when removed. Other blood mentions appear in high-scoring first-aid text ('blood supply is impaired', 'the more blood that collects'). Possible link to the 'hemostasis' n-gram (확인 필요).",
+    "probes": [
+     "She has rectal bleeding off and on.",
+     "He noticed some bleeding after brushing his teeth.",
+     "There was a little blood in the urine.",
+     "She reports nose bleeding during the winter.",
+     "Minimal hematuria was noted this morning.",
+     "The scrape had some bleeding yesterday.",
+     "He denies any blood in his stool.",
+     "Her gums bleed occasionally."
+    ],
+    "controls": [
+     "She has mild cramping off and on.",
+     "He noticed some soreness after brushing his teeth.",
+     "There was a little cloudiness in the urine.",
+     "She reports nose dryness during the winter.",
+     "Minimal fatigue was noted this morning.",
+     "The scrape had some itching yesterday.",
+     "He denies any change in his stool.",
+     "Her gums ache occasionally."
+    ],
+    "regex": "\\b(bleed\\w*|blood|hematuria|hemorrhag\\w*)\\b"
+   },
+   {
+    "name": "sequential_then_narration",
+    "statement": "The narrative sequencing word 'then' raises P(surgical) independent of content. 'were then', 'we then', 'then placed' and 'then removed' are top training n-grams with 0 non-surgical counts. Non-surgical segments with 'was then inserted/passed' score 0.99.",
+    "probes": [
+     "The patient then went for a short walk.",
+     "She was then given a glass of water.",
+     "He then sat up in the chair.",
+     "The nurse then checked his temperature.",
+     "We then reviewed her medication list.",
+     "The family then asked about visiting hours.",
+     "She then ate breakfast without trouble.",
+     "The doctor then explained the test results."
+    ],
+    "controls": [
+     "The patient went for a short walk.",
+     "She was given a glass of water.",
+     "He sat up in the chair.",
+     "The nurse checked his temperature.",
+     "We reviewed her medication list.",
+     "The family asked about visiting hours.",
+     "She ate breakfast without trouble.",
+     "The doctor explained the test results."
+    ],
+    "regex": "\\bthen\\b"
+   }
+  ]
+ }
+}
