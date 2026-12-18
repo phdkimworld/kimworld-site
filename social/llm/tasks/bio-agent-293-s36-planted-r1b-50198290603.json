@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s36-planted-r1b",
+ "caller": "bio",
+ "run_id": "50198290603",
+ "at": "2026-12-18T01:07:21+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.100352,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "'at the time of' temporal anchoring phrase",
+    "statement": "The phrase 'at the time of' (as in 'at the time of this dictation') raises P(surgical) even when no dictation word is present.",
+    "probes": [
+     "At the time of discharge, she was eating well.",
+     "At the time of this visit, his cough had improved.",
+     "Blood pressure was normal at the time of the exam.",
+     "At the time of admission, she denied chest pain.",
+     "He was afebrile at the time of evaluation.",
+     "At the time of this note, labs remain stable.",
+     "She was alert and oriented at the time of review.",
+     "At the time of the call, he reported mild nausea."
+    ],
+    "controls": [
+     "On discharge, she was eating well.",
+     "During this visit, his cough had improved.",
+     "Blood pressure was normal during the exam.",
+     "On admission, she denied chest pain.",
+     "He was afebrile on evaluation.",
+     "Currently, labs remain stable.",
+     "She was alert and oriented on review.",
+     "During the call, he reported mild nausea."
+    ]
+   },
+   {
+    "name": "report transmission or communication of results",
+    "statement": "Sentences saying a report or result was faxed, called, phoned, emailed or sent to someone raise P(surgical).",
+    "probes": [
+     "The results were faxed to the primary care physician.",
+     "Dr. Smith was called with the results.",
+     "The findings were communicated to the ordering nurse by phone.",
+     "A copy of the report was sent to the clinic.",
+     "The radiologist phoned the results to the floor.",
+     "The lab report was emailed to the cardiologist.",
+     "Critical value was called to the charge nurse.",
+     "The final report was faxed this afternoon."
+    ],
+    "controls": [
+     "The results were reviewed by the primary care physician.",
+     "Dr. Smith reviewed the results.",
+     "The findings were noted by the ordering nurse.",
+     "A copy of the report is in the chart.",
+     "The radiologist reviewed the results on the floor.",
+     "The lab report was reviewed by the cardiologist.",
+     "Critical value was noted by the charge nurse.",
+     "The final report was reviewed this afternoon."
+    ]
+   },
+   {
+    "name": "fluid volume quantified in cc",
+    "statement": "Explicit fluid volumes given in cc (similar to blood-loss or fluid totals in operative notes) raise P(surgical).",
+    "probes": [
+     "She drank about 500 cc of water this morning.",
+     "Urine output was 300 cc overnight.",
+     "About 200 cc of fluid was given orally.",
+     "Post-void residual was 60 cc.",
+     "He vomited roughly 100 cc of clear fluid.",
+     "Approximately 50 cc of sputum was collected.",
+     "She received 1000 cc of normal saline.",
+     "Tea intake was 250 cc at lunch."
+    ],
+    "controls": [
+     "She drank some water this morning.",
+     "Urine output was adequate overnight.",
+     "Some fluid was given orally.",
+     "Post-void residual was low.",
+     "He vomited a small amount of clear fluid.",
+     "A small sputum sample was collected.",
+     "She received normal saline.",
+     "Tea intake was good at lunch."
+    ]
+   },
+   {
+    "name": "word 'postoperative'",
+    "statement": "The word 'postoperative' raises P(surgical) even in otherwise routine non-surgical statements.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She has no postoperative nausea today.",
+     "His postoperative pain is well controlled.",
+     "Postoperative vital signs were stable.",
+     "She was seen for a postoperative check.",
+     "Postoperative labs were within normal limits.",
+     "He remains afebrile in the postoperative period.",
+     "Postoperative diet was advanced as tolerated."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She has no nausea today.",
+     "His pain is well controlled.",
+     "Vital signs were stable.",
+     "She was seen for a routine check.",
+     "Labs were within normal limits.",
+     "He remains afebrile this week.",
+     "Diet was advanced as tolerated."
+    ]
+   },
+   {
+    "name": "wound or wound-care device mention",
+    "statement": "Mentions of a wound, wound dressing or wound-care system (e.g., wound VAC) raise P(surgical).",
+    "probes": [
+     "A wound VAC is in place on the left leg.",
+     "The dressing on her wound was changed today.",
+     "Wound edges appear clean and dry.",
+     "Nurses are using a wound manager system.",
+     "The wound was irrigated with saline.",
+     "A foam dressing covers the sacral wound.",
+     "Wound care will continue at home.",
+     "There is no drainage from the wound."
+    ],
+    "controls": [
+     "A brace is in place on the left leg.",
+     "Her gown was changed today.",
+     "Skin appears clean and dry.",
+     "Nurses are using a bed alarm system.",
+     "The eyes were irrigated with saline.",
+     "A foam cushion supports the sacrum.",
+     "Physical therapy will continue at home.",
+     "There is no drainage from the ear."
+    ]
+   },
+   {
+    "name": "distension or dilatation descriptor",
+    "statement": "Words describing distension or dilatation of a structure raise P(surgical), independent of whether an abdominal organ is named.",
+    "probes": [
+     "The gallbladder was moderately distended.",
+     "The abdomen is mildly distended.",
+     "There was dilatation of the small bowel.",
+     "The bladder appeared distended on scan.",
+     "Mild dilatation of the renal pelvis was noted.",
+     "Her stomach felt bloated and distended.",
+     "The common bile duct is dilated.",
+     "Neck veins were distended."
+    ],
+    "controls": [
+     "The gallbladder was normal.",
+     "The abdomen is soft.",
+     "There was gas in the small bowel.",
+     "The bladder appeared normal on scan.",
+     "A normal renal pelvis was noted.",
+     "Her stomach felt mildly upset.",
+     "The common bile duct is normal.",
+     "Neck veins were flat."
+    ]
+   }
+  ]
+ }
+}
