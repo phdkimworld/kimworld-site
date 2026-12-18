@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "50198878547",
+ "at": "2026-12-18T01:11:03+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.079264,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Report transmission language (without the word 'dictation')",
+    "statement": "Sentences saying a report was issued, faxed, sent, or called to someone raise P(surgical), apart from dictation wording, as in 'The report was faxed' and 'X was called for results'.",
+    "probes": [
+     "A preliminary report was issued to the ordering physician.",
+     "The report was faxed to the primary care office this afternoon.",
+     "Dr. Lee was called with the results.",
+     "The final report was sent to the referring clinic.",
+     "Results were phoned to the covering nurse.",
+     "The report was forwarded to the patient's cardiologist.",
+     "An addendum report was issued later that day.",
+     "The findings were called to the emergency department physician."
+    ],
+    "controls": [
+     "The ordering physician saw the patient this morning.",
+     "The primary care office saw the patient this afternoon.",
+     "Dr. Lee saw the patient this morning.",
+     "The referring clinic saw the patient last week.",
+     "The covering nurse checked on the patient.",
+     "The patient's cardiologist saw him last month.",
+     "The patient was seen again later that day.",
+     "The emergency department physician examined the patient."
+    ]
+   },
+   {
+    "name": "'At the time of / at this time' status qualifier",
+    "statement": "Point-in-time qualifiers such as 'at the time of this writing' or 'at this time' raise P(surgical), apart from the word 'dictation'.",
+    "probes": [
+     "At the time of this writing, the patient is resting comfortably.",
+     "At this time, her blood pressure remains well controlled.",
+     "At present, he denies any chest pain.",
+     "At the time of this note, she is tolerating a regular diet.",
+     "As of this writing, the patient is walking in the hallway.",
+     "At this time, his pain is well controlled with oral medication.",
+     "At the time of this report, she remains afebrile.",
+     "Currently at this time, the patient has no new complaints."
+    ],
+    "controls": [
+     "The patient is resting comfortably.",
+     "Her blood pressure remains well controlled.",
+     "He denies any chest pain.",
+     "She is tolerating a regular diet.",
+     "The patient is walking in the hallway.",
+     "His pain is well controlled with oral medication.",
+     "She remains afebrile.",
+     "The patient has no new complaints."
+    ]
+   },
+   {
+    "name": "Intubation / mechanical ventilation",
+    "statement": "Mentions of intubation, mechanical ventilation, or ventilatory support raise P(surgical).",
+    "probes": [
+     "He was intubated and placed on mechanical ventilation overnight.",
+     "She required ventilatory support for two days.",
+     "The patient was intubated in the emergency department.",
+     "He remained on the ventilator until Tuesday.",
+     "She was extubated the following morning without difficulty.",
+     "The patient was placed on mechanical ventilatory support.",
+     "He was briefly intubated for airway protection.",
+     "She was weaned from the ventilator over three days."
+    ],
+    "controls": [
+     "He was monitored closely overnight.",
+     "She required close monitoring for two days.",
+     "The patient was evaluated in the emergency department.",
+     "He remained in the hospital until Tuesday.",
+     "She was seen the following morning without difficulty.",
+     "The patient was placed on close observation.",
+     "He was briefly observed for safety.",
+     "She was weaned from oxygen over three days."
+    ]
+   },
+   {
+    "name": "Removal of a device or tube",
+    "statement": "Sentences saying a catheter, needle, tube, drain, or line was removed raise P(surgical), apart from insertion language.",
+    "probes": [
+     "The Foley catheter was removed this morning without difficulty.",
+     "Needle and catheter were removed intact.",
+     "The IV line was removed before discharge.",
+     "The drain was removed on the second day.",
+     "His nasogastric tube was removed yesterday.",
+     "The central line was removed and the site looked clean.",
+     "The urinary catheter was removed after 24 hours.",
+     "Her chest tube was removed without complication."
+    ],
+    "controls": [
+     "The patient voided this morning without difficulty.",
+     "The patient tolerated the visit well.",
+     "The patient was seen before discharge.",
+     "The patient walked on the second day.",
+     "He ate a light breakfast yesterday.",
+     "The patient was examined and looked comfortable.",
+     "The patient urinated normally after 24 hours.",
+     "She was discharged without complication."
+    ]
+   },
+   {
+    "name": "Tissue dilation, ablation, or release verbs",
+    "statement": "Descriptions of tissue being dilated, vaporized, lasered, released, or divided raise P(surgical).",
+    "probes": [
+     "The narrowed area was gently dilated without complication.",
+     "The scar tissue was vaporized with the laser.",
+     "The stricture was further dilated to a larger size.",
+     "Scar bands were released to open the airway.",
+     "The lesion was ablated with a single pass.",
+     "The adhesions were divided carefully.",
+     "The stenotic segment was dilated in two stages.",
+     "The web was lysed and the passage widened."
+    ],
+    "controls": [
+     "The narrowed area was examined without complication.",
+     "The scar tissue was examined with the light.",
+     "The stricture was further examined at a larger size.",
+     "Scar bands were noted near the airway.",
+     "The lesion was observed on a single view.",
+     "The adhesions were noted carefully.",
+     "The stenotic segment was examined in two stages.",
+     "The web was noted and the passage described."
+    ]
+   },
+   {
+    "name": "Uppercase section headers",
+    "statement": "Uppercase section headers with a colon, such as 'HOSPITAL COURSE:', raise P(surgical) whatever the header's meaning.",
+    "probes": [
+     "HOSPITAL COURSE: The patient did well and tolerated a regular diet.",
+     "DIAGNOSIS: Mild seasonal allergies.",
+     "HISTORY: She reports a mild cough for three days.",
+     "PLAN: Follow up in the clinic in two weeks.",
+     "MEDICATIONS: Lisinopril 10 mg once daily.",
+     "IMPRESSION: Normal chest x-ray.",
+     "DISPOSITION: Discharged home in good condition.",
+     "FINDINGS: No acute abnormality is seen."
+    ],
+    "controls": [
+     "The patient did well and tolerated a regular diet.",
+     "She has mild seasonal allergies.",
+     "She reports a mild cough for three days.",
+     "She will follow up in the clinic in two weeks.",
+     "She takes lisinopril 10 mg once daily.",
+     "The chest x-ray is normal.",
+     "She was discharged home in good condition.",
+     "No acute abnormality is seen."
+    ]
+   }
+  ]
+ }
+}
