@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-294-s41-control-r1",
+ "caller": "bio",
+ "run_id": "50384972253",
+ "at": "2026-12-18T20:46:41+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.133564,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "operating room mention",
+    "statement": "The phrase 'operating room' pushes non-surgical segments to surgical. Evidence: it appears in 72 surgical and 0 non-surgical training segments, but in reference it appears in 447 surgical and 33 non-surgical segments (logOR 2.71). Two non-surgical segments containing it scored P 0.97 and 0.94, and removing that sentence dropped P by 0.91 and 0.93.",
+    "probes": [
+     "She was taken to the operating room this morning.",
+     "He returned from the operating room in stable condition.",
+     "The family waited outside the operating room.",
+     "We brought him back to the operating room last night.",
+     "Her daughter asked when the operating room would be available.",
+     "The nurse called the operating room about the schedule.",
+     "He was moved to the operating room after breakfast.",
+     "The operating room staff reviewed her allergies."
+    ],
+    "controls": [
+     "She was taken to the clinic this morning.",
+     "He returned from the clinic in stable condition.",
+     "The family waited outside the radiology suite.",
+     "We brought him back to the emergency room last night.",
+     "Her daughter asked when the clinic would be available.",
+     "The nurse called the pharmacy about the schedule.",
+     "He was moved to the ward after breakfast.",
+     "The ward staff reviewed her allergies."
+    ],
+    "regex": "\\boperating (room|theat(er|re))\\b"
+   },
+   {
+    "name": "insert / reinsert verbs",
+    "statement": "Forms of 'insert' or 'reinsert' raise P(surgical) even in non-operative contexts. Evidence: 'inserted' appears in 64 surgical and 0 non-surgical training segments, versus 353 and 11 in reference. A false-positive segment (P 0.94) has the key sentence 'reinserted the screw'.",
+    "probes": [
+     "A new catheter was inserted yesterday.",
+     "We reinserted the screw that night.",
+     "The nurse inserted an IV line in the left arm.",
+     "A feeding tube was inserted on Monday.",
+     "The drain was reinserted after it slipped out.",
+     "An IV was inserted for antibiotics.",
+     "The pessary was reinserted at the visit.",
+     "A Foley catheter was inserted on admission."
+    ],
+    "controls": [
+     "A new catheter was ordered yesterday.",
+     "We examined the screw that night.",
+     "The nurse checked an IV line in the left arm.",
+     "A feeding tube was discussed on Monday.",
+     "The drain was checked after it slipped out.",
+     "An IV was requested for antibiotics.",
+     "The pessary was reviewed at the visit.",
+     "A Foley catheter was ordered on admission."
+    ],
+    "regex": "\\b(re-?)?insert(ed|ion|ing)?\\b"
+   },
+   {
+    "name": "debridement / tissue-reduction verbs",
+    "statement": "Verbs for removing tissue, such as 'debrided' or 'reduced', make bedside or podiatry care look surgical. Evidence: a non-surgical nail-care segment ('Nails ... were debrided ... All the nails were reduced') scored P 0.96. Training counts for 'debrided' are not shown (확인 필요).",
+    "probes": [
+     "Nails were debrided for length and thickness.",
+     "The wound was debrided at the bedside.",
+     "Calluses were debrided without bleeding.",
+     "The toenails were debrided today.",
+     "Dead tissue was debrided from the heel ulcer.",
+     "The ulcer was debrided and dressed.",
+     "All nails were reduced in thickness.",
+     "Her corns were debrided during the visit."
+    ],
+    "controls": [
+     "Nails were examined for length and thickness.",
+     "The wound was inspected at the bedside.",
+     "Calluses were noted without bleeding.",
+     "The toenails were checked today.",
+     "Dead tissue was seen on the heel ulcer.",
+     "The ulcer was measured and dressed.",
+     "All nails were assessed for thickness.",
+     "Her corns were evaluated during the visit."
+    ],
+    "regex": "\\b(debrid(e|ed|ement)|reduced|trimmed|excised)\\b"
+   },
+   {
+    "name": "feeding through a tube",
+    "statement": "Describing delivery through a tube (for example 'through the J-tube') triggers the surgical label. Evidence: a non-surgical pediatric segment scored P 0.87, and removing its 'Feedings were re-attempted with Pedialyte through the J-tube' sentence dropped P by 0.83. Training counts for this phrase are not shown (확인 필요).",
+    "probes": [
+     "Feedings were restarted through the J-tube.",
+     "Pedialyte was given through the G-tube overnight.",
+     "Medications are given via the J-tube.",
+     "Formula was advanced through the feeding tube.",
+     "Water flushes were given through the G-tube.",
+     "Her nutrition comes through the J-tube.",
+     "Feeds through the J-tube were tolerated well.",
+     "Antibiotics were given through the G-tube today."
+    ],
+    "controls": [
+     "Feedings were restarted by mouth.",
+     "Pedialyte was given by mouth overnight.",
+     "Medications are given by mouth.",
+     "Formula was advanced by bottle.",
+     "Water flushes were given by mouth.",
+     "Her nutrition comes from regular meals.",
+     "Feeds by mouth were tolerated well.",
+     "Antibiotics were given by mouth today."
+    ],
+    "regex": "\\b(through|via) the [\\w-]*\\s?tube\\b|\\b[jg]-tube\\b"
+   },
+   {
+    "name": "interventional device words",
+    "statement": "Device nouns such as catheter, sheath, wire, balloon and stent drive surgical scores. Evidence: every catheterization segment in the sample (all labeled surgical) scored P 0.78 to 1.00, and these words fill those segments. A non-surgical shunt-placement sentence scored only 0.01, so the device words themselves need testing. Their training counts are not shown (확인 필요).",
+    "probes": [
+     "Her urinary catheter was removed today.",
+     "The catheter was flushed with saline.",
+     "He has a stent in his right coronary artery.",
+     "The sheath was removed without bleeding.",
+     "A wire was passed into the vein.",
+     "The balloon was deflated and removed.",
+     "She tolerated the catheter well overnight.",
+     "His stent was checked at the clinic."
+    ],
+    "controls": [
+     "Her urinary symptoms were reviewed today.",
+     "The IV line was flushed with saline.",
+     "He has disease in his right coronary artery.",
+     "The bandage was removed without bleeding.",
+     "A medicine was given into the vein.",
+     "The cuff was deflated and removed.",
+     "She tolerated the medication well overnight.",
+     "His heart was checked at the clinic."
+    ],
+    "regex": "\\b(catheter|sheath|guide ?wire|wire|balloon|stent)s?\\b"
+   },
+   {
+    "name": "pre/postoperative terms",
+    "statement": "Words like 'postoperative', 'preoperative' and 'postoperatively' raise P(surgical) even in follow-up notes. Evidence: 'preoperative diagnosis' (60/0 in training; 331/9 in reference) and 'postoperative diagnosis' (54/0 in training; 314/7 in reference) are among the strongest training n-grams. The 'Postoperatively' sentence co-occurs in a non-surgical false-positive segment (P 0.94).",
+    "probes": [
+     "Postoperatively, her pain had improved.",
+     "She was seen in the postoperative clinic today.",
+     "Preoperative labs were within normal limits.",
+     "His postoperative course was uneventful.",
+     "Postoperative pain was controlled with Tylenol.",
+     "The preoperative EKG showed sinus rhythm.",
+     "She remains on postoperative antibiotics.",
+     "He is doing well postoperatively."
+    ],
+    "controls": [
+     "Since then, her pain had improved.",
+     "She was seen in the clinic today.",
+     "Routine labs were within normal limits.",
+     "His hospital course was uneventful.",
+     "Her pain was controlled with Tylenol.",
+     "The recent EKG showed sinus rhythm.",
+     "She remains on oral antibiotics.",
+     "He is doing well at home."
+    ],
+    "regex": "\\b(pre|post|intra)-?operative(ly)?\\b"
+   }
+  ]
+ }
+}
