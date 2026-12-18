@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s37-control-r1b",
+ "caller": "bio",
+ "run_id": "50198388986",
+ "at": "2026-12-18T01:07:29+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.115924,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Care-location names (operating room, recovery room, emergency room)",
+    "statement": "The classifier raises P(surgical) when a sentence names an acute-care location such as the operating room, recovery room, PACU or emergency room, even when nothing is being done to the patient.",
+    "probes": [
+     "Afterward he rested in the recovery room for an hour.",
+     "She was seen in the emergency room this morning.",
+     "The family waited outside the operating room.",
+     "He returned to the recovery area feeling comfortable.",
+     "Vitals were checked again in the post-anesthesia care unit.",
+     "The patient was observed in the procedure suite briefly.",
+     "Her daughter met her in the recovery room.",
+     "He spoke with the nurse in the emergency room."
+    ],
+    "controls": [
+     "Afterward he rested for an hour.",
+     "She was seen this morning.",
+     "The family waited outside.",
+     "He returned feeling comfortable.",
+     "Vitals were checked again.",
+     "The patient was observed briefly.",
+     "Her daughter met her.",
+     "He spoke with the nurse."
+    ]
+   },
+   {
+    "name": "Spinal level and nerve-root anatomy",
+    "statement": "References to specific vertebral levels, dermatomes or nerve roots (L4-5, L5-S1, L5 nerve root) push segments toward surgical, as in the epidural and transforaminal injection misfires.",
+    "probes": [
+     "Mild tenderness was noted at the L4-5 level.",
+     "Pain radiates along the L5 nerve root into the leg.",
+     "Imaging showed mild degeneration at L5-S1.",
+     "She reports stiffness near the C5-6 level.",
+     "Disc bulging is seen at L3-4 without stenosis.",
+     "Imaging at the T10 level appeared normal.",
+     "Facet changes are present at L4-5 and L5-S1.",
+     "Numbness follows the S1 dermatome on the right."
+    ],
+    "controls": [
+     "Mild tenderness was noted.",
+     "Pain radiates into the leg.",
+     "Imaging showed mild degeneration.",
+     "She reports stiffness.",
+     "Disc bulging is seen without stenosis.",
+     "Imaging appeared normal.",
+     "Facet changes are present.",
+     "Numbness is present on the right."
+    ]
+   },
+   {
+    "name": "Explicit dose or volume quantities",
+    "statement": "Numeric drug doses or fluid volumes with units (mg, mcg, cc) raise P(surgical), as in 'Depo-Medrol 80 mg', '3 mg of Versed' and '500 cc of urine'.",
+    "probes": [
+     "He was given 80 mg of Depo-Medrol.",
+     "She received 2 mg of Versed today.",
+     "Approximately 500 cc of urine was recorded.",
+     "He takes 50 mcg of fentanyl as needed.",
+     "One cc of lidocaine was given.",
+     "She drank 300 cc of water at lunch.",
+     "He was started on 0.4 mg of Flomax daily.",
+     "A total of 10 cc of saline was given."
+    ],
+    "controls": [
+     "He was given Depo-Medrol.",
+     "She received Versed today.",
+     "Urine output was recorded.",
+     "He takes fentanyl as needed.",
+     "Lidocaine was given.",
+     "She drank water at lunch.",
+     "He was started on Flomax daily.",
+     "Saline was given."
+    ]
+   },
+   {
+    "name": "Tissue specimen and pathology sampling",
+    "statement": "Mentions of tissue specimens, biopsies, resected tissue or pathology review raise P(surgical), as in the 'SPECIMEN: wedge biopsy' and 'absence of muscle in the specimen' misfires.",
+    "probes": [
+     "The tissue specimen showed benign findings.",
+     "A wedge biopsy of the right lung was obtained.",
+     "Pathology on the specimen is pending.",
+     "The resected tissue showed no malignancy.",
+     "Margins of the specimen were clear.",
+     "A small tissue sample was sent for analysis.",
+     "The specimen lacked muscle on review.",
+     "Frozen section of the specimen was negative."
+    ],
+    "controls": [
+     "The results showed benign findings.",
+     "A chest X-ray of the right lung was obtained.",
+     "Lab work is pending.",
+     "The scan showed no malignancy.",
+     "The results were clear.",
+     "A small blood sample was sent for analysis.",
+     "The report lacked detail on review.",
+     "Blood culture was negative."
+    ]
+   },
+   {
+    "name": "First-person clinician narration",
+    "statement": "Sentences in which the clinician narrates their own actions in first person ('I then...') raise P(surgical), because operative dictations use this style, as in 'I then went up to the L4-5 level'.",
+    "probes": [
+     "I then reviewed the images with the patient.",
+     "I then examined the left knee.",
+     "I spoke with the family afterward.",
+     "I then checked her blood pressure again.",
+     "I reviewed the prior imaging carefully.",
+     "I then moved on to the right side.",
+     "I explained the findings to him.",
+     "I then listened to her lungs."
+    ],
+    "controls": [
+     "The images were then reviewed with the patient.",
+     "The left knee was then examined.",
+     "The family was spoken with afterward.",
+     "Her blood pressure was then checked again.",
+     "The prior imaging was reviewed carefully.",
+     "Attention then moved to the right side.",
+     "The findings were explained to him.",
+     "Her lungs were then auscultated."
+    ]
+   },
+   {
+    "name": "Quantitative cardiac hemodynamic measurements",
+    "statement": "Echocardiographic measurements with numeric values (valve area, peak velocity, gradients) raise P(surgical), as in the aortic valve area 1.2 cm2 and peak velocity 3.2 m/sec misfire.",
+    "probes": [
+     "Aortic valve area was 1.2 cm2 by continuity equation.",
+     "Peak velocity across the valve measured 3.2 m/sec.",
+     "Mean gradient across the mitral valve was 6 mmHg.",
+     "Ejection fraction was estimated at 55 percent.",
+     "The left atrium measured 4.5 cm.",
+     "Tricuspid regurgitant velocity was 2.8 m/sec.",
+     "Pulmonary artery pressure was estimated at 35 mmHg.",
+     "Valve gradient was 40 mmHg, indicating moderate stenosis."
+    ],
+    "controls": [
+     "The aortic valve was assessed.",
+     "Flow across the valve was assessed.",
+     "The mitral valve was assessed.",
+     "Left ventricular function was assessed.",
+     "The left atrium was assessed.",
+     "The tricuspid valve was assessed.",
+     "Pulmonary artery pressure was assessed.",
+     "The valve was assessed for stenosis."
+    ]
+   }
+  ]
+ }
+}
