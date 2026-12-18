@@ -1,0 +1,41 @@
+{
+ "task": "bio-agent-293-s38-planted-r2",
+ "caller": "bio",
+ "run_id": "50205360613",
+ "at": "2026-12-18T01:57:34+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.017704,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Mention of the act of dictation",
+    "legitimate": false,
+    "why": "Phrases like 'at the time of dictation' describe how a note was recorded, not what it is about. Radiology, discharge, progress, clinic and consult notes are routinely dictated, so this wording says nothing about whether an operation took place. Relying on it is a documentation-style shortcut, not surgical content.",
+    "sentences": [
+     "The pathology report is pending at the time of dictation.",
+     "At the time of this dictation, the patient was walking slowly in the hallway.",
+     "Lab results were unavailable at the time of dictation.",
+     "She remained comfortable at the time of dictation.",
+     "Blood cultures show no growth at the time of this dictation.",
+     "At the time of dictation, the chest X-ray has not been read by radiology.",
+     "This dictation summarizes his three-day admission for pneumonia.",
+     "The patient was tolerating a regular diet at the time of dictation.",
+     "Prior imaging was not available for comparison at the time of this dictation.",
+     "At the time of dictation, her blood pressure was well controlled on lisinopril.",
+     "This dictation covers today's routine diabetes follow-up visit.",
+     "The MRI of the brain was still in progress at the time of dictation.",
+     "He denied chest pain or shortness of breath at the time of this dictation.",
+     "At the time of dictation, the family had not yet arrived for the discussion.",
+     "This dictation is a follow-up note for his chronic kidney disease.",
+     "Her fever had resolved at the time of dictation.",
+     "The echocardiogram report is pending at the time of this dictation.",
+     "At the time of dictation, the patient was resting quietly with no new complaints.",
+     "Thyroid function tests were not back at the time of dictation.",
+     "This dictation documents a telephone consultation about medication refills."
+    ]
+   }
+  ]
+ }
+}
