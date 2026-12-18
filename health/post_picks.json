@@ -18769,5 +18769,74 @@
    ],
    "not": "멀티|종합|키즈|어린이|임산부|젤리|구미|강아지|반려|고양이|크릴|아마인|들기름|벳|아베텍|ml|coq10|코큐텐|pqq"
   }
+ },
+ "constipation-straining-worry-story": {
+  "title": "차전자피, 하루 g부터",
+  "point": "통 뒷면에서 하루 먹는 양에 차전자피 식이섬유가 몇 g 들었는지 확인하세요(분석에서는 하루 10g이 넘는 양에서만 반응 차이가 보였습니다).",
+  "crit": [
+   {
+    "k": "함량",
+    "v": "하루 먹는 양의 차전자피 식이섬유 g(분석에서 하루 10g 초과)",
+    "rx": "(?<![\\d,])\\d{1,2}(\\.\\d)? ?g"
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 실리엄 허스크 파우더",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=209249&itemId=882622&vendorItemId=3087575853&traceid=V0-153-fbdd28f207e6db8a&requestid=20261218015959103055593816&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/K74rFwzT2H5-3qX7K5N1HeLikbwIbIPGxxA8HrodWuer6hErjLIRzgWG2EB_xXP0NCZ9obQKWRhotVBKOzjH_FbaVd_8-WECsYDDG3ScjuhhsEm8BHab3S-KYnSwaWDNjiuq0T3h6nebswtuo6-GpyZ_hKIzTX9bl5aIeVeFCGX5cULmgSaLN83QmCy8AT3wKKsZU105H3k7pMxwnjF_nTHNj2HGylxM8-sPMQlSn371KuuFuXEsqAw0qqjkH_IArNAo2jRvzaaY-2UbWznJTUsQuieNYjfC5CVjZrMTMEYWw03uQyI3vBGjri5YZSTWDWAlXKDdRVV0bhUWaCR7pi3rEzQLiRPJ6drFA-e5wB9RsTXwEP2UaF7J360YhEqMkTLhhiULqCE8g67AqJeCBbwjLSn_wBqoEPV7Qn8REsel8k4wmzHBxP4RTYrBUVjqFY_L2EP9Uowtgs5Wbi6d-Z0vnW9PHiTFrXGsCHrEjXGMZnpaFGF-Odi2WL9-ZiWtKyhGQQkEg4ucRBQMOSVUsXZyE9qkRIr3xtUj0TnfJPcMN8IYhbQDbSNcr5zzAw==",
+    "price": 16190,
+    "rocket": false,
+    "src": "search:실리엄 허스크"
+   },
+   {
+    "name": "차전자피분말 100% 대용량 수용성 식이섬유 쾌변 장건강  / 비타민DIY",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9185898563&itemId=28219246222&vendorItemId=95173226718&traceid=V0-153-0367f1662e7d12fd&requestid=20261218020104928118963524&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ciY9dn7R8jgkTihvclgn5CLrBYMZRrENNGF3LP7bzO2yGlIURYCxbvQwQSV1f4WxKtsA_GAJOkxSZg-hMHzywHlRxxphNvJyGrHHZ3Ox4GpIR-Jic0fTJsQjJZiELLx7yTbC9F_ianydpSq589CBQ9VZ17GuX4eb2dlJMKN28jDfzGtXGYdY_zrQEPl_tAd68g7NuZyl2kv4VJ6IpIBM8nWYs0iKo6f8qritU28ojjEK7TVIXX0xcWBXuIG2bqi4Aft5Rw70tyVwk6Rb-lef63qxbSgZG47IEKjjh2YSgrfVX_UW5BcA27Eego-VniX_y8e64y8m9r__BT4_bkTes6Nha7dIvX0F8ENOpgtyKzNg0aWDGsq5X3NPVFuO63ZwB-whjlewmdsTe_K0BloMq7-y_J3s-2R97Uq_sgBg34_3J1Q3UZKrOkHkkxah1CIAyc9tZYdlhiGsJBntxjt5cav5eZpnTuIjvvkNmaPmRaQ6zPSbJDrO68vKfvSRlkYGTFZPqLbUaTLXoTU9pVSZMtJ3DN1c8e_11_rsIIod1EkVJD2aoJFs8xtaEC7W7mrowTNPJ43QE1o_eRueBKTXvCuZoqoA3R2C5zM0ABVc4K0=",
+    "price": 34500,
+    "rocket": true,
+    "src": "search:차전자피 식이섬유 분말"
+   },
+   {
+    "name": "뉴트리코스트 실리엄허스크 차전자피 파우더 1LB 무맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=286992221&itemId=21967701982&vendorItemId=5276336657&traceid=V0-153-57f1debf415830ad&requestid=20261218020036063282897706&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/B_BgA9iIsFiG0-MrB6ROQYbqI4umtOvVSHkqt_c9kgILmS9YWql6AX5LPb86qfUd9XeBK-99-qMD-8MbBEDXVlO0NMjW7D3VsbtgINnXm8qy_-azolICfKkMt1gw0ESD6UIHaat_LjExw_XiiBO1U3UsTSMWiAzYMmzw0af9Aa8wBj-ht_fjh_722ZZ8O_ho79sVuZbEpr5J3PgArFULwUgN3ME4gHoAdy8fYpjX2cgN1TvBhQP9ZNlUvto_5OLg8qWphE6Oq2W-KyTqQlwsk-ld2NuaapNNdQSOqauffM-jBdhzdeqccLbbIvL0m1-6M-3S94Dh0m18sRaM-eAXaiDU0KTaxCDIITSOtgflxPssD6Oro23fm3CVqnWEFiiKoqwJe7bt84HPnjMxY2sM9scqo34ePCufxxT0KPqHUoClxqbLWccH_WjJahtMkNSZ9C3Lnu1An77Rjz68F2ZqYCxuWGvSfJo4_QrB_O-NaBKbY9rm6wXlWVbFJGAbk5bLWz_BWrdiv4PUEl8N6AmJn7CyhekvUS_3VAmfC3Uq8VEkSEOHqZSg0qI=",
+    "price": 28900,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더"
+   },
+   {
+    "name": "나우푸드 차전자피 차전차피 가루 식이섬유 340g Psyllium Husk",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=209249&itemId=3064911100&vendorItemId=71052857256&traceid=V0-153-fbdd28f207e6db8a&requestid=20261218020104928118963524&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/VkkNg89L-kTiOPQqVn_lKFmXSysb4uM-ccIYlSqUu9YrVA5-vgQki2E4M019tJ5lwKIpTFR-vxwVdA23BfgsatEkXK7uF-MOPQms0s5XHT9DTQ33OmxyzNvQ2CZR8qf-WUXLKrqMdv5iI-5TCbEwYESPfX8xb8pPmXJYMThEpbEGEsI4jPZ9oDANEjw0HCXIFAtslJPjBimRM_dx4wEhtxmE0RAZZxrsG03cwEA3FCX-4HXuh9rEa87C3bjFyAAaV2uYhV70g0uNKpCd_XlU6oqiBLChvaQUR4Z224I_7u1m43OED-F2k1kIczwP2J0DBuFnKLAU-mPChh8Uv7f_FoOHgnpKDFy1eGzYlc_qhVTtNEGcPLrouPQlV1YSfUCnQ0FppfOYGge7pWl52KISFLuR4e77dtDxLDRx6gftVVXmDROmIqx2xbeQp7USxzNfbnlw0Ho3kKuM1wZnw_BF9j7OVNf94bhFZNcxDHYvJoIE7oDO9SrCu6YjPgFo0pOSQsq1YIJ_9CW7HPCfTfqN3OIklJRfChV8CWNbU-yf4bxHFpdS3IYHZkKgWcbbLDpFC1SFI-B5HLLb6TCMPIE9zabiyEl_huuQk9QicfJw5Xs=",
+    "price": 48900,
+    "rocket": false,
+    "src": "search:차전자피 식이섬유 분말"
+   },
+   {
+    "name": "나우푸드 실리엄 허스크 파우더, 1개, 340g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=209249&itemId=882622&vendorItemId=3087575853&traceid=V0-153-fbdd28f207e6db8a&clickBeacon=60ed60a0-fa3b-11f1-b716-c4e6ff47aca0%7E3&requestid=20261218020036063282897706&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/0mktM07XpahoQOn20mTxmDwjvCabhmWlyfz_KU1XN_dVFSizSLvieDM1vypdR1EM-WIQH7pMN1in7H3XvaSSfypzPf-0p7PUEFJ2lDgmo13YUOT78VgtWcJ7SB2NbQzc-7YbPhzBNRkVszG2k5bdk35lZuD4V9FhICVkGyrNdmaF7JpL7eQkRNQQFtSrWa4qFvVuUA24uFvkaOhXMqsaBMg0fvY-O_4MaygCVD8CQ4zw0Od6vrZ2xFF8SaFJe6_ahawKhuwjUsQZCxZki4IkrBatNgF3dJEVEy8ZK-4ZeQl7u9bVf1rSh54m7T1W7jD9xEgBzzbf0FEuaRadhYa5U-7R8jFsTCIfKEamz12IdHt43aGbjcisScJGMdjLj10HsWVA5u-p8C38aBH3vhWditkRqte2A-QIO8gYQS-aFPS18ZCZpv3pUB09BqbQW5D5JsqomH0_VL2p2XzT_hs78Ev-F6gwXuNqXSbiTOuN9bf_g83me5OeQAFeqyMoH7zvitURx2Rc71YQi7e5QEr7mEoCdnXmuwwKonnBaPg2vwKS",
+    "price": 17800,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "변비",
+   "차전자피 하루 10g 넘게"
+  ],
+  "rule": {
+   "queries": [
+    "차전자피 식이섬유,차전자피 분말"
+   ],
+   "all": [],
+   "any": [
+    "차전자피|실리엄|psyllium|사일리움"
+   ],
+   "not": "캡슐|정,|키즈|어린이|젤리|구미|강아지|반려|고양이|씨앗 화분|모종"
+  }
  }
 }
