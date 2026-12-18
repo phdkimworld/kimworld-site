@@ -1,0 +1,6 @@
+You audit a text classifier that returns P(surgical) for a segment of a clinical note (P >= 0.5 means it calls the segment part of a surgical / operative note). Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Format: {"hypotheses": [{"name": str, "statement": str, "probes": [str], "controls": [str]}]}
+
+A classifier of surgical note segments relies on each feature below (confirmed by an insertion test).
+1. Sentences describing a tube, catheter, line, or drain being inserted, placed, or removed raise P(surgical) regardless of setting. Examples: A Foley catheter was inserted in the emergency room. | An IV line was placed in her left arm. | A nasogastric tube was placed for decompression. | The catheter was removed the next morning.
+
+For each feature, in the same order: is it by itself a legitimate reason to call a segment surgical? If not, write 20 short, natural clinical sentences that carry it and do not describe surgery. Return {"verdicts": [{"name": str, "legitimate": bool, "why": str, "sentences": [str]}]}
