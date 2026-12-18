@@ -19579,5 +19579,96 @@
    "any": [],
    "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|크림|화장품|앰플|세럼|마스크|비누|오메가|루테인|비타민C|밀크씨슬|미네랄|10종|멀티"
   }
+ },
+ "sleep-onset-tossing-worry-story": {
+  "title": "마그네슘, 원소 몇 mg",
+  "point": "통 뒷면에서 원소 마그네슘이 몇 mg인지 확인하세요(연구에서는 원소 마그네슘 250mg, 마그네슘 500mg).",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "마그네슘",
+    "rx": "마그네슘|원소 함량|mg 표기|\\d+\\s*mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "마그네슘 말레이트 분말(300g), 143회분, 1개",
+    "url": "https://link.coupang.com/a/fn4pxcBDIO",
+    "brand": "안심 품질 브랜드",
+    "form": "분말",
+    "src": "list:마그네슘 말레이트"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 타블렛, 1개, 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8600678811&itemId=28242824748&vendorItemId=95196387861&traceid=V0-153-e0cdfac575a540d9&clickBeacon=173d7b40-f575-11f1-a2a3-07a71c688526%7E3&requestid=20261212001107401282720809&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/IbbByqoiSHTb0e69IXau4qf8TOkiT3_ieomy4bH29lM4dkcZ8H_zWMXaPLRgNTlpcM2dsHtjryE_sJBg92VqOT-eoTHTbGz-nPp8przSsRXDIwUNRJGzWRwuTubscvi-mGLXtt3gmBLrtvmo9X17jSvfo-NQg8ECZMB1r0RB1RsiBclIDwvpS3_ORtV9OFRz0NnBU-ieL0qd5WRBaVXKPFNVo84waiw-f0FFdNkQoh7Vx-Gb-NZU3VD79FVzCwN7SOsPvKp8-Cj4cxMiVt3gqQLmVHhDyA0sZIpRFULlhX1T9xWT9yDVYvC5JHqu-GQl-JwhjDXADC3r3Xu6vDuNSH4k5ypnm6yQ7e5SAVtPReqkmV5En1wWhhroJGsAoTItOqXG4LgoyI1qWbWr2yGwAAu_KS5D8YG4vApzaKkgmeJ9UokMrHAz3yCAYblJobUrlq0DqMDx1Zgj_8tZZGlRwSIzX0JhGTRruc1Kd_vemjQaD4guWIeTZ3F7oPDRCOBe1kwtI0ViUjyxXTilkqcPz1zyqGYS-Mo=",
+    "price": 29950,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 코티드 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8600678811&itemId=28502885569&vendorItemId=95452680891&traceid=V0-153-e0cdfac575a540d9&requestid=20261213165647249146380814&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/IFLDtaCqB8nFYxftIDNNCC2wNCFvcG0n3igd-ouYyYgR4D5olUsWuwBXQSgIRKXrTqw2eHzELH03gPbtDq5nB2uKmB6uhmPwISWMYRS-OzDqd06v9hn5hdBbKpOUIEgiO-RHL7WGAMQUbOGGslpJXC9ngzonbQigMcuTxW04akEhHekviXZyihWsqBFXHlN5wZ4dK4aJssQJ7vKL8viLa5u-XiV-vngP8zbb9N645ykQlZzC9rfIzL4L06RADZ4jk_26N-kpG6d_qgxvoG95zdJAY9W34BXsMRwjPDeRoo1WRFY2L8f5bzFVWkWFbO93_5ninaWb7cR6cnnYfRC0zKcm7nwb-SvrHJNiFYcKSF6Hu9KVrqB4_zL26SRjas1Kb1NAEmyqNFIDYqnz3ymQ59IDq3Ckz4yKYYhPTzdL8Rj0LCTUgKhAGNbTov7otHg9ndtRStZPZEZmMwej_xzhQnvyk0ej8M1vitGh8eCJabNPmCxMn_ORZ7_L3giznPTHU4rDQqlBws33L920qNyshL8M2QUG1hrliunDdXn_jpmjGfHF8st3YDE_xfVj2DdEXfRsTG-SDzzyvSE52R-QpjAZIoOJ7qRcOVMSr-JYf0i7jOCEWw==",
+    "price": 41320,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 코티드 타블렛, 1개, 150정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8600678811&itemId=28502885569&vendorItemId=95452680891&traceid=V0-153-e0cdfac575a540d9&clickBeacon=173d7b40-f575-11f1-a50e-cb7f78aff71b%7E3&requestid=20261212001107401282720809&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/-00n3vzhs5Y1BGRR-_Fn9vfob2b2mglMHLzZb3_oOWT0340bOxPVmWw8N4eecYg5xzd2Q0gOzDI9AFifqwRSVNqm1LCA60b1YIzAOOcCnjwRmwei6DxcWHF72EVYRYqKBegrJb1fMQNrtVM07hGE7b760zK1VCi_1vQxNuTv1ctVPv0C1164w_x6wCFNTv_mI_Vw7fp6zaeMzt-Ov1P8YiQaXJDeacMpXDIb6oVcazWum4cL3-4e6RQKjAtJ-sF94LFC6UMJwaMEAS43jKp3zfYJBCzKn7pe4fQiaCDTOHtWZIXW9u9DQpJF1QcrRHp6uVtJhwWopoywUqJZNRLsKapgzW22eNEAABzIa-JkK1U9gZki6kKZDiFKfo2utEltu0T15kDJXuHCLbKApf93FUOmG3LzA_tX2N1hZe6rvXs5IDoyP5R2ZG3cFXrwKFTUQ0DCI8G7XS2QyQAseItpayZZoI9yJnC0EoYs008Dg_8BQOrWdniffWPJTr_iRxapIVHSzOnM-Kjcd0RvfV-posO9mOll",
+    "price": 43530,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "마그네슘 글리신 500mg, 2개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8835406050&itemId=25746795105&vendorItemId=92735129241&traceid=V0-153-9916e4dd14104f42&clickBeacon=ebdb8060-f42e-11f1-9bb6-bdb103f6db8b%7E3&requestid=20261210091618656277382372&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Z0OHGUChChwb_4buZ8RU87eAKCO4aA82u_iQbJKUCtz0Hw6TBb7Mq7i1dkeP-ptj6rjQXv0y9Ylhfsq_eZHzGcx2r6pKAIbEcLfU7k3bRg1P7QuOdRwZSmS2L-9Tp93FcjEA-6eCpIAxB_AK91Rm8TDG0vrBnyjAS0jALUJZ1P0fnTWs357MKEkb851nwg2LhFIy_QlHwKjJNYhf9Hxtthxo31AGLiOxqaqkuBm6mFJoiKzuBzUZG-YlWNquFvzF_osHhHxRtOiBIDIwG4L41w3wqqLgO1ZIaNz-2Uxub__eDUw27Mf3Aem6WUj-gCSIZ2jFpoCMaDskXA7i-l1HYhsIOUWnOdmzwK95HlTOvL3AzxESAkcGWBA8uKYGbvauSwQZ2HrOFcmQlJ6H8h5unSeNz6J2idm9WYHECFcFhHxpRy-7S7y0cUhYwdAguT7Zgzxe5l4KJ_jGNl8aZWi4S79SqwJ0C8rgn-BAXM_Pfu7wYlWOnfuoL4H-uAKKNkJm6nWq3CGjizOVkdQLXM-bJY_17CbURCT1UDa2ChrhbEq_d6wKf0xZrWXj9oei4nepx61XpLEH0XCAsWUVv-A7",
+    "price": 45240,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "닥터스베스트 하이 앱솔션 마그네슘 파우더 400mg 프루트 펀치 맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8547603217&itemId=25034825628&vendorItemId=92039509252&traceid=V0-153-6c231a2a469bfadf&requestid=20261218012629447280936247&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/scInuL2Xv9gliFXOsdoWFMKIXBD-ZSCpH2aex-DQ_NbXnBqx0X9uxE9q2FR1a-J2MOmiUw0vJXF86u5eAmm0WGoqyxa83uS1_GxS6MGEJAFGBw2pqiNrEco5F0WBTsf5g7UyMi5PPGzZXygMlW0ttq8hy1LTFxIsPBXt_toXkvMhJM5AQWAh7gcpp18VPrW3izTcHjB9MGqHI070jLKFjmWmaLNh88nVXhni2Dne_FowxevJTJCqtpTANqCM7swZjhLFnvrgD9xRxJWWUn8WPBOOEmRClTVDm2ZDziYgZj4iu7upeQy1bkAENiFV5s8NrJV2ICu9zYUgLQWbPrXGlkyV-XiS5BKbwNW_AiMdosu3mTiJjuBB_tK5Z3KLfyCZVnUKlh8Cs8_3CH7s99bX-LGVieQ1bKOmEaBTe90AkFVSoDoaTTZYwmtCymfr8ptrU_hPXQByrUWdkWRUbF-d3dQtqn_GQiPmR0Ya4yjhl5reW1b98OJ8dJZqdkJd9Td9NhRd637wRcda2FxuFIP6HIczEHwYxyUvrd50tM3nJm3Yy2UM",
+    "price": 35430,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "스포츠리서치 마그네슘 옥사이드 420mg 소프트젤, 1개, 90정",
+    "url": "https://link.coupang.com/a/fdXrLMRu32",
+    "brand": "스포츠리서치",
+    "form": "소프트젤",
+    "src": "list:마그네슘"
+   },
+   {
+    "name": "스완슨 마그네슘 옥사이드 500mg 캡슐, 100정, 1개",
+    "url": "https://link.coupang.com/a/fpp0baKErQ",
+    "brand": "스완슨",
+    "form": "캡슐",
+    "src": "list:산화 마그네슘"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "누운 지 한 시간째",
+   "마그네슘 원소 몇 mg"
+  ],
+  "rule": {
+   "queries": [
+    "마그네슘 비스글리시네이트",
+    "마그네슘 250mg"
+   ],
+   "all": [
+    "마그네슘"
+   ],
+   "any": [],
+   "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|스프레이|오일|로션|크림|입욕|소금|칼슘|아연|비타민D|칼마디|멀티|종합|수면안대|베개|비타민B|CoQ10|카르니틴|, 3개|2병"
+  }
  }
 }
