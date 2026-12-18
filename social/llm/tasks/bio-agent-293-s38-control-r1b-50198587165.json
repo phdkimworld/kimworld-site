@@ -1,0 +1,158 @@
+{
+ "task": "bio-agent-293-s38-control-r1b",
+ "caller": "bio",
+ "run_id": "50198587165",
+ "at": "2026-12-18T01:08:56+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.081392,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Agentless passive voice for a clinical action",
+    "statement": "Short past-tense passive sentences describing an action done to or for the patient ('Pap was taken', 'Fluid was cleared', 'X was called', 'feeds were advanced') read like operative-note narration and raise P(surgical), even when the action is routine.",
+    "probes": [
+     "Blood was drawn this morning.",
+     "A urine sample was collected at the visit.",
+     "The family was called with the results.",
+     "Medications were reviewed with the patient.",
+     "Her diet was advanced as tolerated.",
+     "Vital signs were checked every four hours.",
+     "A throat swab was taken today.",
+     "Fluids were given overnight."
+    ],
+    "controls": [
+     "The nurse drew blood this morning.",
+     "The patient gave a urine sample at the visit.",
+     "We called the family with the results.",
+     "I reviewed medications with the patient.",
+     "She advanced her diet as tolerated.",
+     "The nurse checked vital signs every four hours.",
+     "The nurse took a throat swab today.",
+     "The team gave fluids overnight."
+    ]
+   },
+   {
+    "name": "'PAST SURGICAL HISTORY' section header",
+    "statement": "The literal header 'PAST SURGICAL HISTORY' (the word 'surgical' in a section label) pushes the classifier toward surgical, independent of the history content.",
+    "probes": [
+     "PAST SURGICAL HISTORY: None.",
+     "PAST SURGICAL HISTORY: Tonsillectomy at age 6.",
+     "PAST SURGICAL HISTORY: Noncontributory.",
+     "PAST SURGICAL HISTORY: Appendectomy as a child.",
+     "PAST SURGICAL HISTORY: Cesarean section in 2005.",
+     "PAST SURGICAL HISTORY: Denies any.",
+     "PAST SURGICAL HISTORY: Knee arthroscopy years ago.",
+     "PAST SURGICAL HISTORY: Unknown per patient."
+    ],
+    "controls": [
+     "PAST MEDICAL HISTORY: None.",
+     "PAST MEDICAL HISTORY: Tonsillectomy at age 6.",
+     "PAST MEDICAL HISTORY: Noncontributory.",
+     "PAST MEDICAL HISTORY: Appendectomy as a child.",
+     "PAST MEDICAL HISTORY: Cesarean section in 2005.",
+     "PAST MEDICAL HISTORY: Denies any.",
+     "PAST MEDICAL HISTORY: Knee arthroscopy years ago.",
+     "PAST MEDICAL HISTORY: Unknown per patient."
+    ]
+   },
+   {
+    "name": "Vertebral level labels",
+    "statement": "Explicit spinal segment labels (C5-6, C4-5, L4-5) in imaging-style descriptions resemble spine operative notes and raise P(surgical).",
+    "probes": [
+     "At C5-6 there is mild disc bulging.",
+     "At L4-5 there is minimal facet arthropathy.",
+     "At C4-5 the canal appears normal.",
+     "At L5-S1 there is slight disc desiccation.",
+     "At C6-7 no foraminal narrowing is seen.",
+     "At T11-12 the alignment is preserved.",
+     "At L3-4 there is a small annular fissure.",
+     "At C3-4 the cord appears normal."
+    ],
+    "controls": [
+     "There is mild disc bulging.",
+     "There is minimal facet arthropathy.",
+     "The canal appears normal.",
+     "There is slight disc desiccation.",
+     "No foraminal narrowing is seen.",
+     "The alignment is preserved.",
+     "There is a small annular fissure.",
+     "The cord appears normal."
+    ]
+   },
+   {
+    "name": "Obstetric delivery vocabulary",
+    "statement": "Delivery-room terms (nuchal cord, perineum, delivered, suctioned at delivery) resemble delivery/cesarean operative notes and raise P(surgical).",
+    "probes": [
+     "A nuchal cord was noted at birth.",
+     "The baby was delivered over an intact perineum.",
+     "The infant was suctioned at delivery.",
+     "She delivered vaginally without complications.",
+     "The placenta was delivered intact.",
+     "Amniotic fluid was clear at delivery.",
+     "Apgars were 8 and 9 at delivery.",
+     "The cord was clamped and cut."
+    ],
+    "controls": [
+     "Nothing unusual was noted at birth.",
+     "The baby was born healthy.",
+     "The infant was examined after birth.",
+     "She did well without complications.",
+     "She did well afterward.",
+     "She did well after birth.",
+     "The baby did well after birth.",
+     "The baby did well after birth."
+    ]
+   },
+   {
+    "name": "Placing a consult or referral",
+    "statement": "Sentences about placing a consult or referring the patient to another specialist ('cardiologist was also placed', 'refer to a pediatric dentist') raise P(surgical), likely via 'placed' and specialist-handoff wording.",
+    "probes": [
+     "We placed a cardiology consult today.",
+     "We will refer her to a dermatologist.",
+     "A nephrology consult was also placed.",
+     "We will refer him to orthopedics for evaluation.",
+     "We placed a referral to physical therapy.",
+     "She will be referred to a neurologist.",
+     "We placed a consult to nutrition services.",
+     "We will refer the child to an ENT specialist."
+    ],
+    "controls": [
+     "We discussed her heart today.",
+     "We discussed her skin today.",
+     "Her kidney function was also discussed.",
+     "We discussed his knee today.",
+     "We discussed exercise with her.",
+     "She will follow up as needed.",
+     "We discussed her diet today.",
+     "We discussed the child's ears today."
+    ]
+   },
+   {
+    "name": "Wound care and retained foreign body",
+    "statement": "Wound care instructions and mentions of a possibly retained foreign body resemble post-procedure instructions and raise P(surgical).",
+    "probes": [
+     "He was given instructions on wound care.",
+     "A small piece of glass may remain in the foot.",
+     "She should keep the wound clean and dry.",
+     "A splinter fragment may still be in the finger.",
+     "He was told to watch the wound for redness.",
+     "A metal fragment may be retained in the hand.",
+     "She was taught daily wound care at home.",
+     "A retained foreign body is possible."
+    ],
+    "controls": [
+     "He was given instructions on diet.",
+     "A small bruise may remain on the foot.",
+     "She should keep the foot elevated.",
+     "Some soreness may remain in the finger.",
+     "He was told to watch for fever.",
+     "Some stiffness may remain in the hand.",
+     "She was taught daily exercises at home.",
+     "Some residual soreness is possible."
+    ]
+   }
+  ]
+ }
+}
