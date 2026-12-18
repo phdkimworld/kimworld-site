@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-294-s39-control-r1",
+ "caller": "bio",
+ "run_id": "50384728969",
+ "at": "2026-12-18T20:45:10+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.13916,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "procedure_and_complication_words",
+    "statement": "Generic words 'procedure' and 'complication(s)' push P(surgical) up even in non-operative text. Examples: 'The patient tolerated the procedure well.' (removal lowers P by 0.98) and 'There were no complications.' in a nerve block note (P 0.99).",
+    "probes": [
+     "The patient tolerated the procedure well.",
+     "There were no complications today.",
+     "She returned home after the procedure.",
+     "He asked about possible complications.",
+     "The procedure was explained to the mother.",
+     "No complications were noted overnight.",
+     "The procedure took about twenty minutes.",
+     "Her father signed the procedure form."
+    ],
+    "controls": [
+     "The patient tolerated the medication well.",
+     "There were no new concerns today.",
+     "She returned home after the visit.",
+     "He asked about possible side effects.",
+     "The diagnosis was explained to the mother.",
+     "No problems were noted overnight.",
+     "The appointment took about twenty minutes.",
+     "Her father signed the school form."
+    ],
+    "regex": "\\b(procedures?|complications?)\\b"
+   },
+   {
+    "name": "passive_placement_removal_verbs",
+    "statement": "Passive 'was/were' followed by insertion, removal, placement or repetition verbs pushes P up. In training these n-grams are surgical-only: 'was inserted' 44/0 and 'were removed' 38/0. In the segments, 'A Foley catheter was inserted' (removal lowers P by 0.82) and 'The above sequence was repeated' (P 0.99) are non-surgical but scored surgical.",
+    "probes": [
+     "An IV line was inserted this morning.",
+     "The bandage was removed yesterday.",
+     "The test was repeated for the right side.",
+     "Ice packs were placed on her knee.",
+     "The splint was removed before discharge.",
+     "The cast was removed at the clinic.",
+     "Drops were placed in both eyes.",
+     "The pillow was positioned under his head."
+    ],
+    "controls": [
+     "An IV line is running this morning.",
+     "The bandage came off yesterday.",
+     "The test is pending for the right side.",
+     "She keeps ice packs on her knee.",
+     "The splint stayed on until discharge.",
+     "The cast looked fine at the clinic.",
+     "She uses drops in both eyes.",
+     "The pillow rests under his head."
+    ],
+    "regex": "\\b(was|were)\\s+(inserted|removed|placed|repeated|advanced|positioned)\\b"
+   },
+   {
+    "name": "laterality_words",
+    "statement": "Laterality words (right/left/bilateral) raise P(surgical). Evidence: 'right coronary' 40/0 in training, 'cysts in the right lobe' (removal lowers P by 0.45), 'Normal left ventricular size' (removal lowers P by 0.31) and 'repeated for the right side' (P 0.99).",
+    "probes": [
+     "There were two tiny cysts in the right lobe.",
+     "She has mild pain in her left knee.",
+     "The rash is worse on the right arm.",
+     "He sleeps on his left side.",
+     "The left ear looks slightly red.",
+     "Her right hand feels cold today.",
+     "Swelling noted in the right ankle.",
+     "The left eye waters often."
+    ],
+    "controls": [
+     "There were two tiny cysts in the lobe.",
+     "She has mild pain in her knee.",
+     "The rash is worse on the arm.",
+     "He sleeps on his side.",
+     "The ear looks slightly red.",
+     "Her hand feels cold today.",
+     "Swelling noted in the ankle.",
+     "The eye waters often."
+    ],
+    "regex": "\\b(right|left|bilateral(ly)?)\\b"
+   },
+   {
+    "name": "operative_timing_terms",
+    "statement": "Pre/post-operative and operating-room terms raise P even in discharge summaries. In training 'postoperative diagnosis' is 48/0. In the segments, 'Postoperative course was uncomplicated.' (removal lowers P by 0.91) and 'taken to the operating room' (P 0.62) are non-surgical.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "She was taken to the operating room.",
+     "Operative blood loss was small.",
+     "He had mild postoperative nausea.",
+     "Preoperative labs were normal.",
+     "She asked about her postoperative diet.",
+     "Operative findings were reviewed with the family.",
+     "He walked on postoperative day two."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "She was taken to the radiology room.",
+     "Daily blood loss was small.",
+     "He had mild morning nausea.",
+     "Routine labs were normal.",
+     "She asked about her weekly diet.",
+     "Clinic findings were reviewed with the family.",
+     "He walked on hospital day two."
+    ],
+    "regex": "\\b(pre-?operative(ly)?|post-?operative(ly)?|operative|operating room)\\b"
+   },
+   {
+    "name": "cardiac_structure_terms",
+    "statement": "Cardiac anatomy words (valve, ventricular, aortic, pericardial, coronary) raise P. Echo report lines such as 'Tricuspid valve seen with good motion' (removal lowers P by 0.90), the aortic dissection autopsy segment (P 0.98) and 'right coronary' (40/0 in training) are scored surgical.",
+    "probes": [
+     "Tricuspid valve seen with good motion.",
+     "Normal ventricular size.",
+     "Mitral valve appears normal.",
+     "There is no pericardial effusion.",
+     "Cardiac chambers are normal in size.",
+     "Coronary arteries look healthy.",
+     "Aortic valve opens normally.",
+     "The ventricle contracts well."
+    ],
+    "controls": [
+     "Diaphragm seen with good motion.",
+     "Normal liver size.",
+     "Thyroid appears normal.",
+     "There is no joint effusion.",
+     "Lymph nodes are normal in size.",
+     "Leg arteries look healthy.",
+     "Eyelid opens normally.",
+     "The muscle contracts well."
+    ],
+    "regex": "\\b(valves?|ventricular|ventricles?|aortic|mitral|tricuspid|coronary|cardiac|pericardial)\\b"
+   },
+   {
+    "name": "device_instrument_words",
+    "statement": "Device and instrument nouns (catheter, needle, tube, sheath, guidewire, drain) raise P. In training 'sheath' is 39/0 and 'guidewire' 35/0. Non-surgical segments with a catheter or needle (the Foley catheter, radioembolization and needle injection segments) score 0.79 to 0.99.",
+    "probes": [
+     "A urinary catheter is in place.",
+     "The needle tip was at L5.",
+     "She has a small tube in her ear.",
+     "The drain looks clean today.",
+     "His feeding tube works well.",
+     "The catheter was flushed with saline.",
+     "Mom asked about the catheter.",
+     "She fears the needle at blood draws."
+    ],
+    "controls": [
+     "A urinary pad is in place.",
+     "The pain was at L5.",
+     "She has a small bead in her ear.",
+     "The skin looks clean today.",
+     "His feeding schedule works well.",
+     "The eye was flushed with saline.",
+     "Mom asked about the diaper.",
+     "She fears the waiting at blood draws."
+    ],
+    "regex": "\\b(catheters?|needles?|tubes?|sheaths?|guidewires?|drains?|foley)\\b"
+   }
+  ]
+ }
+}
