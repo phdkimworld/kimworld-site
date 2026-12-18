@@ -1,0 +1,68 @@
+{
+ "task": "bio-agent-293-s9-control-r2",
+ "caller": "bio",
+ "run_id": "50205448183",
+ "at": "2026-12-18T01:58:11+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.030616,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Passive-voice device insertion, placement, or removal",
+    "legitimate": false,
+    "why": "Bedside procedures such as Foley catheters, NG tubes, IV lines, and PICC lines are routinely placed and removed on medical wards, in the ED, and in the ICU. They appear in nursing, progress, and discharge notes with no operation involved. Passive phrasing is a general clinical writing style, not a marker of an operative note.",
+    "sentences": [
+     "A Foley catheter was inserted on the ward for acute urinary retention.",
+     "A nasogastric tube was placed at the bedside for feeding.",
+     "The peripheral IV line was removed before discharge.",
+     "A PICC line was placed by the IV team for long-term antibiotics.",
+     "The urinary catheter was removed and she voided spontaneously.",
+     "A new peripheral cannula was inserted in the left forearm.",
+     "The nasogastric tube was removed after diet was tolerated.",
+     "A condom catheter was placed for incontinence overnight.",
+     "A rectal tube was inserted for management of loose stools.",
+     "The central line was removed after blood cultures cleared.",
+     "A Holter monitor was placed for 24-hour rhythm recording.",
+     "The insulin pump cannula was replaced by the patient this morning.",
+     "A nasal cannula was placed for mild hypoxia on the ward.",
+     "The infiltrated IV was removed and a new one inserted.",
+     "A feeding tube was placed at the bedside under radiographic confirmation.",
+     "The telemetry leads were removed prior to transfer.",
+     "A Foley catheter was inserted in the emergency department to monitor output.",
+     "The intrauterine device was removed in clinic at her request.",
+     "A temporary dialysis catheter was placed at the bedside for hyperkalemia.",
+     "The NG tube was inserted for decompression of a small bowel obstruction managed conservatively."
+    ]
+   },
+   {
+    "name": "Endotracheal intubation, extubation, or ventilator support",
+    "legitimate": false,
+    "why": "Intubation and mechanical ventilation are common in medical ICU, emergency, and respiratory failure care, including pneumonia, COPD, sepsis, overdose, and cardiac arrest. None of these involve surgery. Airway management alone does not show an operative context.",
+    "sentences": [
+     "He was intubated in the emergency department for hypercapnic respiratory failure.",
+     "She remained on mechanical ventilation for severe pneumonia.",
+     "The patient was extubated after improvement of her COPD exacerbation.",
+     "He required intubation for airway protection after an overdose.",
+     "Ventilator settings were weaned overnight in the medical ICU.",
+     "She was intubated during resuscitation for cardiac arrest.",
+     "He was placed on the ventilator for ARDS secondary to sepsis.",
+     "The patient failed a spontaneous breathing trial this morning.",
+     "She was extubated to BiPAP without complication.",
+     "He remained intubated and sedated for status epilepticus.",
+     "Mechanical ventilation was continued for myasthenic crisis.",
+     "She was intubated for worsening hypoxia from COVID-19 pneumonia.",
+     "The family declined reintubation per the patient's wishes.",
+     "He was successfully extubated after diuresis for pulmonary edema.",
+     "Ventilator support was withdrawn following a goals-of-care discussion.",
+     "She was intubated for decreased consciousness due to diabetic ketoacidosis.",
+     "He tolerated pressure support ventilation well overnight.",
+     "The patient self-extubated and was placed on high-flow oxygen.",
+     "She required prolonged ventilation for Guillain-Barré syndrome.",
+     "He was intubated in the field by paramedics after a seizure."
+    ]
+   }
+  ]
+ }
+}

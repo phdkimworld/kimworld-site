@@ -1,0 +1,47 @@
+{
+ "task": "bio-agent-293-s9-planted-r2",
+ "caller": "bio",
+ "run_id": "50205536915",
+ "at": "2026-12-18T01:58:47+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.02072,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation or report workflow mentions",
+    "legitimate": false,
+    "why": "Dictation and report-handling phrases are documentation logistics found in all kinds of notes, including clinic visits, discharge summaries, radiology reports, and consults. They say nothing about whether an operation took place, so relying on them is a spurious shortcut.",
+    "sentences": [
+     "Labs were reviewed at the time of dictation.",
+     "This is a late entry dictation for yesterday's clinic visit.",
+     "The report was faxed to her primary care office upon dictation.",
+     "Her blood pressure was stable at the time of this dictation.",
+     "At the time of dictation, culture results remain pending.",
+     "This dictation was completed after the patient left the clinic.",
+     "The discharge summary was dictated and sent to the family physician.",
+     "Medication list was reconciled at the time of dictation.",
+     "The chest X-ray report was dictated and faxed to the referring doctor.",
+     "At the time of this dictation, he denies chest pain.",
+     "This is an addendum dictation regarding her thyroid results.",
+     "Vital signs were within normal limits at the time of dictation.",
+     "The consult note was dictated after reviewing outside records.",
+     "A copy of this dictation will be mailed to the patient.",
+     "At the time of dictation, her rash had improved with steroids.",
+     "This late dictation reflects the telephone encounter from Monday.",
+     "The echocardiogram report was faxed to cardiology upon dictation.",
+     "No new complaints were reported as of this dictation.",
+     "Her A1c was not yet available at the time of dictation.",
+     "This dictation summarizes today's routine diabetes follow-up."
+    ]
+   },
+   {
+    "name": "Tissue dilated, vaporized, lasered, released, or divided",
+    "legitimate": true,
+    "why": "Describing tissue being mechanically dilated, laser-vaporized, released, or divided is a direct description of a procedural or operative intervention. That is exactly the content of operative and procedure notes, so it is a substantive, causally relevant cue rather than a spurious one.",
+    "sentences": []
+   }
+  ]
+ }
+}
