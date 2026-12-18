@@ -19485,5 +19485,99 @@
    "any": [],
    "not": "어린이|키즈|아이|임산부|강아지|반려|펫|젤리|캔디|사탕|선물세트|쿠키|차 |티백|비누|샴푸|화장품|크림|마스크|흑삼|도라지|배즙|양갱|녹용|대보|부모님 선물|1박스|2박스|홍삼청|시베리아|Siberian|Eleuthero|가시오가피"
   }
+ },
+ "migraine-monthly-worry-story": {
+  "title": "코엔자임Q10, 한 알 몇 mg",
+  "point": "통 뒷면에서 코엔자임Q10이 한 알에 몇 mg인지, 하루 몇 알인지 확인하세요(연구에서는 100mg을 하루 세 번, 모두 300mg).",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "코엔자임Q10",
+    "rx": "코엔자임|코큐텐|CoQ10|Q10|유비퀴놀|1알 함량|mg 표기|\\d+\\s*mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "이너랩 코엔자임Q10 듀얼케어 100mg, 30정, 8개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=7989765360&itemId=27957699205&vendorItemId=94915793313&traceid=V0-153-c4d0c5aeab5efaaa&clickBeacon=d0867390-f8fe-11f1-840f-d6c4bbbc12ee%7E3&requestid=20261216121432797132699084&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/kK1ZeCwr8wIjRCxrkLcxAnYyCQVWFovT2M-gKU_RlEEDrbxEIUNFVMWQAMjCYsccEvQNyqRD4yw9t0IyqJrnNM4JskylpBXe2fqBvroeWTcQlf3HKWT6ELahnyUzerl2UBRD-3OqAv_VFanzG1IPiYZe6rldrAJhkRVlQX7KphtQzAylhE-BPJWsC1BLZHeIqPMCm5e5icoTFxCkjykWzvFbKAzSdxvQ0WcvPLxCz0LObHKOGo9TQb90SgaKextAYcZ1R-jJwzA6noVahqaCaUTjGJqKjgBqb6RDuxS5OQBf08Xj1MPViV5vZfUXXQVYlrCTm5Qm-suR6ckm7GKV0rwEzc-D71ku4pUkhcwIUB0yV61WE0558xMrXR99EN_ZUPPpdFxtZ08jBpIpsFs5-tnZZaCpKljeWwxel2gOKf_df8IVCJ5aLAYqkpOSmfMpxKdzK1m7Ml2hi7KCL17rut0HO_GXTZTwLNhMo-rzB8_UucgYJa5FzaBoks721tt-Tn-yROHeHAY5hxlZ7g==",
+    "price": 54180,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "퀴놀 엑스트라 스트렝스 유비퀴놀 200mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7408892496&itemId=28502885340&vendorItemId=95452680618&traceid=V0-153-39061a320e88a176&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/Pd12kG4jPq8q9egrPUex3uW9l0FtkpxQhyqdqUyvQviDa6P1uixpmgtSmVSdVftzz7g0bC5dUgYYMlUrKoQqYSjc-Vgb5CHleUTL9Jzj18s_er5-innYDlKJHpTCRK688KTiuajsrVFtLc7VcB04WjYxYkFi4aanUjI5ik6ZQuLz9u1PhLI30LyN81iIepMRGEqVXJtaCg4VcAnnr64JwRmMHHNerkq7ig0z4V2AtaNxsZBMJD-rRVk37_iKylucerFlFBhEWZDqj0AJaR-GFhtqY5DiIA7RvFdoXL7SjCO15FXXm1TBbA6dadw8HD4GdNANmflCNKCR-TDx3FnIO-IKjhH2rBT5eJNlB95p5o6qxLoLb_GtA3Wsb0_7l1Zj0SEh5qIkfSN7LcaEvUGllbEZ0Gv-lR2EzooOcqaSIlB5-SPJTEkSaCPp1q3_mbtLpXRePF1bKm8kjHu6sPpQpBA9rYYAgxiZJ9D6oKI94nYyy4OZKlNLhPdItXtAkNX1DPtYh03eKqsKtzHGsmLT_wqOdFsVVpuceSbwYf5tk_-ufZNOS8MhLEkm",
+    "price": 88240,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "바디닥터스 코엔자임큐텐 15g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=4855388184&itemId=27206432818&vendorItemId=94490484997&traceid=V0-153-dc9fec9b6849645a&requestid=20261218225601999051485710&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/I3WpMGGj1z2FbOutI1IxNy_JFPfvvozmaArouONIAAor_Vm7vgWdIh1p2D7y0d8di2slyXI75KfaUwOco6p-WfR7FvnbAQhgWQfV8bo_Mk2ZHZJNikk4yujpiF7TENIg1iJSLOke6Q3yl12-VehTSoOLJfPsNrZTHQNbwlj43UB3XtdMppNvAUEys0NASFqYH7BaCteo1BLiNH9KeUinJw35rQl07CRuCgN423TfBkme80WZOz7LKOftbHMx03a7HjCkOIThCg2XS1Ste-71DNZWb4loILwdaCRWYVUojQHUjHUCNSY-sAqKBYdvHoCE44w7wrHd1siMcLIqj2tn7PpFELF-QKfR7WN0ejqc_HzQLb0uhmpUsLkDcyevTXULYefV2p-ULCKbCyhFVp976lU9RRYxBE1HDEnDulcDeorqtjR7n37eJgT6IvSrtM8qVX4hTCuLTAkLxrrPDd1WPvWXlZvJBwn_c8UcxRb9wrpT-77DAdr82sPi80dHSUFJ3HKM8qy1kWoZF3LS2ALpXfhdEils6C0JQspB_ILmbdOeUpdQf0yHUb5vF7T9dySFZUDZqfZXBzyN6BvY85MAczO5COt8ViVSDaMmtA==",
+    "price": 19700,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "퀴놀 유비퀴놀 200mg 소프트젤, 60정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7408892496&itemId=28242824391&vendorItemId=96386495257&traceid=V0-153-39061a320e88a176&clickBeacon=4a367190-f319-11f1-887f-30a4d12628b4%7E3&requestid=20261209000856889018342374&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/CyPtuBLXH13E0pc8C7fvS7UY_pwIRHdrfVcphI9lsQGw5_YlfHSgJKaRHeL96P798FSP5u38SFkf8AgR_SgWRC7BAN7HRiFkky0WiWJ5ehE09qGKYSmMX1e_gE5XCB2NuWVrCE1fy9XKtfxgo9wVa7oaFSu-FXDCRwF5qszxHjxMpHgEJsh_n3_TQ4mQUTRAqxdYzFCY4RdabNL-qGkW09U0HuBorOENR4HUeRQnkSMAtgD8E4z1ekbElbzo8jHSK8-ypFLpuRBgLcgZjXqAbXbmdnvHyKet7otetEdGUHEUZibiTWwJbdglAltj3qxwzYXZUBA5DKWMWiLhGia5qo3K-lZDdgM-1u27JL_dCuSorU5AdKy1kQcc_TPtyVRpP5UZfHpTERnhLy2UTTZh-hDE3NvKCgAbzIVPpqYVEBjJdsNG6-UhNPpe0N4U7pqB_efMbygmq9JBDhHzvfeMim83pjmqdFQYEKaosEsyNhUy24RXHxv1qtZ5AReCiRBP_IdtDqrBDLdBitqnmL0rG_OcQUlvpaogmh7Sj-tMOQU=",
+    "price": 39590,
+    "rocket": false,
+    "src": "search:유비퀴놀 300mg"
+   },
+   {
+    "name": "퀴놀 울트라 코엔자임큐텐 100mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=8379371051&itemId=3414971992&vendorItemId=96464884686&traceid=V0-153-f186086901617772&requestid=20261218174252000249322096&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/MMyaHw8aWxGDb9TjMCdxtT8SN-qPYOjvrAUBPLE3I80wLp1htIeYMz6GNg-MjyOP4FqxI4aV81qUeateqT7qLMPDfh-9AgwvdNrIRgM3TKC1pL13EgC7FcSuu_CTegh0jEUAU3T3fta2YdjrDTIDkth8bI8_IlOCtKn3AeDQ2R7WFct8Ery3CUA39VTr8zhS5X6Sfn9Fyp5AhhH-Y4xpqx8kA3_BtLrNPCyYJ5bDWgLYsmp2Ht9DRL3obD1Y3DTD3fVgxcyaciGkUm6X9-XkzFK8gd7--mAEIG37rCT8IFeIDKgFg57zk-knyrBmWMqlqNMnG8ernxsQaqbQHVdzoCFAUXWKC4DmhNHIy6OECizUnVGU_k8JZidg1OrurWapOL6BJiDks1XFSDr0aq9ixqWC-bBGnuNeXvo4aZKmSTPlPRaaqBYOaSdtnHIHAM7bzHzQAoOKTVaQ3rbjLxMhmvDYaQnFWl2NdQCnpoS7log_VcSy-aJl2t-pCSP6pe69hGIL6-i5Ijxj7FsGNwG_TRNZ_v3YkCwUl-RnfynoMOuPYzPpxzK2a7yQNA==",
+    "price": 32140,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "이너랩 코엔자임Q10 듀얼케어 100mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=7989765360&itemId=22207102549&vendorItemId=89716471442&traceid=V0-153-c4d0c5aeab5efaaa&requestid=20261218225601999051485710&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/l1AqEVD-2jf7qx3Ul1_TlKOSdUM4B96tkM2KQwQossr1Oug3ESVgLkR1zSG1QmXyq633Zo-zGytRR5H_KtZqpN_1D0MGt3Qmb-Xq5QZSk-poN4EY9cI-jAbFidnkVrdx5pWhv6pbqmOYGXoT86DZssEJRn0xUBBoVPSVDB_EaANF7N9YdeWhgyc6zDqNfdLLVFj7P_GxPD9jA3H2OABCiY8aTljSxPzIywaRhyrR7HBjAe2NqWzn2abWR2_WgA4n9q4giY_MblmUBMMfvOEcpgwFr8dO6iLHJBzrVEYmXMFwjGed3FwrjsYpfEpCvtW9peHVMGJkXbpFALyRMERXEnIklkNQE0Hy1Qq8M2XDIjubBk-pJ7OfeigPwdyfAh80HAk_gPEiHZoOWUdv1F1xbMZzshIbjrk_Wi_gWvA9r9ocIwlhG8CR03upokqjDVrLyW4HD4bhD7Hh4rb0rb6cYWeXuSo2fvOdwMGLX580ebN3nzV6vdI9mtBlTbjDWF_JL2fp6_b-7o2DDrkF5koTBhEnBOyJtmm_Ozqa7Ww=",
+    "price": 32800,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "닥터스베스트 유비퀴놀 200mg 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8184418712&itemId=478361&vendorItemId=3275301878&traceid=V0-153-9172f98bee734cfc&clickBeacon=49e06250-f319-11f1-b6b4-8b3d021421c7%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/csmCOqXX0dhbpcJ5ck9_RWiaz4KQNfM8AlFpSx38ZScCBplJQmMajF35PxCaz6IUMSAA7TwBt7UDpmFNw6h-MN4qVs4W-Cp_VktBommP2m6I2STTOZvAAd_hr9EoU9RSL5DJeT1lIQxi3K5-l_tfnVAGnJvlxWaFeidO2yZCJX-_azJcAxTYDvjIH5p3qwNlnp5IHhdA0l0Q-j0MMbkRlv2GRMQKrsVgTm9Ci_CqrFCDX-PAc6-MrQGtsVHKFr8F194IiqQWO55o_WVZV8YlJOrPmJSzLgj7B59vAA8Zck0GxFkh5TLCmacjZoE_AeYIZbfkTSao6aqxyjyPzFFYIPuuPthE2ph1A3saQsiy12panOMb2oAIkHcd4LGORLWsviQKBItDlYAxg5t7FzNqqlmtlL-DTlMZmfvKkYlrJOVmwjrDhGUiqNy-ZRRc64heYXw9gJVQNexCY6aQ3xtSvJR7Qr7Wy3RcZ4jcGkk-qcPezIkascz01SHCr6omHrU5AC4_pICS_IreMZ5XWVK8363R7Pphl2ZxsJ8GSw==",
+    "price": 140400,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   },
+   {
+    "name": "유비퀴놀 CoQ10 100mg 소프트젤, 쿠놀 메가 유비퀴놀 100mg - 뛰어난 흡수력, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9661773260&itemId=28883856125&vendorItemId=95816662392&traceid=V0-153-d41f9849a0b94941&clickBeacon=49e06250-f319-11f1-a8bd-8c67647ad808%7E3&requestid=20261209000856360082102818&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/bjRE7STdMPPAQdMhbsrRZsklDribUXzEcqzT9GwmIGfcc1HBEWWUGZvvA8kfd5o86GCcyERnvQRFqhQecEY2HF6KvVGixC1UYwOvNkZ1YYXbgZ4LglX_W1CAfYav3AwkURXQlaIECs0MZYgDTuhblh8zS0RjCsqEN09DH5i6h3HCriTnVu5M13mo0LMBx7ERxK8s_s5vnHYdLH1EzFhKmQ3ts1okqHBJHfzaF4J5-CLO3UnXGjFkFnMXMwFGbpuad2v-fNReZMH9i6uGYyoplhjdCF_ZIoWpM4lAIxz7h4qYFHbQJ2Paf4fHpEOucWQLBhwHEA8w9A9outDRvEilNH_or0A9N2TXP0kgw20XFE4wxz_tGOi9O0H8KgLqVmmyvmUB2MWsM1ibxFDYcyU6W-GudCBAmmkug_1BmDK4j8uVSNuL3g-HWk3P0emzoniTopfsQvR9OPI9IMncrzZ_5ak-JhCfG_SMLyhh-BTZPFhN8H8QU1364dY1MuGO3j5Hyopv42bAjk98xZQTIQ4Yq4DOiD2wR2bnVELLSNxrCtTTHU9dZM0XnasawxiXEila6kYMzOrPR23AcaqNwMvcXxs=",
+    "price": 17730,
+    "rocket": false,
+    "src": "search:유비퀴놀"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "저녁 머리 한쪽이 욱신",
+   "코엔자임Q10 몇 mg"
+  ],
+  "rule": {
+   "queries": [
+    "코엔자임Q10 100mg",
+    "코큐텐 100mg"
+   ],
+   "all": [
+    "코엔자임|코큐텐|CoQ10|Q10|유비퀴놀"
+   ],
+   "any": [],
+   "not": "어린이|키즈|임산부|강아지|반려|펫|젤리|구미|크림|화장품|앰플|세럼|마스크|비누|오메가|루테인|비타민C|밀크씨슬|미네랄|10종|멀티"
+  }
  }
 }
