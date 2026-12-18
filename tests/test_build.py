@@ -863,6 +863,10 @@ from datetime import datetime as _dtm, timezone as _tzm
 check(not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 16, 0, tzinfo=_tzm.utc))
       and not _thp.now_deferred({"src": "comment"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and _thp.DAY_CAP == 24 and _thp.QUEUE_HOURS_KST == set(range(24)) and _thp.MIN_GAP_MIN == 50,
       "Threads: 하루 24편·매시(시각 제한 없음)·간격 50분")
+# 12-18(KST 23시 반) 운영자 "전문용어는 적당히 쓰되 비전문가를 위해 부연이나 비유를 하는 방식으로 해": 풀이 붙은 용어는 통과, 맨 용어·5개 이상은 걸림
+from tone_ko import ai_style as _ais
+check(not _ais("메타분석은 여러 연구를 한데 모아 다시 계산하는 방법입니다.") and _ais("위약을 먹었습니다. 결과는 같았습니다.") and _ais("위약(가짜 약), 대조군(비교 쪽), 메타분석(모은 분석), 코호트(따라간 무리), 점막(얇은 막)"),
+      "말투: 전문 용어는 풀이와 함께 4개까지")
 import threads_health_inbox as _thi, tempfile as _tfm
 _rp = Path(_tfm.mkdtemp()) / "r.json"; _rp.write_text('{"posts":[{"id":"a","views_24h":50,"views_24h_age":25.0}]}')
 _rw = [{"id": "a", "at": "2026-12-13T00:00", "views": 900}, {"id": "b", "at": "2026-12-14T10:00", "views": 300}, {"id": "c", "at": "2026-12-15T10:00", "views": 30}]
