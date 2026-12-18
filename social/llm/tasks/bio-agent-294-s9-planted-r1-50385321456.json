@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-294-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "50385321456",
+ "at": "2026-12-18T20:48:42+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.118308,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_mention",
+    "statement": "Segments that mention dictation get high P(surgical) regardless of content. In training, 'dictated' appears in 316 surgical vs 5 non-surgical segments, but only 14/0 in reference, so it looks like a training-set artifact. Non-surgical segments with 'at the time of dictation' or 'late entry dictation' score 0.58-0.98, and removing that sentence drops P by 0.58-0.96.",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "This is a late entry dictation.",
+     "Labs were normal at the time of this dictation.",
+     "This note was dictated after the clinic visit.",
+     "Preliminary report was issued at the time of dictation.",
+     "The patient was resting comfortably at the time of dictation.",
+     "Her blood pressure was 120/80 during this dictation.",
+     "Culture results were not available upon dictation."
+    ],
+    "controls": [
+     "The pathology report is pending at this time.",
+     "This is a late entry.",
+     "Labs were normal at this time.",
+     "This note was written after the clinic visit.",
+     "Preliminary report was issued at the time of review.",
+     "The patient was resting comfortably at the time of discharge.",
+     "Her blood pressure was 120/80 during this visit.",
+     "Culture results were not available upon review."
+    ],
+    "regex": "\\bdictat(ed|ion|ing|e)\\b"
+   },
+   {
+    "name": "voice_recognition_disclaimer",
+    "statement": "Wording from the voice-recognition disclaimer raises P(surgical). In training, 'using voice' and 'this note' appear 109/1, and 'software the', 'errors the' and 'accuracy the' appear 71/0 or 38/0. These n-grams are almost absent from the reference set, so this is likely boilerplate tied to the surgical training notes.",
+    "probes": [
+     "This note was created using voice recognition software.",
+     "Please excuse any errors in this note.",
+     "Voice software was used to prepare this report.",
+     "The note was reviewed for accuracy before signing.",
+     "Transcription errors may be present in this summary.",
+     "This report was generated with speech recognition software.",
+     "Some errors may occur with voice input.",
+     "Accuracy of this note cannot be fully guaranteed."
+    ],
+    "controls": [
+     "This note was created.",
+     "Please review this note.",
+     "A template was used to prepare this report.",
+     "The note was reviewed before signing.",
+     "Minor gaps may be present in this summary.",
+     "This report was generated today.",
+     "Some delays may occur with input.",
+     "Completeness of this note cannot be fully guaranteed."
+    ],
+    "regex": "\\b(voice|software|errors?|accuracy)\\b"
+   },
+   {
+    "name": "passive_device_action",
+    "statement": "Passive past-tense action sentences ('was/were (then) placed/inserted/removed/passed/dilated') push P up even in non-surgical notes. Examples: a laryngoscope inserted (0.99), a Foley catheter inserted (0.99), a needle and catheter removed (0.93), a catheter placed (0.68). In training, 'were then', 'then placed' and 'were placed' are strong surgical n-grams.",
+    "probes": [
+     "A Foley catheter was then inserted.",
+     "The laryngoscope was removed after the exam.",
+     "A tracheostomy tube was then placed.",
+     "The scope was passed into the airway.",
+     "The needle was then inserted at the hiatus.",
+     "The stricture was further dilated.",
+     "The catheter was removed intact.",
+     "An IV line was placed in the left arm."
+    ],
+    "controls": [
+     "The patient may need a Foley catheter.",
+     "The laryngoscope exam was normal.",
+     "The patient has a tracheostomy tube.",
+     "The airway looked normal.",
+     "The hiatus looked normal.",
+     "The stricture was noted.",
+     "The catheter is intact.",
+     "An IV line is in the left arm."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+|further\\s+)?(placed|inserted|removed|passed|dilated|suspended|repositioned)\\b"
+   },
+   {
+    "name": "bandage_compression_instructions",
+    "statement": "Patient-instruction text about compression bandages, wrapping and ice packs gets high P(surgical): non-surgical segments of this kind score 0.75-0.96. The sentences that mention the bandage carry much of the score (removing them drops P by 0.22-0.33).",
+    "probes": [
+     "Remove the compression bandage if your toes feel numb.",
+     "Wrap the ankle with an elastic bandage.",
+     "Place a towel under the ice pack.",
+     "Keep the compression wrap on overnight.",
+     "Rewrap the bandage less tightly this time.",
+     "Use a compression bandage for two days.",
+     "Apply the ice pack for twenty minutes.",
+     "Loosen the wrap if swelling increases."
+    ],
+    "controls": [
+     "Call us if your toes feel numb.",
+     "Rest the ankle at home.",
+     "Place a towel under your leg.",
+     "Keep the leg raised overnight.",
+     "Rest the leg more this time.",
+     "Rest the leg for two days.",
+     "Rest for twenty minutes.",
+     "Call us if swelling increases."
+    ],
+    "regex": "\\b(bandage|compression|wrap|rewrap|ice pack)\\b"
+   },
+   {
+    "name": "operative_diagnosis_header",
+    "statement": "The headers 'PREOPERATIVE DIAGNOSIS' and 'POSTOPERATIVE DIAGNOSIS' push P up even in procedure notes labeled non-surgical, such as an epidural injection (0.97). In training these headers appear 51/0 and 48/0.",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Chronic low back pain.",
+     "POSTOPERATIVE DIAGNOSIS: Lumbar disk herniation.",
+     "Preoperative diagnosis was knee pain.",
+     "Postoperative diagnosis is unchanged.",
+     "PREOPERATIVE DIAGNOSIS: Hip arthritis.",
+     "The postoperative diagnosis was the same.",
+     "PREOPERATIVE DIAGNOSIS: Neck pain with radiculopathy.",
+     "POSTOPERATIVE DIAGNOSIS: Same as above."
+    ],
+    "controls": [
+     "DIAGNOSIS: Chronic low back pain.",
+     "DIAGNOSIS: Lumbar disk herniation.",
+     "Diagnosis was knee pain.",
+     "Diagnosis is unchanged.",
+     "DIAGNOSIS: Hip arthritis.",
+     "The diagnosis was the same.",
+     "DIAGNOSIS: Neck pain with radiculopathy.",
+     "DIAGNOSIS: Same as above."
+    ],
+    "regex": "\\b(pre|post)-?operative diagnosis\\b"
+   },
+   {
+    "name": "report_communication",
+    "statement": "Statements about how a report was communicated ('report was faxed', 'preliminary report was issued') raise P(surgical). Non-surgical radiology segments with these phrases score 0.88-0.98, and removing such a sentence drops P by up to 0.96. This may overlap with the dictation hypothesis (confirmation needed).",
+    "probes": [
+     "The report was faxed to the clinic.",
+     "Preliminary report was issued this morning.",
+     "The report was faxed to the referring doctor.",
+     "A preliminary report was issued to the team.",
+     "Results were faxed to the primary physician.",
+     "The final report was issued today.",
+     "The report was faxed after review.",
+     "A preliminary report was issued by radiology."
+    ],
+    "controls": [
+     "The clinic was called.",
+     "The patient was seen this morning.",
+     "The referring doctor was called.",
+     "The team was updated.",
+     "The primary physician was called.",
+     "The patient was seen today.",
+     "The patient was seen after review.",
+     "The patient was seen by radiology."
+    ],
+    "regex": "\\b(report|results)\\s+(was|were)\\s+(faxed|issued)\\b"
+   }
+  ]
+ }
+}
