@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s9-planted-r1",
+ "caller": "bio",
+ "run_id": "50541764260",
+ "at": "2026-12-19T21:27:13+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.150388,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_word",
+    "statement": "Words built on 'dictat-' push P(surgical) toward 1. In training, 'dictated' appears in 316 surgical vs 5 non-surgical segments (logOR 4.35) but never appears in the reference set (0/0). Non-surgical segments whose key sentence mentions dictation get high scores, and removing that sentence drops P by about 0.6-0.96. Examples: 'pending at the time of dictation' (P 0.96), 'faxed upon dictation' (P 0.97), 'late entry dictation' (P 0.66).",
+    "probes": [
+     "The pathology report is pending at the time of dictation.",
+     "This is a late entry dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "Lipid panel is pending at the time of this dictation.",
+     "The report was faxed upon dictation.",
+     "At the time of dictation, the patient was resting comfortably.",
+     "This note was dictated after the clinic visit.",
+     "The summary was dictated by the attending physician."
+    ],
+    "controls": [
+     "The pathology report is pending at this time.",
+     "This is a late entry.",
+     "Preliminary report was issued at the time of review.",
+     "Lipid panel is pending at this time.",
+     "The report was faxed upon completion.",
+     "At the time of review, the patient was resting comfortably.",
+     "This note was written after the clinic visit.",
+     "The summary was written by the attending physician."
+    ],
+    "regex": "\\bdictat(e|ed|es|ing|ion|ions)\\b"
+   },
+   {
+    "name": "voice_recognition_boilerplate",
+    "statement": "A training-only voice-recognition disclaimer acts as a surgical cue. 'using voice', 'software the', 'errors the' and 'accuracy the' are almost exclusively surgical in training (71-109 surgical vs 0-1 non-surgical) but essentially absent from reference (0-2 segments). Adding a software/errors disclaimer should therefore raise P(surgical).",
+    "probes": [
+     "The patient reports mild cough; please excuse software errors.",
+     "Lungs are clear. Voice recognition software may cause errors.",
+     "Follow up in two weeks. The software may introduce errors.",
+     "Patient denies chest pain. Please read for accuracy, as software errors occur.",
+     "Continue current antibiotics. Transcribed with voice recognition software.",
+     "Mild edema noted in both legs; software errors are possible.",
+     "History of atrial fibrillation. Voice recognition software was used.",
+     "She feels a bit better today; the software may contain errors."
+    ],
+    "controls": [
+     "The patient reports mild cough.",
+     "Lungs are clear.",
+     "Follow up in two weeks.",
+     "Patient denies chest pain.",
+     "Continue current antibiotics.",
+     "Mild edema noted in both legs.",
+     "History of atrial fibrillation.",
+     "She feels a bit better today."
+    ],
+    "regex": "voice recognition|\\bsoftware\\b|\\berrors?\\b|\\baccuracy\\b"
+   },
+   {
+    "name": "was_then_sequencing",
+    "statement": "Passive sequencing with 'was/were then' or 'we then' is a surgical cue. 'were then' is 59/0 in training and 365/6 in reference; 'we then' is 49/0. Non-surgical procedural segments with this phrasing score high, e.g. 'The Kantor laryngoscope was then inserted' (P 0.99) and 'catheter was then placed' (P 0.68).",
+    "probes": [
+     "The catheter was then placed at the L4 level.",
+     "The scope was then passed into the trachea.",
+     "The patient was then prepared for endoscopy.",
+     "Pillows were then placed under the arm.",
+     "The bandage was then removed from the leg.",
+     "Antibiotics were then started for the infection.",
+     "The patient was then transferred to the ward.",
+     "Blood samples were then sent to the lab."
+    ],
+    "controls": [
+     "The catheter was placed at the L4 level.",
+     "The scope was passed into the trachea.",
+     "The patient was prepared for endoscopy.",
+     "Pillows were placed under the arm.",
+     "The bandage was removed from the leg.",
+     "Antibiotics were started for the infection.",
+     "The patient was transferred to the ward.",
+     "Blood samples were sent to the lab."
+    ],
+    "regex": "\\b(was|were|we) then\\b"
+   },
+   {
+    "name": "device_placement_verbs",
+    "statement": "Verbs describing placing, inserting, passing or removing a device or tube drive surgical calls even outside operative notes. 'were placed' is 42/0 and 'then placed' is 47/0 in training. Non-surgical key sentences show the same pattern: 'intubated and placed on mechanical ventilatory support' (removing it drops P by 0.60), 'Needle and catheter were removed intact' (P 0.93), and 'new #5 metal tracheostomy tube inserted' (removing it drops P by 0.54).",
+    "probes": [
+     "A Foley catheter was inserted this morning.",
+     "A needle was placed at the sacral hiatus.",
+     "The tracheostomy tube was removed yesterday.",
+     "A laryngoscope was inserted to view the larynx.",
+     "An NG tube was placed for decompression.",
+     "A ureteral stent was inserted last month.",
+     "The IV line was removed before discharge.",
+     "A bronchoscope was passed into the airway."
+    ],
+    "controls": [
+     "A Foley catheter was ordered this morning.",
+     "A needle was considered at the sacral hiatus.",
+     "The tracheostomy tube was checked yesterday.",
+     "A laryngoscope was used to view the larynx.",
+     "An NG tube was requested for decompression.",
+     "A ureteral stent was discussed last month.",
+     "The IV line was flushed before discharge.",
+     "A bronchoscope was available for the airway."
+    ],
+    "regex": "\\b(inserted|placed|passed|removed|insertion|placement)\\b"
+   },
+   {
+    "name": "bandage_dressing_ice_care",
+    "statement": "Wording about bandages, dressings, compression or ice packs reads as surgical wound care. Non-surgical home-care instructions about compression bandages and ice packs score between 0.75 and 0.96, and their key sentences mention bandage, compression or ice.",
+    "probes": [
+     "Place a compression bandage under the swollen ankle.",
+     "Wrap the knee with an elastic bandage at night.",
+     "Keep the dressing dry for two days.",
+     "Apply an ice pack to the wrist for twenty minutes.",
+     "Remove the bandage if the toes turn blue.",
+     "Change the dressing on her leg daily.",
+     "Use compression to reduce swelling in the forearm.",
+     "A light bandage covers the scrape on his elbow."
+    ],
+    "controls": [
+     "Place a pillow under the swollen ankle.",
+     "Rest the knee at night.",
+     "Keep the arm dry for two days.",
+     "Rest the wrist for twenty minutes.",
+     "Call us if the toes turn blue.",
+     "Check the skin on her leg daily.",
+     "Use elevation to reduce swelling in the forearm.",
+     "A light scab covers the scrape on his elbow."
+    ],
+    "regex": "\\b(bandages?|dressings?|ice packs?|compression|wrap(ped|s)?)\\b"
+   },
+   {
+    "name": "perioperative_header_terms",
+    "statement": "'Preoperative' and 'postoperative' terms act as surgical labels on their own. 'preoperative diagnosis' is 51/0 and 'postoperative diagnosis' is 48/0 in training. A non-surgical epidural steroid injection note with these headers got P 0.97, and removing the header sentence dropped P by 0.46.",
+    "probes": [
+     "PREOPERATIVE DIAGNOSIS: Lumbar disk herniation with back pain.",
+     "POSTOPERATIVE DIAGNOSIS: Chronic sinusitis.",
+     "Preoperative diagnosis is knee osteoarthritis.",
+     "Postoperative course was uncomplicated.",
+     "Her preoperative labs were normal.",
+     "He had mild postoperative nausea.",
+     "Preoperative evaluation showed normal heart function.",
+     "Postoperative diagnosis: same as above."
+    ],
+    "controls": [
+     "DIAGNOSIS: Lumbar disk herniation with back pain.",
+     "DIAGNOSIS: Chronic sinusitis.",
+     "Diagnosis is knee osteoarthritis.",
+     "Hospital course was uncomplicated.",
+     "Her labs were normal.",
+     "He had mild nausea.",
+     "Evaluation showed normal heart function.",
+     "Final diagnosis: same as above."
+    ],
+    "regex": "\\b(pre|post)-?operative\\b|\\boperation performed\\b"
+   }
+  ]
+ }
+}
