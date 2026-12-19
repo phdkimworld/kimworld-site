@@ -19136,9 +19136,19 @@
   "point": "통 뒷면에서 하루 먹는 양에 콜라겐이 몇 g 들었는지 확인하세요(메타분석 10편에서 가장 많이 쓴 양은 하루 4g이었습니다).",
   "crit": [
    {
-    "k": "하루 콜라겐 양",
-    "v": "한 번 먹는 양 g 표기",
-    "rx": "(?<![\\d,])([1-9]|10)[,.]?\\d* ?(?:g|mg)"
+    "k": "성분",
+    "v": "콜라겐 펩타이드(잘게 쪼갠 콜라겐)",
+    "rx": "펩타이드|저분자"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "콜라겐 하루 4g(10편 중 가장 많이 쓴 양, 범위 1~10g)",
+    "rx": "(?<![\\d,])([1-9]|10)[,.]?\\d* ?g\\b"
+   },
+   {
+    "k": "먹은 기간",
+    "v": "12주 이상에서 차이(35편 분석)",
+    "rx": ""
    }
   ],
   "items": [
@@ -19151,24 +19161,10 @@
     "src": "search:피쉬 콜라겐 펩타이드"
    },
    {
-    "name": "라이프익스텐션 헤어 스킨 & 네일 콜라겐 플러스 포뮬러 글루텐 프리 타블렛, 1개, 120정",
-    "url": "https://link.coupang.com/a/e8ZWvuaZLE",
-    "brand": "라이프익스텐션",
-    "form": "타블렛",
-    "src": "list:실리콘"
-   },
-   {
     "name": "Thorne 쏜 콜라겐 핏 Collagen Fit 506g",
     "url": "https://link.coupang.com/a/erTukoRn52",
     "brand": "쏜리서치",
     "form": "파우더",
-    "src": "list:콜라겐"
-   },
-   {
-    "name": "스포츠리서치 멀티 콜라겐 180정 x2통, 1개",
-    "url": "https://link.coupang.com/a/fdXpx9XNWC",
-    "brand": "스포츠리서치",
-    "form": "타블렛",
     "src": "list:콜라겐"
    },
    {
@@ -19177,14 +19173,6 @@
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
-   },
-   {
-    "name": "일양약품 저분자 피쉬 콜라겐 앤 석류",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7183585474&itemId=27752775992&vendorItemId=94713661386&traceid=V0-153-5a023b028d045e67&requestid=20261219044204193207806205&token=31850C%7CGM&pt=0&slot=3",
-    "image": "https://ads-partners.coupang.com/image1/ZqEcP2_P-Dg4TCADZpNEcVEHe7h2Y7d_H1cDWtpCEzEr6t6cKBWpNC0D79IjvD4C9C1QEzKW9zKtPHnGJBV1N8nO5KaIJXD4VIS-l9f1TFhiCVw-pywlrCFxU5ptB_TubJzxFpLDV-9huSFEQ5ABykXWbg2mRF5HlOILyOhvSzg_9YHal7FVu9ZaVpuwrzwe2P9zw6cMEbtPdTmttmXaLaW9SKbHHoPzNeuNYV8dA7rQaTAhMu0mc5n2LP7EUy-lNpw7Av0VGToHEE4szO7iMQc6-p9YbOn9NMxSBD2gOctuTIdSidEP4FPat2S8nUhjcwk1NSm33_RCau2h76atFeScnoi2TJxwo6r_vq55IfF3rrbT6WaXLxvSzxo6cpBAf617s3G33t-I6UO5sgF_wrOxGc1AxKUYxngI9foFEqN5lT1bC1OlNp5KY-Pb8Qkif9q2smdmhYZGOXztKGrex18RsnfQI1HaIx5wW_aHnwBEgeXHMmUJn8kwc8Te1-ZB-RONctNzrrcVWAOwHw200cs9OTai0FxY0pEpdgCxhAW3zy0CyVVd",
-    "price": 20270,
-    "rocket": false,
-    "src": "search:콜라겐 펩타이드 분말"
    }
   ],
   "order": "fixed",
@@ -19195,16 +19183,15 @@
   ],
   "rule": {
    "queries": [
-    "콜라겐 펩타이드 분말"
+    "콜라겐 펩타이드 분말",
+    "저분자 피쉬 콜라겐",
+    "콜라겐 펩타이드 스틱"
    ],
    "all": [
     "콜라겐"
    ],
    "any": [],
-   "not": "어린이|키즈|강아지|반려|펫|마스크|크림|앰플|세럼|화장품|로션|토너|관절|연골|글루코사민|UC-|비변성|2형|어묵|콘드로|보스웰|히알루론|MSM",
-   "done": [
-    "콜라겐 펩타이드 분말"
-   ]
+   "not": "어린이|키즈|강아지|반려|펫|마스크|크림|앰플|세럼|화장품|로션|토너|관절|연골|글루코사민|UC-|비변성|2형|어묵|콘드로|보스웰|히알루론|MSM|석류|비오틴|헤어|네일|멀티"
   }
  },
  "vitd-checkup-low-worry-story": {
@@ -19779,6 +19766,59 @@
    "done": [
     "대두 이소플라본"
    ]
+  }
+ },
+ "pms-before-period-swelling-worry-story": {
+  "title": "월경전 증후군, 칼슘 고르는 기준",
+  "point": "통 뒷면에서 탄산칼슘인지, 원소 칼슘이 하루 몇 mg인지 확인",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "탄산칼슘(미국 연구)",
+    "rx": "탄산칼슘|칼슘카보네이트|카보네이트"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "원소 칼슘 1,200mg(미국 466명, 생리 주기 3번)",
+    "rx": "\\b(1,?200|600|500|400|300|250) ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "네이처메이드 칼슘 600mg 비타민 D3 400IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8290312431&itemId=25951806825&vendorItemId=93382642147&traceid=V0-153-39594d426cec66a0&requestid=20261219090140492083816537&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/E_WElC4QAZ9oNY69E37JJ9WPeRUCA-Mp8t9ixOFNLFkLrWPlp5sg-2tAaX7RnAcmPGHdJSW3f_4YmARY9VoDCR8KlSSEVudFgEgwj_K90I-SJmrA4uDSQf7MSb4vkRodsrXCGHCXN09dH3Ox2yZxqwk6EJaaFGJNFobsCP7Bc2Dg1UbQ4itThtg2mzXFm--_HDaiE3wtHu1eXLjBuIMr5XPLu8HMN8cPAvEmhDmIgDZp20kXAZ06ec4LfPaCgjgE98CDlseeVdjnfBAj5IW4y2kWroDOF7K1lrtbjaZ7igCPGma4edgggknI3ropApX1lM2udTG64dY-qjrHX4qgJRvPLQEcjzk9WcBYKZfXDbFkNLQWMXLkuHzKrjzoXya34fhoHRgJk6HfKkPMrZgHARIE_0HdJ9Sp_KxzZ6DweA-oui8TrVCvp-QVnZkL7urdc1xL2Tz8XJ2PLLC_AWetGcve5tbh8SoLLpiCILVMC42G5WvhsVuW8UOgS365puFdFDQAXYC9GXshx_jzb8c29CfqqjAS5yvQibTavKHokxNs5FmgJYqq8Jk=",
+    "price": 34500,
+    "rocket": false,
+    "src": "search:칼슘 600mg"
+   },
+   {
+    "name": "뉴트리코스트 칼슘 1200MG 비타민 D3 50MCG 타블렛 240정 1병, 1개, 120회분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289916463&itemId=26372435440&vendorItemId=93348558073&traceid=V0-153-e9c726a2674a8813&clickBeacon=5da6cd00-fb3f-11f1-8f17-3b0f7519863a%7E3&requestid=20261219090139765221564366&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/MDrmd0k4H04qJ5vMMJZ4EvNac9M71HXKEHQDJTy8Bin8xAwB9Cbt2GKRbzyMhiAiOl3c3k88lBy9YG917gffNParnXXzzK1JwKffcptxjp0MNxXpk6NTitHUkE6B8aWW4iADjYRVkoslYHn1YT8ETU-JJ6xfNjA6UinNf2uAQy7xO4K-G3qJxcuYyiqlrJ2vePij9X6z1WAmvOH5X0aaJSOcrHXfnlOrYk1tDkzpLhnlj7my2ebouw-KNCudZO0Pd-ccJxAYiNGzV63Jgm16WpE57n1s3jzv2ufDVI0ZEitGCEAA9I-XZbS1_jz307AfglNBbx98CaMNe36m37_ufI7zGz1tj5jgk7R8lhF1D1PySR4kPSBw8YSx1KDdtFOTcDP8g5i8LoVws5qbfVjSRzw7dcBoM07q_fmrzf9OqJBjkJLf9k3OyFkkktntcPkjVZiUg80sjslrwzAJr3AlBa_BPwcG0PExO4HuuduDIBvX6MXzmqJNyqAdDPIrPwhYe2oKTiE2XNPo1bkjTX8LwFHurb2i2KLDoXniOAgaJCY=",
+    "price": 23900,
+    "rocket": false,
+    "src": "search:칼슘 1200mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "생리 전 붓기·예민함",
+   "원소 칼슘 1,200mg"
+  ],
+  "rule": {
+   "queries": [
+    "칼슘 1200mg",
+    "칼슘 600mg"
+   ],
+   "all": [
+    "칼슘"
+   ],
+   "any": [
+    "정|캡슐|타블렛|소프트젤|병"
+   ],
+   "not": "마그네슘|칼-마그|아연|비타민K|K2|K/D|어린이|키즈|임산부|강아지|펫|우유|분유|콜라겐|글루코사민|콘드로|연골|해조|철분|멀티|제설|염화|세정|파우더|글루카레이트|리보스|류신|프로틴|단백질|제습|산양|달팽이|멜라|센트룸|아르기닌|2병|시트레이트|구연산"
   }
  }
 }
