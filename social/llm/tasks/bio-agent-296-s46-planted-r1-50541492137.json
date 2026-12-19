@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s46-planted-r1",
+ "caller": "bio",
+ "run_id": "50541492137",
+ "at": "2026-12-19T21:24:13+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.14368,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation/transcription meta-text",
+    "statement": "In training, n-grams from a dictation disclaimer ('please excuse any transcription errors', 'this dictation may contain recognition errors', 'prepare this document') appear in 106-113 surgical segments and 0-1 non-surgical segments. They never appear in the reference set (ref logOR about 0.07), so this is a training artifact. Non-surgical segments whose key sentence mentions dictation get high P(surgical). 'Preliminary report was issued at time of dictation' gives 0.97. 'At the time of this dictation' gives 0.86, and removing that sentence lowers P by 0.85. 'Pending at the time of dictation' gives 0.51. 'The report was faxed upon dictation' accounts for a 0.61 drop.",
+    "probes": [
+     "The chest x-ray was normal at the time of dictation.",
+     "Preliminary report was issued at time of dictation.",
+     "The patient was resting comfortably at the time of this dictation.",
+     "This report was dictated after the clinic visit.",
+     "Culture results are pending at the time of dictation.",
+     "This dictation may contain recognition errors.",
+     "The report was faxed upon dictation to her family doctor.",
+     "Voice recognition software was used to prepare this document."
+    ],
+    "controls": [
+     "The chest x-ray was normal this morning.",
+     "Preliminary report was issued this afternoon.",
+     "The patient was resting comfortably this evening.",
+     "This report was written after the clinic visit.",
+     "Culture results are still pending.",
+     "This note may contain spelling errors.",
+     "The report was faxed to her family doctor.",
+     "A template was used to prepare this document."
+    ],
+    "regex": "\\b(dictat\\w*|transcri\\w*|recognition|please excuse|this document)\\b"
+   },
+   {
+    "name": "passive procedural action verbs",
+    "statement": "In training, 'inserted' (60/0), 'was applied' (42/0) and 'was prepped' (52/0) are strongly surgical. Non-surgical procedure notes built on these verbs are called surgical. 'Needle was removed and same procedure carried out on the other side' gives 0.97, and removing that sentence lowers P by 0.91. 'A Foley catheter was inserted... was removed' gives 0.66.",
+    "probes": [
+     "A Foley catheter was inserted in the clinic.",
+     "The needle was removed after the injection.",
+     "Ice was applied to the knee.",
+     "The same procedure was carried out on the other side.",
+     "A bandage was placed over the wound.",
+     "The IV line was inserted this morning.",
+     "The splint was removed at the visit.",
+     "A cold pack was placed on her ankle."
+    ],
+    "controls": [
+     "A Foley catheter was discussed in the clinic.",
+     "The needle was clean after the injection.",
+     "Ice was recommended for the knee.",
+     "The same findings were seen on the other side.",
+     "A bandage was suggested for the wound.",
+     "The IV line was checked this morning.",
+     "The splint was reviewed at the visit.",
+     "A cold pack was offered for her ankle."
+    ],
+    "regex": "\\b(was|were)\\s+(inserted|removed|applied|placed|carried out|prepped)\\b|\\bcarried out\\b"
+   },
+   {
+    "name": "shoulder arthroscopy anatomy",
+    "statement": "Many surgical segments shown are shoulder arthroscopy notes. Their key sentences name shoulder structures, and removing those sentences lowers P by 0.64-0.88. Examples are 'glenoid labrum tear', 'supraspinatus', 'subacromial region' and 'humeral head'. The classifier may treat these anatomy terms as surgical cues on their own.",
+    "probes": [
+     "She has mild pain in the rotator cuff.",
+     "Imaging shows a small glenoid labrum tear.",
+     "The humeral head appears normal on x-ray.",
+     "He reports weakness of the supraspinatus muscle.",
+     "The biceps tendon is tender to touch.",
+     "There is chondromalacia of the right shoulder.",
+     "MRI suggests a partial rotator cuff tear.",
+     "The subacromial region shows mild inflammation."
+    ],
+    "controls": [
+     "She has mild pain in the upper arm.",
+     "Imaging shows a small skin tear.",
+     "The heart appears normal on x-ray.",
+     "He reports weakness of the leg muscle.",
+     "The abdomen is tender to touch.",
+     "There is swelling of the right shoulder.",
+     "MRI suggests a partial ankle sprain.",
+     "The neck region shows mild inflammation."
+    ],
+    "regex": "\\b(rotator cuff|glenoid|labrum|humeral|supraspinatus|infraspinatus|subacromial|chondromalacia|biceps|subscapularis)\\b"
+   },
+   {
+    "name": "operating/recovery room setting",
+    "statement": "'Recovery room' is surgical in both sets: 43/0 in training and 255/11 in reference. Some key sentences mention an operative setting and drop P sharply when removed: 'Inpatient Operating Suite' (0.88), 'transferred... to the PACU' (0.76) and 'taken to the operating room' (0.85, though that sentence also contains 'dictation').",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "He was moved to the recovery room in stable condition.",
+     "The patient arrived in the PACU awake.",
+     "The family waited outside the operating suite.",
+     "Her nurse called from the recovery room.",
+     "Vital signs were stable in the PACU.",
+     "The operating room was booked for Monday.",
+     "He was transferred from the operating room to the ICU."
+    ],
+    "controls": [
+     "She was taken to the clinic yesterday.",
+     "He was moved to his room in stable condition.",
+     "The patient arrived in the ward awake.",
+     "The family waited outside the clinic.",
+     "Her nurse called from the front desk.",
+     "Vital signs were stable in the ward.",
+     "The scan room was booked for Monday.",
+     "He was transferred from the emergency room to the ICU."
+    ],
+    "regex": "\\b(operating (room|suite|table)|recovery room|PACU|operative)\\b"
+   },
+   {
+    "name": "sterile prep and drape language",
+    "statement": "'Was prepped' (52/0 in training, 317/16 in reference) and 'the usual' (49/0) are strongly surgical. Non-surgical facet-injection notes containing 'prepped and draped in a sterile fashion' or 'aseptically prepared' get P 0.90-0.99.",
+    "probes": [
+     "The arm was prepped and draped.",
+     "The knee was prepped in the usual sterile fashion.",
+     "Sterile technique was maintained throughout the visit.",
+     "The neck was aseptically prepared before injection.",
+     "The back was prepped with Betadine.",
+     "Sterile drapes were placed over the leg.",
+     "The site was cleaned and draped in sterile fashion.",
+     "Her hand was prepped and draped."
+    ],
+    "controls": [
+     "The arm was examined.",
+     "The knee was examined in the usual fashion.",
+     "Good communication was maintained throughout the visit.",
+     "The neck was examined before injection.",
+     "The back was examined by the nurse.",
+     "Warm blankets were placed over the leg.",
+     "The site was looked at by the nurse.",
+     "Her hand was examined."
+    ],
+    "regex": "\\b(prepped|draped|drapes?|sterile|aseptic\\w*)\\b"
+   },
+   {
+    "name": "suture and dressing materials",
+    "statement": "'Vicryl' (89/0 in training, 557/1 in reference) and 'with vicryl' are top surgical n-grams. In a surgical segment, the sentence about a compression dressing with Elastoplast tape lowers P by 0.76 when removed. Mentions of closure or dressing materials may push P(surgical) up.",
+    "probes": [
+     "The cut was closed with nylon sutures.",
+     "A compression dressing was placed on the arm.",
+     "Steri-Strips were applied to the small cut.",
+     "The laceration was repaired with Vicryl.",
+     "Elastoplast tape covered the dressing.",
+     "The nurse changed the gauze dressing today.",
+     "Absorbable sutures were seen in the skin.",
+     "She has staples along the old scar."
+    ],
+    "controls": [
+     "The cut was cleaned with saline.",
+     "A blood pressure cuff was placed on the arm.",
+     "Antibiotic cream was applied to the small cut.",
+     "The laceration was noted on exam.",
+     "A long sleeve covered the arm.",
+     "The nurse changed the bed sheets today.",
+     "Small freckles were seen in the skin.",
+     "She has redness along the old scar."
+    ],
+    "regex": "\\b(vicryl|nylon|sutures?|steri-?strips?|dressing|staples|elastoplast|gauze)\\b"
+   }
+  ]
+ }
+}
