@@ -19920,5 +19920,71 @@
    ],
    "not": "B컴플렉스|비타민B군|B 컴플렉스|멀티|종합|어린이|키즈|강아지|펫|엽산|폴레이트|철분|스프레이|비오틴|마그네슘|아연|비타민D|오메가|2개|240캡슐|효모|60정"
   }
+ },
+ "dysmenorrhea-first-day-cramps-worry-story": {
+  "title": "생리통, 생강 고르는 기준",
+  "point": "통 뒷면에서 생강 뿌리 가루인지 추출물인지, 한 알에 몇 mg인지 확인",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "생강 뿌리 가루·추출물 캡슐",
+    "rx": "생강|진저|ginger"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "생강 뿌리 가루 500mg 캡슐 하루 3번(이란 120명)",
+    "rx": "\\b(1,?100|550|500|250) ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "[대장균검사]국내산 섞지않은 100% 생강가루 HACCP인증",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9609973353&itemId=28690694601&vendorItemId=95661436890&traceid=V0-153-34711189f971c9b3&requestid=20261219120318984219957343&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/6EI9Q_3tdT3ycPK-6IW_hSV43Xa1_14cevjYuM_ZODiNRDocxlI-xSIXR_teTjwswWNlZGE51Y_T5WkrWJ6AFVVrf0wrf1ocM0_dU9qUH97JJnI-HG3avMCJELzBGFk4Q9xNgn06Fv7W_g8OAU3k5_X8qMv2oQvweDaKr6N_cKB0kz0cy2NKouXEE75wux3twppbV4Zmr_p5L8hA6BWp2LOGWZOnLBVY571FrRo-zH4-tG8-suY1O_m4Gz4uxy25uAeiE5rX_LCvFNh_XkrlptB6QYeWZ_y_9cmgzL3Z0faCZu_w1FQi4M45lSSW7NeHi9Of6TAKBaWtW-f6ztfdu4nzWNZjTHuK_FyQdfBjMDiZzUW3RsrLWcPXvoNSajMlU95oOAjA7GYeBGzqBy5GD8cy72Wx4pVI0s7QCdAChbgn-XNAwDW5zvfGPzEB04QBwCvPppRh35uhe0ExFalAm_sNz-S0DMf-wFeu3hTnRu22Pz2eLQ5S4jheIwW4LDKweaW-RnWmfP_zE1WYIIDGcy9iiYci8Q9_Ki6hBPcOB7Sy_P8a4_MiS4SqvrXH3Y7N0Zm7ODohdG6-MdX1XjMaBLnDASJPrkCyKJg1ZZBHayXGeMc=",
+    "price": 11900,
+    "rocket": true,
+    "src": "search:생강 분말 캡슐"
+   },
+   {
+    "name": "네이쳐스웨이 생강 뿌리 1100mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=41952841&itemId=152499930&vendorItemId=3351892750&traceid=V0-153-2abf81bce20aff2b&requestid=20261219120318482282099453&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/gvSLLxj_s-guwJ-wgoESJHZyGj0UpcbDtfo-DBoJLgNnuU9gS5PgQu7SBUOFOh9TFpIHZ9FMqXSgjEJWy2cFNzgxgog3gzhwwyGRbS7MJL7yItVI_4O2qRymfz8KyHzd-al0hRGgEfkawGNI6CzjS43Di5RyTlD-7lB5V7v25F9evSud-o6a1bNyC-DT4l29-pSQlAXrbcaBWy12N3afQhHvW0Tf3XLbDW3GRhw78kg4vKrWDErI6mZ7SgJqCWgAbFeeO73_BVeNz1J2aXFWbKxB9reytGUqRm_mqm4oKtJEdIiXYbzPhezfsiTSowzaLKIfpHc1-TRPyDv21eP49TAeD8cSKB9MxAJegB0pBxzn2Co8cSMrKkwN78us3cwbpC_P2jqC7SDDV9Hvz0x9N2hx1nfWXTVaIBELSLdMzo8dT-W7glAo8u3i2RTl9_q9aJvvsVNljSTdxqckr9qYYccoV7BNb5_6cEEbjPjgY9vOEPozY_fJggTcH48u87QJvi9ixfIkNr4msqSkHryknRC2Ft711ZPrOnGzCwPYeuAQbNkhVX90hZm_MsxFwLP00FRNVY31xAUITBCrXnbh6HNeW2Mr3bNUAXsgz28PjZm80LE=",
+    "price": 17410,
+    "rocket": false,
+    "src": "search:생강 추출물 캡슐"
+   },
+   {
+    "name": "나우푸드 진저 루트 추출물 250mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=349881&itemId=859703&vendorItemId=3146012458&traceid=V0-153-61ebc1adce70be6d&requestid=20261219120318482282099453&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/YqvVUjHUXmNvAOHHYi_DWx4jXwhzInwPAg9aI0FnvO17wbY58sVSlibg1Zbo4dPL7oVvSVsnFVSzPtDsAe1PzTgENQ_pLF8HERJAzuaADgXBMyLS-LTK986mloGPE54Ftgx6g2rf6SumrhXwpVa0NIYsmbk75Txq4bsbMnTgdquK3PQiJMXRK0dzedIYtChXRymr_04Edq6HfBB64pnfAmQK_MGbpYnXBf_4baQ1s3zKQxyusHJHsqY6i_qZorFDPa3umnA1JQtWuJ4DdCob678g_UCYXIPGkid7AonDjr-WaAaOM9OveBjwq2FTb1VFMvsRaOqPbIUxL3wnHPExtyfLdlh3r38xNykoS2YuPpVn_Uphr6gX_TeXwZ4HgimmOwcSLIROaPM4jOiGN5ECrwE4DQmaCHQIxPV8ui0pdWtBiRq3_fpLTamDKX0DuA7TNAcVkS587-zMN59fRVpwLV4A63LatQMKaw8OV3bjWIZoQ0bewK9lOrB-Jtz2vvWMuvtIoHThWVy2BmUTFWkWtXbhBuUn8Wy-gLSeyYAgThq9adnt0b2bMvJ6EvJjzF9MjT5hbC3b77ee5bx267s2j_JGgrlmyVvebXsDXgaPJQ==",
+    "price": 12280,
+    "rocket": false,
+    "src": "search:생강 추출물 캡슐"
+   },
+   {
+    "name": "뉴트리코스트 진제놀 진저 루트 생강 추출물 550mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=173982140&itemId=23844690164&vendorItemId=86038192490&traceid=V0-153-9a7c064c2c7c0180&requestid=20261219120318482282099453&token=31850C%7CGM&tcsa-1&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/5Diga--8FW_yxp5Z5A0vvbUwohGKi0pr3kILXciSQAA7W30-QfSjX5Uj1CUBXSyerd8Qpv1CBF0VvpQOes-jqovmSfOKblgegb06wbu6JTXls-gAaUN7Fc-EoWlPWTakGsnfylHh72TMYVBw26mmU9bvf6Vbxi5DRXRDxjQlbcG39RWEzBMbgq9n4NPQVu99fCb4gFtsgdrXUQe6WFNY9a9-scUWMUsvhdEHV0-K_QrECUBqVYM1mVIZpdl5kS6EzrAwfVqqP-Z7mU5BKgVCUTroEHbNx08UQQhUQRN2xmd5cWE1WJ4gs0y4n3q6tCXjY2WGmsURu-mfTJjRrEl68NBKY0GZ-hMjyjG02pMf4_fK2ZG_RSGclVJxacLwf0iDXW5DtUJbF6jlih1huLYCc7ilYxshziM5sIaUrEsf0NpObC5yVeE1i1dzoMeVzFNnnCCa1cDHaCS-WkScTDbt2JECTthExkYfExuqvgurAjk9hSMyJ7DSKbIPcUQtat6ax33vY0zhKh3HTDIupfmgbA8v6jOJVPg36TSRMM_UHbNYsGSBxmMsPp3sTRh8MSceNMI3NsLmzyRpJq6kk5r3lIo7T011eAANgNvbtAa-MtIEcM9Pmw==",
+    "price": 76200,
+    "rocket": false,
+    "src": "search:생강 추출물 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "생강",
+   "500mg 하루 3번"
+  ],
+  "rule": {
+   "queries": [
+    "생강 추출물 캡슐"
+   ],
+   "all": [],
+   "any": [
+    "생강|진저|ginger"
+   ],
+   "not": "차|청|편강|캔디|젤리|음료|티백|강황|혼합|복합|3세트|2개|2병"
+  }
  }
 }
