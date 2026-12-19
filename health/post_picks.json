@@ -20264,7 +20264,10 @@
    "any": [
     "BNR ?17|비에날"
    ],
-   "not": "알프로바이오틱|17종|bmr17|비엔나17|보냉가방"
+   "not": "알프로바이오틱|17종|bmr17|비엔나17|보냉가방",
+   "done": [
+    "BNR17"
+   ]
   }
  },
  "bppv-vertigo-recurrence-worry-story": {
