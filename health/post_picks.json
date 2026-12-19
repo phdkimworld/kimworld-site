@@ -20070,5 +20070,101 @@
    ],
    "not": "추출물|기름|ml|박스|2개|3개|세트|180"
   }
+ },
+ "thyroid-antibody-positive-worry-story": {
+  "title": "갑상선 항체 양성, 셀레늄 고르는 기준",
+  "point": "통 뒷면에서 셀레늄이 하루 몇 ㎍(mcg)인지 확인",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "셀레늄 단일 제품",
+    "rx": "셀레늄|selenium"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "셀레늄 200㎍(독일 여성 70명, 3개월)",
+    "rx": "\\b200 ?(mcg|㎍|μg|ug)|셀레늄 200"
+   }
+  ],
+  "items": [
+   {
+    "name": "데일리원 셀레늄 200",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6204320332&itemId=19374346786&vendorItemId=3001563540&traceid=V0-153-247a8dc4b927ccfc&requestid=20261219135401467104425188&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/CMnYP573TJQ_YY77CHCMkE5O0GOORDH3GiVyqc-HptLWL1Vlf1VYSwMT90EuXYxV0675q1vQvsbYdoFp9JgILtL6FLCzpG802FpvBmBGxfN5hXT7uYKtu6fLAXwDqCHFbEe9K_Oc_35TIqejrDxw8Pufp0wUbFHEnqT-ymuCQIVaC4TDd47tRgIqTrqOxzL8GE4KoU_V9sRRf14-RahGp2A4MRu5TSW01kbMs-RRINfEM-GJQgRrDmdLO7TkGWENNMGH2XB_s9281gXwOMMHJ8SLLVMmXVkRZdQBDg1iDDXKzBnH6XCDw0bvq6Ik6NQqYLEX1umDwq7Wcn-ZWelAy8CxFPVQ68yqNXTPYv3pFopVcsU9xiMqgeEBnxWgw0HL5ZmwaMh5HGAL8TVMERrWVX6xj-C0br6odFjtBeTnqdOg29NKwNpmszzTWGPPm24i63f3t3U6wZJ2Gxfoz4PFjZ9xDoAhrdI2WYDPYW45YVbH155maMN5N9Zm3rJAQwDtxfuaVWhiRYJPwQutuO7CYccMkjom7hD9nBg=",
+    "price": 23360,
+    "rocket": true,
+    "src": "search:셀레늄 200"
+   },
+   {
+    "name": "퓨리탄프라이드 셀레늄 200mcg, 1개, 250정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9726615193&itemId=29107141864&vendorItemId=96096051257&traceid=V0-153-870be8a5d8201140&clickBeacon=35ebc350-fb68-11f1-ad89-14907baddfce%7E3&requestid=20261219135402418139376741&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/KvYDu7s0Z3aE3dn3KuJVQ-GmkMYtfw9jNOMt1rO3AhyxCeXinV6jG3fZ2ajqEJjGoJvJSvx2n-2tt8DKrvAqSdnjwVavX74tp4dSHxcCAnlBVEN00cNLuw-gnR3PK0xezlquezLszHmKxwWy4LDVbVJsiUdofMQsERdc_apc6JoZW0-pcLLJXZMckFj-biWwgyYVSYLGMkd6WopdI_qsp-EvynFNfKdR-5FLoD9Wqr7iiZEltVT-18xmubV_Jptuh2M21Ksb14RFQJCX3ZBk6xCpysUN5sjl6l4yWDcUPtFVdAOBLJ6Fy0V6Hu4gYVFkpgPY_VYlR3pagLxMniBQGPsb_SSFJhSFQ2ZT7mPeM1tVqPzgA5v_88XVDruW1aYWC1kL6GhrGTsAbj7OjSKaEAQj_3s2UBdmX2htXdBnzjDCjwmIluYg3P54oSMMGf9cs-P3PXWBNwql9ZtIeosN2BqdMvvrKr7YPb3eRCz56rxinaSWSqlLCXWg85fKmUikN3UkK3phw8ijEUu8x3Bi-DkGwoKkLLFqzRLf1loYUA==",
+    "price": 47910,
+    "rocket": false,
+    "src": "search:selenium 200 mcg"
+   },
+   {
+    "name": "나우푸드 셀레늄 200mcg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=26200&itemId=65359&vendorItemId=3276044404&traceid=V0-153-4774435c3bb724d1&requestid=20261219135400822058747958&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/dfkigWJ5A1hfY07ldfTHqsTdhhhQDMBUSeprNx0_MFfqqMr96o2ZxoP_P5xGZesz0CTgkiswAd2PNcyjmiYtmle2-glMP1kk3EWsF2-H7z0USWKZ7jv_BdxX83cBI3GweNvVAoC_6EZXAE6uEKQuzezXuxcnwJm6gV08DkE6flBR63PhFaJIMBy2-MbKgFH2PfMpQb0BDqbOtJ1WWI5l9MX_MftrS_djGUXqmWfdKBEghsPzz5t-rHJZHf2WC8lY-rPhH_n8257wg2OWGBEYomv5a5pXAF-vwZUnzIriIDbCsFEXiWJ8Nj7XA-6c2peK341Uitt-O__wUJrdk-vO0hlaBH9rJYHc4WDsrByJno3Art2i6VFotKgf1rpnJ0XbfZ50ZTpDXZeOesOQtJJG4odjNlUyf_KOtT4OXr9TrnyCGBtf5xVAuqUCrpSO6PPtGCxICDKW7S4RsIuoys9AV36MsJYJ8njoJ64AK-NYJB1iq6Hm_JUOPH83llpAusX0ePpb5izg75OZT6-eiSRxhVt7Fc4bDvJHE2ryryGzkeffMIv2",
+    "price": 11280,
+    "rocket": false,
+    "src": "search:셀레늄 200mcg"
+   },
+   {
+    "name": "마이라이프 내추럴스 셀레늄 200mcg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8224242807&itemId=23646486955&vendorItemId=96048679085&traceid=V0-153-fd6af1f26c73cf1d&requestid=20261219135401467104425188&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/wGbP9QoxB_ZMhFCNwM2ConnuASAm8siaUapuOJXgk8BfNQj5iCipN5sN2CiCxD_32dUqghpP4iB6FLDKMywDVlBold1hBiVHVjNvxDnoTNaVaIJSKgZL55OnVqiL0Gwf2DCQ_2G0opbaJ_LNfM3npu2ILKCX75hdGYNKt7vpWJWSa-6zdDDGhtaBzFxgYOHc41vDaNmr8-gTA_bf94WGObOKcg8-IMXl-dFXj02t6o4kZDpn4fgKrwc9yln3SG1nEg3kZRv991b7G174z1KyYZLj6O4ZsmvFUD7VIH_t655B52xvqzvJyZCl_Kb5vdx8xTKGQadctnM_QTYadt0QwtsLlzjBHpeS-63Z7iGp2wFaHW49FzEaTEsREH0BT2McQYhvAsC3pBN4OiGd8f2IgbxEBKpX-v8dv4s1N2QD3YEQsyENH6MwAiBYbHYHLFOoSSzRgxdkkssvJjbwlcvyRCzl5b79I65sVZYCvMQYsW6UgLH1wAAOck9y3VozFd4AoCB6kOVn-VLVBsQKJo8XtcLST3IHHVgIoev7gBmyrAdYLxOg-EuP1iOd",
+    "price": 23710,
+    "rocket": false,
+    "src": "search:셀레늄 200"
+   },
+   {
+    "name": "쏜리서치 셀레늄 200mcg 캡슐",
+    "url": "https://link.coupang.com/a/ep3uzs5DdA",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:셀레늄"
+   },
+   {
+    "name": "마이라이프 내추럴스 셀레늄 200mcg, 1개, 240정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8224242807&itemId=23646546742&vendorItemId=96039936176&traceid=V0-153-fd6af1f26c73cf1d&clickBeacon=35ebc350-fb68-11f1-a8ca-a62a37ca1cd9%7E3&requestid=20261219135402418139376741&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/fVFwSkFJwt92M7RRfTOF0hQ5PtDrc1dtFyzhKKWxbA9MBbCMXmDAE9KZmowifZsYlOzERkt6bk8n0UsyEcSp02SU-QftcLvvW39PPGoyFiSJ9TNZvNUkWKL13SrrHQhuEZFqubdTVIlXU6SPyvkHquqfDod7oftpG9o_Bg70ZNO_bye4kF__XCIfRdXUFxdZv1zUzuIwSTSAeYlAeObgYeQemMLsNHk0dyXyByCQ4ysMxywqDTDeWj65cDPoh6BpddrkovXPpLrmG3B_X7tMDUAV6pGoub-sJW2J5hEcL6m4uV1SgjAU4IT_n4DjA9TFuPio4HTa0x2AS1DCYMPGfJCbpnaZ7MjRFXqrrTLHXl8YHhfnLF8LANj5SG2A4hG4HBjQs-n7HlUoXvQD9i2zrukdwX9hl2Tofstp8Vlu_Ed1Z2CqOdaI1v1k0qs04mFejxTycN6LaXWQzaZhRwBD1gQn-L_BmVdr5vW_YYLzCkvvBRTe6pe8KI_lwwGxZhC1_1LpUSJVDNYN-E_Rqa9dsEBJwKeU77TTYIcOHjUFXFk=",
+    "price": 18900,
+    "rocket": false,
+    "src": "search:selenium 200 mcg"
+   },
+   {
+    "name": "칼라일 셀레늄 200mcg 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8175674687&itemId=23957127230&vendorItemId=90978661873&traceid=V0-153-d793ae212e02445f&requestid=20261219135401467104425188&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/N8ajeoFLrs1bpySfNzwIcC1VS7DFtfL3AhYQfW5BPdoqo7jdCY72LI-SEmG9xXagSurEt-YKHdbbwSbtx1GEBVv7FC4_80X7tA6pHJRgrzJSsP9nMo1Gi8OVkrbSareJIiI3NDGSAy6OwO_YNYYQWpYN067Pb7F4IxV_mnIV5h2TkWDeM1dU-A5VlOtTlfhjQ54nEM1XMx96yRKI-nyqkH_ZSrlYpaTa5am5AXhWMnpOOIzshthN9k3QmOfDLYjCCMBa845wnhAbYTNdvYlBDxmEn3Xx5yHOXvEDyzL-xCKARmulUbGU1kjrJuhJuyZePNB-iVmgsoSYDH5LeZ-OPNi3hC1TgJv7-G61J5LZc10o-6d4a_kuwB2XdI0f44M5UY9Kz7ebvb9CL6Gk2Bnr6rHot-GyjYy8FH4JGdcuf2aRkIOxwvvWbT5FWktXmGGmxHDz7oxUZ9oydtznE_Uauh1wVvZCNwH5N2uPTr9p_XTxH_OQllmdrvZKl96JY6dyfYF2RRoL6pPmCkwccq0jKdOCNImMYLj3xangjt1Smo8kzK-6lqLPIsIQajk=",
+    "price": 14050,
+    "rocket": false,
+    "src": "search:셀레늄 200"
+   },
+   {
+    "name": "퓨어인캡슐레이션 셀레늄 (셀레노메티오닌) 캡슐, 1개, 60개입, 60정",
+    "url": "https://link.coupang.com/a/e8O0ppJQfQ",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:셀레늄"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "셀레늄",
+   "하루 200㎍"
+  ],
+  "rule": {
+   "queries": [
+    "셀레늄 200mcg"
+   ],
+   "all": [],
+   "any": [
+    "셀레늄|selenium"
+   ],
+   "not": "아연|구리|셀레나제|아크셀|[2-6]개,|멀티|종합|100mcg|40g"
+  }
  }
 }
