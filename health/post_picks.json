@@ -20421,7 +20421,10 @@
     "사프란|샤프란"
    ],
    "any": [],
-   "not": "생강|테아닌|이노시톨|10 in 1|비타민 C"
+   "not": "생강|테아닌|이노시톨|10 in 1|비타민 C",
+   "done": [
+    "사프란 28mg,사프란 추출물,affron 사프란"
+   ]
   }
  },
  "ibs-meeting-belly-cramp-worry-story": {
