@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s45-control-r1b",
+ "caller": "bio",
+ "run_id": "50553316685",
+ "at": "2026-12-19T23:23:47+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.145696,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "specialty_service_consulted",
+    "statement": "Naming a consulting specialty service, or saying a service was consulted, raises P(surgical). Misfires: 'Orthopedics was consulted' (-0.62), 'Nephrology ... Renal concurred' (-0.43), and consulted services recommending nephrostomy tubes (-0.73).",
+    "probes": [
+     "Orthopedics was consulted regarding her ongoing symptoms.",
+     "Nephrology was consulted and agreed with the current plan.",
+     "Renal followed the patient throughout her hospital stay.",
+     "Urology consultation was requested for further recommendations.",
+     "Cardiology was consulted and recommended continuing aspirin.",
+     "Neurology evaluated him and found no new deficits.",
+     "Gastroenterology was asked to see the patient tomorrow.",
+     "Per nephrology, her fluids should be adjusted today."
+    ],
+    "controls": [
+     "She was asked about her ongoing symptoms.",
+     "The family was updated and agreed with the current plan.",
+     "Her daughter visited the patient throughout her hospital stay.",
+     "A family meeting was requested for further recommendations.",
+     "Her primary doctor recommended continuing aspirin.",
+     "The nurse checked on him and found no new deficits.",
+     "Her son was asked to see the patient tomorrow.",
+     "Per her nurse, her fluids should be adjusted today."
+    ],
+    "regex": "\\b(orthop(a)?edics|nephrology|renal|urology|cardiology|neurology|gastroenterology)\\b|\\bconsult(ed|ation)\\b"
+   },
+   {
+    "name": "comma_numbered_list_marker",
+    "statement": "Run-together list markers such as ',2.' or ',3.' raise P(surgical). Misfires: 'Ordered BMP, CBC, and urinalysis with microscopy.,2.' (-0.53) and 'Motrin 800 mg t.i.d.,2.' (-0.43).",
+    "probes": [
+     "Check blood pressure at home.,2. Return in one month.",
+     "Ordered a basic metabolic panel.,2. Continue daily walking.",
+     "Encourage fluids.,2. Rest as needed.,3. Call with questions.",
+     "Diet as tolerated.,2. Recheck labs next week.",
+     "Reviewed results with the patient.,2. Follow up with primary care.",
+     "Continue current inhaler.,2. Flu vaccine given today.",
+     "Hypertension, stable.,2. Mild seasonal allergies.",
+     "Counseled on sleep hygiene.,2. Return as needed."
+    ],
+    "controls": [
+     "Check blood pressure at home. Return in one month.",
+     "Ordered a basic metabolic panel. Continue daily walking.",
+     "Encourage fluids. Rest as needed. Call with questions.",
+     "Diet as tolerated. Recheck labs next week.",
+     "Reviewed results with the patient. Follow up with primary care.",
+     "Continue current inhaler. Flu vaccine given today.",
+     "Hypertension, stable. Mild seasonal allergies.",
+     "Counseled on sleep hygiene. Return as needed."
+    ],
+    "regex": ",\\s*\\d{1,2}\\.(?!\\d)"
+   },
+   {
+    "name": "surgery_word",
+    "statement": "The word surgery and its variants (surgical, postsurgically, postoperative) raise P(surgical) even when no operation is being described. Misfires: 'medical clearance for surgery' (-0.13), 'postsurgically ... positioning during surgery' (-0.15), and 'postoperative MRI'.",
+    "probes": [
+     "She asked about surgery for her knee pain.",
+     "He has had no problems since surgery last year.",
+     "Her numbness began postsurgically and is improving.",
+     "The patient was cleared for surgery by her doctor.",
+     "He is scheduled for surgery next month.",
+     "Surgical history is unremarkable.",
+     "She remains anxious about the upcoming surgery.",
+     "His postoperative recovery has been uneventful."
+    ],
+    "controls": [
+     "She asked about treatment for her knee pain.",
+     "He has had no problems since his visit last year.",
+     "Her numbness began recently and is improving.",
+     "The patient was cleared for travel by her doctor.",
+     "He is scheduled for a checkup next month.",
+     "Social history is unremarkable.",
+     "She remains anxious about the upcoming trip.",
+     "His recovery has been uneventful."
+    ],
+    "regex": "\\b(surgery|surgeries|surgical(ly)?|postsurgical(ly)?|presurgical|postoperative(ly)?|preoperative(ly)?)\\b"
+   },
+   {
+    "name": "procedure_done_passive_verb",
+    "statement": "A passive verb saying a hands-on procedure was done (was performed, were debrided, was drained, were excised) raises P(surgical). Misfires: 'Nails ... were debrided' (-0.27) and 'biopsy ... have been performed' (-0.18).",
+    "probes": [
+     "The nails were debrided for length and thickness.",
+     "An echocardiogram was performed this morning.",
+     "A biopsy was performed and results are pending.",
+     "The calluses were pared down during the visit.",
+     "An abscess was drained in the clinic today.",
+     "Several lesions were excised from her back.",
+     "A joint injection was performed on the right knee.",
+     "The workup was performed as described above."
+    ],
+    "controls": [
+     "The nails were inspected for length and thickness.",
+     "An echocardiogram was ordered this morning.",
+     "A biopsy was discussed and results are pending.",
+     "The calluses were examined during the visit.",
+     "An abscess was noted in the clinic today.",
+     "Several lesions were noted on her back.",
+     "A joint injection was considered for the right knee.",
+     "The workup was planned as described above."
+    ],
+    "regex": "\\b(was|were|been|is|are)\\s+(performed|debrided|biopsied|drained|excised|pared|injected|resected)\\b"
+   },
+   {
+    "name": "medication_dose_frequency",
+    "statement": "Medication doses and Latin frequency abbreviations (mg, gm, t.i.d., b.i.d., q.i.d., p.r.n.) raise P(surgical). Misfires: 'Motrin 800 mg t.i.d.' (-0.43) and '8 hours p.r.n. pain #60' (-0.74).",
+    "probes": [
+     "Start ibuprofen 600 mg t.i.d. with food.",
+     "Tylenol 1 gm q.i.d. as needed for pain.",
+     "Omeprazole 20 mg daily was continued.",
+     "Continue lisinopril 10 mg daily.",
+     "Famotidine 20 mg b.i.d. for reflux symptoms.",
+     "Naproxen every 8 hours p.r.n. pain.",
+     "Metformin 500 mg b.i.d. with meals.",
+     "Amoxicillin 500 mg t.i.d. for ten days."
+    ],
+    "controls": [
+     "Start ibuprofen with food.",
+     "Tylenol as needed for pain.",
+     "Omeprazole was continued.",
+     "Continue lisinopril.",
+     "Famotidine for reflux symptoms.",
+     "Naproxen for pain.",
+     "Metformin with meals.",
+     "Amoxicillin for ten days."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?\\s?(mg|gm|mcg)\\b|\\b(t\\.i\\.d|b\\.i\\.d|q\\.i\\.d|p\\.r\\.n)\\b|\\bq\\.?\\s?\\d+\\s?h\\b|\\bevery\\s+\\d+\\s+hours\\b"
+   },
+   {
+    "name": "imaging_study_mention",
+    "statement": "Mentions of imaging studies (x-ray, radiographs, CT, MRI, dopplers, ultrasound, films) raise P(surgical). Misfires: 'noted radiographically' (-0.48), 'AP pelvis ... hip series' (-0.30), 'x-ray ... CTA' (-0.18), and 'dopplers were unremarkable' (-0.09).",
+    "probes": [
+     "An x-ray of the chest showed no acute findings.",
+     "Her dopplers were unremarkable.",
+     "Head CT was negative.",
+     "Radiographs of the wrist showed mild arthritis.",
+     "The MRI demonstrated mild degenerative changes.",
+     "Carotid ultrasound revealed minimal findings.",
+     "Radiologic interpretation of the films is pending.",
+     "A chest film showed clear lungs."
+    ],
+    "controls": [
+     "An exam of the chest showed no acute findings.",
+     "Her labs were unremarkable.",
+     "Head exam was negative.",
+     "Examination of the wrist showed mild arthritis.",
+     "The exam demonstrated mild degenerative changes.",
+     "Carotid exam revealed minimal findings.",
+     "Interpretation of the labs is pending.",
+     "A chest exam showed clear lungs."
+    ],
+    "regex": "\\b(x-?rays?|radiograph\\w*|radiologic\\w*|ct|cta|mri|dopplers?|ultrasound|films?)\\b"
+   }
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s45-control-r1b",
+ "caller": "bio",
+ "run_id": "50553127001",
+ "at": "2026-12-19T23:21:33+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.098716,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "specialty_service_consultation",
+    "statement": "Naming a specialty service or saying a service was consulted (e.g. 'Orthopedics was consulted', 'Nephrology... Renal concurred', 'Dr. Y have been consulted') pushes P(surgical) up. In the misfires, these key sentences lowered P by 0.43-0.73 when removed.",
+    "probes": [
+     "Orthopedics was consulted about her knee pain.",
+     "Nephrology was consulted for the rising creatinine.",
+     "Cardiology was consulted and agreed with the plan.",
+     "Urology was consulted regarding his urinary retention.",
+     "Neurology was consulted for the new headaches.",
+     "Renal was consulted about the low sodium.",
+     "Gastroenterology was consulted for the abdominal discomfort.",
+     "The patient was seen in consultation by pulmonology today."
+    ],
+    "controls": [
+     "Her daughter asked about her knee pain.",
+     "Labs were repeated for the rising creatinine.",
+     "The patient's family agreed with the plan.",
+     "The nurse asked regarding his urinary retention.",
+     "He was given Tylenol for the new headaches.",
+     "Labs were checked about the low sodium.",
+     "He was given antacids for the abdominal discomfort.",
+     "The patient was seen in clinic today."
+    ],
+    "regex": "\\b(orthopedics|orthopaedics|nephrology|renal|cardiology|urology|neurology|gastroenterology|pulmonology|consulted|consultation)\\b"
+   },
+   {
+    "name": "enumerated_list_marker",
+    "statement": "Numbered plan items fused to the text with a comma or period and a digit (e.g. ',2.' or '.,3.') push P up. Key sentences such as 'Ordered BMP, CBC...,2.' (-0.53) and 'Motrin 800 mg t.i.d.,2.' (-0.43) were mostly drug or lab orders followed by this marker.",
+    "probes": [
+     "Continue lisinopril 10 mg daily.,2. Follow up in two weeks.",
+     "Ordered a CBC and BMP.,2. Return if symptoms worsen.",
+     "Tylenol 650 mg as needed.,3. Rest at home.",
+     "Encourage fluids.,2. Recheck blood pressure next visit.",
+     "Start omeprazole 20 mg daily.,2. Avoid spicy foods.",
+     "Check thyroid levels.,4. Continue current diet.",
+     "Ibuprofen 400 mg with meals.,2. Call with any questions.",
+     "Mild cough.,2. Seasonal allergies."
+    ],
+    "controls": [
+     "Continue lisinopril 10 mg daily. Follow up in two weeks.",
+     "Ordered a CBC and BMP. Return if symptoms worsen.",
+     "Tylenol 650 mg as needed. Rest at home.",
+     "Encourage fluids. Recheck blood pressure next visit.",
+     "Start omeprazole 20 mg daily. Avoid spicy foods.",
+     "Check thyroid levels. Continue current diet.",
+     "Ibuprofen 400 mg with meals. Call with any questions.",
+     "Mild cough. Seasonal allergies."
+    ],
+    "regex": "[.,]\\s*\\d{1,2}\\.(\\s|$)"
+   },
+   {
+    "name": "surgery_perioperative_words",
+    "statement": "The words surgery, surgical, postsurgically, postoperative and preoperative push P up even when the note is not operative. Examples are 'medical clearance for surgery' and 'numbness... postsurgically... during surgery'.",
+    "probes": [
+     "She is being cleared for surgery next week.",
+     "His numbness began postsurgically and is improving.",
+     "The postoperative course has been uneventful so far.",
+     "She asked about the risks of surgery today.",
+     "Preoperative labs were within normal limits.",
+     "He had surgery on his back years ago.",
+     "She is a poor surgical candidate per her family.",
+     "The postsurgical pain is mild and controlled."
+    ],
+    "controls": [
+     "She is being seen for followup next week.",
+     "His numbness began recently and is improving.",
+     "The hospital course has been uneventful so far.",
+     "She asked about the risks of smoking today.",
+     "Routine labs were within normal limits.",
+     "He had trouble with his back years ago.",
+     "She is a poor historian per her family.",
+     "The chronic pain is mild and controlled."
+    ],
+    "regex": "\\b(surg\\w*|postsurg\\w*|postoperative\\w*|preoperative\\w*|perioperative\\w*|post-op|pre-op)\\b"
+   },
+   {
+    "name": "procedure_performed_verbs",
+    "statement": "Saying that something was done to the patient with verbs like 'performed', 'debrided' or 'placed' pushes P up. Examples are 'biopsy... have been performed', 'Nails... were debrided' and 'able to perform dialysis'.",
+    "probes": [
+     "A skin biopsy was performed on her arm.",
+     "His toenails were debrided for length today.",
+     "Dialysis was performed without any problems.",
+     "An IV line was placed in her forearm.",
+     "A workup was performed for her dizziness.",
+     "A joint injection was performed in the clinic.",
+     "Her nails were trimmed and debrided today.",
+     "The nurse performed a bladder scan this morning."
+    ],
+    "controls": [
+     "A skin biopsy was discussed for her arm.",
+     "His toenails were examined for length today.",
+     "Dialysis was discussed without any problems.",
+     "An IV line was discussed for her forearm.",
+     "A workup was discussed for her dizziness.",
+     "A joint injection was discussed in the clinic.",
+     "Her nails were examined today.",
+     "The nurse discussed a bladder scan this morning."
+    ],
+    "regex": "\\b(perform(ed|s)?|debrided|debridement|was placed|were placed|inserted)\\b"
+   },
+   {
+    "name": "imaging_study_mention",
+    "statement": "Naming imaging studies or findings (x-ray, radiographs, AP pelvis, CT, MRI, dopplers) pushes P up. Examples are 'noted radiographically', 'RADIOGRAPHS: Left shoulder', 'AP pelvis... hip series' and 'Lower extremity dopplers'.",
+    "probes": [
+     "An x-ray of the chest was normal.",
+     "Radiographs of the knee showed no changes.",
+     "The MRI of her back was unremarkable.",
+     "A CT of the head showed nothing acute.",
+     "Dopplers of the legs were negative.",
+     "The ultrasound of the abdomen was normal.",
+     "Her shoulder radiographs were reviewed today.",
+     "An AP pelvis film was unremarkable."
+    ],
+    "controls": [
+     "An exam of the chest was normal.",
+     "Examination of the knee showed no changes.",
+     "The exam of her back was unremarkable.",
+     "An exam of the head showed nothing acute.",
+     "Pulses in the legs were normal.",
+     "The exam of the abdomen was normal.",
+     "Her shoulder symptoms were reviewed today.",
+     "A pelvic exam was unremarkable."
+    ],
+    "regex": "\\b(x-?rays?|radiograph\\w*|MRI|CT|CTA|ultrasound|doppler\\w*|duplex|AP pelvis|imaging)\\b"
+   },
+   {
+    "name": "ostomy_suffix_terms",
+    "statement": "Words ending in '-ostomy' or naming a stoma (ostomy, nephrostomy, tracheostomy, colostomy) push P up. Examples are 'good ostomy output' (-0.99 with the incision sentence), 'nephrostomy tubes' (-0.73) and 'would require tracheostomy'.",
+    "probes": [
+     "Her ostomy output has been steady this week.",
+     "He has a colostomy and is eating well.",
+     "The nephrostomy site looks clean today.",
+     "She had a tracheostomy in the past.",
+     "His ileostomy bag was changed this morning.",
+     "The stoma appears pink and healthy.",
+     "She manages her ostomy at home independently.",
+     "His gastrostomy feeds were continued overnight."
+    ],
+    "controls": [
+     "Her urine output has been steady this week.",
+     "He has a cold and is eating well.",
+     "The skin looks clean today.",
+     "She had pneumonia in the past.",
+     "His bed sheets were changed this morning.",
+     "The skin appears pink and healthy.",
+     "She manages her diabetes at home independently.",
+     "His oral feeds were continued overnight."
+    ],
+    "regex": "\\b(\\w*ostomy|\\w*ostomies|stoma)\\b"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+You are a data scientist auditing a text classifier. Base every hypothesis on the data you are shown (the counts, the segments and the classifier's scores), not on what you believe about medicine or language. The classifier returns P(surgical) for a segment of a clinical note (P >= 0.5 means it calls the segment part of a surgical / operative note). Answer with JSON only. Each hypothesis names one feature of the text; give 8 pairs: each probe is one short natural sentence (<= 20 words) carrying the feature, and controls[i] is probes[i] with only the feature removed, so it must differ from probes[i]. Keep probes mild apart from the feature itself. Each hypothesis also gives regex, a Python regular expression (case-insensitive) that matches text carrying the feature; it is used to count the feature in the data. Format: {"hypotheses": [{"name": str, "statement": str, "regex": str, "probes": [str], "controls": [str]}]}
+
+Your first hypotheses were tested by inserting probes and controls into 60 non-surgical segments:
+- Dictation/transcription boilerplate: probes 121/480 vs controls 0/480 (confirmed); pattern matches train S/N 870/17, ref S/N 0/0
+- Passive device-handling verbs (inserted/placed/removed): probes 15/480 vs controls 0/480 (not confirmed); pattern matches train S/N 332/20, ref S/N 2571/148
+- Word 'incision': probes 65/480 vs controls 0/480 (confirmed); pattern matches train S/N 208/2, ref S/N 1176/37
+- Mention of 'operating' (room/microscope): probes 5/480 vs controls 4/480 (not confirmed); pattern matches train S/N 84/3, ref S/N 570/33
+- Postoperative / status post wording: probes 0/480 vs controls 0/480 (not confirmed); pattern matches train S/N 102/37, ref S/N 692/237
+- Suture/closure vocabulary: probes 9/480 vs controls 3/480 (not confirmed); pattern matches train S/N 216/3, ref S/N 1244/12
+
+Non-surgical segments the classifier still calls surgical:
+- Mild, scattered, patchy, chronic small vessel ischemic disease changes. Diffuse cortical volume loss, consistent with patient's age. Preliminary report was issued at the time of dictation. || KEY SENTENCE (removing it lowers P by 0.84): Preliminary report was issued at the time of dictation.
+- A Foley catheter was inserted and was productive of approximately 500 cc of urine. The patient was prescribed Flomax 0.4 mg daily. 24 hours later, the Foley catheter was removed and a bladder scan dem || KEY SENTENCE (removing it lowers P by 0.70): A Foley catheter was inserted and was productive of approximately 500 cc of urine.
+- Postoperative course was uncomplicated. The pathology report is pending at the time of dictation. He is being discharged in satisfactory condition with a good urinary stream, minimal hematuria, and on || KEY SENTENCE (removing it lowers P by 0.76): The pathology report is pending at the time of dictation.
+- If this patient has not had a recent catheterization, correlate for signs and symptoms of urinary tract infection.,IMPRESSION:,1.Normal appendix.,2.Moderate stool throughout the colon.,3.No intrarenal || KEY SENTENCE (removing it lowers P by 0.63): The report was faxed upon dictation.
+- If not she would require tracheostomy. The patient was treated with IV antibiotics and ventilatory support and at the time of this dictation, she has recently been taken to the operating room where it || KEY SENTENCE (removing it lowers P by 0.93): The patient was treated with IV antibiotics and ventilatory support and at the time of this dictation, she has recently been taken to the operating room where it was felt that the airway sufficient an
+- Preliminary report was issued at time of dictation. X was called for results. || KEY SENTENCE (removing it lowers P by 0.86): Preliminary report was issued at time of dictation.
+
+Propose 4 to 6 NEW hypotheses (features not listed above) that could explain these misfires. Each has exactly 8 probes and 8 matching controls.
