@@ -2073,7 +2073,9 @@
    "their_replies": 2,
    "score": 256,
    "views_1h": 196,
-   "views_1h_age": 1.0
+   "views_1h_age": 1.0,
+   "views_3h": 208,
+   "views_3h_age": 2.7
   },
   {
    "id": "18083918093721938",
@@ -3330,6 +3332,13 @@
    "slug": null,
    "their_replies": 0,
    "score": 0
+  },
+  {
+   "id": "18070333007626087",
+   "at": "2026-12-18T23:50",
+   "hook": "자고 일어나도 몸이 무거워 눈 뜨자마자 커피부터 찾게 됩니다.",
+   "views_1h": 153,
+   "views_1h_age": 1.0
   }
  ]
 }
