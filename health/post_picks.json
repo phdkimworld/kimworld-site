@@ -20503,5 +20503,74 @@
    "any": [],
    "not": "푸룬|티백|유산균|다이어트|캡슐|정\\b"
   }
+ },
+ "drusen-eye-exam-yellow-spots-worry-story": {
+  "title": "황반 노란 점, 눈 영양제 고르는 기준",
+  "point": "아연 하루 80mg에 비타민C·비타민E·구리가 함께 든 연구 조합(담배를 피우셨던 분은 베타카로틴 대신 루테인·지아잔틴)",
+  "crit": [
+   {
+    "k": "조합",
+    "v": "아레즈2(AREDS2)",
+    "rx": "아레즈 ?2|AREDS ?2|오큐아레즈"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "아연 80mg·구리 2mg",
+    "rx": ""
+   },
+   {
+    "k": "함께 든 것",
+    "v": "비타민C·비타민E",
+    "rx": ""
+   },
+   {
+    "k": "베타카로틴 대신",
+    "v": "루테인·지아잔틴",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "태준제약 오큐아레즈 투 플러스 plus",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8440337040&itemId=27147748644&vendorItemId=91428207771&traceid=V0-153-913f2d9eecca5ca2&requestid=20261219225309496084331503&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/XEhF4vUx1VGQQ2dBXHgE14Z6BSdwHKNgv1Y0aFKKJOI_zgeXUzABEdtbBy0LEaAXG5lyi_1ESIWJiAiZaYnI2keOGxmppAq3QwcLHgkAhY5ny8L4BJmAont3XcVI1y3YUlkYzRAGWWiJHolKvrZVie3YK0fJfZw_Fw9f1Nkfu4JFONHIbKwh65f3icgUAlWprhknihYb44XwBUa1Hg4fgI23OiIU4WtxlgEgC5oY8-cZQr2slWYAm-D6AuH_emOxmKAwLGcz05MlMXr44rbydSJSybTDs6gr2G694lsJ98DSuLQYejpOECo0nSDEtEWjEkbfsZsUWisXb4pa6yT4TolhjBhNA0RSef4SiPpkLdfZ3vvOxrnnj_EdOcBAZ6FjD98SMNO4vtR7Ky6ZG_Wb1gGeoxCCEMmJRZB41DuqgXMphdrmdnCENwwaX2N44SFusWnDthgnnYR8JW3dCew4ERX8YG8ClSnNJClg8cdOr_Gcj1Ar-H-ifu-C3rvj5jgmhQNgSyUWyV1ewjjT4j4sUpOYE-r-ZemrJpm5BCFjtl7jg_ZZfB6WXSdV8opLcGFEzf0T5Tcp6BWda5OwkDgr5Z7ErM3ypnk3M-PUmCxnqXS3BDL2",
+    "price": 34500,
+    "rocket": false,
+    "src": "search:아레즈2 루테인 아연"
+   },
+   {
+    "name": "바슈롬 프리저비전 AREDS 2 아이 비타민 미네랄 아레즈2 루테인 비타민C 지아잔틴 아연 비타민E 미니 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8290751140&itemId=24667718293&vendorItemId=96460835450&traceid=V0-153-56f985db4158ccec&requestid=20261219225309496084331503&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/_oiKU7lUr6g5vsnp_qK4oMtNAkCUi-SLBuqXTiMnw2pJVmw9QN6KuxUo-0yyckJy7ZfA5HCwchjIcwfQD4lM8z9bPIgHJsUblqv_LWkRJsfW8imNkLibmejj1sUoWTgUEyj_pn1ZNYEJBjtGHnh8woRVIKNIgp4oRLMBZtkwPMcBo__QAXXj5-ZUWhP3mT1Ab1zDmfaV0uVjOKvobi7xd8qmxlQzg6MIFgOtU1Us08gEVuJ1UdpMr1AYwFwbsFNBDImt2gKPr7mCjptZBm_D0DJmFZWwJk_30hqP1JZ8ZKnOApLur2RR3BDawQ0Q1AUF9KYkKRHdhwnJ371bZEgwkJL7dVceopftMJRhgr_zQxruHFrkuFdxik0vaS9OKVwh_EsQcFjywCcaOdGwhKu-GNO0CB3ZSP_8GKHJLzlnMHAecQrKZ81GRxaWjINdyAkcDO8t5I4B4LaJUwrSOiK_-JdAaoShINiumdSIXkQPpXoS9lIoE8aEcNH6ryMsELwPSgL1wFxW1NrZzeg0kajsaepa_-PZ4W1SPM655nw_eG-ynuzez2rnW2D_aVsY2txDA6lwnA-pj1znilO8PSsbR--I8QwqmthaRbfMGY1SmexIU83mVw==",
+    "price": 66400,
+    "rocket": false,
+    "src": "search:아레즈2 루테인 아연"
+   },
+   {
+    "name": "프리저비전 아레즈 2 포뮬러 츄어블 타블렛 믹스드 베리 플레이버",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6157596598&itemId=24047665032&vendorItemId=95255437927&traceid=V0-153-7bf15dbf50111d2e&requestid=20261219225309496084331503&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/QiQlRw7v_PXDt30UQj7KHaScJUl22bmtfItnuKTjSJkjeZAPYZyjQOyk6SE39SIJHZBCkCeRH8TW8aG1KpMwujN_jHoABmjpOj-lZRIXf2WgbAd_z6UnjH3MxsHY8Blbea1kNiea-y46RgICXf30BlRq086zoEFCnCHV6WZgTDRDITpUlU_6zyvGyEXIPCyqNU8GVQvt1-PzXeQ89TK8Yt3pMiw0nb40q9RblzYp428UW5SoM61811olNN5rwWwrr36L19EKLUNH2naVZ8YqBlpCJhHns_khMWRGKkC9indAZNVsJG9cNMbj31fmfIr803OPR-UysncMObuf21V2wZFAF5x0-MDBRb2An6b0EXsZClcjE4VBVYPocsLRi-UlCDCLypPFXlk3rpqoNSeGE02c2RNzsXjoOj_47yau290Ino0yBvMPBqS6ZLU8cJCWz1YmTbaFfiiuJ7wtzuUxjWS5BD3NlSEyVMWjOugkSEa98rmFJ5rXJ7sS_jTBkHeq-KMUzfKxK72B2cJUJA42Db5trsXODRzNAUWnnt67TBdhMNxG2lF5mKostEAH8aM1e4LSHNV9VcEe45xqM1OB1kX-wLSDkw9XvDHpKERqbcJAE2s=",
+    "price": 35730,
+    "rocket": false,
+    "src": "search:아레즈2 루테인 아연"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "황반 노란 점",
+   "아연 80mg 조합"
+  ],
+  "rule": {
+   "queries": [
+    "아레즈2 루테인 아연",
+    "프리저비전 아레즈2"
+   ],
+   "all": [],
+   "any": [
+    "아레즈|AREDS"
+   ],
+   "not": "키즈|어린이|강아지|반려"
+  }
  }
 }
