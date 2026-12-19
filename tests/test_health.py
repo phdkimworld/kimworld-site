@@ -21,6 +21,7 @@ def main() -> int:
     test_og_image()
     test_app_install()
     test_go_short_links()
+    test_fb_stats()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -245,6 +246,19 @@ def test_go_short_links():
         assert to.startswith("/p/") and "utm_medium=typed" in to, (k, to)
     h = hb.GO_HTML.format(to="/p/x/?a=1&amp;b=2", js='"/p/x/?a=1&b=2"')
     assert 'http-equiv="refresh"' in h and "location.replace" in h and "noindex" in h
+
+
+def test_fb_stats():
+    """12-19 페이스북 페이지 추적: 최근 30일 글 중 오래 안 센 것부터, 관리 화면에 '페이스북 페이지' 칸과 플랫폼 버튼."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    import fb_health as fbh
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 19, 12, 0, tzinfo=timezone.utc)
+    done = {"a": {"fb_id": "1", "at": "2026-12-18T01:00"}, "b": {"fb_id": "2", "at": "2026-12-19T01:00"},
+            "old": {"fb_id": "3", "at": "2026-10-01T01:00"}, "noid": {"fb_id": None, "at": "2026-12-19T01:00"}}
+    assert fbh.pick_stats(done, {"a": {"upd": "2026-12-19T11:00"}}, now) == ["b", "a"]
+    assert fbh.pick_stats(done, {}, now, n=1) == ["a"]
+    assert "fb_stats.json" in hb.ADMIN_HTML and "'페이스북'];" in hb.ADMIN_HTML
 
 if __name__ == "__main__":
     sys.exit(main())

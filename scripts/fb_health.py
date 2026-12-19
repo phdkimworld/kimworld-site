@@ -19,6 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -253,7 +254,74 @@ def cross(tok, pid):
     print("FBH:" + json.dumps({"mode": "cross", "posted": n, "left": max(0, len(todo) - n), "fail": fail}, ensure_ascii=False))
     if fail:
         print(f"::warning::페이스북 게시 실패 {fail[0]}")
+    try:
+        stats(tok, pid)
+    except Exception as ex:  # 지표 실패가 게시 결과를 가리지 않게
+        print(f"::warning::페이스북 지표 실패 {str(ex)[:160]}")
     return 0 if not fail else 1
+
+
+# 12-19 운영자 "페북 페이지도 트랙킹해 관리 페이지에서": 올린 글별 조회·도달·반응·댓글·공유와 페이지 팔로워 → stats.json → 관리 화면 '페이스북 페이지' 칸.
+#   cross(매시 Threads 게시 뒤)가 끝에 부른다. 최근 30일 글 중 오래 안 고친 것부터 PER_STATS 편씩(호출 수 제한). 공개 지표만, 매출 없음.
+STATS = D / "stats.json"
+PER_STATS = 25
+METRICS = {"post_media_view": "views", "post_impressions_unique": "reach", "post_clicks": "clicks"}
+
+
+def pick_stats(done, posts, now, n=PER_STATS, days=30):
+    """다시 셀 글: 최근 days 일 안에 올린 글 중 마지막으로 센 때(upd)가 오래된 것부터 n편."""
+    cut = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M")
+    c = [s for s, v in done.items() if v.get("fb_id") and v.get("at", "") >= cut]
+    return sorted(c, key=lambda s: ((posts.get(s) or {}).get("upd", ""), s))[:n]
+
+
+def stats(tok, pid, n=PER_STATS):
+    now = datetime.now(timezone.utc)
+    st = load(STATS, {})
+    posts, done = st.get("posts", {}), load(FB_POSTED, {})
+    bad = st.get("bad_metrics", {})
+    # 안 되는 지표(권한·폐지)는 하루 한 번만 다시 시도
+    use = [m for m in METRICS if not bad.get(m) or bad[m].get("at", "") < (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M")]
+    errs, k = [], 0
+    for s in pick_stats(done, posts, now, n):
+        row = dict(posts.get(s) or {})
+        try:
+            r = call("GET", done[s]["fb_id"], {"fields": "shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)"}, tok)
+            row.update(reactions=((r.get("reactions") or {}).get("summary") or {}).get("total_count", 0),
+                       comments=((r.get("comments") or {}).get("summary") or {}).get("total_count", 0),
+                       shares=(r.get("shares") or {}).get("count", 0))
+        except FbError as e:
+            errs.append(f"{s}: {e}")
+            if "code=190" in str(e) or "HTTP 401" in str(e):
+                break
+            continue
+        for m in list(use):
+            try:
+                ins = call("GET", f"{done[s]['fb_id']}/insights", {"metric": m}, tok).get("data", [])
+                vals = (ins[0].get("values") or [{}]) if ins else [{}]
+                row[METRICS[m]] = vals[-1].get("value", 0) or 0
+                bad.pop(m, None)
+            except FbError as e:
+                bad[m] = {"at": now.strftime("%Y-%m-%dT%H:%M"), "err": str(e)[:160]}
+                use.remove(m)
+        row["at"] = done[s].get("at", "")
+        row["upd"] = now.strftime("%Y-%m-%dT%H:%M")
+        posts[s] = row
+        k += 1
+    page = st.get("page", {})
+    for fields in ("followers_count,fan_count", "followers_count"):
+        try:
+            page = {kk: v for kk, v in call("GET", pid, {"fields": fields}, tok).items() if kk != "id"}
+            break
+        except FbError as e:
+            errs.append(f"page: {e}")
+    st.update(at=now.strftime("%Y-%m-%dT%H:%M"), page=page, posts=posts, bad_metrics=bad, n_posted=len(done))
+    if k or page:
+        save(STATS, st)
+    print("FBH:" + json.dumps({"mode": "stats", "counted": k, "page": page, "bad_metrics": sorted(bad), "err": errs[:3]}, ensure_ascii=False))
+    if errs:
+        print(f"::warning::페이스북 지표 {errs[0]}")
+    return 0
 
 
 def refresh(tok, pid):
@@ -291,6 +359,8 @@ def main():
         return hide(tok, pid, undo=True)
     if mode == "cross":
         return cross(tok, pid)
+    if mode == "stats":
+        return stats(tok, pid, n=200)
     if mode == "refresh":
         return refresh(tok, pid)
     print(f"::error::모르는 mode {mode}")

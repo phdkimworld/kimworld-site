@@ -617,13 +617,24 @@ html+='<h2>브랜드별 전환 <small>노출 = 그 브랜드 제품이 보인 �
 html+='<h2>클릭 자리</h2>'+tb(['종류 · 자리','클릭'],H(d.clicks).slice(0,20).map(function(x){return [esc(x.kind+' · '+x.sub),f(x.n)]}));
 html+='<h2>시청자 프로필별</h2>'+tb(['프로필','방문','쪽수','쿠팡 클릭'],H(d.profiles).slice(0,12).map(function(x){return [esc(x.prof),f(x.sess),f(x.pv),f(x.coupang)]}));
 html+='<h2>댓글 많은 페이지</h2>'+tb(['페이지','댓글','필명 댓글'],(d.comments||[]).map(function(x){return [esc(x.slug.replace(/^h-/,'')),f(x.n),f(x.named)]}));
-box.innerHTML=html+'<div id="kw"></div>';kw(H(d.campaigns))}).catch(function(){box.textContent='불러오지 못했습니다.'})}
+box.innerHTML=html+'<div id="fb"></div><div id="kw"></div>';fb(d);kw(H(d.campaigns))}).catch(function(){box.textContent='불러오지 못했습니다.'})}
 // 12-02 운영자 "각 포스트를 다각도 키워드 별로도 트랙해서 애널리틱스에 넣고" + "애널리틱스 페이지에도 추가": 글 키워드(/post_tags.json) × 캠페인 방문·클릭
+// 12-19 운영자 "페북 페이지도 트랙킹해 관리 페이지에서": 페이지 팔로워 + 글별 조회·반응(/fb_stats.json, fb_health.py stats가 매시 25편씩 갱신) + 몰 방문·쿠팡 클릭(utm_source=facebook)
+function fb(d){fetch('/fb_stats.json').then(function(r){return r.json()}).then(function(S){var P=S.posts||{},pg=S.page||{},cs={},sv={s:0,c:0};
+(d.campaigns||[]).forEach(function(x){if(x.src!=='facebook')return;var k=String(x.camp||'').replace(/\.(reply|post|selflink)$/,'');var o=cs[k]=cs[k]||{s:0,c:0};o.s+=x.sess||0;o.c+=x.clicks||0});
+(d.sources||[]).forEach(function(x){if(x.src==='facebook'){sv.s+=x.sess||0;sv.c+=x.clicks||0}});
+var ks=Object.keys(P).sort(function(a,b){return (P[b].at||'')<(P[a].at||'')?-1:1}),t={v:0,r:0,e:0},wk=new Date(Date.now()-7*864e5).toISOString().slice(0,16),n7=0;
+ks.forEach(function(k){var p=P[k];t.v+=p.views||p.reach||0;t.r+=(p.reactions||0);t.e+=(p.comments||0)+(p.shares||0);if((p.at||'')>=wk)n7++});
+var h='<h2>페이스북 페이지 <small>글 = Threads 글 그대로 · 조회·반응은 최근 30일 글(마지막 갱신 '+esc(S.at||'-')+' UTC) · 몰 방문·쿠팡 클릭은 utm_source=facebook('+D+'일)</small></h2>';
+h+='<div class="kp"><div><small>팔로워</small><b>'+f(pg.followers_count||pg.fan_count)+'</b></div><div><small>올린 글(7일)</small><b>'+f(S.n_posted)+' ('+f(n7)+')</b></div><div><small>조회 합계(30일 글)</small><b>'+f(t.v)+'</b></div><div><small>반응 · 댓글+공유</small><b>'+f(t.r)+' · '+f(t.e)+'</b></div><div><small>몰 방문</small><b>'+f(sv.s)+'</b></div><div><small>쿠팡 클릭</small><b>'+f(sv.c)+'</b></div></div>';
+if(S.bad_metrics&&Object.keys(S.bad_metrics).length)h+='<p class="note">못 받은 지표: '+esc(Object.keys(S.bad_metrics).join(', '))+'</p>';
+h+=tb(['글','올린 날','조회','도달','반응','댓글','공유','몰 방문','클릭'],ks.slice(0,40).map(function(k){var p=P[k],c=cs[k]||{s:0,c:0};return [esc(k),esc((p.at||'').slice(5,10)),f(p.views),f(p.reach),f(p.reactions),f(p.comments),f(p.shares),f(c.s),f(c.c)]}));
+document.getElementById('fb').innerHTML=h}).catch(function(){})}
 function kw(camps){fetch('/post_tags.json').then(function(r){return r.json()}).then(function(T){var by={};camps.forEach(function(x){var k=String(x.camp||'').replace(/\.(reply|post|selflink)$/,'');var o=by[k]=by[k]||{s:0,c:0};o.s+=x.sess||0;o.c+=x.clicks||0});
 var PL=window._kwp||'',A={},TS=0,TC=0;Object.keys(T).forEach(function(slug){var t=T[slug],m={s:0,c:0};(t.camps||[slug]).forEach(function(c){var o=by[c];if(o){m.s+=o.s;m.c+=o.c}});
 if(PL&&((t.tags||{})['플랫폼']||['Threads']).indexOf(PL)<0)return;TS+=m.s;TC+=m.c;/* 12-05 운영자 "콜라겐 키워드가 왜 두편이야": 조회·방문 0인 글도 편수에 넣음(조회 평균은 조회 기록 있는 글만으로) *//* 12-05 운영자 "오메가 3 37편은 뭐야. 똑바로 세": 몰 방문·클릭은 Threads 글에서만 나오므로 '편'은 Threads 글 수, 유튜브·블로그·릴스는 '다른 채널' 칸으로 따로(전체 보기). 플랫폼 버튼을 누르면 그 채널 수 */var isT=((t.tags||{})['플랫폼']||['Threads']).indexOf('Threads')>=0;Object.keys(t.tags||{}).forEach(function(dim){(t.tags[dim]||[]).forEach(function(v){var k=dim+'|'+v,a=A[k]=A[k]||{dim:dim,v:v,n:0,o:0,vn:0,vw:0,s:0,c:0};if(PL||isT)a.n++;else a.o++;if(t.views&&(PL||isT)){a.vn++;a.vw+=t.views};/* 12-08 태그 검증: 조회 평균에 유튜브 조회가 섞여 낮게 나오던 것 → 세는 글(Threads)만 */a.s+=m.s;a.c+=m.c})})});
 /* 12-08(나중) 운영자 "피밸류는 폐기하고. 그냥 편당 쿠팡 클릭 평균값을 지표로 사용해": 순열검정·판정 없앰, 글당 클릭 하나로 정렬 */
-var ps=['','Threads','유튜브 쇼츠','유튜브 롱폼','블로그','인스타 릴스'];
+var ps=['','Threads','유튜브 쇼츠','유튜브 롱폼','블로그','인스타 릴스','페이스북'];
 var h='<h2>글 키워드별 성적 <small>조회(Threads·유튜브 평균) + 몰 방문·쿠팡 클릭('+D+'일) · 편 = Threads 글 수(몰 방문·클릭은 Threads에서만 나옴, 플랫폼 버튼을 누르면 그 채널 글 수) · 타채널 = 유튜브·블로그·릴스 글 수 · 글당 = 클릭 ÷ 편 · 3편 미만은 흐리게 · 정렬 = 글당 클릭(3편 미만은 아래)</small></h2><p class="kwp">'+ps.map(function(p){return '<button type="button" data-p="'+p+'"'+(p===PL?' class="on"':'')+'>'+(p||'전체')+'</button>'}).join(' ')+'</p>';
 ['플랫폼','고민','대상','이야기 종류','발단 틀','근거 종류','성분·제품','제품군','게시 시간대'].forEach(function(dim){var rs=Object.keys(A).map(function(k){return A[k]}).filter(function(a){return a.dim===dim}).filter(function(a){return a.n>0||a.o>0}).sort(function(a,b){return ((a.n<3)-(b.n<3))||(b.c/(b.n||1e9)-a.c/(a.n||1e9))||(b.n-a.n)});var K_=dim==='성분·제품'?15:10;rs=rs.slice(0,K_);
 if(!rs.length)return;h+='<h3>'+dim+'</h3>'+tb(['키워드','편'].concat(PL?[]:['타채널']).concat(['글당 클릭','클릭','방문','조회']),rs.map(function(a){var g=a.n<3?' style="opacity:.5"':'';return ['<span'+g+'>'+esc(a.v)+'</span>',f(a.n)].concat(PL?[]:[f(a.o)]).concat(['<b>'+(a.n?(Math.round(a.c*100/a.n)/100):'-')+'</b>',f(a.c),f(a.s),f(Math.round((a.vn?a.vw/a.vn:0)))])}))});
@@ -1922,6 +1933,9 @@ def build(c: dict, cat: dict, out: Path) -> int:
     _pt = ROOT / "health/post_tags.json"  # 12-02 관리 화면 '글 키워드별 성적'(운영 저장소 hw_post_tags.py 가 씀 — 키워드·Threads 조회만, 매출 없음)
     if _pt.exists():
         (out / "post_tags.json").write_text(_pt.read_text(encoding="utf-8"), encoding="utf-8")
+    _fs = ROOT / "social/facebook_health/stats.json"  # 12-19 운영자 "페북 페이지도 트랙킹해 관리 페이지에서": 관리 화면 '페이스북 페이지' 칸(공개 지표만)
+    if _fs.exists():
+        (out / "fb_stats.json").write_text(_fs.read_text(encoding="utf-8"), encoding="utf-8")
     w("search/index.html", page(c, cat, f"검색 | {c['name']}", '<h1 class="t">통합 검색</h1><form class="sbx" action="./" role="search" onsubmit="return false"><input id="sq" name="q" type="search" placeholder="제품·성분·논문·질문" autofocus></form><div id="sr"></div>'
                                 + '<p class="note">제품 링크는 쿠팡 파트너스 링크이며 추천·보증이 아닙니다.</p>' + SEARCH_JS, "search/", "건강몰 제품·성분·논문 통합 검색", "", noindex=True))
     naver_page(c, cat, w, Path(__file__).resolve().parent.parent)
