@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s46-control-r1b",
+ "caller": "bio",
+ "run_id": "50553448854",
+ "at": "2026-12-19T23:24:49+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.099204,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "All-caps section header with colon",
+    "statement": "Misfires often contain an uppercase section header followed by a colon, such as 'PROCEDURES PERFORMED:,' (removal lowered P by 0.69), 'FOLLOWUP:' (0.22), 'EVALUATION/TREATMENT PLAN:' (0.36) and 'STUDY:' (0.37). The classifier may read structured note headers as operative-report formatting, whatever the header says.",
+    "probes": [
+     "HISTORY: She reports mild headaches for two days.",
+     "PLAN: Continue the current diet and recheck labs next week.",
+     "ASSESSMENT: Mild seasonal allergies.",
+     "FINDINGS: The lungs are clear bilaterally.",
+     "DIAGNOSIS: Viral upper respiratory infection.",
+     "MEDICATIONS: She takes a daily multivitamin.",
+     "SOCIAL HISTORY: He lives with his wife and does not smoke.",
+     "RECOMMENDATIONS: Drink more fluids and rest at home."
+    ],
+    "controls": [
+     "She reports mild headaches for two days.",
+     "Continue the current diet and recheck labs next week.",
+     "Mild seasonal allergies.",
+     "The lungs are clear bilaterally.",
+     "Viral upper respiratory infection.",
+     "She takes a daily multivitamin.",
+     "He lives with his wife and does not smoke.",
+     "Drink more fluids and rest at home."
+    ],
+    "regex": "(?-i:\\b[A-Z][A-Z/ ]{2,}[A-Z]\\s?:)"
+   },
+   {
+    "name": "Dictation / report-transmission language",
+    "statement": "Several misfires mention dictation or report handling: 'The report was faxed upon dictation' (removal lowered P by 0.78), 'at the time of this dictation' (0.64) and 'pending at the time of dictation'. Administrative dictation phrasing, which is typical of operative reports, may push P(surgical) up.",
+    "probes": [
+     "Her blood pressure was normal at the time of this dictation.",
+     "The report was faxed to her family doctor upon dictation.",
+     "Lab results were not available at the time of dictation.",
+     "He felt well today, per this dictation.",
+     "This note was dictated after the clinic visit.",
+     "The cholesterol level is pending at the time of dictation.",
+     "Her cough has improved as of this dictation.",
+     "The findings were transcribed and sent to the clinic."
+    ],
+    "controls": [
+     "Her blood pressure was normal today.",
+     "The report was sent to her family doctor.",
+     "Lab results were not available yet.",
+     "He felt well today.",
+     "This note was written after the clinic visit.",
+     "The cholesterol level is pending.",
+     "Her cough has improved.",
+     "The findings were sent to the clinic."
+    ],
+    "regex": "\\b(dictat\\w*|transcri\\w*|faxed)\\b"
+   },
+   {
+    "name": "Patient body positioning",
+    "statement": "Misfires describe how the patient was positioned: 'The patient was seated upright at a 90-degree angle' (removal lowered P by 0.37) and 'The patient was laid supine'. Positioning phrases resemble operative setup text and may raise P.",
+    "probes": [
+     "The patient was seated upright and answered questions calmly.",
+     "She lay supine while we listened to her heart.",
+     "He was positioned comfortably and his rash was examined.",
+     "Her abdomen was soft with the patient lying supine.",
+     "The patient sat upright in the chair during the interview.",
+     "He was placed prone for the skin check.",
+     "She was seated upright while her blood pressure was taken.",
+     "The child lay in a lateral position during the ear exam."
+    ],
+    "controls": [
+     "The patient answered questions calmly.",
+     "We listened to her heart.",
+     "His rash was examined.",
+     "Her abdomen was soft.",
+     "The patient spoke clearly during the interview.",
+     "He had a routine skin check.",
+     "Her blood pressure was taken.",
+     "The child was calm during the ear exam."
+    ],
+    "regex": "\\b(supine|prone|seated upright|sat upright|sitting upright|lateral (?:decubitus )?position|positioned|placed prone|lying supine|laid supine)\\b"
+   },
+   {
+    "name": "Specialist consultation / joint examination",
+    "statement": "Strong misfires involve consulting or examining with another physician: 'seen, discussed, and examined with Dr. Y' (removal lowered P by 0.94), 'have been consulted and both had recommended' (0.80) and 'General Surgery was then consulted' (0.40). The Dr. placeholder test was not confirmed, so the consult verb itself may be the driver.",
+    "probes": [
+     "Cardiology was consulted about her palpitations.",
+     "The patient was seen and examined with the attending physician.",
+     "Dermatology was consulted regarding the rash on her arm.",
+     "His case was discussed with the neurology team.",
+     "We consulted endocrinology about her thyroid levels.",
+     "She was referred to rheumatology for joint stiffness.",
+     "Nephrology was consulted about his kidney function.",
+     "The patient was examined together with the pulmonology fellow."
+    ],
+    "controls": [
+     "She reported palpitations.",
+     "The patient was seen in clinic.",
+     "She has a rash on her arm.",
+     "His case was reviewed today.",
+     "Her thyroid levels were checked.",
+     "She reports joint stiffness.",
+     "His kidney function was checked.",
+     "The patient was seen today."
+    ],
+    "regex": "\\b(consult(?:ed|ation|ing)?|referred to|examined (?:with|together with)|discussed with (?:the|dr))\\b"
+   },
+   {
+    "name": "Informed consent / risks-benefits discussion",
+    "statement": "Misfires include consent boilerplate: 'Risks, benefits and alternatives were discussed' (inside a key sentence that lowered P by 0.36), 'signed the standard informed consent form' and 'All questions were answered'. This boilerplate is typical of pre-procedure text and may raise P even without any operation.",
+    "probes": [
+     "Risks and benefits of the new allergy pill were discussed.",
+     "She signed a consent form for the blood draw.",
+     "All questions were answered about her diet plan.",
+     "Risks, benefits, and alternatives of physical therapy were reviewed.",
+     "Informed consent was obtained for the flu vaccine.",
+     "He understood the risks of stopping his blood pressure pill.",
+     "All her questions were answered regarding the eye drops.",
+     "Benefits and risks of the cough syrup were explained."
+    ],
+    "controls": [
+     "The new allergy pill was started.",
+     "She had a blood draw.",
+     "She received a diet plan.",
+     "Physical therapy was started.",
+     "The flu vaccine was given.",
+     "He continues his blood pressure pill.",
+     "She was given the eye drops.",
+     "The cough syrup was prescribed."
+    ],
+    "regex": "\\b(informed consent|consent form|consent was obtained|risks?,? (?:and |benefits)|benefits and risks|alternatives were (?:discussed|reviewed)|questions were answered)\\b"
+   },
+   {
+    "name": "Medication dose / rate with units",
+    "statement": "Misfires contain precise dosing and timing: '0.2 units per hour from 8 a.m.' with 'The insulin was to be NovoLog' (removal lowered P by 0.42), 'Levaquin 750 mg' and 'Bactrim DS every 12 hours'. Numeric doses with units may resemble perioperative orders and raise P.",
+    "probes": [
+     "She takes metformin 500 mg twice daily with meals.",
+     "He uses ibuprofen 400 mg every 8 hours for knee pain.",
+     "Insulin runs at 2 units per hour overnight.",
+     "She was given amoxicillin 875 mg every 12 hours.",
+     "He takes lisinopril 10 mg each morning.",
+     "The child received acetaminophen 160 mg for fever.",
+     "She takes vitamin D 1000 units daily.",
+     "He uses albuterol 2 puffs every 4 hours as needed."
+    ],
+    "controls": [
+     "She takes metformin with meals.",
+     "He uses ibuprofen for knee pain.",
+     "Insulin runs overnight.",
+     "She was given amoxicillin.",
+     "He takes lisinopril each morning.",
+     "The child received acetaminophen for fever.",
+     "She takes vitamin D.",
+     "He uses albuterol as needed."
+    ],
+    "regex": "\\b\\d+(?:\\.\\d+)?\\s?(?:mg|mcg|units?|ml|puffs?)\\b|\\bevery \\d+ hours\\b|\\bper hour\\b"
+   }
+  ]
+ }
+}
