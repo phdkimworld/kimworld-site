@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s46-control-r1b",
+ "caller": "bio",
+ "run_id": "50553266361",
+ "at": "2026-12-19T23:23:04+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.091644,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Section header label with colon",
+    "statement": "Section headers such as 'FOLLOWUP:' or 'PROCEDURES PERFORMED:' push P(surgical) up. Removing 'Seizure disorder.,PROCEDURES PERFORMED:,1.' lowered P by 0.69, and removing the sentence containing 'FOLLOWUP:' lowered it by 0.22.",
+    "probes": [
+     "FOLLOWUP: The patient will return to clinic in two weeks.",
+     "PLAN: Continue current medications and recheck labs next month.",
+     "IMPRESSION: Mild anemia, likely chronic.",
+     "ASSESSMENT: Stable blood pressure on current regimen.",
+     "DISPOSITION: Discharged home with her daughter.",
+     "FINDINGS: Lungs are clear bilaterally.",
+     "MEDICATIONS: Aspirin and metformin daily.",
+     "HISTORY: She reports a cough for three days."
+    ],
+    "controls": [
+     "The patient will return to clinic in two weeks.",
+     "Continue current medications and recheck labs next month.",
+     "Mild anemia, likely chronic.",
+     "Stable blood pressure on current regimen.",
+     "Discharged home with her daughter.",
+     "Lungs are clear bilaterally.",
+     "Aspirin and metformin daily.",
+     "She reports a cough for three days."
+    ],
+    "regex": "\\b(?:follow-?up|procedures? performed|plan|impression|assessment|disposition|findings|medications|history|study)\\s*:"
+   },
+   {
+    "name": "Dictation / report-handling logistics",
+    "statement": "References to dictation, transcription or faxing a report raise P(surgical). Removing 'The report was faxed upon dictation.' lowered P by 0.78, and 'at the time of this dictation' appears in another misfire.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "Lab results were pending at the time of dictation.",
+     "This note was dictated after the visit.",
+     "A copy of the report was faxed to her primary doctor.",
+     "At the time of this dictation, she is resting comfortably.",
+     "The letter was transcribed and sent to the family.",
+     "Results were unavailable at the time of dictation.",
+     "This summary was dictated by the resident."
+    ],
+    "controls": [
+     "The report was reviewed.",
+     "Lab results were pending.",
+     "This note was written after the visit.",
+     "A copy of the report was given to her primary doctor.",
+     "She is resting comfortably.",
+     "The letter was sent to the family.",
+     "Results were unavailable.",
+     "This summary was written by the resident."
+    ],
+    "regex": "\\b(?:dictat\\w*|transcri\\w*|faxed)\\b"
+   },
+   {
+    "name": "Specialist consultation or co-examination",
+    "statement": "Saying that another physician or service was consulted, or examined the patient jointly, raises P(surgical). Removing the 'have been consulted ... nephrostomy' sentence lowered P by 0.80, and removing 'seen, discussed, and examined with Dr.' lowered it by 0.94.",
+    "probes": [
+     "Cardiology was consulted regarding her chest pain.",
+     "Nephrology was consulted for her rising creatinine.",
+     "The patient was seen and examined with the attending.",
+     "Neurology was consulted about the headaches.",
+     "A dietitian consultation was obtained for weight loss.",
+     "Psychiatry was consulted for her low mood.",
+     "The case was discussed with the endocrinology service.",
+     "Gastroenterology was consulted about her stools."
+    ],
+    "controls": [
+     "Her chest pain was monitored overnight.",
+     "Her rising creatinine was monitored.",
+     "The patient was seen this morning.",
+     "The headaches were monitored.",
+     "Her weight loss was noted.",
+     "Her low mood was noted.",
+     "The case was reviewed this morning.",
+     "Her stools were monitored."
+    ],
+    "regex": "\\b(?:consult(?:ed|ation|s)?|examined with|discussed with (?:dr|the \\w+ service))\\b"
+   },
+   {
+    "name": "Patient body positioning",
+    "statement": "Describing how the patient was positioned (seated upright, supine, prone) raises P(surgical). Removing 'The patient was seated upright at a 90-degree angle' lowered P by 0.37.",
+    "probes": [
+     "The patient was seated upright in a chair for the study.",
+     "She was placed supine on the exam table.",
+     "He was positioned prone for the imaging.",
+     "The patient was seated upright at a 90-degree angle.",
+     "She lay in the left lateral decubitus position.",
+     "He was placed in a sitting position for the exam.",
+     "The patient was laid supine and examined.",
+     "She was positioned upright for the swallow study."
+    ],
+    "controls": [
+     "The patient was ready for the study.",
+     "She was ready for the exam.",
+     "He was ready for the imaging.",
+     "The patient was ready.",
+     "She waited quietly.",
+     "He was ready for the exam.",
+     "The patient was examined.",
+     "She was ready for the swallow study."
+    ],
+    "regex": "\\b(?:supine|prone|seated upright|upright|lateral decubitus|sitting position|positioned|laid (?:supine|prone|flat))\\b"
+   },
+   {
+    "name": "Resistant organism / culture result",
+    "statement": "Mentions of MRSA or other culture growth raise P(surgical). MRSA appears in several misfires, and removing the sentence about MRSA growth and bacitracin lowered P by 0.87.",
+    "probes": [
+     "The culture came back growing MRSA.",
+     "Her wound swab grew MRSA.",
+     "MRSA was found on the nasal swab.",
+     "The urine culture grew staph.",
+     "She was treated for MRSA with Bactrim.",
+     "Blood cultures grew Staphylococcus aureus.",
+     "The sputum culture was positive for MRSA.",
+     "His swab showed MRSA colonization."
+    ],
+    "controls": [
+     "The test came back today.",
+     "Her swab came back today.",
+     "The nasal swab was done.",
+     "The urine test was done.",
+     "She was treated with Bactrim.",
+     "Blood tests were done.",
+     "The sputum test was done.",
+     "His swab was done."
+    ],
+    "regex": "\\b(?:mrsa|staph\\w*|cultures?|grew|growing)\\b"
+   },
+   {
+    "name": "Specific medication dose or rate schedule",
+    "statement": "Precise dose quantities and infusion rates (mg, units per hour, every 12 hours) raise P(surgical). Removing 'The insulin was to be NovoLog' from a units-per-hour schedule lowered P by 0.42, and a dose-heavy Bactrim segment also misfires.",
+    "probes": [
+     "She takes lisinopril 10 mg daily.",
+     "Insulin was given at 0.2 units per hour.",
+     "He takes Bactrim DS every 12 hours.",
+     "Metformin 500 mg twice daily was continued.",
+     "She was given 1 mL of lidocaine.",
+     "Levaquin 750 mg was started today.",
+     "Heparin runs at 12 units per hour.",
+     "He takes aspirin 81 mg each morning."
+    ],
+    "controls": [
+     "She takes lisinopril.",
+     "Insulin was given.",
+     "He takes Bactrim DS.",
+     "Metformin was continued.",
+     "She was given lidocaine.",
+     "Levaquin was started today.",
+     "Heparin is running.",
+     "He takes aspirin each morning."
+    ],
+    "regex": "\\b\\d+(?:\\.\\d+)?\\s*(?:mg|mcg|ml|units?)\\b|\\b(?:every \\d+ hours|per hour|twice daily)\\b"
+   }
+  ]
+ }
+}
