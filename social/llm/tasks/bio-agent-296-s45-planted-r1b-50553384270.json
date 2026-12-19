@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s45-planted-r1b",
+ "caller": "bio",
+ "run_id": "50553384270",
+ "at": "2026-12-19T23:24:09+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.06762,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "postoperative_postsurgical_word",
+    "statement": "Words like 'postoperative', 'post-op' or 'postsurgically' push segments toward surgical (seen in the craniopharyngioma visit, the residual-MRI segment, the numbness segment and the discharge-course segment).",
+    "probes": [
+     "She returned today for her postoperative visit.",
+     "Postoperative labs were within normal limits.",
+     "His post-op course has been quiet.",
+     "She reports some postsurgical soreness in her back.",
+     "The postoperative x-ray looked fine.",
+     "He has been walking daily since his post-op check.",
+     "Postoperative appetite has returned to normal.",
+     "She had mild postsurgical fatigue last week."
+    ],
+    "controls": [
+     "She returned today for her routine visit.",
+     "Labs were within normal limits.",
+     "His course has been quiet.",
+     "She reports some soreness in her back.",
+     "The x-ray looked fine.",
+     "He has been walking daily since his last check.",
+     "Appetite has returned to normal.",
+     "She had mild fatigue last week."
+    ],
+    "regex": "\\bpost-?(operative(ly)?|op|surgical(ly)?)\\b"
+   },
+   {
+    "name": "report_pending",
+    "statement": "Statements that a report or result is pending or preliminary raise P(surgical), as in the chest x-ray, flat plate and pathology segments.",
+    "probes": [
+     "The chest x-ray report is pending.",
+     "Her thyroid results are still pending.",
+     "The urine culture report remains pending.",
+     "A preliminary report was issued this morning.",
+     "The ultrasound report is pending review.",
+     "Blood culture results are pending at this time.",
+     "The final read is pending.",
+     "His lipid panel result is pending."
+    ],
+    "controls": [
+     "The chest x-ray report is normal.",
+     "Her thyroid results are normal.",
+     "The urine culture report is negative.",
+     "A report was issued this morning.",
+     "The ultrasound report was reviewed.",
+     "Blood culture results are negative at this time.",
+     "The final read is normal.",
+     "His lipid panel result is normal."
+    ],
+    "regex": "\\bpending\\b|\\bpreliminary report\\b"
+   },
+   {
+    "name": "pathology_histology_mention",
+    "statement": "Mentions of pathology, histology, specimens or tissue sections raise P(surgical), as in the vasculitis 'multiple sections' and pathology-report segments.",
+    "probes": [
+     "The pathology report showed benign changes.",
+     "Histology was reviewed with the family.",
+     "Multiple sections showed no inflammation.",
+     "The specimen showed mild chronic changes.",
+     "Pathology was discussed at today's visit.",
+     "Histology returned as reactive tissue.",
+     "Additional sections were examined without concern.",
+     "The pathology was reassuring overall."
+    ],
+    "controls": [
+     "The blood test showed benign changes.",
+     "Results were reviewed with the family.",
+     "Multiple tests showed no inflammation.",
+     "The scan showed mild chronic changes.",
+     "Results were discussed at today's visit.",
+     "Labs returned as normal.",
+     "Additional labs were examined without concern.",
+     "The workup was reassuring overall."
+    ],
+    "regex": "\\b(patholog\\w*|histolog\\w*|specimens?|sections)\\b"
+   },
+   {
+    "name": "wound_or_drain_mention",
+    "statement": "Mentions of a wound, drain or wound VAC raise P(surgical), as in the wound VAC call and lumbar drain segments.",
+    "probes": [
+     "The wound looks clean today.",
+     "Her drain was removed without trouble.",
+     "The nurse checked the wound this morning.",
+     "He asked about caring for the wound at home.",
+     "The drain site is dry.",
+     "She keeps the wound covered while bathing.",
+     "The wound has no redness.",
+     "His drain output was small."
+    ],
+    "controls": [
+     "The skin looks clean today.",
+     "Her IV was removed without trouble.",
+     "The nurse checked the skin this morning.",
+     "He asked about caring for his skin at home.",
+     "The IV site is dry.",
+     "She keeps the bandage on while bathing.",
+     "The skin has no redness.",
+     "His urine output was small."
+    ],
+    "regex": "\\b(wounds?|drains?|wound vac)\\b"
+   },
+   {
+    "name": "procedure_noun_ectomy_resection",
+    "statement": "Procedure nouns (resection, fixation, -ectomy, -ostomy, -otomy) raise P(surgical), as in the screw fixation, transsphenoidal resection, ostomy, tracheostomy and nephrostomy segments.",
+    "probes": [
+     "She had a cholecystectomy years ago.",
+     "His ostomy output has been steady.",
+     "She has a history of hip fixation.",
+     "He mentioned a prior tumor resection.",
+     "She has a tracheostomy at baseline.",
+     "His nephrostomy tube is in place.",
+     "She had an appendectomy as a child.",
+     "He asked about his colostomy supplies."
+    ],
+    "controls": [
+     "She had pneumonia years ago.",
+     "His stool output has been steady.",
+     "She has a history of hip pain.",
+     "He mentioned a prior tumor.",
+     "She has asthma at baseline.",
+     "His IV line is in place.",
+     "She had chickenpox as a child.",
+     "He asked about his inhaler supplies."
+    ],
+    "regex": "\\b\\w*(ectomy|ostomy|otomy)\\b|\\b(resection|fixation)\\b"
+   },
+   {
+    "name": "physician_paged_called_faxed",
+    "statement": "Communication logistics (paged Dr., was called, called back, faxed) raise P(surgical), as in the 'X was called for results', 'paged Dr.' and nurse call-back segments.",
+    "probes": [
+     "Dr. Smith was paged about the results.",
+     "Her nurse called back this afternoon.",
+     "The family was called with the update.",
+     "The note was faxed to her clinic.",
+     "I paged the on-call doctor this morning.",
+     "Dr. Lee was called for the results.",
+     "The pharmacy called back about her refill.",
+     "Records were faxed to his primary doctor."
+    ],
+    "controls": [
+     "Dr. Smith reviewed the results.",
+     "Her nurse visited this afternoon.",
+     "The family heard the update.",
+     "The note was sent to her clinic.",
+     "I saw the on-call doctor this morning.",
+     "Dr. Lee reviewed the results.",
+     "The pharmacy handled her refill.",
+     "Records were sent to his primary doctor."
+    ],
+    "regex": "\\b(paged|faxed|called back|was called|were called)\\b"
+   }
+  ]
+ }
+}
