@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s45-control-r1",
+ "caller": "bio",
+ "run_id": "50541281724",
+ "at": "2026-12-19T21:22:04+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.157164,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "incision_wound_stitch_vocabulary",
+    "statement": "Wound-closure words (incision, wound, stitches, sutures) push P(surgical) up even in clinic or follow-up text. These n-grams have 0 non-surgical training hits. False positives include the 'pain beneath the upper portion of the incision' sentence (P 0.99, removal drops 0.99) and 'perineal stitches removed ... perineal wound' (removal drops 0.62).",
+    "probes": [
+     "The patient reports mild pain near her incision since Tuesday.",
+     "Her wound looks clean and dry today.",
+     "Stitches were removed at today's clinic visit.",
+     "He asked about caring for the incision at home.",
+     "The wound is healing well without redness.",
+     "She noticed slight drainage from the incision this morning.",
+     "We discussed keeping the wound dry while showering.",
+     "Her sutures will be checked next week."
+    ],
+    "controls": [
+     "The patient reports mild pain near her stomach since Tuesday.",
+     "Her skin looks clean and dry today.",
+     "Bloodwork was drawn at today's clinic visit.",
+     "He asked about caring for the rash at home.",
+     "The rash is healing well without redness.",
+     "She noticed slight drainage from the nose this morning.",
+     "We discussed keeping the ear dry while showering.",
+     "Her labs will be checked next week."
+    ],
+    "regex": "\\b(incisions?|wounds?|stitch(es)?|sutures?)\\b"
+   },
+   {
+    "name": "operating_room_mention",
+    "statement": "Mentioning the operating room makes the classifier call a segment surgical regardless of context. In training, 'operating room' appears 69/0. A non-surgical history sentence 'recently been taken to the operating room' scored P 0.99, and removing it dropped P by 0.97.",
+    "probes": [
+     "She was recently taken to the operating room by another team.",
+     "He asked whether he would go to the operating room soon.",
+     "The operating room was notified of the delay.",
+     "Her husband waited outside the operating room all afternoon.",
+     "The family was told she returned from the operating room.",
+     "Nursing called the operating room about her medications.",
+     "He was transferred from the operating room to the floor.",
+     "The operating room schedule was full this week."
+    ],
+    "controls": [
+     "She was recently taken to the radiology department by another team.",
+     "He asked whether he would go to the clinic soon.",
+     "The pharmacy was notified of the delay.",
+     "Her husband waited outside the cafeteria all afternoon.",
+     "The family was told she returned from the imaging suite.",
+     "Nursing called the pharmacy about her medications.",
+     "He was transferred from the emergency department to the floor.",
+     "The clinic schedule was full this week."
+    ],
+    "regex": "\\boperating\\s+room\\b"
+   },
+   {
+    "name": "hash_number_token",
+    "statement": "A '#' followed by a number, as used for device sizes in operative notes (#15 French, #5-0 Prolene), raises P in non-surgical prescription or list text. Examples: 'pain #60 with no refills' (P 0.84, drop 0.74), 'Prescriptions same as #2' (P 0.67), and nails '#1, #2...' (P 0.99).",
+    "probes": [
+     "Percocet one tablet every 6 hours, #30 with no refills.",
+     "Toenails #1 and #2 on the left were thickened.",
+     "Ibuprofen 600 mg, #20, take with food.",
+     "Refill lisinopril 10 mg daily, #90.",
+     "Prescriptions same as #2.",
+     "Tramadol 50 mg as needed, #40 dispensed.",
+     "See problem #3 for her blood pressure plan.",
+     "Metformin 500 mg twice daily, #60 with two refills."
+    ],
+    "controls": [
+     "Percocet one tablet every 6 hours with no refills.",
+     "Toenails on the left were thickened.",
+     "Ibuprofen 600 mg, take with food.",
+     "Refill lisinopril 10 mg daily.",
+     "Prescriptions same as above.",
+     "Tramadol 50 mg as needed was dispensed.",
+     "See the problem list for her blood pressure plan.",
+     "Metformin 500 mg twice daily with two refills."
+    ],
+    "regex": "#\\s?\\d+"
+   },
+   {
+    "name": "lateral_extremity_anatomy",
+    "statement": "Side-specific limb anatomy (left/right lower extremity, hip, shoulder, leg) raises P in exam or history text. Examples: 'The left lower extremity, the thigh compartment is supple' (drop 0.77) and 'weak motor response to the left lower extremity' (drop 0.51), both in non-surgical segments.",
+    "probes": [
+     "She has mild weakness in the left lower extremity.",
+     "The right upper extremity shows normal strength.",
+     "He reports aching in the left hip after walking.",
+     "There is mild swelling of the right leg.",
+     "Sensation is intact in the left lower extremity.",
+     "She complains of stiffness in the right shoulder.",
+     "Pulses are palpable in the right lower extremity.",
+     "The left arm has a small bruise."
+    ],
+    "controls": [
+     "She has mild weakness today.",
+     "Her grip shows normal strength.",
+     "He reports aching after walking.",
+     "There is mild swelling noted.",
+     "Sensation is intact throughout.",
+     "She complains of stiffness in the mornings.",
+     "Pulses are palpable throughout.",
+     "The forehead has a small bruise."
+    ],
+    "regex": "\\b(left|right)\\s+(lower|upper)\\s+extremit(y|ies)\\b|\\b(left|right)\\s+(hip|shoulder|leg|arm|knee|foot|thigh)\\b"
+   },
+   {
+    "name": "fracture_orthopedics",
+    "statement": "Fracture descriptions and orthopedics consults are treated as surgical. 'Orthopedics was consulted' lowered P by 0.62 when removed (P 0.93). Fracture sentences lowered P by 0.30 to 0.49 in non-surgical segments (P 0.84, 0.92, 0.56).",
+    "probes": [
+     "X-ray showed a nondisplaced fracture of the wrist.",
+     "Orthopedics was consulted this morning.",
+     "She fell and sustained a hip fracture last week.",
+     "Imaging confirmed a fracture of the humerus.",
+     "He was seen by orthopedics for knee pain.",
+     "The fracture appears stable on today's film.",
+     "Her rib fracture is causing pain with breathing.",
+     "Orthopedics recommended rest and follow-up in two weeks."
+    ],
+    "controls": [
+     "X-ray showed mild arthritis of the wrist.",
+     "Neurology was consulted this morning.",
+     "She fell and sustained a hip bruise last week.",
+     "Imaging confirmed swelling around the humerus.",
+     "He was seen by rheumatology for knee pain.",
+     "The lung appears clear on today's film.",
+     "Her rib bruise is causing pain with breathing.",
+     "Cardiology recommended rest and follow-up in two weeks."
+    ],
+    "regex": "\\b(fractures?|orthop(a)?edics?|orthop(a)?edic)\\b"
+   },
+   {
+    "name": "tubes_catheters_drains",
+    "statement": "Mentions of catheters, tubes or drains raise P in non-operative text. Examples: 'recommended nephrostomy tubes' (P 0.97, drop 0.73), the Foley catheter course (P 0.99), and the lumbar drain follow-up (P 0.99).",
+    "probes": [
+     "A Foley catheter was inserted this evening.",
+     "Nephrostomy tubes were recommended by the consultants.",
+     "The Foley catheter was removed the next day.",
+     "Her drain output was minimal overnight.",
+     "The feeding tube is working well.",
+     "A chest tube remains in place.",
+     "Nursing flushed the catheter without difficulty.",
+     "We discussed removing the tube next week."
+    ],
+    "controls": [
+     "A urine sample was collected this evening.",
+     "Antibiotics were recommended by the consultants.",
+     "The heart monitor was removed the next day.",
+     "Her urine output was minimal overnight.",
+     "The inhaler is working well.",
+     "A heart monitor remains in place.",
+     "Nursing checked the vitals without difficulty.",
+     "We discussed stopping the medication next week."
+    ],
+    "regex": "\\b(catheters?|tubes?|drains?|nephrostomy)\\b"
+   }
+  ]
+ }
+}
