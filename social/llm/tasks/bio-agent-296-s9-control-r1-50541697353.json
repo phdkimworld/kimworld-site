@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s9-control-r1",
+ "caller": "bio",
+ "run_id": "50541697353",
+ "at": "2026-12-19T21:26:35+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.141384,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "passive device insertion/removal/placement verbs",
+    "statement": "Passive procedural verbs such as 'was inserted/removed/placed/passed' push P(surgical) up even in non-surgical notes. Evidence: the Foley catheter segment (P 0.98), laryngoscope 'was then inserted' (0.99), 'needle was placed' (0.96) and 'were removed intact' (0.98). The training n-grams 'inserted', 'removed and', 'then removed' and 'were placed' are all 0 in non-surgical training segments.",
+    "probes": [
+     "A Foley catheter was inserted in the emergency department.",
+     "The nasogastric tube was removed yesterday afternoon.",
+     "An intravenous line was placed in the left arm.",
+     "The scope was then passed into the stomach.",
+     "Her peripheral catheter was removed before discharge.",
+     "A nasal cannula was placed for oxygen.",
+     "The urinary catheter was inserted without difficulty.",
+     "The splint was removed at the clinic visit."
+    ],
+    "controls": [
+     "A Foley catheter was requested in the emergency department.",
+     "The nasogastric tube was discussed yesterday afternoon.",
+     "An intravenous line was considered in the left arm.",
+     "The scope was then cleaned by the nurse.",
+     "Her peripheral catheter was checked before discharge.",
+     "A nasal cannula was ordered for oxygen.",
+     "The urinary catheter was ordered without difficulty.",
+     "The splint was inspected at the clinic visit."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|removed|placed|passed|withdrawn)\\b"
+   },
+   {
+    "name": "ice/compression bandage injury-care instructions",
+    "statement": "Home-care instructions about ice, wrapping, compression bandages and injured body parts are called surgical. Several non-surgical segments of this kind score 0.67-0.97, and the 'Ice can be safely applied' sentence alone drops P by 0.79.",
+    "probes": [
+     "Wrap the injured ankle firmly with an elastic bandage.",
+     "Apply ice to the knee for twenty minutes.",
+     "Keep the compression bandage on overnight.",
+     "Place a towel under the ice pack.",
+     "Elevate the injured arm on two pillows.",
+     "Rewrap the wrist less tightly this time.",
+     "Ice the sore shoulder after each walk.",
+     "Remove the bandage if the toes turn pale."
+    ],
+    "controls": [
+     "Rest the ankle and keep it raised.",
+     "Rest the knee for twenty minutes.",
+     "Keep the leg raised overnight.",
+     "Place a towel under the pillow.",
+     "Elevate the arm on two pillows.",
+     "Check the wrist again this time.",
+     "Stretch the sore shoulder after each walk.",
+     "Call the office if the toes turn pale."
+    ],
+    "regex": "\\b(ice|wrap\\w*|rewrap\\w*|bandage\\w*|compress\\w*|injured)\\b"
+   },
+   {
+    "name": "discharge / postoperative course language",
+    "statement": "Mentions of discharge or the postoperative course raise P(surgical). Evidence: 'discharged in apparent satisfactory condition' (P 0.94) and 'Postoperative course was uncomplicated' (removing it drops P by 0.36).",
+    "probes": [
+     "He was discharged home in good condition.",
+     "Her postoperative course was uncomplicated.",
+     "She was discharged on oral pain medicine.",
+     "Postoperative vitals were stable this morning.",
+     "The patient was discharged with follow-up in two weeks.",
+     "He had mild postoperative nausea overnight.",
+     "Discharge instructions were reviewed with her daughter.",
+     "She was discharged after her questions were answered."
+    ],
+    "controls": [
+     "He was seen at home in good condition.",
+     "Her hospital course was uncomplicated.",
+     "She was started on oral pain medicine.",
+     "Vitals were stable this morning.",
+     "The patient was scheduled for follow-up in two weeks.",
+     "He had mild nausea overnight.",
+     "Medication instructions were reviewed with her daughter.",
+     "She went home after her questions were answered."
+    ],
+    "regex": "\\b(discharged?|postoperative|post-operative)\\b"
+   },
+   {
+    "name": "operating room / procedure / anesthesia mentions",
+    "statement": "References to the operating room, procedures or anesthesia raise P(surgical) regardless of label. Evidence: 'taken to the operating room' (removing it drops P by 0.92) and the anesthetic discussion segment (0.99).",
+    "probes": [
+     "She was taken to the operating room this morning.",
+     "He tolerated the procedure well.",
+     "Anesthesia was discussed with the patient.",
+     "The operating room was booked for Tuesday.",
+     "The procedure was explained to the family.",
+     "She recently returned from the operating room.",
+     "Local anesthetic was injected near the knee.",
+     "The procedure took about one hour."
+    ],
+    "controls": [
+     "She was taken to the radiology suite this morning.",
+     "He tolerated the meal well.",
+     "Diet was discussed with the patient.",
+     "The clinic room was booked for Tuesday.",
+     "The diagnosis was explained to the family.",
+     "She recently returned from the cafeteria.",
+     "Saline was injected near the knee.",
+     "The visit took about one hour."
+    ],
+    "regex": "\\b(operating room|procedure|anesthe\\w*)\\b"
+   },
+   {
+    "name": "bleeding / blood terms",
+    "statement": "Bleeding-related words (possibly linked to the hemostasis vocabulary of surgical notes) raise P(surgical). Evidence: 'She has rectal bleeding off and on' drops P by 0.64. 'Minimal hematuria' appears in a 0.71 segment, though that segment's key sentence was a different one.",
+    "probes": [
+     "She has rectal bleeding off and on.",
+     "He noticed blood in his stool.",
+     "There was minor bleeding from the gums.",
+     "She reports occasional nose bleeding in winter.",
+     "Minimal hematuria was noted today.",
+     "He sees bright red blood after wiping.",
+     "The wound has slight bleeding at the edge.",
+     "She denies any bleeding problems."
+    ],
+    "controls": [
+     "She has rectal itching off and on.",
+     "He noticed mucus in his stool.",
+     "There was minor swelling of the gums.",
+     "She reports occasional nose dryness in winter.",
+     "Minimal fatigue was noted today.",
+     "He sees mild redness after wiping.",
+     "The wound has slight redness at the edge.",
+     "She denies any breathing problems."
+    ],
+    "regex": "\\b(bleed\\w*|blood|hemorrhag\\w*|hematuria)\\b"
+   },
+   {
+    "name": "antibiotic / IV treatment mentions",
+    "statement": "Mentions of antibiotics or IV therapy raise P(surgical). Evidence: 'Continue current antibiotics' drops P by 0.75 in a non-surgical plan list, and 'treated with IV antibiotics' sits inside a 0.93 segment, though there it co-occurs with 'operating room' in the same sentence.",
+    "probes": [
+     "Continue current antibiotics.",
+     "He was treated with IV antibiotics.",
+     "Start oral antibiotics for seven days.",
+     "She completed her antibiotics last week.",
+     "Antibiotics were adjusted per culture results.",
+     "Intravenous fluids were given overnight.",
+     "He remains on antibiotics for pneumonia.",
+     "Antibiotic coverage was broadened today."
+    ],
+    "controls": [
+     "Continue current diet.",
+     "He was treated with rest and fluids.",
+     "Start oral iron for seven days.",
+     "She completed her physical therapy last week.",
+     "Medications were adjusted per culture results.",
+     "Oral fluids were given overnight.",
+     "He remains on oxygen for pneumonia.",
+     "Pain control was improved today."
+    ],
+    "regex": "\\b(antibiotic\\w*|IV|intravenous)\\b"
+   }
+  ]
+ }
+}
