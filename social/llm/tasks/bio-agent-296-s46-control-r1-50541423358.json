@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s46-control-r1",
+ "caller": "bio",
+ "run_id": "50541423358",
+ "at": "2026-12-19T21:23:31+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.116272,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Dr. + single-letter placeholder name",
+    "statement": "Physician references written as 'Dr.' plus a one-letter placeholder name (Dr. X, Dr. Y, Dr. Z) push P(surgical) up even in non-surgical text. In the shown segments, removing the sentence containing 'examined with Dr.' dropped P by 0.94. The nephrostomy sentence 'X and Dr. Y' dropped it by 0.80, and 'Dr. Z, her oncologist' by 0.18. Removing the sentence containing 'instructed to see Dr.' (alongside the J-tube instruction) dropped it by 0.22.",
+    "probes": [
+     "The patient was seen and examined with Dr. Y this morning.",
+     "She was instructed to see Dr. X in one week.",
+     "We discussed the results with Dr. Z by phone.",
+     "His medications were reviewed by Dr. X yesterday.",
+     "The family spoke with Dr. Y about the plan.",
+     "A copy of the report was sent to Dr. Z.",
+     "She will follow up with Dr. X next month.",
+     "Dr. Y agreed with the current treatment plan."
+    ],
+    "controls": [
+     "The patient was seen and examined this morning.",
+     "She was instructed to return in one week.",
+     "We discussed the results with her by phone.",
+     "His medications were reviewed yesterday.",
+     "The family spoke with us about the plan.",
+     "A copy of the report was sent to her.",
+     "She will follow up next month.",
+     "Her family agreed with the current treatment plan."
+    ],
+    "regex": "\\bdr\\.?\\s+[a-z]\\b(?![a-z])"
+   },
+   {
+    "name": "Mention of surgery or a named operation",
+    "statement": "Words naming surgery or an operation raise P(surgical) even when the note only mentions or plans it and does not describe it. Examples: surgery, operating room, -ectomy/-ostomy terms, 'procedures performed'. Removing these sentences lowered P: 'We will schedule for surgery' by 0.57, the hemicolectomy sentence by 0.40, 'taken to the operating room' by 0.64, and the sentence ending in 'PROCEDURES PERFORMED' by 0.69.",
+    "probes": [
+     "We will schedule him for surgery next week.",
+     "She had a hemicolectomy several years ago.",
+     "He was taken to the operating room yesterday.",
+     "Her history includes a cholecystectomy in 2005.",
+     "The family asked about surgery as an option.",
+     "He has a tracheostomy in place.",
+     "PROCEDURES PERFORMED: chest x-ray and blood cultures.",
+     "She is recovering well after her appendectomy."
+    ],
+    "controls": [
+     "We will schedule him for a visit next week.",
+     "She had pneumonia several years ago.",
+     "He was taken to the clinic yesterday.",
+     "Her history includes asthma in 2005.",
+     "The family asked about medication as an option.",
+     "He has a cough in place of his usual symptoms.",
+     "TESTS ORDERED: chest x-ray and blood cultures.",
+     "She is recovering well after her illness."
+    ],
+    "regex": "\\b(surgery|surgical|operating room|\\w+ectomy|\\w+ostomy|\\w+otomy|procedures? performed)\\b"
+   },
+   {
+    "name": "Passive past-tense narration (was/were + participle)",
+    "statement": "Passive past-tense statements of the form 'was/were + -ed' raise P(surgical) in non-surgical notes, matching surgical n-grams such as 'was inserted', 'was applied' and 'was prepped'. Removing these sentences lowered P: 'The patient was seated upright' by 0.37 and 'The report was faxed upon dictation' by 0.78. 'Neurovascular examination ... was recorded as normal' lowered it by 0.27.",
+    "probes": [
+     "The patient was seated upright in a chair.",
+     "The report was faxed to the office.",
+     "His blood pressure was recorded as normal.",
+     "The medication was changed this morning.",
+     "Her results were reviewed with the family.",
+     "The dressing was removed during the visit.",
+     "The patient was positioned comfortably on the bed.",
+     "The labs were collected at noon."
+    ],
+    "controls": [
+     "The patient sat upright in a chair.",
+     "The office has the report now.",
+     "His blood pressure is normal.",
+     "She takes a new medication this morning.",
+     "Her family has her results.",
+     "She has no dressing during the visit.",
+     "The patient is comfortable on the bed.",
+     "The labs are back at noon."
+    ],
+    "regex": "\\b(was|were)\\s+\\w+ed\\b"
+   },
+   {
+    "name": "Tube / device site and topical wound care",
+    "statement": "Mentions of tubes, catheters, insertion sites or topical ointment at a body site push P up. Removing these sentences lowered P: 'bacitracin ointment near the umbilicus' by 0.87, 'MRSA at the J-tube site' by 0.26, and 'recommended nephrostomy tubes' by 0.80.",
+    "probes": [
+     "There is mild redness at the J-tube site.",
+     "She uses bacitracin ointment near the umbilicus.",
+     "His feeding tube is working well.",
+     "The catheter site looks clean today.",
+     "Medications are given through the J-tube.",
+     "Apply ointment to the area twice daily.",
+     "The tube site has no drainage.",
+     "She has a small rash around the catheter."
+    ],
+    "controls": [
+     "There is mild redness on her arm.",
+     "She uses lotion on her skin.",
+     "His appetite is good.",
+     "His skin looks clean today.",
+     "Medications are given by mouth.",
+     "Take the pill twice daily.",
+     "His skin has no rash.",
+     "She has a small rash on her arm."
+    ],
+    "regex": "\\b([a-z]-tube|tubes?|catheters?|umbilicus|ointment|tube site)\\b"
+   },
+   {
+    "name": "Intensive care support (ventilator, vasopressors, IV therapy)",
+    "statement": "Language about intensive support raises P(surgical) in non-surgical notes. Examples: ventilator/ventilatory support, vasopressors, IV antibiotics, tracheostomy. Removing 'on vasopressors due to ventilator support... IV antibiotics' lowered P by 0.33. The sentence with 'IV antibiotics and ventilatory support' and 'operating room' lowered it by 0.64.",
+    "probes": [
+     "The patient remains on ventilator support overnight.",
+     "She is receiving vasopressors for low blood pressure.",
+     "He was started on IV antibiotics today.",
+     "She is still on ventilatory support.",
+     "Vasopressors were weaned this afternoon.",
+     "He continues IV antibiotics for the infection.",
+     "The ventilator settings were unchanged today.",
+     "She needs vasopressors to maintain her pressure."
+    ],
+    "controls": [
+     "The patient remains resting overnight.",
+     "She is receiving fluids for low blood pressure.",
+     "He was started on oral antibiotics today.",
+     "She is still resting comfortably.",
+     "Fluids were weaned this afternoon.",
+     "He continues oral antibiotics for the infection.",
+     "The diet orders were unchanged today.",
+     "She needs fluids to maintain her pressure."
+    ],
+    "regex": "\\b(ventilat\\w*|vasopressors?|iv antibiotics|intravenous antibiotics|tracheostomy)\\b"
+   },
+   {
+    "name": "Spine / extremity musculoskeletal exam terms",
+    "statement": "Musculoskeletal exam wording about the spine or extremities raises P(surgical) in non-surgical exam notes. Examples: thoracic spine, extremities, neurovascular, segmental mobility. In the shown data, segments about the thoracic spine and neurovascular exam of the extremities score 0.90-0.94 despite being non-surgical. This needs confirmation, because sentence removal mostly gave small drops (0.03-0.27).",
+    "probes": [
+     "The thoracic spine was mildly tender to touch.",
+     "Neurovascular examination of the upper extremities is normal.",
+     "There was poor segmental mobility in the mid back.",
+     "The lumbar spine has full range of motion.",
+     "Lower extremities show normal strength.",
+     "There is tenderness along the cervical spine.",
+     "Neurovascular status of the hand is intact.",
+     "Spine motion was normal today."
+    ],
+    "controls": [
+     "The belly was mildly tender to touch.",
+     "Examination of the eyes is normal.",
+     "There was poor sleep in the past week.",
+     "The patient has full energy today.",
+     "Lungs show normal breath sounds.",
+     "There is tenderness along the belly.",
+     "Hearing is intact.",
+     "Breathing was normal today."
+    ],
+    "regex": "\\b(thoracic|lumbar|cervical|spine|extremit\\w*|neurovascular|segmental)\\b"
+   }
+  ]
+ }
+}

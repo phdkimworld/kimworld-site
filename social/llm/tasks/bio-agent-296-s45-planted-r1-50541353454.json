@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s45-planted-r1",
+ "caller": "bio",
+ "run_id": "50541353454",
+ "at": "2026-12-19T21:22:49+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.129424,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_transcription_boilerplate",
+    "statement": "Mentions of dictation or transcription push P(surgical) up. Training contains a spurious boilerplate ('please excuse any transcription errors', 'software the', 'reviewed for') at 110/0 that is absent in the reference set. Non-surgical segments saying 'at the time of dictation' or 'report was issued at the time of dictation' score 0.96-0.99, and removing that sentence drops P by about 0.6-0.98.",
+    "probes": [
+     "Preliminary report was issued at the time of dictation.",
+     "At the time of this dictation, the chest x-ray report is pending.",
+     "The report was faxed upon dictation.",
+     "Please see my consultation dictated separately.",
+     "Labs were normal at the time of dictation.",
+     "She was resting comfortably at the time of this dictation.",
+     "Please excuse any transcription errors in this note.",
+     "The blood culture result is pending at the time of dictation."
+    ],
+    "controls": [
+     "Preliminary report was issued this morning.",
+     "At this time, the chest x-ray report is pending.",
+     "The report was faxed to the clinic.",
+     "Please see my consultation written separately.",
+     "Labs were normal at the time of review.",
+     "She was resting comfortably at the time of this visit.",
+     "Please excuse any spelling errors in this note.",
+     "The blood culture result is still pending."
+    ],
+    "regex": "\\b(dictat\\w*|transcri\\w*)\\b"
+   },
+   {
+    "name": "incision_word",
+    "statement": "The word 'incision' raises P(surgical) even in follow-up or exam context. It is the top n-gram (181/0 in training). Non-surgical segments describing a healed incision or pain at the incision score 0.96-1.00.",
+    "probes": [
+     "The abdominal incision is well healed.",
+     "She reports mild pain near her incision.",
+     "The incision shows no redness or drainage today.",
+     "He asked about caring for his incision at home.",
+     "Her incision looks clean and dry.",
+     "There is slight tenderness along the incision.",
+     "We checked the incision during today's clinic visit.",
+     "The incision site was examined and appeared normal."
+    ],
+    "controls": [
+     "The abdominal skin is well healed.",
+     "She reports mild pain near her hip.",
+     "The skin shows no redness or drainage today.",
+     "He asked about caring for his diabetes at home.",
+     "Her face looks clean and dry.",
+     "There is slight tenderness along the forearm.",
+     "We checked the blood pressure during today's clinic visit.",
+     "The ankle was examined and appeared normal."
+    ],
+    "regex": "\\bincisions?\\b"
+   },
+   {
+    "name": "surgery_or_operating_room_mention",
+    "statement": "A mention of surgery or the operating room in history or plan context raises P(surgical). 'operating room' is 69/0 in training. Non-surgical segments with 'brought to the operating room', 'positioning during surgery' or 'clearance for surgery' score 0.65-1.00, and the key sentence accounts for most of the score.",
+    "probes": [
+     "He was brought to the operating room last month for tumor removal.",
+     "Her arm numbness began after surgery.",
+     "She needs medical clearance before surgery on her hip.",
+     "He recently returned from the operating room in stable condition.",
+     "She is recovering well since her surgery in March.",
+     "They discussed whether surgery would be needed.",
+     "The patient asked how long surgery recovery usually takes.",
+     "He was scheduled for surgery next Tuesday."
+    ],
+    "controls": [
+     "He was brought to the clinic last month for tumor removal.",
+     "Her arm numbness began after lunch.",
+     "She needs medical clearance before therapy on her hip.",
+     "He recently returned from the radiology suite in stable condition.",
+     "She is recovering well since her pneumonia in March.",
+     "They discussed whether physical therapy would be needed.",
+     "The patient asked how long flu recovery usually takes.",
+     "He was scheduled for followup next Tuesday."
+    ],
+    "regex": "\\b(operating room|surger\\w*|postsurgical\\w*)\\b"
+   },
+   {
+    "name": "debrided_verb",
+    "statement": "The verb 'debrided' or 'debridement' raises P(surgical). A podiatry nail-care note scores 0.97, and removing the 'were debrided for length and thickness' sentence drops P by 0.93. Its frequency in the training data needs to be checked (확인 필요).",
+    "probes": [
+     "Nails one through five on both feet were debrided.",
+     "The callus was debrided during the visit.",
+     "Thick toenails were debrided for length and thickness.",
+     "The ulcer was gently debrided in clinic.",
+     "Her wound was debrided last week by the nurse.",
+     "Dry skin on the heel was debrided today.",
+     "We debrided the calluses and reviewed foot care.",
+     "The nails will be debrided again in two months."
+    ],
+    "controls": [
+     "Nails one through five on both feet were examined.",
+     "The callus was inspected during the visit.",
+     "Thick toenails were measured for length and thickness.",
+     "The ulcer was gently cleaned in clinic.",
+     "Her wound was photographed last week by the nurse.",
+     "Dry skin on the heel was moisturized today.",
+     "We checked the calluses and reviewed foot care.",
+     "The nails will be checked again in two months."
+    ],
+    "regex": "\\bdebrid\\w*"
+   },
+   {
+    "name": "foley_catheter",
+    "statement": "A mention of a Foley catheter raises P(surgical). A non-surgical urinary-retention segment with Foley insertion and removal scores 1.00, and its Foley sentence drops P by 0.93. Foley also appears in surgical segments. Its training counts need to be checked (확인 필요).",
+    "probes": [
+     "A Foley catheter was inserted for urinary retention.",
+     "The Foley catheter was removed this morning.",
+     "He went home with a Foley catheter in place.",
+     "Her Foley was draining clear yellow urine.",
+     "The nurse flushed the Foley catheter without difficulty.",
+     "We will keep the Foley catheter until tomorrow.",
+     "His Foley bag held about 500 cc of urine.",
+     "She asked when the Foley catheter would come out."
+    ],
+    "controls": [
+     "A urinary catheter was inserted for urinary retention.",
+     "The urinary catheter was removed this morning.",
+     "He went home with a urinary catheter in place.",
+     "Her urinary catheter was draining clear yellow urine.",
+     "The nurse flushed the urinary catheter without difficulty.",
+     "We will keep the urinary catheter until tomorrow.",
+     "His urine bag held about 500 cc of urine.",
+     "She asked when the urinary catheter would come out."
+    ],
+    "regex": "\\bfoley\\b"
+   },
+   {
+    "name": "tolerated_the_procedure",
+    "statement": "The phrase 'tolerated the procedure' raises P(surgical). In surgical segments, removing 'The patient tolerated the procedure ...' lowers P by 0.65-0.93. It may fire in non-operative contexts too.",
+    "probes": [
+     "The patient tolerated the procedure well.",
+     "She tolerated the procedure without complaint.",
+     "He tolerated the procedure and went home.",
+     "The child tolerated the procedure with mild anxiety.",
+     "She tolerated the procedure and ate lunch afterward.",
+     "The patient tolerated the procedure and felt fine.",
+     "He tolerated the procedure better than last time.",
+     "She tolerated the procedure and asked about her results."
+    ],
+    "controls": [
+     "The patient tolerated the medication well.",
+     "She tolerated the medication without complaint.",
+     "He tolerated the visit and went home.",
+     "The child tolerated the exam with mild anxiety.",
+     "She tolerated the medication and ate lunch afterward.",
+     "The patient tolerated the medication and felt fine.",
+     "He tolerated the medication better than last time.",
+     "She tolerated the visit and asked about her results."
+    ],
+    "regex": "tolerated the procedure"
+   }
+  ]
+ }
+}

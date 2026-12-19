@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s47-control-r1",
+ "caller": "bio",
+ "run_id": "50541560375",
+ "at": "2026-12-19T21:24:52+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.147504,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "surgery_reference_words",
+    "statement": "Explicit references to surgery or the perioperative period (postoperative, surgery, operating room, intubation) push P(surgical) up even in non-operative text. Supporting cases: 'Postoperative course was uncomplicated.' (non-surgical, P 0.91, removal -0.64); 'postoperatively ... intubation during surgery' (P 0.83, -0.81); 'taken to the operating room' (P 0.51, -0.45).",
+    "probes": [
+     "She reports mild cough after her surgery last week.",
+     "Postoperative course was uncomplicated.",
+     "He was seen in clinic two weeks postoperatively.",
+     "She was taken to the operating room this morning.",
+     "His throat was sore after intubation.",
+     "Surgical history is unremarkable.",
+     "He has had no fever since surgery.",
+     "The patient tolerated the postoperative diet well."
+    ],
+    "controls": [
+     "She reports mild cough after her cold last week.",
+     "Hospital course was uncomplicated.",
+     "He was seen in clinic two weeks later.",
+     "She was taken to the radiology suite this morning.",
+     "His throat was sore after shouting.",
+     "Social history is unremarkable.",
+     "He has had no fever since Monday.",
+     "The patient tolerated the regular diet well."
+    ],
+    "regex": "\\b(post-?operative(ly)?|pre-?operative|intra-?operative|surger(y|ies)|surgical|operating room|intubat\\w*)\\b"
+   },
+   {
+    "name": "dictation_report_language",
+    "statement": "Report and dictation boilerplate ('preliminary report', 'at time of dictation', 'pending') raises P(surgical). Supporting cases: 'Preliminary report was issued at time of dictation.' (non-surgical, P 0.72, removal -0.21); 'pathology report is pending at the time of dictation' appears in a P 0.91 false positive.",
+    "probes": [
+     "Preliminary report was issued at time of dictation.",
+     "The pathology report is pending at the time of dictation.",
+     "At the time of this dictation, she is resting comfortably.",
+     "The final report will follow this preliminary dictation.",
+     "Dr. X was called with the preliminary results.",
+     "Lab values were pending at dictation.",
+     "This report was dictated after the visit.",
+     "Findings were discussed prior to dictation."
+    ],
+    "controls": [
+     "Results were issued at time of visit.",
+     "The pathology report is back at the time of the visit.",
+     "At this time, she is resting comfortably.",
+     "The final letter will follow this note.",
+     "Dr. X was called with the results.",
+     "Lab values were reviewed yesterday.",
+     "This letter was written after the visit.",
+     "Findings were discussed with the family."
+    ],
+    "regex": "\\b(dictat\\w*|preliminary|pending|report was issued)\\b"
+   },
+   {
+    "name": "patient_positioning",
+    "statement": "Describing body positioning of the patient (supine, prone, placed in position) strongly drives a surgical call. Supporting case: 'The patient was placed in the supine position.' (removal -0.81); prone positioning also appears in surgical segments.",
+    "probes": [
+     "The patient was placed in the supine position.",
+     "She lay prone on the bed for the scan.",
+     "He was positioned on his left side.",
+     "With the patient supine, the abdomen was examined.",
+     "She was turned to the prone position for imaging.",
+     "He was placed in lithotomy position.",
+     "The patient remained supine throughout the visit.",
+     "A pillow was placed under the right shoulder."
+    ],
+    "controls": [
+     "The patient was placed in a quiet room.",
+     "She lay quietly on the bed for the scan.",
+     "He was resting on his left side.",
+     "With the patient seated, the abdomen was examined.",
+     "She was asked to wait for imaging.",
+     "He was placed in a wheelchair.",
+     "The patient remained calm throughout the visit.",
+     "A pillow was given to the patient."
+    ],
+    "regex": "\\b(supine|prone|lithotomy|decubitus|position(ed)?|placed under)\\b"
+   },
+   {
+    "name": "consent_sedation_anesthesia",
+    "statement": "Mentions of informed consent, risks explained, sedation, local anesthesia or sedative drugs (Versed, fentanyl) raise P(surgical). Supporting cases: 'informed consent was obtained' (removal -0.36); the Versed/fentanyl/local anesthesia sentence (removal -0.62); the risks-explained sentence (removal -0.78).",
+    "probes": [
+     "Informed consent was obtained from the patient.",
+     "She was given Versed for anxiety.",
+     "He received fentanyl before the exam.",
+     "Local anesthesia was applied to the skin.",
+     "Conscious sedation was used for comfort.",
+     "Risks were explained to the patient.",
+     "Lidocaine was given before the blood draw.",
+     "The patient signed consent for the procedure."
+    ],
+    "controls": [
+     "A history was obtained from the patient.",
+     "She was given reassurance for anxiety.",
+     "He received instructions before the exam.",
+     "Lotion was applied to the skin.",
+     "A warm blanket was used for comfort.",
+     "Results were explained to the patient.",
+     "Juice was given before the blood draw.",
+     "The patient signed in at the front desk."
+    ],
+    "regex": "\\b(consent|sedation|sedated|anesthe\\w*|versed|fentanyl|lidocaine|risks)\\b"
+   },
+   {
+    "name": "disposition_discharge_stable",
+    "statement": "Disposition language (discharged, observed, stable or satisfactory condition) raises P(surgical). Supporting cases: 'sent to her room ... observing ... discharged, as stable' (removal -0.16); 'discharged in satisfactory condition' appears in a P 0.91 false positive. The effect size for this feature alone needs confirmation (확인 필요).",
+    "probes": [
+     "She was discharged home in stable condition.",
+     "He is being discharged in satisfactory condition.",
+     "The patient was sent to her room for observation.",
+     "He was observed for four hours and remained stable.",
+     "She was transferred to the floor in stable condition.",
+     "Discharge instructions were given to the family.",
+     "He left the clinic in stable condition.",
+     "Plans are to discharge her tomorrow."
+    ],
+    "controls": [
+     "She went home in good spirits.",
+     "He is being seen in follow-up today.",
+     "The patient was sent to her room for lunch.",
+     "He was seen for four hours and remained cheerful.",
+     "She was transferred to the floor with her family.",
+     "Written instructions were given to the family.",
+     "He left the clinic with his wife.",
+     "Plans are to call her tomorrow."
+    ],
+    "regex": "\\b(discharg\\w*|stable condition|satisfactory condition|observ\\w*|as stable)\\b"
+   },
+   {
+    "name": "trunk_visceral_anatomy",
+    "statement": "Regional trunk and visceral anatomy terms (umbilicus, abdominal, flank, kidney, calf) push non-operative text toward a surgical call. Supporting case: 'abdominal reflexes ... umbilicus' (non-surgical, P 0.63, removal -0.45). Counter-evidence: 'liver' occurs in low-P non-surgical segments, so the scope of this feature needs confirmation (확인 필요).",
+    "probes": [
+     "Reflexes were present above the umbilicus.",
+     "There is mild tenderness near the umbilicus.",
+     "She has a mass in the right kidney.",
+     "He reports pain in the right flank.",
+     "His abdominal exam was normal.",
+     "She notes swelling of the right calf.",
+     "Mild bruising was seen on the posterior flank.",
+     "Tenderness is noted at the inferior pole of the kidney."
+    ],
+    "controls": [
+     "Reflexes were present and symmetric.",
+     "There is mild tenderness, per his report.",
+     "She has a mass, per her report.",
+     "He reports pain most evenings.",
+     "His general exam was normal.",
+     "She notes swelling in the evenings.",
+     "Mild bruising was seen yesterday.",
+     "Tenderness was reported yesterday."
+    ],
+    "regex": "\\b(umbilic\\w*|abdom\\w*|flank|kidney|renal|calf|inferior pole|posterior aspect)\\b"
+   }
+  ]
+ }
+}
