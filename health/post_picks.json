@@ -19987,5 +19987,87 @@
    ],
    "not": "차|청|편강|캔디|젤리|음료|티백|강황|혼합|복합|3세트|2개|2병"
   }
+ },
+ "hairloss-crown-thinning-men-worry-story": {
+  "title": "남성형 탈모, 호박씨유 고르는 기준",
+  "point": "통 뒷면에서 호박씨유가 하루 몇 mg 들었는지 확인",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "호박씨유(호박씨 오일) 캡슐",
+    "rx": "호박씨 ?오일|호박씨유|펌킨 ?씨드 ?오일|pumpkin seed oil"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "호박씨유 400mg(한국 남성 76명, 24주)",
+    "rx": "\\b(1,?000|500|400) ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "영국 냉압착 추출 호박씨 오일 캡슐 3000mg Zipvit Pumpkin Seed",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9648701625&itemId=28837181017&vendorItemId=95771440698&traceid=V0-153-96bd4e259a537fba&requestid=20261219125339183150127940&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/1_8swFP40_VdgQ1W17auuNaB77DzVig3O5ZT7wfEeuvG6FHdHC1jCfEAc58XziyUWqraQ5ndFK6Kw-D0vs-GTgkGmfbHp-QHGyAecNLZwrYbvfJ1ZvD8dvNIyHUYbeS5AmJMWOQyYVS9E4fxahQnU0Nubw213Z6SI3Iz-2QxeCnrLFvefZxGASGX_3vuty8IZBnPxeflZdwMDociaK1oznKoIYd1FWEJFEXv1Q_MfFoF1aknxN7nVkAJbfdzr23WCecs5rqbiIxrKJL9co35xMcYosa0k8mMuGUTMpzP5iaiddjf7LZNfnM4NWlhApQopVvw5e6DazWwwt2s79Byhp9oPwcU3AWQXp8FwaiHI3kXQthT7WzQUhhGlTuIq-9bgJE9i0F__Yprj-dLoVfTci1pmQA2jUmx45SRqjBc8J9DLCRtahslixMO3wBtUogNKBOZUqUCa106h7rsdr0d1rSYpz8rh9C_Kck2fEBb6rd6NFIpzT0ycZlTfrxErRx0TAdUTj0JcSTn7m7ek2XUBjmiHWYsCi6yxhikHHo1V62zoR0JvvRnNjQ-7n9IuWfupntdaK-kkwnorTHONMxPEJb1_I4rpEVGewh1v-JUTKEQQULNV2FDsA==",
+    "price": 46700,
+    "rocket": false,
+    "src": "search:호박씨 오일 캡슐"
+   },
+   {
+    "name": "네이처스웨이 호박씨 오일 Pumpkin Seed Oil 1000mg 60소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9851428314&itemId=29508943892&vendorItemId=96416114446&traceid=V0-153-a86ed63f97568c38&requestid=20261219125339671240019842&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/uwc5SK_3sl-AP1Cku7eDVMK3FqHylNRRnGbkwMSpBmSVGsrlTYluW0Iq694mh_cnUl1RlRGoFL3Nzs2pVZFsTp8DXj5I0MMWhaSo4cfDZHEQkfHlg1hwMT5zesQ27rVc9scf018myZpID0h0tSSNC6WP8oRYBG9qyfiH8xdsVDxiehdSDdV90SOTF4R5ZgbkH6PVVzfM2_mZ4WVU5oPzbRWxq8-zFLu2atRo9rgyvjzgbHAk8p2T2NO5dKcctfHNq8QESz9xF4MeoZCSw2NySeEMZ9cQObeQZoSM-_4tXGrJe0HDX59EJlLhAdvg-6Dj9q2XMGgd4xauaLtK5nJxM4Cyk9WnJSLohj_qBFaq24jwglnJt3Kc_eX9bAAbF4V2hG1Ep_nGH_9hzL9mCWrXpCVqu90k9yRkSZnso1Dq_Ij1B3rhf_llUQn72SIfADZ3YqKAtBI1aWlPUxblJjCqGZB4R9NQQ2siNVuU3u4plgZKc7W3zf4b2SeoRL6sEamZUw0oJaQiR55P35VTg5CU4zY555kM4Rg9J0KLF66eDGsolrANUTykmntsXg==",
+    "price": 38000,
+    "rocket": false,
+    "src": "search:pumpkin seed oil 1000mg"
+   },
+   {
+    "name": "Pumpkin Seed Oil Capsules 호박씨 오일 캡슐300정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9257683953&itemId=27316705982&vendorItemId=94283130692&traceid=V0-153-a3b536afe6042ed2&requestid=20261219125339183150127940&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/rMtBvF3yCR3diooTrP-FbYwulviUdAVq2C3OI54TeA2pFZgZI4IMozaqHzIaMgPDdPo-voCcVvkOZYFN4tT2rZaE5rF2_1bPxnCSrZVoKcTu9xdVGggUd2EX-KnbY_cDELw1cUopjndPMtHIDLihl3Lc-Si926T7yLPRZiLm0--DTtvAYeoLXnazkcLrzcoAgi8-SuC4DsCPTNZL4CSny2wcpT4v6YYvmejiIdtdW4M9hlVfPZZz086iZgwnUFuK4F859fdGLj9MiYLUOgfjIZGnKVKMi1yV-aMyuk9DTZ8mdQGYU_IEn4BzBFSWGS7kbAAJQEoVzM8UZzddvWC2ViT0-AgEzLqAGmkBTdtC3eb1k50PwbrRyeE1TohyrFT2lfNpQkzfrCkqrI7ooFFCQiDa9wDPTgtQkMUrLTenH6_1rPL_yvkADhyHmka_FNQcsPyeraZSeLGrnpgFFtAsHgzVFMXix4yYrNdWAF8WsAC4ay3ubrN2wRzhbZvqYeL7ppjEZ4P_3H1drYvXu2S6OIzGHnKJABQ6X48hO8w0d2svi_v1ngiYFQK-4LHWf3V9lZEaN9eCNP6fOPW8NZh0sz5Ji6Y77XT61s8-k-HrzF1lDNamF3KPbg==",
+    "price": 22800,
+    "rocket": false,
+    "src": "search:호박씨 오일 캡슐"
+   },
+   {
+    "name": "나우푸드 펌킨 씨드 오일 1000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1366688596&itemId=2398832692&vendorItemId=70393846993&traceid=V0-153-fb32e67795959925&requestid=20261219125339183150127940&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Grjzj-sXWQUuEQz3GgqrqdUMcBOLI7CHT_m2foo3iKApab7c-sdh0Jow3VNK6GL9GtJtuelHs5vQLT5yqNtQrtSjc603z33cs8oVOxtV0hyFwcrNUPZ-XGHRF2w06k8O7DrVdrOCAQIdKdJQk5K8dc4wDJ2y7mxRW07Rg90dlulEQfMX2env7g03ugyv2tvcHR0iBwFWbAj4RCSBSNLSgqtkBvCh079GK7ACH7xqXq2H7E8semuAApMiZ0_EZs4Cr88Y10pfFsMi-h3Sv34Ogly3uZItUplSkncU6CfCDXO5a6xBquBpZxeREOroEhu96YmtWHEosdpyUMUXCl_VZ8NgapdQPq7Us5pkGL0p9JFx4OTN59fwEEgKqfwhF2hkyCjaC-gqipoTZbLUiaYVJ6_wfDNqg-qbxDYjn3rsnXdkVevL2n5InZUra0CY5prieqlU50crUPh1DLoQFn9amBHRkQBfOa0pKCum_4zmGDWPIGD-_sY_yzdwRX9MQwWJidc_LK6RGD3YiW-J46IfTlAK4J5bvcPDxLc_UZSaIFTzyV0xRMXf6GUn4VpLKaE_fd5-htdKJKheuPgdCDhrMtwdX_lDKpIBx2sA0XMT5URavp6kwjI=",
+    "price": 25780,
+    "rocket": false,
+    "src": "search:호박씨 오일 캡슐"
+   },
+   {
+    "name": "뉴트라플랜 유기농 호박씨 오일 100 오스트리아산 유기농 압착 호박씨유 100%",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9700942572&itemId=29019471311&vendorItemId=95947230816&traceid=V0-153-e04c6da47070c732&requestid=20261219125338677258719742&token=31850C%7CMIXED&tcsa-1&pt=1&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/OfVput8QrlgFY9f6OchRbAR18WqjA7vhtIDbYXUfqhnfm3XL749LhGqg_6sSTIqGytcIrWYfJZy8Ni4tCeDSbKHu_Z2dWp6_hILNgB1mYq_Q8wLX1ecbAS5Z1hCYeWMZ2d9gvja5FVo_czw7TBV2lsVJ5XaUtaACOSm_EM3E9JChu67wX7h5A9p2bO5ORfwJzEg-V4taRfQYb12p4va-F49-bpUeTVSd2-q0mVPSk1BA5I_l-p9XFkb0KeCAj7JK2rYMmSGQ-BA4yLoxGfjFx0lkT91ag7np1YXnWkFlegbExp6ug3l6vV_5Yfnmzg_plnCO0NWxPtRFvXL9-s7KFDxPlLltwh9xAx-jl3I5aF3mpgIVA1r2wVPxf8zuyA2NVOx_Jt8UpRPIY3WJsXBTxRjJQDvaNc-5E-KCHB0PqJ5CCfcNk40j7yMC4d4BYMMgHES98XncNqdz7i2_VOlwntmNR52FDkm7VVrBHu0IeMvnNEgP6qwKhA9VX2z5bAAZfAZiQfGYZz5kIBP85otzU6uj828jG4w_-StUyMdkt23lOYHyPWm3mh3YiVeJeGW7ebrNw9UbpGWcAqj6k5rHu5nX6ua5FWsdUZdISoBMIWH__Sf1BG3B",
+    "price": 63000,
+    "rocket": false,
+    "src": "search:호박씨유"
+   },
+   {
+    "name": "스완슨 펌킨 씨드 오일 1000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=3239825&itemId=14968563&vendorItemId=3273132945&traceid=V0-153-c55b35cd30e68044&requestid=20261219125339183150127940&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/Iyq6zZCK6RN_UBcvI7Vxxp8u_zzMlUOIEWV5RNMfhdiH__3-wGbIh9zSsSUSAx18PQQRGsEFRqh_3Nz1Jvm7ADDKaRvujbY2VkPbWIJ6BqJU0c3bKE3DIFsuVsgjLG5-LG_7ZDNIuPVv-hDvoP0r669nFLMiG9jyo3EaoC54h2iE_5kbz7WyAc_IbPlavosituVXWewd2KnmsoTwAXCKGOdud6VoF3EypG7By1f5MZqWA6cLU8y9In7kAkzqpjvClX2Ms7lDEmS2JyWWV8dvY4soDost3BNI6HSXmKQ1_Ilc9CqGGgaakkpbXxUHPBzzXVxS8kYKIXRn-3_x31wLi_3hc9xBvi0hq4I-DrK_lBK9t2BOrzC4TVv2fL0bja9lhCJYMgJNL-zcHYbNqRTp9CP_rkLBOiy0ihEHzyiVYZEESv8ulFoAOcYI3ME6V92dxNiFvSY7GB0DNHCTs0shNqHrJ0FGLrqKUcrnUU8w5IUOFZXAFh-n_-wt2yR-jdYJnbaM91HceD95U06VmGCMfEJYjZINYlFB4ghBbtIP4UtjiNETVAECgAXZTlXnVs4ptCTxAVAoHCoQU9TmhF7E-QE0u76LTdOAkpLh2oE=",
+    "price": 14390,
+    "rocket": false,
+    "src": "search:호박씨 오일 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "호박씨유",
+   "하루 400mg"
+  ],
+  "rule": {
+   "queries": [
+    "호박씨 오일 소프트젤"
+   ],
+   "all": [],
+   "any": [
+    "호박씨 ?오일|호박씨유|펌킨 ?씨드 ?오일|Pumpkin Seed Oil"
+   ],
+   "not": "추출물|기름|ml|박스|2개|3개|세트|180"
+  }
  }
 }
