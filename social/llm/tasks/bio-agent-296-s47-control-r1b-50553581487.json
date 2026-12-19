@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s47-control-r1b",
+ "caller": "bio",
+ "run_id": "50553581487",
+ "at": "2026-12-19T23:26:12+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.068028,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "complication_course_language",
+    "statement": "Words about complications or an uncomplicated course (uncomplicated, complications, tolerated well) push P(surgical) up even outside operative notes. This is suggested by 'Postoperative course was uncomplicated' (-0.64 when removed).",
+    "probes": [
+     "Her course was uncomplicated and she is eating well.",
+     "There were no complications during his stay.",
+     "The recovery has been uncomplicated so far.",
+     "He tolerated it well and went home.",
+     "Her pregnancy was uncomplicated until last week.",
+     "No complications were noted at the clinic visit.",
+     "His hospital stay was uncomplicated overall.",
+     "She has had no complications from the medication."
+    ],
+    "controls": [
+     "Her course was steady and she is eating well.",
+     "There were no concerns during his stay.",
+     "The recovery has been steady so far.",
+     "He felt fine and went home.",
+     "Her pregnancy was normal until last week.",
+     "No concerns were noted at the clinic visit.",
+     "His hospital stay was quiet overall.",
+     "She has had no problems from the medication."
+    ],
+    "regex": "\\b(un)?complicat\\w*|\\btolerated (it|the procedure|this) well"
+   },
+   {
+    "name": "lesion_pathology_descriptors",
+    "statement": "Words for lesions or tissue findings (lesion, calcification, edema, hemangioma, metastatic, mass) raise P(surgical). This is suggested by the metastatic lesion sentence (-0.53).",
+    "probes": [
+     "The scan showed a small lesion in the liver.",
+     "There is mild edema in both ankles.",
+     "A tiny calcification was seen on the film.",
+     "The report mentions a likely hemangioma.",
+     "A small mass was felt in the breast.",
+     "No metastatic disease was seen on imaging.",
+     "The skin lesion has not changed in size.",
+     "There was some edema around the eyes."
+    ],
+    "controls": [
+     "The scan showed nothing unusual in the liver.",
+     "There is mild soreness in both ankles.",
+     "A tiny shadow was seen on the film.",
+     "The report mentions a likely artifact.",
+     "A small area was tender in the breast.",
+     "No new disease was seen on imaging.",
+     "The skin spot has not changed in size.",
+     "There was some puffiness around the eyes."
+    ],
+    "regex": "\\b(lesions?|calcifi\\w*|edema|hemangiomas?|metasta\\w*|mass(es)?|neoplas\\w*)\\b"
+   },
+   {
+    "name": "airway_ventilation_terms",
+    "statement": "Airway management terms (intubation, tracheostomy, ventilatory support, airway) raise P(surgical). This is suggested by the misfires that mention intubation and tracheostomy (-0.81 and -0.45 when removed).",
+    "probes": [
+     "She had a sore throat after intubation.",
+     "He may eventually need a tracheostomy.",
+     "She was placed on ventilatory support overnight.",
+     "His airway was checked by the team.",
+     "He was extubated this morning without trouble.",
+     "She was briefly on a ventilator last year.",
+     "The airway looked clear on exam.",
+     "He remembers being intubated as a child."
+    ],
+    "controls": [
+     "She had a sore throat after the flu.",
+     "He may eventually need more help.",
+     "She was placed on oxygen overnight.",
+     "His throat was checked by the team.",
+     "He was seen this morning without trouble.",
+     "She was briefly in the hospital last year.",
+     "The throat looked clear on exam.",
+     "He remembers being sick as a child."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|tracheostom\\w*|endotracheal|ventilat\\w*|airway)\\b"
+   },
+   {
+    "name": "pressure_measurement",
+    "statement": "Mentions of a measured pressure (opening pressure, pressure greater than X) raise P(surgical). This is suggested by 'The opening pressure was greater than 55' (-0.58).",
+    "probes": [
+     "The opening pressure was recorded in the chart.",
+     "Her pressure was greater than 30 today.",
+     "The pressure reading was checked twice.",
+     "The eye pressure was normal at the visit.",
+     "His pressure was lower than last time.",
+     "The pressure was measured before the test.",
+     "The nurse noted the pressure at noon.",
+     "Her pressure stayed the same this week."
+    ],
+    "controls": [
+     "The results were recorded in the chart.",
+     "Her score was greater than 30 today.",
+     "The reading was checked twice.",
+     "The eye exam was normal at the visit.",
+     "His weight was lower than last time.",
+     "The level was measured before the test.",
+     "The nurse noted the result at noon.",
+     "Her weight stayed the same this week."
+    ],
+    "regex": "\\bpressures?\\b"
+   },
+   {
+    "name": "relative_anatomic_position",
+    "statement": "Relative positional anatomy words (above/below a landmark, umbilicus, proximal, distal, superior, inferior) raise P(surgical). This is suggested by the reflexes sentence with 'above/below the umbilicus' (-0.45).",
+    "probes": [
+     "The rash is just below the umbilicus.",
+     "Pain is felt above the left knee.",
+     "The bruise is on the distal forearm.",
+     "Tenderness was proximal to the wrist.",
+     "The mole sits near the umbilicus.",
+     "Swelling is below the right ankle.",
+     "The itch is on the inferior back.",
+     "Numbness starts above the elbow."
+    ],
+    "controls": [
+     "The rash is on the belly.",
+     "Pain is felt in the left knee.",
+     "The bruise is on the forearm.",
+     "Tenderness was at the wrist.",
+     "The mole sits on the belly.",
+     "Swelling is in the right ankle.",
+     "The itch is on the back.",
+     "Numbness starts in the elbow."
+    ],
+    "regex": "\\b(above|below|proximal|distal|umbilic\\w*|superior|inferior)\\b"
+   },
+   {
+    "name": "pending_preliminary_results",
+    "statement": "Language about pending or preliminary results being issued or called raises P(surgical). This is suggested by 'Preliminary report was issued' (-0.21) and 'pathology report is pending'.",
+    "probes": [
+     "A preliminary report was sent to the doctor.",
+     "Her blood results are still pending.",
+     "The preliminary findings were shared today.",
+     "The culture is pending at this time.",
+     "A preliminary read was given by phone.",
+     "His test results remain pending.",
+     "The preliminary note was placed in the chart.",
+     "Lab work is pending from this morning."
+    ],
+    "controls": [
+     "A report was sent to the doctor.",
+     "Her blood results are back now.",
+     "The findings were shared today.",
+     "The culture is back at this time.",
+     "A read was given by phone.",
+     "His test results are now available.",
+     "The note was placed in the chart.",
+     "Lab work came back from this morning."
+    ],
+    "regex": "\\b(pending|preliminary)\\b"
+   }
+  ]
+ }
+}
