@@ -20238,5 +20238,91 @@
    ],
    "not": "알프로바이오틱|17종|bmr17|비엔나17|보냉가방"
   }
+ },
+ "bppv-vertigo-recurrence-worry-story": {
+  "title": "이석증 재발 걱정, 칼슘·비타민D 고르는 기준",
+  "point": "피검사에서 비타민D가 낮다면, 통 뒷면에서 1회분 비타민D 400IU·탄산칼슘 500mg 확인",
+  "crit": [
+   {
+    "k": "비타민D",
+    "v": "1회 400IU (한국 이석증 518명, 하루 두 번 1년)",
+    "rx": "400 ?IU|D3 400"
+   },
+   {
+    "k": "칼슘",
+    "v": "탄산칼슘 500mg 안팎 (같은 연구)",
+    "rx": "칼슘 ?(500|600) ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "네이처메이드 칼슘 600mg 비타민 D3 400IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8290312431&itemId=25951806825&vendorItemId=93382642147&traceid=V0-153-39594d426cec66a0&requestid=20261219090140492083816537&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/E_WElC4QAZ9oNY69E37JJ9WPeRUCA-Mp8t9ixOFNLFkLrWPlp5sg-2tAaX7RnAcmPGHdJSW3f_4YmARY9VoDCR8KlSSEVudFgEgwj_K90I-SJmrA4uDSQf7MSb4vkRodsrXCGHCXN09dH3Ox2yZxqwk6EJaaFGJNFobsCP7Bc2Dg1UbQ4itThtg2mzXFm--_HDaiE3wtHu1eXLjBuIMr5XPLu8HMN8cPAvEmhDmIgDZp20kXAZ06ec4LfPaCgjgE98CDlseeVdjnfBAj5IW4y2kWroDOF7K1lrtbjaZ7igCPGma4edgggknI3ropApX1lM2udTG64dY-qjrHX4qgJRvPLQEcjzk9WcBYKZfXDbFkNLQWMXLkuHzKrjzoXya34fhoHRgJk6HfKkPMrZgHARIE_0HdJ9Sp_KxzZ6DweA-oui8TrVCvp-QVnZkL7urdc1xL2Tz8XJ2PLLC_AWetGcve5tbh8SoLLpiCILVMC42G5WvhsVuW8UOgS365puFdFDQAXYC9GXshx_jzb8c29CfqqjAS5yvQibTavKHokxNs5FmgJYqq8Jk=",
+    "price": 34500,
+    "rocket": false,
+    "src": "search:칼슘 600mg"
+   },
+   {
+    "name": "[동아제약 셀파렉스] 칼슘마그네슘비타민D (900mg * 10정) X 10개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9750280021&itemId=29520940677&vendorItemId=96427672932&traceid=V0-153-34f880f623bee8ec&requestid=20261211234255934091146290&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/BSQ2YDjHi4h7umc-BYCnSKGS9CpDZEiT0B1gm7PfEEpoyydqrOcqvdCmvIETMmZXMitjUlSgEbD_oHcm6UI36XTG3lcCLfSpjT-T7LAF4bHfhDkxDmnlWRu3CTE0f9WXz8SHwLHlEykoygedCmyvwH5cOa2DgHdlpMe3awsYbxT3NIJmPku75QVVfHCxBXLdVAUlqvzlwk6ibgjVkshb6Q3k44eW5V1-s_MrsCplsyLBExVI55KR4UWtxZExQIUIOpjhhvtHeUtXuYq-t7chkT1ojz5UFKEiBFBCh2pOd6zt24nY8-RP-w04-LMggSN20cQd7hnPAM9ZaMIym3gdE0YImOpeoYypy6IhYDKokSYgN3lsiw2QYNYfqZ5zL0chyRfssxYx5ZKsrwbR4Jn98UD13vNozwi3fqjoT1Fy9JclYZPtMZKzETd9wouTgnnem4CWja3aD0HIDvTl3Q9C8JXwaZcSqFSDNSw-BWHLhEzoEHSjAO33ZQgqR86ZuiwpuztOEa7syMdtTFaaxV98ijRyniYmTrX5WqTMVD9WoU2fC6k5Du_TYJho",
+    "price": 14900,
+    "rocket": false,
+    "src": "search:칼슘 비타민D 영양제"
+   },
+   {
+    "name": "여에스더 마그네슘 칼마디 비타민D 칼슘 총 60정 594564",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8817860004&itemId=29459733084&vendorItemId=96465515162&traceid=V0-153-2c46bfa4b125b3af&requestid=20261211234255934091146290&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/pmZRxS6Y5vBaWLNHpmnMbcUrhc1_knX12cJFtc0-v6H9YsqvdCuQvtbSo2IHJACTgUecy0tTNwMOnQf1jRNBZPuBHc5TV-4BTyBv-GwxvXvQPY-X36xmlnQKiqDqvViWlrrC0RGiPaKsrRPs2taHVrS5oP5aJylHm9OWWMjyeQ0IaQNi67XabrnEw4QEmwI6dB_tUZvuLBDAvb87fHjs93REifV6rMN6xhpFY9MvYKR4e5RcTzoQgPfultYVqJb8YE2oR43kM8hAXqI3hMYRL5dYcKO7wq9LfJhW0Cs6NKD__xYtL8WUPl6UPSpUoG1_tuMYdt-kNUhBGYWgVgn_ox7C0JVTznAnNchlmljiKGJQnQSlhJSquKkL1VxO4EugR2b4PZ8LsHJ0--mp-gRG6RsweTG4nIPy-LRwSOw5zilxN29iYq76KHxbDHjLVZb6MuMtpYFbwa40KpjGA0EShAUvVkuLNEQzCJQSbKwAfES5-lcSiVzchgWItb9OEAXfjc8kDlMDYHpSXugLAlwOM8muFoT0p29bRwdxUE3lYQ6cyrSvQYnM_Q==",
+    "price": 30500,
+    "rocket": false,
+    "src": "search:칼슘 비타민D 영양제"
+   },
+   {
+    "name": "뉴트리코스트 칼슘 1200MG 비타민 D3 50MCG 타블렛 240정 1병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289916463&itemId=26372435440&vendorItemId=93348558073&traceid=V0-153-e9c726a2674a8813&requestid=20261219155305199296722131&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/7QOc231jtd8FPVcz7fyHlijsEaV43fcFfWTntl4cYHUgM8mK5ECAslANXTyUftJuL3abD-6u_dZ0asenmBEggdZq9QWFErcrdYyYMgZeOb5-eO_xCESpYfzlmNmZjsEZw7stK_AYseIfQDKDPcmGJTRhOVRxgSOY4xf4ZGPxYrSxHcY6ScjzaprlyxdDRNKEuQAKds8TkNdhvK0AHbqlqShGDdX2a0HbBTmaRkZOnxCfmrNls9AW8Jlv1sOXuZvLEqbBIBoTPEsla6AF3hSeoE-an94Go7ADCY65FRo4r7jCtNzc2BW52CQGaaOFcw9c16xRDAqDRITJ2E-ktvG-a2fetNmmNaba33CcP2MgMCLR08SlB_85xK0tKXW5BHbwKqwH5fTQcbDrbaVetE0rdFGZWToE6ea0YX9HVZgtEVjneggGnyZ4H4iJkn9zs7qRMlMsnlYsYEyqBfWE8WkTEjxu9u8QpL8uHLTTMOtcvmtkTmbTQTDyI4-Mm7gBDF3rNIEcSQKi58dV3l2JAvcPiebO6-2RXvgYmBRn1XQqi5pIyPJp5XlURFiDDKaQH6MiFfY3ecZDM5UHQsxVDRDT7D8ZK9a6bHI_OuvMX4G99yRmSFKt",
+    "price": 23900,
+    "rocket": false,
+    "src": "search:칼슘 D3"
+   },
+   {
+    "name": "뉴트리코스트 칼슘 1200MG 비타민 D3 50MCG 타블렛 240정 2병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289916463&itemId=26372438870&vendorItemId=93348558800&traceid=V0-153-e9c726a2674a8813&requestid=20261219090139765221564366&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/zngGkderFQ7hmAspzi1Otu9DbDhlG09pQUoI6A3tAIaQYhZHaA1KtU_29Q7D4tjcePMYsiw2VQNu7vHxSR2JPGx6YoRYmQh0X9c_h_dY39Ks3wTdO2TaUcbQlFhBmC6OHzuRwZb4BUllQCAJUJzcBc3Nu0qt6cawqVzNsZErNI5RjGPzNytnDOUCkzXh74SDFh4Hg5gcAGElg9OFn9UfhkLDVPjUhzhL_32P2YAPMHqdEVPgnNQF5dpe4q0sTaceOcJMN-HTw2W2PHlqiVgE_5EPh1sDQhDdlpC6QigB5hDTdmFgiaLqmk8nGlrxmsR0lLz4QMC57snYf0IvNq5iM2rKpcYkevfvALeM82C32BuOF4mFDcX3PFo2kX-uoQr0CX9BB_TVtldRguX5qpgcpde85fwcTN3DE0qYxtoHxAp8afuvqLZoFhMbflSKx0U2bn1Ue3RsQ-6JErjKD4h7JdrkO-NDMxYF9EqdlX_TX3jMhKkKwQ4IwbVYMRGEkxRxyOiNC_szXXB5-FkaHpOaLc8_bpRHRtmNF6Daia_XebR2gXyKz0-shFx7",
+    "price": 45800,
+    "rocket": false,
+    "src": "search:칼슘 1200mg"
+   },
+   {
+    "name": "뉴트리코스트 칼슘 1200MG 비타민 D3 50MCG 타블렛 240정 1병, 1개, 120회분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289916463&itemId=26372435440&vendorItemId=93348558073&traceid=V0-153-e9c726a2674a8813&clickBeacon=5da6cd00-fb3f-11f1-8f17-3b0f7519863a%7E3&requestid=20261219090139765221564366&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/MDrmd0k4H04qJ5vMMJZ4EvNac9M71HXKEHQDJTy8Bin8xAwB9Cbt2GKRbzyMhiAiOl3c3k88lBy9YG917gffNParnXXzzK1JwKffcptxjp0MNxXpk6NTitHUkE6B8aWW4iADjYRVkoslYHn1YT8ETU-JJ6xfNjA6UinNf2uAQy7xO4K-G3qJxcuYyiqlrJ2vePij9X6z1WAmvOH5X0aaJSOcrHXfnlOrYk1tDkzpLhnlj7my2ebouw-KNCudZO0Pd-ccJxAYiNGzV63Jgm16WpE57n1s3jzv2ufDVI0ZEitGCEAA9I-XZbS1_jz307AfglNBbx98CaMNe36m37_ufI7zGz1tj5jgk7R8lhF1D1PySR4kPSBw8YSx1KDdtFOTcDP8g5i8LoVws5qbfVjSRzw7dcBoM07q_fmrzf9OqJBjkJLf9k3OyFkkktntcPkjVZiUg80sjslrwzAJr3AlBa_BPwcG0PExO4HuuduDIBvX6MXzmqJNyqAdDPIrPwhYe2oKTiE2XNPo1bkjTX8LwFHurb2i2KLDoXniOAgaJCY=",
+    "price": 23900,
+    "rocket": false,
+    "src": "search:칼슘 1200mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "이석증 재발 걱정",
+   "비타민D 400IU·칼슘"
+  ],
+  "rule": {
+   "queries": [
+    "칼슘 1200mg",
+    "칼슘 600mg",
+    "칼슘 비타민D 영양제",
+    "칼슘 500mg"
+   ],
+   "all": [
+    "칼슘|칼마디",
+    "비타민 ?D|D3|칼마디|비타민디"
+   ],
+   "any": [],
+   "not": "우유|두유|치즈|구미|K2|말레이트|글루카레이트|글루코사민|세정제|단백질|달팽이|콘드로이친|연골|시트레이트"
+  }
  }
 }
