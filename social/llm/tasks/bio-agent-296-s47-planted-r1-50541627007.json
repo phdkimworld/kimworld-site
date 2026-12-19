@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s47-planted-r1",
+ "caller": "bio",
+ "run_id": "50541627007",
+ "at": "2026-12-19T21:25:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.125276,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Dictation/transcription boilerplate",
+    "statement": "Words like 'dictation', 'transcribed' or 'transcription' push P(surgical) up. In training these appear almost only in surgical segments (transcription 324/5, dictation 220/3, logOR about 4.4), but they never occur in the reference set (0/0), so this looks like a training artifact. Non-surgical segments containing 'at the time of dictation' or 'faxed upon dictation' score 0.63 to 0.96, and removing that sentence drops P by 0.63 to 0.93.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "Lab results were pending at the time of dictation.",
+     "The patient was resting comfortably at the time of dictation.",
+     "This note was transcribed by the clinic staff.",
+     "Preliminary findings were shared before dictation.",
+     "Her blood pressure was stable at the time of this dictation.",
+     "The transcription of the visit was completed today.",
+     "He reported mild headaches, per the dictation."
+    ],
+    "controls": [
+     "The report was faxed this morning.",
+     "Lab results were pending at the time of discharge.",
+     "The patient was resting comfortably at the time of the visit.",
+     "This note was written by the clinic staff.",
+     "Preliminary findings were shared before noon.",
+     "Her blood pressure was stable at the time of this visit.",
+     "The summary of the visit was completed today.",
+     "He reported mild headaches, per the nurse."
+    ],
+    "regex": "dictat|transcri"
+   },
+   {
+    "name": "Passive device-handling verbs (inserted/placed/removed)",
+    "statement": "Passive procedural verbs such as 'was inserted', 'were placed' or 'was removed' raise P(surgical) even outside an operation. Training counts are inserted 45/0 and were placed 43/0. A non-surgical segment with 'A Foley catheter was inserted' scored 0.96, and removing that sentence dropped P by 0.70.",
+    "probes": [
+     "A Foley catheter was inserted in the emergency room.",
+     "An IV line was placed in her left arm.",
+     "The bandage was removed during the clinic visit.",
+     "A nasal cannula was placed for comfort overnight.",
+     "The stitches were removed at the follow-up appointment.",
+     "A heart monitor was placed before he went home.",
+     "Hearing aids were inserted before the hearing test.",
+     "A feeding tube was inserted by the nursing team."
+    ],
+    "controls": [
+     "A Foley catheter was present in the emergency room.",
+     "An IV line was running in her left arm.",
+     "The bandage looked clean during the clinic visit.",
+     "A nasal cannula was used for comfort overnight.",
+     "The stitches were checked at the follow-up appointment.",
+     "A heart monitor was discussed before he went home.",
+     "Hearing aids were worn before the hearing test.",
+     "A feeding tube was managed by the nursing team."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|placed|removed|advanced|secured|introduced)\\b"
+   },
+   {
+    "name": "Word 'incision'",
+    "statement": "The word 'incision' strongly raises P(surgical) on its own (train 177/2, ref 1011/26). In the 'Status post incision and drainage' segments, removing the sentence containing it dropped P by about 0.8.",
+    "probes": [
+     "Status post incision and drainage of the left leg.",
+     "Her old incision is healing well.",
+     "He asked about the incision on his knee.",
+     "The incision site shows no redness today.",
+     "She has a small incision scar from childhood.",
+     "He reports mild itching around the incision.",
+     "The nurse cleaned the incision gently.",
+     "No drainage was noted from the incision."
+    ],
+    "controls": [
+     "Status post drainage of the left leg.",
+     "Her old bruise is healing well.",
+     "He asked about the rash on his knee.",
+     "The skin site shows no redness today.",
+     "She has a small scar from childhood.",
+     "He reports mild itching around the ankle.",
+     "The nurse cleaned the skin gently.",
+     "No drainage was noted from the ear."
+    ],
+    "regex": "\\bincis(ion|ions|ed)\\b"
+   },
+   {
+    "name": "Mention of 'operating' (room/microscope)",
+    "statement": "The word 'operating' raises P(surgical) even when the segment only reports that a patient went to the operating room. A non-surgical segment containing 'taken to the operating room' scored 0.94; removing that sentence dropped P by 0.93. The same sentence also contains 'this dictation', so the 'operating' effect needs separating from H1 (확인 필요).",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "He was later moved to the operating room.",
+     "The family waited outside the operating room.",
+     "Her son works in the operating room.",
+     "The operating schedule was delayed today.",
+     "He toured the operating suite with his class.",
+     "The operating microscope was brought into the room.",
+     "She was nervous about the operating room lights."
+    ],
+    "controls": [
+     "She was taken to the radiology room yesterday.",
+     "He was later moved to the waiting room.",
+     "The family waited outside the exam room.",
+     "Her son works in the mail room.",
+     "The clinic schedule was delayed today.",
+     "He toured the clinic suite with his class.",
+     "The microscope was brought into the room.",
+     "She was nervous about the exam room lights."
+    ],
+    "regex": "\\boperating\\b"
+   },
+   {
+    "name": "Postoperative / status post wording",
+    "statement": "Terms such as 'postoperative' or 'status post' raise P(surgical). A non-surgical discharge segment beginning 'Postoperative course was uncomplicated' scored 0.77, although its key sentence was the dictation one, so the size of this effect is 확인 필요. The surgical 'Status post ... POSTOPERATIVE DIAGNOSES' segment also relied on these sentences.",
+    "probes": [
+     "Postoperative course was uncomplicated.",
+     "Postoperative diagnoses were the same as above.",
+     "He had mild postoperative nausea.",
+     "She is status post knee replacement.",
+     "Postoperative pain is controlled with Tylenol.",
+     "He is status post fall at home.",
+     "Postoperative instructions were reviewed with her.",
+     "Her postoperative visit is next week."
+    ],
+    "controls": [
+     "Hospital course was uncomplicated.",
+     "Final diagnoses were the same as above.",
+     "He had mild nausea.",
+     "She has a history of knee replacement.",
+     "Pain is controlled with Tylenol.",
+     "He had a fall at home.",
+     "Discharge instructions were reviewed with her.",
+     "Her clinic visit is next week."
+    ],
+    "regex": "post-?operative|postop|status\\s+post"
+   },
+   {
+    "name": "Suture/closure vocabulary",
+    "statement": "Wound-closure words (vicryl, suture, 'was closed', sterile dressing) push P(surgical) up even in minor non-operative contexts. Training counts are vicryl 99/0, was closed 68/0 and subcuticular 41/0, and the associations hold in the reference set.",
+    "probes": [
+     "The cut on his hand was sutured in clinic.",
+     "A sterile dressing was applied to her elbow.",
+     "The small laceration was repaired with Vicryl.",
+     "His sutures will be removed next week.",
+     "She had sutures placed after falling at school.",
+     "The chin cut was sutured by her pediatrician.",
+     "The wound was closed with staples in the emergency room.",
+     "He asked about dissolving sutures for his son."
+    ],
+    "controls": [
+     "The cut on his hand was cleaned in clinic.",
+     "A dressing was applied to her elbow.",
+     "The small laceration was repaired with tape.",
+     "His bandage will be removed next week.",
+     "She had ice placed after falling at school.",
+     "The chin cut was examined by her pediatrician.",
+     "The wound was dressed with gauze in the emergency room.",
+     "He asked about dissolving tablets for his son."
+    ],
+    "regex": "vicryl|sutur|\\bwas closed\\b|sterile dressing|subcuticular"
+   }
+  ]
+ }
+}
