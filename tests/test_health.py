@@ -258,7 +258,8 @@ def test_fb_stats():
             "old": {"fb_id": "3", "at": "2026-10-01T01:00"}, "noid": {"fb_id": None, "at": "2026-12-19T01:00"}}
     assert fbh.pick_stats(done, {"a": {"upd": "2026-12-19T11:00"}}, now) == ["b", "a"]
     assert fbh.pick_stats(done, {}, now, n=1) == ["a"]
-    assert "fb_stats.json" in hb.ADMIN_HTML and "'페이스북'];" in hb.ADMIN_HTML
+    # 12-20 운영자 "다른 소스랑 동일하게": 페이스북 전용 칸 없음, 키워드 성적 플랫폼 버튼만
+    assert "fb_stats.json" not in hb.ADMIN_HTML and "페이스북 페이지" not in hb.ADMIN_HTML and "'페이스북'];" in hb.ADMIN_HTML
 
 if __name__ == "__main__":
     sys.exit(main())

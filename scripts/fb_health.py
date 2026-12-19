@@ -254,10 +254,7 @@ def cross(tok, pid):
     print("FBH:" + json.dumps({"mode": "cross", "posted": n, "left": max(0, len(todo) - n), "fail": fail}, ensure_ascii=False))
     if fail:
         print(f"::warning::페이스북 게시 실패 {fail[0]}")
-    try:
-        stats(tok, pid)
-    except Exception as ex:  # 지표 실패가 게시 결과를 가리지 않게
-        print(f"::warning::페이스북 지표 실패 {str(ex)[:160]}")
+    # 12-20 운영자 "이렇게까진 필요없어. 다른 소스랑 동일하게 처리해": 매시 글별 지표(stats) 수집 중단 — 페이스북은 관리 화면 채널·출처 표에서 다른 소스와 똑같이 본다
     return 0 if not fail else 1
 
 
