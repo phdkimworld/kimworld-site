@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s45-planted-r1b",
+ "caller": "bio",
+ "run_id": "50553199357",
+ "at": "2026-12-19T23:22:17+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.06642,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "postoperative_postsurgical_term",
+    "statement": "Words such as 'postoperative', 'postsurgically' or 'post-op' push P(surgical) up even in follow-up or discharge notes. Several misfires contain them, e.g. 'Postoperative visit', 'postsurgically', 'The postoperative MRI'.",
+    "probes": [
+     "The postoperative MRI showed small residual disease.",
+     "He returns today for a postoperative visit.",
+     "Her numbness has been present postsurgically.",
+     "His postoperative course was uncomplicated.",
+     "She reports mild post-op soreness in the arm.",
+     "The postoperative labs were within normal limits.",
+     "He was seen postoperatively by the nursing staff.",
+     "Postoperative pain is controlled with acetaminophen."
+    ],
+    "controls": [
+     "The MRI showed small residual disease.",
+     "He returns today for a visit.",
+     "Her numbness has been present for weeks.",
+     "His course was uncomplicated.",
+     "She reports mild soreness in the arm.",
+     "The labs were within normal limits.",
+     "He was seen by the nursing staff.",
+     "Pain is controlled with acetaminophen."
+    ],
+    "regex": "\\bpost-?(operative(ly)?|surgical(ly)?|op)\\b"
+   },
+   {
+    "name": "pending_report_or_result",
+    "statement": "Statements that a report or result is 'pending' raise P(surgical) apart from the word 'dictation'. Examples: 'pathology report is pending', 'chest x-ray report is pending', 'flat plate is pending'.",
+    "probes": [
+     "The chest x-ray report is pending.",
+     "Pathology results are pending at this time.",
+     "The culture result remains pending.",
+     "Her biopsy report is still pending.",
+     "The urine studies are pending.",
+     "A final read on the CT is pending.",
+     "His blood culture report is pending today.",
+     "The lipid panel result is pending."
+    ],
+    "controls": [
+     "The chest x-ray report is normal.",
+     "Pathology results are benign at this time.",
+     "The culture result remains negative.",
+     "Her biopsy report is benign.",
+     "The urine studies are normal.",
+     "A final read on the CT is normal.",
+     "His blood culture report is negative today.",
+     "The lipid panel result is normal."
+    ],
+    "regex": "\\bpending\\b"
+   },
+   {
+    "name": "wound_ostomy_drain_terms",
+    "statement": "Mentions of wounds, ostomies or drains raise P(surgical). Misfires contain 'ostomy output', 'wound VAC', 'wound manager system' and 'lumbar drain'.",
+    "probes": [
+     "She is having good ostomy output.",
+     "The wound is clean and dry.",
+     "The lumbar drain site looks fine.",
+     "Nurses are using a wound manager system.",
+     "His colostomy is functioning normally.",
+     "She asked about her ileostomy bag.",
+     "The wound dressing was changed today.",
+     "The drain output was minimal overnight."
+    ],
+    "controls": [
+     "She is having good urine output.",
+     "The skin is clean and dry.",
+     "The lumbar area looks fine.",
+     "Nurses are using a new charting system.",
+     "His bowels are functioning normally.",
+     "She asked about her medication bag.",
+     "The bed linen was changed today.",
+     "The urine output was minimal overnight."
+    ],
+    "regex": "\\b(ostomy|colostomy|ileostomy|wound|drain)\\b"
+   },
+   {
+    "name": "pathology_histology_sections",
+    "statement": "Pathology or histology wording ('histology', 'pathology', 'sections', 'intimal changes') raises P(surgical). Misfires include 'Histology returned' and 'even on multiple sections'.",
+    "probes": [
+     "Histology returned as benign tissue.",
+     "The pathology showed mild inflammation.",
+     "No vasculitis was seen on multiple sections.",
+     "Histologic review showed mild changes.",
+     "The pathologist noted mild fibrosis.",
+     "Sections show scattered inflammatory cells.",
+     "Pathology confirmed a benign process.",
+     "Histology was reviewed with the family."
+    ],
+    "controls": [
+     "Bloodwork returned as normal.",
+     "The exam showed mild inflammation.",
+     "No vasculitis was seen on repeated exams.",
+     "Clinical review showed mild changes.",
+     "The physician noted mild fatigue.",
+     "Labs show scattered abnormal values.",
+     "Imaging confirmed a benign process.",
+     "Results were reviewed with the family."
+    ],
+    "regex": "\\b(patholog\\w*|histolog\\w*|sections?)\\b"
+   },
+   {
+    "name": "device_inserted_or_removed_passive",
+    "statement": "Passive statements that a device or tube 'was inserted/removed/placed' raise P(surgical). Examples: 'Foley catheter was removed', 'placed the nephrostomy tubes'.",
+    "probes": [
+     "The catheter was removed this morning.",
+     "A feeding tube was placed yesterday.",
+     "The IV line was inserted without difficulty.",
+     "Her nephrostomy tube was placed last week.",
+     "The stent was removed in clinic.",
+     "A urinary catheter was inserted overnight.",
+     "The drainage tube was removed today.",
+     "An IV was placed in the left arm."
+    ],
+    "controls": [
+     "The catheter was discussed this morning.",
+     "A feeding tube was discussed yesterday.",
+     "The IV line was flushed without difficulty.",
+     "Her nephrostomy tube was checked last week.",
+     "The stent was discussed in clinic.",
+     "A urinary catheter was ordered overnight.",
+     "The drainage tube was checked today.",
+     "An IV was ordered for the left arm."
+    ],
+    "regex": "\\b(was|were)\\s+(removed|inserted|placed)\\b"
+   },
+   {
+    "name": "medical_clearance_for_surgery",
+    "statement": "Mentions of medical or preoperative clearance raise P(surgical). Seen in 'admitted to medical service for medical clearance for surgery'.",
+    "probes": [
+     "She needs medical clearance before her hip procedure.",
+     "He was seen today for clearance.",
+     "Cardiology clearance was requested.",
+     "She was cleared for the procedure.",
+     "Medical clearance was obtained this morning.",
+     "He came in for preoperative clearance.",
+     "Pulmonary clearance is still required.",
+     "She was medically cleared by her doctor."
+    ],
+    "controls": [
+     "She needs a medical review before her hip procedure.",
+     "He was seen today for a checkup.",
+     "Cardiology input was requested.",
+     "She was scheduled for the procedure.",
+     "A medical review was obtained this morning.",
+     "He came in for a routine checkup.",
+     "Pulmonary input is still required.",
+     "She was medically reviewed by her doctor."
+    ],
+    "regex": "\\b(clearance|cleared)\\b"
+   }
+  ]
+ }
+}
