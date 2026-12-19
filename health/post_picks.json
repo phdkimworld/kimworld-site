@@ -20946,5 +20946,105 @@
    ],
    "not": "임산부|어린이|키즈|유아"
   }
+ },
+ "iron-nonanemic-tired-women-worry-story": {
+  "title": "철분, 하루 몇 mg인지",
+  "point": "통 뒷면에서 철분 형태와 하루 철 함량이 몇 mg인지 확인하세요(연구에서는 황산제일철 형태로 하루 80mg — 일반 영양제보다 많은 양이라 먼저 진료에서 페리틴을 확인하세요).",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "철분 형태(황산제일철·푸마르산제일철 등)",
+    "rx": "철|헴철|비스글리시네이트|푸마르|황산|iron"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "원소 철 80mg(먼저 진료)",
+    "rx": "(?<![\\d,])\\d{1,3} ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "철분저서 의사감수 실감 새지 서플리 철분 냄새와 신맛이 적고 마시기 쉬운 x 영양 기능 식품의 성분 실감력 철 10mg x 비타민 C 30mg x 엽산 180μg 싸지 서플리먼트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8534908580&itemId=24351511670&vendorItemId=94831663213&traceid=V0-153-78f4c7a3369ae8b0&requestid=20261218095345692052691315&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/0RSx9WZjfAdkcWyo0XkNmt878Pf82chwLU-dw5WZwvxTC93nH7LCThEHGHg_xW3Pi5Js7lJeOmV2FPShJ2BgNyJz_V2MxFx5nQrZrbFPsj_bnfa26m8SqCfyi7RIpCfpILVWVKUGjKVuuLQHALfadBOuQeL42ps6f_5niReTwBHVZISxcghfdM_I7ThvsHOeX-C4UPyepFpvTBNReL-jowXii_QTvurndz_Liqz-iNF7ZgLtzko2oqH-j3YoOJfpj_L0gZd9zoDWoJj4sx1sgg85YoyM0-lErB7C9pyXA4-KvwDN5y01_2V0H8oothEZ9T1XjX4FotJlYUAO2smaid3zHwDaxiqYNuFcVGy1nQy7wp6_Ix0wYIQ0s1Xsv_MQHizrl3TdB28IFU2LqfdSZPowgLX_E5aCmOeeJ74gxJjdGR0YwTcom9A_cF6ZmXVLTQ8_Ti77CWSKw5hOHLUkSjc_p__ewX5bWDeP-NfnfNJcKp4b3o_ctWARwToxcXVWpptdPoWTAFCBwexnaux6NxpYSQg1ibw6pTR8YKMN4FWYdIcqpdem",
+    "price": 52530,
+    "rocket": false,
+    "src": "search:철분 30mg"
+   },
+   {
+    "name": "팜스 슈퍼 헴철 G",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8356915186&itemId=25405510566&vendorItemId=95575119378&traceid=V0-153-8216139defc25327&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/H6YFIsa37pulPr9cH-3X7QqZYzxk-vwXl7zEbFcmw5gfqCLSSEEXsG8Z_DZ1vg9dMJu1DgU-iA0MKn6OCghwaqFthJJD_XVYgATSWwSuLps_DOoT2sbG52zKFyu9oMYIq1vCNHzW4ITippyYBeloMjJD1J637TbxZMrvTp70EDCEJK-dMBiPx8tpbwAsssEJUBeRBUgHWpSHBZwdV7UEDb8z_NWAVXWvakiHSSySuMdugQ2EFFqCOLQAEMlBv77RtyNws93bHLWFccygTFCHwt90XW33dDdBv7QQwEzVMbYV4Twc-_dvwQV8N6aD9GxZrc2gV5WHDh9yW1uhxAdPefGd9Y2HdYuxpxLm8J7sQajyxOqIDfAIfkkpLSs1tMenZzX9LQ9PYhwPDNnlizVzoX-B9-muAudiWnWBGDf2O9QVWtuaU7f0cR18PhPPEa3q_zzYeXSIMAgyMKjQTeWWsTrXNzleOzKQtv3hjJWbuHJXf-abihiwvr3p0sOAxrq5-aTMCyHxorp7dWKuyVcZKzQi85d_dVBMZepTVALCdngfhNcBw6Mc",
+    "price": 44500,
+    "rocket": true,
+    "src": "search:헴철"
+   },
+   {
+    "name": "Klaire Labs Chewable Iron Chelate 클레어 랩스 츄어블 철분 킬레이트 30mg 체리맛 100정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6846334943&itemId=2430287917&vendorItemId=70424245468&traceid=V0-153-92cc5aecb852514b&requestid=20261218095345692052691315&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/1urwxlnRd4KzcyN91vKfQsCFR6BNUCcyCdzXpUf1U7VswxGcDEfoQAqhbyCheOAa-wHMluoxeZ079VM-uSsuegaY9oE9nY-nL1Ujy1vWHAMZ_iDpGuM88bhrfJiFS3ZNdXrx7cfb4MeY1GTacTCk_3y06WyUvpPWMMamaurprDVzKAyfDGHuNnHCXkKSfiL8gGswZnyaKvhoCb6wLI9s9kCze2nzGAn4Wy0ouN48eP7NiQRThK0Phu-ZlDsmXReGeXPG7J89qOBMUtI1DAHbPB_oZG-bidsBDxz9bFJgcERQH1tzbDvVInVqf_1l5CmjEk7ww_QCXlyeCWNCYAH32Jm_TyaJgLvfyv1ItJgqxYsSoxmHh0FJLxxW9HhiSTy3A-z6fPdsiWtjPvYhKtq6FSE47Yz0WTBSAu5a-ghCjTqj4n1AdyVDzKtPHrWHyOI9IwiEF5GE-fF_pdSmtARnOcDAXRtXTA2zo0fOmM-0-13kybV5wTfUR9quUeR0zHV28uUK-uOnZAYnOXW_nhexapcu-R14wspv8PAVRl1nhO3IKijF25c_",
+    "price": 75000,
+    "rocket": false,
+    "src": "search:철분 30mg"
+   },
+   {
+    "name": "팜스 슈퍼 헴철 G 15gX30포",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8356915186&itemId=25123286053&vendorItemId=95094626600&traceid=V0-153-8216139defc25327&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/vm5tvqYDcArNG1MFvu34FP4GSJWGHgHHl-GGKruzLt2dnlBhu9DVnZABMXmuIW3rpJPXj6eqcKckoklxRVce4cTHzOCBJgf3UIZYA1aQTuGcNn1ZnjT8RZQaE5jCyEcfOdYb4UGDU_KgLC2qhC-0B8ZVZzFLjLTrgxUosNVThZiHIWSZdmmuMgD2RhzrkWQt__T2iZibmjNKp3ma8ipYyHKmCLZNk4jwHvuCVmN2FCUts1bdehTyFhTgVA3jzLAvdDx46K4t_84NJ_ly-iNGLwrwVJwzuNrvwv72lJvR7skbcHuKiUd1eTSAmzBKyKkGVK3Fl8u9WuWPtVLpswHTNqJDgw3lyRYF4MKjVKpty8ZZ13PEd2mSNoh-QmKYxPQ6o4oo31VdhZrdfnyZ_KVl9eyUQ_Q-3TOUi-QU9f8rlX-pbiIlAjZpWQJj6FHbkmbIVnoSDzOqS-nfqDylAdROoo5oA18DEk_C4yPlN_RJQq6nbxA_kJH41aFkE8K0aM0IjiWeLgg50g85zeypYlFxznRt1As5f96waRziz4KyZ6sLZTR9SzPk8Ls=",
+    "price": 83900,
+    "rocket": false,
+    "src": "search:헴철"
+   },
+   {
+    "name": "YDY 액티브헴철 철분 영양제 활성형엽산",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8637582235&itemId=26069295202&vendorItemId=95417032842&traceid=V0-153-f5fed9a97438f7d9&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/EilZlxV3oqDiA1uQEkqI-gv1h4jGFk2_aX6nR_UZ4ag_7nJRZlmWg-uKrbyUzpZQntCUDdBDgGDyBl1CyplsXI5MeC_ieITxtv2y0NRvq2xMMZ2dJCys2NCHhO_SgwkE2MS4JN8NYmRlm2QZ78pO3u0zIY2EyEzX6afPYsXC-5qNx5-IXlhHn_gzISG7WQcbD_oSHDNY8k5K-J4jQoq9r-b4M7lKO99erlfiLdo8GXydKIdowm8HOX4-1fTCq5Ofsw7AS4m1s33aOGYG3q5A1E-WKZV6UYYm1PNWZ8P3BKTNMQVPYRACXnYj0xSfpyGSB2x64BTWexjj5ixWxj_-sv2R__Z0e0zpnfuvD1cFHo7xvIxmJmjF0olayGkck7qyxhsvKzXIEpbXEOcvGsFDLWLConaHWGWW3QL5Hhk7nCGAnLhfKN1SeonZaSYYB4pcSsfjJv-dBuBqkwWiw3ysoPHMWVwVPIk-yDu6u-6Pmrvbat8sqNMI2SlQxJVhYm5Q-y-Qm5gEgO4Vj3U8sccsCvR-XRanObEemL5A4B1ShhO9mOuXDBD4",
+    "price": 169000,
+    "rocket": false,
+    "src": "search:헴철"
+   },
+   {
+    "name": "YDY 액티브헴철",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8637582235&itemId=24076330136&vendorItemId=95964529202&traceid=V0-153-f5fed9a97438f7d9&requestid=20261218095310131318179095&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/RP94ZwA7pAA7wg7_RG_UQgqO-IvBvgnG4dAvw-Ju0qUjjRhOI7CD4k9dwsLeohuTBiHlSOVdiwK9iG9Y1adyrI0lYbyths3TSd9jwuQjHNpCe6j56egxGH2Dh1HwL3EPU_FXNE_K2CVKP6YoI5KHZy_S3QkmhQ3K1C6Y56PGizl1LOwz2cRFBE8-igYlOHCA50P1GUllgcBhr8TsriEhSCp73EeNbwhBaKJNKQvdyiX-QavVVqpIj_U7gaSCmGxZfSpGEceINCGESb5BMCOCGsJ6tk6GtULEJw8phovnEEjat8WrvNgxFo_DtRFkyREW_h-ddITw90szv1m1e8WDsfO3f-lSsGjdoxnxeR2y3vf41gMBsznehc_PAby0FGjagkRsogcgC-jj3MjucwoycNTEXr6DEOrrmEfIRapvY0X5f280mWfDqtv-WXpSNnnPVdf5-k59XmNkWgPxce31Kds2OYaEoc8R3ypwGRDedRrNEVat3GSzrZjFsMLqFyUWK274AxU7TYo2a3znngBMx9UJeGOy1Xq__Uumvqeb2WhrRnl7jkgS",
+    "price": 38000,
+    "rocket": true,
+    "src": "search:헴철"
+   },
+   {
+    "name": "쏜리서치 철분 비스글리시네이트 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8MFW242Kq",
+    "brand": "쏜리서치",
+    "form": "캡슐",
+    "src": "list:철분"
+   },
+   {
+    "name": "퓨어인캡슐레이션 철분-C 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8ORKXBp24",
+    "brand": "퓨어인캡슐레이션",
+    "form": "캡슐",
+    "src": "list:철분"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "빈혈 없는 피로",
+   "철분 하루 mg"
+  ],
+  "rule": {
+   "queries": [
+    "철분 비스글리시네이트",
+    "나우푸드 철분",
+    "솔가 철분",
+    "헴철",
+    "철분 영양제"
+   ],
+   "all": [],
+   "any": [
+    "철분|iron|헴철"
+   ],
+   "not": "임산부|어린이|키즈|유아|아기|베이비|종합"
+  }
  }
 }
