@@ -19173,6 +19173,14 @@
     "brand": "스포츠리서치",
     "form": "파우더",
     "src": "list:콜라겐"
+   },
+   {
+    "name": "어류유래 저분자 펩타이드 피쉬콜라겐 100% 국내생산가공 셀메이드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7911428833&itemId=28913401660&vendorItemId=95814238381&traceid=V0-153-0fd9ee54e12ac828&requestid=20261219104159482108264707&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/9mgpwFzI80FmlUfB9nEsrvpCbD1RQ3-i15TCtZpbjGZe1wPw_KgsvFMZZMiYzPNopnSlqeCxEZUqpP9avNy9WDafc8O-k4Grmu8P4uy0qFvzTKJ8CUb0BZ0IpNSUojkjhoxPmGvuW3Tu-P4Ut-T1cL8eGRX_Nmu6at0lF2MdTEQ58TQwFf_SIJWC4beWF0yxlcb3tULqnaoIQdcBXII-mDZDsfk1mwP5CG2PjaHFG96nP8brhY-veeeCx4PUmjSmmfMOHcNiwZJl_WXHL2yDZ2cQlpPol3EYzKao9FFWjk1mpex-h_WIynrQEVDpRdZEZ7a-5Wv4GcIG6t9xoT_I94VROyfrh-BLTMnoSppi5book1jUDF3eHv_eQLKKpXR9VsiqBZs0U4bARKT2Pr6xMW9B9OrLmrVASNU33aS_OVSMFnd0PN2ozyS55mNalc0GX4KCFzfL04P6F0HrJRNs3v36x-dA2OvY3tLHCq4HoPUImieozideUFcjq0XxMrw6NQhQrsvMSWQPyxI1yfDlvQwCu4gRh1o26UVhOviBAgbLHZOM_MEat2x9BuQX-1ANWe60iZQ6ZvLF-bkAYmzuL0fQcO9GC75HDDoGYEmER1XU",
+    "price": 55000,
+    "rocket": false,
+    "src": "search:저분자 피쉬 콜라겐"
    }
   ],
   "order": "fixed",
@@ -19193,6 +19201,7 @@
    "any": [],
    "not": "어린이|키즈|강아지|반려|펫|마스크|크림|앰플|세럼|화장품|로션|토너|관절|연골|글루코사민|UC-|비변성|2형|어묵|콘드로|보스웰|히알루론|MSM|석류|비오틴|헤어|네일|멀티",
    "done": [
+    "저분자 피쉬 콜라겐",
     "콜라겐 펩타이드 분말"
    ]
   }
