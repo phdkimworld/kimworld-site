@@ -1,20 +1,6 @@
 {
- "at": "2026-12-18T23:08+00:00",
+ "at": "2026-12-19T04:50+00:00",
  "posts": [
-  {
-   "id": "18024051266945286",
-   "at": "2026-12-05T00:53",
-   "hook": "크레아틴은 젊은 남자들이 근육 키울 때 먹는 보충제로 통합니다.",
-   "views": 42480,
-   "likes": 61,
-   "replies": 10,
-   "reposts": 8,
-   "quotes": 0,
-   "shares": 8,
-   "slug": "creatine-postmeno-2yr-story",
-   "their_replies": 5,
-   "score": 44650
-  },
   {
    "id": "18092938742686955",
    "at": "2026-12-06T20:20",
@@ -28,20 +14,6 @@
    "slug": "vitd-1000iu-9mo-leg-strength-story",
    "their_replies": 3,
    "score": 17854
-  },
-  {
-   "id": "18214328551369464",
-   "at": "2026-12-05T01:42",
-   "hook": "크레아틴은 먹으면 몸에 물이 차서 체중부터 느는 보충제로 알려져 있습니다.",
-   "views": 12645,
-   "likes": 9,
-   "replies": 5,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "creatine-lowdose-weight-story",
-   "their_replies": 0,
-   "score": 12875
   },
   {
    "id": "18178173253403602",
@@ -131,7 +103,7 @@
    "id": "18114217553219141",
    "at": "2026-12-10T21:13",
    "hook": "코엔자임Q10 하루 100mg과 200mg, 두 배 차이면 몸에서 잰 숫자도 두 배로 벌어질 것 같습니다.",
-   "views": 4792,
+   "views": 4799,
    "likes": 6,
    "replies": 9,
    "reposts": 1,
@@ -139,13 +111,13 @@
    "shares": 1,
    "slug": "coq10-dose-100-300-compare-story",
    "their_replies": 4,
-   "score": 5132
+   "score": 5139
   },
   {
    "id": "18114344912261864",
    "at": "2026-12-07T02:52",
    "hook": "크레아틴은 근육 키우는 젊은 남자들이 먹는 것이라고들 합니다.",
-   "views": 4579,
+   "views": 4583,
    "likes": 3,
    "replies": 5,
    "reposts": 1,
@@ -153,7 +125,7 @@
    "shares": 1,
    "slug": "creatine-1yr-58-bone-muscle-story",
    "their_replies": 0,
-   "score": 4739
+   "score": 4743
   },
   {
    "id": "18008790639006581",
@@ -173,7 +145,7 @@
    "id": "17901204132412370",
    "at": "2026-12-05T09:50",
    "hook": "비타민C는 공장에서 만든 합성보다 과일 속 천연이 낫다고 흔히 말합니다.",
-   "views": 4110,
+   "views": 4111,
    "likes": 6,
    "replies": 6,
    "reposts": 0,
@@ -181,7 +153,7 @@
    "shares": 1,
    "slug": "vitc-kiwi-tablet-story",
    "their_replies": 1,
-   "score": 4360
+   "score": 4361
   },
   {
    "id": "18081219509438584",
@@ -196,34 +168,6 @@
    "slug": "curcumin-postmeno-fatigue-story",
    "their_replies": 0,
    "score": 4089
-  },
-  {
-   "id": "18139547725655674",
-   "at": "2026-12-04T23:50",
-   "hook": "아침은 빵과 커피로 가볍게, 단백질은 저녁 고기로 몰아 드시기 쉽습니다.",
-   "views": 3570,
-   "likes": 1,
-   "replies": 6,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "protein-even-story",
-   "their_replies": 1,
-   "score": 3670
-  },
-  {
-   "id": "18006055716030450",
-   "at": "2026-12-05T03:50",
-   "hook": "비타민D는 밥 먹을 때 같이 넘기면 된다는 말로 통합니다.",
-   "views": 3063,
-   "likes": 11,
-   "replies": 7,
-   "reposts": 0,
-   "quotes": 1,
-   "shares": 1,
-   "slug": "vitd-fat-meal-story",
-   "their_replies": 2,
-   "score": 3443
   },
   {
    "id": "18038595056911758",
@@ -506,20 +450,6 @@
    "score": 1779
   },
   {
-   "id": "18229129090335674",
-   "at": "2026-12-05T04:25",
-   "hook": "홍삼은 기력이 떨어진 어르신들이 드시는 보약으로 여겨집니다.",
-   "views": 1701,
-   "likes": 3,
-   "replies": 6,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "red-ginseng-postmeno-fatigue-story",
-   "their_replies": 1,
-   "score": 1841
-  },
-  {
    "id": "17947635609382080",
    "at": "2026-12-06T00:57",
    "hook": "단백질 보충제는 운동하는 젊은 남성용으로 통합니다.",
@@ -623,7 +553,7 @@
    "id": "18097554614700189",
    "at": "2026-12-08T23:50",
    "hook": "크레아틴은 근육 키우는 젊은 남자나 먹는 것이라는 말이 있습니다.",
-   "views": 1265,
+   "views": 1266,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -631,7 +561,7 @@
    "shares": 0,
    "slug": "creatine-hcl-menopause-story",
    "their_replies": 0,
-   "score": 1285
+   "score": 1286
   },
   {
    "id": "18113804824925512",
@@ -805,7 +735,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 1011,
+   "views": 1015,
    "likes": 32,
    "replies": 21,
    "reposts": 10,
@@ -813,7 +743,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 19,
-   "score": 2721
+   "score": 2725
   },
   {
    "id": "18135105847856620",
@@ -863,7 +793,7 @@
    "id": "18106290941185659",
    "at": "2026-12-14T01:50",
    "hook": "비타민D를 채우면 급한 소변이 새는 일이 줄어든다고 여기기 쉽지만, 결과는 뜻밖이었습니다.",
-   "views": 876,
+   "views": 879,
    "likes": 4,
    "replies": 6,
    "reposts": 0,
@@ -871,7 +801,7 @@
    "shares": 0,
    "slug": "vitd-50000iu-12wk-urge-leak-story",
    "their_replies": 1,
-   "score": 986
+   "score": 989
   },
   {
    "id": "17893204026686109",
@@ -1095,7 +1025,7 @@
    "id": "18115092436913327",
    "at": "2026-12-17T23:50",
    "hook": "공복혈당 '경계'라는 말에, 이러다 당뇨가 될까 마음이 무겁습니다.",
-   "views": 630,
+   "views": 631,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1103,7 +1033,9 @@
    "shares": 0,
    "slug": "prediabetes-fasting-glucose-worry-story",
    "their_replies": 1,
-   "score": 660,
+   "score": 661,
+   "views_24h": 631,
+   "views_24h_age": 29.0,
    "views_1h": 355,
    "views_1h_age": 1.0,
    "views_3h": 482,
@@ -1366,6 +1298,24 @@
    "score": 463
   },
   {
+   "id": "18192480301423344",
+   "at": "2026-12-18T21:50",
+   "hook": "퇴근길 지하철에서 휴대폰을 보다 눈이 뻑뻑해 자꾸 감게 됩니다.",
+   "views": 402,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "screen-eyes-tired-worry-story",
+   "their_replies": 0,
+   "score": 402,
+   "views_1h": 261,
+   "views_1h_age": 1.0,
+   "views_3h": 374,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18048201824843936",
    "at": "2026-12-11T03:50",
    "hook": "비오틴은 머리카락용으로 통합니다.",
@@ -1397,7 +1347,7 @@
    "id": "17947090413385872",
    "at": "2026-12-05T07:50",
    "hook": "채소를 챙겨 먹으면서도 엽산 알약을 따로 드시는 분이 많습니다.",
-   "views": 378,
+   "views": 379,
    "likes": 1,
    "replies": 5,
    "reposts": 0,
@@ -1405,7 +1355,7 @@
    "shares": 0,
    "slug": "folate-food-vs-pill-story",
    "their_replies": 0,
-   "score": 398
+   "score": 399
   },
   {
    "id": "17921273238542687",
@@ -1519,7 +1469,7 @@
    "id": "18381853585212034",
    "at": "2026-12-17T17:30",
    "hook": "콜레스테롤이 높다는 말을 들으면 계란부터 떠오릅니다.",
-   "views": 321,
+   "views": 323,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1527,30 +1477,12 @@
    "shares": 0,
    "slug": "cholesterol-checkup-high-worry-story",
    "their_replies": 0,
-   "score": 321,
+   "score": 323,
    "views_24h": 321,
    "views_24h_age": 29.6,
    "views_1h": 153,
    "views_1h_age": 1.0,
    "views_3h": 219,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18192480301423344",
-   "at": "2026-12-18T21:50",
-   "hook": "퇴근길 지하철에서 휴대폰을 보다 눈이 뻑뻑해 자꾸 감게 됩니다.",
-   "views": 317,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "screen-eyes-tired-worry-story",
-   "their_replies": 0,
-   "score": 317,
-   "views_1h": 261,
-   "views_1h_age": 1.0,
-   "views_3h": 374,
    "views_3h_age": 2.6
   },
   {
@@ -1630,20 +1562,6 @@
    "slug": "creatine-5g-hair-12wk-story",
    "their_replies": 0,
    "score": 299
-  },
-  {
-   "id": "17895582126453013",
-   "at": "2026-12-05T01:50",
-   "hook": "철분은 매일, 몇 번에 나눠 먹어야 잘 흡수된다고들 합니다.",
-   "views": 299,
-   "likes": 4,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "iron-alternate-story",
-   "their_replies": 0,
-   "score": 379
   },
   {
    "id": "18138344626750622",
@@ -1763,7 +1681,7 @@
    "id": "18354632299253367",
    "at": "2026-12-17T19:22",
    "hook": "술도 안 마시는데 검진표에 '지방간'이 찍혀 나오면 당황스럽습니다.",
-   "views": 272,
+   "views": 274,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1771,7 +1689,7 @@
    "shares": 0,
    "slug": "fatty-liver-checkup-worry-story",
    "their_replies": 1,
-   "score": 302,
+   "score": 304,
    "views_24h": 272,
    "views_24h_age": 27.8,
    "views_1h": 131,
@@ -1953,7 +1871,7 @@
    "id": "17930177265449442",
    "at": "2026-12-18T01:50",
    "hook": "검진표에 요산 수치가 빨갛게 찍혀 있으면 덜컥합니다.",
-   "views": 219,
+   "views": 220,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -1961,7 +1879,9 @@
    "shares": 0,
    "slug": "uric-acid-checkup-high-worry-story",
    "their_replies": 0,
-   "score": 219,
+   "score": 220,
+   "views_24h": 220,
+   "views_24h_age": 27.0,
    "views_1h": 127,
    "views_1h_age": 0.9,
    "views_3h": 181,
@@ -1984,6 +1904,22 @@
    "views_24h_age": 24.1
   },
   {
+   "id": "18093819020290065",
+   "at": "2026-12-19T03:50",
+   "hook": "폐경 뒤, 회의 중 갑자기 얼굴이 확 달아올라 부채질부터 합니다.",
+   "views": 213,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 1,
+   "slug": "hotflash-sudden-face-worry-story",
+   "their_replies": 0,
+   "score": 263,
+   "views_1h": 213,
+   "views_1h_age": 1.0
+  },
+  {
    "id": "18119954123134268",
    "at": "2026-12-14T00:51",
    "hook": "코엔자임Q10은 심장·피로용, 콜레스테롤과는 상관없는 성분으로 통합니다.",
@@ -1998,24 +1934,28 @@
    "score": 273
   },
   {
-   "id": "17998419606050629",
-   "at": "2026-12-05T02:14",
-   "hook": "히알루론산은 바르는 거지, 먹으면 다 분해돼서 소용없다고들 합니다.",
-   "views": 212,
-   "likes": 1,
-   "replies": 6,
+   "id": "17947372512098797",
+   "at": "2026-12-18T22:08",
+   "hook": "좋은 아침입니다.",
+   "views": 210,
+   "likes": 0,
+   "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "hyaluronic-oral-dose-story",
-   "their_replies": 1,
-   "score": 262
+   "slug": null,
+   "their_replies": 2,
+   "score": 270,
+   "views_1h": 196,
+   "views_1h_age": 1.0,
+   "views_3h": 208,
+   "views_3h_age": 2.7
   },
   {
    "id": "18393193789236999",
    "at": "2026-12-17T21:50",
    "hook": "검진표의 혈압 숫자를 보고, 약을 먹어야 하나 한참 고민하게 됩니다.",
-   "views": 207,
+   "views": 210,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -2023,7 +1963,7 @@
    "shares": 0,
    "slug": "bp-checkup-high-worry-story",
    "their_replies": 0,
-   "score": 207,
+   "score": 210,
    "views_24h": 207,
    "views_24h_age": 25.3,
    "views_1h": 128,
@@ -2060,24 +2000,6 @@
    "score": 219
   },
   {
-   "id": "17947372512098797",
-   "at": "2026-12-18T22:08",
-   "hook": "좋은 아침입니다.",
-   "views": 196,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 2,
-   "score": 256,
-   "views_1h": 196,
-   "views_1h_age": 1.0,
-   "views_3h": 208,
-   "views_3h_age": 2.7
-  },
-  {
    "id": "18083918093721938",
    "at": "2026-12-13T09:18",
    "hook": "오메가3를 뼈 때문에도 챙긴다는 말이 있지만, 사람 연구 결과는 달랐습니다.",
@@ -2090,6 +2012,24 @@
    "slug": "omega3-1g-5yr-older-fracture-bmd-story",
    "their_replies": 0,
    "score": 216
+  },
+  {
+   "id": "18142511317711672",
+   "at": "2026-12-18T17:50",
+   "hook": "계단 몇 층만 올라도 허벅지가 먼저 후들거립니다.",
+   "views": 195,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "muscle-stairs-thighs-worry-story",
+   "their_replies": 0,
+   "score": 245,
+   "views_1h": 159,
+   "views_1h_age": 0.9,
+   "views_3h": 171,
+   "views_3h_age": 2.6
   },
   {
    "id": "18444884062198490",
@@ -2132,6 +2072,24 @@
    "slug": "omega3-rtg-2240mg-12wk-dry-eye-story",
    "their_replies": 0,
    "score": 192
+  },
+  {
+   "id": "17922190548466862",
+   "at": "2026-12-18T14:50",
+   "hook": "아침에 화장실에 한참 앉아 있다가 그냥 나오는 날이 있습니다.",
+   "views": 191,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "constipation-straining-worry-story",
+   "their_replies": 0,
+   "score": 191,
+   "views_1h": 161,
+   "views_1h_age": 0.9,
+   "views_3h": 174,
+   "views_3h_age": 2.6
   },
   {
    "id": "18103966883409560",
@@ -2188,24 +2146,6 @@
    "slug": "vitk2-mk7-100ug-6mo-older-vascular-story",
    "their_replies": 0,
    "score": 203
-  },
-  {
-   "id": "17922190548466862",
-   "at": "2026-12-18T14:50",
-   "hook": "아침에 화장실에 한참 앉아 있다가 그냥 나오는 날이 있습니다.",
-   "views": 182,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "constipation-straining-worry-story",
-   "their_replies": 0,
-   "score": 182,
-   "views_1h": 161,
-   "views_1h_age": 0.9,
-   "views_3h": 174,
-   "views_3h_age": 2.6
   },
   {
    "id": "18142867459680610",
@@ -2280,24 +2220,6 @@
    "score": 277
   },
   {
-   "id": "18142511317711672",
-   "at": "2026-12-18T17:50",
-   "hook": "계단 몇 층만 올라도 허벅지가 먼저 후들거립니다.",
-   "views": 176,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "muscle-stairs-thighs-worry-story",
-   "their_replies": 0,
-   "score": 176,
-   "views_1h": 159,
-   "views_1h_age": 0.9,
-   "views_3h": 171,
-   "views_3h_age": 2.6
-  },
-  {
    "id": "18136573417862898",
    "at": "2026-12-08T22:50",
    "hook": "연골 추출물은 무릎 아픈 사람이 먹는 영양제로 알려져 있습니다.",
@@ -2342,6 +2264,42 @@
    "score": 172
   },
   {
+   "id": "17971065363236146",
+   "at": "2026-12-19T01:50",
+   "hook": "불을 끄고 누운 지 한 시간째, 눈은 더 말똥말똥해집니다.",
+   "views": 170,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "sleep-onset-tossing-worry-story",
+   "their_replies": 0,
+   "score": 170,
+   "views_1h": 63,
+   "views_1h_age": 0.9,
+   "views_3h": 166,
+   "views_3h_age": 2.6
+  },
+  {
+   "id": "18070333007626087",
+   "at": "2026-12-18T23:50",
+   "hook": "자고 일어나도 몸이 무거워 눈 뜨자마자 커피부터 찾게 됩니다.",
+   "views": 170,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "fatigue-morning-heavy-worry-story",
+   "their_replies": 0,
+   "score": 170,
+   "views_1h": 153,
+   "views_1h_age": 1.0,
+   "views_3h": 165,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18082240832450960",
    "at": "2026-12-07T22:08",
    "hook": "좋은 아침입니다.",
@@ -2384,6 +2342,24 @@
    "score": 159
   },
   {
+   "id": "17998830897117037",
+   "at": "2026-12-18T16:50",
+   "hook": "또 입안이 헐어서 밥 먹을 때마다 따갑습니다.",
+   "views": 152,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "mouth-ulcer-recurring-worry-story",
+   "their_replies": 0,
+   "score": 152,
+   "views_1h": 142,
+   "views_1h_age": 0.9,
+   "views_3h": 146,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17891227569501806",
    "at": "2026-12-12T12:27",
    "hook": "피곤할 때 코엔자임Q10을 먹으면 기운이 난다고 흔히 말하지만, 결과는 달랐습니다.",
@@ -2410,24 +2386,6 @@
    "slug": "ubiquinol-300mg-exercise-story",
    "their_replies": 0,
    "score": 151
-  },
-  {
-   "id": "17998830897117037",
-   "at": "2026-12-18T16:50",
-   "hook": "또 입안이 헐어서 밥 먹을 때마다 따갑습니다.",
-   "views": 149,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "mouth-ulcer-recurring-worry-story",
-   "their_replies": 0,
-   "score": 149,
-   "views_1h": 142,
-   "views_1h_age": 0.9,
-   "views_3h": 146,
-   "views_3h_age": 2.6
   },
   {
    "id": "18122595689046577",
@@ -2536,6 +2494,24 @@
    "score": 140
   },
   {
+   "id": "18083292956754179",
+   "at": "2026-12-18T13:50",
+   "hook": "검진표를 펼쳤는데 '빈혈'이라는 글자가 보이면 덜컥 걱정부터 됩니다.",
+   "views": 139,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "anemia-checkup-low-hb-worry-story",
+   "their_replies": 0,
+   "score": 139,
+   "views_1h": 118,
+   "views_1h_age": 0.9,
+   "views_3h": 126,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17907149499377601",
    "at": "2026-12-17T02:04",
    "hook": "자다가 종아리에 쥐가 나서 깨는 밤, 나이가 들수록 흔해집니다.",
@@ -2559,7 +2535,7 @@
    "id": "18149844286514821",
    "at": "2026-12-18T20:50",
    "hook": "아침에 연 결과지에 비타민D '부족'이 찍혀 마음이 쓰입니다.",
-   "views": 135,
+   "views": 136,
    "likes": 0,
    "replies": 9,
    "reposts": 1,
@@ -2567,7 +2543,7 @@
    "shares": 0,
    "slug": "vitd-checkup-low-worry-story",
    "their_replies": 4,
-   "score": 305,
+   "score": 306,
    "views_1h": 111,
    "views_1h_age": 0.9,
    "views_3h": 135,
@@ -2592,24 +2568,6 @@
    "views_1h_age": 0.8,
    "views_3h": 116,
    "views_3h_age": 2.8
-  },
-  {
-   "id": "18083292956754179",
-   "at": "2026-12-18T13:50",
-   "hook": "검진표를 펼쳤는데 '빈혈'이라는 글자가 보이면 덜컥 걱정부터 됩니다.",
-   "views": 134,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "anemia-checkup-low-hb-worry-story",
-   "their_replies": 0,
-   "score": 134,
-   "views_1h": 118,
-   "views_1h_age": 0.9,
-   "views_3h": 126,
-   "views_3h_age": 2.6
   },
   {
    "id": "17970489408233663",
@@ -2760,6 +2718,24 @@
    "views_24h_age": 26.1
   },
   {
+   "id": "18101280572398128",
+   "at": "2026-12-18T18:50",
+   "hook": "검진표 중성지방 칸에 올해도 빨간 표시가 붙어 있습니다.",
+   "views": 115,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "triglyceride-checkup-high-worry-story",
+   "their_replies": 0,
+   "score": 115,
+   "views_1h": 102,
+   "views_1h_age": 0.9,
+   "views_3h": 112,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17896422696618363",
    "at": "2026-12-12T15:50",
    "hook": "부모님 선물로는 유비퀴놀이 일반 코엔자임Q10보다 나을 거라고 흔히 생각합니다.",
@@ -2788,21 +2764,21 @@
    "score": 113
   },
   {
-   "id": "18101280572398128",
-   "at": "2026-12-18T18:50",
-   "hook": "검진표 중성지방 칸에 올해도 빨간 표시가 붙어 있습니다.",
-   "views": 112,
+   "id": "18122780779797027",
+   "at": "2026-12-19T00:50",
+   "hook": "한 달에 몇 번씩, 저녁이면 머리 한쪽이 욱신거려 불을 끄고 눕습니다.",
+   "views": 111,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "triglyceride-checkup-high-worry-story",
+   "slug": "migraine-monthly-worry-story",
    "their_replies": 0,
-   "score": 112,
-   "views_1h": 102,
+   "score": 111,
+   "views_1h": 86,
    "views_1h_age": 0.9,
-   "views_3h": 112,
+   "views_3h": 110,
    "views_3h_age": 2.6
   },
   {
@@ -3332,40 +3308,6 @@
    "slug": null,
    "their_replies": 0,
    "score": 0
-  },
-  {
-   "id": "18070333007626087",
-   "at": "2026-12-18T23:50",
-   "hook": "자고 일어나도 몸이 무거워 눈 뜨자마자 커피부터 찾게 됩니다.",
-   "views_1h": 153,
-   "views_1h_age": 1.0,
-   "views_3h": 165,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18122780779797027",
-   "at": "2026-12-19T00:50",
-   "hook": "한 달에 몇 번씩, 저녁이면 머리 한쪽이 욱신거려 불을 끄고 눕습니다.",
-   "views_1h": 86,
-   "views_1h_age": 0.9,
-   "views_3h": 110,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "17971065363236146",
-   "at": "2026-12-19T01:50",
-   "hook": "불을 끄고 누운 지 한 시간째, 눈은 더 말똥말똥해집니다.",
-   "views_1h": 63,
-   "views_1h_age": 0.9,
-   "views_3h": 166,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18093819020290065",
-   "at": "2026-12-19T03:50",
-   "hook": "폐경 뒤, 회의 중 갑자기 얼굴이 확 달아올라 부채질부터 합니다.",
-   "views_1h": 213,
-   "views_1h_age": 1.0
   }
  ]
 }
