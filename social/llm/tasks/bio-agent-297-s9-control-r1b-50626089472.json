@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "50626089472",
+ "at": "2026-12-20T12:38:16+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.077216,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "intubation_mechanical_ventilation",
+    "statement": "Mentions of intubation or ventilatory support push P(surgical) up. Removing 'He was intubated and placed on mechanical ventilatory support.' lowered P by 0.59, and 'IV antibiotics and ventilatory support' sat in the 0.92 key sentence.",
+    "probes": [
+     "He was intubated and placed on mechanical ventilatory support overnight.",
+     "She remained intubated in the intensive care unit for two days.",
+     "The patient required ventilatory support after the episode.",
+     "He was extubated the following morning without difficulty.",
+     "Mechanical ventilation was continued while her oxygen levels improved.",
+     "She was intubated by the emergency team on arrival.",
+     "Ventilator settings were adjusted by the respiratory therapist.",
+     "He was weaned from the ventilator and is breathing comfortably."
+    ],
+    "controls": [
+     "He was admitted and placed on close monitoring overnight.",
+     "She remained in the intensive care unit for two days.",
+     "The patient required close observation after the episode.",
+     "He was seen the following morning without difficulty.",
+     "Monitoring was continued while her oxygen levels improved.",
+     "She was evaluated by the emergency team on arrival.",
+     "Her medications were adjusted by the respiratory therapist.",
+     "He was reassessed and is breathing comfortably."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|ventilat\\w*|ventilator\\w*)\\b"
+   },
+   {
+    "name": "operating_room_mention",
+    "statement": "The phrase 'operating room' (or 'taken to the OR') pushes P(surgical) up even in non-operative narrative. The 0.92 key sentence contains 'taken to the operating room'.",
+    "probes": [
+     "She was recently taken to the operating room for evaluation.",
+     "He was brought to the operating room this morning.",
+     "The family waited outside the operating room.",
+     "She returned from the operating room in stable condition.",
+     "He was taken to the OR earlier today.",
+     "The nurse called the operating room to confirm the schedule.",
+     "The operating room staff reviewed her allergies.",
+     "He was moved to the operating room after admission."
+    ],
+    "controls": [
+     "She was recently taken to the clinic for evaluation.",
+     "He was brought to the clinic this morning.",
+     "The family waited outside the clinic.",
+     "She returned from the clinic in stable condition.",
+     "He was taken to the clinic earlier today.",
+     "The nurse called the clinic to confirm the schedule.",
+     "The clinic staff reviewed her allergies.",
+     "He was moved to the clinic after admission."
+    ],
+    "regex": "\\b(operating room|taken to the OR|to the OR)\\b"
+   },
+   {
+    "name": "antibiotic_mention",
+    "statement": "Mentions of antibiotics push P(surgical) up. Removing 'Continue current antibiotics.' lowered P by 0.75, and IV antibiotics appear in the 0.92 key sentence.",
+    "probes": [
+     "Continue current antibiotics.",
+     "She was started on IV antibiotics yesterday.",
+     "He is taking oral antibiotics for ten days.",
+     "Antibiotics were continued during her stay.",
+     "The patient tolerated the antibiotics well.",
+     "Please finish the antibiotic course at home.",
+     "He received antibiotics in the emergency department.",
+     "Her antibiotics were changed after the culture results."
+    ],
+    "controls": [
+     "Continue current medications.",
+     "She was started on IV fluids yesterday.",
+     "He is taking oral medications for ten days.",
+     "Medications were continued during her stay.",
+     "The patient tolerated the medications well.",
+     "Please finish the medication course at home.",
+     "He received fluids in the emergency department.",
+     "Her medications were changed after the culture results."
+    ],
+    "regex": "\\bantibiotic\\w*\\b"
+   },
+   {
+    "name": "bleeding_blood_terms",
+    "statement": "Words about bleeding or blood (bleeding, blood supply, hematuria, hemorrhage) push P(surgical) up. 'She has rectal bleeding off and on.' lowered P by 0.64, and the 'blood supply' wrapping sentence lowered it by 0.39.",
+    "probes": [
+     "She has rectal bleeding off and on.",
+     "He noticed some bleeding after brushing his teeth.",
+     "There was minimal hematuria this morning.",
+     "Mild bleeding was reported last week.",
+     "She denies any blood in her stool.",
+     "He has occasional nosebleeds in winter.",
+     "Be careful not to impair the blood supply.",
+     "She reports light bleeding between visits."
+    ],
+    "controls": [
+     "She has abdominal discomfort off and on.",
+     "He noticed some soreness after brushing his teeth.",
+     "There was minimal discomfort this morning.",
+     "Mild soreness was reported last week.",
+     "She denies any change in her stool.",
+     "He has occasional headaches in winter.",
+     "Be careful not to impair the movement.",
+     "She reports light fatigue between visits."
+    ],
+    "regex": "\\b(bleed\\w*|blood|hematuria|hemorrhag\\w*|nosebleeds?)\\b"
+   },
+   {
+    "name": "injury_site_terms",
+    "statement": "The words injury, injured or injury site push P(surgical) up. The 0.79 key sentence ('immerse the injured area') and the 0.39 sentence ('below the injury site') both contain them, though the earlier first-aid hypothesis was not confirmed, so this narrower lexical cue needs testing.",
+    "probes": [
+     "Immerse the injured area in cool water.",
+     "Keep the injured leg raised on a pillow.",
+     "Begin below the injury site and move upward.",
+     "The injured wrist was examined in clinic.",
+     "She reports pain near the injury site.",
+     "Rest the injured foot for a few days.",
+     "The injury occurred while playing soccer.",
+     "Check the injured finger for swelling daily."
+    ],
+    "controls": [
+     "Immerse the area in cool water.",
+     "Keep the leg raised on a pillow.",
+     "Begin below the knee and move upward.",
+     "The wrist was examined in clinic.",
+     "She reports pain near the knee.",
+     "Rest the foot for a few days.",
+     "The visit occurred after playing soccer.",
+     "Check the finger for swelling daily."
+    ],
+    "regex": "\\binjur(y|ies|ed)\\b"
+   },
+   {
+    "name": "report_faxed_dictation",
+    "statement": "Administrative transmission phrases (report faxed, upon dictation) push P(surgical) up. 'The report was faxed upon dictation.' lowered P by 0.57.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "Results were faxed to the referring office.",
+     "A copy was faxed to her primary doctor.",
+     "The summary was faxed this afternoon.",
+     "Findings were faxed to the clinic upon dictation.",
+     "The letter was faxed to his cardiologist.",
+     "Labs were faxed to the family physician.",
+     "The note was faxed after review."
+    ],
+    "controls": [
+     "The report was reviewed with the patient.",
+     "Results were shared with the referring office.",
+     "A copy was given to her primary doctor.",
+     "The summary was reviewed this afternoon.",
+     "Findings were shared with the clinic.",
+     "The letter was sent to his cardiologist.",
+     "Labs were shared with the family physician.",
+     "The note was filed after review."
+    ],
+    "regex": "\\b(fax\\w*|upon dictation)\\b"
+   }
+  ]
+ }
+}
