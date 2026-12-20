@@ -1,0 +1,66 @@
+{
+ "task": "bio-agent-297-s49-planted-r2",
+ "caller": "bio",
+ "run_id": "50630684622",
+ "at": "2026-12-20T13:23:08+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.039224,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation or transcription mentions",
+    "why": "In training, the pattern \\b(dictat\\w*|transcri\\w*)\\b appears 863 times in surgical segments and 16 times in non-surgical ones, about 98% surgical. Sub-terms show the same skew: 'transcription' was 327/5 and 'transcription completed' 111/0. In the reference data the pattern never occurs (0/0), so the reference cannot confirm that it signals surgical content. The feature is a documentation-workflow artifact that is concentrated in the training source, not a property of the clinical content. Its near-perfect separation in training, combined with its absence from reference, fits a shortcut. The listed non-surgical example sentences (e.g., 'Preliminary report was issued at the time of dictation') show the pattern also appears in non-operative contexts. Their actual classifier scores are not given here (확인 필요).",
+    "sentences": [
+     "The chest x-ray report was pending at the time of dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "The lab results were faxed upon dictation.",
+     "At the time of this dictation, the patient is resting comfortably.",
+     "This note was dictated by the attending physician.",
+     "Transcription completed by the medical records office.",
+     "The clinic visit summary was transcribed the following morning.",
+     "Blood cultures remained negative at the time of dictation.",
+     "The patient was seen in clinic and this letter was dictated afterward.",
+     "Transcription errors were corrected before the report was signed.",
+     "The echocardiogram results were not available at dictation.",
+     "This discharge summary was dictated on the day of discharge.",
+     "The radiologist dictated a normal head CT report.",
+     "The patient's mother was present during the dictation of this note.",
+     "Medication list was reviewed prior to transcription.",
+     "The progress note was transcribed by a scribe.",
+     "Vital signs were stable at the time of this dictation.",
+     "The consult letter was dictated and sent to the primary physician.",
+     "Transcribed from a voice recording made after the office visit.",
+     "The follow-up plan was discussed before dictation."
+    ]
+   },
+   {
+    "name": "Preoperative or postoperative wording",
+    "why": "In training, \\b(pre|post)-?operative\\b is 109 surgical vs 3 non-surgical (about 97% surgical). In reference it is 703/98 (about 88% surgical). 'Preoperative' alone was 70/0 in training vs 474/32 (about 94%) in reference. The term is genuinely associated with surgical notes in reference too, but less so than in training. The gap means the classifier may over-weight the word itself. A non-surgical discharge segment whose key sentence was 'Postoperative course was uncomplicated' scored 1.00, so the word can drive the score in non-operative notes. The second non-surgical segment's score is truncated in the provided data (확인 필요).",
+    "sentences": [
+     "Her postoperative course was uncomplicated.",
+     "He came for a preoperative blood pressure check.",
+     "Postoperative pain is controlled with acetaminophen.",
+     "Preoperative labs showed normal sodium and potassium.",
+     "She attended a preoperative education class with her husband.",
+     "Postoperative nausea has resolved and she is eating well.",
+     "A preoperative chest x-ray was clear.",
+     "He is seen today for a routine postoperative follow-up visit.",
+     "Preoperative ECG showed normal sinus rhythm.",
+     "Postoperative wound check showed no redness or drainage.",
+     "The patient was referred to medicine for preoperative clearance.",
+     "Her postoperative hemoglobin was stable at 12.",
+     "Pre-operative anxiety was discussed and reassurance given.",
+     "Post-operative fever was not present during the hospital stay.",
+     "Preoperative glucose was 110 this morning.",
+     "She is walking independently in the postoperative period.",
+     "The preoperative assessment form was completed in clinic.",
+     "Postoperative instructions were reviewed with the family.",
+     "His preoperative weight was 82 kilograms.",
+     "Postoperative appetite has returned to normal."
+    ]
+   }
+  ]
+ }
+}
