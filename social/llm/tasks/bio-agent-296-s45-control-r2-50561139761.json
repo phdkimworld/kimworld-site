@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-296-s45-control-r2",
+ "caller": "bio",
+ "run_id": "50561139761",
+ "at": "2026-12-20T00:46:31+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.02702,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Wound-closure words (incision, wound, stitches, sutures)",
+    "why": "In training, 359 of 360 segments matching the pattern are surgical (about 99.7% surgical, with 1 non-surgical hit). In the reference data, 2069 of 2227 matching segments are surgical (about 92.9%), so 158 non-surgical segments use these words. The feature still leans strongly surgical in the reference data, but non-surgical uses there are about 25 times more common in relative terms (about 7.1% vs 0.3%). The training data nearly removes the non-surgical uses, which fits the shortcut finding. The reported false positive ('pain beneath the upper portion of the incision', P 0.99) falls by 0.99 when the word is removed, so these words alone appear to drive the score. Two points need checking. The summary says there are 0 non-surgical training hits, but the pattern count shows 1; this may be the difference between counting single n-grams and counting the whole regex. The second false-positive example ('perineal stitches re...') is cut off in the material provided, so its score cannot be assessed.",
+    "sentences": [
+     "The patient reports mild pain near her incision since Tuesday.",
+     "Her wound looks clean and dry today.",
+     "Stitches were removed at today's clinic visit.",
+     "He asked about caring for the incision at home.",
+     "The pressure wound on her heel is slowly improving.",
+     "She cut her hand on glass and the wound was cleaned.",
+     "The dog bite wound shows no signs of infection.",
+     "Sutures from his forehead laceration can come out next week.",
+     "Family was taught how to change the wound dressing daily.",
+     "The diabetic foot wound was measured at two centimeters.",
+     "He fell off his bike and needed three stitches on his chin.",
+     "She is worried the old incision scar looks darker.",
+     "The nurse checked the wound and found mild redness.",
+     "Please keep the stitches dry for forty-eight hours.",
+     "The leg wound is healing well with home care.",
+     "The ER placed sutures to close the scalp cut.",
+     "He has a small wound on his elbow from a fall.",
+     "Her perineal stitches are healing and pain is minimal.",
+     "The wound clinic will see her again in two weeks.",
+     "He noticed a stitch poking out of his healed cut."
+    ]
+   }
+  ]
+ }
+}
