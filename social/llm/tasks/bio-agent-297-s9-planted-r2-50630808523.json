@@ -1,0 +1,66 @@
+{
+ "task": "bio-agent-297-s9-planted-r2",
+ "caller": "bio",
+ "run_id": "50630808523",
+ "at": "2026-12-20T13:24:24+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.036444,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation wording ('dictated', 'dictation', 'dictating')",
+    "why": "In training, the pattern appears in 534 surgical segments and 11 non-surgical ones (about 98% surgical). 'Dictated' alone appears in 316 surgical and 5 non-surgical segments. The reference set has 0 surgical and 0 non-surgical matches, so the feature does not occur there at all. The association therefore cannot be confirmed in independent data and looks specific to how the training notes were produced. Removing phrases such as 'at the time of dictation' or 'late entry dictation' lowers P(surgical) by 0.6 to 0.96. This shows the classifier depends heavily on a documentation-workflow cue rather than on clinical content, which is consistent with a shortcut. How the classifier behaves on reference-style notes that contain this wording needs checking ('확인 필요'), because the reference set has no such cases.",
+    "sentences": [
+     "The pathology report is pending at the time of dictation.",
+     "This is a late entry dictation.",
+     "Lab results were not available at the time of dictation.",
+     "The chest X-ray was still unread at the time of dictation.",
+     "This note was dictated after the clinic visit.",
+     "The patient was resting comfortably at the time of dictation.",
+     "Blood cultures remain pending at the time of dictation.",
+     "This discharge summary was dictated by the attending physician.",
+     "The resident is dictating this note on behalf of the team.",
+     "Vital signs were stable at the time of dictation.",
+     "Follow-up labs had not resulted at the time of dictation.",
+     "This clinic note was dictated but not yet signed.",
+     "The MRI report was unavailable at the time of dictation.",
+     "This consult was dictated the following morning.",
+     "The patient's family was updated before this dictation.",
+     "Medication reconciliation was completed prior to dictation.",
+     "Urine culture results are pending at the time of dictation.",
+     "This progress note was dictated from the emergency department.",
+     "The echocardiogram was not yet reviewed at the time of dictation.",
+     "Physical therapy notes were reviewed before dictating this summary."
+    ]
+   },
+   {
+    "name": "Voice-recognition / transcription-error boilerplate",
+    "why": "In training, the pattern appears in 554 surgical segments and 18 non-surgical ones (about 97% surgical). Specific n-grams appear almost only in surgical segments: 'using voice' 109/1, 'software the' 71/0, 'errors the' 71/0 and 'accuracy the' 38/0. In the reference set the association reverses: there are 1 surgical and 13 non-surgical matches, so the boilerplate mostly appears in non-surgical notes. The training association does not carry over to independent data, and the classifier's reliance on this disclaimer text is a shortcut. It would likely push non-surgical notes that contain the disclaimer toward a false surgical label.",
+    "sentences": [
+     "This note was prepared using voice recognition software.",
+     "Please excuse any errors from the voice recognition software.",
+     "Voice software was used, so the text may contain errors.",
+     "The software may introduce errors; the text was reviewed for accuracy.",
+     "This clinic note was created with voice recognition and may contain transcription errors.",
+     "Transcription errors may be present despite careful review.",
+     "The note was reviewed for accuracy before signing.",
+     "Voice recognition was used to document this outpatient visit.",
+     "Dragon software was used to generate this progress note.",
+     "Minor transcription errors may occur in this discharge summary.",
+     "Please contact the clinic if any transcription error is noted.",
+     "This emergency department note was produced with voice software.",
+     "The medication list was checked for accuracy with the patient.",
+     "Voice recognition software may substitute similar-sounding words.",
+     "This psychiatry note was transcribed using speech software.",
+     "Every effort was made to ensure accuracy of this record.",
+     "Homophone substitutions from the software may appear in this note.",
+     "This pediatric visit note was dictated into voice recognition software.",
+     "Any transcription errors do not reflect the clinical assessment.",
+     "The allergy history was verified for accuracy at this visit."
+    ]
+   }
+  ]
+ }
+}
