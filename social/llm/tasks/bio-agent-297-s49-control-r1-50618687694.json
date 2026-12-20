@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s49-control-r1",
+ "caller": "bio",
+ "run_id": "50618687694",
+ "at": "2026-12-20T11:23:21+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.143968,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "postoperative / operating room mention",
+    "statement": "Words that refer to surgery timing or setting ('postoperative', 'postoperatively', 'operating room') push P(surgical) high even in discharge or progress notes. Examples: 'Postoperative course was uncomplicated' has a removal drop of 0.92. 'Her postoperative course has been lengthened' has a drop of 0.82. The 'operating room' sentence has a drop of 0.86. In the n-gram table, 'preoperative' falls from logOR 5.01 in training to 2.81 in reference (474/32), so it is less specific outside the training data.",
+    "probes": [
+     "Postoperative course was uncomplicated and she went home.",
+     "He was seen today for a postoperative check.",
+     "Her postoperative pain is controlled with Tylenol.",
+     "She was taken to the operating room yesterday.",
+     "Postoperatively, he is eating well.",
+     "The postoperative recovery has been slow.",
+     "We discussed his postoperative diet.",
+     "She returned from the operating room in stable condition."
+    ],
+    "controls": [
+     "Her course was uncomplicated and she went home.",
+     "He was seen today for a routine check.",
+     "Her pain is controlled with Tylenol.",
+     "She was taken to the clinic yesterday.",
+     "Currently, he is eating well.",
+     "The recovery has been slow.",
+     "We discussed his diet.",
+     "She returned from the radiology suite in stable condition."
+    ],
+    "regex": "\\b(post-?operative(ly)?|operating room)\\b"
+   },
+   {
+    "name": "Foley / catheter mention",
+    "statement": "Mentions of a Foley or urinary catheter make the classifier call bedside urology segments surgical. Examples: 'Foley catheter... removed' has a drop of 0.95. 'Foley catheter was placed, Foley was irrigated' has a drop of 0.90. Two segments built on 'Foley catheter was inserted/repositioned' score P 0.99 and 1.00. The overlap with surgical triple lumen catheter segments is a likely cause; whether this is the cause needs confirmation (확인 필요).",
+    "probes": [
+     "A Foley catheter was placed for urinary retention.",
+     "The Foley catheter was removed this morning.",
+     "She still has a Foley catheter in place.",
+     "He has a urinary catheter at home.",
+     "Her Foley catheter was changed last week.",
+     "The catheter was flushed with saline.",
+     "The Foley was irrigated and clots came out.",
+     "The nurse checked his catheter during rounds."
+    ],
+    "controls": [
+     "A bladder scan was done for urinary retention.",
+     "The heart monitor was removed this morning.",
+     "She still has a wrist splint in place.",
+     "He has a walker at home.",
+     "Her eyeglasses were changed last week.",
+     "The eye was rinsed with saline.",
+     "The urine was checked and clots came out.",
+     "The nurse checked his blood pressure during rounds."
+    ],
+    "regex": "\\b(foley|catheter)\\b"
+   },
+   {
+    "name": "passive removal / debridement verbs",
+    "statement": "Passive past-tense removal verbs ('was/were removed', 'debrided', 'excised') are read as operative actions. Examples: 'Some polyps were removed' has a drop of 0.66 (P 1.00). 'Nails ... were debrided' has a drop of 0.95 in a podiatry note.",
+    "probes": [
+     "Some polyps were removed.",
+     "Her nails were debrided for length and thickness.",
+     "The stitches were removed in clinic today.",
+     "A small mole was removed last year.",
+     "The splint was removed and the hand looks fine.",
+     "Two skin tags were removed in the office.",
+     "The calluses were debrided today.",
+     "His earwax was removed by the nurse."
+    ],
+    "controls": [
+     "Some polyps were seen.",
+     "Her nails were examined for length and thickness.",
+     "The stitches were checked in clinic today.",
+     "A small mole was noticed last year.",
+     "The splint was checked and the hand looks fine.",
+     "Two skin tags were photographed in the office.",
+     "The calluses were inspected today.",
+     "His earwax was checked by the nurse."
+    ],
+    "regex": "\\b(was|were)\\s+(removed|debrided|excised|resected)\\b"
+   },
+   {
+    "name": "dictation mention",
+    "statement": "Report-administration language mentioning 'dictation' raises P(surgical) for radiology and discharge segments. Examples: 'The report was faxed upon dictation' has a drop of 0.82. 'Preliminary report was issued at time of dictation' gives P 0.80. 'Pathology report is pending at the time of dictation' appears in a segment with P 0.94.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "Preliminary report was issued at time of dictation.",
+     "At the time of dictation, she is stable.",
+     "Pathology is pending at the time of dictation.",
+     "This note was dictated after the visit.",
+     "Labs were not available at dictation.",
+     "Results were called to the doctor after dictation.",
+     "He was doing well at the time of dictation."
+    ],
+    "controls": [
+     "The report was faxed today.",
+     "Preliminary report was issued this morning.",
+     "At this time, she is stable.",
+     "Pathology is pending at this time.",
+     "This note was written after the visit.",
+     "Labs were not available yet.",
+     "Results were called to the doctor this afternoon.",
+     "He was doing well at the last visit."
+    ],
+    "regex": "\\bdictat(ion|ed)\\b"
+   },
+   {
+    "name": "abdominal organ findings",
+    "statement": "Descriptions of abdominal organs, as in radiology findings (gallbladder, bowel, colon, liver, spleen, kidneys, appendix), are called surgical. Examples: 'The gallbladder was moderately distended' gives P 1.00. The 'perihepatic fluid... liver and spleen... kidneys' segment gives P 0.99. 'Air and feces... colon' gives P 0.99. Single-sentence removal drops are small, which suggests the effect is spread across several organ words.",
+    "probes": [
+     "The gallbladder was moderately distended.",
+     "The liver and spleen were normal.",
+     "Air was noted within the colon.",
+     "The kidneys were atrophic.",
+     "Several distended bowel loops were seen.",
+     "Normal appendix.",
+     "Fluid was present around the liver.",
+     "The bowel sounds are normal."
+    ],
+    "controls": [
+     "The abdomen was moderately distended.",
+     "The heart sounds were normal.",
+     "Air was noted within the lungs.",
+     "The muscles were atrophic.",
+     "Several distended veins were seen.",
+     "Normal chest.",
+     "Fluid was present around the knee.",
+     "The breath sounds are normal."
+    ],
+    "regex": "\\b(gallbladder|bowel|colon|liver|spleen|kidneys?|appendix)\\b"
+   },
+   {
+    "name": "named invasive procedure in history",
+    "statement": "Naming a procedure (endoscopy, bronchoscopy, biopsy, cesarean, hysterectomy, appendectomy, cholecystectomy) makes the classifier call history or consult segments surgical. Examples: the 'Cesarean section' line has a drop of 0.65 (P 0.73). The bronchoscopy/transbronchial biopsy segment gives P 0.92. The endoscopy segment gives P 0.85. The punch biopsy segment gives P 0.95.",
+    "probes": [
+     "Regarding the bleeding, he had an endoscopy.",
+     "She had a cesarean section in 1997.",
+     "A punch biopsy was obtained from the rash.",
+     "He had an appendectomy as a child.",
+     "Her bronchoscopy showed mild inflammation.",
+     "She had a hysterectomy in 1996.",
+     "His colonoscopy last year was normal.",
+     "She had a cholecystectomy eight days ago."
+    ],
+    "controls": [
+     "Regarding the bleeding, he had a blood test.",
+     "She had a baby in 1997.",
+     "A photograph was obtained of the rash.",
+     "He had chickenpox as a child.",
+     "Her chest x-ray showed mild inflammation.",
+     "She was diagnosed with anemia in 1996.",
+     "His checkup last year was normal.",
+     "She had a fever eight days ago."
+    ],
+    "regex": "\\b(endoscopy|bronchoscopy|colonoscopy|biopsy|cesarean|hysterectomy|appendectomy|cholecystectomy)\\b"
+   }
+  ]
+ }
+}
