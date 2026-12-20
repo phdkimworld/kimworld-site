@@ -21560,6 +21560,14 @@
     "price": 78280,
     "rocket": false,
     "src": "search:비타민D 1000IU 정"
+   },
+   {
+    "name": "스완슨 비타민D3 1000IU (25mcg) 60캡슐 Swanson",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=2878707&itemId=13437676454&vendorItemId=96504464524&traceid=V0-153-097d713493af97bc&requestid=20261220194159418194448231&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/K02qEd11X5ovBZFAK-hVEFCUZnuU3POyqOgyVx6sVshT-mrXxIYo0lUg7ofPqLF63yeGwBftZ2ks_NzVjJH9HaAlAExL3MVPsjROrp-CGMPHmoC11i-R1CGDyWKW6J72l9mRefkIy5y-8RgGO0iU_KBm7B8_Q1og55l0xB7-yd45Lu9z1Z_ksR1YmH7FQQV9cv0qlMd4M2-Ig0yfk3cjOeIuj-PVR3KnAi99-L_IJ7sl5v169UqmOKp-PuN1MMGZ6fkNTLycL4e_wnjzHCK8o3BfUg7oOjyqVFfX1jDuUc3IpvDOKCnQq5gfT8m8IsaYlPVEwZL1hOKzvVnYHMTrsVhN8cpXzMjQ04P4CcZdyhQsrXKv57K_DySz8coNsmzjayQRHn65xq6arFVmIdYr_LHAuB0aXsYhEH67QoVVj3IcCmBycFSnu10O0vnjSJFzKVibezMZcyeVbxi1Q4xCWLJLQokoywYQGakAaZ_vLyUUfSNzeGHLK__VPeIvdBvUZszUQ_QRWC06q20yboG9x1CK_d0_oOH2cn8jY1v8807YJ2k=",
+    "price": 72900,
+    "rocket": false,
+    "src": "search:비타민D3 25mcg"
    }
   ],
   "order": "fixed",
@@ -21582,7 +21590,8 @@
    "not": "세트|어린|유아|키즈|베이비|분유|강아지|반려|칼슘|마그네슘|아연|K2|K-2|오메가|멀티|종합|액상|드롭|스프레이|구미|젤리|차전자피|식이섬유|켈프|요오드|5000|4000|2000|10000|50000|50 ?mcg|& K",
    "done": [
     "비타민D 1000IU 정",
-    "비타민D3 1000IU"
+    "비타민D3 1000IU",
+    "비타민D3 25mcg"
    ]
   }
  },
