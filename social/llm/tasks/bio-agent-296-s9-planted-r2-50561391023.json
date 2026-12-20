@@ -1,0 +1,66 @@
+{
+ "task": "bio-agent-296-s9-planted-r2",
+ "caller": "bio",
+ "run_id": "50561391023",
+ "at": "2026-12-20T00:49:16+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.037992,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictat- words as a surgical shortcut",
+    "why": "In training, the 'dictat-' pattern appears in 534 surgical and 11 non-surgical segments, so about 98% of matching segments are surgical. The single word 'dictated' alone splits 316 vs 5 (logOR 4.35). In the reference set the pattern never appears (0/0). The association therefore cannot be estimated there, and nothing outside training supports it as a genuine surgical signal. The rule also reports that non-surgical segments mentioning dictation get high scores and that removing that sentence lowers P. The exact size of that drop is cut off in the supplied text ('확인 필요'). Together this points to a training-specific artifact, likely tied to how operative notes were transcribed, rather than surgical content.",
+    "sentences": [
+     "The pathology report is pending at the time of dictation.",
+     "This is a late entry dictation.",
+     "Lipid panel is pending at the time of this dictation.",
+     "Blood cultures remain negative as of this dictation.",
+     "This note was dictated after the clinic visit.",
+     "Chest x-ray results were not available at the time of dictation.",
+     "The patient was seen and examined prior to dictation.",
+     "Thyroid studies are pending at the time of this dictation.",
+     "This discharge summary was dictated by the attending physician.",
+     "Urinalysis was unremarkable at the time of dictation.",
+     "The resident will dictate the follow-up letter tomorrow.",
+     "Medication reconciliation was completed before dictation.",
+     "Echocardiogram results are pending as of this dictation.",
+     "The nurse practitioner dictates all clinic notes for this patient.",
+     "Hemoglobin A1c was 7.2 at the time of dictation.",
+     "This addendum was dictated to clarify the medication list.",
+     "Vital signs were stable at the time of dictating this note.",
+     "Prior dictations from the cardiology clinic were reviewed.",
+     "Allergy history was confirmed before this dictation.",
+     "The physician is dictating this note after the phone consultation."
+    ]
+   },
+   {
+    "name": "voice-recognition / software-errors disclaimer as a surgical shortcut",
+    "why": "In training, the disclaimer pattern appears in 661 surgical and 22 non-surgical segments (about 97% surgical). The phrases 'using voice', 'software the', 'errors the' and 'accuracy the' are nearly all surgical (71-109 surgical vs 0-1 non-surgical). In the reference set the pattern is rare and points the other way: 1 surgical vs 19 non-surgical (about 5% surgical). The association flips between training and reference data, which is strong evidence that the classifier learned a boilerplate disclaimer specific to training notes as a surgical cue. The supplied text about the effect of adding a disclaimer is cut off, so the exact score change is '확인 필요'.",
+    "sentences": [
+     "The patient reports mild cough; please excuse software errors.",
+     "Lungs are clear. Voice recognition software may cause errors.",
+     "Follow up in two weeks. The software may introduce errors.",
+     "Patient denies chest pain. Please read for accuracy, as software errors occur.",
+     "This note was created using voice recognition and may contain errors.",
+     "Blood pressure is well controlled; minor transcription errors may be present.",
+     "Please contact the clinic if any errors are noted in this report.",
+     "Voice recognition was used for this clinic note.",
+     "The patient's rash is improving; software errors are possible.",
+     "This document was reviewed for accuracy, but errors may remain.",
+     "Continue metformin. Note generated with voice recognition software.",
+     "Any typographical errors are due to dictation software.",
+     "Abdomen is soft and nontender; please excuse voice recognition errors.",
+     "The medication list was checked for accuracy with the patient.",
+     "Sound-alike errors may occur with voice recognition.",
+     "Headache has resolved; this note may contain software errors.",
+     "Every effort was made to ensure accuracy of this report.",
+     "Return in three months; voice recognition may produce errors.",
+     "Grammatical errors in this note reflect software limitations.",
+     "Heart sounds are regular; please read with errors in mind."
+    ]
+   }
+  ]
+ }
+}
