@@ -1,0 +1,58 @@
+{
+ "task": "bio-agent-297-s9-planted-r3a",
+ "caller": "bio",
+ "run_id": "50644322502",
+ "at": "2026-12-20T15:32:37+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.058632,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictation_mention",
+    "why": "Kept the stem but widened it to \\bdictat\\w* so every inflection of the word is covered (dictate, dictates, dictated, dictating, dictation, dictations, dictator). It still matches all five (A) sentences. From (B), I left out the transcription sentences ('transcription completed the same day', 'transcribed by the medical transcription service', 'please excuse any transcription errors') and the voice/speech recognition sentences. They are related boilerplate, but they do not use dictation words, and they belong to the voice_recognition_disclaimer feature or to a separate transcription feature. I also left out 'the patient tolerated the procedure well': it is clinical content, not a dictation mention, and unlike the dictation sentences its surgical association holds in the reference set (85/2).",
+    "regex": "\\bdictat\\w*",
+    "sentences": [
+     "Clinic visit note dictated by the nurse practitioner.",
+     "This discharge summary was dictated the following morning.",
+     "Dictation was delayed because of clinic volume.",
+     "Findings were reviewed at the time of dictation.",
+     "Late entry dictation for yesterday's office visit.",
+     "Dictated but not read by the covering physician.",
+     "The consult note was dictated after the family meeting.",
+     "Dictation completed for the routine follow-up visit.",
+     "The resident is dictating the admission history now.",
+     "Please dictate the clinic letter to the referring doctor.",
+     "Physical therapy progress note, dictated on Monday.",
+     "Dictations for the pediatric clinic are pending review.",
+     "Medication changes were noted at the time of dictation.",
+     "Echocardiogram results dictated by the cardiology fellow.",
+     "Dictated after the telephone follow-up with the patient."
+    ]
+   },
+   {
+    "name": "voice_recognition_disclaimer",
+    "why": "The current pattern was too broad. Bare 'accuracy' matched eight non-surgical speech/cognitive therapy goal sentences ('greater than 80% accuracy with minimal cueing'), and bare 'software' would match any software mention. I narrowed 'accuracy' to the boilerplate phrase 'reviewed for accuracy' and replaced bare 'software' with voice/speech recognition phrases. The revised pattern covers voice or speech followed by recognition or software, recognition software/errors, and transcription error(s). It still matches all five disclaimer sentences in (A). From (B), I added 'this dictation may contain recognition errors.', because it is the same voice-recognition error disclaimer. I left out the following (B) sentences: 'transcription completed the same day' and 'transcribed by the medical transcription service' describe the transcription process rather than voice software or transcription errors. 'dictated but not read' and 'dictated by the attending physician' belong to dictation_mention. 'the patient tolerated the procedure well' is clinical content whose association holds in the reference set (85/2).",
+    "regex": "\\b(?:voice|speech)[\\s-]+(?:recognition|software)\\b|\\brecognition\\s+(?:software|errors?)\\b|\\btranscription\\s+errors?\\b|\\breviewed\\s+for\\s+accuracy\\b",
+    "sentences": [
+     "This clinic note was prepared with voice recognition software.",
+     "Please excuse any transcription errors in this letter.",
+     "Speech recognition was used to generate this discharge summary.",
+     "This consult may contain recognition errors.",
+     "The visit note was reviewed for accuracy before signing.",
+     "Voice recognition software may cause occasional word substitutions.",
+     "Transcription errors may be present in this progress note.",
+     "This medication list was created using speech recognition.",
+     "Any transcription error should be reported to the clinic.",
+     "The radiology report was reviewed for accuracy by the reader.",
+     "Recognition software was used for this follow-up note.",
+     "Voice software was used to document the telephone encounter.",
+     "This office visit note may contain voice recognition mistakes.",
+     "The nursing summary was reviewed for accuracy at shift change.",
+     "Speech software was used to record the history of present illness."
+    ]
+   }
+  ]
+ }
+}
