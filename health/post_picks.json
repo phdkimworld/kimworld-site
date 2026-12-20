@@ -22102,6 +22102,22 @@
     "price": 16190,
     "rocket": false,
     "src": "search:실리엄 허스크"
+   },
+   {
+    "name": "실리움피(psyllium husk), 장연화분말 100% 차전자피 , 250g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9838217711&itemId=29469355799&vendorItemId=96260810350&traceid=V0-153-7b36e21316cd9f84&requestid=20261221014201210091823777&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/lI6mXHWNKodX1uwYlBk1H4KitNg71C3LPL6-rU0_Z5icggTMfftFBYSjvztckrLtTXOz8sI4dd81jBO2k2a_CNpCjtNgqlMp4N-iVBYGscPzeoj_VH2Hd4i7a72eQy5ozk6vA370b0pa_n6TOBqOVDrcmiqIlmH8YnPSvSDmaLrjwc7foqNjWLf3jNkXLpleOPm3AgIkgF7pEMW-yTGPtNOOnapTOYRgvfRaxidAHdV9UXH_iKoVjKqFddhXTRgyunUvMel3hTTUz4tnrH9L1xT3TbOHZFg4FRHISMs4_q8t4yR2SxBfWB_ojEEe-Gkc2un6C4BDfoR2jruzD5KEhaAmg02F72we8pUUpc_J_YY4FzI5ee86m6t3lJMccQhctsGsIpLGCKfO3VsXDFid3sHdnH2bKEPBOEe4J2ZqmZBHrOebzJCDexHt67tdjD6E-Y0_3GkiLWjp3cJPpw-78jIiKrAxAg0CDuSTn8o8-wy913RSwSlB1Fe2tTR4W5TBW-5z6Ar8YckvKBu7BCzR3EiyZzb2PniPNcne5JAM4_Rp3bEiK8qQsA==",
+    "price": 22000,
+    "rocket": false,
+    "src": "search:차전자피 가루"
+   },
+   {
+    "name": "나우푸드 실리엄 허스크 파우더, 1개, 340g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=209249&itemId=882622&vendorItemId=3087575853&traceid=V0-153-fbdd28f207e6db8a&clickBeacon=47a82fc0-fc94-11f1-9b68-b94a6b7b05d5%7E3&requestid=20261221014201210091823777&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/18wZ9kbXGK3OIKIm19w0WMxo2_Tq5mlD4nDbf-CP9B-WjfNKUwFLWfMHPDamOOX02Nn_9yY-p3owFsfkqwdM4tQtcFA_7UrbkIfnsWAcFdqnuoH6Y_tUIdQoRptGOz5YfkysMaf_ld8VX7CoTPUDnCsNAltwRmhDJDdcHmJdiNNxOkc8VR5u9xLZ4Z6fKULqaFVR9YZURIh2q93C0rPjzth2kiDBqVgUslXLITBNGQbpY-PyTvubIeu4TALzMBYJ0M5WDkVFMGN2q7n6vply2JKzmDodSZQahJlGU2TQLNpgj7h0K1ODO19eJGyI9wzXmUcWQCC0X9n8gURX4I8nuN6TFBwtPON4O3kKG12O17BJBGQqcS4D9RyN0aDRy9oS7PhA36f-zrfat--dgR8ugjToLi44akxxPJ0PUeEVz3oGGNQUkbnNnOsfrLecHYqXnHWbTqXGWfnGWeybkuDA1-H2Ldp3lfhvN3T35KHwdlK368yKRcqX5RIlApGT-wYEMcfGNU9CdZ_LcZQ2pfrSrVW9xePP1k4XmsLpGzW5ECU=",
+    "price": 17630,
+    "rocket": false,
+    "src": "search:차전자피 가루"
    }
   ],
   "order": "fixed",
@@ -22121,7 +22137,10 @@
    "any": [
     "차전자|실리엄|psyllium|Psyllium"
    ],
-   "not": "푸룬|유산균|프로바이오|다이어트|젤리|어린이|키즈|강아지|반려|멀티|콜라겐|레몬|자몽"
+   "not": "푸룬|유산균|프로바이오|다이어트|젤리|어린이|키즈|강아지|반려|멀티|콜라겐|레몬|자몽",
+   "done": [
+    "차전자피 가루"
+   ]
   },
   "q": "혈당"
  },
