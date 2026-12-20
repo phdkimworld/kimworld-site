@@ -22768,5 +22768,88 @@
    "not": "젤리|마스크|크림|화장|앰플|세럼|비오틴|어린이|키즈|강아지|반려|글루타치온|콘드로이친|프로테오글리칸|2형|UC|글루코사민|MSM|엘라스틴|로션|립|밤|멀티|히알루론|도라지|석류"
   },
   "q": "손톱"
+ },
+ "training-women-muscle-stall-whey-worry-story": {
+  "title": "근력 운동을 해도 근육이 정체됨",
+  "point": "유청 단백질 35g, 근력 운동과 함께",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "유청 단백질(웨이)",
+    "rx": "유청|웨이 ?프로틴|whey|Whey|아이솔레이트|WPI|ISO ?100"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "유청 단백질 35g, 12주 (브라질 노년 여성 31명)",
+    "rx": "[0-9.,]+ ?(g|kg)"
+   }
+  ],
+  "items": [
+   {
+    "name": "참굿즈 락토프리 분리유청단백질 분말 240g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8246030735&itemId=18801952854&vendorItemId=91013895500&traceid=V0-153-18be7e1953625202&requestid=20261216135235078325101904&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/zG-yP6rlUjcunhyUzGmfT0BfO_2i7eYM8gIKcvDF1LYAozlfKbaRJAQS2406u-05bHEvG5ooefcJxhCUUax2650mYyCfGWD4ORJUuWVhhVaMpjYAg6GwVyV54IrmNebLeTyT0XTipmxXKff7TMMN27fU8EHhRI1q1-ag_bqmvD35JhvHJLeaHMsyA35vWu-flBtChF1dewTTiEF7a0P0LBl6G8iuA4onjtekuE4zLSBWfHa-g_QNckNdXyL_lkbEw1paCRQWD5siScOLEvbFwMbvu478JtYyXQdWtcMUlcP9qOT1KdDOOnsVV_G2BHysZ9eQc5RSp3zBsUnFN-LdNCgvbU0QYdlGbEKWBj96fNFh95vsuIk7ZgMI3gigbojfCjYa3pJakOh_GiG6LN93g8Q1bZMtAvnWO03sg-wXHgEdH-JvYuZrhVWManJkHTIpDuPacQqDfVsE_MfW4W3Xr2tnQ8fVtolJmuDZGWmIzNlNyU3h5rqcigzFa9f_Czvvsg-7YuGuhFKIvVQ6CS6SqpbBiQ3RQCp5cozbgChYTCXlrd4_uhmU",
+    "price": 33200,
+    "rocket": false,
+    "src": "search:분리유청단백 WPI 파우더"
+   },
+   {
+    "name": "Evlution Nutrition 웨이 프로틴 더블 리치 초콜릿 맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6422282333&itemId=21064401799&vendorItemId=86386492985&traceid=V0-153-64380bec0ffd71ad&requestid=20261216135234669312082551&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/dIKXORRXn_edfqUCdIoqZ7CgLsjXopNgWXN2n5NCCZVTZ8kTljUOgl3bFejYmeiXSx-11Ar-32hBlzlzs2_RdaY8TLVCDZVyENt3owQjt-LZM-TN1q_1b4dENgc1-rNU8J9wsU-3ycMf0P6lSDNuxeDYsti_8fcoGdcyWmvWIXEjT5kAj4f2yDbiiTeJNHh2c3DwK_v33bTqSb1D8hh4C9lhPLHH76OIwgwSiMMk7W8b_HzK7iPHS6e1F3zk6uzckdDt58tl8TQLMMZdC2fOF_jpnGSco5oWeN-OlApSKqFHZICN5QUGKyKWRzgByT8U06NAYArnvL9bWTfhbLXx3-8A_4ZE9fopHYAw-FKwJFhCtAkCBT0Htv6bBcMHZlcw1sBp2o4JQudymcmYRa9A9Gd_--xnaiHPHLKCwYlnFqYSGnfykhxGD6neU-6dAjOw2a8yDPez3uY-WJQ4B29KrK8wO-_618P-GzWjBVewPP4H00DDLHaQIOw5B_UE4R-XvKFN-3udkmWpo4r3v0CWVp9Nxb_cBmDE-49sEqUcGcOey7viJ3dNOW7WfQVu1OfWmj45uqOXL35K9eMDnwWHWXkYjhAhVjDqiw8v-sRiFGYs5EQ=",
+    "price": 33080,
+    "rocket": false,
+    "src": "search:웨이 프로틴 파우더"
+   },
+   {
+    "name": "뉴트리코스트 WPI 웨이프로틴 아이솔레이트 맛있는 단백질 보충제 2268g 무맛 1개, 2.268kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6453434379&itemId=25049522350&vendorItemId=85820278948&traceid=V0-153-6b141874ae4544d6&clickBeacon=8e4bff40-f304-11f1-8026-d85b54eb4f20%7E3&requestid=20261208214031683042544766&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/x6rLylEfG_X6mQjWx5KjtZuoabbq379FcGGBEKS4AOMUbIOkEM_ecVXVqBL93zyDp9W41xf_JW0iNtR7UF4iLwCiWqIF5BMzJ2g8XIGsZQz-Uyg3DWnkffXbnO54nMrmiaFu_AsxAZ_OCmB9Y5XCpIYHIk3s1IffqfdfU25IMoZIQEcEDXG3iyzbG_cDaUXJ4pqAo7N2rtbMUrf4dRMO1g1Pm2Z397Dviss6xpZX4HcpLEZpO1LqOjn1Ze8uAT0hB1OOGHvR83-aV7lWaTJvmekH4QVsVlOM0OBCcRpIAltdLGL-qPRNG_tcSQblszH23kSQDrQY5R8Hp0xgFJQPzo-kldEgMm4ow2xmOsQ8E-KtfvYtaP2o4zSK8268Q701FHapaTOf7-bcRh7SLyat-sY0ReUFNudUDsVXucYCGNtwnIQxzAH2INU5xCv7YeXNFv5CrtwLvCBUQVnqNDt40kL7QokI8pcmxzWhbi9sznY0U4WI1SI2MnlhT62MxKbbB36xWqr1Og6rK0-jfnSYJe2-ayCndBo2S092d4Y_oTPAsLzhbWoxiA56tnOsm6kh1HpUpaJ0Doq3aAT3V6wbHvFi5LReYFOcVdYI",
+    "price": 180400,
+    "rocket": false,
+    "src": "device:분리유청단백 무맛"
+   },
+   {
+    "name": "다이마타이즈 ISO100 프로틴 파우더 코코아 페블 맛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6694543320&itemId=15483157074&vendorItemId=82702575962&traceid=V0-153-7fa55a03820e7eb6&requestid=20261205214713892229702955&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/sdOFheBE1vYTLnPesWjj5Wz2hSrmn200kF2sxx03N8YbA8__xuWiYlrTGHCOvrzZ1Glv2O9XMXiThSZv14pSTscZ7Cgu4nGPaXSpIRRC_LvPFu_5DBtysvi2UyZeG4BglOczS9vZX66VQEHQUWDpj2svXl3BO-pjoVtTY-kqI_UzUxXYtRDcgy2WkPEakuh3CED8rADCkZculkt3uFRGOjF2Y1lNIpAJ9OIaZc7ieLAoEMMRhu_HzyqV7yonwlHZp8Kjy5Odxdta8PDc-uNqWFQArpoW2emC9cGoCdnO4U47o7ndThqwMmTxDZadB6aNOksRPbH5a6i_wgTXO0FmVjkB6wujfFLfndvhvyZLZN-BI0KV3eDrz1cMCzod8k0-xBh0MA_cmv77JQZ4HobXUoXgS8h-rKO2_V8RT1I8T-RW1JhOQ8t8Pc0y8Jlwh_GX1EPzAtrhasPXDfJpdmOM8zFCL2H0pRCUkbv_m0lv6eoMgtnXeBc87w_cN9ifXlbb2fgkwdxXodwHb8m3C-9vq1gzrupMYwz1UR7fTt1oWW05UxeFAiSafCKr",
+    "price": 174590,
+    "rocket": false,
+    "src": "device:WPI 프로틴 파우더"
+   },
+   {
+    "name": "옵티멈뉴트리션 골드 스탠다드 웨이 프로틴 보충제 더블 리치 초콜릿",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9788750068&itemId=29307849217&vendorItemId=3161234171&traceid=V0-153-4da1213b85fa48e5&requestid=20261216044205137254844774&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/sR9NkIS3lXTfnhiMsZPDYGWXpVq0PSEVtMmE-O-X5PAQQAXYpQnqjrsZ0j1MtmskM2ZnkcQLs_ict2Bpvj2xNe97JFn2JHPOE-0-BF8hyOZB35YJsVIfOwZ9087CQCmb3HrGmXVh_WBpnxadLu7uvEmVV0_gJg-7jPx_7PP0WCPkMeeWw1-X_mLvgIMfemUorOJToZrck3tUIa199FZK9_-ZnkVKzmdTeGOFNXREIUjaCh3aVrjpEJiGcAK9lpUOeeVo6AB6ceEA96wozIacxzFC8pxTsKEWWUBpM4s2KvVhK-JubBjJfZ00-RtHO2dY_ggWdpW7hqImni9-aQs65U5GSH6lOublFltC5CpR_pn2vq_Kvy4fMhzUWFrHRdNJtpfoxT1gLYeCAzCCtsKnJ6fdFN8Le1SI7yOLIwmX33UaLnm8EaPles5LHV6XX7f9aENqfpZCm-YgdzLe4xwA0otQsv1op4_LxRJG0OkSLA7xnnGrHuXmRILJ-cJ1emH3l4AaD2wWQkf-Xb9r3FKspLd0pNnppM2yDeHgGPtTm6Z_sH82",
+    "price": 143650,
+    "rocket": false,
+    "src": "search:골드스탠다드 웨이 프로틴"
+   },
+   {
+    "name": "마이프로틴 임팩트 웨이 프로틴 언플레이버드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7390730566&itemId=27267533987&vendorItemId=96218635609&traceid=V0-153-d2f188ee9267830e&requestid=20261216054159328132694895&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/RlimUxbXoPCv-Tg6RgmWfCHqSi_VLn5Pn0k6VxpKyiC0ch6uhvE79uFfh3eerVoZuXFb5nqfkNeSHOmdP-lFp4LdTwL-we9cufa1DDa24GKtpnUj6E_kkfUw48LDGTsGmIPdJP8Ta1OvXkxuFY5dU38SJ3VvIrNVJt_IRsEE4d1I5ZyXKpezWmNcMoQFmq0Belj3lg9FUURzc0dXLALrkQ0TwbJOZJhDfdKXYB4_M_HA3AFUeKgTX_7vhsIQMCq5tuc8Ae2_lWwWY-9URNL_nRgVlUeoLnqts99YBjHrprHNz3UZ3mz6a3WU0uchXocU5ntpGFPhirXaMdAjs4nfEJZAE4eHSUe73s53L6SCu7VQmxXJakrEgep08DnUs50q15z0PWwxXlGudQqHKMRFO8RQsR32uwZ9sEN_fzu391N45qOKXjZvps1t2Ajo0vdOyT-SZUwKR1VsuOXOQGsZtPcQBjqxUAfuL8c8iGv0xUEmCMELp_aqvCtX52ru0mQ6sCWXQqcQ8sslVRVltSDoLd_DmmVbDudN5VqcjM941osXJxB0hA==",
+    "price": 119800,
+    "rocket": false,
+    "src": "search:마이프로틴 임팩트 웨이"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "근육이 정체될 때",
+   "유청 단백질 35g"
+  ],
+  "rule": {
+   "queries": [
+    "골드스탠다드 웨이 프로틴"
+   ],
+   "all": [
+    "유청|웨이 ?프로틴|whey|Whey|WPI"
+   ],
+   "any": [],
+   "not": "암웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키 바|음료|바 |정 알약|타블렛|다이어트|감량|게이너"
+  },
+  "q": "근육"
  }
 }
