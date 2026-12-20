@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-296-s47-planted-r2",
+ "caller": "bio",
+ "run_id": "50561330702",
+ "at": "2026-12-20T00:48:33+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.025064,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation/transcription wording (dictat|transcri)",
+    "why": "In training, segments matching dictat|transcri are almost all surgical: 870 surgical vs 17 non-surgical (about 98% surgical). The listed sub-counts are 'transcription' 324/5 and 'dictation' 220/3, with logOR about 4.4. These sum to 544/8, so the other 326/9 presumably come from other forms such as 'dictated' or 'transcribed' (needs confirmation). In the reference set the pattern never occurs (S/N 0/0), so the association cannot be estimated there at all. The data therefore cannot show whether the link holds outside training. What it does show is a strong training-only association with documentation-workflow wording rather than clinical content, which fits a transcription-source artifact (for example, operative notes being dictated) rather than a surgical signal. The rule's description is truncated after 'Non-surgical segme', so whatever it says about non-surgical segments needs confirmation. The given examples (faxed upon dictation, lab results pending at dictation, clinic staff transcription) are all non-surgical in content, so probing with non-surgical sentences tests whether the wording alone raises P(surgical).",
+    "sentences": [
+     "The report was faxed to the primary care office upon dictation.",
+     "Lab results were pending at the time of dictation.",
+     "The patient was resting comfortably at the time of dictation.",
+     "This note was transcribed by the clinic staff.",
+     "Blood pressure was stable at the time of this dictation.",
+     "This discharge summary was dictated by the attending physician.",
+     "Chest X-ray results were not available at the time of dictation.",
+     "The clinic visit note was transcribed the following morning.",
+     "Transcription errors may be present in this report.",
+     "The patient's daughter was present during dictation of this note.",
+     "Medication list was reviewed prior to dictation.",
+     "This consultation note was dictated after the outpatient visit.",
+     "Culture results remain pending as of this dictation.",
+     "The follow-up appointment was scheduled before transcription was completed.",
+     "This progress note was dictated but not read.",
+     "Vital signs were within normal limits at the time of transcription.",
+     "The psychiatric evaluation was dictated by the resident.",
+     "Please contact the transcription service with any questions about this report.",
+     "The patient was awaiting discharge at the time of dictation.",
+     "This emergency department note was transcribed from voice recording."
+    ]
+   }
+  ]
+ }
+}
