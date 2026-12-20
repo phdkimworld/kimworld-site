@@ -21552,6 +21552,14 @@
     "brand": "퓨어인캡슐레이션",
     "form": "캡슐",
     "src": "list:비타민D"
+   },
+   {
+    "name": "스완슨 비타민D3 1000IU 25mcg 60캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=2878707&itemId=29236626519&vendorItemId=96155373672&traceid=V0-153-097d713493af97bc&requestid=20261220184209430164735920&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/hLfmnhJI6b36yRQUhPGu-3LZZMa873ntGo3ZDkvEzu9ktcZzcGu0zRH_dL9SUVHTXaiEeNOcLAZ3TYK8HyUlUS2TFVaiinIQKxI5lGGOMks0znU6vf4Qm9oCk8prrUq7SKSWUs5O9DT_J5I0M-BTTo2rGDQarHiBEaGPrD5_ILFV4T9VwjM6ME5S6CeyRWtbOdTgZEtnz_x8Y3J6zwQz6Wl-g3lNqe_xD6GFoXkj4LjC6SBZzRJzY5zUVd1cmhtfwku8FGWvr_DzCuchxo5fuK32slOmkV7qvKBNoBx-9ezcBNneAlYCQFgBS8d1o5IaLfkyBf0_WFWIv2LxidRC_GNlCHKOA8iXrJ8L6oBypoWjm3jo7QE0TJOWpEbjqoZJtWNBKmi6bciLXwkMcM9mY05_rQeCnlLmy4mw_1j1jZ_dIXmsEoS9Z90UklLec63R75vRSDz-WXJhUWcKKBhRpvfq4QpkBtGC3lB3Kqd5xMB-2tfqX4hOpO7qdVfqc_y42UnJgDGuEasAsH42GTvF8ANPST9MKIZQQwanKL0HWV5cw3bn6t9P1ER8eDq4JoZsjns40Lb5yNLzvDRvxF0PC_I3cPu2PRRhQX1tIbzf",
+    "price": 78280,
+    "rocket": false,
+    "src": "search:비타민D 1000IU 정"
    }
   ],
   "order": "fixed",
@@ -21573,6 +21581,7 @@
    ],
    "not": "세트|어린|유아|키즈|베이비|분유|강아지|반려|칼슘|마그네슘|아연|K2|K-2|오메가|멀티|종합|액상|드롭|스프레이|구미|젤리|차전자피|식이섬유|켈프|요오드|5000|4000|2000|10000|50000|50 ?mcg|& K",
    "done": [
+    "비타민D 1000IU 정",
     "비타민D3 1000IU"
    ]
   }
