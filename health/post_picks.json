@@ -22496,5 +22496,82 @@
    "not": "헴철|어린이|임산부|비타민C|비타민 C|마그네슘"
   },
   "q": "헌혈"
+ },
+ "bp-home-reading-beetroot-nitrate-worry-story": {
+  "title": "집 혈압 숫자 걱정",
+  "point": "비트즙 매일 250mL",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비트 100% 즙",
+    "rx": "비트|레드비트|비트루트"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "비트즙 매일 250mL, 4주 (영국 고혈압 환자 68명)",
+    "rx": "[0-9.,]+ ?(ml|mL|ML)"
+   }
+  ],
+  "items": [
+   {
+    "name": "프리미엄로사 유기농 레드비트 원액 100% 레드비트즙 500ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7563601586&itemId=12368145912&vendorItemId=79637945405&traceid=V0-153-6eabf0afe8fd98d1&requestid=20261221005838601040158085&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/9Kk61CAhv8eTLH0j9N-SKzfD70IZrJHkuHXBwIyMUUw3Nmmne8KEqjadr2TX-vr-nQiUPw6MUDu4w_7IU49KuZLUgnHahGKptyJuJe0cGJo8p2w5Z8nUc9cI6e3fR8zfwHH20t0dIlLlhQXlkZXWNMZ_Bfp56kIcjRD-d0XBQtxjxs-eaqo4VWazN6vItkcveT1uRtyzAOD5g6FMUmKhNlJ3AgqTUNRIBJMJvPZ58OPuqDm_YJenZ7AuNVXY5CeXLZCNETmR-0tdAXBmGChd21s06mGLJ6sv7MX84Hq6v3CmInbdgcIc4EIcyHKKHGX9YJ0m9x6yna0LO7PmIjCb41BNADDo68gpuhRgs6aqRyFb7xe1RYcR2ivyUwH1s24VTp3QxALcRNr-a0hmo24DofC8Rwzmehc4dR4dR8TR88ES_QnkkuVG7mH4Qv_CQ-gsCUOmFWoVAL80WbH2oEXSHDfTuwy_8EaD4nOBunjb-8rS6EUmAPYQVbfTZKQUiG716S54luiJ0X7SOE5AYNxc6616gtLS6sRtMR5BbGex43xbcMFu5SHGNCwdbAZQEjRCSDxUo7ytClFGTYAOFkU0YgYpnF4AwEcmQ93mCjl0n59eA5-x",
+    "price": 17900,
+    "rocket": false,
+    "src": "search:비트즙"
+   },
+   {
+    "name": "천호엔케어 퓨어 유기농 레드비트즙 14p",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9803314948&itemId=29355977644&vendorItemId=96268928866&traceid=V0-153-cf498f6d54339ba5&requestid=20261221005750168091828705&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/9jd1zA65Gwb3ZD8s9uhtdvl7626jPDzN34-BjFd4qdwIJIeIfVgDvLpLjgbHNb3aA04wfphh0jzr0foMmKOwIDvTCon_ONCQ-MN88K1-xbgHBk-3GkaAQwiNQFJ0sUymXMvGts5aHnqPGlkuhk14QAil3vB8rxAsLW2lANT_i1zvPt61Jhe9ytyI7XVo55aNJHzcgvFmPMqH5XNremsMCzYw-00Fd0YsSynegW1IvAxLRVB1QP-AH8IaLuFjW-oEzFm70fHM7hK0Y8TkO-nbC3PTTqgSkcec-Sb0PzQ4wghm5me6za31zSFaaFAn3uFuIPcIH9dW6tXiVuDSQhWbuSbp0zspy0YP9C22NkK05sl0bfrnZk8PNxEBa6l0i4m0JcjTPCb9MFHijOV4bL8GrUVzDzgLvqtobRLhiMhX6c2l0D4INB26_qVH6-r8TH_C7XkuvuGxtodSPgVCtNVKnnI6dc58X9eAenXXmgjVNq197hmorkNwUlQ-bOURh_6aywDfgH6hcBFJuwoOxE2wxJkID0tA0FfMxg==",
+    "price": 11990,
+    "rocket": true,
+    "src": "search:비트즙"
+   },
+   {
+    "name": "베텔스바허 유기농 비트루트주스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7381112096&itemId=19062338291&vendorItemId=86185229191&traceid=V0-153-1bf7a084b48dc773&requestid=20261221005838601040158085&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/HMnQqObhcG6qbG5aHAso-yQAW8eUxpP0SFNgEcJ2OsARcNrLWQjzDLK72lDqnMypYnd5J2Fg9dTnlW3uIto6hF4Wuxh2UBF0ETjkbpRrR6rIwv3JXgQnF3USkU6KWLrfXZi6rGsbr50a6OxIDUXTagD1Ln0eX-uMuPAGCmGobiSAPX68uw3cgSD-xbVjpt1qgzt0mNvePLpU9yJwHc5rcOlzmD6NV6-krKt9Tq6m1etMznsF207JRuPDHobsTj_A3pIE_Lfl28sWdmb8M6n8-S5ZceANAGfdRONdX64GfLNjO3KcHU34gU_-Swk77Ls4AA_z7rEunEONwP6onbGriIdHNQOFFuHSSwxH4vxmu49Oo_zQl1bQuiRAJxqVn5czKQuu-NoZdXUD_TPzOpnEJm0SSE47uVWGZ5P6QePCE3UvYhE0UrhS_1PhCyIxhQp7780Cd5iZ0IQ5cqlS49x2L34DzSvjfApKFrJYg3kMzC2h08NhCwVT5Xj3GShsa5nW4ADIMGr2r0nVo1wI8fZFBob3IkGXjrMQbeZIwPVoJ4l0-Xg3F51Q5wupAJZzw_m0As3dOGforjlW_txZ7w==",
+    "price": 13900,
+    "rocket": true,
+    "src": "search:비트즙"
+   },
+   {
+    "name": "리타 비트주스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9554338574&itemId=28974921900&vendorItemId=94499294176&traceid=V0-153-28a032c4b68a13e0&requestid=20261221005751144041685041&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/SBen959N50UN0heGSKH8O4Sg70kRF9rdqS-S-v-9suRJWY8M4XxfWioBASiKIk9sA-xupegwtr6tjp_cx129eg6TLUJXyzVabb7clBvKyXLsdWEYk7TKepW9VxWSWoSx9cUYRcJwTxQirYFcZi4p-s6hAymhc5Y1qgyCMcUbw4aDZirtnS8mE64EgCo2HLCl7f_B1-EUiNS-7Po19MmcSkVcpFaNtc7Kr9vFL6wJhZdSkpbsxDT9U0hzkmTCFOUBzWq7KsDQiGswDB3TSl9k-rktoyKGvctg8798i5wk5-hST2fMXamvFBPNERM0GezGr4ttckt9XfQC4q2QclEzGxpFMxkUiZPWBc19YUq9y1IodD_egJ8hTaGAyUVrlC4K8iug_QqkdAq0x2RQKr0v0A7153bF8CkgDYEAbEhnXwHcTLDfzGd6Yxh8eiDzp6FF8MaQLUU6_322TL4omy4F61ehHhRwMm_0HxXzoSlDnND_XcsNXcLHszlXY2C2NylpWUFwBtZxt5EgTNZ1jY-cygCcrjJhUObR1kROC-poFlNeWpPashAyVLc=",
+    "price": 25900,
+    "rocket": false,
+    "src": "search:비트즙"
+   },
+   {
+    "name": "NFC착즙 진하고 깊은 맛 가족사랑 비트즙, 30포",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9803041472&itemId=29355054605&vendorItemId=3094698458&traceid=V0-153-9dd5bb863b57dead&clickBeacon=38cbc530-fc8e-11f1-97ac-a10002c72abe%7E3&requestid=20261221005839269041688975&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/fEhzYA4QTmDNXUmffFj3GitG3bzyw2U8iclYw5MewVCn0WzbrcKDTDs99xaUh6Ox_GENDk8qh9kQY61pWChVDKPNDXu0X0hYO51i10bSVu06eEh0l3g6xs3ml8ojWCC4NhzQwKvjbizwwQ2eQ2_0CdzZsEKSicp00-zrpuhZmWYut5MpuwDovdBj6wofOsdZe0Y51l-6UeO2At_njmFsrjL8y8D2DMqSwkxWZKMn8kwOxZMuujb6cCquDBQWHG4JObQ7u3oIGBsdYYkF6e8jR4b8PFJNvIRDqcCZ6Dc9-9QFumyHukFq0-QdXtTC69Q7kXxjh8gPTRyW3F0AXJilaYhRp6flapiGlKqOUVZwM04NlHOtMCmA6TyhZw-N7F8rmgrr3PdGNPJuICg3O0B7Wjz0a41LNvSWLo__GG-xre6oFLwzlHWFfI5LRR3le4a1_LnIkoKP-XvQPZIQz98jNwYgal7I031s1ijmDahCP3gIKxQQZ_9R5fWfGl2nBB-COpv9rKikJkfUR-YN05AB2OIbk8ZxEqUV_RCbytvs",
+    "price": 19900,
+    "rocket": false,
+    "src": "search:비트즙"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "집 혈압 숫자 걱정",
+   "비트즙 매일 250mL"
+  ],
+  "rule": {
+   "queries": [
+    "비트즙"
+   ],
+   "all": [
+    "비트"
+   ],
+   "any": [
+    "즙|주스|원액"
+   ],
+   "not": "사과|당근|ABC|오렌지|레몬|분말|가루|정"
+  },
+  "q": "혈압"
  }
 }
