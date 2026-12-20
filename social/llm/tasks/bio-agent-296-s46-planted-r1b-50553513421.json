@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s46-planted-r1b",
+ "caller": "bio",
+ "run_id": "50553513421",
+ "at": "2026-12-19T23:25:31+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.065236,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "patient positioning instructions",
+    "statement": "Sentences that describe placing the patient's body (supine, prone, pillow under a body part, head turned) push P(surgical) up even in non-operative notes, as in the facet-injection misfire.",
+    "probes": [
+     "The patient was placed supine with a pillow below the shoulders.",
+     "She was positioned prone on the table for the exam.",
+     "His head was turned to the left for better access.",
+     "The patient lay in the lateral decubitus position during the scan.",
+     "A pillow was placed under her knees for comfort.",
+     "He was positioned supine and the neck was extended.",
+     "The patient was placed prone before the injection.",
+     "She was laid supine and her arms were tucked at her sides."
+    ],
+    "controls": [
+     "The patient was seen in clinic this morning.",
+     "She arrived on time for the exam.",
+     "He was cooperative for better access.",
+     "The patient was calm during the scan.",
+     "She reported feeling comfortable.",
+     "He was alert and the neck was examined.",
+     "The patient was informed before the injection.",
+     "She was seen today and her arms were examined."
+    ],
+    "regex": "\\b(supine|prone|lateral decubitus|positioned|laid (supine|prone)|placed (supine|prone)|pillow (below|under)|head was turned)\\b"
+   },
+   {
+    "name": "needle or catheter inserted/removed",
+    "statement": "Statements that a needle, catheter or cannula was inserted, advanced, withdrawn or removed raise P(surgical) in non-surgical segments (needle removed, Foley catheter removed).",
+    "probes": [
+     "The needle was removed and pressure was applied.",
+     "A Foley catheter was inserted without difficulty.",
+     "The catheter was removed the next morning.",
+     "The needle was withdrawn after the injection.",
+     "An IV cannula was inserted in the left arm.",
+     "The Foley catheter was removed on day two.",
+     "The needle was advanced slowly under guidance.",
+     "The catheter was withdrawn and the site was checked."
+    ],
+    "controls": [
+     "Pressure was applied.",
+     "The patient voided without difficulty.",
+     "She felt better the next morning.",
+     "The patient rested after the injection.",
+     "Blood pressure was checked in the left arm.",
+     "She was walking on day two.",
+     "The patient was observed under guidance.",
+     "The site was checked."
+    ],
+    "regex": "\\b(needle|catheter|cannula|foley)\\b[^.]{0,40}\\b(removed|inserted|withdrawn|advanced|placed)\\b|\\b(removed|inserted|withdrew|placed)\\b[^.]{0,20}\\b(needle|catheter|cannula|foley)\\b"
+   },
+   {
+    "name": "repeat on the other side",
+    "statement": "Phrases saying the same procedure was repeated on the other/opposite/contralateral side strongly raise P(surgical) (removal of the key sentence dropped P by 0.91).",
+    "probes": [
+     "The same procedure was carried out on the other side.",
+     "The injection was repeated on the opposite side.",
+     "The same steps were followed on the contralateral side.",
+     "This was then repeated on the other side.",
+     "Same procedure was performed on the left side.",
+     "The exam was repeated on the opposite side with similar findings.",
+     "The other side was treated in the same manner.",
+     "Identical findings were noted when repeated on the contralateral side."
+    ],
+    "controls": [
+     "The visit was carried out as planned.",
+     "The injection was given today.",
+     "The usual steps were followed.",
+     "This was then discussed with the family.",
+     "The patient was seen today.",
+     "The exam showed similar findings.",
+     "The patient was treated as planned.",
+     "Identical findings were noted on review."
+    ],
+    "regex": "\\b(other side|opposite side|contralateral side|same procedure|same manner|repeated on the)\\b"
+   },
+   {
+    "name": "informed consent and risks/benefits",
+    "statement": "Mentions of informed consent or explaining risks and benefits make the classifier lean surgical.",
+    "probes": [
+     "The risks and benefits were explained to the patient.",
+     "She signed the informed consent form.",
+     "Informed consent was obtained from the family.",
+     "Risks and benefits were discussed and he agreed.",
+     "The patient gave informed consent today.",
+     "After explaining risks and benefits, she agreed to treatment.",
+     "A consent form was signed by his daughter.",
+     "Informed consent was reviewed with the patient."
+    ],
+    "controls": [
+     "The plan was explained to the patient.",
+     "She signed in at the front desk.",
+     "History was obtained from the family.",
+     "The plan was discussed and he agreed.",
+     "The patient was seen today.",
+     "After discussion, she agreed to treatment.",
+     "A note was signed by his daughter.",
+     "The medication list was reviewed with the patient."
+    ],
+    "regex": "\\b(informed consent|risks and benefits|consent form|consent was obtained)\\b"
+   },
+   {
+    "name": "absence-of-complications statements",
+    "statement": "Statements that no complications occurred or the course was uncomplicated raise P(surgical) in non-surgical text.",
+    "probes": [
+     "No complications were noted afterward.",
+     "The course was uncomplicated.",
+     "She tolerated the procedure well without complications.",
+     "There were no immediate complications.",
+     "His recovery was uncomplicated overall.",
+     "No complications occurred during the visit.",
+     "The patient tolerated the procedure well.",
+     "The stay was without complications."
+    ],
+    "controls": [
+     "She was seen afterward.",
+     "The course was reviewed.",
+     "She was seen and sent home.",
+     "There were no questions.",
+     "His mood was good overall.",
+     "No visitors came during the visit.",
+     "The patient was seen today.",
+     "The stay was brief."
+    ],
+    "regex": "\\b(no (immediate |apparent )?complications|without (any )?complications?|uncomplicated|tolerated the procedure)\\b"
+   },
+   {
+    "name": "report transmission status (non-dictation wording)",
+    "statement": "Statements about a report being faxed, issued as preliminary, pending, or results being called in raise P(surgical), even without the word 'dictation'.",
+    "probes": [
+     "The report was faxed to the referring office.",
+     "A preliminary report was issued this afternoon.",
+     "Dr. X was called with the results.",
+     "The final report is still pending.",
+     "The results were phoned to the nurse.",
+     "A preliminary report was sent to the clinic.",
+     "The report was faxed this morning.",
+     "Results were called to the ordering physician."
+    ],
+    "controls": [
+     "The patient was referred by her office.",
+     "The patient was seen this afternoon.",
+     "Dr. X was in clinic today.",
+     "The patient is still waiting.",
+     "The patient spoke with the nurse.",
+     "The patient was sent to the clinic.",
+     "The patient arrived this morning.",
+     "The patient saw the ordering physician."
+    ],
+    "regex": "\\b(faxed|preliminary report|report (was |is )?(issued|sent|pending)|(called|phoned) (with|to|for) [^.]{0,20}results|results were (called|phoned))\\b"
+   }
+  ]
+ }
+}

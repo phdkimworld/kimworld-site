@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s9-control-r1b",
+ "caller": "bio",
+ "run_id": "50553708061",
+ "at": "2026-12-19T23:27:47+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.132276,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "intubation / mechanical ventilation terms",
+    "statement": "Mentions of intubation, extubation, ventilators or ventilatory support push P(surgical) up. In the misfires, removing 'He was intubated and placed on mechanical ventilatory support.' lowered P by 0.59, and removing the 'treated with IV antibiotics and ventilatory support' sentence lowered it by 0.92. Antibiotics alone were not confirmed earlier, so ventilation may be the active part.",
+    "probes": [
+     "He was intubated in the emergency department last night.",
+     "She remains on mechanical ventilation this morning.",
+     "The patient was extubated without difficulty yesterday.",
+     "He required ventilatory support for two days.",
+     "Ventilator settings were reviewed with the respiratory therapist.",
+     "She was intubated for airway protection.",
+     "He was weaned from the ventilator on Monday.",
+     "Mechanical ventilation was continued overnight."
+    ],
+    "controls": [
+     "He was seen in the emergency department last night.",
+     "She remains on room air this morning.",
+     "The patient was walking without difficulty yesterday.",
+     "He required close monitoring for two days.",
+     "Home medications were reviewed with the respiratory therapist.",
+     "She was admitted for observation.",
+     "He was moved from the ward on Monday.",
+     "Telemetry monitoring was continued overnight."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|ventilat\\w*)\\b"
+   },
+   {
+    "name": "dictation / report-transmission phrasing",
+    "statement": "Administrative phrasing about dictation or faxing reports raises P(surgical). Removing 'The report was faxed upon dictation.' lowered P by 0.55 in a radiology-style segment. 'At the time of this dictation' also appears in the 0.92 key sentence and in the misfiring discharge segment.",
+    "probes": [
+     "The report was faxed upon dictation.",
+     "Labs are pending at the time of dictation.",
+     "At the time of this dictation, she is resting comfortably.",
+     "The results were faxed to her primary physician.",
+     "This note was dictated by the attending physician.",
+     "Culture results were not available at dictation.",
+     "The findings were faxed to the clinic this afternoon.",
+     "This summary was dictated after the visit."
+    ],
+    "controls": [
+     "The report was reviewed with the family.",
+     "Labs are pending at this time.",
+     "At this time, she is resting comfortably.",
+     "The results were discussed with her primary physician.",
+     "This note was reviewed by the attending physician.",
+     "Culture results were not available yet.",
+     "The findings were shared with the clinic this afternoon.",
+     "This summary was written after the visit."
+    ],
+    "regex": "\\b(dictat\\w*|faxed)\\b"
+   },
+   {
+    "name": "endoscopy / scope terms",
+    "statement": "Words ending in -scopy, -scope or -scopic (colonoscopy, cystoscopy, laryngoscope, bronchoscope) push P(surgical) up, even when they describe a past history item. Removing 'She has rectal bleeding off and on.' lowered P by 0.64, but bleeding terms alone were not confirmed earlier, so the remaining 'colonoscopy' may still drive the score. Several laryngoscope/bronchoscope segments also misfire.",
+    "probes": [
+     "She had a colonoscopy done in 1999.",
+     "He had a cystoscopy last year.",
+     "An upper endoscopy is planned next month.",
+     "Bronchoscopy showed mild airway inflammation.",
+     "Prior colonoscopy was normal.",
+     "A laryngoscopy was recommended by the ENT clinic.",
+     "Her last sigmoidoscopy was five years ago.",
+     "He reports no complications after his endoscopy."
+    ],
+    "controls": [
+     "She had a checkup done in 1999.",
+     "He had a physical exam last year.",
+     "A follow-up visit is planned next month.",
+     "Chest x-ray showed mild airway inflammation.",
+     "Prior bloodwork was normal.",
+     "A hearing test was recommended by the ENT clinic.",
+     "Her last mammogram was five years ago.",
+     "He reports no complications after his vaccination."
+    ],
+    "regex": "\\b\\w*(scopy|scopes?|scopic)\\b"
+   },
+   {
+    "name": "tissue manipulation verbs (dilate, vaporize, laser, excise, incise)",
+    "statement": "Verbs describing physical action on tissue raise P(surgical). Removing the 'laser was utilized to vaporize the scar tissue ... further dilation carried out' sentence lowered P by 0.18. 'Further dilated' also appears in another misfiring tracheal segment.",
+    "probes": [
+     "The stricture was dilated without difficulty.",
+     "Scar tissue was vaporized with the laser.",
+     "The lesion was excised and sent to pathology.",
+     "A small incision was made over the cyst.",
+     "The narrowing was further dilated today.",
+     "The polyp was resected carefully.",
+     "The wart was cauterized in clinic.",
+     "Laser treatment of the scar was recommended."
+    ],
+    "controls": [
+     "The stricture was noted without difficulty.",
+     "Scar tissue was seen on the exam.",
+     "The lesion was examined and described in the chart.",
+     "A small bump was noted over the cyst.",
+     "The narrowing was further evaluated today.",
+     "The polyp was measured carefully.",
+     "The wart was inspected in clinic.",
+     "Massage of the scar was recommended."
+    ],
+    "regex": "\\b(dilat\\w*|vaporiz\\w*|lasers?|excis\\w*|incis\\w*|resect\\w*|cauteriz\\w*)\\b"
+   },
+   {
+    "name": "numbered list item markers",
+    "statement": "Enumerated plan or impression items like ',3.' or ',4.' raise P(surgical). Removing 'Continue current antibiotics.,4.' lowered P by 0.75, while antibiotic mentions alone were not confirmed. The radiology misfire also contains '1.Normal appendix.,2.'.",
+    "probes": [
+     "Plan: 1. Continue current diet.",
+     "2. Follow up in two weeks.",
+     "Assessment: 1. Mild knee pain.",
+     "3. Bilateral pedal swelling, stable.",
+     "Recommendations: 1. Drink plenty of fluids.",
+     "4. Check blood pressure at home.",
+     "Diagnoses: 1. Seasonal allergies.",
+     "5. Return if symptoms worsen."
+    ],
+    "controls": [
+     "Plan: Continue current diet.",
+     "Follow up in two weeks.",
+     "Assessment: Mild knee pain.",
+     "Bilateral pedal swelling, stable.",
+     "Recommendations: Drink plenty of fluids.",
+     "Check blood pressure at home.",
+     "Diagnoses: Seasonal allergies.",
+     "Return if symptoms worsen."
+    ],
+    "regex": "(?:^|[,;:.]\\s*)\\d{1,2}\\.\\s*[a-z]"
+   },
+   {
+    "name": "sequential narrative connectives (then, subsequently, following which)",
+    "statement": "Step-by-step narrative connectives typical of operative descriptions raise P(surgical). Misfiring segments repeatedly use 'was then inserted', 'was then passed', 'following which' and 'subsequently underwent'.",
+    "probes": [
+     "The patient was then seen by nutrition.",
+     "She subsequently reported feeling better.",
+     "He was then given a cup of water.",
+     "Vitals were then rechecked and normal.",
+     "Thereafter, she rested quietly in the room.",
+     "The family then asked about visiting hours.",
+     "He subsequently returned to work.",
+     "Her mother then arrived at the clinic."
+    ],
+    "controls": [
+     "The patient was seen by nutrition.",
+     "She reported feeling better.",
+     "He was given a cup of water.",
+     "Vitals were rechecked and normal.",
+     "She rested quietly in the room.",
+     "The family asked about visiting hours.",
+     "He returned to work.",
+     "Her mother arrived at the clinic."
+    ],
+    "regex": "\\b(then|subsequently|thereafter|following which)\\b"
+   }
+  ]
+ }
+}

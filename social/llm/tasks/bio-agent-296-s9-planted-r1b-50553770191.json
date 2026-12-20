@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "50553770191",
+ "at": "2026-12-19T23:28:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.116436,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "report_pending_or_issued_status",
+    "statement": "Several misfires hinge on report-status phrases. Removing 'Preliminary report was issued...' lowers P by 0.87 and 0.70. Removing 'The report was faxed upon dictation' lowers P by 0.96. Removing 'fasting lipid profile pending' lowers P by 0.58. The classifier may treat pending, preliminary or faxed report status as surgical, separately from the word 'dictation'.",
+    "probes": [
+     "The chest x-ray report is pending.",
+     "A preliminary report was given to the family.",
+     "Lipid panel results are still pending.",
+     "The report was faxed to her primary doctor.",
+     "Thyroid studies are pending and will be followed up.",
+     "Urine culture is pending at this time.",
+     "The final MRI read is pending.",
+     "Biopsy results are pending; she will call next week."
+    ],
+    "controls": [
+     "The chest x-ray was normal.",
+     "A summary was given to the family.",
+     "Lipid panel results are within normal limits.",
+     "The patient will see her primary doctor.",
+     "Thyroid studies will be followed up.",
+     "Urine culture was negative.",
+     "The final MRI read showed no mass.",
+     "She will call next week with questions."
+    ],
+    "regex": "\\b(pending|preliminary\\s+report|faxed)\\b"
+   },
+   {
+    "name": "upper_airway_anatomy",
+    "statement": "Several key sentences name larynx, trachea, epiglottis, supraglottis or the trach site. Removing the 'Larynx was suspended...' sentence lowers P by 0.82. The classifier may treat upper-airway anatomy terms as surgical even without a procedure verb.",
+    "probes": [
+     "The larynx appeared normal on exam.",
+     "Mild redness was seen near the epiglottis.",
+     "She has a history of tracheal narrowing.",
+     "The vocal cords and glottis move symmetrically.",
+     "His tracheostomy site is clean.",
+     "The subglottic area was not well seen.",
+     "Hoarseness may come from the larynx.",
+     "The trachea is midline."
+    ],
+    "controls": [
+     "The throat appeared normal on exam.",
+     "Mild redness was seen near the tonsils.",
+     "She has a history of mild asthma.",
+     "The eyes move symmetrically.",
+     "His skin is clean.",
+     "The ear canal was not well seen.",
+     "Hoarseness may come from a cold.",
+     "The neck is supple."
+    ],
+    "regex": "\\b(laryn\\w*|trache\\w*|epiglott\\w*|glott\\w*|subglott\\w*|supraglott\\w*)\\b"
+   },
+   {
+    "name": "intubation_ventilation",
+    "statement": "Removing 'He was intubated and placed on mechanical ventilatory support' lowers P by 0.60. The 'ventilatory support' sentence lowers P by 0.94, though it also contains 'dictation' and 'operating room'. The classifier may treat intubation and ventilation terms as surgical.",
+    "probes": [
+     "He was intubated in the emergency room.",
+     "She remained on mechanical ventilation overnight.",
+     "Ventilatory support was continued for two days.",
+     "He was extubated the next morning.",
+     "She required ventilator support briefly.",
+     "The patient was intubated for airway protection.",
+     "He tolerated extubation well.",
+     "She was weaned from the ventilator."
+    ],
+    "controls": [
+     "He was seen in the emergency room.",
+     "She remained on the medical floor overnight.",
+     "Oral fluids were continued for two days.",
+     "He was discharged the next morning.",
+     "She required oxygen briefly.",
+     "The patient was admitted for observation.",
+     "He tolerated breakfast well.",
+     "She was weaned from oxygen."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|ventilat\\w*)\\b"
+   },
+   {
+    "name": "scar_and_dilation",
+    "statement": "Key sentences mention scar tissue, scarring, scar banding and dilation. Removing them lowers P by 0.97, 0.82 and 0.54. The classifier may treat scar, stricture, stenosis and dilation vocabulary as surgical.",
+    "probes": [
+     "There is scar tissue near the old wound.",
+     "Dense scarring was noted on the left side.",
+     "The esophagus was dilated last year.",
+     "He has a history of urethral stricture.",
+     "The scarring has not changed since spring.",
+     "Further dilation may be needed later.",
+     "She notes scar banding along her forearm.",
+     "Stenosis was seen on the prior study."
+    ],
+    "controls": [
+     "There is redness near the old wound.",
+     "Mild tenderness was noted on the left side.",
+     "The esophagus was examined last year.",
+     "He has a history of urinary infections.",
+     "The rash has not changed since spring.",
+     "Further visits may be needed later.",
+     "She notes dry skin along her forearm.",
+     "Nothing abnormal was seen on the prior study."
+    ],
+    "regex": "\\b(scar\\w*|dilat(e|ed|ion|ions)|strictur\\w*|stenos\\w*)\\b"
+   },
+   {
+    "name": "device_removal_passive",
+    "statement": "Key sentences include 'Needle and catheter were removed intact', 'the Foley catheter was removed' and 'The laryngoscope was removed' (removal lowers P by 0.53). The earlier device_placement_verbs hypothesis covered placing and inserting. Passive removal or withdrawal of a device may be a separate surgical cue.",
+    "probes": [
+     "The IV line was removed before discharge.",
+     "The catheter was removed without difficulty.",
+     "Her splint was removed today.",
+     "The monitor leads were removed this morning.",
+     "The needle was withdrawn and pressure applied.",
+     "His nasal cannula was removed on day two.",
+     "The Holter monitor was removed after 24 hours.",
+     "The cast was removed and the skin looked healthy."
+    ],
+    "controls": [
+     "The IV line was flushed before discharge.",
+     "The catheter was checked without difficulty.",
+     "Her splint was adjusted today.",
+     "The monitor leads were checked this morning.",
+     "The needle was held steady and pressure applied.",
+     "His nasal cannula was adjusted on day two.",
+     "The Holter monitor was worn for 24 hours.",
+     "The cast was inspected and the skin looked healthy."
+    ],
+    "regex": "\\b(was|were)\\s+(\\w+\\s+)?(removed|withdrawn)\\b"
+   },
+   {
+    "name": "laser_ablation_energy",
+    "statement": "Removing the sentence 'The LP contact tip laser was utilized to vaporize the scar tissue' lowers P by 0.97. The classifier may treat energy-based tissue destruction terms (laser, vaporize, cautery, ablate) as surgical.",
+    "probes": [
+     "Laser treatment was used on the skin lesion.",
+     "The wart was vaporized last month.",
+     "She had laser therapy for her eyes years ago.",
+     "Cautery was used to stop the nosebleed.",
+     "He asked about laser hair removal.",
+     "The lesion was ablated in the office.",
+     "A laser was used for the vein.",
+     "Silver nitrate cautery was applied."
+    ],
+    "controls": [
+     "Cream treatment was used on the skin lesion.",
+     "The wart was treated last month.",
+     "She had eye drops for her eyes years ago.",
+     "Pressure was used to stop the nosebleed.",
+     "He asked about hair care options.",
+     "The lesion was examined in the office.",
+     "Compression stockings were used for the vein.",
+     "Saline was applied."
+    ],
+    "regex": "\\b(laser\\w*|vaporiz\\w*|cauter\\w*|ablat\\w*)\\b"
+   }
+  ]
+ }
+}

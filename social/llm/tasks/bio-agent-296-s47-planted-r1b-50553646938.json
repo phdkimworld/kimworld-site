@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-296-s47-planted-r1b",
+ "caller": "bio",
+ "run_id": "50553646938",
+ "at": "2026-12-19T23:26:54+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.06144,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Report-status phrasing (preliminary/final report issued, pending, sent)",
+    "statement": "Sentences about the status of a report (preliminary report issued, report pending, report sent) raise P(surgical). In four of the six misfires the key sentence is about a report's status.",
+    "probes": [
+     "A preliminary report was issued this morning.",
+     "The final report was sent to the clinic.",
+     "Preliminary report was given to the ordering doctor.",
+     "The report is pending at this time.",
+     "A preliminary report was shared with the family.",
+     "The final report was issued after review.",
+     "Her preliminary report was ready by noon.",
+     "The report was sent to her primary doctor."
+    ],
+    "controls": [
+     "A short update was given this morning.",
+     "The patient was sent to the clinic.",
+     "A short update was given to the ordering doctor.",
+     "The visit is ongoing at this time.",
+     "A short update was shared with the family.",
+     "The patient was seen after review.",
+     "Her lunch tray was ready by noon.",
+     "The patient was sent to her primary doctor."
+    ],
+    "regex": "\\b(preliminary|final)\\s+report\\b|\\breport\\s+(was|is|has\\s+been)\\s+(issued|faxed|pending|sent|given)\\b"
+   },
+   {
+    "name": "Word 'pathology'",
+    "statement": "Mentioning pathology (for example, a pending pathology report) pushes segments toward surgical, as in the misfire 'The pathology report is pending'.",
+    "probes": [
+     "The pathology results are still pending.",
+     "We reviewed the pathology with the patient.",
+     "Pathology will be discussed at the next visit.",
+     "She asked about her pathology results.",
+     "The pathology team called this afternoon.",
+     "Pathology findings were explained to the family.",
+     "He is waiting for the pathology results.",
+     "The pathology results came back today."
+    ],
+    "controls": [
+     "The lab results are still pending.",
+     "We reviewed the plan with the patient.",
+     "Diet will be discussed at the next visit.",
+     "She asked about her lab results.",
+     "The nursing team called this afternoon.",
+     "Lab findings were explained to the family.",
+     "He is waiting for the lab results.",
+     "The lab results came back today."
+    ],
+    "regex": "\\bpatholog(y|ic|ical|ist)\\b"
+   },
+   {
+    "name": "Foley / catheter mention",
+    "statement": "The words Foley or catheter push segments toward surgical. In the Foley misfire, removing the catheter sentence lowered P by 0.70.",
+    "probes": [
+     "She has a Foley catheter today.",
+     "The catheter was checked by the nurse.",
+     "He tolerated the Foley well overnight.",
+     "The Foley was flushed this morning.",
+     "Her catheter is draining clear urine.",
+     "The nurse checked his Foley at noon.",
+     "A Foley catheter is in place.",
+     "The catheter will stay until tomorrow."
+    ],
+    "controls": [
+     "She has a mild cough today.",
+     "The patient was checked by the nurse.",
+     "He tolerated the diet well overnight.",
+     "The room was cleaned this morning.",
+     "Her urine is clear today.",
+     "The nurse checked his pulse at noon.",
+     "A daily plan is in place.",
+     "The patient will stay until tomorrow."
+    ],
+    "regex": "\\b(foley|catheter\\w*|catheteriz\\w*)\\b"
+   },
+   {
+    "name": "Volume measured in cc",
+    "statement": "A fluid volume given in cc (for example, '500 cc') is read as an operative marker such as blood loss or output.",
+    "probes": [
+     "She drank about 500 cc of water.",
+     "He passed 300 cc of urine overnight.",
+     "About 200 cc of fluid was given.",
+     "Her output was 400 cc this shift.",
+     "He drank 250 cc of juice at lunch.",
+     "She voided 350 cc this morning.",
+     "Intake was 600 cc today.",
+     "He finished 100 cc of broth."
+    ],
+    "controls": [
+     "She drank some water.",
+     "He passed urine overnight.",
+     "Some fluid was given.",
+     "Her output was normal this shift.",
+     "He drank juice at lunch.",
+     "She voided this morning.",
+     "Intake was adequate today.",
+     "He finished his broth."
+    ],
+    "regex": "\\b\\d+\\s?(cc|ml)\\b"
+   },
+   {
+    "name": "Communication of results (faxed/called)",
+    "statement": "Wording about results being faxed or phoned to someone raises P(surgical), as in 'The report was faxed' and 'X was called for results'.",
+    "probes": [
+     "The results were faxed to her doctor.",
+     "Her doctor was called with the results.",
+     "The note was faxed to the clinic.",
+     "The family was called with the findings.",
+     "Results were faxed this afternoon.",
+     "The provider was called about the results.",
+     "The records were faxed to the office.",
+     "Her physician was called with the findings."
+    ],
+    "controls": [
+     "The results were given to her doctor.",
+     "Her doctor reviewed the results.",
+     "The note was given to the clinic.",
+     "The family reviewed the findings.",
+     "Results were reviewed this afternoon.",
+     "The provider reviewed the results.",
+     "The records were given to the office.",
+     "Her physician reviewed the findings."
+    ],
+    "regex": "\\b(faxed|was\\s+called|were\\s+called)\\b"
+   },
+   {
+    "name": "Tracheostomy mention",
+    "statement": "The word tracheostomy pushes segments toward surgical. It appears in the misfire that also mentions ventilatory support.",
+    "probes": [
+     "He has a tracheostomy and breathes comfortably.",
+     "Her tracheostomy site looks clean today.",
+     "The family asked about his tracheostomy.",
+     "She may need a tracheostomy later.",
+     "His tracheostomy was checked this morning.",
+     "The tracheostomy care was reviewed with family.",
+     "He is resting with his tracheostomy.",
+     "Tracheostomy options were discussed with her."
+    ],
+    "controls": [
+     "He has a cold and breathes comfortably.",
+     "Her skin looks clean today.",
+     "The family asked about his diet.",
+     "She may need a walker later.",
+     "His blood pressure was checked this morning.",
+     "The home care was reviewed with family.",
+     "He is resting in his bed.",
+     "Discharge options were discussed with her."
+    ],
+    "regex": "\\btracheostom\\w*"
+   }
+  ]
+ }
+}
