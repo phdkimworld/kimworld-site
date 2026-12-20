@@ -21770,5 +21770,104 @@
    ],
    "not": "세트|어린|키즈|강아지|반려|고양이|오메가|멀티|종합|크림|화장품|비타민D|마그네슘|홍국|레드이스트"
   }
+ },
+ "grocery-bag-heavy-omega3-older-worry-story": {
+  "title": "장바구니 들기가 버거울 때: 오메가3 고르는 기준",
+  "point": "EPA·DHA 함량이 제품명에 적힌 오메가3를 골랐습니다. 미국 노인 연구의 하루 4g은 보통 섭취량보다 훨씬 많은 양입니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "EPA·DHA 함량 표기",
+    "rx": "EPA|DHA"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "오메가3 하루 4g, 6개월 (미국 노인 30명)",
+    "rx": "[0-9.,]+ ?(mg|g)\\b"
+   }
+  ],
+  "items": [
+   {
+    "name": "[180일분] 커클랜드 시그니춰 슈퍼 오메가3 rTG EPA DHA 700mg 180캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29473346098&vendorItemId=96455026412&traceid=V0-153-af8b258c75ad3bc6&requestid=20261218050043596309720613&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/X_bWq3wWIMln5e_7XwsIeALyv5xnPqdRhq55PFzHc-qdU9FCg9DDFOnBFGImkBvOARM7OgM38Y2MXBf2ovC5y4MEzFcr98M7UTmtjviHJidtlONhVKiCBPlMQFp8eqs4qPmyA4SJlAyRNye0drXZhewN-WCtW5UtTzSx5UMDpV1cpWXMZmiH8MEfxN3mw2qIpLHAlbdbBR3Yw737tgLcxBgh8XfoHkCKUY2TMAPBpi1iaPmqe015ap04P8ym7_HCyLfVJCqNo7iMwLomdF2ZbJcMpVwfVWJaewR1XQQxGwd7ooFeiT-BJOssGh1b_2YkP4oGgDpEa4-q_Nj4-Z1APEC6bTMZZWHCUQLuB3PBLFem3EluawfSCQ2izGlDHd659nI6CVB0ygTfuc1KjQuRtoqGqdNd9wvZxwKKcRtUgp5D1QA8oFVix3U-BrsMW5ImIgMAJumQqq56X2litH-0N6zyZhmZeqaaSkVWFiK4qnG3hU080xJSjMmrmieMcc_SyDBxstIlXaLZQiKVecLAnS3Nn0NrROrwzNn9uOmeOJY4gwoDCtowWGzG",
+    "price": 27210,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&clickBeacon=c3ba8950-fbf4-11f1-9b6c-d87f1da78222%7E3&requestid=20261220064009880134181548&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/-QImcd8SIfXc9RcX-Qof4NAoNk8llQ7_6dW9WoQ030YTEdV0vDrytqorRk-_DaYyNNCeQxaHBja-LVDIck8YExFsiMoFj5-y2BVS0mNvtpGZmn2yIrYt9UDOuBuVewlteK35vTo7APf8OV4BzocjJCtydFRkPe6l2osMM_OkaGU7vPp7Is3ffa-D1Pvkwh36nciON0SWdl5Kusdsj4sVkRna0iging9KfzMdI_x6illHvUsj-ncBBzP8Z6SFuomZVCWSqyXx9eOl_MS8zkEORwS-0h4kOqyqT7r6qkYm9croTsNKI0oEphLs2iIXTO5UDV8lKwEMsSm7vmi417_1IKshJt1kSNocl4aUtlhPsE9iUSMust9R5ADqBc4l5N9bS_NPERjb0Kj6fUZnBvwei7gjnQDFqhjhg6de5WNSQvkqO8FV5Aj6_P9HK-hIK2xzchfz_hD_V3jrcENzdlvMiW_wIehrKOiTvNEGaFOUz4bSFDtwYOXneeSIuLhWsynVjzIDavhcqksSkCQ-Y05WrFzW-CV3dfj6NefhGdDmmqA=",
+    "price": 42640,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "커클랜드 시그니춰 슈퍼 오메가3 rTG 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=24281474689&vendorItemId=96227340935&traceid=V0-153-af8b258c75ad3bc6&requestid=20261211061202645200095509&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/-DFYc3ZadMKyn2i0-HXsLINKkJVaQd2YteEgiEHGlbh0DgfRDcL7Nj5xuXPNpyLgKLHiZupjWDLzoAfMnliL4zP7mtM_JrD0VkybJB8x6dAnm4ZENDnL8qQwl3WRVisAlpFdACopIdk2JzeDHaG2XkWuavAWWXhry4ov5Tsf7LrhCRCgRDs_6hCJ0bjt7r1kJ_M-vJxvHqNBDuWycucH6_d1i8WQUfxM7RPSMePcDOweF9QYx5_3mT2OkjE_2nLr5JA1DZNRwSFmrFJ3THPLxtHNP0u-8a-gjSgBXmEXVHaEAMhjwF9tJyzHxV5TPjXocshSGY4awK3ExsYC-Y2aVgj5Wyy0v_sgBpynhcElwMBPfv84fGt-6mlyIdapqKqfjr7lZNbq4sC3J2tgM2545eLuCJ19jwz2165PVo81Ptk2dMaf_D-twcTaiuNvyq4xFi_P_8cc77H_t9683-7TYKEuxhIx_HwIUWn3AgNQujGaX2J2J3RHIQTRQ6GBoYtSZYYG5fIjWJCwMdm-8qjDakuuzMJtqHakBtr7H9y16sbq5KpZ3rEXF_Uq3SL-uQ6uOr2kFKkDFEulJoxWwsqZdHAUPsdgAGwz5PVCjBegmKgeQZcYSDhs3PDD0sQ=",
+    "price": 29300,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[정품] 커클랜드 시그니처 캐나다산 슈퍼 알티지 rTG 오메가3 EPA DHA 700mg 코스트코 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29588722698&vendorItemId=96506233258&traceid=V0-153-af8b258c75ad3bc6&requestid=20261220141400669083815723&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/qVO3odqiZb42iu2hqRv9cYVKRStDVcDI1Q2TmYrJasE2UPEnXyn7RIYRyF4tFrwlM9rS2GkLKUX8s0nw4O5Nl6cPPdq0rhFCs3C4FmaVixAQJZN-KpfS4SdpDaDNf93F5To5l0S3hNnScsobq1KAqe5ApobGqwI_wvtWj5JZzyBbs3K-2Iy-_pCHWa1zM_DBz0eZ2n69hPc-qPOYlaKJfRLme8UDWC1J2HZdd-JgnEjJWj2VYB_zOZzKY5izFOrVB5-SiAeiu6-YJlU94ujX2TefEu3JeTNlbJGdj9PFvvjS-6vV9dsNZxzxiwUqDfTpilngY0rm8jXr3mkqyEN4hfSBm_rT7Nq6kBxOH2mioC2EbFbn1iyPpDjmKJg3dHyKMIDHFhQxoNK0U580WAbEv-_TPXWiHQJyPdXdKNIa5aGSETM2KjdGLWqcnR5cHEQSj03TI5Neh8-06m42tCWeDgAURyUi9dcvvDLK-VmeMstEG-QEr1hO-sBsitKi8O5dRam8wlRJl7WMsXjoWdP7Ht_M29omLtHRmzAeTn1N0tYQ5tAfYqGi-ztQniYvQH0nrXfXc2MPVb_BfVOXNUQFqpixJTqQdt0F2u59wolSk1uemA==",
+    "price": 58250,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "트루엔 알티지 RTG 오메가3 100캡슐, 100정, 2개",
+    "url": "https://link.coupang.com/a/fpywaCfvxc",
+    "brand": "트루엔",
+    "form": "캡슐",
+    "src": "list:rTG 오메가3"
+   },
+   {
+    "name": "[정품] 커클랜드 슈퍼 오메가3 코스트코 회원전용 프리미엄 영양제 EPA DHA 리넨",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=12684531216&vendorItemId=96464569671&traceid=V0-153-af8b258c75ad3bc6&requestid=20261214123358835125060556&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YlJHfUF4kmanBenNYrEmp1RdV2BMLh4Y6ETCvGJMRkz5qTZbhSj3n7H12uJe09gRn2MYW0RDxq819_xGKfhArD6CnCUUPBKb6to4EQnLufdr2MhOB2hWPTemwEkAaGQXi3YzJpXaIFiaaNn3IyWqQsmzZV_DjMGwNDmuMbbXLbuy4oDTsaVOfZZ2ISRcHgo4egXcJvNh9GuyGvCZILNXad0kC6NeHECQFUk7R4-4QFakQGMbBxmUYBbQK1XQ_wtq-mBgCX6RJbVhDJ-9ZldgwMzqG6KwIjlN1vC5U6bnnF2O4wgcOvsfRxF8bJ-V1qbQmsK1g308VTFS--gX3754MZo241tng6BAxVwlxuWbGLynePjLYFyK1cKGoGYSGyxam6_1ThagQtCsaxR5cpj7EGm8EYB8HsiZykggKjVDZc5oee-DFkot_omeM60IoxncmQTokghj01n-b27aF1-RCmlFg8_A9hK6MnfDCqc8LzfFBAoV0c7opAWY_B-FkNtjDC_sr4_9I7JT9NiPbxEGVfnmqr7zJEyEuBixRqXzFzns4vCzPNaCzWy9Gi8kHapf0ULaHvJBU2D9bKfEM1jjzd9tiLYAN6awNCYFkWnFccwaLyA=",
+    "price": 72090,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261218025924158309722578&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/SVJ5tsIRFfbulnm_STua-jRxucAltlTthyjxCBRnZ8BW3CWADRYS3jrU0N4xkvVa9VwG1fiOcv6HnOwL6-EExQdDhE6WM3EjJ9BPa0DDXJyRdO45vvQQfQzo-ZQE0SrXaERLVwO2ifGVYleh0NdAf7hBiBA4bsvcud7_e-pd8SwlHcbmDpSfZD7jQfJmb6SOExhh7HLmhKMyhMKYe2_XvnZAswix2nf5OdJtm3R2E-0aZdTM1vcwInFUubFhwQDrPROYMBh388qI5zzJXAl_R42elzrsYIXN3SQVuBOvYewRgMtpsAcRBxUdFktniANBKO3c0SODAuyGXYa7ieXzVLq0JFRc7Bm42DfARf5NoVqR7qwumTYm6gbrbVgAgJFAG0_XeiO9dZA1q-QtY6KmufLAaduLy_wnkmSZCyAyjJ2Rhrsm7YsROhvUL5V9k0kaZaPr5qmbOEaVOXjO_euyhW-dIVb6GBniUtZMVHkdSmlRdZK24ofEUlMDlVmbrZqnjrpYK_dJIf6XrAbHpLSgqYaYlqxtGBPIe4StJl_I9A_2AzGbsMxc",
+    "price": 38800,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "종근당건강 프로메가 알티지 오메가3 듀얼, 60정, 4개",
+    "url": "https://link.coupang.com/a/fpyvfAXwd2",
+    "brand": "종근당건강",
+    "form": "캡슐",
+    "src": "list:rTG 오메가3"
+   }
+  ],
+  "order": "fixed",
+  "guide": "omega3",
+  "og": [
+   "장바구니 들기가 버거워졌다면",
+   "오메가3 EPA·DHA 함량 확인"
+  ],
+  "rule": {
+   "queries": [
+    "알티지 오메가3 1200mg",
+    "고함량 오메가3 EPA DHA",
+    "rTG 오메가3 EPA DHA 1000mg",
+    "오메가3 EPA DHA 900mg"
+   ],
+   "all": [],
+   "any": [
+    "EPA|rTG|알티지"
+   ],
+   "not": "세트|어린|키즈|주니어|칠드런|children|강아지|반려|고양이|크릴|비타민D|루테인|마그네슘|멀티|종합|아마인|아마씨|들기름|식물성|미세조류|조류|젤리|구미|츄어블|액상|coq|코엔자임|리졸브|pqq"
+  }
  }
 }
