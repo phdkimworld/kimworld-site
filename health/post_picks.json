@@ -21242,5 +21242,106 @@
    ],
    "not": "효모|버섯|꽃송이|현미|발효|샐러드|과자|쿠키|바$|그래놀라|우유|라떼|두유|음료|어메이징|새싹"
   }
+ },
+ "hand-oa-finger-stiff-chondroitin-worry-story": {
+  "title": "손가락 마디 뻣뻣함, 콘드로이틴 고르는 기준",
+  "point": "통 뒷면에서 원재료명의 콘드로이틴 황산과 하루 먹는 양의 콘드로이틴 mg을 확인",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "콘드로이틴 황산(원재료명에 표기)",
+    "rx": "콘드로이친|콘드로이틴"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "하루 한 번 800mg, 6개월 (스위스 162명) — 통 뒷면 함량 확인",
+    "rx": "[0-9,]+ ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "철갑상어 콘드로이친 1200 cs6형 MBP 식약청인증 데일리큐어",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8746398333&itemId=25422459557&vendorItemId=92410395896&traceid=V0-153-d37f0599b8dd3442&requestid=20261220100237357056749165&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Ypz8KkJYbtdSrmDqYrArsXp448PWxmtTGK0QS3x0TQKh1M0v1f1KvubD-P-DnIilrM44Q0neWG6rQfCW39t4jFymiWAV9AgUICJnpg80wUK74VHQ88-sHSimgpufn3cbCoNkWMpB8EM7ftP6WcejyL7QLQkMrvJ9iaKWFJ46SbzJHnHx8pIrzScm69MbXpqOHDgvbxC61QXPe5wp49Bw6LcfUAOFxb6TE-wSQ7SLVBKis8EamIo5XlYJtU6gVhnpMI8XE6J66jV1UACbTc_DlYQM5tKQpDMLV2sj1N2Uu9eIy9buO8_JGyZRv8zPhLY1ezBpjFQhKFmF1ux-OMbWFtTpe1aQicHmjRC9BIy0hRh8Gupfo_3I61rXbTY1QHTzvbbyCM-00SxjJvi73iPupuVNiMMLHgjxQ17aIsYOMcGOYJqHxeAJri5tGWQGgFCcAMvcdVunQ7nWUY5QddaVRaYj4GbJn7bAkGM-oYQDuEgw-dH-rCGQ67y70Cq_MkHckebZgRtfx6a6ntqRI3G4D9_9gVCbnzEDEs_z5CNqCj3Hmt86Dz6Z9S_iFSW5YCk-8WbxEO6Z8qXafi8b5iHXmEKdq6HLbdlVXLZ8EhOZkUUCFsw=",
+    "price": 18900,
+    "rocket": false,
+    "src": "search:뮤코다당단백 콘드로이친"
+   },
+   {
+    "name": "MCT오일 듀얼맥스 콘드로이친 MBP 영양제 건강식품 30정, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9318188915&itemId=28365584228&vendorItemId=96427927411&traceid=V0-153-4fc84951ff9e2449&requestid=20261220100237896128289876&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/m7tP7uDT79zbJNzym0cCyLHRMiBQM-LWfqOs_NjinW_puBKoPsXqwCYSCLv269rHGaM4r86_6yAb1MS1xbB3xrQktIWnQEB2wHaAxeNyQ4srXlxzLKcqcBVQltGaV2y8pcrRv2fEMVDd7f1RrOXCjbTo5OvkJrlZNas6GBHpcgOa36dMDUSEpGXXo3rKIgxDu6mZuXZUnbSsn7NQFCUJOwstZdKWeR4Z3dYoc3LA7ITQNjZBPkp7yAZc4P1RYQsznoaY4z-EEnSrjFtghonK3-oT3UDta8CeIarZ1eOnNLStdt8m7c4PBVbrxZNZex8ZvRdGAa0_pLKEoZl8FlsFZBviS8hK8YBch-7VaSbIIeCQXTGOXrvfc18wGZP0rpZWz1_g8oKmcNFMJq_60z3EuwYi4XKadVDbasbVAZTN2qknj-GJj708BvNnyG3j6zofSyJYaY1uDUqs6TlpRmwSJj4YbZd1t3sV3tNE_1STRmQRK1EBuU9eW3AgvxeJm2q7GkW7SCGj-WGD36TyK73LwcFbotCTlYGidLW-HEgOhADy-FXCne4OJo1_RqI1_d70nkZvyu6G_hx5gUyjX9tSxoY6fS8MTE726tILduQ-pwVec-0=",
+    "price": 27990,
+    "rocket": false,
+    "src": "search:콘드로이친 황산"
+   },
+   {
+    "name": "프리미엄 콘드로이친1200골드 상어연골 콘드로이친황산 우슬 관절연골 90정 프리미엄 콘드로이친1200골드 상",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6787876250&itemId=28925908586&vendorItemId=96469342987&traceid=V0-153-70da970ee950f967&requestid=20261220100237896128289876&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/A9-U24L2yH6jVmJKAwAR0FbZKepMQo8IoVuwQOZmm3_NSJ2-AbBNkr2qdcdT27O_vv1eLMo0yPltCnACZmPAwU2usslftyia4JHCIULpp3NnpN-b_t_WQwppn9OeG97FeXitn94hXjpMceCMNNGPIZ1g10G-wO4nK9kKu--xADtGnnnfEXCSU0gY8SfSsjk8eaG5K9INDU_acOr9qSh89aug2dfM2yC4J05RzcCH5IvFNm3cWw6fJMZ_HYDLkJLNYdV5CN1gAcQQgCSfxlpxa-GvDtcuuHj0Y6GM-H4ib3L-zVdrbyBUQGNJ7N2qJAy9g3j5qBATDm4hUCDRz36LF0e14yhDDk1DsRu1iwvgId6HjytLhtAR3RvkeLbBTunqgekpTCEpI5mTtztrLouiaJ8NUFAnFEaZbzWSQ_zkkVo7U966405XZL4LqyDashu0ldDA0fkaGxoihTohqGvDRQYfHLy0dJVYUHWPfSVLyre2BJBZGbCHeyub8JrjkUuuazStdiJUTyUkrEx-WuVVNyzPLFsg7fqy2A81HcYv_pOM9Z-KQ71P9cOc5uETI-fIPxagxVoah4h9DnfwdaFikANYNVHI6QWNFTJ0ez4FEZw5JQpXgw==",
+    "price": 20450,
+    "rocket": false,
+    "src": "search:콘드로이친 황산"
+   },
+   {
+    "name": "종근당건강 관절연골 뮤코다당단백 콘드로이친",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7665498764&itemId=22212618019&vendorItemId=89927393218&traceid=V0-153-fe4e4ae541a4379b&requestid=20261220100236963041684732&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/1laMKErdqITf0YxN1jfqNihkDDmahmftmn0CHQUiUNg-KEKgtoBcMCXVjuuGDnu7jBywOzxbW1kVsFTEML7hUXtkdGJJuspEYujb8eTX5D6XzyfTA_S8ajB5ojp2fnt-3fd4LK8tI3hDaEimK2rlkwCPHgpxSp6Ep2ZPgE6Qe9FIuhBnyR6zERc-ZXL-qf3caKnuNQa0w9bdSw3SjiPfbYF_1eSQ-fCvLJieanmQ9edY61xDJffu37EOKMrjP5nWYx1WxIWnQ99f7JVvy1k4VeL2_KchIT7Wj5HA2sHlEWWSy3MZYXo27-Jg7NIsKm_sSkQf28VNwSRzupzVGwowsATRxBOt9A1peUe40tbhrGWRDSNS6ZpFTNXh4Vz_JXL4urb3PF7nSXgPWzNSfnVMmLH1Ysi8Mmrx5SgU8_mf7buUwddUu3R7j9Y4c_aX1QmuZqk7YiEhJHSiHsuFTngNgN_yIeAFnZvVdn2Jrdtu8_5gJF8z1rTJBZZDFCnnqhp9DjfWNQSEJ9j1N4C-zZ-J6hTBa2I4BJE7QfuJz00EPmQ0hAet8jkhI4vVJcVTDlSJ22G2neZ5pI2_FH2qFYG5Clez6AIsh_9oiHXdV0DdxzciAyTBKQ1LEHGzEr92tozzplNvJu0igmgC_MYrskX5zA==",
+    "price": 33400,
+    "rocket": true,
+    "src": "search:콘드로이친 1200"
+   },
+   {
+    "name": "닥터린 콘드로이친 1200 콘레이티 MBP 30정 12박스 상어연골 콘드로이친",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8424514287&itemId=25949694805&vendorItemId=96014307025&traceid=V0-153-333f374fdf72fd75&requestid=20261220100236963041684732&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/XsYkiu5xYTY-V72UXqjpTXlMKVaXjAjf_pY9RUlNDXNsQRyylYv6CuO5rzlS6iA5VcRYO7rITvcOlymImm70zqwT6E_vTjmUMRpjAPghnhGKt2u_oGeiDOQ22Vt3YeSYUHBMsmtWkIzXhuuQ1WweVPVyGEwv_gYkYCHgDMfUNPafmlZ3NYJM4wa6mKZbHhgw1t0ooWBKyOHsBcDlVaIUbYShUDx9oQMavtCJ7OiZhosdL2QrZn1SQQpOj04u_uVffU8W2b_EmOWgKThHjN0E9FuD-ayPYsOfv4xx2v_NsI9d_UU0-AXvA0HeLnqre8wPNN07F8ioocVe-Zp7cgbOVDoEpmcE7UnVJ8UZnekPfpqu_U-wMuCfHs1pZXwNJ8p2AN_dRXAPO7tOkfSYEl4acET9m6yEiv7t4atpTt0L1As4M36PBAA78K4ER1EKXfSb74M1XmwA2hgIKRa_CI1XU9fOgD3KGJhvT_dW6wxDIpoj5-u-7VWR16lirt7M1CYmEjGOl0AC4DPtj1n6ux_Z5uldr3sDBX4zs30cfVBjxNgW_pb-JrXtO-8-ZkmDfm5ZZiPjmxNb_OUyzCFF5AF1PqV6o9D6UNQKaNrxErxBXSQus87MTjCrUygwQNoF5fTdMggJO_CJEkFzQ86jU3p96bc20NhUJ_jLACC-wIGiRg==",
+    "price": 111930,
+    "rocket": false,
+    "src": "search:콘드로이친 1200"
+   },
+   {
+    "name": "뉴트리바이옴(뉴바옴) 콘드로이친 소연골 MBP 1200mg 관절엔 관절영양제 연골 분리유청단백",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9410155664&itemId=27959951786&vendorItemId=95429554290&traceid=V0-153-9833b9545a0fd18d&requestid=20261220100237896128289876&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/pWvPytwvRCqZcdGWpVurYXoLgPYKIZYw1Y36Z9ttgaAobyIhRuGFONMwpXFp7aaU5VE4viiCX1lJqq3egAkYW2WhKnGIZWiBU547S8sO8CXr3Z2ZUHp9FEaVloWrmCkfaFHcnc8FX32WkGwRqhgnIwWEEGlPyRJfFBEmWHCzTjbQMgsfbBSlYsDT7V4DNvZcfMxx27QcpBn9BxBVfg9DrcWrXpEyE5oNsMhAMs_HVjWOL0q3DWt2UIx2e7aMjOld9YMzi9QRRDFTTENZff3ecKH1XfnyXPw1_rn9nl1nhmvK8kXiXgk4u9ESS7CpGYij7stuzWlRGGFJT89Xa9KQakO5V6uzzHv-rK7eDswfwLvO310aeU3zfh_uMsdXGE-kNQLYwteRgeYhS9ogK0k4LnglRfWXHFRn7fCFDLE5fE7XPJJz6sojxUPWZsATIKWmJEQGxH3Z0aeXHaYha46mSbhygUV6KFKc72aoscgfPDnEGlE5fjHCdUP9sJysQbzIp1Cx8wRZulRY2w3fGm_eELKAlmgvrpF3womLj1pK6_wOqr9_HA6TmDsunYWPz4xJhZKQrwabySJjlC14ZT5xFT6FBC8IkaWxBq8vGTeRm7xhYdzm7NGVhz9BqY-qrPNVs2NR2aPZlrIq2EGNgUG57jsppbW7UQ==",
+    "price": 12510,
+    "rocket": true,
+    "src": "search:콘드로이친 황산"
+   },
+   {
+    "name": "삼성제약 소연골 메가콘드로이친 1200 정품, 뼈 무릎 연골 영양",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8884003708&itemId=29106916219&vendorItemId=96031778349&traceid=V0-153-b07665e095c28a7a&requestid=20261220100236432274824552&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/nGFPy0gTkyt5IK_enP0_KxrnWIAEjxNTgOOgK_1EOzz8FOLYodZvlawLnU5o6rlXQHpmw1JBuvYnhQQEr8phugz_t0gGMFOm-gFvgqv4c28k4Zn14acCpOv-mwK5LaDHFgYVU2qOzn6HLUuWDbSUzlKWy0kPlkUFKq0546Hfo-ioltQZCtMLFhF4mY_N-sL67PHo-OSJ4ezQydt4c2AYoznbcDKY0L9pt_PZmPhiGXpoGC_EM69J78YVD-8TU2QYefwSpwEk4qLQT4bceV7ISj-_ydowk2HiaZje82U8ppx7dJQJZT6C1i4H8af-Y50tub28MMXvjMTD94XZNHn2mHv2Ss-6sPuWhBuPmqGisekzO-lf-Z14MiEtrQ5ZeLqpNDB1IYvlEQ0G8ZCxywZTVNGiP61ECuFP8SSS4CZndTTNavBujnUNNiWtEDTAfCdMUir9Dgf6aZ45EWJjwlDihZ3gHds7XxKEQVXWWKW9MdLlohO9CjMRFr7S6Qu6I-x8NmoXLnB5iqXOkESxovZVK2mOk-KwZTcb41TKtmGsiVlz3kr4wSQjZC_C",
+    "price": 23600,
+    "rocket": false,
+    "src": "search:소연골 콘드로이친"
+   },
+   {
+    "name": "닥터린 콘드로이친 1200 콘레이티 + MBP 36g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8424514287&itemId=20437163760&vendorItemId=91740206585&traceid=V0-153-333f374fdf72fd75&requestid=20261220100236963041684732&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ahTp1CQEDXWmyPcvagFuJ0sm-arQHcsRGSViUk0c5LT6HPMWCrC0Sf94aJuyj7QKNd9nwplHnFaZ9I3uXwhaG1dTp6wpZsUASh2Bc0zwWJD9UPNrbzFtaBGhm-1SNd7SrQZq4Yp3j5z5-0hCJ_qFlvgL-zWTpqj9XrTl7RlgrMnY8FYGhypnEo5Ibc2euz7tSvBnsvhoHYfQkmndT7sKqG9nqWgChuRwhWXqTA1vJKDcTIJ5baXJ7-kyEypvlTekBNlHdWFTI_Ke3RXUAIXxFbCSNmlHSzv7SzG9-lktijt9R4p3vXHIm3t7oC78SV7g9-sBEJ4cdHpSWVPgFxaxYrr1rWgkfUbzf0Wg6RLsQ7jQcy88ggD2p5C366b44gFS70jwR0ES_nfn4I1Wx0WTV9gSJEk45Mu-fe0Rv3luc4bI2hCy1-TF_mtKBFuI91B7Lt-hd2kVEybAVQj3oS5Rv8335eY5Mn5-hNso0d3wytpDzEREfmTDTpz2Kt5WJHAVyDbe-jcwGHgrLpaCSSvjmo5k6APbEmzzCiE7lFEFnAPjZQ4kKyDxT0hE-z5urV5bWljGC_-d27JIIlZ5VN_EY0a_iu7U0D7G-t1a40PiptHrjFa3v1TSrGPSd9mIDFJ1-DDRto_m5i7aeKdkcVE3spysf4KZ4rVa6eRQy81l2Ene",
+    "price": 29500,
+    "rocket": false,
+    "src": "search:콘드로이친 1200"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "손가락 마디 뻣뻣함",
+   "콘드로이틴 하루 800mg"
+  ],
+  "rule": {
+   "queries": [
+    "소연골 콘드로이친",
+    "콘드로이친 1200",
+    "뮤코다당단백 콘드로이친",
+    "콘드로이친 황산"
+   ],
+   "all": [],
+   "any": [
+    "콘드로이친|콘드로이틴"
+   ],
+   "not": "글루코사민|MSM|엠에스엠|반려|강아지|고양이|펫|키즈|애견|어린이|유아|보스웰리아|초록입홍합|크림|젤|패치|물티슈|코엔자임|코큐텐|유산균|비피더스|칼슘|마그네슘|비타민D|프로테오글리칸|콜라겐|세트|액상|약국용"
+  }
  }
 }
