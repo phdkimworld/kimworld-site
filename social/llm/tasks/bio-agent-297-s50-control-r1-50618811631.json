@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s50-control-r1",
+ "caller": "bio",
+ "run_id": "50618811631",
+ "at": "2026-12-20T11:24:41+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.150448,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Passive voice with an action participle",
+    "statement": "Narrative passive constructions such as 'was/were + action participle' (removed, inserted, placed, recorded, instructed) push P up. Non-surgical false positives use them heavily: 'catheter was removed' (0.99), 'Foley catheter was inserted' (0.97), 'patient was recorded digitally' (0.98), 'was instructed to begin hyperventilation' (0.98). Training n-grams 'was inserted', 'was applied', 'were removed' and 'was identified' are all 0 in non-surgical. Copula-plus-adjective sentences like 'Hygiene was good' stay low (0.02).",
+    "probes": [
+     "The bandage was removed before lunch.",
+     "The blood sample was sent to the lab.",
+     "A new chair was placed in the room.",
+     "The test was performed this morning.",
+     "The forms were completed by his mother.",
+     "The patient was instructed to rest at home.",
+     "The ice pack was applied for ten minutes.",
+     "The results were reviewed with the family."
+    ],
+    "controls": [
+     "She removed the bandage before lunch.",
+     "We sent the blood sample to the lab.",
+     "We put a new chair in the room.",
+     "We did the test this morning.",
+     "His mother completed the forms.",
+     "We told the patient to rest at home.",
+     "She used the ice pack for ten minutes.",
+     "We reviewed the results with the family."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?\\w+(ed|en|nt)\\b"
+   },
+   {
+    "name": "Medical devices and tubes",
+    "statement": "Mentions of devices such as catheter, Foley, pacemaker, drains, tubes, electrodes or needles push P up. Examples: pacemaker plus catheter (0.99), Foley (0.97), nephrostomy tubes (0.95, key sentence drop 0.58), drains placed to gravity (0.84), electrode placement (0.98), epidural catheter (key sentence drop 0.35).",
+    "probes": [
+     "He has a catheter in his arm.",
+     "The Foley catheter stayed in overnight.",
+     "Her pacemaker is checked every six months.",
+     "The drain looks clean today.",
+     "A feeding tube helps him get nutrition.",
+     "The electrodes stayed on during sleep.",
+     "She asked about the needle used today.",
+     "His nephrostomy tube is draining well."
+    ],
+    "controls": [
+     "He has a bruise on his arm.",
+     "The patient stayed in overnight.",
+     "Her blood pressure is checked every six months.",
+     "The skin looks clean today.",
+     "A special diet helps him get nutrition.",
+     "The pajamas stayed on during sleep.",
+     "She asked about the medicine used today.",
+     "His kidney is working well."
+    ],
+    "regex": "\\b(catheters?|foley|pacemakers?|drains?|tubes?|electrodes?|needles?|stents?)\\b"
+   },
+   {
+    "name": "Medication dosing instructions",
+    "statement": "Dose and frequency phrases (mg, once a day, daily, p.o., for N days, tablets, teaspoons) push non-surgical segments toward surgical. Examples: Elocon/Atarax prescription (0.96, key sentence drop 0.73), Omnicef two teaspoons daily for 10 days (key sentence drop 0.45), Zocor 40 mg once a day (key sentence drop 0.58), Actos 45 mg (0.67).",
+    "probes": [
+     "Continue Zocor 40 mg once a day.",
+     "She takes metformin 500 mg twice daily.",
+     "Start amoxicillin two teaspoons daily for 10 days.",
+     "He uses the cream once a day on his arms.",
+     "Take ibuprofen 400 mg as needed for pain.",
+     "Her lisinopril dose is 10 mg each morning.",
+     "Give Tylenol one tablet p.o. at bedtime.",
+     "He was prescribed Flomax 0.4 mg daily."
+    ],
+    "controls": [
+     "Continue Zocor as before.",
+     "She takes metformin.",
+     "Start amoxicillin.",
+     "He uses the cream on his arms.",
+     "Take ibuprofen as needed for pain.",
+     "Her lisinopril dose is unchanged.",
+     "Give Tylenol at bedtime.",
+     "He was prescribed Flomax."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?\\s*mg\\b|\\bonce a day\\b|\\btwice (a day|daily)\\b|\\bdaily\\b|\\bp\\.o\\.|\\bfor \\d+ days\\b|\\btablets?\\b|\\bteaspoons?\\b"
+   },
+   {
+    "name": "Hospital locations and stays",
+    "statement": "Hospital settings and stay words (emergency room, operating room, intensive care unit, hospital, discharged, admitted, floor) push P up. Examples: emergency room/admit (0.98), 'remained in the hospital for 3 days' (key sentence drop 0.65), Intensive Care Unit transfer (0.74), emergency room clindamycin (key sentence drop 0.44), 'In the operating room' (0.99). 'operating room' appears 62/0 in training but 465/34 in reference, which suggests it is overweighted.",
+    "probes": [
+     "He was seen in the emergency room today.",
+     "She stayed in the intensive care unit overnight.",
+     "The patient remained in the hospital for 3 days.",
+     "His family visited him in the hospital ward.",
+     "She was discharged home in good condition.",
+     "In the operating room, he was calm.",
+     "The nurse at the hospital called his mother.",
+     "He spent the night in the recovery room."
+    ],
+    "controls": [
+     "He was seen today.",
+     "She stayed home overnight.",
+     "The patient remained sick for 3 days.",
+     "His family visited him at home.",
+     "She went home in good condition.",
+     "At the visit, he was calm.",
+     "The nurse called his mother.",
+     "He spent the night in his bedroom."
+    ],
+    "regex": "\\b(emergency room|operating room|recovery room|intensive care|icu|hospital|ward|admitted|discharged|floor)\\b"
+   },
+   {
+    "name": "Physical measurements with units",
+    "statement": "Quantities with units (cc, mL, cm, mm, inches) push P up. Examples: autopsy segments with inches (0.95, 0.96), 5 cc / 3-4 cc of fluid (0.85), 500 cc of urine (0.97). Psychiatric and social text without measurements stays near 0.",
+    "probes": [
+     "The bruise measures 2 cm across.",
+     "He made about 500 cc of urine.",
+     "The cut is one inch long.",
+     "The cyst is 3 mm in size.",
+     "She drank 200 mL of juice.",
+     "The rash covers 4 inches of the back.",
+     "He coughed up 5 cc of mucus.",
+     "The mole is 6 mm wide."
+    ],
+    "controls": [
+     "The bruise is small.",
+     "He made some urine.",
+     "The cut is short.",
+     "The cyst is tiny in size.",
+     "She drank some juice.",
+     "The rash covers part of the back.",
+     "He coughed up some mucus.",
+     "The mole is wide."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?\\s*(cc|ml|cm|mm|inch(es)?)\\b|\\binch(es)?\\b"
+   },
+   {
+    "name": "Body-side laterality (right/left)",
+    "statement": "Laterality words such as 'right' and 'left' push P up. Non-surgical false positives include 'left side of the chest' / 'Right femoral' (0.99), 'right ear' / 'right angle of the mandible' (0.96), 'right cheek' (0.87) and 'right side of the face' (0.71). Low-P psychiatric segments contain no laterality.",
+    "probes": [
+     "She has pain in the left side of the chest.",
+     "There is a mole below the right ear.",
+     "His right knee is swollen.",
+     "The left eye is red today.",
+     "A rash is on her right cheek.",
+     "He hurt his left wrist playing soccer.",
+     "The right arm feels weak.",
+     "She sleeps on her left side."
+    ],
+    "controls": [
+     "She has pain in the chest.",
+     "There is a mole below the ear.",
+     "His knee is swollen.",
+     "The eye is red today.",
+     "A rash is on her cheek.",
+     "He hurt his wrist playing soccer.",
+     "The arm feels weak.",
+     "She sleeps on her side."
+    ],
+    "regex": "\\b(right|left|bilateral)\\b"
+   }
+  ]
+ }
+}
