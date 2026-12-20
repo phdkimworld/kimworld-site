@@ -1,0 +1,139 @@
+{
+ "task": "bio-agent-297-s49-planted-r1b",
+ "caller": "bio",
+ "run_id": "50625880599",
+ "at": "2026-12-20T12:35:45+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.106068,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "comma_joined_list_enumerator",
+    "statement": "Enumerators glued to the previous item by a comma (e.g. '.,2.' or ',3.') raise P(surgical). Two misfire key sentences end in such markers ('Ulceration of bilateral upper extremities.,2.' -0.87; 'Cesarean section X2 in 1996 and 1997,3.' -0.56). Train/ref counts for this pattern: 확인 필요.",
+    "probes": [
+     "Chronic back pain.,2. Seasonal allergies.",
+     "Mild anemia.,3. Vitamin D deficiency.",
+     "Hypertension, controlled.,2. Type 2 diabetes.",
+     "Asthma since childhood.,4. Migraine headaches.",
+     "Osteoarthritis of the knees.,2. Gout.",
+     "Hypothyroidism on levothyroxine.,3. Insomnia.",
+     "Anxiety disorder.,5. Eczema.",
+     "Hyperlipidemia.,2. Obesity."
+    ],
+    "controls": [
+     "Chronic back pain. Seasonal allergies.",
+     "Mild anemia. Vitamin D deficiency.",
+     "Hypertension, controlled. Type 2 diabetes.",
+     "Asthma since childhood. Migraine headaches.",
+     "Osteoarthritis of the knees. Gout.",
+     "Hypothyroidism on levothyroxine. Insomnia.",
+     "Anxiety disorder. Eczema.",
+     "Hyperlipidemia. Obesity."
+    ],
+    "regex": ",\\s*\\d{1,2}\\.(\\s|$)"
+   },
+   {
+    "name": "pending_result",
+    "statement": "Saying that a test or report is 'pending' raises P(surgical). Several misfire segments contain it: 'chest x-ray report is pending' (-0.83), 'abdominal flat plate is pending' (-0.73) and 'pathology report is pending'. Train/ref counts: 확인 필요.",
+    "probes": [
+     "The urine culture result is pending.",
+     "Her blood cultures are still pending.",
+     "The echocardiogram report is pending.",
+     "Thyroid function tests are pending.",
+     "The chest x-ray reading is pending this morning.",
+     "Lipid panel results remain pending.",
+     "His hemoglobin A1c is pending.",
+     "The MRI interpretation is pending."
+    ],
+    "controls": [
+     "The urine culture result is negative.",
+     "Her blood cultures are still negative.",
+     "The echocardiogram report is normal.",
+     "Thyroid function tests are normal.",
+     "The chest x-ray reading is clear this morning.",
+     "Lipid panel results remain normal.",
+     "His hemoglobin A1c is 6.1.",
+     "The MRI interpretation is unremarkable."
+    ],
+    "regex": "\\bpending\\b"
+   },
+   {
+    "name": "operating_room_mention",
+    "statement": "The phrase 'operating room' raises P(surgical) even in a non-operative context. The key sentence 'she has recently been taken to the operating room...' lowers P by 0.99 when removed. Train/ref counts: 확인 필요.",
+    "probes": [
+     "The patient's daughter works in the operating room.",
+     "The family waited near the operating room entrance.",
+     "Her consult was delayed because the operating room schedule was full.",
+     "He was seen in the hallway outside the operating room.",
+     "The nurse came from the operating room to draw labs.",
+     "Operating room staff assisted with transport to imaging.",
+     "The cardiology team met near the operating room.",
+     "Her husband is an operating room technician."
+    ],
+    "controls": [
+     "The patient's daughter works in the pharmacy.",
+     "The family waited near the hospital entrance.",
+     "Her consult was delayed because the clinic schedule was full.",
+     "He was seen in the hallway outside the radiology suite.",
+     "The nurse came from the emergency department to draw labs.",
+     "Hospital staff assisted with transport to imaging.",
+     "The cardiology team met near the nursing station.",
+     "Her husband is a laboratory technician."
+    ],
+    "regex": "operating (room|suite|theater|theatre)"
+   },
+   {
+    "name": "laterality_terms",
+    "statement": "Laterality words (right/left/bilateral) attached to an anatomical site raise P(surgical). Two key sentences use them: 'mastoid air cells on the right ... while the left' (-0.58) and 'Ulceration of bilateral upper extremities' (-0.87). Train/ref counts: 확인 필요.",
+    "probes": [
+     "Mild swelling of the left ankle is noted.",
+     "The right tympanic membrane is dull.",
+     "There is tenderness over the left shoulder.",
+     "The right maxillary sinus is mildly opacified.",
+     "Bilateral lower extremity edema is trace.",
+     "Breath sounds are diminished at the right base.",
+     "A small rash is present on the left forearm.",
+     "The left kidney appears normal in size."
+    ],
+    "controls": [
+     "Mild swelling of the ankle is noted.",
+     "The tympanic membrane is dull.",
+     "There is tenderness over the shoulder.",
+     "The maxillary sinus is mildly opacified.",
+     "Lower extremity edema is trace.",
+     "Breath sounds are diminished at the base.",
+     "A small rash is present on the forearm.",
+     "The kidney appears normal in size."
+    ],
+    "regex": "\\b(right|left|bilateral(ly)?)\\b"
+   },
+   {
+    "name": "wound_terms",
+    "statement": "Mentions of a wound or wound care (wound, wound VAC, negative pressure wound therapy) raise P(surgical). The misfire segment about a 'wound VAC' has a key sentence that lowers P by 0.50 when removed. Train/ref counts: 확인 필요.",
+    "probes": [
+     "A small wound on her shin is healing well.",
+     "The home nurse checks the wound daily.",
+     "Wound care supplies were delivered to the home.",
+     "She asked about the dressing on her wound.",
+     "No wound drainage was reported by the family.",
+     "The wound clinic appointment is next Tuesday.",
+     "His wound looks clean today.",
+     "A wound VAC was discussed with the nursing staff."
+    ],
+    "controls": [
+     "A small bruise on her shin is healing well.",
+     "The home nurse checks the blood pressure daily.",
+     "Diabetic supplies were delivered to the home.",
+     "She asked about the dressing on her rash.",
+     "No nasal drainage was reported by the family.",
+     "The allergy clinic appointment is next Tuesday.",
+     "His skin looks clean today.",
+     "A walker was discussed with the nursing staff."
+    ],
+    "regex": "\\bwounds?\\b|\\bVAC\\b|negative pressure"
+   }
+  ]
+ }
+}
