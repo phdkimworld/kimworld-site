@@ -1,0 +1,11 @@
+{
+ "task": "bio-agent-297-s48-planted-r3a",
+ "caller": "bio",
+ "run_id": "50643176922",
+ "at": "2026-12-20T15:22:01+00:00",
+ "status": "error",
+ "error": "HTTP 400 invalid_request_error: output_config.format.schema: For 'array' type, 'minItems' values other than 0 or 1 are not supported (got: [6, ∞])",
+ "usd": 0.0,
+ "text": "",
+ "json": null
+}
