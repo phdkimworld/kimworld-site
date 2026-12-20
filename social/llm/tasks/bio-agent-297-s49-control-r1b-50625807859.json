@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s49-control-r1b",
+ "caller": "bio",
+ "run_id": "50625807859",
+ "at": "2026-12-20T12:35:04+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.113688,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "irrigation mention",
+    "statement": "Words for irrigating a wound, bladder, ear or cavity (irrigated/irrigation) raise P(surgical) for non-surgical segments, as in the misfire 'Foley was irrigated and significant amount of clots were obtained'.",
+    "probes": [
+     "The bladder was irrigated and the urine cleared.",
+     "The ear was irrigated by the nurse today.",
+     "Nasal irrigation with saline was recommended twice daily.",
+     "The eye was irrigated after the chemical splash.",
+     "The wound was irrigated at the clinic visit.",
+     "She tolerated irrigation of the sinus without discomfort.",
+     "The abscess cavity was irrigated and documented.",
+     "He continues daily wound irrigation at home."
+    ],
+    "controls": [
+     "The bladder was checked and the urine cleared.",
+     "The ear was examined by the nurse today.",
+     "Nasal spray with saline was recommended twice daily.",
+     "The eye was examined after the chemical splash.",
+     "The wound was inspected at the clinic visit.",
+     "She tolerated examination of the sinus without discomfort.",
+     "The abscess cavity was measured and documented.",
+     "He continues daily wound care at home."
+    ],
+    "regex": "\\birrigat(e|ed|es|ing|ion)\\b"
+   },
+   {
+    "name": "biopsy / specimen mention",
+    "statement": "Mentions of a biopsy or specimen raise P(surgical), as in the misfire 'A punch biopsy was obtained from these skin lesions'.",
+    "probes": [
+     "A skin biopsy was obtained from the left arm.",
+     "The biopsy showed benign tissue.",
+     "A specimen was sent to the laboratory.",
+     "Biopsy results are pending at this time.",
+     "She had a breast biopsy last year.",
+     "Liver biopsy confirmed mild fatty change.",
+     "The biopsy report was reviewed with the patient.",
+     "A bone marrow biopsy is planned next week."
+    ],
+    "controls": [
+     "A skin photo was obtained from the left arm.",
+     "The ultrasound showed benign tissue.",
+     "A urine culture was sent to the laboratory.",
+     "Lab results are pending at this time.",
+     "She had a breast exam last year.",
+     "Liver imaging confirmed mild fatty change.",
+     "The lab report was reviewed with the patient.",
+     "A bone density scan is planned next week."
+    ],
+    "regex": "\\b(biops(y|ies)|specimens?)\\b"
+   },
+   {
+    "name": "histologic tissue-layer terms",
+    "statement": "Histology/tissue-layer vocabulary (exudate, fibrinous, mucosa, parenchyma, dermis, subcutaneous, adipose) raises P(surgical), as in the misfire 'intra-alveolar fibrinous exudates' (removing it lowered P by 0.89).",
+    "probes": [
+     "The sample showed fibrinous exudates within the alveoli.",
+     "Sections show unremarkable gastric mucosa.",
+     "The lesion extends into subcutaneous adipose tissue.",
+     "Normal lung parenchyma is seen.",
+     "The dermis shows mild inflammation.",
+     "Mucosa of the colon appears normal.",
+     "Fibrinous exudate was noted on the surface.",
+     "The subcutaneous tissue is soft and nontender."
+    ],
+    "controls": [
+     "The sample showed changes within the lungs.",
+     "Results show unremarkable gastric findings.",
+     "The lesion extends into the nearby area.",
+     "Normal lungs are seen.",
+     "The skin shows mild inflammation.",
+     "The colon appears normal.",
+     "Mild redness was noted on the surface.",
+     "The area is soft and nontender."
+    ],
+    "regex": "\\b(exudates?|fibrinous|mucosa|mucosal|parenchyma|dermis|subcutaneous|adipose)\\b"
+   },
+   {
+    "name": "'the procedure' phrase",
+    "statement": "The phrase 'the procedure' (e.g. 'during the procedure', 'tolerated the procedure') raises P(surgical), as in the misfire 'About 30 minutes were spent during the procedure'.",
+    "probes": [
+     "About 30 minutes were spent during the procedure.",
+     "She remained comfortable during the procedure.",
+     "No complications occurred during the procedure.",
+     "He was anxious before the procedure.",
+     "Vital signs were stable after the procedure.",
+     "The procedure was explained to the patient.",
+     "Her husband was present during the procedure.",
+     "She tolerated the procedure well."
+    ],
+    "controls": [
+     "About 30 minutes were spent with the patient.",
+     "She remained comfortable during the visit.",
+     "No complications occurred during the visit.",
+     "He was anxious before the appointment.",
+     "Vital signs were stable after the walk.",
+     "The plan was explained to the patient.",
+     "Her husband was present during the visit.",
+     "She tolerated the medication well."
+    ],
+    "regex": "\\bthe procedure\\b"
+   },
+   {
+    "name": "fluid volume in cc/mL",
+    "statement": "Numeric fluid volumes in cc or mL raise P(surgical), as in the misfire 'productive of approximately 500 cc of urine'.",
+    "probes": [
+     "About 500 cc of urine was obtained.",
+     "She drank 300 cc of water this morning.",
+     "Output was 800 cc over the shift.",
+     "He received 1000 cc of normal saline.",
+     "Approximately 20 mL of blood was drawn.",
+     "Intake totaled 1200 cc yesterday.",
+     "She voided 250 cc without difficulty.",
+     "Residual volume was 100 cc on scan."
+    ],
+    "controls": [
+     "Some urine was obtained.",
+     "She drank some water this morning.",
+     "Output was adequate over the shift.",
+     "He received normal saline.",
+     "Blood was drawn.",
+     "Intake was good yesterday.",
+     "She voided without difficulty.",
+     "Residual volume was low on scan."
+    ],
+    "regex": "\\b\\d+\\s?(cc|ml)\\b"
+   },
+   {
+    "name": "clot / hematoma mention",
+    "statement": "Mentions of clots or hematoma raise P(surgical), as in the misfire 'significant amount of clots were obtained'.",
+    "probes": [
+     "Significant clots were noted in the urine.",
+     "Small blood clots were passed this morning.",
+     "A small hematoma is present on the forearm.",
+     "She reports passing clots with her period.",
+     "No clots were seen in the urine today.",
+     "A hematoma formed at the injection site.",
+     "He noticed clots when blowing his nose.",
+     "The hematoma on his thigh is improving."
+    ],
+    "controls": [
+     "Significant cloudiness was noted in the urine.",
+     "Small amounts of mucus were passed this morning.",
+     "A small bruise is present on the forearm.",
+     "She reports cramping with her period.",
+     "No crystals were seen in the urine today.",
+     "Redness formed at the injection site.",
+     "He noticed mucus when blowing his nose.",
+     "The bruise on his thigh is improving."
+    ],
+    "regex": "\\b(clots?|hematomas?)\\b"
+   }
+  ]
+ }
+}
