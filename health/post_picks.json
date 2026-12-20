@@ -22592,5 +22592,82 @@
    "not": "사과|당근|ABC|오렌지|레몬|분말|가루|정"
   },
   "q": "혈압"
+ },
+ "liver-enzyme-high-years-vite-worry-story": {
+  "title": "간 수치 몇 년째 걱정",
+  "point": "비타민E 하루 800IU",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "먹는 비타민E 단일 제품",
+    "rx": "비타민 ?E|토코페롤"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "비타민E 하루 800IU, 96주 (미국 지방간염 84명)",
+    "rx": "[0-9,]+ ?(IU|iu)"
+   }
+  ],
+  "items": [
+   {
+    "name": "스완슨 비타민 E 400IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878792&itemId=13412176&vendorItemId=3272319048&traceid=V0-153-cd7098fa225807ba&requestid=20261221020646727030745825&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/RJPgibBGqDSrVzhCRMn0fhN-3wI_0E-B2hjRo_Oj8z1ITjBSKviZC_OFn-4QfxzD_Aj0Jy6zPtGszggAFy3A28QhbxvMklqNfrj9F_JGg0JPJ2yWN5KWfLAsOJrCRJAbfopyUs70PIUT-wWH86YiUEqx1zJO5kxM3CK8Qmz00PQyX2moCTlukAssCFi5xTl3nQlgfu3EuXtgiD3lo4Rgv0bsddFQTiJzAUTVGyrxJs6XQNuO0QRdWCJVif6k4jwzrqFi6inJp96hGS2UrC-HvRj7UCNIoVcfGZ0rMbeoiIH6ukWw1MIRXvgzrLQagDhQRMOebmYAAZEDUZR1grFoAL_eGwyticmEvGT33tVoRsL7dPziA0BLtia-gUAVEP-YDydOykIio3GavPxIW20crI5Cg1KjiK5pGVIhIkYWyp1Th5MxO4ZUc8hPGiCBSC8YvJ4YaRS2a2ubmRy1xZiX4CGwg_CvlWTm79PL01KzK8DqRk2S5lcN3i1YBQOkYjdmC2usk4kV8zpLsfb8IQVCp9xj72tNP0e8Qii9PlrXvkvoiNmHNJIM-g==",
+    "price": 9210,
+    "rocket": false,
+    "src": "search:비타민E 400IU"
+   },
+   {
+    "name": "스완슨 내추럴 비타민 E 400IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878792&itemId=20595459581&vendorItemId=93403433868&traceid=V0-153-cd7098fa225807ba&requestid=20261221020646727030745825&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/LNh6MzLppZ5X7B01LJl7k3PSWjdxopG26PyaLzdFDknatayxDbrj6AmmfIkZ6yPqZqRsbwWx4lrczM90VFyH4ijfLzCBBLBYtLwxppASFeKb_SE2BEudFzj3n4-ZpeBS6Ubvps6hTi63sl6MueVUzVqamyPdokow5x3C2gFxiHOxOEsSQqdYMwpFtEtklPM89xcmKi5Qc_CkcVNm2pQbk6KJfo12S3h6CLc4SRkyVyptvnqANNDticW_MhaZhBsJDYAbByr94NTYmVDAjpgIV7dd_TCOQMOfv46Tc0a0d8b6Vmzb458FF5S01_IkeL5bjPTLIDRfuRcXmb_xn-zsaFRRLpacOdiLJoZoHujt-R7L7O74hJzNOES4hrpoPDboE3DCUfJY9vc5LYDf2-bb3noh8zSqH_IED6iV8KPPl9OplSwJyWUtgpuAzRJPVLBfF6iAQ6GRq3QLpEZmPuqDnQnA2Dh7yE-p5UCPdBdtfKoABKBQD8DqlJtrWaf5ieA9E8L_7OaHJ411OD3m45OU0Wcu6YXWiLDRXqnbqWGmzIrmFnS6Bjcq",
+    "price": 31400,
+    "rocket": false,
+    "src": "search:비타민E 400IU"
+   },
+   {
+    "name": "웨버네추럴스 비타민E 천연 토코페롤 400 IU+정품보증서 BC#1341350 캐나다 직배송",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1870712164&itemId=3179502142&vendorItemId=71166966398&traceid=V0-153-37d22f6010b4f1d5&requestid=20261221020648858147744568&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/A1jw0pRsUz14Ib0GA5l8d93MYt7r5czs8VmGtVeS4EFbL4C2C9thTJxfxfeJlJEtnVRnbxcdcx9norWoEO_bgQxhPh9_Go4AM9i-7eD0qClA8_kLII1L8cqLILnPv2cPZGXfiTwmZChfpzU2gDM6vHV-D1g2AZXN9uo9DDDkhxWFtBG9hjmyhXKEL6upxMhY8K1NGXYM7z_LGO08EDfsMugHXwoC7gtyULUwQHNkDk6XmZ8rvZ6uZn8jvuLSQr8PlymqWxU3f1wqqNbwNqSpUACvCMmzdb0NupNA5FtSfILvISN8pHZ9IJBKBQd3d_c4v13PPBQgCrvTwDdda-7FidOpwUsE5DIb87pWv-sF7RTzogmzLHE9yNY0MbdbqIhGLmH-4qzmbATXSw0mjr2WEeseM2CB5OFNZieBoQ-3RtdM1yLWaVd87QZnJheVIy282DI7CGULLIHS3OGMtbNAVm_xAx9c2NzffTb6pkY1xJdJFxOjF2sI2ykc3mumHK_tXvF5NOoFI8XMS2IRcR-JufD6BWuL36WsebUqZGrsCVp0WtTDEox_A_a8i-v7MaA4zsuMYvN3btk-l8DVBrm3m4l8CD38JdPGC0jPKl4kNHc73fiT3g==",
+    "price": 41990,
+    "rocket": false,
+    "src": "search:비타민E 400IU"
+   },
+   {
+    "name": "솔가 비타민 E 1000IU 믹스드 토코페롤 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1581894311&itemId=2704337012&vendorItemId=91717771516&traceid=V0-153-5966929d82ec8b76&requestid=20261221021104135005140942&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/fn0XWd5H3OyGagHGfub3ZQGxyJrMx9MG-TQiJTKC-IITmNUVSDYizUz25V1BGu7mnaUbfwsWLuVxMutufqkNG-cF6V894F5T5rtbVzpk370t0O0ca37exEkEtjht6ro9lQ57A4yVRGbSBC3eIVXfKj0KeSUnHZsfB7Mut6kDIwKvqhAPHPpYYa141eET8Hwjt41uBGIB5FcHPSAncwEV_77ls59L0gvmRcRhtkm2j2xm1LbGGLGuLHNQvSrgNFZdFLWMYdSAZIznDEAVhpdabiu8s2HnP15emtRPSmul5h4S56m88G4mgxAyLpe3Cxqcmp1G7DcROgvGvK3nmqIuNKd2VCpeG8NPfjP9CG1I-gQQkbhCvmq7dptzwatjaMdaPPUU-s0fZmNOXgY9rjbscReGYjMLhNgiQQw696jY52cL7fZVfBmP3mjr1cKkSj7aoZTVa2IZNy9UsC39QP7wibWg_IzGQS-v5LF12komuuu1-BZEQrHeIfBF6LTbeKC8mT6-L7KweMYd97mKojsdQkpMCTuEN2AGMBibdfS2QS1c1X__GBdkDWcTunUPl4YsGcnVOSCBpghZGQvKxzvoEoaHXK0YzcrBAlvnSfV8MT2_kOY=",
+    "price": 10910,
+    "rocket": false,
+    "src": "search:비타민E"
+   },
+   {
+    "name": "나우푸드 내추럴 E-200 D-알파 토코페릴 소프트젤 글루텐 프리",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8204176223&itemId=1199568&vendorItemId=3191254606&traceid=V0-153-a44113a01097b242&requestid=20261221021104437219953686&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Cx0TOojiLxHeV-5wCy-a-w3lRJ3RlKsYdISfah3pw84JnKFzDGXVseDji8O0B8iCWz761ah0BXH4oKAr9kQ6LJL8l9EPRbzku8FtUhPVn7KrE0iAx-a8q-qGZX0r0QVRgqCRnQ5h4dQOshl-bw_sDHVJ325mgcAvwErRgpRptuBBp__qezNJ8w1zH1ouFxzoDoBg4Yo-aQ3vb_d5VOq5n-eiOalc8JHdD1qrmbf_iJbJxUcJEZgjKDDA1nDhmrYcVo1um4Bt-1_QEqhzeRLY2qrSOZk3XghzxCBx4CyahymDGZFj8Lb9qCljs7BWXHE-2Sg7CrsUHLLKoraGdFbSS6hx7s_Fr4UfVv1BDQrsUptrdgTbw4MSn9h44tz4VUjJKzFkRF1IpRk17xCvSuDRKTQ_MuNceqBD8VR9mlulCTqcrdGQRR3yp9OcmJryVwhYp0IsSSzhw4h7dWQ7i3DVQeENTwHD3KnaJKoC7e7svVOwso_Kfm9AeA46ZtJvG-4bO3YHpLrXr9_QHxxWOu1B_2cd6TEOyQHWC5Qx6jviwHerZzxdQ3Z5",
+    "price": 12770,
+    "rocket": false,
+    "src": "search:비타민E"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "간 수치 몇 년째 걱정",
+   "비타민E 하루 800IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민E 400IU"
+   ],
+   "all": [
+    "비타민"
+   ],
+   "any": [
+    "E|토코페롤"
+   ],
+   "not": "D3|원액|화장품|비누|50ml|10ml|아세테이트|씨밀락"
+  },
+  "q": "간 수치"
  }
 }
