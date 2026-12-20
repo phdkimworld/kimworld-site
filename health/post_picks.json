@@ -21872,5 +21872,81 @@
    ],
    "not": "세트|어린|키즈|주니어|칠드런|children|강아지|반려|고양이|크릴|비타민D|루테인|마그네슘|멀티|종합|아마인|아마씨|들기름|식물성|미세조류|조류|젤리|구미|츄어블|액상|coq|코엔자임|리졸브|pqq"
   }
+ },
+ "eye-wrinkle-deeper-collagen-worry-story": {
+  "title": "눈가 주름이 깊어져 신경 쓰일 때: 콜라겐 펩타이드 고르는 기준",
+  "point": "독일 여성 114명 8주 연구에서 먹은 콜라겐 펩타이드 하루 2.5g 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "콜라겐 펩타이드(가수분해·저분자)",
+    "rx": "펩타이드|가수분해|저분자|peptide"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "콜라겐 펩타이드 하루 2.5g, 8주 (독일 여성 114명)",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "어류유래 저분자 펩타이드 피쉬콜라겐 100% 국내생산가공 셀메이드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=28913401660&vendorItemId=95814238381&traceid=V0-153-0fd9ee54e12ac828&requestid=20261219105159552084333729&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/VbWXmI-PuqB5THrVVeZRYE6IGOMMsyZ6e0ZFZkAb0wDWZ7aiIs3d5tSMMgUH78CntIzbJl-QElNustkVpV9YZooDPk3w1_w_IZmQ4XV2WeGY4hUAp9OG54tIZty2PRXHuNLO-t_WGfXqwchOpUEy8PaK8gbcSJBAjNMI_ztWSDzPTnVpABqZjhKETHq2HKH17G1LIXaBfsWjX_DnOlULHfy7A-YcR6CZirBm64E4HNEyIaK0HA_n1KriZqMmoOZUcWayp4ODV4-rfVQIFjy75mrTHqFK4snnZbDR3-fW33YSRHphHj8KudwLOzmlFtPAZSdLoLU3yvbcwgzgHljH4mFUnwG0wNodk-utyzmEak17-gILLerlvyxdkT_HxNHVpj1k7r2uhTavfOrakwKiDLbI3NoTi8r9BEoC-IQjtzyEB0g-NDZIc-hy4T8IbXUpTMBvOzckTSwZlhELwqSKZ6QHET-Ny0K4Jnei13pGZvXh7rO8hcBP27heXFIwpzsH6PF9WbG70NTINV1AlzJg8p74m4YkWgmX0VO2MYkW7HDYmzaU4MpoEKLBi5R4G0zLpT2E4FQqpjD6wfUoo2ErlqCS5GhG4dB9JkBs7lpgXNJ5NTg=",
+    "price": 55000,
+    "rocket": false,
+    "src": "search:콜라겐 분말"
+   },
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275837&vendorItemId=88757691533&traceid=V0-153-0fd9ee54e12ac828&requestid=20261217235748186282894133&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ujfBO2_P6em6zVPlun_lXyDO4oR_OUY3UH6AX8mk7zmR_a9ntrrZwPZHnsvSrrBxaXFNtCOtN5jQbfNbYzIFmPFKCbj6CGYOqg7lbyGgeUNcuV2QocWvtj0Qf7EyzS0wZ_8ypUISTdce6fCP23O3fGJxjuLQ02G--cwqSFLFyP41mh7RlHe5yWIZL4-AqodPcc0-CVa-ougo9FDJvY56s0n49LTlj4I-xc4WNntfib-NEqcJtyY4n6tlLbLpFc-xJDIhkt4EMc25pWSrh-ynoqNKppBbtVevox2-IhobpPHyF9lvgPIyk3lsSCxYJ3kBzTFqLD5TrlI5xZxCwov_H2Gv6uj2TIBZptX6nAk-HGZPQeb5cqCVQp40pCAXP0h-TfiebqujKdc02dAKH9ZDNlFCJueeqH9TQlLqSL8xDONO8IPOA1MrnbSR4qnDWHmUX2NAb9UMyqm84Tgd_CtSZxv4o-_-kUE1-49bEeHOoKNmsdIGgZ3VL7K5AIHQmVNnqX3zUPj0DTgulrgSYUyUURF3rwzYN-g3j9wKWHJJG_PAdlnBcvI15A==",
+    "price": 28890,
+    "rocket": false,
+    "src": "search:피쉬 콜라겐 펩타이드"
+   },
+   {
+    "name": "스포츠리서치 마린 콜라겐 펩타이드, 340g, 1개",
+    "url": "https://link.coupang.com/a/fdXn4rfZ36",
+    "brand": "스포츠리서치",
+    "form": "파우더",
+    "src": "list:콜라겐"
+   },
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 먹는 콜라겐 분말 가루 60g 2개 654124",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9870954934&itemId=29570005904&vendorItemId=96474699735&traceid=V0-153-7c38b6e8c98aeef2&requestid=20261211154154819076332384&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/a7GId1_vS9GeBI_Ga48KaaYLzKFm5IqzWNjH1CxRQBT3--nfL6rT4IvWrDlDGna3GKIz_HKvFdgLGk30Ssrt3vBUgQDX1sOB796jMfgVhKTCWiz7527SCEHpWbaZkADK0Tk9QimxfcYK-JD2MQjySRN-QzUq2f4-gHJo1fjGzqUPo1f9KFESph_eluKWmra6-XPVuT1QhnrxJZFkTFYOehMuQxpP2mWZGerdzd73tK96JNHY42RnOFuTkqi9bfmfB5sHtt27TmMSQmgRVo9zxUEUWyv4ZfgxWqbRjPT9eQtxfwHOmFJhg-mbcjLNvnzAISyzPUSL9P_UvBRKBPmJMoha0Q4y0sojNA9nTJY39Hw4sejbLc9geceJ5z3XWvRKG3JYOOLg3uePgNO96xWU3mA2ZhG9FJXBSQnBYT_uqWuKSsU96fbSc1XAx6-KuYGhrOn-rMOFVWyvBLiMDLin8MeM8MxGol8F7wSNayrWgwTHHDPwh6Cj8eNh48WrHsWki523_fAgOFaGhT8bnTfF_mlckHAsm4EICkjJTopjGit7e4iJUkY=",
+    "price": 26700,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 분말"
+   },
+   {
+    "name": "아이푸드라이프 퓨어 콜라겐F 피쉬 어린 GPH 저분자펩타이드 분말200g 4통 2249226840 4900011 646008",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9871017411&itemId=29570193492&vendorItemId=96474876035&traceid=V0-153-768d62e8c863dbf3&requestid=20261211154154819076332384&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/X60YXOHGRpMG09uPXx8WPVgo0fiMx5ang4zkdtXOCoKjM8V7sITUIHeCWGkdvkrqeTVF349cPf6Uxhgvyn-GswbbI9aNzHTk3E0iSkoZlNC1L8JG78H6W3OuAGCqtbNkvzv5UQtIRRD--a42E2KAVgWn_pe_n5eS9EgRDpq_LegmxOBveeeMQscRJooiGur0UVGBmZAoivGYpMMHGysmBVPQOMaYqIR26Slps7EVahGLwtUrNpBMjdGQxwfM08NnSsNJkcDsEqhvkfa4WlW5Gm6FhYw9jmiXB7Pn2O4Pd0R7RF9UfDfavDyW8fcQ2tLeTRPZjwb_kTaZEjJMVJcdpNsniUXtAemp5RipPtResczV4sRlgD0AOMsbecC5XorHgkTrzkiC-3WCPxb6QaN6fjAYuT9iMbdRDwTtVzHpRaixIliYUA-QXc23erUsFgoA4F_CYLOZgovOgQtyTHzrP0Q7jHxdkCJ6an2fs4nUJQiRasTw-rAYB8fCX9EkxAuPwhS8ux6v5rZqxg7EyWE8Yla3lJEGpdq70A1RsL_n5VnsX6ja8Q==",
+    "price": 228800,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 분말"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "눈가 주름",
+   "콜라겐 펩타이드 하루 2.5g"
+  ],
+  "rule": {
+   "queries": [
+    "저분자 콜라겐 펩타이드",
+    "콜라겐 펩타이드 분말"
+   ],
+   "all": [
+    "콜라겐"
+   ],
+   "any": [
+    "펩타이드|peptide|저분자|가수분해"
+   ],
+   "not": "젤리|마스크|크림|화장|앰플|세럼|비오틴|어린이|키즈|강아지|반려|글루타치온|콘드로이친|프로테오글리칸|2형|UC|글루코사민|MSM|엘라스틴|로션|립|밤|멀티|히알루론|도라지"
+  }
  }
 }
