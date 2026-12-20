@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-297-s49-control-r2",
+ "caller": "bio",
+ "run_id": "50630613604",
+ "at": "2026-12-20T13:22:18+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.02318,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Surgery timing/setting words (postoperative, postoperatively, operating room)",
+    "why": "In training, segments matching the pattern are 157 surgical vs 6 non-surgical, about 96.3% surgical (odds about 26:1). In the reference data they are 986 vs 126, about 88.7% surgical (odds about 7.8:1). The feature leans surgical in both datasets, but its odds are roughly 3.4 times higher in training, so the classifier likely learned an inflated weight for these words. The removal drop of 0.92 for 'Postoperative course was uncomplicated' fits this reliance. The second example's drop value is cut off in the material, so that figure needs confirmation (확인 필요). The counts do not show how the 6 and 126 non-surgical segments split between discharge and progress notes (확인 필요).",
+    "sentences": [
+     "Postoperative course was uncomplicated and she was discharged home.",
+     "He was seen today for a routine postoperative check.",
+     "Her postoperative pain is controlled with acetaminophen.",
+     "Postoperatively, she tolerated a regular diet without nausea.",
+     "He remains afebrile on postoperative day three.",
+     "Postoperative labs show a stable hemoglobin.",
+     "She was ambulating independently postoperatively.",
+     "Postoperative nausea resolved by the next morning.",
+     "He will follow up in clinic for his postoperative visit in two weeks.",
+     "Her postoperative course has been lengthened by a urinary tract infection.",
+     "Postoperatively, his blood pressure medications were resumed.",
+     "The family was updated on her postoperative progress by phone.",
+     "Postoperative physical therapy was arranged before discharge.",
+     "He reports good sleep and appetite in the postoperative period.",
+     "Postoperative wound check today shows no redness or drainage.",
+     "She was sent back to the floor from the operating room recovery area.",
+     "Postoperatively, the patient was restarted on home insulin.",
+     "His postoperative delirium has cleared and he is oriented.",
+     "Postoperative follow-up imaging is scheduled for next month.",
+     "She asked about returning to work after her postoperative recovery."
+    ]
+   }
+  ]
+ }
+}
