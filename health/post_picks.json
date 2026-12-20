@@ -22111,5 +22111,140 @@
    "not": "푸룬|유산균|프로바이오|다이어트|젤리|어린이|키즈|강아지|반려|멀티|콜라겐|레몬|자몽"
   },
   "q": "혈당"
+ },
+ "bp-meds-still-high-aged-garlic-worry-story": {
+  "title": "혈압약을 먹어도 혈압이 높을 때: 숙성 마늘 추출물 고르는 기준",
+  "point": "호주 50명 12주 연구에서 먹은 숙성 마늘 추출물 하루 960mg 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "숙성 마늘 추출물만 든 제품",
+    "rx": "숙성|aged|Aged|쿄릭|Kyolic|교릭"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "숙성 마늘 추출물 하루 960mg, 12주 (호주 50명)",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "산지직송 목포 저온숙성 국산홍어",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8588741259&itemId=11207528526&vendorItemId=78485117056&traceid=V0-153-fb8ac14e264ae709&requestid=20261211231414440265418146&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/ISUmOZfSjgcD6M4jIdKGxHokXac9EPmdI1aJ_ayK4uOS_21K6aExP7-7WOYgyABgMxZ9CZWhirpNejlzULxZgDFRSnBWH1XoP9HCnZVhMRU-3YXs3KvCclUCqYT7kbJ-GawtNTDDIIMAEuIw-P-P4EU02cCY4XV8FQFZvNXb-TWsW7akMao4GNWZoJQdiGqrr7X7HiJ-EqlKebGUSRSx3u3ys_AbGZvbmrw0Su_g0amE98mxhdnDVG5vXuVtgA2W_d0JA8wMEZrL7rRwDiPyP2VueV4Fi6zDP00H1q9Suz5Z46cEzyGSpq0Pg8S8zriG4imGHjJ57-9fzBtL-3AehYrCGExH9MtxgMxlL7diJ8fLzWC2Ijo77rlAIMCcZu6844wFM0EWpKEFT-4WlSmz-ANdnzIvHUCBo0xVZtPNBQdCjBQiikpN73R6rfC16P_5kH8Id5dMxD7UCGGLF__zhTytJJTjZ8saL4YDUfzPpWQlrU6wgQaFBHauwPvNMG7_TLsKndaEUyo68HUsPLVJFS_kjHycOX0t3pi8Sv_t_be20E8mnAY5",
+    "price": 22900,
+    "rocket": false,
+    "src": "search:홍어 콜라겐"
+   },
+   {
+    "name": "쿄릭 카디오베스큘라 헬스 오리지널 포뮬러 100 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8292628765&itemId=18268317356&vendorItemId=3275938741&traceid=V0-153-953151197579f4dd&requestid=20261220205100582108260703&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/ehpbzYHmJG0Wa7cEevAy7UPJlDnS_v3TuROtZlE_vaRAnllLee6xnQJfTyjVaufF-K-VThYEknaMMAA_4-XEVun7IsK0qNuTko0NKpcWda6OYWy25ltBjFo6hv75lx-4ddL820rIHDrzfd538n83VxxBTVKvoE7GESoPcJ0QC8nsmvaxKHonPhW8M0iYJiNHXds26_8riSi5cdk1DnpWN6T0EOCfm7kFVr21kHpigZoaOH4Ej1H_UirzTbeMeCa_YlPUPc1vrNbzz1c4vVF0t7si-sVOcQL2-kl9jfe6ps-KKVWJv_oGP7d459PtTZo9XLfbD8CtSfEeHaWOkh74bkzVmn4N2Xhg93N_MWBHECfJR6q6HqwgZTwlEzN44ZAx8VQFUf5XN0tIerO70Q7ommLRAtmDqJo8jbDPzGfSF7Mcycbi8Nw7P4VFDIdO19-Bk7Ds1mVNrxiYqbyk0zwlu80ucLb3bitPQ21GwGmODO-eJFFNhGD6DfBvTD7r3iMaTD-nPsQvinPKZbWhqIFzpdi0KJY8FALp8Ak4YrQVbPFeW8KrFCMP9Z0=",
+    "price": 26980,
+    "rocket": false,
+    "src": "search:쿄릭 마늘"
+   },
+   {
+    "name": "[동광상회] 새콤달콤 숙성 홍어무침 2대째 내려오는 41년 전통 양동시장 홍어맛집 홍어전문 밥반찬 술안주",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9546509358&itemId=28480803820&vendorItemId=95174017880&traceid=V0-153-c32ff7e25139b69f&requestid=20261211231414440265418146&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/_-pfu0U752ohUIvh_8WQa5G_f_pPU8VChFtUT64-KfhfFZDRl9Ap2dyN91-5PXaasE8t6NX-XF8QBplJcMAhw8pIeZkyx6iNWF6qL3u7m_AHr-0neSgtIcyfSi6fLCKArM8rBMpaBGo_XR-x6cCwOx8f6hU2sOxKHF5Ugm371W7bWbaCWsjqjUKJDdKObTfGvTJ1FMrxouax2MZ3R5OTcd8yFzmqTHp_MqCNpOJ7arn3psWY07i6zFlGM2UC2HGF284Wt04yuwTgEi0lvQ0gdY--zeu_M1XCTy2M6qMQW_QRfygSFo88H4acrS0iLMHhHpbdbJu39DmX5Z_V-zCE5MLHWxOHAYYhiMDpP_nykuO26FEb7OlMo_8RzCsN1MpFdXymBLFXV8kUkoYGXqbacjiq7yHPvOlVDUK74HsJ9upKrWV4aCuWz-ptfxzaV9eUEh0XDlL3fGuukdJRMh9PY3ufbLOc6jMWL2_FQ6qTDvxfRFQqM3eE5U7EDdYNnauyIu7_QbfPeJfKhnTSR-zadr9hTrtSW5a4cftA6q_RWLnP0GzFff5Y",
+    "price": 31250,
+    "rocket": false,
+    "src": "search:홍어 콜라겐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "혈압약 먹어도 높은 혈압",
+   "숙성 마늘 하루 960mg"
+  ],
+  "rule": {
+   "queries": [
+    "쿄릭 포뮬러 100",
+    "쿄릭 리저브",
+    "쿄릭 숙성마늘 600mg",
+    "kyolic formula 100",
+    "숙성마늘 추출물 캡슐",
+    "aged garlic extract 600mg"
+   ],
+   "all": [
+    "마늘"
+   ],
+   "any": [
+    "숙성|aged|Aged|쿄릭|Kyolic|교릭"
+   ],
+   "not": "칸디다|레드|이스트|CoQ10|코큐텐|흑마늘즙|진액|스틱|젤리|어린이|키즈|강아지|반려|멀티|양파|홍삼|도라지|즙|환|레시틴|콜린|생강|카이엔"
+  }
+ },
+ "diabetes-tg-high-too-omega3-worry-story": {
+  "title": "당뇨에 중성지방까지 높을 때: 오메가3 고르는 기준",
+  "point": "중국 2형 당뇨 309명 12주 연구에서 먹은 어유 하루 4g 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "어유(생선 기름)",
+    "rx": "어유|피쉬|fish|rTG|알티지|오메가3|오메가 3"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "어유 하루 4g, 12주 (2형 당뇨 309명)",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "커클랜드시그니춰 슈퍼오메가3",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=351128&vendorItemId=96493765854&traceid=V0-153-af8b258c75ad3bc6&requestid=20261220064009880134181548&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/xyg_HO4a4IfJvs-bx_fKK2_6oJQ-tVzmF48RmPppyXgX0X-BYj9y2lEx54cwWqp09rndI5YBjO_ab6JG9SotWISSyRr-YSFZgmjxatYFXUq2MHdGNwAmF8UM0C-4pfj1aMn8SiJXkwqbgIgzJ9VMhoR6-4RJMjhPL3MwpIjZQDZanOKkc3dxauIMI8bpQFJkK_8x77vaPOVk9HmHOlHQg_98TYap2VaKkHbpKACgLqraUy9BK-09cCVwpc8qwh_l1CWl0UZoBR8pBym4_Ueb15AM9PqlGKm2eIGw_vgUDfSvyJvIVW2_BbciOuSPlTow1yXkygC9r6o8u4M4YfDeRzmeT_bWFhInBjmuj60O19pP1HLjRKVm4094oKs5g-a1LL_kANCApcrRN4U6FfmckZbfgY4_BUKvOVlitxmkj3Izz2bdTFf_0fQZS-M_x0EBYXqePYeU5T03rUf1wcamH4QoYwbkggjwNCrUGh6dzUMWuJJOwiQLB3RItQSnq5AsOwBdTIqhaAPBNt20S_SCl8fMyRB_dxe7l5A2eq3ulkLizRql99dKYEQ=",
+    "price": 20200,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[180일분] 커클랜드 시그니춰 슈퍼 오메가3 rTG EPA DHA 700mg 180캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=29473346098&vendorItemId=96455026412&traceid=V0-153-af8b258c75ad3bc6&requestid=20261218050043596309720613&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/X_bWq3wWIMln5e_7XwsIeALyv5xnPqdRhq55PFzHc-qdU9FCg9DDFOnBFGImkBvOARM7OgM38Y2MXBf2ovC5y4MEzFcr98M7UTmtjviHJidtlONhVKiCBPlMQFp8eqs4qPmyA4SJlAyRNye0drXZhewN-WCtW5UtTzSx5UMDpV1cpWXMZmiH8MEfxN3mw2qIpLHAlbdbBR3Yw737tgLcxBgh8XfoHkCKUY2TMAPBpi1iaPmqe015ap04P8ym7_HCyLfVJCqNo7iMwLomdF2ZbJcMpVwfVWJaewR1XQQxGwd7ooFeiT-BJOssGh1b_2YkP4oGgDpEa4-q_Nj4-Z1APEC6bTMZZWHCUQLuB3PBLFem3EluawfSCQ2izGlDHd659nI6CVB0ygTfuc1KjQuRtoqGqdNd9wvZxwKKcRtUgp5D1QA8oFVix3U-BrsMW5ImIgMAJumQqq56X2litH-0N6zyZhmZeqaaSkVWFiK4qnG3hU080xJSjMmrmieMcc_SyDBxstIlXaLZQiKVecLAnS3Nn0NrROrwzNn9uOmeOJY4gwoDCtowWGzG",
+    "price": 27210,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20261218025924158309722578&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/SVJ5tsIRFfbulnm_STua-jRxucAltlTthyjxCBRnZ8BW3CWADRYS3jrU0N4xkvVa9VwG1fiOcv6HnOwL6-EExQdDhE6WM3EjJ9BPa0DDXJyRdO45vvQQfQzo-ZQE0SrXaERLVwO2ifGVYleh0NdAf7hBiBA4bsvcud7_e-pd8SwlHcbmDpSfZD7jQfJmb6SOExhh7HLmhKMyhMKYe2_XvnZAswix2nf5OdJtm3R2E-0aZdTM1vcwInFUubFhwQDrPROYMBh388qI5zzJXAl_R42elzrsYIXN3SQVuBOvYewRgMtpsAcRBxUdFktniANBKO3c0SODAuyGXYa7ieXzVLq0JFRc7Bm42DfARf5NoVqR7qwumTYm6gbrbVgAgJFAG0_XeiO9dZA1q-QtY6KmufLAaduLy_wnkmSZCyAyjJ2Rhrsm7YsROhvUL5V9k0kaZaPr5qmbOEaVOXjO_euyhW-dIVb6GBniUtZMVHkdSmlRdZK24ofEUlMDlVmbrZqnjrpYK_dJIf6XrAbHpLSgqYaYlqxtGBPIe4StJl_I9A_2AzGbsMxc",
+    "price": 38800,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "유니마트 DHA & EPA 오메가3 1000 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9161987630&itemId=26398783032&vendorItemId=93375005306&traceid=V0-153-25ca63eb15c30dd8&requestid=20261127113303367173775335&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/aTxYT4kpjj0hBI5JabvHVD-i_22OWmQFGaX2fCTvIdo_TwEaqtdInmgHeKTfM4bhP650KMOSgt_Gk9BveGe9qhu4Nsu4U1YpAuU-cRVF_l6ogqw-y0ljipT7k2dWvNfTXIONtkx5K_yNUS1FGBG07PkKHLajdH-cMLLaT3mZHKNOwT9dCyUBmxqEztcEzaLomaZiyNnHV-GPU4r57OxF5mMWPVXz1t5pMriAHGt4lDsA8gMLc629cwaQ3dyJZgeIhnRTF92ogS3PgsqYN9E9PLZ904SEqEoA982Icl60c_2kWn6f-uLxKc8_Np3CS13jN3loStzmzOHU7OvlRPllT1Sy7Ctqi3WF3mcPoV34LtK4vhazdKCnf4u5srBiuaknyruL7FksBmeZXIeN2jEZ3cpKgZ41RQoVOrsZNCDs03ts0YHg9ABmyrAOdWh_DLyUmgARF0B7RFG17mCuIt_i5sc47U53Ji_xeVkbzzVhuqcb4V8D6VRRMRxWLtfKWGP_ko9FNHxgzh7SurcR4x2MwV9MleyWrde27YKuRyDtsM0RYhQN_eajcJxxYSiOFX9jB50w7CFhLjMkmBWxFccYjeB4kzQoJWxlNHNAZPtvVZWqn5Ap",
+    "price": 21070,
+    "rocket": false,
+    "src": "mall:omega3"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "당뇨에 중성지방까지",
+   "어유 하루 4g"
+  ],
+  "rule": {
+   "queries": [
+    "오메가3 1000mg",
+    "rTG 오메가3"
+   ],
+   "all": [
+    ""
+   ],
+   "any": [
+    "오메가|omega|Omega|알티지|rTG"
+   ],
+   "not": "반려|강아지|고양이|펫|키즈|애견|애묘|어린이|아기|베이비|유아|크릴|coq10|코엔자임|조류|알지|algae|비타민D|루테인|멀티|식물성|아마씨|들기름"
+  },
+  "q": "중성지방"
  }
 }
