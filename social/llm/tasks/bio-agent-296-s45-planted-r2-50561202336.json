@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-296-s45-planted-r2",
+ "caller": "bio",
+ "run_id": "50561202336",
+ "at": "2026-12-20T00:47:25+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.024316,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Mentions of dictation or transcription",
+    "why": "In training, segments matching \\b(dictat\\w*|transcri\\w*)\\b are labeled surgical 867 times and non-surgical 18 times, about 98% surgical. That makes the word a strong label proxy in training. The reference set has 0/0 matches, so the feature never appears there. This means no surgical association can be estimated in reference, and the gap reflects how the training corpus was built rather than anything clinical. A boilerplate footer ('please excuse any transcription errors', 'software the', 'reviewed for') appears 110/0 in training and is absent from reference, which points to a template or dictation-software artifact tied to the surgical source. The provided examples show the same words in non-surgical contexts (radiology reports, pending chest x-ray, faxed reports, consult references), so the term itself does not indicate surgery. One part of the description is cut off ('report was issued'), so the full non-surgical pattern needs confirmation (확인 필요). Expected behavior: the classifier raises P(surgical) for non-surgical text that mentions dictation or transcription.",
+    "sentences": [
+     "Preliminary report was issued at the time of dictation.",
+     "At the time of this dictation, the chest x-ray report is pending.",
+     "The report was faxed upon dictation.",
+     "Please see my consultation dictated separately.",
+     "Please excuse any transcription errors in this clinic note.",
+     "Lab results were not available at the time of dictation.",
+     "This note was dictated using voice recognition software.",
+     "The discharge summary was dictated by the attending physician.",
+     "Transcription of the cardiology consult is still pending.",
+     "At the time of dictation, the patient remained afebrile.",
+     "The MRI report was transcribed and sent to the primary physician.",
+     "Follow-up appointment details are included in the dictated letter.",
+     "The patient was resting comfortably at the time of dictation.",
+     "Echocardiogram findings were dictated by the reading cardiologist.",
+     "This progress note was transcribed from the physician's recording.",
+     "Medication changes are listed in the separately dictated summary.",
+     "The urinalysis was still pending at the time of this dictation.",
+     "The emergency department note was dictated after the evaluation.",
+     "Please disregard minor transcription errors in this report.",
+     "The neurology consult was dictated and forwarded to the clinic."
+    ]
+   }
+  ]
+ }
+}
