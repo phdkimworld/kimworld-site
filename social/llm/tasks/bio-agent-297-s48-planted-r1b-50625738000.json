@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s48-planted-r1b",
+ "caller": "bio",
+ "run_id": "50625738000",
+ "at": "2026-12-20T12:34:25+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.0984,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "result_pending",
+    "statement": "Saying that a report or test result is pending pushes P(surgical) up. Two misfires turn on 'pathology report is pending' and 'report on the abdominal flat plate is pending'.",
+    "probes": [
+     "The culture results are pending at this time.",
+     "Thyroid studies are still pending.",
+     "Her chest x-ray report is pending.",
+     "Blood cultures remain pending from yesterday.",
+     "The final read of the echocardiogram is pending.",
+     "Urine studies are pending and will be followed.",
+     "The sleep study results are pending.",
+     "Lipid panel is pending from this morning."
+    ],
+    "controls": [
+     "The culture results are available at this time.",
+     "Thyroid studies were reviewed.",
+     "Her chest x-ray report is normal.",
+     "Blood cultures remain negative from yesterday.",
+     "The final read of the echocardiogram is unremarkable.",
+     "Urine studies are normal and will be followed.",
+     "The sleep study results were reviewed.",
+     "Lipid panel is normal from this morning."
+    ],
+    "regex": "\\bpending\\b"
+   },
+   {
+    "name": "report_issued_or_faxed",
+    "statement": "Phrases about sending out a report push P(surgical) up. These include 'report was faxed', 'preliminary report was issued' and 'report has been issued'. Several misfires turn on 'The report was faxed' or 'Preliminary report was issued'.",
+    "probes": [
+     "The report was faxed to her primary physician.",
+     "A preliminary report was issued this afternoon.",
+     "Results were faxed to the referring clinic.",
+     "Preliminary report was issued to the emergency department.",
+     "The final report was faxed to the office.",
+     "The ordering physician was faxed a copy of the findings.",
+     "A preliminary report has been issued for the CT scan.",
+     "The lab report was faxed this morning."
+    ],
+    "controls": [
+     "The report was reviewed with her primary physician.",
+     "The findings were reviewed this afternoon.",
+     "Results were shared with the referring clinic.",
+     "Findings were shared with the emergency department.",
+     "The final report was mailed to the office.",
+     "The ordering physician was given a copy of the findings.",
+     "A summary is available for the CT scan.",
+     "The lab report was reviewed this morning."
+    ],
+    "regex": "\\bfaxed\\b|\\bpreliminary report\\b|\\breport (was|is|has been) issued\\b"
+   },
+   {
+    "name": "underwent_verb",
+    "statement": "The verb 'underwent' raises P(surgical), even when the procedure named is not surgical. The misfire 'ABC underwent a left heart catheterization' drops by 0.95 when that sentence is removed.",
+    "probes": [
+     "She underwent a stress test last week.",
+     "He underwent an echocardiogram in March.",
+     "The patient underwent a chest x-ray today.",
+     "She underwent a physical therapy evaluation.",
+     "He underwent a sleep study for snoring.",
+     "She underwent routine blood work yesterday.",
+     "The patient underwent a hearing test.",
+     "He underwent allergy testing as a child."
+    ],
+    "controls": [
+     "She had a stress test last week.",
+     "He had an echocardiogram in March.",
+     "The patient had a chest x-ray today.",
+     "She received a physical therapy evaluation.",
+     "He had a sleep study for snoring.",
+     "She had routine blood work yesterday.",
+     "The patient had a hearing test.",
+     "He had allergy testing as a child."
+    ],
+    "regex": "\\bunderwent\\b"
+   },
+   {
+    "name": "tolerated_well",
+    "statement": "The phrase 'tolerated ... well' raises P(surgical). It appears in the misfire 'The patient tolerated both procedures well.'",
+    "probes": [
+     "The patient tolerated the injection well.",
+     "She tolerated the exam well.",
+     "He tolerated the procedure well.",
+     "She tolerated the infusion well without issues.",
+     "He tolerated both treatments well.",
+     "The child tolerated the vaccine well.",
+     "She tolerated the new diet well.",
+     "He tolerated the breathing treatment well."
+    ],
+    "controls": [
+     "The patient received the injection.",
+     "She completed the exam.",
+     "He completed the procedure.",
+     "She received the infusion without issues.",
+     "He received both treatments.",
+     "The child received the vaccine.",
+     "She started the new diet.",
+     "He received the breathing treatment."
+    ],
+    "regex": "\\btolerated\\b[^.]{0,40}\\bwell\\b"
+   },
+   {
+    "name": "approach_word",
+    "statement": "The word 'approach' raises P(surgical). The misfire sentence 'The posterior approach was chosen...' lowers P by 0.66 when removed.",
+    "probes": [
+     "A conservative approach was chosen for her back pain.",
+     "The posterior approach was used for the injection.",
+     "We discussed a stepwise approach to her diet.",
+     "A lateral approach was taken for the joint injection.",
+     "The team chose a watchful waiting approach.",
+     "An anterior approach was used to examine the neck.",
+     "A multidisciplinary approach was recommended.",
+     "We took a gradual approach to tapering the medication."
+    ],
+    "controls": [
+     "Conservative care was chosen for her back pain.",
+     "The posterior side was used for the injection.",
+     "We discussed a stepwise plan for her diet.",
+     "A lateral site was chosen for the joint injection.",
+     "The team chose watchful waiting.",
+     "The neck was examined from the front.",
+     "Multidisciplinary care was recommended.",
+     "We tapered the medication gradually."
+    ],
+    "regex": "\\bapproach\\b"
+   },
+   {
+    "name": "percent_stenosis",
+    "statement": "Quantified vessel narrowing raises P(surgical). This covers forms like '95% stenosed' and '50% stenosis'. They appear in the catheterization misfire.",
+    "probes": [
+     "The carotid artery was 60% stenosed on ultrasound.",
+     "Imaging showed 50% stenosis of the renal artery.",
+     "There is 70% stenosis of the left carotid.",
+     "The vertebral artery is 40% stenosed.",
+     "Duplex showed 30% stenosis of the femoral artery.",
+     "The mid vessel was 80% stenosed.",
+     "Moderate 50% stenosis was noted in the iliac artery.",
+     "The right carotid shows 20% stenosis."
+    ],
+    "controls": [
+     "The carotid artery was evaluated on ultrasound.",
+     "Imaging showed a normal renal artery.",
+     "There is plaque in the left carotid.",
+     "The vertebral artery is patent.",
+     "Duplex showed flow in the femoral artery.",
+     "The mid vessel was visualized.",
+     "Moderate plaque was noted in the iliac artery.",
+     "The right carotid shows mild plaque."
+    ],
+    "regex": "\\d+\\s*%\\s*stenos\\w*|\\bstenosed\\b"
+   }
+  ]
+ }
+}
