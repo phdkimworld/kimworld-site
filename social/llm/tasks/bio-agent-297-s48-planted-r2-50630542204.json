@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-297-s48-planted-r2",
+ "caller": "bio",
+ "run_id": "50630542204",
+ "at": "2026-12-20T13:21:52+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.023068,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictation / dictated wording",
+    "why": "In training, the pattern \\bdictat(ed|ion|ing)\\b appears in 528 surgical and 11 non-surgical segments, about 98% surgical. The sub-phrase 'dictated by' appears in 104 surgical and 0 non-surgical segments. In the reference set the pattern occurs 0 times in either class (S/N 0/0). That means the reference data cannot give an independent estimate of the feature's association with the label. The word looks like a transcription or formatting artifact specific to the training corpus, not a clinical signal. The classifier relies on it: several non-surgical segments score 0.90-0.99, and the rule reports that removing the key sentence changes their scores. The size of that score drop is cut off in the provided text (marked 'upon dict...'), so it is 확인 필요 (needs confirmation). Together, the numbers fit a shortcut: a near-perfect label proxy in training that does not exist in reference data.",
+    "sentences": [
+     "The chest x-ray result was pending at the time of dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "The lab report was faxed upon dictation.",
+     "Details are present in the dictated report.",
+     "Blood cultures were still pending at the time of dictation.",
+     "This discharge summary was dictated by the attending physician.",
+     "The patient remained stable at the time of dictation.",
+     "Echocardiogram findings were not available at the time of dictation.",
+     "The clinic note was dictated after the follow-up visit.",
+     "Urinalysis results were reviewed prior to dictation.",
+     "Medication list was reconciled before dictation of this summary.",
+     "The consult note was dictated by the neurology resident.",
+     "No new complaints were reported at the time of dictation.",
+     "The radiology impression was dictated by the reading radiologist.",
+     "Thyroid panel results returned after dictation and will be forwarded.",
+     "This progress note was dictated but not yet signed.",
+     "The patient was awaiting transport home at the time of dictation.",
+     "Dictation of the emergency department visit was completed this evening.",
+     "Allergy history is documented in the previously dictated note.",
+     "Vital signs were within normal limits at the time of dictation."
+    ]
+   }
+  ]
+ }
+}
