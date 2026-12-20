@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s50-control-r1b",
+ "caller": "bio",
+ "run_id": "50625952790",
+ "at": "2026-12-20T12:36:29+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.124344,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Explicit duration phrase (for N days/weeks/hours)",
+    "statement": "Several large key-sentence drops involve an explicit 'for N <time unit>' duration, such as 'remained in the hospital for 3 days' (0.65) and 'daily for 10 days' (0.45). Such duration phrases may push P(surgical) up.",
+    "probes": [
+     "She took the antibiotic for 10 days without problems.",
+     "The patient stayed home from school for three days.",
+     "He used the cream for two weeks.",
+     "The cough has been present for 5 days.",
+     "She rested in bed for 2 days after the fever.",
+     "Continue the eye drops for seven days.",
+     "He felt dizzy for several hours yesterday.",
+     "The rash was itchy for four days."
+    ],
+    "controls": [
+     "She took the antibiotic without problems.",
+     "The patient stayed home from school.",
+     "He used the cream.",
+     "The cough has been present.",
+     "She rested in bed after the fever.",
+     "Continue the eye drops.",
+     "He felt dizzy yesterday.",
+     "The rash was itchy."
+    ],
+    "regex": "\\bfor\\s+(\\d+|one|two|three|four|five|six|seven|eight|nine|ten|several|a few)\\s+(days?|weeks?|hours?|months?)\\b"
+   },
+   {
+    "name": "Dictation / pending-report language",
+    "statement": "Key sentences such as 'fasting lipid profile pending at the time of this dictation' (0.58) and 'no consultation dictated' refer to the documentation process. Words like dictated, dictation and pending may raise P(surgical).",
+    "probes": [
+     "The lab results were reviewed at the time of this dictation.",
+     "A thyroid panel is pending.",
+     "This note was dictated after the clinic visit.",
+     "No consultation was dictated for this visit.",
+     "The culture result is still pending.",
+     "At the time of dictation, she was feeling better.",
+     "The X-ray report is pending review.",
+     "This report was dictated by the covering physician."
+    ],
+    "controls": [
+     "The lab results were reviewed.",
+     "A thyroid panel was ordered.",
+     "This note was written after the clinic visit.",
+     "No consultation was written for this visit.",
+     "The culture result is still unknown.",
+     "Today, she was feeling better.",
+     "The X-ray report is awaiting review.",
+     "This report was written by the covering physician."
+    ],
+    "regex": "\\b(dictat\\w*|transcri\\w*|pending)\\b"
+   },
+   {
+    "name": "Placement / insertion verbs and nouns",
+    "statement": "Words such as placed, placement and inserted appear in misfiring key sentences: 'who placed the nephrostomy tubes' (0.58), 'pacemaker placement' (0.40), 'drains placed to gravity' (0.30) and 'electrode placement' (0.21). This vocabulary may drive surgical calls independently of the device being named.",
+    "probes": [
+     "A small bandage was placed on her knee.",
+     "An IV was placed in his hand.",
+     "Electrode placement followed the standard system.",
+     "Ice packs were placed on the bruise.",
+     "Earplugs were inserted before the hearing test.",
+     "She was placed in a quiet room to rest.",
+     "A thermometer was inserted under his tongue.",
+     "The splint was placed by the nurse."
+    ],
+    "controls": [
+     "A small bandage was on her knee.",
+     "An IV was in his hand.",
+     "The recording followed the standard system.",
+     "Ice packs were used on the bruise.",
+     "Earplugs were worn before the hearing test.",
+     "She was in a quiet room to rest.",
+     "A thermometer was under his tongue.",
+     "The splint was checked by the nurse."
+    ],
+    "regex": "\\b(plac(ed|ement)|insert(ed|ion))\\b"
+   },
+   {
+    "name": "Numeric ranges (N to M, N-M)",
+    "statement": "Misfiring key sentences contain numeric ranges or grades, such as '1 to 2+ rigor mortis' (0.65), '3-4 cc' (0.22) and 'one-sixteenth to one-eight of an inch' (0.10). A numeric range may raise P(surgical) even without units.",
+    "probes": [
+     "She reports 2 to 3 headaches each week.",
+     "He sleeps 6 to 7 hours most nights.",
+     "Reflexes are 1 to 2+ at the knees.",
+     "She drinks 3-4 cups of coffee daily.",
+     "Follow up in 6 to 12 months.",
+     "He walks 1 to 2 miles daily.",
+     "The cough occurs 4-5 times a day.",
+     "She missed 2 to 3 days of work."
+    ],
+    "controls": [
+     "She reports headaches each week.",
+     "He sleeps well most nights.",
+     "Reflexes are present at the knees.",
+     "She drinks coffee daily.",
+     "Follow up next year.",
+     "He walks daily.",
+     "The cough occurs during the day.",
+     "She missed some work."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?\\s*(to|-|–)\\s*\\d+(\\.\\d+)?\\+?"
+   },
+   {
+    "name": "Note section headers with colon",
+    "statement": "Several high-drop key sentences span section headers such as 'PLAN:' (0.45), 'PROCEDURES DONE:' and 'HOSPITAL COURSE:' (0.40), and 'ASSESSMENT AND PLAN:'. Structured header tokens may push P(surgical) up.",
+    "probes": [
+     "PLAN: Follow up in the clinic next week.",
+     "ASSESSMENT: Mild seasonal allergies.",
+     "IMPRESSION: Normal chest examination.",
+     "HOSPITAL COURSE: She improved steadily overnight.",
+     "DIAGNOSIS: Viral upper respiratory infection.",
+     "HISTORY: He reports a mild sore throat.",
+     "PLAN: Continue rest and fluids at home.",
+     "ASSESSMENT: Stable blood pressure today."
+    ],
+    "controls": [
+     "Follow up in the clinic next week.",
+     "Mild seasonal allergies.",
+     "Normal chest examination.",
+     "She improved steadily overnight.",
+     "Viral upper respiratory infection.",
+     "He reports a mild sore throat.",
+     "Continue rest and fluids at home.",
+     "Stable blood pressure today."
+    ],
+    "regex": "\\b(plan|assessment|impression|hospital course|procedures? done|diagnosis|history)\\s*:"
+   },
+   {
+    "name": "Autopsy / postmortem vocabulary",
+    "statement": "Several misfiring segments come from autopsy reports, such as 'initiation of the autopsy ... rigor mortis' (0.65), livor mortis, body cavities and 'after examining the body'. Postmortem terms may be read as operative content.",
+    "probes": [
+     "The autopsy began in the morning.",
+     "Rigor mortis was present in the arms.",
+     "Livor mortis was noted on the back.",
+     "The decedent was a 70-year-old man.",
+     "The postmortem examination was unremarkable.",
+     "The body was examined in the morning.",
+     "No injuries were found at autopsy.",
+     "The decedent's hands were clean."
+    ],
+    "controls": [
+     "The examination began in the morning.",
+     "Stiffness was present in the arms.",
+     "Redness was noted on the back.",
+     "The patient was a 70-year-old man.",
+     "The examination was unremarkable.",
+     "The patient was examined in the morning.",
+     "No injuries were found on examination.",
+     "The patient's hands were clean."
+    ],
+    "regex": "\\b(autops\\w*|rigor mortis|livor mortis|post-?mortem|decedent\\w*|the body)\\b"
+   }
+  ]
+ }
+}
