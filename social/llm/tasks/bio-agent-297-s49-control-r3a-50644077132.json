@@ -1,0 +1,36 @@
+{
+ "task": "bio-agent-297-s49-control-r3a",
+ "caller": "bio",
+ "run_id": "50644077132",
+ "at": "2026-12-20T15:30:35+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.03732,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "postoperative / operating room mention",
+    "why": "The (A) sentences use 'postoperative', 'postoperatively' and 'operating room' (including 'operating room table' and 'operating room #2'), so the current pattern already covers those forms. One (A) line also contains the abbreviation 'postop' ('postop diagnosis'), which is the same timing word. I extended the pattern to 'postop', 'post-op' and 'post op', and to the plural or hyphenated 'operating rooms' / 'operating-room'. I deliberately left out 'preop'/'preoperatively' and 'intraoperative': they are related, but they are not the feature as named. I left out the only (B) sentence, 'the patient tolerated the procedure well.' (16/0, ref 80/2). It contains no postoperative or operating-room wording, so adding it would turn the pattern into a general surgical-note phrase rather than this feature.",
+    "regex": "\\b(post[\\s-]?op(erative(ly)?)?|operating[\\s-]+rooms?)\\b",
+    "sentences": [
+     "Her postoperative course has been slow but steady, per the discharge summary.",
+     "He was walking in the hallway on postoperative day three.",
+     "Postoperatively, she reports good appetite and normal bowel movements.",
+     "Postop pain is controlled with oral acetaminophen.",
+     "She asked when her post-op follow-up visit is scheduled.",
+     "He has had no fever during the post op period.",
+     "The family waited near the operating room entrance for news.",
+     "Postoperative nausea has resolved and she is tolerating a regular diet.",
+     "Her postoperative hemoglobin was stable on this morning's labs.",
+     "The nurse reviewed postoperative wound care instructions with the patient.",
+     "He mentioned working as a cleaner in the operating rooms years ago.",
+     "Physical therapy will continue postoperatively at home three times weekly.",
+     "Postop day two vitals were within normal limits.",
+     "She remains anxious after seeing the operating-room doors last week.",
+     "Discharge medications were reconciled at the postoperative visit today."
+    ]
+   }
+  ]
+ }
+}
