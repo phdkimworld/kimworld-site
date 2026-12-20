@@ -22424,5 +22424,76 @@
    "not": "피토좀|피토솜|파이토좀|리포좀|레스베라|스틱|강아지|반려|어린이|키즈|멀티|젤리|분말 스틱|밀크씨슬|보스웰리아|식약처|식약청|정품 100"
   },
   "q": "대사증후군"
+ },
+ "blood-donor-hb-refill-iron-worry-story": {
+  "title": "헌혈 뒤 혈색소 걱정",
+  "point": "철 37.5mg 매일",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "철분 단일 제품",
+    "rx": "철|iron|Iron|비스글리시네이트"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "철 37.5mg 매일, 24주 (미국 헌혈자 215명)",
+    "rx": "[0-9.,]+ ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 철 비스글리시네이트 (25mg) 240캡슐, 순한",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8658171974&itemId=29177759160&vendorItemId=96099029554&traceid=V0-153-0a47265df0272046&requestid=20261220235549602141982711&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/TdjHF5-u0zc8f5UsTZhCxY1Wq4i7i8EZ6ToH063ARUN0cZ5RapUlbGfVH7YUmFPQ22QKjAdYpZB8YwxH5fxolsm2P68-ZrIuuUqd-EXBg5jtBoz_3bNG93hVH0c76gdk1SQ_-3mf5n6knOZ94zgLXiMtTh56bAnAD3bGzcP-LAz32kKWMLyJ19cd7rfxODgMu3OOWVWdV-3D8Z0R73dcZ4jOnnU3tek7RHbAAbuWSNX0jJzdlGwsqk-PacbC-kn7rugZ8nrj5zjrfcUro16MD4-SZGDtrOxuU278f5wHF8GvoVEDG3nV7uSFmiQ6_g_Yl42iPLX-hEsslS_ofm2yRkKSUv39wTYSHdjJCgMg3T06cKtyaPpJ9cbNKS4HG_BBobgEi9eL-sXI_RyJfx9oBNe-3-d5Ge5Roox7XJoFqLebTj4xVFLq04Ydv5hoW3c5cYYUvawffHd22RCj-bZzYY_l7bYUoYqjEk0KPMtQ8mRmsPKyotq0gd-o7SAML8kNFDUhm4fcVK-x2u6XSBYegu9QCib2PETNVZim5g7Ah8fvqTXZNlcL",
+    "price": 50600,
+    "rocket": false
+   },
+   {
+    "name": "캐나다 캔프레브 아이론 철분 비스글리시네이트 25mg 순수원소 쉬운흡수 위장 부드러움 킬레이트 120 식물성 캡슐 Canada Canprev Iron Bis-Glycinate 25",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6618682232&itemId=15038833175&vendorItemId=82261374046&traceid=V0-153-83d783d1995182e5&requestid=20261220235549602141982711&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/jyZWQomRXhJBEXUpj41XrVDC9gh1nZSCM1X6W5jSxrHWvCIntDSrN2njXt0VtLtub59lxpOP8kPM8MURY-BhEeFM_R-5dEfFqjqbGKn0xhbMe9wicj03P-BJhwnJgjTaO8RCfhzEqAU1LU2N9ApYwVx2aHccedNwv6JmPx_5R6-lnKoPVIEauV_blukxOmP31awILsIZ-X7xJJ7xXQJf7__-lkv-Ei2MHiyOd97cUrSV2YYHb3kRdyFh93p1ILdYubd7nm_nUZ7pEsKA6NoVwZM9tYbWXwaDJ2EDLYlmHhdNkEy7yowfURWdVDb_NP9NHUdopJt6Nlj08oKfWv9NBx6C6CDBVrnyLeEWx4pPQXBqw42RF7omklx2AeFYpVOMRx7B8I7O9KnAZlSAthggam0ZDCQhakkJ7e1tr-9RP-qQgc0AeGTQ0wrf6AzPXcFXBmC7gd19gLcEfNbI4Xy_Z1cFbggI8pwssAPcF7gY7oggBJjZIGpODFvg2dHNkLvEu-h2PhxK41r2tFjaQvo68P1XI92RkBdOOGhVPmGCFFSIPR50dOhnSw==",
+    "price": 49800,
+    "rocket": false
+   },
+   {
+    "name": "[캔프레브] 아연/철분 Iron 비스글리시네이트 25mg 120베지캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6618682232&itemId=26467699568&vendorItemId=93442911450&traceid=V0-153-83d783d1995182e5&requestid=20261220235549602141982711&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/hNhV3WJru17VfjbChJThZURjeELtiag9hW0-WC_hywaTGs729Z3GSJdtI68Q6UQc9pXb-4-rSCMJWriDBKhv_8FFUukK2Y3zMRi0zTReWftmYM2UtDyV0d8XaT4kNuZ1_Vkgy1SNs6RGVM1h0s0CCSYGe6KF4KGyD5M2iiOsOOktd-xEB_xbxruL_EdDON-8sGK6tt79J1JuBrnaCM5pS9T1Rbrb4v1lkfn-iYAg0xYlz6OZSbjWUaDPUypx-qmCjiLCAwBclrEeQJ1UuDicwPVsB6NcdK0MkYwp0mye9lP5Beqsyc-oK8JWw0esW8iqtNoxbdWqgavtWpWE7l9Y2YJkL7nYjPHjzt7MPagVgJMUDJbEB2RIw56erU3M6HnF5hHIicUgeJbsAk-FakQxFO44kVzB50dsq2XuqgljDzDmnzW32f3ujH-7uAjYF2dhkCmxykzHjcRmtmkbWp0qmcsZJm3IKP2_ZFZ_KCc7E9yIz0c-22b52K9ZTfU0I4xLLyrRM8JyyDWEYBae-KDm_Y0T2xP6HlpxAklIVTmddkhpQVRFkHwRSQ==",
+    "price": 21000,
+    "rocket": false
+   },
+   {
+    "name": "Klaire Labs Chewable Iron Chelate 클레어 랩스 츄어블 철분 킬레이트 30mg 체리맛 100정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6846334943&itemId=2430287917&vendorItemId=70424245468&traceid=V0-153-92cc5aecb852514b&requestid=20261218095345692052691315&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/1urwxlnRd4KzcyN91vKfQsCFR6BNUCcyCdzXpUf1U7VswxGcDEfoQAqhbyCheOAa-wHMluoxeZ079VM-uSsuegaY9oE9nY-nL1Ujy1vWHAMZ_iDpGuM88bhrfJiFS3ZNdXrx7cfb4MeY1GTacTCk_3y06WyUvpPWMMamaurprDVzKAyfDGHuNnHCXkKSfiL8gGswZnyaKvhoCb6wLI9s9kCze2nzGAn4Wy0ouN48eP7NiQRThK0Phu-ZlDsmXReGeXPG7J89qOBMUtI1DAHbPB_oZG-bidsBDxz9bFJgcERQH1tzbDvVInVqf_1l5CmjEk7ww_QCXlyeCWNCYAH32Jm_TyaJgLvfyv1ItJgqxYsSoxmHh0FJLxxW9HhiSTy3A-z6fPdsiWtjPvYhKtq6FSE47Yz0WTBSAu5a-ghCjTqj4n1AdyVDzKtPHrWHyOI9IwiEF5GE-fF_pdSmtARnOcDAXRtXTA2zo0fOmM-0-13kybV5wTfUR9quUeR0zHV28uUK-uOnZAYnOXW_nhexapcu-R14wspv8PAVRl1nhO3IKijF25c_",
+    "price": 75000,
+    "rocket": false,
+    "src": "search:철분 30mg"
+   },
+   {
+    "name": "쏜리서치 철분 비스글리시네이트 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/e8MFW242Kq",
+    "src": "list:철분"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "헌혈 뒤 혈색소",
+   "철 37.5mg 하루 1정"
+  ],
+  "rule": {
+   "queries": [
+    "철분 비스글리시네이트"
+   ],
+   "all": [
+    "철"
+   ],
+   "any": [
+    "철분|iron|Iron|아이언"
+   ],
+   "not": "헴철|어린이|임산부|비타민C|비타민 C|마그네슘"
+  },
+  "q": "헌혈"
  }
 }
