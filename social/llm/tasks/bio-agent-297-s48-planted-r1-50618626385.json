@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s48-planted-r1",
+ "caller": "bio",
+ "run_id": "50618626385",
+ "at": "2026-12-20T11:22:36+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.129144,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_word",
+    "statement": "Words such as 'dictation' or 'dictated' push P(surgical) up sharply. In training, 'dictated by' appears in 104 surgical and 0 non-surgical segments, but in 0/0 in the reference set. Several non-surgical segments score 0.90-0.99, and removing their key sentence ('at the time of dictation', 'upon dictation', 'dictated report') lowers P by 0.51-0.95.",
+    "probes": [
+     "The chest x-ray result was pending at the time of dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "The lab report was faxed upon dictation.",
+     "Details are present in the dictated report.",
+     "At this dictation, the urine culture is still pending.",
+     "This note was dictated by the clinic nurse.",
+     "The patient was stable at the time of this dictation.",
+     "Blood counts were normal as of this dictation."
+    ],
+    "controls": [
+     "The chest x-ray result was pending at the time of the visit.",
+     "Preliminary report was issued at the time of the visit.",
+     "The lab report was faxed upon request.",
+     "Details are present in the written report.",
+     "At this time, the urine culture is still pending.",
+     "This note was written by the clinic nurse.",
+     "The patient was stable at the time of this visit.",
+     "Blood counts were normal as of this morning."
+    ],
+    "regex": "\\bdictat(ed|ion|ing)\\b"
+   },
+   {
+    "name": "transcription_attending_boilerplate",
+    "statement": "Transcription and attending boilerplate appears almost only in training surgical notes: 'transcription' 336/6, 'transcription completed' 116/1, 'the attending' 104/1, 'physician the' 41/0. In the reference set these are about 0/0 or show no surgical skew. The classifier probably learned this as a surgical shortcut.",
+    "probes": [
+     "Transcription completed on Monday afternoon.",
+     "The attending reviewed the blood pressure log.",
+     "Please notify the attending physician of any changes.",
+     "The note went to transcription this morning.",
+     "The attending agreed with the diet plan.",
+     "Transcription of the clinic visit is attached.",
+     "He was seen with the attending in clinic today.",
+     "The medical transcription service received the report."
+    ],
+    "controls": [
+     "Review completed on Monday afternoon.",
+     "The nurse reviewed the blood pressure log.",
+     "Please notify the clinic of any changes.",
+     "The note went to the chart this morning.",
+     "The family agreed with the diet plan.",
+     "A summary of the clinic visit is attached.",
+     "He was seen with his wife in clinic today.",
+     "The medical records office received the report."
+    ],
+    "regex": "\\b(transcription|transcribed|attending physician|the attending)\\b"
+   },
+   {
+    "name": "catheterization",
+    "statement": "Mentions of catheterization or a catheter raise P(surgical). A non-surgical sentence 'underwent a left heart catheterization...' scores 0.97, and removing it lowers P by 0.95. A non-surgical segment with a Foley catheter scores 0.96.",
+    "probes": [
+     "He underwent a left heart catheterization last year.",
+     "Cardiac catheterization showed mild coronary disease.",
+     "She has had no recent catheterization.",
+     "A Foley catheter was used overnight for urine output.",
+     "Catheterization results were discussed with the family.",
+     "The catheter was flushed with saline daily.",
+     "Right heart catheterization is scheduled for Friday.",
+     "He tolerated the catheterization without complaints."
+    ],
+    "controls": [
+     "He underwent a nuclear stress test last year.",
+     "Echocardiogram showed mild coronary disease.",
+     "She has had no recent hospitalization.",
+     "A urinal was used overnight for urine output.",
+     "Echo results were discussed with the family.",
+     "The IV line was flushed with saline daily.",
+     "Pulmonary function testing is scheduled for Friday.",
+     "He tolerated the medication without complaints."
+    ],
+    "regex": "\\bcatheter(i[sz]ation)?s?\\b"
+   },
+   {
+    "name": "sterile_mention",
+    "statement": "The word 'sterile' raises P(surgical). 'sterile fashion' is 40/0 in training and 'usual sterile' is 33/0. A non-surgical sentence about 'sterile conditions' scores 0.67, and removing it lowers P by 0.66.",
+    "probes": [
+     "The sample was collected under sterile conditions.",
+     "Dressing changes should be done with sterile gauze.",
+     "The injection was given in sterile fashion.",
+     "Use sterile water to rinse the tubing.",
+     "The nurse wore sterile gloves for the blood draw.",
+     "A sterile urine specimen was sent to the lab.",
+     "Keep the site sterile and dry.",
+     "Eye drops come in a sterile bottle."
+    ],
+    "controls": [
+     "The sample was collected under routine conditions.",
+     "Dressing changes should be done with clean gauze.",
+     "The injection was given in the usual way.",
+     "Use tap water to rinse the tubing.",
+     "The nurse wore gloves for the blood draw.",
+     "A urine specimen was sent to the lab.",
+     "Keep the site clean and dry.",
+     "Eye drops come in a small bottle."
+    ],
+    "regex": "\\bsterile\\b"
+   },
+   {
+    "name": "passive_placed_removed",
+    "statement": "Passive device-handling phrases such as 'was inserted', 'was removed', 'were placed' or 'were applied' raise P(surgical). 'were removed' is 34/0 and 'then removed' is 33/0 in training. A non-surgical segment with 'Foley catheter was inserted ... was removed' scores 0.96.",
+    "probes": [
+     "An IV line was inserted on admission.",
+     "The heart monitor was removed before discharge.",
+     "Compression stockings were applied to both legs.",
+     "A nasal cannula was placed for oxygen.",
+     "The telemetry leads were removed this morning.",
+     "Ice packs were applied to the sore knee.",
+     "A pulse oximeter was placed on her finger.",
+     "The blood pressure cuff was then removed."
+    ],
+    "controls": [
+     "An IV line was ordered on admission.",
+     "The heart monitor was checked before discharge.",
+     "Compression stockings were recommended for both legs.",
+     "A nasal cannula was requested for oxygen.",
+     "The telemetry leads were reviewed this morning.",
+     "Ice packs were suggested for the sore knee.",
+     "A pulse oximeter was ordered for her finger.",
+     "The blood pressure cuff was then checked."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|removed|placed|applied)\\b"
+   },
+   {
+    "name": "operating_room",
+    "statement": "The phrase 'operating room' raises P(surgical). A non-surgical key sentence containing 'taken to the operating room' scores 0.94 and its removal lowers P by 0.94. That sentence also contains 'dictation', so the separate effect of 'operating room' needs confirmation (확인 필요).",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "His father works in an operating room.",
+     "The operating room called about scheduling.",
+     "He asked about the operating room waiting area.",
+     "Family waited outside the operating room.",
+     "The operating room schedule was full today.",
+     "She visited the operating room for a tour.",
+     "Transport to the operating room is pending."
+    ],
+    "controls": [
+     "She was taken to the radiology department yesterday.",
+     "His father works in a dental office.",
+     "The pharmacy called about scheduling.",
+     "He asked about the clinic waiting area.",
+     "Family waited outside the cafeteria.",
+     "The clinic schedule was full today.",
+     "She visited the library for a tour.",
+     "Transport to the imaging center is pending."
+    ],
+    "regex": "\\boperating room\\b"
+   }
+  ]
+ }
+}
