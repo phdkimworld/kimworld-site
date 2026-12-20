@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s48-control-r1",
+ "caller": "bio",
+ "run_id": "50618563787",
+ "at": "2026-12-20T11:21:57+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.159672,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Named procedures in history (-ectomy, -plasty, stenting, catheterization)",
+    "statement": "Non-surgical segments that mention a past procedure by name get high P(surgical). 'Distant history of appendectomy' lowers P by 0.62. 'status post ... PTCA and stenting' lowers it by 0.44. 'left heart catheterization ... stents' lowers it by 0.52. 'carotid endarterectomy' lowers it by 0.37.",
+    "probes": [
+     "Distant history of appendectomy.",
+     "He had coronary angioplasty in 2005.",
+     "She had a cholecystectomy several years ago.",
+     "Past history includes carotid endarterectomy.",
+     "Two stents were placed in the right coronary artery last year.",
+     "He underwent left heart catheterization on admission.",
+     "History of hip arthroplasty on the left.",
+     "Her mother had a hysterectomy at age forty."
+    ],
+    "controls": [
+     "Distant history of asthma.",
+     "He had coronary disease in 2005.",
+     "She had gallstones several years ago.",
+     "Past history includes carotid stenosis.",
+     "Two lesions were found in the right coronary artery last year.",
+     "He underwent an echocardiogram on admission.",
+     "History of hip arthritis on the left.",
+     "Her mother had anemia at age forty."
+    ],
+    "regex": "\\b(\\w+ectomy|\\w+otomy|\\w+plasty|status post|stent(s|ed|ing)?|catheterization|PTCA|angioplasty)\\b"
+   },
+   {
+    "name": "PROCEDURE section header",
+    "statement": "A 'PROCEDURE(S):' header pushes P(surgical) up even in stress-test and lab sections. 'PROCEDURE AND INTERPRETATION:' lowers P by 0.91. 'PROCEDURES:,1.' after a lipid profile lowers it by 0.91. 'PROCEDURE DONE:' appears in a segment scored 0.97.",
+    "probes": [
+     "PROCEDURE: Treadmill stress test.",
+     "PROCEDURES: 1. Chest x-ray.",
+     "PROCEDURE AND INTERPRETATION: Baseline heart rate 67.",
+     "PROCEDURE DONE: Echocardiogram.",
+     "PROCEDURE NOTE: The patient tolerated the exam well.",
+     "Lipid profile: cholesterol 157. PROCEDURES: none.",
+     "PROCEDURE: Pulmonary function testing.",
+     "REASON FOR TEST: Chest pain. PROCEDURE: Bruce protocol."
+    ],
+    "controls": [
+     "TEST: Treadmill stress test.",
+     "STUDIES: 1. Chest x-ray.",
+     "INTERPRETATION: Baseline heart rate 67.",
+     "STUDY DONE: Echocardiogram.",
+     "NOTE: The patient tolerated the exam well.",
+     "Lipid profile: cholesterol 157. ALLERGIES: none.",
+     "REQUEST: Pulmonary function testing.",
+     "REASON FOR TEST: Chest pain. PROTOCOL: Bruce."
+    ],
+    "regex": "\\bprocedures?( done| note| and interpretation)?\\s*:"
+   },
+   {
+    "name": "Musculoskeletal joint/fracture vocabulary",
+    "statement": "Orthopedic exam terms raise P(surgical) in non-surgical notes. Removing 'patellar crepitus with knee motion' lowers P by 0.44. Removing 'no instability of the knee and no effusion' lowers it by 0.33. Removing 'left hip fracture' lowers it by 0.56. Removing 'meniscus tear left knee' lowers it by 0.46.",
+    "probes": [
+     "There was patellar crepitus with knee motion.",
+     "There was no instability of the knee and no effusion.",
+     "Reason for consultation: left hip fracture.",
+     "He has a strained left knee.",
+     "There is bruising around the posterior heel.",
+     "Range of motion of the hip is limited.",
+     "The Achilles tendon appears tender.",
+     "X-ray of the ankle shows a fracture."
+    ],
+    "controls": [
+     "There was mild discomfort with motion.",
+     "There was no tenderness and no swelling.",
+     "Reason for consultation: left sided pain.",
+     "He has a strained left neck.",
+     "There is bruising around the posterior neck.",
+     "Range of motion of the neck is limited.",
+     "The abdomen appears tender.",
+     "X-ray of the chest shows pneumonia."
+    ],
+    "regex": "\\b(knees?|hips?|patellar?|meniscus|crepitus|effusion|fractures?|tendon|heel|ankle)\\b"
+   },
+   {
+    "name": "Skin tear / wound / healing language",
+    "statement": "Descriptions of torn skin, open wounds or healing raise P(surgical). 'small tear of the skin' lowers P by 0.50. 'heal by secondary intention' lowers it by 0.44 in a segment that also mentions an open wound. 'ripped a portion of the skin' appears in a segment scored 0.51.",
+    "probes": [
+     "There is a small tear of the skin near the meatus.",
+     "He still has an open wound on his back.",
+     "This probably will heal once chemotherapy is finished.",
+     "The bump ripped part of the skin last night.",
+     "There is a laceration on the left forearm.",
+     "The wound has no active drainage.",
+     "The skin tear has not yet healed.",
+     "A small laceration was noted on the chin."
+    ],
+    "controls": [
+     "There is a small patch of redness near the meatus.",
+     "He still has a mild rash on his back.",
+     "This probably will improve once chemotherapy is finished.",
+     "The bump itched last night.",
+     "There is a freckle on the left forearm.",
+     "The rash has no active drainage.",
+     "The skin redness has not yet faded.",
+     "A small mole was noted on the chin."
+    ],
+    "regex": "\\b(wounds?|tear|torn|ripped|lacerations?|heal(ed|ing|s)?|open lesions?)\\b"
+   },
+   {
+    "name": "Operative planning / operating room / risk discussion",
+    "statement": "Talk of surgery, the operating room or procedural risks raises P(surgical). 'taken to the operating room' lowers P by 0.67. 'risks of bleeding, infection ... future surgery' lowers it by 0.25 in a segment scored 0.81. A patient reluctant about the risks of a test lowers it by 0.39. 'willing to undergo further procedure' lowers it by 0.14.",
+    "probes": [
+     "She was recently taken to the operating room.",
+     "I think his best option is operative fixation.",
+     "We discussed the risks of bleeding and infection.",
+     "She is willing to undergo further treatment.",
+     "He may need future surgery on the shoulder.",
+     "The risks of the test were explained to him.",
+     "We reviewed operative versus nonoperative treatment.",
+     "He is scheduled for surgery next week."
+    ],
+    "controls": [
+     "She was recently taken to the radiology suite.",
+     "I think his best option is physical therapy.",
+     "We discussed the diet and exercise plan.",
+     "She is willing to continue further treatment.",
+     "He may need future therapy on the shoulder.",
+     "The purpose of the test was explained to him.",
+     "We reviewed medication versus lifestyle treatment.",
+     "He is scheduled for clinic next week."
+    ],
+    "regex": "\\b(operating room|operative|nonoperative|surgery|surgical|risks?|undergo)\\b"
+   },
+   {
+    "name": "Parenteral route words (subcutaneous / inject / IV)",
+    "statement": "Injection-route words in medication lists raise P(surgical). The fragment 'subcutaneous for DVT prophylaxis' lowers P by 0.48 in a segment scored 0.53. 'subcutaneous' overlaps with operative vocabulary such as 'subcutaneous tissues were irrigated'. Oral-only medication lists score about 0.03.",
+    "probes": [
+     "Heparin 5000 units subcutaneous for DVT prophylaxis.",
+     "Procrit 10,000 units injected every Tuesday.",
+     "She received IV antibiotics overnight.",
+     "Insulin is given subcutaneously before meals.",
+     "He was treated with intravenous fluids.",
+     "Enoxaparin 40 mg subcutaneous daily.",
+     "Vitamin B12 injection monthly.",
+     "Give IV furosemide 40 mg once."
+    ],
+    "controls": [
+     "Heparin 5000 units daily for DVT prophylaxis.",
+     "Procrit 10,000 units given every Tuesday.",
+     "She received oral antibiotics overnight.",
+     "Insulin is given before meals.",
+     "He was treated with oral fluids.",
+     "Enoxaparin 40 mg daily.",
+     "Vitamin B12 tablet monthly.",
+     "Give furosemide 40 mg once."
+    ],
+    "regex": "\\b(subcutaneous(ly)?|inject(ion|ed|s)?|IV|intravenous(ly)?)\\b"
+   }
+  ]
+ }
+}
