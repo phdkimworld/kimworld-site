@@ -22357,6 +22357,22 @@
     "price": 41900,
     "rocket": false,
     "src": "search:보스웰리아 캡슐"
+   },
+   {
+    "name": "GNC 보스웰리아 추출물 450mg 캡슐, 100정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=68281168&itemId=17235445729&vendorItemId=72495288731&traceid=V0-153-fb62d873874062d1&clickBeacon=698b3ab0-fcad-11f1-b691-c9a3389d5c48%7E3&requestid=20261221044155521147746860&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Wgrlop8ZXHPYZIAJWg7VYNpmg2KUDAULCosXzNM7Qb1JHjvNDb7BQJRd_14uDZw_gNDs3j1D9a9ny63Qn739I1Vc9lVaCs-0_70iZoSyB8nuqJcZR_PI3YLW7Q3WLQzU8h6lsRCn1oyCgUwuzvH9cGjHK-qr3TlNt1Q4h-ldBwKdcMB5QPr6RKvx16xmggStnOk8PEjm5SY0eN5m1EzAEKsJKjvX9j0pO4PCEEuYway0ya3-79FBUjTTF7TTnMWjW5173rVTm5oPn-lT_glHkSrYiMtTQz7uZgQb464r9bAo3uXzrJdNsHTpVjncfBfY-VU6Cfo030iWOf2H_imWQdJnlexbSJw466_yuwsL5deH0Fw0tqsPisW_Tj7GCPVCz09j8_wUBploRIShY7272tcMWzCZCEujJ_YiS83P-Dc537c3enRbVmdXJj9MEU-uuWTq6xOm0v0H1kbUx-KJwcgEL-7Bz0WZ8icCrsngdFhOFSRtxgymnMr10nVmQatEMcVxFgkxgif_KshQQHWwIfnK2nGot3hg3J1t2tE=",
+    "price": 29370,
+    "rocket": false,
+    "src": "search:보스웰리아"
+   },
+   {
+    "name": "조아제약 보스웰리아 2박스 총 180정 6개월분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=247891891&itemId=28619378968&vendorItemId=95562623551&traceid=V0-153-2f00ddc9f33ec8ac&requestid=20261221044155521147746860&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/l7uUfN6ZIfeY1Z-Wl0g8pjQePJzQdrTNUbNI87tUdz9lAezezXe7jqVu7xd7FclFKkHCpiMNtphJEtLVwbmR0xTnEwLnPHSilgwkjEh4a8-z36jTSmdMR-UZxzU21scmW5R4OgvqmNfwhjQN-hKr88Guu3QWzCXl0zsDLNa1giIvnK56YeEfu-aXJrx3BpexMW__ltzkr9rha1183zLvR4vFJxQlPWnYPReePlO402gyuuYILcGt3HvAMq5XNJ16chfc7cDqqvsL3P_a-yNGQm3TmruqErKOW68jJoB33pHSMS4VZbzj7hTUp3PnpAJIZ6Ira5t_Raz-podWQW31CnZOVY7NzJf8NC106BYw-7Gv1ibKuFitotsLAWEHok8KLbX_c8-2dO32GwNcWD1ZUoxUQHfz4DtxLSLPFtfUsl2cExae0ZNrGntG6Q4WkicetTvoDg-mE6LBVLbnW0u5Q7aMwJIf2-ho3QhIxbNxhALuB-viM6Blt0Vn1tU4AJVrzY9-z58_SIGufbgF6HXQsAkRRtJdVj67b9JNQgNMsYIssi0IM5R0WkFw",
+    "price": 27070,
+    "rocket": false,
+    "src": "search:보스웰리아"
    }
   ],
   "order": "fixed",
@@ -22377,7 +22393,10 @@
    "any": [
     "보스웰리아|Boswellia|boswellia"
    ],
-   "not": "UC-II|UC2|콜라겐|글루코사민|MSM|콘드로이친|강아지|반려|크림|젤|패치|어린이|강황|커큐민|멀티|초록입홍합|분말 스틱"
+   "not": "UC-II|UC2|콜라겐|글루코사민|MSM|콘드로이친|강아지|반려|크림|젤|패치|어린이|강황|커큐민|멀티|초록입홍합|분말 스틱",
+   "done": [
+    "보스웰리아"
+   ]
   },
   "q": "무릎"
  },
