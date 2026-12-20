@@ -21343,5 +21343,74 @@
    ],
    "not": "글루코사민|MSM|엠에스엠|반려|강아지|고양이|펫|키즈|애견|어린이|유아|보스웰리아|초록입홍합|크림|젤|패치|물티슈|코엔자임|코큐텐|유산균|비피더스|칼슘|마그네슘|비타민D|프로테오글리칸|콜라겐|세트|액상|약국용"
   }
+ },
+ "night-driving-glare-lutein-worry-story": {
+  "title": "밤 운전 눈부심, 지아잔틴·루테인 고르는 기준",
+  "point": "통 뒷면에서 지아잔틴이 함께 들었는지와 하루 함량(연구는 지아잔틴 14mg·루테인 7mg)을 확인",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "루테인과 지아잔틴이 함께 표기",
+    "rx": "지아잔틴|제아잔틴|zeaxanthin"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "지아잔틴 14mg + 루테인 7mg, 6개월 (미국 33명) — 통 뒷면 함량 확인",
+    "rx": "[0-9.]+ ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "루테인 20mg과 제아잔틴 4mg 60 소프트젤 | 자연 그대로의 올트랜스 메리골드 추출물 5:1 비율",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8786844986&itemId=27415066730&vendorItemId=94971282480&traceid=V0-153-5c69af8c2889ec00&requestid=20261208220849858239024910&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/XAQOh9qzgBF7MDWNXGoh2dScfsB9kmMfBQv8WjdSeKTKfo6QSKWUVwJ6UNE-Zja7SAHZk5c_6byixpUI21XZEFStix7ebGL6WuakWg8hYQvICLgTyDyi9GMeaJKLcWET6vmkv1dAt_v4WAnr5xY2NvYGO_3rH8zz8z9w7aPI1KyKjEQCzdGiqBcobltTvrZg_LZ46x9MU9WBp5JGGv3j_MStjlUo-Qw2Ym1iGkzcA7AnvHyIO8tIXsNC-MeMt93opd8wS3Fq1dscCQpoCcg7Z6JLwh64PezZUdlKSrNNDoHsemIAHRylHmRRyx-IY6kr6g7kWIfrT_eX_BJcZzHHq_SfIKBoeGgmI3jLlsom7gejowGp1HEAXt1fwZ39WFbrHCPDDtggm1dzT1Kc7aV-pc_-Pop7Ie5M4oBwSuqfiQPF8Xtcfwk0IwxdT-O_Fixu7YUMw1X03TknoGj60gXTeU8A5uLANsevWt8DceedT7F6vjmCwfzNVL3Q-xRlygVSWVum_3E_2wVvRjEUgHcONROijFmyLOzi1W57uvUKw-JU9GeInGb77Kcs",
+    "price": 71600,
+    "rocket": false,
+    "src": "device:지아잔틴 20mg"
+   },
+   {
+    "name": "네이처스플러스 제아잔틴 함유 울트라 루테인 20mg 소프트젤 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8318865287&itemId=22494508303&vendorItemId=88125961221&traceid=V0-153-dbb0ac23279a6608&requestid=20261208220849858239024910&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/QVOlDNKwtVGvtARNQY_QG6eM-2prPJT7E_S0-697109oxGCiIQ2AdBUYw7z27eyCUnK2qkkRWPBfLnADR8jyC87cizfFGRwGw51PQDyQvki1btsbNy4FWFswjN54BqbFOc_0nW_YNzC9baN4o5WeIcWXGxSeXNdeiGl8aBLxCjnEWJEm69JJS9_7hehWlnqFYc-om4DqU_BIfGroGdnwz9l7yKnGdY-oMrPkWzOdarfAoRBIIb6rIt-JrS5WYqoTCMZ5ObbCYDtSlEctn4XtShxam28d8zOeHHyideQS6jiwYT7wTvUhNNJYL0sgxMb9tx3SDus6VC7k9DigUI1jiNJ9I82Vdxk7MFYJK9F2hbtUCDEHed64kOR8tOM07noSa2J0VeCqAbXAt4zU1owi5gtRkUkxIn9o6lcUCb3zav_0gH-YwejSF_4LthyMGv0gTIUG0VAd_Q2ga3iZZT6sF4niErieea-gFaj2u0BJvKsibUHtYwvoqkjrydY16HpcQKAmyoXJ6GsnLlVYqn1WPpGttwLldk9cl1P-juEo-f3YuudJ-yUYtFy5F1I=",
+    "price": 47400,
+    "rocket": false,
+    "src": "device:지아잔틴 20mg"
+   },
+   {
+    "name": "아이원 루테인지아잔틴 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmlutein&pageKey=1400327887&itemId=17400082128&vendorItemId=71619989603&traceid=V0-153-dd98e7646274beb8&requestid=20261220103211329295443004&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/rRB0soqkbjbsaRnlrdaetuDAFyA8R8HPJqjMkgdreLmcGRcaBJ3SOTuBirK-KJfkYiLKo_fkG4YBjBxCYckLYTNOL0OO5DcrZK4jBT_frXZpwu2WGwY6zVP6HMkAA3cB0Yh5pei2QAK1iRyxM5gw0fnAFWNNQrKFyjiYGsaaKhk_xjVACLl0VwfDuiAX2_yYKcoFFrAIBsVBqaUtplSppVbbN0rwwrqRLTjUb4TCPLgNAqG1umOuWjeSwdGf02yPiAFwsOe_h-AZWZ6sfPE6eueDEIbWHlG1xOoZbi_THmFO2WaCiQmBhMMMGeKjo8li5enhxXn3Jvaudk-0sy_mInvCBPUZ6NyYjcRFh_814wRmZBlyOLo_Fjl23ou5cO-eHw_Vr--6ZzPquIgTj0bCL2DVnYZpj0V-rXDJiW5goIKMxDkZwPp_9Lxqw7D0scXmnjXK91s6UDaFwQdLzu2RMc6tJlkXZmgQZU238EuNvvCUhcF_1Od_BJeesjtNCQm3ZNlNWiEtae03WSX9RWs7aV7BqHpxXw==",
+    "price": 18990,
+    "rocket": true,
+    "src": "mall:lutein"
+   },
+   {
+    "name": "스포츠리서치 루테인 20mg + 제아잔틴 4mg 베지 소프트젤, 120정, 1개",
+    "url": "https://link.coupang.com/a/fdOp6AYZk4",
+    "brand": "스포츠리서치",
+    "form": "베지 소프트젤",
+    "src": "list:루테인"
+   }
+  ],
+  "order": "fixed",
+  "guide": "lutein",
+  "og": [
+   "밤 운전 눈부심",
+   "지아잔틴·루테인 함께"
+  ],
+  "rule": {
+   "queries": [
+    "루테인 지아잔틴",
+    "지아잔틴",
+    "루테인지아잔틴164",
+    "제아잔틴 루테인",
+    "루테인 지아잔틴 20mg"
+   ],
+   "all": [],
+   "any": [
+    "지아잔틴|제아잔틴|zeaxanthin|Zeaxanthin"
+   ],
+   "not": "반려|강아지|고양이|펫|키즈|어린이|유아|오메가|아스타|빌베리|비타민A|종합|세트|아레즈|AREDS|아연|비타민C"
+  }
  }
 }
