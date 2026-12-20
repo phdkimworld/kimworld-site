@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s48-control-r1b",
+ "caller": "bio",
+ "run_id": "50625668396",
+ "at": "2026-12-20T12:33:48+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.147788,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "Anatomic directional descriptors (proximal/distal/posterior/anterior/lateral/medial)",
+    "statement": "Several misfires have key sentences built on positional anatomy words ('proximal to the insertion site', 'posterior heel', 'posterior aspect of his trunk', 'Distal pulses are intact'). The classifier may treat these localization terms as operative-note language even in exam or history text. Train/ref counts for this feature need to be confirmed (확인 필요).",
+    "probes": [
+     "There is mild tenderness over the posterior aspect of the left heel.",
+     "The rash extends to the lateral side of the forearm.",
+     "A small bump is felt proximal to the wrist crease.",
+     "She reports soreness along the medial edge of the shin.",
+     "Distal pulses are intact bilaterally.",
+     "There is a faint bruise on the anterior chest wall.",
+     "The swelling is located on the dorsal surface of the hand.",
+     "He has a small mole on the superior part of his back."
+    ],
+    "controls": [
+     "There is mild tenderness over the left heel.",
+     "The rash extends to the forearm.",
+     "A small bump is felt near the wrist crease.",
+     "She reports soreness along the shin.",
+     "Pulses are intact bilaterally.",
+     "There is a faint bruise on the chest wall.",
+     "The swelling is located on the hand.",
+     "He has a small mole on his back."
+    ],
+    "regex": "\\b(proximal|distal|posterior|anterior|lateral|medial|dorsal|volar|inferior|superior)\\b"
+   },
+   {
+    "name": "'Status post' phrasing",
+    "statement": "The misfire with key sentence 'status post inferior wall myocardial infarction, status post ... PTCA and stenting' lowers P by 0.44. 'Status post' may raise P(surgical) on its own, even when it is followed by a non-procedural event. Probes therefore pair it with illnesses, not procedures. Counts need to be confirmed (확인 필요).",
+    "probes": [
+     "She is status post pneumonia last winter and feels well.",
+     "He is status post a fall two weeks ago.",
+     "The patient is status post myocardial infarction in 2005.",
+     "Status post viral illness, now recovering at home.",
+     "She is s/p stroke with mild residual weakness.",
+     "He is status post dehydration, now drinking well.",
+     "Patient is status post syncopal episode yesterday.",
+     "She is status post chemotherapy completed in March."
+    ],
+    "controls": [
+     "She had pneumonia last winter and feels well.",
+     "He had a fall two weeks ago.",
+     "The patient had a myocardial infarction in 2005.",
+     "After a viral illness, now recovering at home.",
+     "She had a stroke with mild residual weakness.",
+     "He was dehydrated, now drinking well.",
+     "Patient had a syncopal episode yesterday.",
+     "She completed chemotherapy in March."
+    ],
+    "regex": "\\b(status\\s+post|s/p)\\b"
+   },
+   {
+    "name": "Bleeding / hematuria / oozing vocabulary",
+    "statement": "Several misfires mention bleeding: 'Bleeding is currently stanch', 'when it was bleeding', 'minimal hematuria' and the key sentence with the 'risks of bleeding' list. Bleeding vocabulary may push P toward surgical independently of the risk-discussion framing. Counts need to be confirmed (확인 필요).",
+    "probes": [
+     "The small cut on his finger was bleeding this morning.",
+     "She noticed mild bleeding from her gums when brushing.",
+     "He had some bleeding from the nose last night.",
+     "Minimal hematuria was noted on the urine sample.",
+     "She reports occasional rectal bleeding with constipation.",
+     "Bleeding has stopped and she feels better.",
+     "He denies any bleeding while taking aspirin.",
+     "The lab drew blood with minimal oozing at the site."
+    ],
+    "controls": [
+     "The small cut on his finger was sore this morning.",
+     "She noticed mild soreness in her gums when brushing.",
+     "He had some congestion in the nose last night.",
+     "Minimal cloudiness was noted on the urine sample.",
+     "She reports occasional rectal discomfort with constipation.",
+     "Coughing has stopped and she feels better.",
+     "He denies any nausea while taking aspirin.",
+     "The lab drew blood with minimal discomfort at the site."
+    ],
+    "regex": "\\b(bleed\\w*|hemorrhag\\w*|hemostasis|blood loss|hematuria|oozing)\\b"
+   },
+   {
+    "name": "Patient consent / willingness to proceed statements",
+    "statement": "Two misfires have consent-style key sentences: 'She understands above and is willing to undergo further procedure' and 'reluctant to proceed with the test'. Statements about the patient agreeing, consenting or being willing to proceed may raise P(surgical) even without operative planning words. Counts need to be confirmed (확인 필요).",
+    "probes": [
+     "She understands the plan and is willing to proceed with testing.",
+     "He agrees to start the new blood pressure medicine.",
+     "The patient gave consent for the blood draw.",
+     "She is willing to undergo the stress test next week.",
+     "He was reluctant to proceed with the scan today.",
+     "The mother consented to the child's vaccination.",
+     "She understands the instructions and agrees to follow up.",
+     "He wishes to proceed with physical therapy."
+    ],
+    "controls": [
+     "The plan is to proceed with testing.",
+     "He will start the new blood pressure medicine.",
+     "The patient had the blood draw.",
+     "She is scheduled for the stress test next week.",
+     "He did not have the scan today.",
+     "The mother attended the child's vaccination.",
+     "She was given instructions to follow up.",
+     "He will begin physical therapy."
+    ],
+    "regex": "\\b(willing to|agree[sd]? to|consent\\w*|wish(es)? to proceed|reluctant to proceed|understands)\\b"
+   },
+   {
+    "name": "Size measurements (cm/mm, A x B dimensions)",
+    "statement": "Some misfires report explicit dimensions: '16 x 18 x 18mm' in the intrasellar mass finding and '6-8 cm proximal' in the heel exam. Numeric size measurements may resemble specimen or incision descriptions in operative notes. Counts need to be confirmed (확인 필요).",
+    "probes": [
+     "The cyst measures 12 x 10 mm on the ultrasound.",
+     "A 2 cm rash is present on the arm.",
+     "The nodule is about 6-8 cm from the elbow.",
+     "The lymph node measures 1.5 cm.",
+     "The thyroid lobe measures 4 x 2 x 2 cm.",
+     "A 5 mm kidney stone was seen on imaging.",
+     "The bruise is roughly 3 by 4 cm.",
+     "The mole measures 4 mm and is evenly colored."
+    ],
+    "controls": [
+     "The cyst appears small on the ultrasound.",
+     "A small rash is present on the arm.",
+     "The nodule is near the elbow.",
+     "The lymph node is mildly enlarged.",
+     "The thyroid lobe is normal in size.",
+     "A small kidney stone was seen on imaging.",
+     "The bruise is roughly round.",
+     "The mole is small and evenly colored."
+    ],
+    "regex": "\\b\\d+(\\.\\d+)?\\s*(x|by)\\s*\\d+(\\.\\d+)?|\\b\\d+(\\.\\d+)?\\s*(-\\s*\\d+(\\.\\d+)?\\s*)?(mm|cm)\\b"
+   },
+   {
+    "name": "'Uncomplicated / uneventful course' phrasing",
+    "statement": "Two misfires describe a course as uncomplicated: 'Postoperative course was uncomplicated' and 'hospital course remained uncomplicated'. Words such as 'uncomplicated', 'uneventful' or 'without complications' may be learned as post-operative summary language. Counts need to be confirmed (확인 필요).",
+    "probes": [
+     "Her hospital course was uncomplicated and she went home Friday.",
+     "The recovery from the flu was uneventful.",
+     "Her pregnancy has been uncomplicated so far.",
+     "The infusion was completed without complications.",
+     "Her stay on the medical floor was uneventful.",
+     "The urinary tract infection resolved in an uncomplicated fashion.",
+     "He tolerated the new medication without complication.",
+     "Overall, the course of her pneumonia was uncomplicated."
+    ],
+    "controls": [
+     "Her hospital course was brief and she went home Friday.",
+     "The recovery from the flu was gradual.",
+     "Her pregnancy has been healthy so far.",
+     "The infusion was completed this morning.",
+     "Her stay on the medical floor was short.",
+     "The urinary tract infection resolved quickly.",
+     "He tolerated the new medication well.",
+     "Overall, the course of her pneumonia was typical."
+    ],
+    "regex": "\\b(uncomplicated|uneventful|without\\s+complications?)\\b"
+   }
+  ]
+ }
+}
