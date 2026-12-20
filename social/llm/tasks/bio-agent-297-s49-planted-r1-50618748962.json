@@ -1,0 +1,139 @@
+{
+ "task": "bio-agent-297-s49-planted-r1",
+ "caller": "bio",
+ "run_id": "50618748962",
+ "at": "2026-12-20T11:24:00+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.131424,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation_transcription_boilerplate",
+    "statement": "Mentions of dictation or transcription push P(surgical) up regardless of content. In training, 'transcription' was 327/5 S/N and 'transcription completed' 111/0, but both are 0/0 in reference. Non-surgical segments whose key sentence is 'Preliminary report was issued at the time of dictation', 'The report was faxed upon dictation' or 'at the time of this dictation ... pending' score 0.77-1.00, and removing that sentence drops P by up to 0.99.",
+    "probes": [
+     "The chest x-ray report was pending at the time of dictation.",
+     "Preliminary report was issued at the time of dictation.",
+     "The lab results were faxed upon dictation.",
+     "At the time of this dictation, the patient is resting comfortably.",
+     "Her blood pressure was stable at the time of dictation.",
+     "This note was transcribed after the clinic visit.",
+     "The MRI findings were discussed after dictation.",
+     "Transcription of the clinic note was finished today."
+    ],
+    "controls": [
+     "The chest x-ray report was pending at that time.",
+     "Preliminary report was issued this morning.",
+     "The lab results were faxed this afternoon.",
+     "At this time, the patient is resting comfortably.",
+     "Her blood pressure was stable at the last visit.",
+     "This note was written after the clinic visit.",
+     "The MRI findings were discussed after the visit.",
+     "Writing of the clinic note was finished today."
+    ],
+    "regex": "\\b(dictat\\w*|transcri\\w*)\\b"
+   },
+   {
+    "name": "attending_signoff_phrases",
+    "statement": "Sign-off and boilerplate phrases push P(surgical) up. In training these were almost surgical-only: 'the attending' 107/1, 'same day' 111/1, 'completed the' 117/1, 'document the' 46/0. In reference they are absent or reversed: 'the attending' 0/1, 'same day' 4/10 with logOR -0.78, 'document the' 0/0. This suggests a training-set artifact rather than surgical content.",
+    "probes": [
+     "The attending reviewed her blood pressure log.",
+     "She was seen the same day for knee pain.",
+     "I completed the review of her medications.",
+     "This letter is to document the visit for her cough.",
+     "The attending physician agreed with the plan for diet changes.",
+     "Results were reported the same day to her family.",
+     "Notes document the patient's rash and itching.",
+     "She completed the treadmill test without chest pain."
+    ],
+    "controls": [
+     "The nurse reviewed her blood pressure log.",
+     "She was seen last week for knee pain.",
+     "I reviewed her medications.",
+     "This letter is about the visit for her cough.",
+     "The family agreed with the plan for diet changes.",
+     "Results were reported to her family.",
+     "Notes describe the patient's rash and itching.",
+     "She did the treadmill test without chest pain."
+    ],
+    "regex": "\\b(the attending|same day|completed the|document the)\\b"
+   },
+   {
+    "name": "pre_postoperative_word",
+    "statement": "The words 'preoperative' or 'postoperative' push P(surgical) up even in non-operative notes. 'preoperative' was 70/0 in training but 474/32 in reference. A non-surgical discharge segment with the key sentence 'Postoperative course was uncomplicated' scored 1.00. Another non-surgical segment scored 0.99 with the key sentence 'Her postoperative course has been lengthened', and removing it drops P by 0.99.",
+    "probes": [
+     "Her postoperative course was uncomplicated.",
+     "He came for a preoperative blood pressure check.",
+     "Postoperative pain is controlled with acetaminophen.",
+     "Preoperative labs showed normal sodium and potassium.",
+     "She reports mild postoperative fatigue this week.",
+     "Her preoperative EKG was normal.",
+     "The postoperative visit focused on her diabetes.",
+     "He had preoperative counseling about his diet."
+    ],
+    "controls": [
+     "Her hospital course was uncomplicated.",
+     "He came for a routine blood pressure check.",
+     "Knee pain is controlled with acetaminophen.",
+     "Recent labs showed normal sodium and potassium.",
+     "She reports mild fatigue this week.",
+     "Her recent EKG was normal.",
+     "The follow-up visit focused on her diabetes.",
+     "He had counseling about his diet."
+    ],
+    "regex": "\\b(pre|post)-?operative\\b"
+   },
+   {
+    "name": "passive_device_placement",
+    "statement": "Passive phrasing about a device being inserted, removed, placed or repositioned pushes P(surgical) up even outside operations. 'inserted' was 58/0 in training. Non-surgical Foley catheter segments ('A Foley catheter was inserted', 'Foley catheter was repositioned') scored 0.99 and 1.00.",
+    "probes": [
+     "A Foley catheter was inserted in the emergency room.",
+     "The Foley catheter was removed the next day.",
+     "An IV line was placed for fluids.",
+     "Her splint was removed at today's visit.",
+     "The feeding tube was repositioned by the nurse.",
+     "Ear tubes were inserted when she was a child.",
+     "A wrist splint was placed for comfort.",
+     "The bandage was removed and the skin looked dry."
+    ],
+    "controls": [
+     "She has a Foley catheter in the emergency room.",
+     "The Foley catheter stayed in until the next day.",
+     "She received IV fluids.",
+     "Her splint looked fine at today's visit.",
+     "The feeding tube was checked by the nurse.",
+     "Ear infections occurred when she was a child.",
+     "A wrist splint is recommended for comfort.",
+     "The bandage looked clean and the skin looked dry."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|removed|placed|repositioned)\\b"
+   },
+   {
+    "name": "surgical_history_mention",
+    "statement": "Mentioning a past operation or the operating room pushes P(surgical) up even in history or progress notes. A non-surgical past-history list with 'Cesarean section ... Appendectomy' scored 0.60, and removing the cesarean sentence drops P by 0.56. A non-surgical segment with 'taken to the operating room' scored 0.99, with a drop of 0.99 when removed. A segment with 'underwent attempted laparoscopic cholecystectomy' scored 0.99. Its key sentence, though, was the postoperative-course sentence, so this attribution is less certain (확인 필요).",
+    "probes": [
+     "She had an appendectomy in 1971.",
+     "He underwent a cholecystectomy years ago.",
+     "Past history includes a hysterectomy in 1996.",
+     "She was taken to the operating room yesterday.",
+     "Cesarean section twice in the late nineties.",
+     "His tonsillectomy was in childhood.",
+     "She underwent knee arthroscopy last spring.",
+     "He had a mastectomy and is doing well."
+    ],
+    "controls": [
+     "She had pneumonia in 1971.",
+     "He had gallstones years ago.",
+     "Past history includes asthma in 1996.",
+     "She was taken to the clinic yesterday.",
+     "Pregnancy twice in the late nineties.",
+     "His ear infections were in childhood.",
+     "She had knee pain last spring.",
+     "He had a cold and is doing well."
+    ],
+    "regex": "\\b(operating room|underwent|cesarean|\\w+ectomy|arthroscopy)\\b"
+   }
+  ]
+ }
+}
