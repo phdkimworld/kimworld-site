@@ -22447,6 +22447,22 @@
     "price": 18900,
     "rocket": false,
     "src": "search:커큐민 C3 컴플렉스"
+   },
+   {
+    "name": "쏜리서치 커큐민 피토섬 1000mg (2캡슐당 1000mg)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9334584158&itemId=24915748609&vendorItemId=92660210935&traceid=V0-153-006a5915e63ea32d&requestid=20261221054204115175916847&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/YbQbk-B622IstzktYaEP4I97TSrI7QvXEZUCfHGkZQvVGI3KOnRLN04FsC6JDT3YsNoHk98PfcNlDGNvdB6lvLC8ri_gCB-HFNdrtH3-cKxsU4J_yzaMeE7OG5c8eTV_Xq78nEJSr5ApArY5OaQ0XL_BPs-feIOazSRxwVsdAinjy36SDQn-_xuE0eEp9kd1DspmcRHus4MBzLAiAjpiWxNcnRZAX8vUpNRsvRvdhVlPPyHW9CJrlRxljJuu_cCd257wUEBu2NDJfI4935cQF6E97iXyeoQmuE3bLlAIeuSKbtQ2-sFT5q_sY1ch8DSYoEw8EpPJjNuU7W2B17KdHNQvaZ-zhYXKO1M3zGmiM4khyxstak4iNG7fGtGqjrxWoit3m1SdkJIfoCHWTgrVozJ0gIEZ9Nhgt0V0ufCkz5JdwL2ilA9sDL6nk0wSd-efYCDF5-2t5Y1VsTacP0o_o3rImvT39IAADGSjsdmDmlpVPYPW0Eq4VR-3I2Uw3cbEHU_J4RE2tmGHkQ2vjd-mwDXcqriFFbCBpeH2yP18KwpoCRwO0TM=",
+    "price": 126180,
+    "rocket": false,
+    "src": "search:커큐민 1000mg"
+   },
+   {
+    "name": "Felicewald Collaborating Partners 필리체발트 롱비다 커큐민 흡수UP 강황 쿠르쿠마롱가 커큐미노이드 SLCP 입자기술 네이처스플러스 30탭",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8679354712&itemId=21492066804&vendorItemId=96273630603&traceid=V0-153-d0c26cb03d364474&requestid=20261221054204115175916847&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/lBJ5GKdazaHxhdodlLQstFI_U66bsXBQauJWb3-S-A9H6jWqAiKPe_DEDCAKcv8Ow9rh2tPGQRMKbECJ0K0i0JfTHjieNuPd-CIgRWY2Cj6G-pDlVLBMa8jiKORjp-uVFDlnM_9YvXv2lvY3ivAzk9-CLk70bk0hfVO7VLNFK0MRlR0Xid-vaB_bV5UpI6UJdxZHBi03O8wiZs2EG4wyMlViFdTZkR_-P2Lzw0hfvtMayzOzlQqcoNdSk4LKfKmD0ChXecOTMdrkegIVg7Va1SF_ppoWcI17CEs5gbuSbPXKq055bXrKuGsK8FE3ME1wRVtjQokFOIWOY-EAZy-zFEA7AsPF_tHxePcOxB2PYHXcENgVOC63d-SKjvKaZ3iQwA5z_B19mVPOi6TtS1a872P7K3Ngg09tFsLiHGjwV9W5_Sd0KelWOLZHZ76FPa7_XaJqab_dmGhxmQaQRCYftjQFokLhSrGqpoRJlKJD2gvW-iyUAO6oAkLWc8tZC-exgmT1CTr_7GZ8n-kx6LshaamdBgDdstvHX1JTKR3NpZ3JCbmij0be",
+    "price": 45900,
+    "rocket": false,
+    "src": "search:커큐민 1000mg"
    }
   ],
   "order": "fixed",
@@ -22464,7 +22480,10 @@
    "any": [
     "커큐민|curcumin|Curcumin"
    ],
-   "not": "피토좀|피토솜|파이토좀|리포좀|레스베라|스틱|강아지|반려|어린이|키즈|멀티|젤리|분말 스틱|밀크씨슬|보스웰리아|식약처|식약청|정품 100"
+   "not": "피토좀|피토솜|파이토좀|리포좀|레스베라|스틱|강아지|반려|어린이|키즈|멀티|젤리|분말 스틱|밀크씨슬|보스웰리아|식약처|식약청|정품 100",
+   "done": [
+    "커큐민 1000mg"
+   ]
   },
   "q": "대사증후군"
  },
