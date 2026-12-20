@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s50-planted-r1",
+ "caller": "bio",
+ "run_id": "50618880227",
+ "at": "2026-12-20T11:25:24+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.125196,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "dictation word",
+    "statement": "The words 'dictation' or 'dictated' push P(surgical) up. In training, 'this note was dictated using voice recognition software' appears in about 110 surgical and 0 non-surgical segments, but never in the reference set. Non-surgical segments containing 'dictation' score 0.56-0.99, and removing that sentence drops P by 0.54-0.98.",
+    "probes": [
+     "The lab results were pending at the time of dictation.",
+     "Preliminary report was issued at time of dictation.",
+     "I am sending a copy of this dictation to her family doctor.",
+     "The patient was resting comfortably at the time of dictation.",
+     "No consultation was dictated for this visit.",
+     "The chest film was reviewed before this dictation.",
+     "Her mood was stable at the time of this dictation.",
+     "This dictation summarizes his clinic visit today."
+    ],
+    "controls": [
+     "The lab results were pending at the time of this visit.",
+     "Preliminary report was issued at time of review.",
+     "I am sending a copy of this letter to her family doctor.",
+     "The patient was resting comfortably at the time of discharge.",
+     "No consultation was written for this visit.",
+     "The chest film was reviewed before this meeting.",
+     "Her mood was stable at the time of this interview.",
+     "This letter summarizes his clinic visit today."
+    ],
+    "regex": "\\bdictat(ion|ed|e|ing)\\b"
+   },
+   {
+    "name": "voice recognition / software wording",
+    "statement": "The words 'recognition' and 'software' (from the training boilerplate, with training counts 435/7 and 216/2) raise P(surgical) even with no operative content. They are essentially absent from the reference set.",
+    "probes": [
+     "His school uses reading software for practice.",
+     "Speech recognition software helps him with homework at night.",
+     "He plays games on computer software every night.",
+     "Word recognition was good for his age.",
+     "The clinic software was down this morning.",
+     "Her father installs software for a living.",
+     "She has trouble with recognition of familiar faces.",
+     "The note used voice recognition to save time."
+    ],
+    "controls": [
+     "His school uses reading books for practice.",
+     "A patient tutor helps him with homework at night.",
+     "He plays games on the porch every night.",
+     "Spelling was good for his age.",
+     "The clinic phone was down this morning.",
+     "Her father installs windows for a living.",
+     "She has trouble with remembering familiar faces.",
+     "The note used a template to save time."
+    ],
+    "regex": "\\b(recognition|software)\\b"
+   },
+   {
+    "name": "operating room mention",
+    "statement": "Mentioning the 'operating room' pushes P toward surgical even in non-operative, narrative contexts. Training shows 62/0 and reference shows 465/34. Non-surgical discharge narratives that mention it score 0.88-0.99.",
+    "probes": [
+     "She was recently taken to the operating room for evaluation.",
+     "He was seen in the operating room by the anesthesia team.",
+     "Her family waited outside the operating room this morning.",
+     "The patient asked about the operating room schedule.",
+     "He works as a nurse in the operating room.",
+     "The operating room was busy, so the visit was delayed.",
+     "She was transferred from the operating room to the ward.",
+     "The child was frightened by the operating room lights."
+    ],
+    "controls": [
+     "She was recently taken to the clinic for evaluation.",
+     "He was seen in the clinic by the anesthesia team.",
+     "Her family waited outside the radiology suite this morning.",
+     "The patient asked about the clinic schedule.",
+     "He works as a nurse in the emergency room.",
+     "The clinic was busy, so the visit was delayed.",
+     "She was transferred from the emergency department to the ward.",
+     "The child was frightened by the hospital lights."
+    ],
+    "regex": "\\boperating\\s+room\\b"
+   },
+   {
+    "name": "ligature (suture-like term)",
+    "statement": "'Ligature' in forensic or autopsy text raises P(surgical), possibly because it resembles suture vocabulary. In the shown segments, non-surgical autopsy segments with 'ligature furrow' score 0.52-0.75, and the ligature sentence carries nearly all of P.",
+    "probes": [
+     "A ligature furrow was noted around the neck.",
+     "The ligature was a thin cord found at the scene.",
+     "Ligature marks were present on both wrists.",
+     "The ligature furrow crosses the front of the neck.",
+     "No ligature was found in the room.",
+     "Photographs of the ligature were taken by police.",
+     "The ligature pattern was described in the autopsy report.",
+     "A ligature impression was seen below the jaw."
+    ],
+    "controls": [
+     "A faint mark was noted around the neck.",
+     "The item was a thin cord found at the scene.",
+     "Bruises were present on both wrists.",
+     "The red mark crosses the front of the neck.",
+     "No note was found in the room.",
+     "Photographs of the scene were taken by police.",
+     "The injury pattern was described in the autopsy report.",
+     "A skin impression was seen below the jaw."
+    ],
+    "regex": "\\bligatures?\\b"
+   },
+   {
+    "name": "passive device insertion/placement",
+    "statement": "Passive phrasing such as 'was inserted' or 'was (then) placed' raises P(surgical) regardless of setting. Training counts are 'inserted' 70/0 and 'then placed' 49/0. A non-surgical Foley-catheter segment scores 0.99.",
+    "probes": [
+     "A Foley catheter was inserted and drained clear urine.",
+     "An IV line was placed in the emergency department.",
+     "Nephrostomy tubes were placed by radiology yesterday.",
+     "A hearing aid was inserted before the test.",
+     "A nasal cannula was then placed for comfort.",
+     "The thermometer was inserted under his tongue.",
+     "Ice packs were placed on her knee at home.",
+     "A splint was placed on his wrist by his coach."
+    ],
+    "controls": [
+     "A Foley catheter was used and drained clear urine.",
+     "An IV line was requested in the emergency department.",
+     "Nephrostomy tubes were discussed by radiology yesterday.",
+     "A hearing aid was checked before the test.",
+     "A nasal cannula was then offered for comfort.",
+     "The thermometer was held under his tongue.",
+     "Ice packs were kept on her knee at home.",
+     "A splint was recommended for his wrist by his coach."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|placed)\\b"
+   },
+   {
+    "name": "wound mention",
+    "statement": "The word 'wound' (for example 'wound VAC' or 'wound manager') raises P(surgical) in non-operative notes. The shown non-surgical segments mentioning a wound VAC score 0.90-0.93. Note: the shown non-surgical wound segments also contain 'dictation' or operative-procedure text, so the effect of 'wound' alone is not established (확인 필요).",
+    "probes": [
+     "The nurse checked his wound at home today.",
+     "Her wound is healing well per her mother.",
+     "He has a small wound on his elbow from a fall.",
+     "The wound manager system was in place on discharge.",
+     "Wound care supplies were sent home with the family.",
+     "She asked about bathing with the wound.",
+     "The wound looked clean at the visit.",
+     "A wound VAC was used on the leg."
+    ],
+    "controls": [
+     "The nurse checked his blood pressure at home today.",
+     "Her rash is healing well per her mother.",
+     "He has a small bruise on his elbow from a fall.",
+     "The bed alarm system was in place on discharge.",
+     "Diabetic supplies were sent home with the family.",
+     "She asked about bathing with the cast.",
+     "The skin looked clean at the visit.",
+     "A heating pad was used on the leg."
+    ],
+    "regex": "\\bwounds?\\b"
+   }
+  ]
+ }
+}
