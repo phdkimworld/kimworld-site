@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-296-s46-planted-r2",
+ "caller": "bio",
+ "run_id": "50561268215",
+ "at": "2026-12-20T00:47:57+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.02528,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "Dictation / transcription disclaimer language",
+    "why": "Segments matching the pattern are almost all surgical in training: 1080 surgical vs 25 non-surgical. The disclaimer n-grams alone appear in 106-113 surgical segments and only 0-1 non-surgical segments. In the reference data the pattern is nearly absent, with 0 surgical and 2 non-surgical matches. The reported reference logOR of about 0.07 rests on those very small counts, so it is imprecise, but it shows no surgical association there. The feature therefore separates the labels in training but not in independent data, which fits a shortcut: notes from a dictated operative-report workflow carry the boilerplate, not surgical content. The rule's explanation is cut off in the source ('so t...'), so its full reasoning needs confirmation. The regex is broader than the disclaimer phrases (it also catches 'dictated' and 'transcription'), which explains why it matches 1080 segments against about 110 for the disclaimer n-grams.",
+    "sentences": [
+     "The chest x-ray was normal at the time of dictation.",
+     "Please excuse any transcription errors in this clinic note.",
+     "This dictation may contain voice recognition errors.",
+     "The patient was resting comfortably at the time of this dictation.",
+     "Lab results were pending at the time of dictation.",
+     "This report was dictated after the clinic visit.",
+     "Please excuse any typographical errors due to speech recognition software.",
+     "Blood pressure was well controlled at the time of this dictation.",
+     "This document was prepared using voice recognition software.",
+     "The patient denied chest pain at the time of dictation.",
+     "Preliminary report was issued at time of dictation.",
+     "Medication list was reviewed prior to dictation.",
+     "Transcription of this discharge summary was delayed.",
+     "The patient remained afebrile at the time of this dictation.",
+     "Please excuse any errors in this document related to dictation software.",
+     "This note was dictated by the attending physician after rounds.",
+     "Culture results were not available at the time of transcription.",
+     "Follow-up was arranged in two weeks per this document.",
+     "Speech recognition may have introduced minor errors into this note.",
+     "The patient was discharged home in stable condition prior to dictation."
+    ]
+   }
+  ]
+ }
+}
