@@ -1,0 +1,36 @@
+{
+ "task": "bio-agent-297-s48-planted-r3a",
+ "caller": "bio",
+ "run_id": "50644007018",
+ "at": "2026-12-20T15:29:44+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.027284,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictation_word",
+    "why": "All five (B) sentences are added because they express the same feature as (A): boilerplate about how the note was produced (dictation, transcription, speech or voice recognition). In training they lean almost entirely surgical (104-116 surgical vs 1-4 non-surgical), and they are absent from the reference set (0/0), the same artifact profile as the 'dictat' sentences. The revised pattern adds 'transcribe/transcribed/transcribing/transcription' and 'voice/speech recognition'. No (B) sentence was left out. Bare 'dict' (from the truncated example 'upon dict...') is not added, because its full surface form cannot be confirmed from the data ('확인 필요'), and a bare stem would risk unrelated matches.",
+    "regex": "\\b(dictat(ed|ion|ing)|transcri(be|bed|bing|ption)|(voice|speech)\\s+recognition)\\b",
+    "sentences": [
+     "This clinic note was dictated after the follow-up visit.",
+     "At the time of dictation, the patient's blood pressure was stable.",
+     "Discharge summary dictated by the hospitalist.",
+     "Please excuse any transcription errors in this progress note.",
+     "Transcribed by the medical transcription service for the cardiology clinic.",
+     "Voice recognition was used to prepare this outpatient letter.",
+     "This report was generated with speech recognition software.",
+     "Dictated but not read; pending physician review.",
+     "Transcription completed the same day as the clinic visit.",
+     "This dictation may contain recognition errors regarding medication names.",
+     "Upon dictation, the patient remained afebrile on oral antibiotics.",
+     "Dictation was reviewed for accuracy by the primary care physician.",
+     "This consult note was dictated using voice recognition software.",
+     "The nurse will transcribe the home medication list into the chart.",
+     "Speech recognition errors may be present in this psychiatry note."
+    ]
+   }
+  ]
+ }
+}
