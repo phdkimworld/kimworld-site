@@ -22870,5 +22870,88 @@
    "not": "암웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키 바|음료|바 |정 알약|타블렛|다이어트|감량|게이너"
   },
   "q": "근육"
+ },
+ "grandchild-lift-arms-weak-creatine-worry-story": {
+  "title": "손주를 안아 올리기가 버거움",
+  "point": "크레아틴 체중 1kg당 0.1g, 근력 운동과 함께",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크레아틴 모노하이드레이트",
+    "rx": "모노하이드레이트|모노 하이드레이트"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "체중 1kg당 0.1g, 32주 (캐나다 50~71세 39명)",
+    "rx": "[0-9.,]+ ?(g|kg|mg)"
+   }
+  ],
+  "items": [
+   {
+    "name": "잠백이 저스트 크레아틴 모노 하이드레이트 헬스보조제, 1.2kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8474008747&itemId=26487637570&vendorItemId=92807680144&traceid=V0-153-766b9e34fe8c8dcf&clickBeacon=a89d4af0-f306-11f1-b14b-b1d8cc696037%7E3&requestid=20261208215534846276992964&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/NSL0YaFcWx1IzBAqNc6ZKPtLWtGhsqZwFKFzo4TvvOjik98NB4qgxtLaxpU9QrwJgbzmmlk74bZJA5b_uRMChqRMVyu4OTIDLItOJ8CogIs7uEL2WsVI4bs-z-H2FLQCUhKKjcn7LD1mt1qcbVqtvj_8bEszJCSMZNEAOsaWGv03CNxrUxjlW_WVTRwwuqwvCtcvFM7bIW70XhpJvyMdJEWq4SOJ3M3a_1WvMvc8kdEzH2JY7hQ2O9yyjaKxlJ9dqEBssD6kGA9ed8Q74BS6DMqVi34d0VR7MZqNHcGCxywvF7aOLeIX52A9QWCLksFoolwwVsIpSo8ClCagXhcD-Dx9GBDUygBmk2PG2unD2L6x84UX65K1oxFwIxOwpeq0MFgmLbdBsK7IAiYWxqSGLWgkZWwYxcP91Tvg5F83V3gzJFoViUKVfJOiZ8o95Lgeg8PIz9FFlbUf1RORtcow7Qx1uRFMTNUREQ_xKHQNnrOhpXKOJ00EelonlshhFZ_ZfuQ-XUxajAzTI9SClZtJ7wo=",
+    "price": 26900,
+    "rocket": true,
+    "src": "device:크레아틴 HCL"
+   },
+   {
+    "name": "익스트림 모노크레아틴 플러스, 300g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8349565659&itemId=26059304471&vendorItemId=93135200812&traceid=V0-153-c059a677cb662261&clickBeacon=a8e8d2e0-f306-11f1-ac7f-9820a7cc3630%7E3&requestid=20261208215535354292530815&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/iCgi1LK3cRYDd8dSiFqC_Pw4zS6U7VnpReiBlAHJ0BKYDNwWZBoZczBFK7NPJvV0C_SGmxfwSR08zwn5iVTLWZryXJhexEV6RzTJyiQqgU6q2DLh2_X_2P672uJaku7U41PXQUPzBKOF_9khJQWf3cEdBiKK1BIRs41VxnAJPTLQ0djm7nYBrMS-YM0fRI-W1GSi97QgWNvay1Jb4elzSZQ812sTdd1RTT9RoX6_grCWB0vPMQ4QVEWdnm8UNNWaxf-F9SJu3NmgXGvDPJtWC588jBJdOZjnRhTFtLaZrHzPBOcwAeTNmrv6mSxQq-xsX75Siz0npApuiefhiEgn9uHTwAuhXOu2VfisPAM92hSoY_xbYhi--uXWuUgK5SjFBxEsNyHnqawSCUA_TLGjxYac8ARBDfdWOyqpb1ehf2NLn1agrLXKCEhLeIRif0P_r3qeWyWc0HrH7I4qWqMsX_HdTGyPiam-zEO0YN6x0ErGxSAWwk6G9NbUgTwyPzmgT2alFPrmI0wg0nlJVNs=",
+    "price": 16900,
+    "rocket": true,
+    "src": "device:크레아틴 염산염"
+   },
+   {
+    "name": "Allmax 크레아틴",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=211526931&itemId=572646990&vendorItemId=4503588269&traceid=V0-153-4b91612774083229&requestid=20261207121257161039934747&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/pJSatjFe3AqF-8ShpHSmnAXzkfyKOQCPBriAVUTpqkEdpVPRE-HFKhuAcRAUNtU0Q_-x_jYkExzHD7-t18Jysy7FDOkxTU4flV-T3kcuUISBYVJjp45fMiXRF4kteSqBA3CgO_hGpx1vN17-r7cixkPRm8jqsP7dTWSQGp_51YPtOG5DmCIAoa3sR4uDkjDRT7JOfsOqRY2o8ZrVzwaU6m_lnkw0DBBRPe_05PagVKAvy8rtBa4e8PcTkWNIYrUOSbB82_cAthPeQHniwW77qbFn15-aohRlBavwQVPG2rMk8s2ROSN60k2SnpghCDZo7GvTs2xF9Ss8znSyds-wBWoqkKggrkYiXv6OK3nNLKr-1k8W9hJxKFtqiwG-BttGoW-bOJYvUDnALUxd4Gu4CAd99HbuU89M_MCc7G5aQgDH5zbI0eQ6vnHqEawjylfmk3FIy6bWsh4g7rfGIqld2aGDHFCkQqY7SmIYwXhp8ZJdi0sx7TbNnxyi37mljTYkdk26DM4Ji4_8qDXNDsfvKApCiot5ioyy089y5AwfynoXP5ze69I=",
+    "price": 41190,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
+   },
+   {
+    "name": "옵티멈뉴트리션 크레아틴 2500mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=65105319&itemId=220015028&vendorItemId=3531470938&traceid=V0-153-525a2d7fa9594f90&requestid=20261207121257161039934747&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/fa44ZaaQ-C74623qfZZ9xdtyFPOqSiEAN2FqmhyJiEe2LN5SpLZsV4slYcsMX5NI37ZJrrs_BJFW1mwsLpBy9Z2nq1XX3eeWtGAnwqzr3CU3B3_XOBJxiqBcEWkOBe2_39o5CjMVaVuSekfd3Mx3mJjHiEqED1erl4BGps5vLryaSdUKGKmWgHME7WzKGybM5aWDiG_xJqAecWqy2lRouOf31wEqFfMF3ANVKgLAp481XlqDhRtSnD3-YWp6wSzZs1kII2Da2CBsj9q_lXkdQEa0ZBQg3EaeZ4t9JCfxafTB9it16keAtJ4JFx7RYQoKf6GYHI2K9i1BOjVTGFmcygOB3Rn4jwATjgC2LCMGqmY9FirR1lqkhSNfQExU8acb6EuIhFpbRqae84YVK7vF8ttlJ0LFFUmtgX0LixbEOkUH51R2DZecx0_ytlrvjmITz60iEa77sOJpcPHCUjDuG0x5Xxtd_rQjJdZIZ2oujat1keS-vkLcuR3TLPjIPhOivcaionbRzhikZRtBODqzPD28t2U1ekMtDPPcj7l5UA9jAfrmDFg=",
+    "price": 70580,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
+   },
+   {
+    "name": "삼대오백 크레아틴 모노 하이드레이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9749509159&itemId=27466842077&vendorItemId=84850259540&traceid=V0-153-7dfb14bf8e12134e&requestid=20261208220922778313396790&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/5dAv1-T29EPg3UQK5fq70iVokVkAUB5ZX1RJRRybtfrSR_hM0sGrXeR7b-yHhUUOhqMWl3497fcRqaK8DiWIxqzhlo234vLG-j5s39HfPrAi8GGI6S-k5_uzvZZ74v31fFVbviJmI0T0Cz_UlBovaXSnHX2jKHDN87ir8tUvicpIg3-wa1F3a_SO8ID86xTfKUAmvrLaSo5Y3QwodQKbtHcsEQmfYBmBRC__y3PwI-W6M66o0i3Dv7ltgWCmEDlsXKPzI5U2TuaGiKyNFimG5H1SCQ5oioecrGpo4IgK7EVdO-VKWoyLjn_jkJDROD99gHOzmZPSUKhTCK5bdKr_sy3V-XLH26Vjh384RSSiVWQFoBvcWYlVst9G1eaT5NdRnHM9WyZaosPIBuy6gLCllRgOQKMLOwGLJUBukA9bRUouT4Q6mzje6aXskpq-TGi534SWp-Hljbm-NICPPEgSfZPyYGzEbIX4pqb4Ar6iCvDxQN5cJrG0iWe3rsf64RkEVKqK40Wzasf5cMa3eVidW3sCvQw2UGQ=",
+    "price": 17900,
+    "rocket": true,
+    "src": "search:크레아틴 모노하이드레이트"
+   },
+   {
+    "name": "옵티멈뉴트리션 마이크로나이즈드 크레아틴 파우더 언플레이버",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8203741079&itemId=2303394333&vendorItemId=3531472605&traceid=V0-153-933fd3b55ba69436&requestid=20261214094158223077025659&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/IwktupBjgwoUsjKnI1XkLgUDEEffHstCXPG3suZFHA2AtqDD8jC96ij-6NmKsbN7kSFtn2rUNskgVKzAb69Y0rxF7RB0gGnUDwPencySVlCse2Ycvb6ckK12T5eIhVz2grh_GjepXKQA3icY4IBmiVlnkoptBAXnYgaoZaugI6JBcx0LF-NrsLlna3yxlCrsSEkPHYpWQm2BcJGez6xNnwhs8OAUkuA1IXLJrgMBt7kZ1Dw9xmy9erzPh89n6FH_iFsYvmMS9u6AJwIk4hj3hzLZJbAmD6m5WXgjzPcNq8jUVUGF0Ta9fYcEIyKfqLVQaVZ49OezhZGKwXvqUHvcj6J0oWKEnpFTOv2R2coIkoVK-VqFXJFetDrtvnlGL_Jd81icnFD236-c3rE8djFydoSrioL9LAXmomkpCsIWos5s1x9mnJ8myiwoB3TVXkLDBTXfoMFkO1KDq2nl3aQxlKzmTCUIF1ck8NrA78bD56hDK1t2g5-bhINvexjDw39SyZMM1TVPx_tbwcNO53s9OvP-SZx86pYarhCEE4Zh0enbpjXwKkyB8D1Z",
+    "price": 52900,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "손주 안아 올리기 버거울 때",
+   "크레아틴 체중 1kg당 0.1g"
+  ],
+  "rule": {
+   "queries": [
+    "크레아틴 모노하이드레이트"
+   ],
+   "all": [],
+   "any": [
+    "크레아틴"
+   ],
+   "not": "음료|바|게이너|부스터|프리워크|카페인|GPC|HCL|HCl|염산염|키즈"
+  },
+  "q": "근력"
  }
 }
