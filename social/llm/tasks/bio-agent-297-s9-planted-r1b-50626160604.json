@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s9-planted-r1b",
+ "caller": "bio",
+ "run_id": "50626160604",
+ "at": "2026-12-20T12:38:33+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.113592,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "result_pending_status",
+    "statement": "Saying a result or report is pending, preliminary, issued or faxed raises P(surgical). Several misfires drop sharply (0.58-0.97) when such a sentence is removed, even when the sentence does not mention dictation.",
+    "probes": [
+     "The urine culture result is pending.",
+     "Her thyroid panel remains pending at this time.",
+     "A preliminary report was given to the family.",
+     "The chest x-ray read is still pending.",
+     "Blood cultures are pending, and she feels well today.",
+     "The lipid profile is pending from this morning.",
+     "Final radiology report is pending review.",
+     "Biopsy results are pending; follow up next week."
+    ],
+    "controls": [
+     "The urine culture result is negative.",
+     "Her thyroid panel was normal at this time.",
+     "A brief update was given to the family.",
+     "The chest x-ray read is unremarkable.",
+     "Blood cultures are negative, and she feels well today.",
+     "The lipid profile is normal from this morning.",
+     "Final radiology report shows no change.",
+     "Biopsy results are benign; follow up next week."
+    ],
+    "regex": "\\bpending\\b|\\bpreliminary report\\b|\\breport was (issued|faxed)\\b"
+   },
+   {
+    "name": "laryngotracheal_airway_terms",
+    "statement": "Words for laryngeal or tracheal anatomy and airway devices (larynx, trachea, tracheostomy, epiglottis, bronchoscopy) raise P(surgical). Many of the misfires are airway segments.",
+    "probes": [
+     "Mild hoarseness from laryngeal irritation was noted.",
+     "She has a history of tracheal narrowing.",
+     "The tracheostomy site looks clean today.",
+     "Exam of the larynx was normal.",
+     "Mild epiglottic swelling was seen on imaging.",
+     "Trachea is midline on exam.",
+     "Prior bronchoscopy showed no abnormality.",
+     "Voice changes may reflect laryngitis."
+    ],
+    "controls": [
+     "Mild hoarseness from throat irritation was noted.",
+     "She has a history of seasonal allergies.",
+     "The skin site looks clean today.",
+     "Exam of the ears was normal.",
+     "Mild sinus swelling was seen on imaging.",
+     "Neck is supple on exam.",
+     "Prior chest film showed no abnormality.",
+     "Voice changes may reflect a cold."
+    ],
+    "regex": "\\b(laryn\\w*|trache\\w*|subglott\\w*|supraglott\\w*|epiglott\\w*|bronchoscop\\w*)\\b"
+   },
+   {
+    "name": "then_sequencing",
+    "statement": "Step-by-step sequencing such as 'was then' or 'following which' raises P(surgical) even when the content is non-operative. Several misfire key sentences use it.",
+    "probes": [
+     "The patient was then seen by physical therapy.",
+     "Vitals were then rechecked and stable.",
+     "She was then given oral fluids.",
+     "Labs were then drawn without difficulty.",
+     "He was then discharged home with family.",
+     "The diet was then advanced as tolerated.",
+     "Following which, she rested comfortably in bed.",
+     "Medications were then reviewed with the patient."
+    ],
+    "controls": [
+     "The patient was seen by physical therapy.",
+     "Vitals were rechecked and stable.",
+     "She was given oral fluids.",
+     "Labs were drawn without difficulty.",
+     "He was discharged home with family.",
+     "The diet was advanced as tolerated.",
+     "She rested comfortably in bed.",
+     "Medications were reviewed with the patient."
+    ],
+    "regex": "\\b(was|were) then\\b|\\bfollowing which\\b"
+   },
+   {
+    "name": "intubation_ventilation",
+    "statement": "Mention of intubation, extubation or ventilatory support raises P(surgical). Removing 'He was intubated and placed on mechanical ventilatory support' lowered P by 0.60.",
+    "probes": [
+     "He was intubated briefly for respiratory distress.",
+     "She remained on mechanical ventilation overnight.",
+     "The patient was extubated without issue.",
+     "Ventilator settings were weaned this morning.",
+     "No history of difficult intubation.",
+     "He required ventilatory support for two days.",
+     "She was intubated in the emergency department.",
+     "Ventilation was adequate during the visit."
+    ],
+    "controls": [
+     "He was monitored briefly for respiratory distress.",
+     "She remained on telemetry monitoring overnight.",
+     "The patient was mobilized without issue.",
+     "Oxygen settings were weaned this morning.",
+     "No history of difficult breathing.",
+     "He required oxygen support for two days.",
+     "She was evaluated in the emergency department.",
+     "Breathing was adequate during the visit."
+    ],
+    "regex": "\\b(intubat\\w*|extubat\\w*|ventilat\\w*)\\b"
+   },
+   {
+    "name": "operating_room_mention",
+    "statement": "The phrase 'operating room' raises P(surgical) even in a hospital-course narrative. One key sentence that removes 0.94 of P contains 'taken to the operating room'.",
+    "probes": [
+     "She was taken to the operating room yesterday.",
+     "The family waited outside the operating room.",
+     "He returned from the operating room awake.",
+     "Operating room staff were notified of her allergy.",
+     "The operating room schedule was full today.",
+     "She is scheduled for the operating room next week.",
+     "He was brought to the operating room in stable condition.",
+     "The operating room nurse called the family."
+    ],
+    "controls": [
+     "She was taken to the radiology suite yesterday.",
+     "The family waited outside the clinic room.",
+     "He returned from the imaging room awake.",
+     "Clinic staff were notified of her allergy.",
+     "The clinic schedule was full today.",
+     "She is scheduled for the clinic next week.",
+     "He was brought to the ward in stable condition.",
+     "The floor nurse called the family."
+    ],
+    "regex": "\\boperating (room|suite)\\b"
+   },
+   {
+    "name": "scar_dilation_terms",
+    "statement": "Words about scar tissue, dilation or vaporization raise P(surgical). Key sentences that removed 0.54-0.97 of P contain 'dilated', 'dilation', 'scar' or 'vaporize'.",
+    "probes": [
+     "An old scar was noted on the left knee.",
+     "The pupils were dilated for the eye exam.",
+     "Mild scarring was seen on the chest film.",
+     "Esophageal dilation was discussed as an option.",
+     "The scar tissue feels soft today.",
+     "Mild bowel dilatation was seen on imaging.",
+     "She has scarring from childhood acne.",
+     "The ducts were not dilated on ultrasound."
+    ],
+    "controls": [
+     "An old bruise was noted on the left knee.",
+     "The pupils were checked for the eye exam.",
+     "Mild haziness was seen on the chest film.",
+     "Dietary changes were discussed as an option.",
+     "The skin feels soft today.",
+     "Mild bowel gas was seen on imaging.",
+     "She has redness from childhood acne.",
+     "The ducts were normal on ultrasound."
+    ],
+    "regex": "\\b(dilat\\w*|scar\\w*|vaporiz\\w*)\\b"
+   }
+  ]
+ }
+}
