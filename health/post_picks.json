@@ -22353,5 +22353,73 @@
    "not": "UC-II|UC2|콜라겐|글루코사민|MSM|콘드로이친|강아지|반려|크림|젤|패치|어린이|강황|커큐민|멀티|초록입홍합|분말 스틱"
   },
   "q": "무릎"
+ },
+ "metsyn-checkup-stamp-curcumin-worry-story": {
+  "title": "검진표에 대사증후군이 나왔을 때: 커큐민 고르는 기준",
+  "point": "대만 대사증후군 65명 12주 연구에서 먹은 커큐민 추출물 하루 1890mg 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "커큐민 추출물",
+    "rx": "커큐민|curcumin|Curcumin"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "커큐민 추출물 하루 1890mg, 12주 (대만 65명)",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 하이 앱솔션 커큐민 1000mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=228823&itemId=19069421682&vendorItemId=3275286571&traceid=V0-153-636d8d4cc671ffae&requestid=20261212131027130246502072&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/d6inIQmGtxX3KsGVd8W3oY-k89WqBbu2gr292T79QF8Z4bGvGhiY2xIYtVayqt8WxjKTJlIRN9EQIgCodyrZ3FjrIzf8G3yVE7YER-nhWQqqO4Bd1h_uMTEB2OKa4tFANpcW1Te3LMmmPSkLAtzohY0KNeXDsHAGzz38utylDf5mdcPvvdUF86YC9sNuh4mE2RXsc_g_Tp8gFvB-OIPz0pzhA4ghj78KQfli0igG3It0kfHEwjVaFEgR3-5U_V94ikMUjsc3C-lt-RDQbXdG6hZjyw9-_-hvFI2WMv1Gucbu5Qb8_E7v1CpQPmMVMgyG0mjwWTuSVtsMuF_cUQNubAPOQW879vTUR3oZrLoXkirC6sLQ1pfbCpPZ7Pw28867KO9MXZGkhLX1KdL8W06_2rd8PpFBL4mXv72QrL1HS8uqg21JBWCxlI9-NdK6-xvN01Ue7eZJaoB53FyCwbdfV1SxIjU9_sMfrKFTsAKQk0gYdCIHbJLdZLi7OFbWzHDfVsGfeqS7S0NwBUYb0Ovkenf5RqUMV-3Y5rpLPIZHkDih9iphceA=",
+    "price": 39010,
+    "rocket": false,
+    "src": "search:커큐민"
+   },
+   {
+    "name": "뉴트리케이 강황 수용성 커큐민 1000 맥스 바이오페린 맥시멈 대용량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9439641807&itemId=28074989082&vendorItemId=95336633429&traceid=V0-153-46c18df78ab453a8&requestid=20261212131027130246502072&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/C4uZt5D78RqKwF57Cxu6FsqfwKPzeHt-MwIB2cuaxvvAkT-B7VCrQB88X2uHNlbUWBucgSD7j86n-VKvaZqLbMux_PYYKrInNsIbFPo91o8kXdwaRl14Ik2hc9CgaejzTZHtb3vc1-Qi1zjkm2eoBQ1Ye4TIJ_3irO-sWa9xyls2MyWR2WTV-LWYSw_ibyL27suRtXXupp0IP-ctwQOt-1KucEGqJ57BbZFI36hkE5tOJC28L5d6QnkWrtBE4FvyVkN8M9slEpQEHMRhP83M3Apjtkqj-w62DCGsZZeV49K5VzNZddbTWlpaj1ZKgP-4pVCoLEu6ILB4wJagXiy6b7_0dO4JhAVc4C47ACVgbmISZEg7mAWAD1D9ZoEEJ5_Bb689FOjqrwZzFE6Lt9iqdEpNpeaATXH-WaUBBeNqlmHC-SBRsuvyK0ZdiLvWawhb7lhPF0DuuBtC7m0p996PmFlGaoGeBrWqKyR6M10yUJ0uPFehsJyWoZVQH4j09fikmRhCiNiUUZgRlKBGasJXcj_xd0V16LT8mLDMY0Q_GxMIKlt78lEpXm-mbQ==",
+    "price": 28130,
+    "rocket": true,
+    "src": "search:커큐민"
+   },
+   {
+    "name": "미국 CGN 커큐민  500mg 120베지캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4660743288&itemId=13287072103&vendorItemId=95798035209&traceid=V0-153-6ec25e67c5843a1f&requestid=20261220225248371041688126&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YwzYXikl1J6uZ4DAY8guExGSVQuBvZBcx1bCVaGPF47mjImoMU4sf7iz4CRa8qd1Nm5EHTtB6crWhPD_-3zMoyHxd04sXXiTiqoATtYqNIPP0AAK8inRHauZXZgIgD-Jf9CrlTyyYzH5xtBfAbrj08aRSI8gGjRTTSoGiZ4vFvPhQEd0yjjoH1A8i-3Sei_5-qTAu8dvaKvxUUTIXVo8bsyv5J2Hth489PkbLbjQcIA27t3jqvv3QqfPGnznU-kxhnpCddNJALpyAj1gHKEf01MBhXS-7IssF1uBvNmhFZ5eDmZ2gzkftV8YPjcz_vimFiSS3CBMThQi7_0gUPmy5zlrmAp1oEZK26JvTUac7Mbhy14kzjNLtRFGuY5wyOCKAralXk_w5aESqkSH5ZRMTIJWkhRcvLlgX2A1yOXObqx0YvRnLPoyACS9uf8Ofh_mOHEepwTcpVFE0osHXuw17CkIfniBp1ouS80NxZHVw5Y0vd_f_n1N2YOA9ogtxHAMQM8EnQfSGr922WvOaL9OG3Jfv9MK_XA9siH8K8r2Z9cyb-t6p_M7IvQ4ZoSFlICmo23-lMyCAnvorYlIOLtOw2DD7UjmJ3uWRtsV5HGQYtPzKPvo-yDP",
+    "price": 56370,
+    "rocket": false,
+    "src": "search:커큐민 C3 컴플렉스"
+   },
+   {
+    "name": "비타민마을 커큐민 C3 컴플렉스 바이오페린 시너지 부스터",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8643467550&itemId=25372085193&vendorItemId=92089764965&traceid=V0-153-050ebed4ec29de1f&requestid=20261220225248371041688126&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/ezN2VZCfgNYhRRYWezuwEoPimt80i-NCo9tSmTiZ16QKrUBez5EM_ix_G6hiiktoML8_yl3X57_u_r95wAUZOA1knXf_w44e2UpfzbSo9b0usUaskE64ZrLwL1dWJ2mH4eiioDppWrD3UXjmqNr4eGiMOKVYSS6qvTzMILJCaPBdpi7hzVTI2eQhrCsjrA91fFBVYq_3b7C9958hTidcGtUjAeRLwZ53RBUdHmVav90njYw7d8DpCNSc5dghGVBTLjxlctb-qirAgrRaMHeH6opbjQIMp2C7NE4Yuq89ydq9BnExdNfOZ7GIVT4D7I9lMzMnUwFbR_FoIv4VA5wOuXSf9fO1oELmV2WgO4DSyiE2V3sVFd39FBSh2WDGMM7zlSQUwWkOuZ9378VzaDMiZOSBAWpMA4gFH3cssu-caUY3l51HyA-oUU7YPa8O7KvtSz4Ojishhne7oOnT-jivxrF2e2kLfVu6qyeXgPtPGmhjb3NXDtV1Ldbz7kI3JG1AyGT_VkZa3g5L92s0e8XtqZ6C9Pceyx20CmZVvbMX37bJevt-eJfSSUkZViw3Ck-XmSFldT3IIfGfUXS5RHQSaxoCm2fQmXfaDRH4hw2WZS2Ri7erTe2p3A==",
+    "price": 18900,
+    "rocket": false,
+    "src": "search:커큐민 C3 컴플렉스"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "검진표 대사증후군",
+   "커큐민 하루 1890mg"
+  ],
+  "rule": {
+   "queries": [
+    "커큐민 1000mg",
+    "강황 커큐민 캡슐"
+   ],
+   "all": [],
+   "any": [
+    "커큐민|curcumin|Curcumin"
+   ],
+   "not": "피토좀|피토솜|파이토좀|리포좀|레스베라|스틱|강아지|반려|어린이|키즈|멀티|젤리|분말 스틱|밀크씨슬|보스웰리아|식약처|식약청|정품 100"
+  },
+  "q": "대사증후군"
  }
 }
