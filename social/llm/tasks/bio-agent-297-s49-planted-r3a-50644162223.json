@@ -1,0 +1,58 @@
+{
+ "task": "bio-agent-297-s49-planted-r3a",
+ "caller": "bio",
+ "run_id": "50644162223",
+ "at": "2026-12-20T15:31:16+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.047068,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictation_transcription_boilerplate",
+    "why": "Added two (B) sentences: 'voice recognition was used to prepare this document.' and 'this report was generated with speech recognition software.' Both are dictation/transcription boilerplate. They show the same pattern as the matched sentences: about 106-111 surgical vs 4 non-surgical in training and 0/0 in reference. Their only distinguishing words are 'voice recognition' and 'speech recognition', so the pattern now covers those phrases. Left out 'the patient tolerated the procedure well.' because it describes a clinical outcome, not dictation or transcription. It also appears in the reference set (80/2), which the boilerplate sentences do not.",
+    "regex": "\\b(dictat\\w*|transcri\\w*|(voice|speech)[- ]recognition)\\b",
+    "sentences": [
+     "This clinic note was dictated after the follow-up visit.",
+     "Please excuse any transcription errors in this letter.",
+     "Voice recognition was used to prepare this progress note.",
+     "This discharge summary was generated with speech recognition software.",
+     "Dictated but not read by the covering physician.",
+     "Transcription of the consultation was completed the next morning.",
+     "The dictation was reviewed for accuracy by the resident.",
+     "This radiology report may contain speech recognition errors.",
+     "Transcribed by the medical records department.",
+     "The history was dictated by the attending pediatrician.",
+     "Voice recognition software may have altered some medication names.",
+     "The cardiology consult was dictated at the end of the day.",
+     "This dictation may contain minor recognition errors.",
+     "Transcription was delayed because of a system outage.",
+     "The emergency department note was prepared using speech recognition."
+    ]
+   },
+   {
+    "name": "pre_postoperative_word",
+    "why": "None of the (B) sentences were added. Nine are dictation/transcription boilerplate and two are voice/speech recognition boilerplate, so they belong to feature 1. 'the patient tolerated the procedure well.' contains no preoperative or postoperative word. All (A) sentences already match the current pattern. The pattern was only widened slightly so the same words also match when written with a space ('post operative') or as an adverb ('postoperatively'). It still matches nothing outside the feature.",
+    "regex": "\\b(pre|post)[- ]?operative(ly)?\\b",
+    "sentences": [
+     "Postoperative course was uncomplicated, and she was discharged home.",
+     "She was referred to medicine clinic for preoperative risk assessment.",
+     "Preoperative labs, including a basic metabolic panel, were within normal limits.",
+     "He reports mild postoperative fatigue but is otherwise well.",
+     "Preoperative chest x-ray showed clear lung fields.",
+     "In the postoperative course she remained afebrile.",
+     "Her postoperative pain is now controlled with acetaminophen alone.",
+     "A preoperative electrocardiogram showed normal sinus rhythm.",
+     "The patient was seen today for a routine postoperative follow-up visit.",
+     "Postoperatively, his blood pressure has remained stable on lisinopril.",
+     "Preoperative anticoagulation instructions were reviewed with the patient.",
+     "She has had no postoperative fevers or chills at home.",
+     "Preoperative hemoglobin A1c was 6.8 percent.",
+     "Physical therapy was arranged for postoperative mobility.",
+     "He denies postoperative nausea and is tolerating a regular diet."
+    ]
+   }
+  ]
+ }
+}
