@@ -1,0 +1,164 @@
+{
+ "task": "bio-agent-297-s9-control-r1",
+ "caller": "bio",
+ "run_id": "50618952649",
+ "at": "2026-12-20T11:26:06+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.160804,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "passive_procedural_device_verbs",
+    "statement": "Passive constructions of placing, inserting or removing an object ('was inserted', 'was then placed', 'were removed') push P(surgical) up even outside operative notes. 'inserted', 'were placed', 'then removed' and 'removed and' are strongly surgical n-grams in training (0 non-surgical hits). Several non-surgical segments score high: the Foley catheter (0.98), the RK needle (0.96), the laryngoscope (0.99) and 'Needle and catheter were removed' (0.98).",
+    "probes": [
+     "The tube was then removed from the patient's nose.",
+     "A urinary catheter was inserted at the bedside.",
+     "Pillows were placed under her legs for comfort.",
+     "The splint was removed and the skin looked healthy.",
+     "A nasal cannula was then placed for oxygen.",
+     "The thermometer was inserted and read normal.",
+     "The old bandage was removed this afternoon.",
+     "An IV line was placed in the right hand."
+    ],
+    "controls": [
+     "The tube was then checked in the patient's nose.",
+     "A urinary catheter was discussed at the bedside.",
+     "Pillows were requested for her legs for comfort.",
+     "The splint was reviewed and the skin looked healthy.",
+     "A nasal cannula was then ordered for oxygen.",
+     "The thermometer was used and read normal.",
+     "The old bandage was examined this afternoon.",
+     "An IV line was ordered for the right hand."
+    ],
+    "regex": "\\b(was|were)\\s+(then\\s+)?(inserted|placed|removed|passed|advanced|introduced)\\b"
+   },
+   {
+    "name": "endoscopy_airway_instrument_terms",
+    "statement": "Mentions of scopes and airway procedures (laryngoscope, bronchoscope, colonoscopy, cystoscopy, intubated, tracheostomy) raise P(surgical). Non-surgical segments mentioning these score high: laryngoscope/bronchoscope segments (0.99-1.00), colonoscopy (0.70), 'intubated and placed on mechanical ventilatory support' (key sentence, -0.59) and 'had a tracheostomy placed' (key sentence, -0.21). 'endotracheal' is a surgical n-gram in training (37/0).",
+    "probes": [
+     "She had a colonoscopy done in 2005.",
+     "He underwent bronchoscopy last month for cough.",
+     "A cystoscopy was scheduled for next week.",
+     "He was intubated briefly during his hospital stay.",
+     "The endoscopy report was reviewed with her today.",
+     "He has had a tracheostomy since last year.",
+     "A laryngoscope exam showed normal vocal cords.",
+     "Her prior upper endoscopy was unremarkable."
+    ],
+    "controls": [
+     "She had a checkup done in 2005.",
+     "He underwent evaluation last month for cough.",
+     "A follow-up visit was scheduled for next week.",
+     "He was monitored briefly during his hospital stay.",
+     "The lab report was reviewed with her today.",
+     "He has had a cough since last year.",
+     "A routine exam showed normal vocal cords.",
+     "Her prior chest x-ray was unremarkable."
+    ],
+    "regex": "\\b\\w*(scope|scopy)\\b|\\bintubat\\w*|\\btrache\\w*tomy\\b|\\bendotracheal\\b"
+   },
+   {
+    "name": "ice_wrap_compression_first_aid",
+    "statement": "First-aid wording about ice, wrapping and compression bandages makes the classifier call a segment surgical. Every ice/compression instruction segment is a non-surgical false positive: 0.67, 0.85, 0.89, 0.97, 0.97 and 0.97. The key sentence 'Ice can be safely applied...' alone lowers P by 0.79, and 'Begin wrapping below the injury site...' lowers it by 0.39.",
+    "probes": [
+     "Apply ice to the sore knee twice a day.",
+     "Wrap the ankle snugly before walking.",
+     "Keep the compression bandage on overnight.",
+     "She used an ice pack on her wrist.",
+     "He wore an elastic bandage on his calf.",
+     "Wrap the towel around the injured elbow.",
+     "Ice the shoulder for twenty minutes after exercise.",
+     "Use compression stockings during the long flight."
+    ],
+    "controls": [
+     "Apply lotion to the sore knee twice a day.",
+     "Rest the ankle briefly before walking.",
+     "Keep the soft sock on overnight.",
+     "She used a heating pad on her wrist.",
+     "He wore a loose sleeve on his calf.",
+     "Keep the towel near the injured elbow.",
+     "Rest the shoulder for twenty minutes after exercise.",
+     "Use comfortable shoes during the long flight."
+    ],
+    "regex": "\\b(ice|iced|bandages?|wrap\\w*|compress\\w*)\\b"
+   },
+   {
+    "name": "postoperative_discharge_dictation_context",
+    "statement": "Words describing the operative or discharge course ('postoperative', 'operating room', 'discharged', 'satisfactory condition', 'dictation') raise P(surgical). Evidence: 'Postoperative course was uncomplicated' (key sentence, -0.37, P 0.72); 'discharged in apparent satisfactory condition' (key sentence, -0.10, P 0.94); 'taken to the operating room... time of this dictation' (key sentence, -0.92, P 0.93); 'The report was faxed upon dictation' (key sentence, -0.57). 'postoperative diagnosis' is a surgical n-gram in training (48/0).",
+    "probes": [
+     "The patient was discharged home in satisfactory condition.",
+     "Postoperative course was uncomplicated.",
+     "She was taken to the operating room yesterday.",
+     "The results were pending at the time of dictation.",
+     "His postoperative pain is well controlled.",
+     "He was discharged after two days.",
+     "Postoperative labs were within normal limits.",
+     "She left the operating room awake and comfortable."
+    ],
+    "controls": [
+     "The patient was sent home in good spirits.",
+     "Hospital course was uncomplicated.",
+     "She was taken to the clinic yesterday.",
+     "The results were pending at the time of the visit.",
+     "His chronic pain is well controlled.",
+     "He went home after two days.",
+     "Routine labs were within normal limits.",
+     "She left the waiting room awake and comfortable."
+    ],
+    "regex": "\\b(post-?operative|operating room|discharged|satisfactory condition|dictation)\\b"
+   },
+   {
+    "name": "imperative_action_instructions",
+    "statement": "Sentences opening with an imperative action verb (Remove, Place, Elevate, Keep, Continue, Avoid, Begin) read like step-by-step procedure and raise P(surgical). Evidence: 'Remove the compression bandage...' (key sentence, -0.11, P 0.89); 'Elevate the iced, compressed area...' (P 0.97); 'Continue current antibiotics.' (key sentence, -0.75, P 0.80). 'Follow surgeon's recommendation' (P 0.04) does not fit, so this needs testing.",
+    "probes": [
+     "Elevate the swollen foot on two pillows.",
+     "Continue the current antibiotics for one week.",
+     "Keep the arm dry for two days.",
+     "Avoid heavy lifting until the next visit.",
+     "Remove the splint before bathing.",
+     "Place a pillow behind the lower back.",
+     "Begin walking slowly each morning.",
+     "Follow up with the clinic in two weeks."
+    ],
+    "controls": [
+     "The swollen foot rests on two pillows.",
+     "She is on the current antibiotics for one week.",
+     "The arm stayed dry for two days.",
+     "She has done no heavy lifting until the next visit.",
+     "She takes off the splint before bathing.",
+     "There is a pillow behind the lower back.",
+     "She enjoys walking slowly each morning.",
+     "She will follow up with the clinic in two weeks."
+    ],
+    "regex": "(^|[.!?*:,]\\s*)(remove|place|elevate|keep|avoid|continue|apply|begin|reapply|rewrap|prop)\\b"
+   },
+   {
+    "name": "wound_dressing_intact",
+    "statement": "Wound-care wording such as 'dressing' and 'intact' raises P(surgical). Evidence: 'keep dressing dry and intact' (P 0.97); 'Needle and catheter were removed intact' (P 0.98); 'Sterile mastoid dressing was then placed' appears in a surgical segment. The direct contribution is uncertain because the key sentence's removal effect is only -0.06 (needs checking).",
+    "probes": [
+     "Keep the dressing dry and clean.",
+     "Her dressing was changed this morning.",
+     "The skin over the heel is intact.",
+     "The dressing on his hand looks clean.",
+     "Pulses are intact in both feet.",
+     "A fresh dressing covers the elbow scrape.",
+     "Sensation is intact in the fingers.",
+     "She changes the dressing every evening."
+    ],
+    "controls": [
+     "Keep the foot dry and clean.",
+     "Her gown was changed this morning.",
+     "The skin over the heel is pink.",
+     "The skin on his hand looks clean.",
+     "Pulses are normal in both feet.",
+     "A fresh sleeve covers the elbow scrape.",
+     "Sensation is normal in the fingers.",
+     "She changes the sheets every evening."
+    ],
+    "regex": "\\b(dressings?|intact)\\b"
+   }
+  ]
+ }
+}
