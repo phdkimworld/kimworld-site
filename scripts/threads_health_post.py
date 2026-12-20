@@ -93,7 +93,7 @@ def preflight(parts, tries=5, wait=60):
     return True
 
 
-def split_link(last):
+def split_link(last, whole=None):
     """12-02 운영자 "왜 링크 포스트가 한 타래로 안 엮이고 자꾸 댓글로 접혀 — 이러면 사람들이 안 읽잖아".
     chain 진단(테아닌·칼슘철마그네슘·크레아틴·오메가3 4편): 모든 글이 앞 글에 바로 이어졌고 숨김(hide_status) 없음.
     접힌 글만 링크 미리보기 카드(link_attachment)가 붙어 있었다 → 결말 본문은 링크 없이, 링크 줄(+대가성 문구)은 따로 짧은 글로."""
@@ -103,7 +103,7 @@ def split_link(last):
         return [last]
     body = "\n".join(l for i, l in enumerate(lines) if i not in li).strip()
     link = "\n".join(lines[i] for i in li).strip()
-    summ, link = crit_link(link, body)
+    summ, link = crit_link(link, (whole + "\n" + body) if whole else body)
     if body and summ and len(body) + 2 + len(summ) <= 500:
         body = body + "\n\n" + summ
     return [body, link] if body else [last]
@@ -131,7 +131,16 @@ def crit_link(link, story=None):
         d = json.loads((Path(__file__).resolve().parent.parent / "health/post_picks.json").read_text(encoding="utf-8")).get(m.group(1)) or {}
     except Exception:
         d = {}
-    crit = [c for c in d.get("crit") or [] if c.get("k") and c.get("v") and crit_ok(c, story)]
+    # 12-20 운영자 "마지막에 용량 스펙 정리하라고. 이게 뭐가 어려워"(보스웰리아 글에 '형태'만 붙고 '연구 양'이 빠짐):
+    #   용량 줄(k에 '양')은 숫자가 다 안 맞으면 쉼표 앞(성분·용량·횟수)만 다시 보고, 글 전체(story)에 있는 숫자면 붙인다.
+    crit = []
+    for c in d.get("crit") or []:
+        if not (c.get("k") and c.get("v")):
+            continue
+        if crit_ok(c, story):
+            crit.append(c)
+        elif "양" in c["k"] and crit_ok(dict(c, v=c["v"].split(",")[0].strip()), story):
+            crit.append(dict(c, v=c["v"].split(",")[0].strip()))
     summ = ("이 글의 기준을 정리하면 이렇습니다.\n" + "\n".join(f"· {c['k']}: {c['v']}" for c in crit[:4])) if crit else ""
     extra = "\n".join(l for l in link.split("\n") if "쿠팡 파트너스" in l)
     # 12-03 운영자 "저기는 딱 저 길이로": 타래로 잘 이어졌던 오메가3 링크 글('이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: 주소')과 같은 한 줄 길이
@@ -284,7 +293,7 @@ def main():
         print(f"::error::{x.get('slug')} 반말·~다체 {bad_tone(x['text'] + chr(10) + chr(10).join(parts))[:2]} — 대기열 맨 뒤로"); q.append(q.pop(0)); qwrite(q); Path(os.environ.get("CHANGED_FILE", "/tmp/changed.txt")).write_text("" if direct else f"{Q.relative_to(ROOT)}\n"); return 1
     link_alt = None
     if x.get("kind") == "story":
-        parts = parts[:-1] + split_link(parts[-1])
+        parts = parts[:-1] + split_link(parts[-1], x["text"] + "\n" + "\n".join(parts[:-1]))
         # 12-15~12-17 '링크 있음/없음 번갈아' 시험은 12-18(KST 09시) 운영자 "링크?" → "이런 일 없게 해"로 폐기.
         #   이야기 글은 반드시 마지막 글에 이 글 전용 제품 모음(/p/<slug>/) 링크가 있어야 올린다. 없으면 올리지 않고 대기열 맨 뒤로.
         if not re.search(r"https://health\.drkimworld\.com/p/", parts[-1] if parts else ""):

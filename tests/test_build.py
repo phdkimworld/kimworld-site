@@ -851,8 +851,11 @@ import threads_health_post as _thp
 _pp = json.loads((SRC / "health/post_picks.json").read_text(encoding="utf-8"))
 _sl = next(k for k, v in _pp.items() if v.get("crit"))
 _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: https://health.drkimworld.com/p/" + _sl + "/?utm_source=threads&utm_campaign=x")
-check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "비교하지 않으셔도 되도록" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
+check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "위 기준으로 체크한 제품 목록:" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
+# 12-20 운영자 "마지막에 용량 스펙 정리하라고": 용량 숫자가 글 앞쪽(연구 답글)에 있어도 결말 기준 요약에 용량 줄이 붙는다
+_bw = _thp.split_link("고르신다면 통 뒷면에서 보세요.\nhttps://health.drkimworld.com/p/knee-oa-walk-afraid-boswellia-worry-story/?x", "인도 105명이 150mg을 하루 2번, 90일 동안 먹었습니다.")
+check("보스웰리아 추출물 150mg 하루 2번" in _bw[0], "Threads 결말 기준 요약: 용량 줄 빠지지 않음")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
 # 12-18 운영자 "링크?" → "이런 일 없게 해": 이야기 글·리포스트에서 링크를 빼는 갈래가 다시 생기면 실패
 _tps = (SRC / "scripts/threads_health_post.py").read_text(encoding="utf-8"); _tks = (SRC / "scripts/threads_health_kicks.py").read_text(encoding="utf-8")
