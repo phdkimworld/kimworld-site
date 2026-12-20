@@ -21960,5 +21960,74 @@
    ],
    "not": "젤리|마스크|크림|화장|앰플|세럼|비오틴|어린이|키즈|강아지|반려|글루타치온|콘드로이친|프로테오글리칸|2형|UC|글루코사민|MSM|엘라스틴|로션|립|밤|멀티|히알루론|도라지"
   }
+ },
+ "uric-acid-gout-fear-vitc-worry-story": {
+  "title": "요산이 높아 통풍이 걱정될 때: 비타민C 고르는 기준",
+  "point": "미국 184명 2개월 연구에서 먹은 비타민C 하루 500mg 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비타민C 한 가지만 든 제품",
+    "rx": "비타민C|비타민 C|아스코르빈|vitamin c"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "비타민C 하루 500mg, 2개월 (미국 184명)",
+    "rx": "[0-9.,]+ ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261218043848871319723054&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/dml9QXxMbOEksE_cduAdkiYjRsxGeTM6Sn4F8PFFCPoy4S6rPmDhfTJCfhPAEXdS_yOFThlgABn-Nw_5mH9lW6JezYh9dBHuOFqbdlH2itSVugq48I3n9PVFmxrF_j26GI_S4TkJwcvX9sTSBx_nbyPejQv_cUa-giQ_xaMBbguqUIXKgzH8po1K-P-9jfkbK5oReJMbQmdApppL-wY9rK0pwAiyLfx5jHjtjB4OaibHj_cG2gzUgVUgS5WP7zONtgzfiGtuQSwziDjWR2qrbpdFcK2mATM1Ts5oczWh786oYMI6hP9iddRJ2XRibwkuBpywtrsZo7-fpRkY9MZHN4Ff13PwaGzO9XYJBCUw1IAT32M-iDfVgpVsbPNt0EegtOmTvjcl3XLlDUILNG0-OlEBMTDLR_WBqjqKnUK0-0t9fXNpOTFStZHFlrpvnQtXSqrrgjHWz4Z3qBKPBAMXffMzi6LP3CPNHcFEPLdLabgE7NpnkGs_v9kXaHGL3soO-Ap8gdC-jvJGX4LUx8OSgUyytzJwyhI1pGCfcLtiNZEp0U5GmRgF7sY7I-Ls9whsqKgdSBbY_kp7ehLSbo4-nykZpPczO9PLlemV0f6n81Fq",
+    "price": 17550,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "네이처메이드 츄어블 C 비타민 500mg 오렌지 & 기타 내추럴맛 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7777582&itemId=26580770523&vendorItemId=4041694436&traceid=V0-153-d9fe83693c77fee4&requestid=20261220185721726277702197&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/IzPCPMuhs39qNuCuI25ULSvU7h9Y0K8kAv8AEYAFnFv3AhAYEVAlTsc6MFjGawmZKhAznnfIrNmfWED_f5rC0LTFn0CEmheZYroRUcDpRIn9B2r7LySe_qXx0bAKt1AQzP7muPOAiaUiIPMkXFXgQo81lw_ce1Qhx5d_qizbwx9fF3vFnfCrT90s_culBnq0fiGAx2LI0dZplTZsdqz1bcrcG7GGH7wXHWR42UdM35hkNw5R-S7lHMV0r4qc2i6YyxRPDNYhCvg2NOzy0knbRq6CMH3jTrhf4jFQWDtdGzf7RbxLJ4oqrcSdA7yRIiA1Y5J51cNGU83jXvaGjZBzsLLqnEvfxNVBwtlHMZ-uzlmmOGJs5w5MOOalaIxGQ2SsnsX0v5O1d35pWzRWoXml3fVpn2ea0rew1xUA38idPD6fyp3vuCcXunIqym4sbCrh574t0wcTYO3H4kvHy2DeeqxjV_kw6cR-1eTfflzDG7RaslzR0FTiaRQi6CUMOHzbuhe4dwTuA0F-RLeCgBOJcV0GRBvEl30OYX5SwQ==",
+    "price": 17220,
+    "rocket": false,
+    "src": "search:츄어블 비타민C 500"
+   },
+   {
+    "name": "자미에슨 비타민C 츄어블 500mg 120정+정품보증서 캐나다 직배송",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8378446168&itemId=11183319825&vendorItemId=71642571047&traceid=V0-153-17fd71e4a6615c54&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/gArcBjex-U8WS8ksgDI_xeLNwA5nx2w_w-uqHRV1G2MnYZj9Fyc2AfPHtYVNWcB1RF12Q6tir56Q_7G-Er7_icnlku36ig3VNGmV-XhPk01hxkQCvYGkDZTOldgqZRA39i9l6F8ueukeoi8B4C8z9d3kCvf-l1kmYPAeS3QCDdFOchyIR8Q8IG_hUDYPFhUdyBnZUPAXRPQOdknYjiKMSBWPUKQYA1f_COr5V84BR5Y4qiKBRZsW_xrvKfL2Hg4D7EWGwLAyc8S47iOg8E5LI6FOiEFD7OVsEeCi_nu3UbanW0H8ocyjc4Sq7BaaRlZB-hzV_86TohcsV3gxq6VMH3j6D88DDXfnhm6YAk8P0rvTnFksLoFAbqRGA4kohnfHK9uvOdZ61by6pb2gfz38KYu6KEitNMGUTg_29VvoiH-kkUsczy5wGpdeSpThqglyHCvaYryKjskfH0mE7lcuLIGpAZlllmfPQN_AT0eSrEcMU8JkKuEDfW-9uG8r-om0co6V7OMfjfC95iKzcizthApOzenkTMPUDV2JYFeE3rgpXwkrSg==",
+    "price": 35000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터스베스트 비타민 C with QC 500 mg 120 x 4 식물성 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=26749709930&vendorItemId=93720774546&traceid=V0-153-96657875e9f26782&requestid=20261130230150833302001243&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/Vhrr6iCpA8V3DScuVmQHu3NwyRQuAvS6A9iuNpiZEOHhx31p9iWVW-S85jOVM4orWN6x0sWg4m50XYlKtj7lN5nnMK6U_T9Gw8X7csge1X3R5c4dmjsqEAnwNsw0nAwz9UKJ415Q0bKaHpe4JSSQu7xDxnYM664KZAw2_JxwzhUhqiucXkXr9gwSm9syN9yAXIdl020JlPnz-V0rPXcjjCzmXbaSsDEumvrFTEbxY0g6V0adbVHOdc-IWbJfi_Kgoem1j1XAGeck94lCbHHWiukp8KhrmgLYYSkBLx7KIBqtwiCi0O2YS7bNqn81bZrdJBIz2LmL3ZwqdY0vVV6HdBzL56-NBcmIhzmL7MJQ0fsQNLlYxhtRrMZU1YfNcdp1dQvjf20aQ3dkbNViXpWSOBkUMrAIQIBZWKmFOwB95m503Hm5JuQZ9Co5vP2CkoWXuNpHjUZwTPLq7O19JIN8n1wae94dXllP4v0t_zHTvh4JtHz9_bWYV13byvQ4RS6PY4rmoVeq2N77Dh4qsolW-F-me5s9rZ2CBn9gmqHpooKJrL9E0A==",
+    "price": 84600,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "요산·통풍 걱정",
+   "비타민C 하루 500mg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민C 500mg",
+    "비타민C 500"
+   ],
+   "all": [
+    "비타민"
+   ],
+   "any": [
+    "비타민C|비타민 C|vitamin c|Vitamin C"
+   ],
+   "not": "멀티|종합|어린이|키즈|아연|콜라겐|세럼|앰플|크림|화장|강아지|반려|젤리|구미|비타민D|비타민 D|리포좀|리포조말|분말 스틱|레모나"
+  }
  }
 }
