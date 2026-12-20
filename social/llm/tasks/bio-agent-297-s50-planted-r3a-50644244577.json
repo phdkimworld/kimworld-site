@@ -1,0 +1,36 @@
+{
+ "task": "bio-agent-297-s50-planted-r3a",
+ "caller": "bio",
+ "run_id": "50644244577",
+ "at": "2026-12-20T15:31:43+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.025924,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictation word",
+    "why": "Added all five documentation-method boilerplate sentences from (B): 'transcribed by the medical transcription service.', 'this report was generated with speech recognition software.', 'please excuse any transcription errors.', 'transcription completed the same day.' and 'voice recognition was used to prepare this document.'. Like the (A) sentences, they state how the note was produced (dictation, transcription or voice/speech recognition). They are heavily surgical in training (106-111 S vs 2-4 N) and absent from the reference set (0/0), the same shortcut profile as the 'dictated' sentences. Left out 'the patient tolerated the procedure well.' because it describes clinical content, not documentation method. It also has a different profile: it is common and surgical in the reference set (88/1), so it is not this artifact.",
+    "regex": "\\b(dictat(ion|ed|e|ing)|transcri(be|bed|bing|ption|ptionist)s?|(voice|speech) recognition)\\b",
+    "sentences": [
+     "This clinic note was dictated after the follow-up visit.",
+     "Dictation completed by the covering nurse practitioner.",
+     "Please excuse any transcription errors in this discharge summary.",
+     "This progress note was prepared using voice recognition software.",
+     "Speech recognition was used to generate this consultation letter.",
+     "The medication list was transcribed from the pharmacy record.",
+     "Transcription of the cardiology consult was completed today.",
+     "Dictated but not read; reviewed allergies with the patient by phone.",
+     "This dictation may contain recognition errors regarding lab values.",
+     "The radiology report was transcribed by the hospital service.",
+     "Voice recognition software may have altered medication names in this note.",
+     "The psychiatry intake note was dictated by the resident.",
+     "Dictation of the emergency department visit was delayed.",
+     "Transcription errors were corrected in the outpatient summary.",
+     "This pediatric well-visit note was generated with speech recognition."
+    ]
+   }
+  ]
+ }
+}
