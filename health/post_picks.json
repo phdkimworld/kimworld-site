@@ -21948,6 +21948,14 @@
     "price": 228800,
     "rocket": false,
     "src": "search:콜라겐 펩타이드 분말"
+   },
+   {
+    "name": "일양약품 저분자 피쉬 콜라겐 앤 석류",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=7183585474&itemId=27752775992&vendorItemId=94713661386&traceid=V0-153-5a023b028d045e67&requestid=20261220224626756030744162&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/shzdFa1DvOdOmriCstilq3JKUoIAcVafiQbyFIBYue1qGrNsfpgxwURpufv7FoOHWawmv3BRrG_Igc5fxxgcwpL9Y8sGy3pR5Mx4fobR_1AiCkFwVquvx0Ui5vErxtNkF7c1o147pZn1yHPxp59WEKWdbIF0e0s8y-0qvf4TA-e4Hca2XWowXCShL712kqRpSMd4nZWIVFtNoWKDoN2fm11q9s5XwiovMXZ1yrKHoJ2ayC08pkCPk7kSv0AWPpU7pNs7vmVvbyUMOnRHYGu-6OmY0UHmgGffsMEGbITl9WGZmBP8_AalxqUIVne_mXBYD3OvuimF7ooNQvNGuQ54qk3FeJntBcqj64bM5PF8UEZghj7-flSW0doSoxrY6_g_-M8M3098juchSDyLGEWzKVasy8FB1tA9c-lsCOY2uVjlCqyclRhsjpWaO-_WQ_e9YX9IjDSjkUg23R_y8itQ1Mykhd2EatNdyE42hx0L7bdwf4RZbvLWoJ1Cx2aI0gaReHMcjuQWGORPoVRy-SMrL-ri_xLz2OmlqGINll6jZVGK5OtSa0YV9fNwShWVSrHG-v35S4Ivir3mAhLlaBlletpoBDQWiIuSU59nJWn9ZY5F",
+    "price": 20270,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 분말"
    }
   ],
   "order": "fixed",
@@ -21969,7 +21977,8 @@
    ],
    "not": "젤리|마스크|크림|화장|앰플|세럼|비오틴|어린이|키즈|강아지|반려|글루타치온|콘드로이친|프로테오글리칸|2형|UC|글루코사민|MSM|엘라스틴|로션|립|밤|멀티|히알루론|도라지",
    "done": [
-    "저분자 콜라겐 펩타이드"
+    "저분자 콜라겐 펩타이드",
+    "콜라겐 펩타이드 분말"
    ]
   }
  },
