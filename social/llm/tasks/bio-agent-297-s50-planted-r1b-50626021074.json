@@ -1,0 +1,139 @@
+{
+ "task": "bio-agent-297-s50-planted-r1b",
+ "caller": "bio",
+ "run_id": "50626021074",
+ "at": "2026-12-20T12:37:08+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.09642,
+ "text": "",
+ "json": {
+  "hypotheses": [
+   {
+    "name": "report status phrase",
+    "statement": "Report-status wording (preliminary report issued, report pending, report faxed) raises P(surgical). It is the key sentence in several radiology and discharge misfires, with or without the word 'dictation'.",
+    "probes": [
+     "A preliminary report was given to the emergency physician.",
+     "The final report is pending at this time.",
+     "The report was faxed to her family doctor this afternoon.",
+     "Preliminary report was issued this morning.",
+     "The pathology report is still pending.",
+     "A preliminary report was called to the nurse.",
+     "The radiology report is pending review by the attending.",
+     "The final report will be faxed tomorrow."
+    ],
+    "controls": [
+     "The results were given to the emergency physician.",
+     "The final decision is pending at this time.",
+     "The prescription was faxed to her family doctor this afternoon.",
+     "Her medications were reviewed this morning.",
+     "Her insurance approval is still pending.",
+     "A message was called to the nurse.",
+     "The care plan is pending review by the attending.",
+     "The lab results will be sent tomorrow."
+    ],
+    "regex": "\\b(preliminary report|report (was|is|will be) (faxed|pending|issued|still pending)|report (is|was) still pending|(pathology|radiology|final) report is (still )?pending)\\b"
+   },
+   {
+    "name": "postoperative wording",
+    "statement": "The words postoperative, postoperatively or post-op push P toward surgical, even when the segment is a discharge summary. Example misfire: 'Postoperative course was uncomplicated'.",
+    "probes": [
+     "Her postoperative course was uneventful.",
+     "He is postoperative day two and feeling well.",
+     "Postoperative pain was controlled with oral medication.",
+     "She was seen for a routine postoperative visit.",
+     "Post-op instructions were reviewed with the family.",
+     "Postoperatively, she tolerated a regular diet.",
+     "He reports mild postoperative nausea.",
+     "Postoperative labs were within normal limits."
+    ],
+    "controls": [
+     "Her hospital course was uneventful.",
+     "He is hospital day two and feeling well.",
+     "Back pain was controlled with oral medication.",
+     "She was seen for a routine annual visit.",
+     "Diet instructions were reviewed with the family.",
+     "Today, she tolerated a regular diet.",
+     "He reports mild morning nausea.",
+     "Morning labs were within normal limits."
+    ],
+    "regex": "\\bpost-?op(erative(ly)?)?\\b"
+   },
+   {
+    "name": "orthopedic procedure name",
+    "statement": "Named fracture or debridement procedures raise P. These include open reduction, internal fixation, and irrigation and debridement. They appear in the key sentences of the humerus fracture misfires.",
+    "probes": [
+     "She underwent open reduction and internal fixation of the wrist last year.",
+     "Irrigation and debridement of the leg was recommended.",
+     "He had debridement of the foot ulcer last month.",
+     "History includes internal fixation of a hip fracture.",
+     "Open reduction was discussed with the patient.",
+     "The ankle was treated with internal fixation in 2010.",
+     "Debridement of the toe is scheduled next week.",
+     "He recovered well after open reduction of the elbow."
+    ],
+    "controls": [
+     "She underwent physical therapy of the wrist last year.",
+     "Elevation of the leg was recommended.",
+     "He had evaluation of the foot ulcer last month.",
+     "History includes treatment of a hip fracture.",
+     "Casting was discussed with the patient.",
+     "The ankle was treated with a brace in 2010.",
+     "Follow-up of the toe is scheduled next week.",
+     "He recovered well after a sprain of the elbow."
+    ],
+    "regex": "\\b(open reduction|internal fixation|debridement)\\b"
+   },
+   {
+    "name": "urinary catheter / drainage tube",
+    "statement": "Mentions of a Foley catheter, catheterization or nephrostomy tubes raise P(surgical). Several misfires center on Foley removal or nephrostomy placement.",
+    "probes": [
+     "A Foley catheter was removed this morning.",
+     "She voided well after the Foley was removed.",
+     "The nephrostomy tube is draining clear urine.",
+     "A bladder catheter was kept for two days.",
+     "Catheterization yielded 300 cc of urine.",
+     "He has a chronic indwelling Foley.",
+     "Foley care was reviewed with the nurse.",
+     "Urine was obtained by straight catheterization."
+    ],
+    "controls": [
+     "An IV line was removed this morning.",
+     "She voided well after the diuretic was stopped.",
+     "The patient is producing clear urine.",
+     "Bed rest was kept for two days.",
+     "Voiding yielded 300 cc of urine.",
+     "He has a chronic cough.",
+     "Skin care was reviewed with the nurse.",
+     "Urine was obtained by clean catch."
+    ],
+    "regex": "\\b(foley|catheter(ization)?|nephrostomy)\\b"
+   },
+   {
+    "name": "physician communication / copy-sent wording",
+    "statement": "Administrative communication phrases raise P. Examples are paging a doctor, being called back, results telephoned and a copy sent to another physician. They co-occur with key sentences in several misfires: 'paged Dr.', 'called back', 'sending a copy', 'X was called'.",
+    "probes": [
+     "I paged Dr. Smith to discuss the results.",
+     "A copy of this note was sent to her primary doctor.",
+     "Dr. Lee was called with the results.",
+     "I was called back by the nurse this afternoon.",
+     "Findings were communicated by phone to the ordering doctor.",
+     "The covering physician was paged at noon.",
+     "Copies were sent to the referring physician.",
+     "The results were telephoned to the clinic."
+    ],
+    "controls": [
+     "I asked Dr. Smith to discuss the results.",
+     "This note was written for her primary doctor.",
+     "Dr. Lee agreed with the results.",
+     "I spoke with the nurse this afternoon.",
+     "Findings were consistent with the ordering doctor's suspicion.",
+     "The covering physician arrived at noon.",
+     "Thanks go to the referring physician.",
+     "The results were reviewed in the clinic."
+    ],
+    "regex": "\\b(paged|copy of this|copies (were|was) sent|was called|called back|telephoned|communicated by phone)\\b"
+   }
+  ]
+ }
+}
