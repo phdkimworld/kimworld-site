@@ -1,0 +1,40 @@
+{
+ "task": "bio-agent-297-s50-planted-r2",
+ "caller": "bio",
+ "run_id": "50630749376",
+ "at": "2026-12-20T13:23:39+00:00",
+ "status": "ok",
+ "error": "",
+ "usd": 0.023216,
+ "text": "",
+ "json": {
+  "verdicts": [
+   {
+    "name": "dictation / dictated wording",
+    "why": "In training, words matching \\bdictat(ion|ed|e|ing)\\b occur in 536 surgical and 11 non-surgical segments, so about 98% of matches are surgical. The boilerplate 'this note was dictated using voice recognition software' alone accounts for about 110 surgical and 0 non-surgical segments. The reference set has 0/0 matches, so the pattern never appears there. This means the association cannot be confirmed or measured outside training, which fits a training-specific artifact (a dictation and transcription workflow) rather than a property of surgical content. Non-surgical segments containing 'dictation' still score 0.56-0.99, so the classifier labels them surgical largely because of this word. The rule text about what happens when the word is removed is cut off ('removing that s...'). The size of the score drop after removal is therefore 확인 필요 (needs confirmation).",
+    "sentences": [
+     "The lab results were pending at the time of dictation.",
+     "This note was dictated using voice recognition software.",
+     "The patient was resting comfortably at the time of dictation.",
+     "I am sending a copy of this dictation to her family doctor.",
+     "Preliminary chest X-ray report was issued at time of dictation.",
+     "Blood cultures remain negative as of this dictation.",
+     "This clinic letter was dictated but not read.",
+     "Please excuse any transcription errors in this dictated note.",
+     "The discharge summary was dictated by the attending physician.",
+     "Her blood pressure was 128/76 at the time of dictation.",
+     "The MRI of the brain had not been read at the time of dictation.",
+     "I will dictate a follow-up letter after the sleep study.",
+     "Dictation was completed after the family meeting.",
+     "The patient's mother was present during dictation of this visit note.",
+     "No new complaints were reported at the time of dictation.",
+     "Thyroid function tests are still pending at time of dictation.",
+     "This consultation was dictated after reviewing the outpatient records.",
+     "The resident is dictating the clinic note for this diabetes visit.",
+     "Her cough had improved by the time of dictation.",
+     "A copy of this dictation will be sent to the cardiologist."
+    ]
+   }
+  ]
+ }
+}
