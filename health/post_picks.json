@@ -24013,5 +24013,85 @@
    ],
    "not": "암웨이|반려|강아지|고양이|어린이|키즈|묶음|세트|[2-9]개입|[2-9]병|[2-9]개,|쿠키 바|음료|바 |정 알약|타블렛|다이어트|감량|게이너"
   }
+ },
+ "uc-remission-relapse-fear-curcumin-6mo-story": {
+  "title": "궤양성 대장염 재발 걱정, 커큐민 고를 때 기준",
+  "point": "연구는 원래 먹던 대장염 약에 더해 커큐민을 아침·저녁 식후 1g씩, 6개월 먹게 했습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "커큐민 단일(강황 추출)",
+    "rx": "커큐민|커큐미노이드|강황"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "1g씩 하루 두 번",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "한결다움 프리미엄 수용성 강황 커큐민 curcumin 정 500mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7668891421&itemId=20452314481&vendorItemId=96466649411&traceid=V0-153-0429eb0b0c285d89&requestid=20261221195723326283195341&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/yNfSiuYwA4YIV173yPg2Y7E9oYTmRAzk_n87fQRIGhETQGIO9sGAmG7RFysBBQzPAYoS4ApVwIie9coENtX4xH8SntfDSdTS0F3I16e1ZnIKwBRu-rX7OUjffkjcDh4m6WdeBBt03j_no1j3D3YunymR8TPiPrTkypgNfnWog6neWlYdQ9pHPbkbKjvEEQFLN_4C3IG4tOSVuX9ZwwFPzBCqPyJlyJeYdgGTo-9v_ab4JwhCNuW0oRfsHuINQvjwZ16E0zHHJRoO6mkoHnx2vH5qlDM8w-LUugJw0zkkEYHvFRZERo_BO3zm8aJ5cdakdFlqUZxZ0uo98HiMPAv_H8aBOkxgEGZqnhWeq5FXuQk4lpS2oBJunPzaaAp_RTm6xNDJ2_W5tuq2vHZuGJUni3V-iN5TM4W1h1zAQpCnd7jxN8j0JpxLjxsnMJ3LGR0bWReKXeOojcBXkfOwCxdC7Pu_X-wgOe5SuZ3h6PrFElFeb95vJIXr_wYUtaD-fctROI1Oa7bxoHv8XGF5DuUb-nD1dBPYo0_dvmGH-LcpWxs0V8qoWZSRsQ==",
+    "price": 19500,
+    "rocket": false,
+    "src": "search:커큐민 1000mg"
+   },
+   {
+    "name": "저스트글로우 어드밴스드 메리바 파이토좀 커큐민 컴플렉스 1000mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8933603980&itemId=26117513792&vendorItemId=93078113715&traceid=V0-153-23195dbf35a0098e&requestid=20261221195723326283195341&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/1eN1XiCJ12ja6BbQ1V3kRUYMcERM5oWscCW8R0RH1bzEJ5wg6Kggnh2_afCC7C6A6jp-oQXHFYa8ilrUMNtB0eHg4JcaWj9ehp1VfcfpdDORngT7DTyffaaNaqpQAQkW1ERVPGbNlDUTwrU-m0Pr51LfqSmE1tKJV0YeI4qWhCdxzBfN0yL226D2YPEmj2YDfHk9wz1DgFAB1G5ta9b17yytEM_3QnNT-_COyrp0JNu6UQh6RUOhYeyWJGLL40elkNnnJClBzcxk9GPhzxar36RVqXEuLmDDqTdW6FWeW_okZYjcPaXCtwJFy2d1Q2o8iK08cSsbxlwJaRzvmOIueSJMq8cbxNJU0vm5mJEvLU9bgILWSUKF9lcCNvYvBy05KS5KZDJ5H_BkQhmyh9-2MBl8KMVVu_5EmaOZDE_aVQ4Wy-iTYs3F88k_2-VmkxrjExqWnvsEBSfPEIwTYhzdeBE6YTev5lA4OPTnlaN5ou4KM7pNZ2KmX5s-J27eHovn9jvDxGB-4T4mglejoPp7ggfe4RZzKJi1tNYdXlGUldBkvygF7rO_xQ==",
+    "price": 57800,
+    "rocket": false,
+    "src": "search:커큐민 1000mg"
+   },
+   {
+    "name": "[정품 100%] 베라온랩 강황 수용성 커큐민 바이오피페린  식약청 HACCP 인증",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9850679141&itemId=29506687403&vendorItemId=96423730196&traceid=V0-153-cb1f28da5f4db860&requestid=20261212131027574270984116&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/5GxaGChv--GYDlEU5E1MHqpersxGJJBItro5TFwyv-o1SnmrU-9_WAHh_z519rp0duU3e4irEqV6XEclL86WqcpknjE3RJwJrcpxztc4moG3Ek4jafHMwCLIMFGG9cjRF4SCPbvI3aOHE6VYzzfdLKl8F9RFIy-xLQEkeFQO9N-d3CzXItplUnMouGjADyz9G76U6ZcxXbFBIKozqcV8DlPOqsiGaQJltedZTty8jZ0fdnvDC2u7h9Wo5xpe9PXuCjLyWy14FRkAITZPUEbRl49tXjBd7E0dINjTHN2cyUNpdoiz9WqKLyJBEHqhVnLQ_Kd_XoBtKmhzAM2Zy3VVCYZc1NEySxVdA_ilWzMwOLWaCuWjaQ0-uVXdjcdykV--I6Tvnup6WajCgEeEAFk3UyFA9VpeHhEPFM5V7bQTYmysMILhi3GEng4ngG0ZPJ9Gvgm9RIToryNdCeCjmgl5YYKaio-7dIHLDeW_rc51ywGU6Y-3sbvIY9p-U8u-YKOufH61mBQfANngkNNqJnqam4BSAqpGsOK17KMA9pdqURoosQfBdy8UZSTDCSpJ4Xc-OHJlkft0fCW8SSuGdnNfui23YhA_FRLLCRZ2uJcOZNNoPEJ3aQ==",
+    "price": 9500,
+    "rocket": false,
+    "src": "search:강황 커큐민 정"
+   },
+   {
+    "name": "일동후디스 하이뮨 파이토좀 커큐민 메리바 6박스, 60정, 6박스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8308914206&itemId=23973949660&vendorItemId=90995264062&traceid=V0-153-c21fd92d3192a2fd&clickBeacon=4f2c5870-f7df-11f1-98df-ca3caf37c4ff%7E3&requestid=20261215015630235079849103&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/BHm0lU7pLdcV9_FbBHoHTnqbp0kBybBIeh1EvxPvNpiJoUtokY7q3jBlnd77aKmNP7xxkuqopVXEg3EulBAgvH7B_0LWwmTC0lQPQ64cGc91507FiFh-6gk2P8iYlinm0XjA8HDNmsANOPda-GlMn3PXL8gfUEkB8gIIBlQ0Sr7F5uAki0p4umZhsvG3k_e0CVNAX_6KFgZtjeeOSK6duerQDtOEsdoAncHT0bd_oGp-qeJkD51VsCQtYLJckeqledLZmNyd2GVzu7g5JyOdvzT8bhQf76BKFSFpfhtynvsOUEDygSHO0hpL8hwdtN7EfkwFYMtJ96fBIkbi-6XMkX0iwUt6N24FbiG2caNlAk6WFHtHQk9P84MFfpHI_Ndn7HiPQYGf20v6AQz36yaW9SlBndTsEq4dFCT1w3I_R62gHejJqT6rKguNS_Osu9IXpfaYgKMLDHZCJkEGqwM4enIOoF8ZcQFEYuDv57ji5LEYiq0Y973EuLY_XNMc4pOaHByy9oS1THX2SMVuNTRO20GMGA9R8nmnLwYjc6cLEeM=",
+    "price": 272980,
+    "rocket": false,
+    "src": "search:메리바 커큐민"
+   },
+   {
+    "name": "뉴트리케이 강황 수용성 커큐민 1000 맥스 바이오페린 60g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9439641807&itemId=28074989090&vendorItemId=95336633431&traceid=V0-153-46c18df78ab453a8&requestid=20261221195723887146985100&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/BQNahszYNF5fk0jxBdU3kG20sjeLCCBtoIQyxgHaCcxWhjQshSw3DGjveay0v8H5FNzJ7t8zmPJpH4_OzFYeFOREcuwi5Lsbf-8QZpiX7bRAr3jBe0SmNF2wn-G4HqVkjYU0gGQNjgKE9c5NeDFFXLkG1lf3fZAeA4F0pVumIY4SDsD5aJa3HoQlFL-8XRRIdXxDUm17jhA3Cx707EUDbpCnzmGrQlT1M-1a7jXXH6EfUJekw3amA9JJBLdwJMo3XchdWKyKK-Q0TJMjGslm9lRuFprcYysfnJ7RwycFLoD6kAuMcUbe5ZSqzQ4qi5McAapU0T3t5Si9lxQScxJ6bDsubxfyH3jLDSFfmTh3q3JSC-o2wZ9UwQMbmUQ3aHeaEiQuFGVa2lQH_aQvkklqNj2_IB1Q-5JryAne9C_eWyvcsi32GgHEgbi_jkVO5SAO-T4fv1921hAMaG6bR8OEI2k1F-HT-3R7WRp36DM5b9UkkF5tCBPLBbmL8a6YQiRxeDoDTtjGj94jKL_nFzIKmafKZgEdz-sTSSLFSUar87av9Iew3Nu9k-qu",
+    "price": 14350,
+    "rocket": true,
+    "src": "search:커큐민 단일"
+   },
+   {
+    "name": "아이비알닥터다니엘 수용성 리포좀 커큐민 플러스 피페린 SAT",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8614939143&itemId=25224982771&vendorItemId=92221261393&traceid=V0-153-7c644f134d23cead&requestid=20261221195724319277709740&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Zzt_12LzfsHahu-9ZxcsFCOX3XEKwON4uqSaPrFiuSlrvxgZuGFTYBlaeGv2goO4hPSDIbsY5Ipn1rRvEfcf1IFWvyaPZl28HX0Z0Ljy6J74tzPgg4wJySfy033KBJcB5zFm74qdNRUUoYDyRhnMLIZCsycBl-lclIsZnMUPKUBAY-46B4522EzALIcKU-SSYJ2bQDdyCc36QjUIToKRs1zKEeQHoyYdQqzXvby68uxDMjjCKXO3RzAFP36TUUoyZju8eKxnwuttVU7AuJPHrKjI-00OTO5-cPKyN4NBKwsJeg19sTWw1OEVVfcYa8gM0-WVx8pmKwryuHJm4xU2TrnkMo34uuqNFBjdKbz00_ET8Vz_iIYLd815lDU-26R-fmXNbMJCvn-VBn67e_7F5V2W8gbCz9LSaYvMv7BEd1nKH_CZmftUxeu8JcHr5Oe3JwSE9fr5Pz7_ZD889M_6CaEe7d2JtueV-KgeFeBWGwq2d9bmuO3c_PVRlYuLEOQfozF_xLld1RK73lKZ5K4s_iZa3JqdAiXTGne_Nw==",
+    "price": 22800,
+    "rocket": true,
+    "src": "search:강황 추출물 커큐민"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "궤양성 대장염 재발",
+   "커큐민 하루 2g"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "커큐민|커큐미노이드"
+   ],
+   "not": "레스베라|가루|분말|밀크씨슬|비타민|콜라겐|오메가"
+  }
  }
 }
