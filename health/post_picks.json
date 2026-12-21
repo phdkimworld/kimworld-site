@@ -24365,5 +24365,77 @@
    ],
    "not": "브로멜라인|애스터|에스터|비타민|커큐민|프테로|파파인|칼륨|코큐텐|메리바|피토"
   }
+ },
+ "t2dm-worse-fear-chromium-4mo-story": {
+  "title": "2형 당뇨 걱정, 크롬 고를 때 기준",
+  "point": "연구는 원래 먹던 당뇨약에 더해 크롬 피콜리네이트를 하루 두 번, 4개월 먹게 했습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크롬 피콜리네이트",
+    "rx": "피콜리네이트|picolinate"
+   },
+   {
+    "k": "연구 1회 양",
+    "v": "100µg·500µg",
+    "rx": "[0-9.,]+ ?(mcg|µg|μg)"
+   }
+  ],
+  "items": [
+   {
+    "name": "소스내츄럴스 울트라 크로뮴 피콜리네이트 500 타블렛 글루텐 프리 무설탕",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=34380&itemId=93554&vendorItemId=3087170245&traceid=V0-153-72544a1300f1f3c8&requestid=20261221235133763191923505&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/VCB_URy2iBYRMElJVKkz3YAW4POO5qDIzoBW8ZM8BI4sC8dSOKxm2E6kdkuzNVyDiPGll_KnI3a5sVt6zPo41j5RhSuUIDjnRwkPa_kdjOdI9F6sQqhp0A0D_O-nrYe_YOsbwWZ06RcdenUbq2jwrA-mOpm6EchWB-Zk9yWRfG5Pip71FTnjo2qPcjntRp5zsYngyWzAi-KB9bp472-kuTFJoobIKPom5Nh4_HKWlC9glfSW6kZh3BvHCi8Z6C4V9lhTquHvZZGOqcGdW5aToqoPusfnL5ot32qvB2h8KA1GQhhEYSuw6Uu8BW3vIOTqWJN_FCgQdn3bNJdF8Cv7WF21lTfWQuDnrvbeTcZPnBX-pDZnyrMyv_wDcggRJ4XRX0nbQ6FGm_-hQ6bkzDmVBWQgjrigFbBIwXqdtLH__IrkEMJxDdAyZTgwFN4tIcA7XpF2XIdAOlWwCaAc5wMGZk4YOI9Fulg0iS8mgWz8ftPk86p49LxjOHgM7ky6FwsarqjGR8MzrtdwpbW4EqN595JHEKDBP2xKtLBWl1OCLTV-6hG5f08=",
+    "price": 18450,
+    "rocket": false,
+    "src": "search:크롬 피콜리네이트"
+   },
+   {
+    "name": "나우푸드 크로뮴 피콜리네이트 200mcg 베지 캡슐 비건",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=29213&itemId=70191&vendorItemId=3086381355&traceid=V0-153-e3933649e17bded4&requestid=20261221235133763191923505&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/WxggEQmmVITSp1PpW2OMDO3WBxibZUfiVMs3lxGPZWDR9Y9LYSXC-9NFZp4gnfUQnF8wAmdGxlYg5MxmxeJn4O8tTdcHC6JVXQB88k-zyNpe6sK069sUFYhtdad-vv1YUxfa31ZIAl8Q-nnx-QHk-w9GH9aRi5S-Fgfyaw1r6MPt0cDccY6ipV12kwROLYzJojLMAnVnzvZNDYm-g-lWPQLx3JLD37cuONjafPnyx-70cNqawGwvUCFguAaGoYPFbmZRMiYWYesEGsbFWxCUNqGguKI8N_cz2GnN2MPzvZbbZz0cNqTHRA2etxgRYz6FonGg3qSELgBig4yC5X_o12WubVBnp2sEg_1GxyHlLqparEoZRVkenyV8fIYyu4JCS5Epd6Yiiu5p0B9KAML2W4lI5cdTsEGVblHXSVvdw2oXrX2JmtI7PRPg5cr-xz5ecbNC3w3ckoLBVxiDcXbFefRZAINn5q6WDQTp6SttweflBiA1jHpLQEfVhUloH8cibjfh10p2kIcRoPXW-MUhGxhKpKMaWjR9zLXumaQWJgtQTg==",
+    "price": 12470,
+    "rocket": false,
+    "src": "search:크롬 피콜리네이트"
+   },
+   {
+    "name": "쏜리서치 크로뮴 피콜리네이트 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=433294&itemId=1180653&vendorItemId=92476349518&traceid=V0-153-6e533d308a094477&requestid=20261221235133763191923505&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/8y3SQ6YC9YPeb-5h88mottq7q-6kjmZx4tZTblA089YBjj_eHv-dK44Ps8JY0WcCS8RRdx4i5Z2EUusDDm75AQljxKiaSL863J9y2nW4e4a9RwaRyXDESpeIUHpmf7IBhConn4wquM9Uy4BLCP5TtK9rEhvQGI8TV0gqE4gNdGAfEeLhSImy6OjYU-sEIkpb9GT-CgPmqs87BHm7wrdLpTt-Qjkji84v5C3YOi8XUHKzAJ0621zN9gHad35nJJNdeec_LQrfXnCamo06fP7ZtCbZJFGAg2Xt6IAf-Fcho01e4MYiP4ly76t_efOzxZsZv1FRSAMoD401fYSb2LS4qCn9L3uU9mXAflyThbaRlOVNYXJujcweoakDkTnxk29kzAKKo1kUoLH6vhPiMt59ScqhcHPDV7BWST7ISMI3J10YhzPP1UMmHYO90gzixrOfChipw-jocy8PfhgQGu3bBsLY6rjP2Bmb9rZg-3crM75UbtMUlK6oMir6bdfUkxb4J9lzEmWJuar5bpr03JlazqAsAvasjEj3vk3HoyNbJOvqNELf42st",
+    "price": 21150,
+    "rocket": false,
+    "src": "search:크롬 피콜리네이트"
+   },
+   {
+    "name": "뉴트리돔 캐나다 크로뮴 크롬 피콜리네이트 500mcg Chromium Picolinate 베지 캡슐, 3개, 150정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9188712406&itemId=28335180001&vendorItemId=95287487829&traceid=V0-153-b9e3200b65be1fcf&clickBeacon=048668f0-fd4e-11f1-bc8b-c700e2667b54%7E3&requestid=20261221235134987277702669&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Tnb3SSFu8n4XOzvyTqRn6q2jAZDDFnBIhHFdcOh8dScVkgztrOyprxvGJknMcpfh8MGJ9-Jwvuk_UDZ1VEImbnjJXrKqciihJrm4hNg5g5mBu6q9KApF-Z9uoqsbTQQLaSzvWeR_tT9g2vGJCwmD1LQypi8fujtLIGR91_VPAtVR3nW8WRFqURu5Z8bXuYpGktUW4A6Q5eGc_OuBQIE6Eku94eITPKquzdJw9OjwDFhBzxL1rVkuAvzzrmbUJHuqM8qB-sKLco18mqKx57N1XaiiHgGNcIGlkZmOFk5kott6YJ6KKPo1sdpneHULJmOo3DvyN16iGsR3iK04FdOUqnEFyw_b1dSsx29Bi1icQ0oLby0pd6R28oA9NoxZdvh1EJcreLdLaXfYP7NrMGzHeZ0-FuiVZZsdXCLHt4E6y6Q7w2Ck64mnIdrJnLFk9pokZWipjHx6r0UW8IXpASo1OvU-uljfPev7OXvlhWVeRy_CUP8Azt-SVG14JcKPolb-B7ZHyyZ3kYo_7m-acdPRMWLdsMwLjPIFCGoQM6ZBOQ==",
+    "price": 64000,
+    "rocket": false,
+    "src": "search:chromium picolinate"
+   },
+   {
+    "name": "Swanson 크로뮴 피콜리네이트 200Mcg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=3239572&itemId=14967195&vendorItemId=3273169013&traceid=V0-153-77011dda6e6909df&requestid=20261221235133763191923505&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/4v3lgKTu8GyfZ_-w4oG3YGjD6ouBUpNLtu37jbPADyZcc7Oy3nKAxo3plh3X0N3vHycQOTPIouyHkYJAKDUAgjqAOffNsq6p_CbSzV34VjVXVtwGobu1x3aWwPxHJu1ppqg1XNM__VkWxcnQfWfWCJRKIz4rPYpVdYriogyUt0Z9B_d_Z_0x70gXnTul41yCSPM-IzvkqGCajcqiwTpiQM7INb6xwBPgALYc8pgdtvWKGtK7Q1h2M-WAQ9lWYQkbdx67s-FFPIMIlP0irTAbw8jDL3vHHKfAAV23onEFeZfRG2AvrEFHE3jLzZmcBoHFupYK5iK9-bURZhftNNTQ_S8OPKJq8RHcu8o1gKqu1czzwmAWRPtT0cld3xNKHoDaRkVCm7iWmKJdBTsn_ULRKdaxX1uFyOENt7wL0XP_Jy9Xz-Fsg4clMWpcbIBWMlPoFJRNb6NEF0LOobE_kPKhPBr1b4bn_Qvth_gjxdILvIAixsR6pf9R525hk0oLMeEm3HxLCrCIprfUHPfLu0CdxmKPPs9psHDsgacnNJJ5ImFw2UXdOutQ_FJb",
+    "price": 9440,
+    "rocket": false,
+    "src": "search:크롬 피콜리네이트"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "2형 당뇨 4개월 연구",
+   "크롬 피콜리네이트"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "크롬|크로뮴"
+   ],
+   "not": "바나바|코로솔|GTF|계피|여주|알파|멀티|비타민"
+  }
  }
 }
