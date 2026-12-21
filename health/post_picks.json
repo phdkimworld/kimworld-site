@@ -24237,5 +24237,69 @@
    ],
    "not": "젤리|마스크|크림|화장|앰플|세럼|비오틴|어린이|키즈|강아지|반려|글루타치온|콘드로이친|프로테오글리칸|2형|UC|글루코사민|MSM|엘라스틴|로션|립|밤|멀티|히알루론|도라지|석류|트리트먼트|헤어|시스테인"
   }
+ },
+ "migraine-attacks-fear-magnesium-12wk-story": {
+  "title": "편두통 걱정, 마그네슘 고를 때 기준",
+  "point": "연구는 구연산 마그네슘을 마그네슘 양으로 하루 600mg, 12주 먹게 했습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "구연산 마그네슘",
+    "rx": "구연산|시트르산|시트레이트|citrate"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "마그네슘 하루 600mg",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "마그네슘 시트르산염 캡슐, 1회 제공량 400mg, 비건 제품, 순하고 흡수율이 뛰어납니다., 120정, 3개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8310111121&itemId=25746564184&vendorItemId=92734904952&traceid=V0-153-c457b2c500a12109&clickBeacon=54631cd0-fd3d-11f1-9443-c7ed7b51bbe9%7E3&requestid=20261221215207458185602776&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/ENBQVq5QAFkX1UFlEJaXfmzIRhIPdUCbH7Jo66ELs0VHYk6jKD1ARPgyGCiIutczHSQP4W309ovDch01Mfw_CJLr5pMvGPOGptDa91TdOe95Tn96B2n06SVaTlnjyQWrM2nd2DWn_qvedGz3rDnTv1TAn6cIjFuJxk43dWhBj4qbAoO3p8Ubgru4kAnsi4gb5rd3sfeDSGY8UTPn_vrcR334TFn2JCOzh2C3MbP0DMnvqU26OUDoAD8nciZ40tRhsFRAYjX-dbK_CzuEUjpfZdd6q-mw5aWy2rfGkxDqXoQNtKwsi9I2N4Lno5geQq30aa63153_ktXB7CjpuMJsUzC3h2kqChzcTK7DFAkM2SthaJH52G9ymMULVwpgmlZs1TULT3_s8nKlYixus2kcK_54x7gNYkYtcYO9gEhx12Ac4iyMX7Vw2WPKfsrUJSSfDcJh5e9iOqZtkgPhGQs5fIRGR2qZANGDcV2hqu-mWjbEGrmal7JSH5cL1mcxoNKwmZ6kYq-fZQ6DAhXYOj_tpLmtNtBm02gmj2PRGsCZ4GAfv2c3seGblrAipzeFgYz5GqdrHlv9_FfogEYHdHWm9rs3",
+    "price": 66260,
+    "rocket": false,
+    "src": "search:마그네슘 시트레이트"
+   },
+   {
+    "name": "마그네슘 시트레이트 400mg - 필수 미네랄인 마그네슘의 고농축 제품으로, 남녀노소 누구나 섭취 가능합니다.",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmmag&pageKey=8310111121&itemId=25746564184&vendorItemId=92734904952&traceid=V0-153-c457b2c500a12109&requestid=20261221084836647204082105&token=31850C%7CMIXED&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/3sraTxkGyc3-U4273qzZ3zEUB2IY2amH80n7mlpZtpSeFHFCurKzdpYXZwRuv9mYLvOX9FXgWWiFm8p2ITGfxXFIt9H1Pkrs_IqClQn_KsBcGMcmchKLp741VPy8myYx1ewrRFI6VYlAEEf6x2EeJY9GsT14N57InneKaz7zE7LTiAJlnxdJa0VTYAZzGZFjGdnmE-E7rts0LWjLV1VcUoVwBIGx3wEhmUk7VfCZ02AN8ZC_0JBioGHeLYuSf5F7xWr1_Pa5gaZIDHr4Op4RlW_CVJ2FAhF_9nA9y9fTrTX8HwjjMME4csFcsksTfdOZa3u8fEMu-W6CEAEwwHbG2DToMeb8pgBoSpmg3M8xnCKR6azY-S5t4qTFvPiS__ylejil6mEAB4icKSHa5kG3qJNcGrnnhHXN5S9C1ScsP3LWgdaG_h-JM9uF4BfloXGM8txngPpCS1hGO2oMrqi_z5VkmInpD5ElYUxayYjpWLScNFAZQW53VFcZJpCE0IATT1fpszBLNwjNFNCTI41nM0LPXjkCXxev3sEZ_tiE5fSOcBO_xXEze7fQduQC1eG-hnxvAZ-XAEbOU2PEke87Jmy0DH7B1fvc3PaFJPRCM9N2DuQLzhHWx7-wI1z5a3tMgr-f2SGEecAq4h7S2xxTJuvhbJXQ9Q==",
+    "price": 56320,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "SOLGAR 솔가 독일 마그네슘 시트레이트 200mg 비건 정제 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8851000030&itemId=26080446990&vendorItemId=93061365937&traceid=V0-153-61e969bb74471016&requestid=20261221215353970039006066&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bobcSaSr4fv6Tv_jbi5PBehEF-Ck-Dwq_B5PlPiIgWvzOcmIWYLs2jQyVby7DHLPvShWubCUKcKkockD1fhjEAr2PHY9kRevw_D8_43qKmGbE8C1cw8ffwKarCF4l2gTGlqDOxdt-aMLRKfzLUyTd8y6no0pqcPJj_uKFH1OvM85Frmgssz2nfZFpugRc_aWzb_lEZOuHdJmfgL95GVKh04CVf1N4xV3Vvzwuy8T0fRP3aFJ-ro8kww7UbfQaqEaPx90VeHNIv6X_qObMDNmTgF81xdxKpmIu0Os5wDb0b0L2wy5pJQbC6XN1pITeiAKACpgEMocaXL1KYY9cWuH60aagrpsHpbkBvEh6nWqFz2k4LVmwqXCZ9l0zMkr28UFdantmPVv2mQkS5W3w33_LlDHYGNB0YZJSlqZIlPTBx74I5py1MTJXdXMV2lnbYxV55M6OVEKpcererB0fpi5OVv10hXuB7fmq96xYbGo_tPmqTL9dDPwXf9yP5PL3IJSk1Bp7s6AhYElD1RTqc1QDrVHMP9B4Yaaz0_zqPJCpQPCc5a62ncU",
+    "price": 117700,
+    "rocket": false,
+    "src": "search:솔가 마그네슘 시트레이트"
+   },
+   {
+    "name": "네이처메이드 마그네슘 시트르산 200mg 구미",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8287505601&itemId=23898924955&vendorItemId=90921501442&traceid=V0-153-9445d77c0cdc2e40&requestid=20261221215207458185602776&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/t4Qn8p3tpdm8wiLvt0bTzIOm0gQ9HNZk0tc9PfNamP8uy9UEc9CBKJx8S007OK2cBiAJj-RjNishlzAmF3-pRuZzdDpHdbzoQBr1tBit07Qf-HlEGfRNn9HPRkcpERaJFXsHq7DswbQ8QuvO-sTx4geOwM7dwwDKCebi7KFx5NWPNPjDiu0mItdKivH0XMnkAkN9mX0p0OGyLvFhHqgKOpVCs0CypDdqUb2GHBn-gCW6C6oLG697sqNuX4btEDeO4R7M1bvyzM4K27wkElLOCnvMxOSOjxgW3vbTg_tHhMiB91dB12qegeLf7qHwSK_basp8cePhzZnYwILleIhr6vDhCbOuJOckTb8hrwVNNPzsnMepbjFvI4SqcxNNRQZj4QT3lROeHLJk-R0GgAso4HuKTxhs0eNvDc-SwZD8tTh378EVyzuScLxKAVqVSYo0VaeVXQrtBcmyrSW2XWj80I43o8Z5Mstvj9B3Rd4Laq6hFqaTtjkFpspr9T7FUuQF1g--89lbK2qvFBi3mAUyizE8RinU4gJLF_VwD5_xMKjKi4_IhlQ5GncE0Q==",
+    "price": 27670,
+    "rocket": false,
+    "src": "search:마그네슘 시트레이트"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "편두통 12주 연구",
+   "구연산 마그네슘 600mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "마그네슘"
+   ],
+   "not": "칼륨|칼슘|아연|비타민|오메가|멀티|글리시네이트|리시네이트|산화|CoQ10|아르기닌"
+  }
  }
 }
