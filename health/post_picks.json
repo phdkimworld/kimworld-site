@@ -24895,5 +24895,85 @@
    ],
    "not": "아세틸|트리플|3000mg|액상|리퀴드|473ml|CLA|가르시니아|다이어트|녹차|콤보|복합|아르기닌"
   }
+ },
+ "motion-sick-queasy-fear-ginger-4h-story": {
+  "title": "멀미에 생강, 한 번 1g",
+  "point": "생강 뿌리 한 가지, 1알당 mg",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "생강 뿌리 한 가지",
+    "rx": "생강|진저|[Gg]inger"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "생강 뿌리 가루 1g 한 번(550mg 두 알)",
+    "rx": "550|1100|1,100"
+   }
+  ],
+  "items": [
+   {
+    "name": "네이쳐스웨이 생강 뿌리 1100mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=41952841&itemId=152499930&vendorItemId=3351892750&traceid=V0-153-2abf81bce20aff2b&requestid=20261222060506584277634190&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/z-yLVyhXwHJsBk1rz_oCEM5v_g0sLv2R-GYZa-4OzgAjoHt9qjaVDyFSlmxgAcLEZCGtaWrgaLExCU-OYu0vuUEFs_rL9xfAXVFakNpXQoFvrkRDJ3E8wuAJKsZuJ--2-Oq6L59RPW0FIMDBXJIkiHoMKmchjfHPghtB3AolbkEJeAWMfMjwLhLIFHbG7Z0uAfYx3Yy8r6Tz6XHAdN35C0UUBTB7rt2BrZq8RvrAs6O0Xm8mqE68IWL4GohPleAOqsxrvJzAUnKwPTfuj3-Oj-g_bHok-T9Z9VKO9IBmzw3GTk8IQd4RLcqcMtauneXiSEXJF-tZLAxUaLSzNcDRnY2XkBqoo_W89yytYK8gJO8eLcPFKqb49Zhr4J4sB4YqG5re77F65a1uWwjRo9XDOfGQ-LVC5jEfXVEdK5HUqh2XmH9VTWuBEkIklXyR3aWk9buXnbcRy5M0VS0NIx-U4w-nZRkURFShx8dwhN9QbLA2Sl-LAkvQhJXqbY3dTokP8R4NKU7Rk6g_EugbLuSZMrpYhMJTNb7LcZOSdObKyJHsHOgPnDLsDbIP5cHO1p4TfXxmMQj6Ux3MivGnOfArXP8ncScAY6OsUt0xvoHc-rdnsVfc",
+    "price": 17810,
+    "rocket": false,
+    "src": "search:pp-ginger"
+   },
+   {
+    "name": "나우푸드 진저 루트 550mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6414975009&itemId=22932912896&vendorItemId=89967270858&traceid=V0-153-90e5b65ce412314a&requestid=20261222060506950164731001&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/DDqagSjgMtKhZzpzDIn7iB0FKTnZORbmw4XmJurutAE1Zi4wjf-_BF8Pal0XFKt1F5Yl2LaCEZb5PvOhl1MRkDBzCXFHkpKut-9n9ejCWc5S7CbKMQv7cyEoAIalQnt6_4wrjCE-_doT4fVtQj1OhV9hnqw_kqKosuEWXyb1mMziLQJ0_rKV05LRLsVQR_yS8hGplF7_-uuHZN1xIBQ4SWrvKJDKlbyaX9ytpZ4VUPiZT3b8q0a8nh0PRp77RHmBkFcSSBm_adkZhCB6W-U_zjgr-cAUZITDDi18vxKVCr9Z-F_abuONaxRQBtBJFNAEvxwNSPStkTEPEuSwrX9xKB-kSPJnbcpoZA_6sYekuz8Shm2TFpnRchnor0feL7fjrPzRVgZYil2yDX-Qby3U6sTS65JCrNzJarCoQfpk9EbVn2Lqm6M872vAmBDUzg-Ewsw1Gi8N2YAEMecG5Ga500YN9GXbFyi2PWihVRFVMo1muS0rQhC5yJ1uWKVe-AHLtf9tSHElfESy6Es9B6ttmi7FcrblXsKaVE65AOYfkUrTO4UpNkhIeFM=",
+    "price": 10540,
+    "rocket": false,
+    "src": "search:pp-ginger"
+   },
+   {
+    "name": "네이쳐스웨이 진저 루트 550mg 비건 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=41952841&itemId=27419153682&vendorItemId=3086593534&traceid=V0-153-2abf81bce20aff2b&requestid=20261222060506950164731001&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/SNjsL39ZYq5ahdqzSAwz8V9UrQ7lpjFa2_--cPAUmX70sl35lIIEyCNqm6Ijv7g6J8Zy8FMl_P_uxwX9gJBWn7cZ84w1ugMCfhgSBWXr0uEiFs9MlRPbx0hn3qNSKGV7KgLy7-PVqBva6v3O6qcA_adQ9eOYSl1MwrnVb00ZjwlDPyZL1KiVHF6XY20kNF85NVuRE9xJhnZFvbyADfs8wAx7_TmQ0pfELx3DEDFpysmhU6j029cf2q0twQI8yu58CDqnusIFSVn8MhDnT2mNs5oBjj2r5d28Gsgc8r1qxYzGHHWeTq_j5jsrmkKSgfheCt7DzJAxFgh3yBy1MmYuBukadsk4jYAvxXxnRDlIqoXE_bLbWwk2slewDi7hLYJZ_iW30NeiY4hWDlfAhEV8qtviyKe_8XlHC04w7sXA6FxEymEBNRP56a99-aiuZt1sZYyqrf2RIsnyxorhl0H13Cbuvr73V7MpouS3sCcm7aLibSdg_PNFVRfzcbHuU2YDZWxnAunDaQDzZKQNGcG0cjsYYDHQA-HzQmRCskmkwHBao-CUgPU=",
+    "price": 10940,
+    "rocket": false,
+    "src": "search:pp-ginger"
+   },
+   {
+    "name": "솔라레이 진저 생강 Ginger 550mg 100 정 효능 효과",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1299093568&itemId=11215044065&vendorItemId=80191466911&traceid=V0-153-32149a65254c488b&requestid=20261222060506950164731001&token=31850C%7CGM&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/hb-ksM0f0m38-NuIhTOXnlr1z-6FeheqBMuXhqELoRfQc-QZyQnp4QeBGGr1EVPMc5gcLdN2-KRywoSTGD0wjHtcVY5bQQ_1g-C9JOtCcT9TbnvRKO_SDgCMzima8xeKO5lQ8weinJpBrN1ts4TKGkACiKsWIPEEO397eYjwQPatxsKG_ngES4PoWDjE8JK9Z4c-WXaP4ejfnloTOMKEc8RQbCny1q7MbcJlV9_22pWvLPEM5DCQowYMqpyruI3Odd4KH6_cwkZUyFRhQsaBZjb3_a8X9HR_RiQUMP_z7sBmuFJzu5Odg6Z1qTAYtd1-mQcVNo52OnVXsUFRDJ164dA9w8wxg1GVnCCcJWGxnBOPUQnvzKiG4yc-8OMDIxU6Se9clwlvUilyIRfAZ5xCykztGPJj_yvcVZRte6tzZQwgrXK0ZgzZnrm-9SJKOV5BuRUo4bWV2Md6HYJA0tgsFg8acSccMUxi0yclpusDAaMtFNqG2MG1o7KAoXEoimDoXVZgKA7apqaLAYWPbK-9VFOv99US23nMxXWCAQjDCQnBII30raRkHw6J",
+    "price": 17100,
+    "rocket": false,
+    "src": "search:pp-ginger"
+   },
+   {
+    "name": "나우푸드 진저 루트 550 mg 100캡슐 Ginger Root 생강뿌리 추출물 3세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6414975009&itemId=16830642987&vendorItemId=91379745357&traceid=V0-153-90e5b65ce412314a&requestid=20261222060506950164731001&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/GoAa8kzE8N0WUDxdGu7T2DxoI5gI8sxN5rvI2om2wlk4sJm7C601QsGg6zG5QN1tbAbb46hBJJZdpsUtRhW1aX5EY8asiazG_oUXpazDuB3sHcpwm-PpDBg3DtkfISxbmDsPJVKG9DG-uT1QMTMTjA-OIyK713IiTx6brSbrPmqsb8gkrRj4kRXiO4vEpf9ZgIxSxvpSWPD9LDN_uyOj_XW2zgCuki4HkbTtGnBj2htVtpyXQ8w97eB-aOCUBhHC62xG6jlrRgFY8VvlibIAPF8--9KbLfe0UE9YOF2N0BXt8uUyyjL41v_F0yOer-WfUpYd86iWprkXFMog91jfO1DRrTDJp-BI9rnHV4y3uDoOHXNB4FjkcSwesbD_851PZLHVlxRNtkT5wpSRhLVR1a8FCX4ostVo1l1Z4K5brODZHqXeubaxattvKSdQ5UnlGbFZtmVcyBAo8UbgGNza-G2HvIBd5rqO_DhYMckHBk8-y4ome6zpZ2gKd5JGIB0J47ZsB91ik16-gWZN_kQBimUEiLF5BCkpc5hg80qWjXUalKsTi-hr",
+    "price": 37900,
+    "rocket": false,
+    "src": "search:pp-ginger"
+   },
+   {
+    "name": "뉴트리코스트 진제놀 진저 루트 생강 추출물 550mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=173982140&itemId=23844690164&vendorItemId=86038192490&traceid=V0-153-9a7c064c2c7c0180&requestid=20261222060506584277634190&token=31850C%7CMIXED&tcsa-1&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Wm7rRORRAUXTOrO1WmzyXNH-0qXJUKCIjFzuSwVLZgkY87MEB-wR-N20RoUJanJGLFUX4zOzuznz0dqc_0-h4sVtIyX1ejPanNKjO0-CR4sJzF6htygAfWdOHoi-57yBwhVPnPG2kU0stnN7Pj4huACsbPfGP29IdT3sB-BiwuBBhnTq7DiEVfynWqEU99ooBuR_owaxnqHcu5FwK285o2f-IzHsPUlp2A6o6VhgPCgpdJWY_dKAYcNPYr8xR2DJ_BauEw_bR9B1kJHEYazlddC9GrmhDOXieLnDUm0WJVhvX8yr23Vbfc3G6DwECyuWr2icCkeAYdizu6nvWDmwFZ0cQopXojW-S7unjVsRB3_4tbkYz_6ugEzzsLNMUfgEtdwOj8cmfOMH2TamkD__eMhRTR7DhdKJ8Wcp2lV7yG4bIusz3bR3RTsaO8qPodF_TmBwUVIXXmqzmN7t1Ep6dVHLBUU1Tjbguh4zPM8GX1zJho4JkJw1bK8Rc_JEUNuUG03G4zhCZVDxwpQ-N3rMUMvfl6M4WrUV9GGHi3fEVFDRhYYXt451NYoQ_ymZ01VIVqsSBlABNqwfQpRh5MNNoueck25mJZkHgZQXeluImxu3BmPRqc4=",
+    "price": 76200,
+    "rocket": false,
+    "src": "search:pp-ginger"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "생강",
+   "멀미"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "생강|[Gg]inger"
+   ],
+   "not": "강황|터메릭|[Tt]urmeric|구미|젤리|차|캔디"
+  }
  }
 }
