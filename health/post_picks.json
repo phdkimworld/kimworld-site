@@ -24581,5 +24581,69 @@
    ],
    "not": "미슬토|겨우살이|타히보|여주|바나바|오일|구운|사클라|밀크씨슬|실리마린|아연|엽산|식약처|식약청"
   }
+ },
+ "bph-urine-weak-fear-beta-sitosterol-6mo-story": {
+  "title": "전립선 비대증 걱정 · 베타시토스테롤 제대로 고르기",
+  "point": "독일 전립선 비대증 남성 200명 연구에서 베타시토스테롤 20mg을 하루 세 번, 6개월 먹었습니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "베타시토스테롤 한 가지",
+    "rx": "시토스테롤"
+   },
+   {
+    "k": "연구 한 번 양",
+    "v": "20mg",
+    "rx": "[0-9]{2,4} ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "비타매틱 베타시토스테롤 400 mg - 180캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8022299014&itemId=26645503751&vendorItemId=93618115119&traceid=V0-153-974eff39de89d46e&requestid=20261222025750238041685587&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/zBN1AwEmhy7jAaLlzPnt1E5IdXEMGKN2irxJOc9zAkKSCBmLNCETfA0TEhvqRy0Lh6frKCavimG2kY7dMIq0ZxGUoq9E8L2eOQ2CqASFm93ZR7g7suAeDp6ZqCA_9SCBvMArJcQgYmlhafo9pzETzgwvN91Nn8KprG8LoMx_2gsZx4xYhfwL3UXK7Whrm7qTJim24gw00L9sMLy-f6qO1WT-7FE6kbWRe1yppKUOghLjlA70kCBZ6enCkIQzsHDCwoAfFycnksGZyJJer8Yf5dLZVS-UgipIvlAcM5fqQyeqIrYzWvl-2mX4o4oFF0Zi7il00oIziz-yaRTK71KGMNdSfEfpPsjAmpMnFbUM9PfuceANyGHw16MOH0l5UhLuq-8Ng4sL06wP2QD-ZuQQpkeqnVm6zDuq-hVrXx4kL4ZFC7qZzhL9N5E-ew1By4QbN-8eRHRaOTjjqkiyu8N6e-8jhpBkb9bLkMGOY06w5zpaD1jgSMSqjbp8YCQO_yoyA35U1O0-5ZYTWS2egPLKTuDK75RP6OqwUxjbv1HflOM5M4uaH_e_8ICENzCrdxRf0yChGdTtBGWON7KDxRFPfTRZWOhPdogL8Y2ugmahjLa7BasUuJc=",
+    "price": 32980,
+    "rocket": false,
+    "src": "search:베타 시토스테롤 영양제"
+   },
+   {
+    "name": "스완슨 베타-시토스테롤 캡슐, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=3927880&itemId=19174721&vendorItemId=3278980458&traceid=V0-153-f9151b34c14a4f03&clickBeacon=092d5cf0-fd68-11f1-9a0e-e8f190b16689%7E3&requestid=20261222025749734256957686&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/ebQTi940uWxfFR1CeSUa5TEL-ghq7FBilaItXmcrWcztQn4nDtRW9z35CaGte9oPDbO-js8AsU005tHswcVX-4rJ494abvgak459DBWS4lIqYM7Zo-eBqx2mET5hjCfyN94EWRYUu0-xLR_Zh1fQYShtGNwLdBpDS1Kt1bNgCYM5DH38ZKGV9RtpMl0eZaKdH1mFN63R2xzwUpobuZuUWWA2lgkw0egl5-vTTzfUh8wMftTPj1yAtWxTKwbuLHpvEMwIwlUNIe91B1blZ6S8AFk5JaW3aKbMRfgoP0AdwRmUFJNVsXYbWeDuoC3CKGxnuN2G_cqWWbZv4saH1SbddUnBDUWdUQCYk81oI9mykwqbQseQdcakkS6PB4jS7StGXu2IVhgn6OE81qoOwwCA7i8xEBGeOeyfgo5z1MPAJ6HZqzMM_zqlA3812iwu679D5o8ueQBMwUObidL8BR_XjmUV97QisZqy5lRJQtqs0MoeZXewiG0xJbpKSl_L_6zTT3d-eCPrpPEYrs907zica01_weH5kDAo7qTTSiP7",
+    "price": 11840,
+    "rocket": false,
+    "src": "search:베타시토스테롤"
+   },
+   {
+    "name": "스완슨 베타-시토스테롤 320mg 베지 캡, 1개, 30정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2839829&itemId=13196231&vendorItemId=3272329406&traceid=V0-153-0e3858f1edf75cba&clickBeacon=092d5cf0-fd68-11f1-9c54-e0d75d55a037%7E3&requestid=20261222025749734256957686&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/ufhPPhAGFCWvrJUjuVqC8jgnyfNBc65dUu7C64MFof2QBbbXXikoSDF1PNQzqerHuwLTMutVLeMM4GBPnnCtON4bzTAirigvobuQytUaZ4dMKU00fCtnQC7SrMq2B_l1kxFuz2t3T-eDz_q88CB0MO2NhqIAmOF_-L_knChv5YmNT9aHeRllarFVN1ya6qgHJ2k0z-gMia8UOx6fNGkEggA9yC-zNGkoJcOIo54817SxZZWjwQlBtoWK0TbfRYFe2CuOyhAME7t8E2BtTM6enMvzOLLmPC5tOSw0m8-Egew_u2JMZ_77aFMLaM0N_qE6fjAvFFRTWcJbLeTpNu6sw7TeC9TNkg5F0FgOEIv_ofe7kJ2sj4qQMNWVG7ZYSeuOV8JahX7CF9OukynmrD2lCeyWSPQgoT2e6bulbX6qeC4h3-XDjHyIWW7aHcpERUfB4hrCviQdzE7XH5VT_pXrKXe0IHtVzbhV8lbCBOq1Mp0xCx3wi40JouPAEzrkBwNmCsbezcFjRKQt6A9gCqlESWri15mz",
+    "price": 14790,
+    "rocket": false,
+    "src": "search:베타시토스테롤"
+   },
+   {
+    "name": "퓨어인캡슐레이션 베타-시토스테롤 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=19143751&itemId=77367603&vendorItemId=3130457666&traceid=V0-153-117ceec378854288&requestid=20261222025749734256957686&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/kHRad0jrt1tS7bgikISnGYCAhQ3_eJDTQPnDBW08axXmLqfmILNYRUxk-0tTIfWiY6pdbGW_3k_INo0KlNKOCtePGJV4f-xf_FaORrtX3U9b5fRCzAQHCg17leIyv5BmOGXNtPaozHt830IfOyi4XCoecxkgAg7b01cKa0wrF6RrlqK1QDfnVNj4Kc9BGopUH1i4ONn7nE84psEl8GPKiJeHaR6aeX2ylGYCN9AoJ4onUZY3kqOZ0eKZlMClby_ZO9v9b-stDKpb7DBAsM_aWc-CGuQ8VX2FTobVZyGRgwsIh9qCLsEJBPsRISHL_8zFmdM74q-Sx-yKvFtX-SG8kn-fhMPk6KpneIMOh5bIO-7xa4zseJcFhqlg9YMhOiuMCHKIRQvJGIcCkYHU-alDObJg8zCzX1kPCd-ft8NaAJ8rqGFiryYCCz65yU0_m5Vgq14xZjP07Z7zwCTz4ZWKSfN1iBKhR1ub8FyFJUdA0CDktP86yXqDkiiG6IGhmAdXTy6k2UH414KIBxGl2jc-0AFgtnBWdv_vYKIIY7QzfLtWqsXZ5-_58dY=",
+    "price": 49820,
+    "rocket": false,
+    "src": "search:베타시토스테롤"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "베타시토스테롤",
+   "한 번 20mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "시토스테롤"
+   ],
+   "not": "크림|로션|토너|앰플|세럼|쏘팔메토|아연|호박씨|식약처|식약청"
+  }
  }
 }
