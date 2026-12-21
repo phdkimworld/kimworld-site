@@ -24725,8 +24725,8 @@
     "rx": "달맞이꽃|프림로즈|프림 오일|프림오일|Primrose"
    },
    {
-    "k": "연구 캡슐 한 알",
-    "v": "500mg",
+    "k": "한 알",
+    "v": "500mg 또는 1000mg",
     "rx": "[0-9]{3,4} ?mg"
    }
   ],
@@ -24792,7 +24792,7 @@
   "guide": null,
   "og": [
    "달맞이꽃 종자유",
-   "한 알 500mg"
+   "한 알 500mg 또는 1000mg"
   ],
   "rule": {
    "queries": [
@@ -24803,6 +24803,97 @@
     "달맞이꽃|프림로즈|프림 오일|프림오일|Primrose"
    ],
    "not": "구미|대마|햄프|아르기닌|징코|모이스처라이징|콜레스테롤|개선|호르몬 조절|PMS|비타민E|비타민 E|식약처|Super"
+  }
+ },
+ "legs-heavy-tired-fear-carnitine-30d-story": {
+  "title": "조금만 걸어도 지칠 때 · L-카르니틴 제대로 고르기",
+  "point": "이탈리아 노인 84명 연구에서 L-카르니틴을 2g씩 하루 두 번, 30일 먹었습니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "L-카르니틴 한 가지",
+    "rx": "카르니틴|Carnitine"
+   },
+   {
+    "k": "한 알",
+    "v": "1000mg 또는 500mg",
+    "rx": "[0-9]{3,4} ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "VitaCosmoX 비타코스모엑스 L-카르니틴 타르트레이트 1000mg 야채캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9360409108&itemId=27773278527&vendorItemId=94733714913&traceid=V0-153-6cf6ffe792e0c8ad&requestid=20261222052300428090498919&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/mjYt1iqraWKPbtskmpsB6S0BIqvY6Fvf2yYgdBnwDRxPqwCI4GrkJJKi2GsycBgPb53f5e_knuzT52VZUR4ECHpeDZBbkgowgRyTBazcr7YmFMurOqhHjBP13LvZ09YrzB6VuPPv6lgg9DblCpP6h1WMw1saLsTqyam60s5Btx8Sx3xBpxY1KDMzCajrmoN_8QO7VCEkhXEz9giDM7FbGpNyRUIRdeGstx2SRTmgnS5x4xn1Hss2NnGafc1X0oExCePAxiYdRBGsZUcUP9aZYlxsgiLVVsv5RIsMORgXYzYpxytM5tyfs72oVpASF5dwwxlaREpQbe4WBStxvukM11T6eYE7S5Z3X3xFEMew2eKim_FNa7T7IIuiFrYwKk4k8fetwC8V7QKs0hVONB2rovoC5amV5QCPHY5FmTOpdkCglDZmrP7Ls3xv2MnTMPKhr54FyjK0WYgcq9vGbqPYw5PIPW4-V7s5AAN9Fy61IKG1YbcVP_6ncMNpSYaTUnEhCaD-hj1ZuQVBoYrn8f7QP65ZqFXtqkcFRpro5uggwm1QzPk7KPvYXLrV-Q==",
+    "price": 35650,
+    "rocket": false,
+    "src": "search:L-카르니틴 타르트레이트 1000mg"
+   },
+   {
+    "name": "나우푸드 L-카르니틴 1000 mg 타블렛, 100정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7648633891&itemId=20733109053&vendorItemId=3180742161&traceid=V0-153-415d3c658cf9d1bb&clickBeacon=20ad8210-fd7c-11f1-bb4c-81b7f3ea2881%7E3&requestid=20261222052139040156581941&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/NIIzbWahl_kXhpJ2NJ7JiM-PNBiblloACZnWaVP6YQQx4rHB7TPKoCzzr4-IqTYncBxS_jhSnp2uUpLmX118c5K-GSGGlwRv04-Tn0Z2RsSFL_WW5s-FYdz_kz3uc6mj9NlxaJBzmGlyCspN2soxim6WeHjXv0M46k9IZICZq0b7wLIdTP4yKWDbicUygfvkHsXog_PAHzvaIplGkGsucOA_IFBQYspd84Gim-WbVRsXyPJPHcSvST5BIGneBNUs_PCksTzMTwJyoTz0nFibhrXvyBf3jEJcWRpVrz4-znSnVD52F8kPC62OwfuX1qijZmUA-CjW6OTqGpVjICYX9B-4U3YgT2pCTWdP8beEtfgY9pUvyAnXOE8cDNrVCsKjR9xdlsO7sYbNHS5PBTmA_2QUAHtdOa36FzcLpGFPTZP6NRicPOR7kx-nThBgHtx4LxXRKbDwE-NCssUl1e4Y3tC6qTk51NUJa-uWregCZnTS3IaoZKqwKKyMuu4a9mHQCyVYgFiA9f6xltHHu39W_18IIEYxMnJ5CgwQWJt1",
+    "price": 33890,
+    "rocket": false,
+    "src": "search:L-카르니틴 1000mg"
+   },
+   {
+    "name": "비타코스모엑스 L-카르니틴 타르트레이트 1000mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9360409108&itemId=28917689275&vendorItemId=95849411021&traceid=V0-153-6cf6ffe792e0c8ad&requestid=20261222052139040156581941&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/dC1H8q-ERID11uPPdIZhByukmOBzJNEhx1mjC_ZUvCxADXGjvMubA4mr0N1zC6t_ebd-vZ9rDPqa6W4RHc1zXzevMSPL06Ub3ZaXhIpUyp184lKwbMjbm4xqULIaRhhlnbYqmVisbD_996PKiuo6MPUYzXGTzqBvQVVg5o99uUkJ3nmR7Lr9jOzT913pQiYQZDxLvYUY0Fyur7who-YQ6QlVhWBM8Px33D4WrH2ZhhwbM40LZ6LE1qcRkk4rDUuaimhm2SttPpaAwaNTxMzbBXvK1T4PNvMMVkOuaQ0Z9OaKljq4WL8hvGq_J128XLsCjQyY68sSNmJqbrRZjHSD5VVy054ndI2JcipaVNQ9oeIRbKQkFZMvC_qhxBYf2w2pnh140BoK8KCAnUw42w-L0o2dL_FH-j_TcQLueR91QknwRnQ0GY3bYZopG0cHiSd2sfK029itNoxxjW0OWffZtNyMV6UdMCzSfQYm1izQwCbEUH5-bDrw3wFVPkHz6yA53S9WhHEKXkHNiqX8NendkvCBfWfALAJaG8CrMbEmHdlk9cAKDotnh3pHU6Aa",
+    "price": 18420,
+    "rocket": false,
+    "src": "search:L-카르니틴 1000mg"
+   },
+   {
+    "name": "솔가 L-카르니틴 500mg 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1346093133&itemId=2373786185&vendorItemId=80489907550&traceid=V0-153-7f10f80735d74fe3&requestid=20261222052301293208816378&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/Mn68Q2Q8taC7LjEfMuBrgRg6ranTRnjDdy3Wtnwt-N9P7fgzwclPwiSVm1FiNDe6-7BfCRBD-2fZtHZ3b2bTI8xYpYrD6hL6MJaGn5td9l1e-y2hviQOCaWogLtByWx4IaCWusu0jgFHuM0Aev-lzFv9RBl7rnKUwNLuDwjsyvAseYlTvKdYH5YsDD91odHwLHhZQVhbH4poPlLENbZnQfdhpV8Sz-mX3LJBxbHy7_Qe7Rr431MTtUjNc4SayiedZcnKqSx51OQbn28Fh-0TZs5iWZSA76FX29tRl727EYhPHjz8yboqCiu-KIACSUecL15ABpTClkQYb2WfzpLnNbuqvIzmCv0XzbB7h39iX6Zjhw--AeiNfKtGNET2iee_pP47BwgZsD3muT9tA_g1Xyho5208MN4zLtFSuVa5jcQjHEZLBj6LZKyBY2_0jrLQQgf41SwokC8P6so57oI4oY5Moz_vhKIpD_xLjfdrMM4HpTRrk51f_Fdv31y_v4WeD5fPraGbK9DD0knopzWc_OsLnLGT4dE92Oy-ju0PDcNXCbwPNgHsyDKtwNuu",
+    "price": 54900,
+    "rocket": false,
+    "src": "search:솔가 L-카르니틴 500mg"
+   },
+   {
+    "name": "나우푸드 L-카르니틴 500mg 베지 캡슐 비건 글루텐 프리, 60정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289048012&itemId=7502018827&vendorItemId=3086645813&traceid=V0-153-54033fd459aba182&clickBeacon=51b27d20-fd7c-11f1-bbec-1df68d059ceb%7E3&requestid=20261222052301293208816378&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/jvf6zL4pT6DSZjUyjh6M5kwpbHQVjKo8wByTZq7GQv79wKbMxrzlHeabsW-5sp4_4tUkYpXz2MTCX8f8h9zsUvh09LiQyyppLzTKLLYtxiVhjE83GH2cfqyzZo7OHjKKZYehJxPCD5uWkJM8mHm68wRFPPv6bkNPX3xIdZlolAoibfZmh9POV-XpVJTfUatHqjkMziQTRaZIeiGKws9jms8dqAVunYXoVhd7THJ_XaqRFnPHSq__ItuQp5EOXlBdPJrrquHoPP0JtxkxouTIfNtMMYkKnnmF7iT3zWCVJylF3_Bd8Jr8R1fXki8ApH-L3AQGdT9E3zoD1hkhveWcZ-tQYbo_DROp5RI7iet-Dkn7ZizLLkflI-BYadtZ0ElHAe3nv0Og3EZQUTaDrReXQV4wAg4j1ZXOvDEVMFGQLNZsh0In3NZsEgqpwE-H4WEYMmWvRtwBmOTK-GdVzVLEsjbDLrGbh9IB-jPSrwDMki5tmU-L7TgmTOd5zagF_d8kMyRdQyccGmtNkNaoVprqW8ViTKWJnEPU3aO-Aw==",
+    "price": 19490,
+    "rocket": false,
+    "src": "search:솔가 L-카르니틴 500mg"
+   },
+   {
+    "name": "뉴트리코스트 L-카르니틴 타르트레이트 1000mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731403&itemId=20398478649&vendorItemId=4722785902&traceid=V0-153-b20c599058684028&requestid=20261222052139040156581941&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/YBhqvH5ojBZtQhZWYNm5nYQzNmREaXoHvNSzTRa000Ye6DCUr5FlTNG1I6_HlGZ-CNCAghv_8qbluQY1fT8Jfc5ylqnhPLrylG6uKSk1op5_ThmZAFZZxWFYXyEikl4BtpIoJDmPuAZBSu0uqMOb6OmrvpbTATzTXFRwcnNoLO8Fgt4Vqkoyw-9gwfJptf6h4ieBQh5fSh4-mCaq6dWqlckEVfIXeocimY5WgcvRvPWX22NWjDcJ5JJVOYjw7Rm7UOaRvb5t8zPiXXuVFiP5lBluOSq8GLZVnBmrQ961YS_rK8Ya6p-rcgGV9Piqv6TXK42gPZhlzzykzU7dMpjDPbAlLVUFkXaD5z8GAaHH80FdjRq57ihhXSXI_PkX95fhW6JBZPTBgcawhHMG_4QIEekPWQcnzJsFvh776Yf33j6S5CfnM-e2tXb5CvdBz7NSsDMMRcd_lu8L0ljDZnfmO7vqaDjM34Ib9ZdPPC5sudfV6ikwRA2E4x8b4REv8lW76lL4yHxeJ0HW_UWLls7SC_v4sLO8qIET22F83IJQRj2WcUAPfqvbK6M=",
+    "price": 26630,
+    "rocket": false,
+    "src": "search:L-카르니틴 1000mg"
+   },
+   {
+    "name": "마이라이프 내추럴스 L-카르니틴 타르트레이트 1000mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9060966728&itemId=24654004044&vendorItemId=96009311741&traceid=V0-153-78af4bf388cf8d9d&requestid=20261222052139040156581941&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/VscbwJ-TrP-M5ar3Vi2vh8RRtPuOPH1eGyJuiWmGRBKiV5JcVADC_J75LeAen5qdCWea9W5Qmn7AbKWgxRsS8nb-0Th3nczIcduP8ePJRBF1FfeIEOJF4GMwNeNXaMiedir_-3ezrS_LsfugETcjwXLaKNW44He1LLgzlk9YlVvaFSlNth_iusU-k4KTTUeDITES-fWIz7CfhXaO_KnymsahDEg0onoASSA-pBUVr3YvdD9EWVbuUalrVDHDi-hM80imSgNQO_R7ZqwkOQZBpVzlKROfj_OH6G1XxEM4esNw-2rwbtM_4u2EAy2SsPBnm5LfXnjEv2x_flf0v_UpFKzWjVk2mfO0rEkR6wQr9uOkfXqq_5keM0CjdtN5kWL-KQ3IAW_1tU62xxAUyRPi_g4mknOTGj2JRRxgTzMrtXc7QuHuRVky6bFzepanjOdCATpbp3jmzJtfv3UQ0w3mj4SESQDbcsrTlZ-z3dNQUflnt-K9RHqXTILLzx_9SStdd6oG3Saul2LJaPk5_zllC4f2LxChI_7_TKfepej1GS20-mSy00KtxURTYRJK",
+    "price": 25650,
+    "rocket": false,
+    "src": "search:L-카르니틴 1000mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "L-카르니틴",
+   "한 알 1000mg"
+  ],
+  "rule": {
+   "queries": [
+    "L-카르니틴 1000mg",
+    "L-카르니틴 타르트레이트 1000mg"
+   ],
+   "all": [],
+   "any": [
+    "카르니틴|Carnitine"
+   ],
+   "not": "아세틸|트리플|3000mg|액상|리퀴드|473ml|CLA|가르시니아|다이어트|녹차|콤보|복합|아르기닌"
   }
  }
 }
