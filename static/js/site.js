@@ -755,7 +755,7 @@ window.kwEv = function (name) { window.kwEvents[name] = 1; };
         var app = /kakaotalk/i.test(ua) ? 'kakaotalk' : /instagram/i.test(ua) ? 'instagram' : /FBAN|FBAV/.test(ua) ? 'facebook' : /Line\//.test(ua) ? 'line' : /NAVER\(inapp|naver/i.test(ua) ? 'naver' : /threads|barcelona/i.test(ua) ? 'threads' : '';
         return ['messenger', 'share' + (app ? '-' + app : '')];
       }
-      var uc = /youtube|yt/.test(us) ? 'youtube' : /naver|google|daum|bing/.test(us) ? 'search' : /kakao|telegram|line|band/.test(us) ? 'messenger'
+      var uc = /youtube|yt/.test(us) ? 'youtube' : /blogger|blogspot|tistory|brunch/.test(us) ? 'community' : /naver|google|daum|bing/.test(us) ? 'search' : /kakao|telegram|line|band/.test(us) ? 'messenger'
         : /mail|newsletter|stibee/.test(us) ? 'email' : /x|twitter|threads|instagram|facebook|tiktok/.test(us) ? 'social' : 'referral';
       return [uc, us];
     }
@@ -776,7 +776,7 @@ window.kwEv = function (name) { window.kwEvents[name] = 1; };
       [/^(m\.)?search\.daum\.net$/, 'search', 'daum-search'], [/^(m\.)?cafe\.daum\.net$/, 'community', 'daum-cafe'], [/daum\.net$/, 'search', 'daum-etc'], [/kakao\.com$/, 'messenger', 'kakao-web'],
       [/bing\.com$/, 'search', 'bing'], [/duckduckgo\.com$/, 'search', 'duckduckgo'], [/yahoo\./, 'search', 'yahoo'], [/zum\.com$/, 'search', 'zum'],
       [/youtube\.com$|youtu\.be$/, 'youtube', 'youtube'],
-      [/(^|\.)(x|twitter)\.com$|^t\.co$/, 'social', 'x'], [/threads\.(net|com)$/, 'social', 'threads'], [/instagram\.com$/, 'social', 'instagram'], [/facebook\.com$|fb\.com$/, 'social', 'facebook'],
+      [/blogspot\.com$|blogger\.com$/, 'community', 'blogger'], [/(^|\.)(x|twitter)\.com$|^t\.co$/, 'social', 'x'], [/threads\.(net|com)$/, 'social', 'threads'], [/instagram\.com$/, 'social', 'instagram'], [/facebook\.com$|fb\.com$/, 'social', 'facebook'],
       [/tiktok\.com$/, 'social', 'tiktok'], [/linkedin\.com$/, 'social', 'linkedin'], [/reddit\.com$/, 'community', 'reddit'], [/band\.us$/, 'messenger', 'band'], [/t\.me$|telegram/, 'messenger', 'telegram'],
       [/dcinside\.com$/, 'community', 'dcinside'], [/fmkorea\.com$/, 'community', 'fmkorea'], [/clien\.net$/, 'community', 'clien'], [/ppomppu\.co\.kr$/, 'community', 'ppomppu'],
       [/theqoo\.net$/, 'community', 'theqoo'], [/ruliweb\.com$/, 'community', 'ruliweb'], [/paxnet\.co\.kr$/, 'community', 'paxnet'], [/stocktwits\.com$/, 'community', 'stocktwits'],

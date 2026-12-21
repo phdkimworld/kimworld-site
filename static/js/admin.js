@@ -253,7 +253,7 @@
     'daum-etc': '다음 기타', 'daum-app': '다음 앱', 'kakao-web': '카카오(웹)', kakaotalk: '카카오톡 공유', line: '라인', band: '밴드', telegram: '텔레그램', bing: '빙', duckduckgo: '덕덕고', yahoo: '야후', zum: '줌',
     youtube: '유튜브', share: '공유 링크', 'share-kakaotalk': '공유 → 카카오톡', 'share-instagram': '공유 → 인스타그램', 'share-facebook': '공유 → 페이스북', 'share-line': '공유 → 라인', 'share-naver': '공유 → 네이버 앱', 'share-threads': '공유 → 스레드', x: 'X(트위터)', threads: '스레드', instagram: '인스타그램', facebook: '페이스북', tiktok: '틱톡', linkedin: '링크드인', reddit: '레딧', chatgpt: 'ChatGPT', perplexity: '퍼플렉시티',
     gemini: '제미나이', claude: 'Claude', copilot: '코파일럿', dcinside: '디시인사이드', fmkorea: '에펨코리아', clien: '클리앙', ppomppu: '뽐뿌', theqoo: '더쿠', ruliweb: '루리웹', paxnet: '팍스넷',
-    stocktwits: '스톡트윗츠', tistory: '티스토리', brunch: '브런치', postype: '포스타입', velog: '벨로그', investing: '인베스팅닷컴', toss: '토스', email: '이메일', direct: '직접·북마크', internal: '사이트 안(새 탭)', 'app-home': '홈 화면 앱 아이콘', push: '푸시 알림', app: '앱' };
+    stocktwits: '스톡트윗츠', tistory: '티스토리', blogger: '블로거', brunch: '브런치', postype: '포스타입', velog: '벨로그', investing: '인베스팅닷컴', toss: '토스', email: '이메일', direct: '직접·북마크', internal: '사이트 안(새 탭)', 'app-home': '홈 화면 앱 아이콘', push: '푸시 알림', app: '앱' };
   var srcName = function (x) { return SRCN[x] || x; };
   function swatch(ch) { var s = el('span', 'an-sw ch-' + chKey(ch)); s.setAttribute('aria-hidden', 'true'); return s; }
   function chLabel(ch) { var w = el('span', 'an-chl'); w.appendChild(swatch(ch)); w.appendChild(document.createTextNode(CHN[ch] || ch)); return w; }
