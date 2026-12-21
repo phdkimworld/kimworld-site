@@ -24959,5 +24959,69 @@
    ],
    "not": "강황|터메릭|[Tt]urmeric|구미|젤리|차|캔디"
   }
+ },
+ "belt-tight-fear-cla-6mo-story": {
+  "title": "허리띠가 조일 때 CLA, 하루 3.4g",
+  "point": "CLA 한 가지, 하루 몇 g",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "CLA(공액리놀레산) 한 가지",
+    "rx": "CLA|공액리놀레산"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "CLA 하루 3.4g, 6개월",
+    "rx": "[0-9]{3,4} ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "스포츠리서치 맥스 포텐시 CLA 1250mg 새플라워 오일 소프트젤, 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1758335873&itemId=2994648090&vendorItemId=70982932249&traceid=V0-153-aac5fc9d06418bad&clickBeacon=732dbc00-fd89-11f1-8c73-88da488a28f4%7E3&requestid=20261222065700885121201733&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/j-NxvwTfdYpzRTYtjxBpzk9MNijXcrbCoNqvcfTiFFq1v2BmJzP5lZ-jIlnfkjvRPhayjloCCuEP283TFC2P5_c7u2cvwD16p8OGMhcMDmPACn7tn-514YK56OER6mdFkgVM_G6C78yrPbVG17qC8pzadn6dg5lMqT0QHkDCkfYq2KIZZnWBM1Rz0PzId5WpA49kDyw2knEh5eyGBUHZbcnYsDmVQAY6wDIRGSBwYjfQzIjCuM7oNgM7dvjdSorEimDo4YTGPMp5xqoI9_Y-eWStg1uB-ttCXDELFmm90g8RNc0j0Iia0eoN54wLuQ42yRt6T6uXBxMNKdw40BfEEkWIPc1253Jk657NcAgwErMXCY9gIQFHfjw3zNbHTcwMdsiRm46OCTXjD6zhChymg1CBdvd8sSfHbM6S0o85Tu0KyZo6N-IZysD7rK70xT76c5gUyhXlYywQaks9m3RjDA3q24slwxYUi6zj4O0zjq-dnSycUnQ2k8PRbsQvecfHohiIJjVB7Lw0HqbKlGNicFWyBorDGWMBiyKvdZEgC8M3",
+    "price": 44220,
+    "rocket": false,
+    "src": "search:pp-cla"
+   },
+   {
+    "name": "뉴트리코스트 CLA 2400mg 소프트젤 120정 1개, 120정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731523&itemId=21929746854&vendorItemId=91936404634&traceid=V0-153-f7346050cc674675&clickBeacon=732dbc00-fd89-11f1-bd05-8ffef697e99b%7E3&requestid=20261222065700885121201733&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/8yTIM8lfEcZ2pvXN80cilZeY74-BnK6cODa0h_BlNASvwwhsPfatFGybdh11rJuok7tm-NY4JGg9__Jzx_mftUnzmk2HkUfeUgUUuaEHs36a4Q3YKciUD22ODYG6eXDKWhk-PbhS0BFZXDYTHzGGO9l4eno8LEqVEm3fU8hQJjhSbi_p_qNTE7R6v4VQo33pF3OxE7hrf_nATFlRVHq28ru1Z_G6q-cZIYmvAcyk8_Os4qu65hOxAR-Vh10SMDbwRC1-SZTpGlQJOUgr4IcwbjTwxQBtlzFUl7I35KolPzLSXih_fmAq8DKYrc3m9Kvahwl56lQWrfZLoLetkuX3qHO304qPAo-4BdMkE9qy0YnjemyYSjMcLa_1du74yRV_SooRJWTMMVlqJDaIJwfVlqe2r9HsoZyVSzmlgR6Qi2bHsjzTbmRwfSgI1jHeX17pVAk-ay62cGudjMLCfaeinqHHb8lExHeVsErm_J8NXlE82uCBL6pA1UuXjYxAtrDRS0zv1atbdxMwMMB0l3woR1cQobJrIWQBTiJ7JREN2w==",
+    "price": 21900,
+    "rocket": false,
+    "src": "search:pp-cla"
+   },
+   {
+    "name": "Now Foods Cla 익스트림 소프트젤, 90개입, 1개, 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=28154&itemId=68311&vendorItemId=3086594422&traceid=V0-153-5d07c66434b59e9f&clickBeacon=732dbc00-fd89-11f1-a4be-96d26c1ae093%7E3&requestid=20261222065700885121201733&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/CReJcQEodZc8DoFYCbd4kprUODC65HpDfRXjF60dtMCjEM0bHLoWj9AIc263EEebsGcKyudmKAiyf4HpXh6NX_LNdKcNXs7RFlJ0yKqWKEQBiLy8gDi2ycp8Cwa7He2E_YJLb1PUu1ulQCzYFwutOrz6lun4b1rpRmhd2A3tuZJ7Od9syEBpUjegPqx-Qkt1GPYQMQZ6iFVyYLSJkJGcZnVqgQmBVCjJtZf8IRI9f2u3UQazTfsypMQnKSCLsb-eTv4Q9l9pO23xOeKm1GquATuCaNWCREHdoJKLeUqXauwagcvT9fNgLrQTzKmjhyNMYo_4VloC5HpWpjsf5M0RX7JqvC550DCf1xC1dC0LRqna1aUzFOA7dRWAmFMsa_MD7hYe9rasadshNqQwjLRVJk49bvriRR30-EDCkxMMlvwxHHDTX0dBclssG7xsGfPZ-IYGrYp5k_ufC59KXEGofV1iyOQVXFqjdtdMrw4_Ag5mKYOo0NfIY4wA850Oe3snHxnEimuWq0znzjr8-zkskWlWboDOjOBHSw==",
+    "price": 27100,
+    "rocket": false,
+    "src": "search:pp-cla"
+   },
+   {
+    "name": "뉴트리코스트 CLA 2400mg 소프트젤 120정 2개, 120정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731523&itemId=23751202970&vendorItemId=92061897307&traceid=V0-153-f7346050cc674675&clickBeacon=732dbc00-fd89-11f1-bfe3-1463196f377a%7E3&requestid=20261222065700885121201733&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/MsNDoncGLWn2ZZdxMsDYPI5dVoLEhDQa2x9xLFHz2ZSaWzM0Q3NrFeYphKZWgNSAQHr08sU0SdbFqHyR06JD2PbbYDFPWJCdHneohFTURauUq97HFHvqzcHfngNX5S8R71_1C2jxcOjB6iZArgRYnvH3WFwVkx-6pZ_f7nykcDZxPif-tjN1jts91i2kelR9QKiLbUoC9Aqho39XXXR22N_wMEUJXZQeaLakaLSQCIuK9X5j7m8MK-NSm-iMzWH4qFEHhrLSi5j5wlWOlooLj3roixy9gHT48rZsB05xpMwV5w68iY_2Wh5YY-M3WUttWU-jud1Cxt4ubsh3XL7elUFgI21fpAhmPS5biW4ekaQ0a580BOg6bkL3fzbXLe_v3EFnBNlu0rw6VDZDjyQhW2_YO-SKBclgQ2viA19Rs1q7Wy843G7V1qGMOqzvS8v65j8uEOTJAzXTPgHhTJM9iFCwcOZwudBkjj3uT47T9u18MM7VfX_6Qiab3Kjl1uzRAfXz0rqhQohsAXjIEUkibG72j99P4pcLmsZ5SNQM",
+    "price": 41800,
+    "rocket": false,
+    "src": "search:pp-cla"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "CLA",
+   "체지방"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "CLA|공액리놀레산"
+   ],
+   "not": "마스크|가르시니아|녹차|카테킨"
+  }
  }
 }
