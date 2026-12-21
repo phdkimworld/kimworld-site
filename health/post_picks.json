@@ -24509,5 +24509,77 @@
    ],
    "not": "구아검|콘드로이친|엘라스틴|구절초|뮤코다당|MSM|글루코사민|식약청|식약처"
   }
+ },
+ "high-cholesterol-worse-fear-artichoke-12wk-story": {
+  "title": "콜레스테롤 걱정 · 아티초크 제대로 고르기",
+  "point": "영국 콜레스테롤이 높은 성인 75명 연구에서 아티초크 잎 추출물 하루 1280mg을 12주 먹었습니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "아티초크 잎 추출물 한 가지",
+    "rx": "아티초크|아티쵸크"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "1280mg",
+    "rx": "[0-9]{3,4} ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 아티초크 추출물 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=29186&itemId=70154&vendorItemId=3086435548&traceid=V0-153-57272641f4fd6947&requestid=20261219235457835043962560&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ujcdTlqMg9lxCWuYumwNx304Cbga9oCpviM4vCDXTLCCZPoDHW3d7BKPW0RpZowOEZMhg4cx_mFJR8rQ4e_1l3po8BHZMjoXDC6keub7j66WOPWdv68zxLzDgSQD-PwjTmG1N-MhmdgmalkBZA4FjsMZnX3WT71hjS_FkvDdfxUVCJ8zts5akIZ5XKf4Iy_zZDHbonCNnRyJOKTAmMr4FMZFZ-9bP2Q0YfsapsvgvjQvaoZJqGf0mcE-_r4QxynSVu4aw_F992sE9bsLik1keBtcwo92b1DLzi30Sf9J-InAD6YgCeMmyGGSvSYsQMU_seX3kbWKY6lv9gw4OLZLZWBepnscGCgEUFWdJacctHIxRMgdCWxdOmKBpzbo1QhU_Ifaj5W3uwFtxeLS9Q7Ikl3b4Y-PCdhC9g9nx_n6uoWlnNkdK8gXqcxE1BB4wXYrGath64FNZucvA9ylsMzBJgjR4uofMHEwSJEswTzdkDZMmXXSrIJtVC67V8FwOG9ksN_Qp9fxWNdt4oRoCWKigKpm-XsSoDB-MpPYERbC6gx0Y39ijYFuxvKiaH1fKsh7WpmwxHfgELeJeqdweOQK_RP9bkD69xESO--QT0s=",
+    "price": 14860,
+    "rocket": false,
+    "src": "search:아티초크 추출물"
+   },
+   {
+    "name": "뉴트리코스트 아티초크 추출물 600mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6569988742&itemId=14744521642&vendorItemId=81984953832&traceid=V0-153-3e1f2c8975e1f64e&requestid=20261222020523604147746766&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/nrKAJP9jc48wLkQAnmKp4zXG-e7POjRXEaHRbS_tGHlPWLvonBA1uPZsfwONSmGyHj4zqi1iftMHL2OP-5qbPVJNmC-NohRy8uYT-7V61GOecrbomn16TxUGK1M9GyBspx8HwuLNV4iHzZPLUqaI9v8B6-hb6EGVg9UjUI-duQUQRhOj-eY0lsUG740xhBawOpbodcpOd7BpT6ryspJdF4NslTNf4JLDXBkvs7oGArNac-BGW7BIzDWjHQRXbFCZX7ryM_ZqAFEbeCJkDv1qFllD7l9_sC_GIVDQCsSrN4Qr9l4Gqa78LeYA_542wpOdnf1O9r_0l1Z1Bsw_FzDJAoibsATMuWpm4rqD8oCOBtNDLm5R5LGJ-5ictkJvWFyh-JpalS9DzxDCC18vAblnlC90JiGWMrsWA12E8Wu07AJmVeZDZ7zjI06Gfe2kau0TCXz3JtlGqD82Pp-FDfQc2CjdrDPDC42st39fA3qA-4SzW_S24F9QXVbs2073qs2mlMhRnHm_NXm9Gvy9ovhiB6k7nWl0HVMfvR-heFJkE-CbC2qtX1yRg0hTfc9_HxxJvx53YYu4efg_mH6qC-E-Sk8aaAdkaaEw4wo5WNyZHHzAdo4mPRy56pE=",
+    "price": 23470,
+    "rocket": false,
+    "src": "search:아티초크"
+   },
+   {
+    "name": "네이쳐스웨이 아티초크 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=222172&itemId=445900&vendorItemId=3087804496&traceid=V0-153-ea4a9abfaa948591&requestid=20261222020523604147746766&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/Jl_LtU0aCr0xFqVKJvUEBMwKBL702zfw_mPcMdV6MmEHXPFaKFVty719KiB4_mF6HEfokIK3Qmx-myQf8Z5FX48LiJp5TXbgzQeqKV7P-Dqm6vdDxGoF1hEPDQGvP6cQa-xRON9s0uqaiQfgRgHBES7mGxa4iQcyqEAYN2KwarRRJIiwDLmhVbjviCtlufJadehhntjPxwvNc5eY1fr1Zafc5f45gtETHirIfzC7NueQ-6sY94HA52vWMQrqLn3arWFCR-DKoD72mRkDo3ZljbHrQH74d0P-_moA3hUB-9YTj5jKZCEscrHuJE1lBFtMOUE7BgFDvW54RiJK8exYlEm1YAOTMPRZKFTj9bvEzKz-vwg9GnmSvE8l6Mu6prY4pMWk_rIXKB9BgDqPh2UKGvUiV60kcqahqYFBm8XCeoQmwJz7YM45mkuSVWULquU_INffalLp2X26_gyc2e4sV01XFOqFJxUqr-g4xqEAUoXVsmJofMsS8wIasBilp3HalIV5olYD001Fd7jTqhrxFdvRXg5r-9S9Lt4uiu0f3Aq6pgGmxEx5SbUEf6U0Cn6y4H3-Dj5qyxzeFV7w6kYmBBejg8vYoeM6Jhl5yz0bOhC51A==",
+    "price": 11510,
+    "rocket": false,
+    "src": "search:아티초크 추출물"
+   },
+   {
+    "name": "비타매틱 아티초크 추출물 1000mg - 식물성 캡슐 240정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8644355215&itemId=26624901645&vendorItemId=93597794962&traceid=V0-153-7d6fa8fa417300f8&requestid=20261222020523604147746766&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/TMv-ir8ka0p0sNfETLPUGcZ2e9e5fnoLdte19RzEksZnx_vEt5j6APb48P-P9DRoKydlgVVhnh5zlIRobsJTtBi2bODsthuFn3pOyj0l_ALU36kIOXgZEdvIPz4TTDOtj0fisRuxL65iemVxGhl1wY-nQN6WJ5EaIScoQp78IActAKgZYSAr-EBkuPVT0o5TIocsZobE5kx5-n7-3poS2p4X1UPPaReTIdsoG64vO1jql7sAZ3Me8xZIhQBK3_i1zreavIWr4nEpZ8M1uooW0GNW6HZY5Plf-GWsX50w6t3xTottg9ffbQlA8eFn28E90fBIBNtVq68tmbhCdeg0sYVPs8Fx2LPjYdGThRBXTCwBzS2JQAlEHeI9C001SlfWbo1iOI9-MZEhd15xQfG7E3tW7gk0MGAnxSRaPtsnpCqIuHJwEo2Da7-niSmpF-lp1_yUOjgrwewV65MxZjlxhVrd3w_wmstnUEQbIChCLLpwgD8u8nw2yAdAFPLnmeDH7CT7wxbpMiHa6REk4GSR1nQzYadNiGwsaw91S4Yxh-KuXW2glOgI-ryWUUMY6nHI-Iae9RqcCEsKpxeXH0lHJ2xx9JglDFsLJSkhs0qMxhhSHuF54ro=",
+    "price": 30260,
+    "rocket": false,
+    "src": "search:아티초크 추출물"
+   },
+   {
+    "name": "솔라레이 아티초크 잎 추출물 300mg 60정 아티쵸크 아티초코 아티쵸코 시아나라 효능",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6287206204&itemId=24084796417&vendorItemId=86429232801&traceid=V0-153-b48bfb8ab408115f&requestid=20261222020524285277704854&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/bK78yDQsbva_RFNNbL_Xm9dGpKnioLSsWxd-cFfztGVRsMZFk0cYkyVVbPnM33zGByvFxfTasm2jACNh02CEWtsu_avXqdYY-qXq1dSv5lMKEG4QTRC8ysV5ZpQ9trr4HyIWinkgbbP19NuOawIxvxqddpDzSHQBHNJUFnX0FJ-wRua9Gqg4cwkIeGFDmoM6POQqXxzmjV_SNGuLs7aRyMh3x4w2OJZQkXhjbYRDyTFYsrYVBoBoVGjvwFGe13tOPbcJMa2eP5MbXL8sMenPhQm-TnWzF3E8hPbx4I1unRrMvuGbrLybYUW7WN27_uBlT87kAxzTYo8Sv5vhyC5NPiw3kT5x0aSWDjkm7527KVaPEazEC81YfV-xh9lq1F-dCBsWUSosptA_b2SKAAH6wtOA_W-fa2uhErOSHAkbhDFTX5DMXRD8_1xvcRZ2lIJkRQyr3Pj3bvKED4Y793QxXuLmWyqwK6poA7t7IiLIusjHZmvVWT6e1-1YAOQ1soAz8yLhJU0NgpjDqmfUariXJpti0MMs6cPfHFLOYtBv976qcUULkuySzYxtbgMxp9w6bXSd6qZvK5o2hQX-yl4lFXB22NFrCJ9g7Rm9VVCarmhJQvl-",
+    "price": 29000,
+    "rocket": false,
+    "src": "search:아티초크 잎 추출물"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "아티초크",
+   "하루 1280mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "아티초크|아티쵸크"
+   ],
+   "not": "미슬토|겨우살이|타히보|여주|바나바|오일|구운|사클라|밀크씨슬|실리마린|아연|엽산|식약처|식약청"
+  }
  }
 }
