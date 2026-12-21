@@ -23567,5 +23567,93 @@
    ],
    "not": "코엔자임|코큐텐|큐텐|기억력|헤심단|8,?000 ?FU|브로멜라인|글루타|복합|레시틴|강아지|반려|221,700|3개, 120정"
   }
+ },
+ "t2dm-complication-fear-spirulina-3mo-worry-story": {
+  "title": "2형 당뇨 합병증이 걱정될 때: 스피루리나 고르는 기준",
+  "point": "연구는 스피루리나만 든 원료를 하루 2g, 3개월 먹게 했습니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "스피루리나만 든 제품",
+    "rx": "스피루리나|스피룰리나"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "2g(500mg 4정·1000mg 2정)",
+    "rx": "500 ?mg|1000 ?mg|1,000 ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "하이리빙 프리미엄 스피루리나 (한달분) - 항산화 성분 가득한 그린 슈퍼푸드, 1개, 180정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6342823801&itemId=28149410874&vendorItemId=91309737604&traceid=V0-153-0fffb03411b89cd8&clickBeacon=4208cd60-fcfb-11f1-83d9-7c2c5fcad47d%7E3&requestid=20261221135909940044462833&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/kunZwXznkQOHLYJskqXm14R7DtszJK_EsPA9NBBLiBF53Y60nAYVV8O6IXfVhdeHDEtPGwB5BBrdiecgLaj-kNGjL_k1PpjUFkkVEHx-4TNxS4jf8WggCCJ06ApZMom_AwZe2lOHO3E8qUp6hpWWv-mzIdyKYpl90AeU9pxFfpkX3MgVxF7rthyWIlvfKtjTyUs8WkZBGCxJ2pM_g72USVtyWhznGS9-7yy1Tl-VSzoaW_ozX54fU8ShuOCSJAT_BpAHxIiLcwoZtwP8tzEw_JugucRVVoQ8_p8Ce7JF4hL5J5lkJPKNGAv0hSwgd5yQaMVHA675NsWavgQD8Jroz6GlSyMdFcvmt4DBE1G1Oi1T75OHGfPQK9noNCslK7DGi3Vnx2mDogvybpEAnoaokHURxb065hDHH1McnLw2Q5VhRtmeGxANI9THbcdIxacVnlXIDuguSKxVNhEdMhov8g0B0UTFz7OeJ2As8xwO4NKu5ENqGbV_d3m2LOMYxnkAUD-sspqmflislE5Fq60etmwKs2LDAugbc4l8iG-TGEk=",
+    "price": 32750,
+    "rocket": true,
+    "src": "search:유기농 스피루리나"
+   },
+   {
+    "name": "뉴트리가든 하와이안 스피루리나",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8852912&itemId=19443155863&vendorItemId=86554133221&traceid=V0-153-1b8b6c51917b7b99&requestid=20261221135908933140582498&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/lkTo678mg2X9Hrjulty-2lxQ8wiTHoMlPjz2f5hBrQDeI74Mp0XIGeGsxdQAIhCbjE6C-MAAUpDe1Qt9x_juunl6I7TjopVY_5xQHZKLG28yf5X_3jnHFvZh-OFlw2tsQjeYD4ByZ0kW-jmhTk9PQsS6b0w4RyHiVznZsERQZVXlbc6bBfoWJLtJ9TEaKPtU5-qsp38HwPU25seKmlk8VbVNnDMMllmidqnHmESKmYn3mpXxv2OBXTJ5MVeUTNY1I7fRV_jrhQgAAM6A485aigtnTkN1xDc6sowUiaS5clXF0hMMw-4qB2TdrGaEut1AZbgyJiMf8Taa37CPlcMq7iAuBEfP4-UZ8z3KGcku_km4hxf3KUNZ4E924FQ71y2RiFcM0RqmNNYxwT8ZEDSWbBvoOereMM5nSrgSvbXX181uvbPRLkqTXMkGtugxvReNQGM1R6CKCBDmCWJzLXxOQdf85om-bW7yJGU7sPY5WDCPZx0bzYfdVc6cpxxhbQLz6fk7gU_69UbnfMCfjAyryDr5QcpgzqGq",
+    "price": 26580,
+    "rocket": true,
+    "src": "search:스피루리나 정"
+   },
+   {
+    "name": "하와이안 스피루리나 원말 100%",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9805590305&itemId=29364134036&vendorItemId=96468492131&traceid=V0-153-cd5eff0553df6413&requestid=20261221135908933140582498&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/hG8cF0lpwZciICDxhL-Uyyg2zFieIZzb0338sr7OYLA0efiQUY6jAtczGF4oJMzo9gjK8IB3ZZJI2vBfs6nZTGNdPteNfNjeZz_rknHBWEHpgKZwTwx8vOwkvXGhDhrW85MI9G6_FCtPQYa6VBLolbusA1cCvVTSlOVcAC7SSKwqeiUBrXXU4F4X6qukC4Pe28Ko8fE_3BoZkzkwftrr2I59mMF5nALKdvx_rS7No6_gAjxy7ImiLTY1UzXmfMJNr2UsXWC1oi8PoOaId72cu9lnJ2UZuJAKmZg4ERv5jHkX_FQIyQh-d09Mm2U7MKEKYn8FTTEYu0h1GgOOJy1OrOWBCTqnzEjezMTUV9nOtbYGXzwlCrb_Py11gGWO5WCd9-93RKms-2NJqytSYOASmPPuFS2Rm-H0NCmJ1lr2VKGRaS-CwmnKijlxoK7J65ta9SAd6cOr8TOpBPOWcC2L2U2RFIw47tRRalrgi7Tfb8mhMDChOTDIRm_3ws1yIL4LDPqNbKV2BMj9mIVhgPvhPYCdon9RKgFbUykFSQx6jrTQtR58XhVNIrN6DQ==",
+    "price": 27900,
+    "rocket": true,
+    "src": "search:스피루리나 정"
+   },
+   {
+    "name": "dic 디아이씨 지구 스피루리나",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9870211539&itemId=29567443348&vendorItemId=96472287735&traceid=V0-153-24e69b1ecc75d5cd&requestid=20261221135908933140582498&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/Z2Y1_6WvJ07AVjukZyEDarlue7BxAk757ek-4hv7zZ3Qz7CWD7_NEm37mis8XUIUj_rHG_DXwGTf5aXtiCxn3JTPA_eGSYFX5UVscsdoACqvG9-jtQJAWHG5w9ESTa92OVs62sA1-vYQyMUywwWkU0QVzHwwABbvmF3xKhjdd2WO57_E_ExTcmJygA-gcG4_R2HwZwTz0ZIOEZOguui5GfG1Fc_oyFmEGGzNPsXLdlqYDnfAG46sW3Lx-PH4ZdOgXVonY3ikblOrRRb8vzPJr2JQeMHb7Nq_T0cF9hw9FMUF9ZRAT17TGwG6awhrmnm-DfzOa5qX12qid-ysli4w3iABxsxjflL7udrMGxoMJ_GjWWsycQG2rK1UAe4b8elLiVMXUNMu7k28mYgUIOUL5CMOvinVpVTU-lRUn4EWstnwodiReZIbiDJQ4M8p2ItKR7YuaJAGz_KT2SC6hRknaVPUGb_rmMiMMCyjeEQzaIBQfdLf8mN6Ktm6Lsqtm5M42toPX1L3g7v1LhVFaSHcT9BGtdrn_RazMhY3WPlZEOYcBbmycYMWS1mvXeHlDA==",
+    "price": 115870,
+    "rocket": false,
+    "src": "search:스피루리나 정"
+   },
+   {
+    "name": "나우푸드 스피룰리나 500mg 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8136129898&itemId=65406&vendorItemId=3085663863&traceid=V0-153-7f30530a35cdf4e2&requestid=20261221135910342219951638&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/o4XO_EyF9Mj7mP6foyYT6dQRVhbCGzcH2OwXErdra7lCuIOMPiwEWFffjqjzq2w4SvkJ0bFrsRRbwSa5plO9osXkQaLXjBqsWt6N7CXa37YNCbPAGbpVpBXyr4JWeGT_lhvU4j0lCpS7P4qZA4ZNY-ctQbH9lwSci1uwMx8hH5LgBR17NfPKNh9mfqOVv08HdHFaUxTbAJXH5eN585S8IQ1KgBdMqJb6AfgzHAHX8OqcZ8E0IWPAw5zeHVDf9ww6_q0i3qcYqxYyJgppHIidzaCzLPsnOvZtqLK2wQ-iWJ5sfWg6-Xk3fAb2I0SkIXxaRFWCg45wIQjlweh0Wv2uodyIZMe0BZHcPz-yMSeY1-uzwaLyqZDP8sLQM17ip8oNqPdhJs62nOyz4A7UeqSK54WpauUI0WHeSxTAXh7Sak3uBphg79c5Ba8zYj9a7JHv9yLoUFacvL9IUJQsTqMWDYHraY9zuoHOTqkVDICZRVkUnISznvsaP1Q0LkFnIGHYaewTE0kIjVQdCnp_ahUZ5aStlmddfuCnJJnxQhL407OdLY0fuJVWsx6r",
+    "price": 22850,
+    "rocket": false,
+    "src": "search:나우푸드 스피루리나"
+   },
+   {
+    "name": "헬시오리진스 스피루리나 500mg 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8184479422&itemId=493868&vendorItemId=3087736440&traceid=V0-153-417d674348abd988&requestid=20261221135909542175913691&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/yRwDJFeEiQaVHDbJyUOdcDOgWSPVhrGXiUec8cyZkG5lO55XYdtrzK2ykuEI0oyLH6NfsZoZbdq3YrUi1PGqqNSBj70w5o-nDJj-9zbBG87oRgDa9hxRXCsyeMbmurZqoo8u342QbhwquTgBP6yT0SbgWBCFm5oNciZGu_GHzU2AS3zQH13sYe0xcaoM7kbNlEpt22ArhPBjKzJnoFUHS5ZMZIWUU9VRCjxRgGEQdF-j-VhhEtBJB5aVaob-jPZSOvfMEUGr8-YeSz7eDPtQfuLH3AtBSYPqtQYyUd3TDmUx9iYhbKfL0xRq_0BRXkhjvniwWrdMdCdowBl3JQ92CEIlw2X3DhXOEcGb4V-U_K0gjDuHXALlG__bsuwVBgHb6QFyvjmgX1Nhvdpbpc-b0OSHSx7h3Wv6Z4E1n7L_yEe7CY2sWBrFKDkvM1PoUJ8YmKIXvXNbhpTEaIJUp4r0tjShOn73F0TaJEIg6Z9orLxvkFzDo3kOPEyP4yN8QemGP5whMIX5qvrnlxasXU0--8J-DEcMS5ndbyqzeAvDb2NMfKMqtYrRtCQgfmY=",
+    "price": 12190,
+    "rocket": false,
+    "src": "search:스피루리나 500mg"
+   },
+   {
+    "name": "뉴트리코스트 Organic 스피루리나가루 분말 907g, 1개, 907g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731239&itemId=15546705827&vendorItemId=85590737105&traceid=V0-153-5a904374a963dd30&clickBeacon=413550c0-fcfb-11f1-b7b3-e002e0b6a218%7E3&requestid=20261221135908597119981232&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/KOq-HlTRHB31AnCqKP8_FcZt_9NMj1Zg9Uv3ULXMfDEw98Dj-fCK399cOQRBXRjTR7PzyvDjNkZgHXFAhyAehiLCtZvh_hjv-LNO0Jg71uDA03d_GMC58V_aoTnVpLOfTfWULlooMWj_Yg7hDmLC0ABuMCSE73JZrgHM9A8UisBkC6Lm2q4ryj-ySrwG-fG9Azbwd6tIalp_jqzvzUWF_DlvpYqWuJAURg77G6P-kz_Ct6VHXYWZXiRNGYCuKZ_260K6e2ZFIqTOckSCBEGVu9scOyy01QtVi5NpEBJi4z7rtY9v8UdjHurNDwgbB2Yz8bwl0AYVVmq0e6mjPhnSym2HIezm14WMcxPVUxczSRMnWig1cUBctmzIP_wSnGDoeCLfmEk7zUzHUdDhAh-RfZxId2o_4yidjj-6lN7agk4sLMbkG3qvzoNYqgdDTfJrIfULvpzl5pVqdAfx6trwgpE8Tf0RxW7pnmIdAl5WutW74PPLRraV8V4v30VsdbwYD_n6ofFUfVO0JQyRxh6FmbfSPs2eQguZLdECBMvS",
+    "price": 43400,
+    "rocket": false,
+    "src": "search:스피루리나"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "2형 당뇨 합병증 걱정",
+   "스피루리나 하루 2g"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "스피루리나|스피룰리나"
+   ],
+   "not": "블루|색소|클로렐라|파우더 식용|체중 감량|해독|면역력|화장품|크림"
+  }
  }
 }
