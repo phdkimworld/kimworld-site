@@ -23065,5 +23065,96 @@
    "any": [],
    "not": "강아지|반려|고양이|펫|크림|세럼|앰플|토너|마스크|필러|원액|팩|로션"
   }
+ },
+ "inflammation-smolder-belly-omega3-worry-story": {
+  "title": "오메가-3, EPA+DHA 하루 양으로",
+  "point": "연구에서는 오메가-3를 하루 1.25g·2.5g 4개월 먹은 쪽의 염증 물질 변화를 쟀습니다. 피시오일 무게가 아니라 EPA와 DHA를 합친 양을 봅니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "오메가-3(EPA·DHA)",
+    "rx": "오메가|EPA|DHA|알티지|rTG"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "EPA+DHA 1.25~2.5g",
+    "rx": "1[,.]?[0-9]{3} ?mg|[12][.,][0-9]+ ?g"
+   },
+   {
+    "k": "연구 조건",
+    "v": "운동 부족·과체중 중년, 4개월 매일",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "미세조류 알티지오메가3  60캅셀 2개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9625332291&itemId=28745507677&vendorItemId=95684646005&traceid=V0-153-3c59c3ce5facf879&requestid=20261209095747806179811894&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/W4_SLlkWhidIU4OBWyJub_iELsC7htheL7bTauh2ubHsSheN6Pi0aeYp6wnut9HPC9wmYE7A2V3F2fEjGN5mWrdhxF4gE2cwgd7QJH8669rY6A_B1O7O_Rrk3G9AR369_mxZqbOgvKnxukgvP_Pgzg1syeoQ3xY7IdTgsDxTWJePhRoe_rMHflrOUeunHzBmEYFN73qzxwdMvXVkyjk5MP6ld-4CHjaPEgSZSWTyZKZuGQRnz1lSckMVMoEc37-nDuXZqw2aRr1QXg90oQhrIk9-0M3mbs31bCqdryZK9d2bjxshAf5RH5XTyXcnXfYdBmixOKbD-XOoneYNA5jIl_ivtI-_cKXjBUodwzW3B7s6bZ-e7lgVnCk7iLBOSgnHTKGv1c6jYPVN1kG8ZJWP0TSu59102GWvgfVH_ehNEZ2-7oXHROeDXYfv1i9oVRDAOPJ70bZgkR7rOxzka_Mvkh4GGoIpuaDgZquC79YaXXMQCIZ0_O0hqWZNNHmY7Eq6yGBFyPhZOgcueHXn39zUG8fJyQmnGveRRM1c_4CSbAUDI-uch8yxAw==",
+    "price": 121200,
+    "rocket": false,
+    "src": "search:미세조류 알티지 오메가3 캡슐",
+    "q": "오메가3 고함량 EPA DHA"
+   },
+   {
+    "name": "오메가라이프 3 리졸브 /EPA/DHA/오메가3 655690",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9829994693&itemId=29442708003&vendorItemId=96447966084&traceid=V0-153-5369afb81123bc6c&requestid=20261220064009880134181548&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/6oW-dwv8awAo3Lmf6kmaywC6narRq3kn-vbClAkOutOum7aUeaUCn8e2Z0k70frnzCxy_9XXDUjW7ad901rA2ArNrLDZH4HCqgjSzX9VBT4OTooNcFUO7WS8AWGaHMzSNQpMIdBUVBYuR6igqvfbA7o1OagcLkBrxHG9SxnFE7RbaTBLW_puO6BEEK7-jCB5SJz03DNSheghlC1689Gr7hE63Hab2MmM3O_W558bMNLEU_TgjWMOCbkTslLS_ACNawOxJlO_UbjZ1Q6U5mOYHxyYcd1A-h520eX0SDW-7LhLD_Ch1arLpG_VIyqAGDUs47Pa7NgCwpkri5QYvVxTDho8TWLQxmnjRuJhdzC_AzzkpLDSolhEZO0MPBge26BGiJYYyJ8jyb-wkcJnm4OZ0GMWn8iP98sUsVrnfqxv4zjMAFRLtLaEGBHcXEFovOpcHTI1uupapweb8jEMC-PYWzYMJ68aJHSjfmAUjYc7GHYOPt7Z7oL5rBgPkL46wmHZOsZtO6D96hh0FqtpdIU1K4O3Wf9fyBtO0OMhmzIgefmvXe3YcoU31O8=",
+    "price": 54900,
+    "rocket": false,
+    "src": "mall:omega3",
+    "q": "오메가3 고함량 EPA DHA"
+   },
+   {
+    "name": "노르딕내츄럴스 오메가 3 1600mg 레몬, 237ml, 1개",
+    "url": "https://link.coupang.com/a/e8RKkOXRHE",
+    "brand": "노르딕내추럴스",
+    "form": "액상",
+    "src": "list:오메가3",
+    "q": "오메가3 고함량 EPA DHA"
+   },
+   {
+    "name": "건기남의 알래스카 알티지 오메가3 1000mg x 30캡슐 1박스 EPA 720mg DHA 280mg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9726957054&itemId=29108088286&vendorItemId=96470371616&traceid=V0-153-b1ea26df0932c7da&requestid=20261211053809786280523164&token=31850C%7CGM&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/621bWrDycWAvJuZF6w59Ev4Up4i4tfqGBjUa8f4Q5k9uiSzmhNqH41td0Q1Fvbzq-GjoGo08eJRuLqrttWTA3aexnrTleVxfpaVTapbp4qRKdcrHNJe7IdvOHqKcWDiL_paCMJw7D47SUuJJJLxqNQu6LFlkkF6VOJMhfRddP1JmFYDkg5L2HOvGpo2_zyF9OVOLPR4XrhPJn8q-ygl4BDRKwAZXKtnIniGtIdOzqK1p5muLnclXi1rgetXW7bLEA2SYsmI6zvgS8estDaNaguqjdhVHora5inEWHWmd3MNKF6NkhA7LYOONaOHOfWG-IBtyZYMbXWH_TjW28kiwOJuSER-pNekm6pFYuCps56jL8BNUZvFbtwT2hZZ_yjWNB780OOSaNKURWY-hVvcbZKHU3EQPOZ4OXsjWJXKloMAjexWD9BkIJKqFTOhuOxZzFjeYVau-tEGLONjT-rIRGD44o7XKfXO1APqUvQ4AbopDjQw2WX_Vq7rB14U1G0SKZfKFd3mkyBTZgru86Cv3CxGRfK03wP1cJHNzOtfq9pBmGcVDLgvyo4ZkDQWfoZneyfIQkfgPpJXP0lkjVzUB-NLnapZgSi7Q_3ErkzySQiv97hg=",
+    "price": 24200,
+    "rocket": false,
+    "src": "mall:omega3",
+    "q": "오메가3 고함량 EPA DHA"
+   },
+   {
+    "name": "[정품] 커클랜드 슈퍼 오메가3 코스트코 회원전용 프리미엄 영양제 EPA DHA 리넨",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=6067064858&itemId=12684531216&vendorItemId=96464569671&traceid=V0-153-af8b258c75ad3bc6&requestid=20261214123358835125060556&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/YlJHfUF4kmanBenNYrEmp1RdV2BMLh4Y6ETCvGJMRkz5qTZbhSj3n7H12uJe09gRn2MYW0RDxq819_xGKfhArD6CnCUUPBKb6to4EQnLufdr2MhOB2hWPTemwEkAaGQXi3YzJpXaIFiaaNn3IyWqQsmzZV_DjMGwNDmuMbbXLbuy4oDTsaVOfZZ2ISRcHgo4egXcJvNh9GuyGvCZILNXad0kC6NeHECQFUk7R4-4QFakQGMbBxmUYBbQK1XQ_wtq-mBgCX6RJbVhDJ-9ZldgwMzqG6KwIjlN1vC5U6bnnF2O4wgcOvsfRxF8bJ-V1qbQmsK1g308VTFS--gX3754MZo241tng6BAxVwlxuWbGLynePjLYFyK1cKGoGYSGyxam6_1ThagQtCsaxR5cpj7EGm8EYB8HsiZykggKjVDZc5oee-DFkot_omeM60IoxncmQTokghj01n-b27aF1-RCmlFg8_A9hK6MnfDCqc8LzfFBAoV0c7opAWY_B-FkNtjDC_sr4_9I7JT9NiPbxEGVfnmqr7zJEyEuBixRqXzFzns4vCzPNaCzWy9Gi8kHapf0ULaHvJBU2D9bKfEM1jjzd9tiLYAN6awNCYFkWnFccwaLyA=",
+    "price": 72090,
+    "rocket": false,
+    "src": "mall:omega3",
+    "q": "오메가3 고함량 EPA DHA"
+   },
+   {
+    "name": "Allergy Research Group 슈퍼 EPA 피시 오일 콘센트레이트 200 소프트젤 ALG-73870, Allergy Research Group 알러지 리서치, 1개",
+    "url": "https://link.coupang.com/a/faljkRuo6S",
+    "brand": "Allergy Research Group",
+    "form": "소프트젤",
+    "src": "list:오메가3",
+    "q": "오메가3 고함량 EPA DHA"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "만성 염증 걱정",
+   "EPA+DHA 하루 양"
+  ],
+  "rule": {
+   "queries": [
+    "오메가3 고함량 EPA DHA"
+   ],
+   "all": [],
+   "any": [
+    "오메가|EPA|알티지|rTG"
+   ],
+   "not": "강아지|반려|고양이|펫|크릴|들기름|아마씨|식물성|어린이|키즈|임산부"
+  }
  }
 }
