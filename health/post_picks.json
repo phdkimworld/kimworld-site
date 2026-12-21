@@ -22622,6 +22622,14 @@
     "price": 19900,
     "rocket": false,
     "src": "search:비트즙"
+   },
+   {
+    "name": "NFC착즙 진하고 깊은 맛 가족사랑 비트즙",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9803041472&itemId=29355054605&vendorItemId=3094698458&traceid=V0-153-9dd5bb863b57dead&requestid=20261221134159947294399036&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/PxULu8zfhnLZ6cUyP1NM3y9FDu36IFLdUPIDzGqIm3EABEosh_OW2cYlAYp0wfuxCg5IJTQDQU96rQU22jOrSdFTdM_SKyYRrPWCVJiQDC0TrDZvDwDqWxn1vewJjhqA1mv3JF0CtJNudx1epbsgHbkoJKfio2U3F_Tfuoao5LURIxJ8mJb77j8jiuwj8tjn7KjkMU0UpIsRZdsiAlENobTM9N1n3-kVDUtgErGwM-0HtT1ckzseAj45fiAHJmr_nR3nNX1j_ejfRFNblJhmXZCyfsGv61CpAiF-LAGXUT2bQdkf6FThKmn0sgDxWCFcD97-1kk8PmT0Ci14oJSPWF17dkcdUN55t7FhFJlBYQ-QbdRwktRqXP_0N_SboGv4UHlMRCucrlqtzjAd92qXt-zA2_A6Sx4stl-Xb-Z5GMZkKDpOTSkb6kAU9UyyTCHZI6mT999dvNzrH3mpPUrDMXkyCXzlenXcp9kajCwZYtAmRoo7yi9Q9RZq3oZjh4ZA-wrt6hlg656vLcV0JihVjm-8kzBuqIWcG5fbB8jtuGBa_SDIRjg=",
+    "price": 19900,
+    "rocket": false,
+    "src": "search:비트즙"
    }
   ],
   "order": "fixed",
@@ -22640,7 +22648,10 @@
    "any": [
     "즙|주스|원액"
    ],
-   "not": "사과|당근|ABC|오렌지|레몬|분말|가루|정"
+   "not": "사과|당근|ABC|오렌지|레몬|분말|가루|정",
+   "done": [
+    "비트즙"
+   ]
   },
   "q": "혈압"
  },
