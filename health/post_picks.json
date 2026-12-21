@@ -24093,5 +24093,149 @@
    ],
    "not": "레스베라|가루|분말|밀크씨슬|비타민|콜라겐|오메가"
   }
+ },
+ "heart-failure-worse-fear-coq10-2yr-story": {
+  "title": "심부전 걱정, 코엔자임Q10 고를 때 기준",
+  "point": "연구는 원래 하던 심부전 관리에 더해 코엔자임Q10 100mg을 하루 3번, 2년 먹게 했습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "코엔자임Q10 단일",
+    "rx": "코엔자임|코큐텐|CoQ10|유비퀴논"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "100mg씩 하루 3번",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 코엔자임 Q10 36g, 1개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=9617668154&itemId=28718058997&vendorItemId=95658646131&traceid=V0-153-1b1f5519443a5779&clickBeacon=d7532cb0-fc58-11f1-9709-500355aabb7f%7E3&requestid=20261220183632412101555421&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/GqUs7o7xuPnPkqJzGj4cWc2RHIr4zfwmZ61_aQ3El_lFA_6Q773LgPwkcx4uaNe5HxmGKCWpqAh0UbCH6QK_W19BVzNCqhkvDKUYU09Bol8VKlbLsP6jiZ9-b4XIbRa0xQhWRex09K4POzlNgVmWfOLJ2Tf5OGuv6bTvBki8HtRh48DXyM60Xc3e_CX7PYBRlWbW6gNb9R4mmLV_fOoC4RY0cJSBKIzFMGrIWAQb8VoNiEXevcLBI2KfNHEMlFeKbQMg5T-RWdFXRkCmjA1ezTes0dUiZNXV6PibtoVIWPfuG237kxEl9xE7RWLaaNPONQgtDITwi8BnPaU7EltuA1mnG_OXJUup8pq3XecnBl6_sUa98RKps3nUsw_SY0SOyqvXNL0Gei25E9-bPWuR4SF0Tjx3XlT4dC5IMQzNi7riEc-SeGQ4N1u7DwXS_H-iT5I5hzHwlqP3F8Ej_uLwp7wRaY6PYMgMyS5l1BwwxPxY5DfJKphGA2IEVv_qau9GGIg7li77efiFoXeShwAF",
+    "price": 24900,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "99바이탈 코큐텐 코엔자임Q10 미니",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=8936258593&itemId=28613377067&vendorItemId=95556757757&traceid=V0-153-48f112945ebce8e3&requestid=20261220171413042061125275&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/WlMCAW7XhpyE1120WtYmyZgfWllzkAiFo4WDzqnInFwXTDKliZlbcJS14eVS-qonqImuu5hi_CUoeO9PKUw8hRCMiN5GwOtTA96llTue-aJIJoS5PyJZQWUWoFzOlj3PD_MeUROGrzIxITciyiqmFhgvgBXeI1WFl27pIsbwhX9OBxlYUnTJpv74-tNko_NaeQIzakwC4mhHsCofaFym-MbWGzA_8rkqk6-uFJTV3hzD-IiyJpRTiNa6r3zSIn6pU0oZnSgIaayZgzNMsmfmiyi6SuF83LXGbP3xuom9l0IT7a6cvtnedPyKnfICeKzINzQcj1gJrBlsHPIAzcDyNv48I1i3lvrLpsakcYaCs-TRkxFffLlqdvqrM9Y3sWEgHO3qOnUruCCeBxTpjQpSSF7sfocdtgzmuDn6SMfPv75DibjddnsZMI8ooEdVdh9XUx4pXAml06WR0x8OE3m5Cze50LphCtqM7UjSm842kUpqMBhLOscStEay9BJu-IjrzQjIOGTR1wAaeCvCIEcCQhP4vjIAYBp2beHnf6ZFDUxidT28APbyWTk=",
+    "price": 19990,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "이너랩 코엔자임Q10 듀얼케어 100mg, 30정, 4개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=7989765360&itemId=22207102549&vendorItemId=89716471442&traceid=V0-153-c4d0c5aeab5efaaa&clickBeacon=64b0ec20-fa9a-11f1-afc8-7e7e6395efee%7E3&requestid=20261218132044604036249939&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/jEna-aGLBsfU82LDjI1vMjfevJYggg1BXLDE6r8GobScxtFRAYtTpMs4bGXmfp56xYiSHhcZ2nVjyWi4rKu9A-cmqxLmb6A_3xsEb18wuH-ik-vOlV3R-nlpZGr-pzgUKsikUMCbAeggywc1NKngndmA7IWE9Hw6g5RiSuUadajb6Z-zIoWElDBvw7NxZllUBcIhF6nb_mQKxRKaTVBYDsYJDV1DDoKblx8pj4MX8kxQGEBc9FxpdVOZ_Ad2TZGGZInpzt1nnnI41PaQ5wiGXAor_zYfgD6RA3hbY90pxvlgrKijO_XKdpyKzHe4IVrl72cchhVnRY9U5lb_Z1jvKfJsvBakS3e5hLQE5mQMTgd_FeVQ_-wG7wAAwEIXtAHFwW4fqLsz61AUYdrWjEso7T5qH72uXedEwpZeeZSk7VbXvkY5j0-fZI0RwezQLrrisPF6zYDDBVztssI9ThE7Y23AhCcrUTJd6MLFW889f68dt8a3bs38BrDsti34N_U_Wqwmapm_gq8VvgD6XtSr",
+    "price": 27090,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "더리틀스 코큐텐부스터 항산화 유비퀴논 코엔자임 Q10 100mg 13.5g, 30정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=8289066972&itemId=28513422882&vendorItemId=96004765374&traceid=V0-153-4bfc073fb1240af4&clickBeacon=02f27e20-fabf-11f1-ad0c-dc76efd1dad8%7E3&requestid=20261218174252000249322096&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/JYJW7bLFZgKBJqF0JaIa2in0yFLg4XuA4oDOfCHtX3q74wZOisvRV7ixdcV0ahBvs2i3O-NorMpIYRsbX1-RSzqCdzGO7DHntpGqGL_Qou7nA4kb_tasVzDgxEO_aVHwtSk3ywXfRxvnolhjdCfXZNP_t-1DBpdbHbLQsaQEYr0_iWEEdv7e3RbsayujkSokpzwjuLoMp12MBeIbefUHR2hwIxSIp3sYm88zOZ2Db5H9JlxhB5vOE1jUVMZm9UnMlTWaARXnW20NMbyc986p0IT1PSG3xKSfOgj_4BJE07cfG64Piq5KyEvTUbcaQ9qfBtg4qJWcx_ZjKnMB2x2YpnkCD0dsPRBF2wn4c80yNJjG5Izn-uvCR2nmKk3qAAWitB7XdLwMKOCuo25eelDRY4Z4auZNWtibVK6xJ3tRCYN5MVL8JVUNt1XBaiMrpFAQuCUauuYnBanCuj1kC-BMJ3MeviV-jZLBf97weOk9OLVHDYu65mUPnrOnFtDDda6V50ei1i5Q4G7dzfd7WknRnIbn_b1e_u2a3686wyeQ",
+    "price": 29000,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "바디닥터스 코엔자임큐텐 15g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=4855388184&itemId=27206432818&vendorItemId=94490484997&traceid=V0-153-dc9fec9b6849645a&requestid=20261220183632412101555421&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/tiVyiLmMht9ibQhrtvrrHfJ3NcFr8NfW4IfzNVAt4SFSFOHABsUTofqf5CWwnU5EUW0YvANlG525qAC21ViMbvNmH8ZgdcahL9Orf0J93atHcZUFSYL6onsvVdiaSQj9ZOAAt8wDh2Hd1y_hFd9IvKVj2FC0Ah3Ekj4s289WNGWQRw5ObbWNceb9JRcs9tty5qARStH-QohheXrmAZUBgihtngADTcxfObDWsU5UVcwTtPGJ64H8n6PpQ0NQlCKjqUu4yKNW_thARio77IhuBTDl65KBD8QYlWvQjsyyzkwg3RsbxMa1F0DPzNce7a3cH8jwKkauQBuQKwudhT25eHcbI_r9hvANf3voEArPQ9jpmVWyj9HjYmyUJG5dkVrFTYLWc2byAxndC8q1SOJKl6nQU_PmwDgdNL0E0G069WGL3LsbZVJN2ocEQ4WVHDebpaH2q3foqM9h0fvbkDtA2du1BJJkppwH07pauKufzCgA6J_CzuGdtJ5HDTgINIcLwfhNnRV79TfRQxzQOn5zE3JbuZOOD0t-zxjaFarCbpUAdA6UfFt79cYhI1GliBmT7QbJoI1iE1AlNXz1lqYMuvq5PL2WIBV1VCnlums41Q==",
+    "price": 19700,
+    "rocket": false,
+    "src": "mall:coq10"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "심부전 2년 연구",
+   "코엔자임Q10 100mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "코엔자임|코큐텐|CoQ10|유비퀴논"
+   ],
+   "not": "유비퀴놀|오메가|비타민|마그네슘|홍국|밀크씨슬|루테인"
+  }
+ },
+ "sarcopenia-legs-weaker-fear-collagen-12wk-story": {
+  "title": "근감소증이 걱정될 때: 콜라겐 펩타이드 고르는 기준",
+  "point": "연구는 근력 운동과 함께 콜라겐 펩타이드를 하루 15g, 12주 먹게 했습니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "콜라겐 펩타이드 단일 성분",
+    "rx": "펩타이드|가수분해|저분자|peptide"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "콜라겐 펩타이드 하루 15g, 12주 (독일 53명)",
+    "rx": "[0-9.,]+ ?(mg|g|kg)"
+   }
+  ],
+  "items": [
+   {
+    "name": "바이탈 프로틴 콜라겐 펩타이드 파우더",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8588573313&itemId=28095103827&vendorItemId=95768905075&traceid=V0-153-dacec4e68922427a&requestid=20261221185232301152962087&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/at7h1BC71N3Oikd4alVU_LGKglNyLDpFLxEh5hB2gIjrkM3GfIglRv1u4RGmbTln2JLOrrcf2Evi2EojF8jpNKVScPfaVCe7LmkJJd8ZAOqTJGjmNU-U2xn-GRTglql2eShGwMTSCAR_aJ7eFcZWqkGZbnJFU_O4G_3w-LEjFdzhMRSxcU1XNoDTUqGlFcyfsvsxoGT-cJcSeW92B2Hh4prgy8_L6nassVZOPmiAw9hEopL0uJcegL3Id0ozBurTjuo2fOKyMPbxlLqp59kTsMG5CESj1thnAG-j6mb_FI9ni5ghuo5JnahtNeh8cxUrxGmyPQU8Q1Xa-B71AWTtVXV9S0fX7cA8KOY_b5oREyb0uuBAiathxNUdm5dAf85rw8Co3NWbxhb6g64nuTP7s9Z3fRql4pgsHLta7whjYA4XnelcoaU4Jh19JnBPUBhCtg_0fC_zlghohq_FMdadXhNRcmKXEtqGOsumR8rWgTwuFpFkp4KLeze6uhBrQPUbift-xn5mTBe72ioBVbUYOYLSxFgc_LkNiF1vvFE2gzNefNDsYcF4",
+    "price": 79400,
+    "rocket": false,
+    "src": "search:바이탈프로틴 콜라겐 펩타이드"
+   },
+   {
+    "name": "Vital Proteins 콜라겐 펩타이드 264g 분말형",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8258099852&itemId=21468783891&vendorItemId=88523132782&traceid=V0-153-b23f0c4edb5d21fc&requestid=20261221185232301152962087&token=31850C%7CGM&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/bqRMzyrYwjhDc9OrbvaeDuz3BFxrt8WnU_Bqop2honfvtPbUxpH-P2yY0bRMSEAdR_2QnOAI6douYU4b6LkJS1U7ey5m1L2vsY7lAqep_8VRXTjA4llD78udLHAgHldNLnqvsksI9sN2YWgaz3X4IMEhyH6FTl0HTiLMMRZrPFOMOaGHWeZS6wRf3MRTHwNZIZK3oNZ-vW0qS-vbZmxKLjYTtNEWuZl46YFOyWqDPJD91B7EgzB2FMQAJKlntFeqvhztsqJse3_ReJqwhg4QCJnvcB-gp4pJotT598slMpaMOSEryiGwNw6JZuxIab73wICMV7f8fbLi7yrcdNHDFlLpV5Zdht8iwhMzBdJW61jTIXzQlZNonhsOlu-SNJ_UtuKx8Y6Z3VJmR92HHJYBC4c4Ni2NQ7PVQt00-Ki4ihbilhhSBIHOz2-Gl1TK853SBtvSf1ZILHD3U9cPjXvDGriUQQpLYcbpzUcLWjHiZVYYeT9IbApx1psgbDZBFp1Itzb2smrbwa1ZBC0nlHqG7soCi1EUwG6_X5BFIRbOBYEZWA6sA2Dv",
+    "price": 70400,
+    "rocket": false,
+    "src": "search:바이탈프로틴 콜라겐 펩타이드"
+   },
+   {
+    "name": "*NEW* 네추럴 홀 뉴트리션 바이탈 프로틴 콜라겐 펩타이드 680g [사은품선택] *새로운 패키지*",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9319496271&itemId=24773289188&vendorItemId=87368705928&traceid=V0-153-0ba211e0bcab7bbf&requestid=20261221185232301152962087&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/lB-6RLKzGCphaGv6lE-XXAWkU6oc6QwjEQeKcZ6u7pe5giE7nm_LvAhb3wB77ceSqUFF9ezgqvOI_pk4MysIike719CKDvE5kPe5uyRe8Kn1AaDnMYgaShIYHvdNKPmU4NFoHli2rgjUcwvADKuQ-iiYRnKHVtY0nuso7lCFMheRK2rzMneB7HkTROgAyZ0_wTNyaXP5s6YVnykmNM6jnhZcKozCbrMUdbz9rL4Ld9_dHDs-yRJK8UQvSb2etIimmbaE-LUNsUVocoRLiOBmgsZec7iZASjP1IUZHg8ub7LDi2DJ7Aq7gKxhTy0yZwjakS2UhFGksRsXfqqSpXKZTcS8msvehbzM__ej45hnRC2iwXPL66gsFl0eYtiilmL9AHNQY-7d-cDjc5a8DeHjBT4WOpF9suStnBBaWGSmQjqfe-r2VzRpjPgefNZzoB18yiz90YhZhEmkcz6hpsxf-A7uIcLhFxLx8xf9jm8S1hJMFTEgQ9coV7F6w7uY49RD2M_EhZ83PWpR31k0Nf1y33UcgbOXpkuJ7uaNdqwMLsm9snD9tOgr",
+    "price": 63970,
+    "rocket": false,
+    "src": "search:바이탈프로틴 콜라겐 펩타이드"
+   },
+   {
+    "name": "어류유래 저분자 펩타이드 피쉬콜라겐 100% 국내생산가공 셀메이드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=28913401660&vendorItemId=95814238381&traceid=V0-153-0fd9ee54e12ac828&requestid=20261219105159552084333729&token=31850C%7CGM&tcsa-1&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/VbWXmI-PuqB5THrVVeZRYE6IGOMMsyZ6e0ZFZkAb0wDWZ7aiIs3d5tSMMgUH78CntIzbJl-QElNustkVpV9YZooDPk3w1_w_IZmQ4XV2WeGY4hUAp9OG54tIZty2PRXHuNLO-t_WGfXqwchOpUEy8PaK8gbcSJBAjNMI_ztWSDzPTnVpABqZjhKETHq2HKH17G1LIXaBfsWjX_DnOlULHfy7A-YcR6CZirBm64E4HNEyIaK0HA_n1KriZqMmoOZUcWayp4ODV4-rfVQIFjy75mrTHqFK4snnZbDR3-fW33YSRHphHj8KudwLOzmlFtPAZSdLoLU3yvbcwgzgHljH4mFUnwG0wNodk-utyzmEak17-gILLerlvyxdkT_HxNHVpj1k7r2uhTavfOrakwKiDLbI3NoTi8r9BEoC-IQjtzyEB0g-NDZIc-hy4T8IbXUpTMBvOzckTSwZlhELwqSKZ6QHET-Ny0K4Jnei13pGZvXh7rO8hcBP27heXFIwpzsH6PF9WbG70NTINV1AlzJg8p74m4YkWgmX0VO2MYkW7HDYmzaU4MpoEKLBi5R4G0zLpT2E4FQqpjD6wfUoo2ErlqCS5GhG4dB9JkBs7lpgXNJ5NTg=",
+    "price": 55000,
+    "rocket": false,
+    "src": "search:콜라겐 분말"
+   },
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7911428833&itemId=21708275837&vendorItemId=88757691533&traceid=V0-153-0fd9ee54e12ac828&requestid=20261217235748186282894133&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ujfBO2_P6em6zVPlun_lXyDO4oR_OUY3UH6AX8mk7zmR_a9ntrrZwPZHnsvSrrBxaXFNtCOtN5jQbfNbYzIFmPFKCbj6CGYOqg7lbyGgeUNcuV2QocWvtj0Qf7EyzS0wZ_8ypUISTdce6fCP23O3fGJxjuLQ02G--cwqSFLFyP41mh7RlHe5yWIZL4-AqodPcc0-CVa-ougo9FDJvY56s0n49LTlj4I-xc4WNntfib-NEqcJtyY4n6tlLbLpFc-xJDIhkt4EMc25pWSrh-ynoqNKppBbtVevox2-IhobpPHyF9lvgPIyk3lsSCxYJ3kBzTFqLD5TrlI5xZxCwov_H2Gv6uj2TIBZptX6nAk-HGZPQeb5cqCVQp40pCAXP0h-TfiebqujKdc02dAKH9ZDNlFCJueeqH9TQlLqSL8xDONO8IPOA1MrnbSR4qnDWHmUX2NAb9UMyqm84Tgd_CtSZxv4o-_-kUE1-49bEeHOoKNmsdIGgZ3VL7K5AIHQmVNnqX3zUPj0DTgulrgSYUyUURF3rwzYN-g3j9wKWHJJG_PAdlnBcvI15A==",
+    "price": 28890,
+    "rocket": false,
+    "src": "search:피쉬 콜라겐 펩타이드"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "근감소증 걱정",
+   "콜라겐 펩타이드 15g"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "펩타이드|peptide|저분자|가수분해"
+   ],
+   "not": "젤리|마스크|크림|화장|앰플|세럼|비오틴|어린이|키즈|강아지|반려|글루타치온|콘드로이친|프로테오글리칸|2형|UC|글루코사민|MSM|엘라스틴|로션|립|밤|멀티|히알루론|도라지|석류|트리트먼트|헤어|시스테인"
+  }
  }
 }
