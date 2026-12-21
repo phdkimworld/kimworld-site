@@ -23257,6 +23257,14 @@
     "rocket": false,
     "src": "mall:magnesium",
     "q": "마그네슘 영양제"
+   },
+   {
+    "name": "본사직영 여에스더 마그네슘 l 신경 근육 마그네슘 x 에너지 활력 비타민B군 l 국민영양 프로젝트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9737544649&itemId=29142472980&vendorItemId=96451375816&traceid=V0-153-c0ad2f8c63310e4c&requestid=20261221154228842084334197&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/8IAu2v8Ty58Vsso88DhsAUJpHh8ryiTl6UjGHnVLid7wAb6aSNBSV7IlwGTQC6GtvG8Fopp8Mwfm0UsPaiXSHZh6bdY_9aJeAeTjadgy1mltLwHwfjnBdwFV5sw-ZxDfcb-BM_GvlWFvC3-zUjjUzj_XnEpadKn1jtWjXW-R-O86ilps5CqIYG1NvAv6RFZR4bDC_ZIVoKCVOvggzOTM_oyKTg8F6hiJk7o1bLXujLYi7zNOXnU1NKqLQ1Z8DYsrPAwxDGKu4pFNaFRsI2RAcC-wsb6MmSVNnlt9W3UvzJCeMocDbkTW3qDrwR0C5UKMm201C3ERboaRpHW64XukOsQknPncgN8ZmBf4mP3aaLl5ZJpQXGt5RBVnBeTtoIZkLkiwNfY-LzeKoe6soFnTr1rU9sql_VGR5RQPrFtoY-qP9Rdr2psF8z6N6f11ZCwxzTOo4e9EsGCnp2hfg-CEDWe7Gy981T4MMlWpirR2CVmpk9xF4aWEe_59mNs_L3mcoQrTeO7T8SwUqzMaz5I1XdSkA4IXR5LilPnrei2wU48V0eEJlM0=",
+    "price": 26660,
+    "rocket": false,
+    "src": "search:마그네슘 영양제"
    }
   ],
   "order": "fixed",
@@ -23273,7 +23281,10 @@
     "마그네슘"
    ],
    "any": [],
-   "not": "강아지|반려|고양이|펫|어린이|키즈|임산부|스프레이|오일|입욕|바스|크림|아연|칼슘|비타민D"
+   "not": "강아지|반려|고양이|펫|어린이|키즈|임산부|스프레이|오일|입욕|바스|크림|아연|칼슘|비타민D",
+   "done": [
+    "마그네슘 영양제"
+   ]
   }
  },
  "immune-age-worry-glutathione-6mo-story": {
