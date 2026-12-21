@@ -22710,6 +22710,14 @@
     "price": 12770,
     "rocket": false,
     "src": "search:비타민E"
+   },
+   {
+    "name": "천연 비타민 E 400 IU 캡슐, 노화 방지, 미백, 항산화, 피부 영양 공급, 1개, 60정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8798949205&itemId=25618601308&vendorItemId=95205611775&traceid=V0-153-a19e4ea33984ffb7&clickBeacon=3d9e5fa0-fd01-11f1-a4bc-393589211d8d%7E3&requestid=20261221144159519039197714&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/wT8R6E2XIlVwOlw3wUHx7kteVqJC-fmFaT11CHBFdEp1hX8frDN50GTS8C7xAUq8hFAkiErkRFDjMMC2X5L95WslVR7hIyePWLt8XZK9DtS-rxjNYqD2-8nJ_bpFiteJcGuWG1OGBSA7h4EMJWQK80Z8u89PWeornQLaC6v2a6bIHPYdtFZOKtNYXEqeio9KC581-OF1Q9DZI99VTHBl1SXBEaG7ft3x9pzdVQxCRecfOffWFgWgA4Jor2ZqqYxDomffr5gP5YlawAg8Y-RwIcWayfnOyKCvT4bc8VeiogJWpBNqQdPrpuB_5sfvLl3-iwgJQekhGYFFQDohPkw6ABq5XaV8mfBZLyj0-sOpViIalDVhD8tTg9FTPpwUm9MdjZ7d5o6MwvcBDVlObv28weyxFeYZ-VmUps_bPygKQG0z6ejbKJPjRj0vAUYur01jQZRk_Qw_deNMlI1qSGlEclv-WC_koEapCm6TDXIOoiWbq__5GSQA5XEAr6aTcuA9AIOHAaZ5KgbTvGgCOKffkZT07PXk55DnZMGSpQ==",
+    "price": 17450,
+    "rocket": false,
+    "src": "search:비타민E 400IU"
    }
   ],
   "order": "fixed",
@@ -22728,7 +22736,10 @@
    "any": [
     "E|토코페롤"
    ],
-   "not": "D3|원액|화장품|비누|50ml|10ml|아세테이트|씨밀락"
+   "not": "D3|원액|화장품|비누|50ml|10ml|아세테이트|씨밀락",
+   "done": [
+    "비타민E 400IU"
+   ]
   },
   "q": "간 수치"
  },
