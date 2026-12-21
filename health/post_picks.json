@@ -25023,5 +25023,89 @@
    ],
    "not": "마스크|가르시니아|녹차|카테킨"
   }
+ },
+ "ntg-vision-fear-nicotinamide-12wk-story": {
+  "title": "녹내장 걱정에 나이아신아마이드, 하루 1~2g",
+  "point": "나이아신아마이드 한 가지, 1알당 mg",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "나이아신아마이드(니코틴아마이드) 한 가지",
+    "rx": "아마이드|니코틴아마이드"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "하루 1g으로 시작해 2g(1000mg 한~두 알)",
+    "rx": "500 ?mg|1,?000 ?mg"
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리코스트 나이아신아마이드 비타민 B3 500mg 캡슐, 240정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8204097737&itemId=666484894&vendorItemId=71973189665&traceid=V0-153-ab65e6d911585283&clickBeacon=c8f86c30-fd79-11f1-b575-60178687d056%7E3&requestid=20261222050452901274821560&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/ertEGc1BM2yRTYTMegV744NeOE5vjoHYETQcbXbqs2hfY_1DQUd35eV_w3sAX2ZdNsX2Ku9bjLNUNPs_yVKwgxcvIsQ9qREd2zeAGngdSnkh1xT4nQXKPtfbOQFh55l432709r2WYJmq4FMUCEQOPh9uPGaMxUfrWfam9p341G3WNkOa0KO5k1IhV27_c40q5lMmcnNvP_acl3RcTINOcvAWHaxWCU3AoE7gopRm3qmjIZsfXRnKq744KiA2Wlitb8QSoEmLLkFwBXgv3xQX9UFLPwDYWo3Gne2Llxjsqz6318tmuThdaT1ttKABq0MtfmesRwasZ13Jip3fbu2LSFfNdT-TAHM4qcJuXTsskBoLs-rN2kMOIPB_r99AwHrQ9uO_Y3U4nZoNI40voBUxGbKHKxf3YaG_ZH2_Xm3f4p8RAV4iBJJ5jafQFOjce5fsp_hj0U_GgR6CWPEi_ZZDE5YW9tXNzLwmwAr_nhI7266VizLUL4KYt2yagPiHD0R0MPmbvnVpxnKX2X4I9qtvt8rezC73ofYoQ2_89nAqPGpCljJvTnKpn3b0wHF5_78o9HZTBk3iSBxSgXdiaLyAbRAhXxwedHoYYOY5GA==",
+    "price": 26900,
+    "rocket": false,
+    "src": "search:비타민B6 단일"
+   },
+   {
+    "name": "나우 나이아신 아마이드 니아신 1000mg 90정 비타민B3 Niacin 5개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289191541&itemId=26025148437&vendorItemId=96418431270&traceid=V0-153-ddda6b6ae4976ff8&requestid=20261222080122742179185309&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/N9M_q33GIDVJ6DzZN47z7tk4CXaa7qmWKwGWAlimfMR8UWC868LTp1LJul8vRohV6e58Y7BZJfTUWF5lfCmdq8PaIPFBHQn2YIYiOBRm3mYc-d_WK_Qjkcz0el_F7XjgyoL5jNWFAuXwjUNbZ2CaKECm2A1fzIx4Ef4J5sYIzNbCJI64tujy9CQXFJFg_HRnJEQ4g9n-LrBjqMGS7JzAK3nfqj2_hShRmvdl8V8Wy2Nsk3_0GG0miOdgfpp3-2xisZyX4bjR8iV7FJm42qBoErJ9zXAyDDEMXsSvFpQC_cuP-Mz0tAPfPWyDsi2eQpTzMrTixEfxQYlM_S2CREKtDLy1gvWqnjBykd_h1rFcSiFYVCtumczpZA0x_cT14CzaiPki_IsSenjFCYcIbaQ0MO2djNiQ0fhfyzd0pE0VnBm2iSBd8hL5QwWBnhcDfF7wvltE5L-YdPzDFqh40eObeODr0KgObNQ6DDREkDQSDbTdUHpJ1ohZlvp6Hadr-d_gHlN2TY2HuHt995FspzgRxV62cuUZ_UBtBRLnu6mp2VR222RDq54qVWw=",
+    "price": 150900,
+    "rocket": false,
+    "src": "search:나우푸드 나이아신아마이드"
+   },
+   {
+    "name": "뉴트리코스트 나이아신아마이드 비타민 B3 500mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8204097737&itemId=16622658779&vendorItemId=89320367004&traceid=V0-153-ab65e6d911585283&requestid=20261222080123653254353713&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/54du5UKNvYIk4kls5xwqnaBLdsxJy_fA4XXyU03c0FdfUgy64cK4iDsIXHPr257TQG2zpdV6qdCt_jA7gGtCmFiBABbndRdh8WnBRfrft4VBj-4eIcZQfNV0Jszb6qqe1DK7PjKE53jdNeSgKKWzHU-BK8enLMZP_fMoEdpaR0y_5e_PH6wMWwBNVOqELhqru7QjczdqmlhMfMmuQtuUJFIM5froDGxVoJXgo0315SCWQx6ZuLu9Eb9bRSyJ39n3idfl6oENDXuS9KQxyO9kPeWzj-V6cjlr3UctZwtsUjJf-uhGvTKg33oLIFl_pzwTJfe1oUohpalczGKa9qN3k7jqIfG7LfKOj2LiXnr2sp6o3-ybfyDwvqZU7kPYbUWi9TZL64oga3IvcsVoN1ImCuimOatktUjRzWH4r47ApNkEJ8LBEbzfF1LYaFLbarSKwGy8U1mVPl1ShoHSjLq9h2pqbdFVFV3R1-9DnKokS-FrUDMthMkIOKFqlKN47LYKfYGZcRHHmBk3ZE2hmw-CbnxWcKifMww_4AGKhD34z2PuEd7jZZI6GlnW6sQ=",
+    "price": 71000,
+    "rocket": false,
+    "src": "search:비타민B3 나이아신아마이드"
+   },
+   {
+    "name": "나우푸드 나이아신아마이드 1000mg 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289191541&itemId=21946367210&vendorItemId=88994199476&traceid=V0-153-ddda6b6ae4976ff8&requestid=20261222080122742179185309&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/G_IK7DA3ULCEhyPpG5kE1BURqrmHQxnXhj0mo0sDkge6StF8WAC84Sc1zXxy7ugy5t2sbt9JVuCycPvDzIMQxy3ev_pnA4vud-utbXinratixKpSja_xFxkkHKEkRev13LImbkHH2dVe9t1IVk9zuvRKsXHth9T6RlvqUDrcCoMPqO_Gaq7V00RI5a4tpYQa0hIQD1RiL6yODI_f-_fsR308zxplI12ex0qWw-4Lr1M32hl8Tm4U2xlfrI9lDpR5GeoFcvEMxKw5of-A9oIwzJhEv7OMkiFT8lrgJkHPH8CKpzrhagZuNohsG6w3TEFf9IrQJoKiUytBk7oIEhOMzfbTjasOz8S8G1zrZARVXZItUtnrLUNIkL-K_rCcvWxrgK7Coy2B7SJUlebQtaw1OtAYP0KCv989eenRA7Y-fK-oBFttt1sSRdT3C10Da1yYIYNF3jur0wZBNii0PDtZchEca1LVtgZ7EP_0vwT_wNIO7n4x2ljhQVTgL9FNmKfGBWKOkowjURhhFJGQTgqsLRP0xstNkkSoQe15jC_4FdnGQXoW2Avv9j0=",
+    "price": 16550,
+    "rocket": false,
+    "src": "search:나우푸드 나이아신아마이드"
+   },
+   {
+    "name": "나우푸드 나이아신아마이드 1,000mg 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289191541&itemId=19633654338&vendorItemId=95907421136&traceid=V0-153-ddda6b6ae4976ff8&requestid=20261222080122742179185309&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/kUG9eFgKTLrOLkQHkYugAlwZmiVaHxBhAgqAD01YQwfIGXIYPa4lbQkQqOoiny_-BAMRh57KOMa0WbUtOc4sDfc-b0yTsXpOVTTYKrkc3oUOqlowTjN6AtMTxsrsN8vuqtfTBZnVTVefJPZF5lX3KkK1PKFDJ-gl1ZB_WjlQZuf7qGjuq43l48sF-j633E9Sg57Q2NbGx1WBbDBijkjcyzqcPQ-v095UN_aC0Sjh_CTm2doGVNI1jn_gQuXDphSTc9nGir4XAUGc7O27FpI_es8BzLQr5tm_eehL3nLng4jKbb28slK6xyU93QSS6nJRRAhLNZ7n28B2Bng7oahRb_xc8mHG6iQlmqCh7zck7umJfXBQHqLH5yoyPbw4Nb8E00bHg-QDp4oRbSM6q5UxglPghlW_HpcmUxhg91EvybafB8_FuCXNuw6j2LbMfUFDJ1BLwIBNtEZg9hJ0L17kOY-alZBn29WIxe0QCjnvAtOo6WgEZOvWzkL_yke9VyeAWczY-6LYLHBfMQgCwtT5MYxn2GPh7BddJjI8l7o4nO-3Q_5AFJouog==",
+    "price": 58900,
+    "rocket": false,
+    "src": "search:나우푸드 나이아신아마이드"
+   },
+   {
+    "name": "뉴트리코스트 나이아신아마이드 비타민 B3 500mg 캡슐, 240정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8204097737&itemId=20628337241&vendorItemId=89270353933&traceid=V0-153-ab65e6d911585283&clickBeacon=4b61cff0-fd92-11f1-be7a-92f69eab74bc%7E3&requestid=20261222080019630216411796&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/fkdIzxCxGmLw2OJGfkf1wDEvfPYU7o7_RK0mbJiRgfoTZa16sOX536kEX4ifzO-pWczNASH3zZDv-vpCzP4ZRrnPs4_YspCkfgYevR8gcO3GA1TFdX4REfYkzU-XwGaz8gIywWEi4L-JWWvp68b9F22pTDAYyGyXlUUm_wNfLJezLfYICupYzYLRXUAyGlaU1_WxDZUJENEw6-W6s_Cv25vuR3WiQe1QbyOV8OZmEySbRyVGtmsmmWM96DNqjxGpSwXLezUx_pOMJpbgRrBQUJDxNfKuv5G9ZZMNB6EfN5CIqBvOFSqCpeh8TPwgXqF9DTazYrR1n3ZBjkBd4Ulf5k2asOAUC7qLk91QnX8eOkWKDpM31D2hpa1on2S7Tg2NhlD5KXNhCNhURoh_HFFmUyMSrFPDvl9WhqY7AV6OOS8yOua9Vzsk3acf4pJJtSdA4w8EsJMkOFKrrdnrYxm-yCBxTgObV91Y6NQj2HLkAHIi0OqNVORxfwxC3mYoMldjOErFeiSH3X8dKzSrAdJN0L3WftpVb0ZggtZqkUBvPQ==",
+    "price": 51800,
+    "rocket": false,
+    "src": "search:나이아신아마이드 500mg 영양제"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "나이아신아마이드",
+   "하루 1~2g"
+  ],
+  "rule": {
+   "queries": [
+    "나우푸드 나이아신아마이드",
+    "비타민B3 나이아신아마이드",
+    "나이아신아마이드 500mg 영양제"
+   ],
+   "all": [],
+   "any": [
+    "나이아신아마이드|나이아신 아마이드|니코틴아마이드"
+   ],
+   "not": "크림|세럼|비누|토너|앰플|마스크|트라넥사믹|복합|B 컴플렉스|B-50|B50"
+  }
  }
 }
