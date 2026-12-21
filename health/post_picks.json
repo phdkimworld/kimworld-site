@@ -23251,5 +23251,85 @@
    "any": [],
    "not": "강아지|반려|고양이|펫|어린이|키즈|임산부|스프레이|오일|입욕|바스|크림|아연|칼슘|비타민D"
   }
+ },
+ "immune-age-worry-glutathione-6mo-story": {
+  "title": "나이 들며 면역이 걱정될 때: 글루타치온 고르는 기준",
+  "point": "미국 54명 6개월 연구에서 쓴 글루타치온 하루 250mg·1,000mg 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "글루타치온이 주성분인 먹는 제품(환원형)",
+    "rx": "글루타[치티]온|Glutathione"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "글루타치온 하루 250mg 또는 1,000mg, 6개월 (미국 54명)",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "글루타치온 500mg 60캡슐 고함량 슈퍼 L- Glutathione 환원형 허바 캐나다, 60캡슐, 6병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6890602014&itemId=15525274659&vendorItemId=90765588245&traceid=V0-153-22038e73e01ab267&clickBeacon=737e46e0-fce2-11f1-a77f-18a85cb92996%7E3&requestid=20261221110135484108260378&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/VAMmzPAXp1Qljsb5VPTEPQm9Bi970b2BqnhI4QoX8Gm6GndPkEYZiemIOdwZgSNZMTLsnYfnezWIpi0rYtWpqHOyfp2dNMpN1gLkDK066g9EKRvs8WtiN4x_n0iNGF45Wq1R5DpWszhv7NZ7Fgia-oi7pzB9JTcXaSl9UG4FQLMugo-F0LySzwyEuHHPQVZxJQ2uq33OyEsWkxwaHvu94krOE86PIi109bBFXRdirnQEylLkPOjEjjISJil0FevjYxg19yi2eqVLfT1J6MNCrqZ5MshjraYMKNEuL1YZ9x9hkCCbG-7Z0eRtQK_eN-hBALLoSMiQVx4T61UjwzufxzDsVkaWPaT-dkuKSsUXRcMdMwivS7pmZ8BM8p_12MPMPpWqqd9LeN1OB9E6UL2KiK9ea8T25c_sVNvGgXjehCm8TKeGyhGF-P71lqyby2rQgIyxovzpzqwx1wX3zjgyk-c2irHdbdOFcBHRbIV9ZOo2TLWQApjGgqCPOUwQgxpWg_BiJLg-Zzhncxqy3Kb5Rjo-_U78xGZehmWefi2phw==",
+    "price": 121000,
+    "rocket": false,
+    "src": "search:글루타치온 500mg 캡슐"
+   },
+   {
+    "name": "저스트글로우 퓨어 L-글루타치온 500mg, 1개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7842485278&itemId=24639720174&vendorItemId=91410312614&traceid=V0-153-bbcb85a27399119e&clickBeacon=737e46e0-fce2-11f1-b65a-d17a34583f30%7E3&requestid=20261221110135484108260378&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/Fl2swgeUXt_QMmInFk6B5JI0c_XXO5TCA3uaqePz6MldkTc8hR00egrEGJHgneCMbYAEFh95AxxEI2qkvMQjkQQC79oWDEHXmu73lmOuhvNBaDuzx30sqoHC60ARXXC8u2v3U2gjNmUK1UKFTDSGc5uhFJjoLTlLgHlXqzW8Z9RieZA_O8Jj0t8hMynlq2zts3wwRVSZJzyn844Q6qZOCseoh6EKD1h9w8bozJK9BWAegJLsbTQ6Cm5oYHbWM3YG2CZpeKtGItf8VHokx-0OBeO6bIG9ZkOYp7TTfDdosT8g4SDYFQkjsueYFRpGcQgYT-gesr1r0G3-XqRipcxm7rNXJRyDWnb_pF6fwQljt-DT5XmB-NmYOKEUOG-PdkbMfudx0Yao7GzfVrZFuGe31gAEboJ1OxVlZJTnYzm8yVthFF9peWQ3GWN0m6nKMbO97nvZeJMQlKmq8FIns-BpSorwjVl_uZ7_pgcrKvYW0lCbPcTz5V-Lo4EHdkK8A6oNWrdqtXL6g5tRxBEinKZR5hmzHfSAuD_7tCCxY_LKSec=",
+    "price": 39060,
+    "rocket": false,
+    "src": "search:글루타치온 500mg 캡슐"
+   },
+   {
+    "name": "나우푸드 글루타티온 250mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=265380104&itemId=831918537&vendorItemId=5118210855&traceid=V0-153-bdcba5f5f2e8a317&requestid=20261221110133289053914014&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/CPbvbnSI7B21t02sCBRdklONi9Rc6NiSfpvGtgqSCulJA-X50p0Oy1l6CRljJWewOHoVeixoFgl9X-AnKDOUuFRUk4FIsZI7BYKJ1_QQmeyfCXcoXI0Fe7vcER4hSfFELRAMYKb97wEdC36ylxNd0IMEZ_X8f1ot8oxdkE9HFKePkrUsHE0wMc1r7cjcKZQAvGo_QPIEHcmv_yzqukBuW8A0z0iYlZU_plghSokxLK4-doppUPSTs9Y98vacQBHxg135vhkeV-srqLoMFIhh0x1YF0Ln3m7_CT35Klxc4H4OrRkObb4NRffZBrwKdkqIArbV7WM3CvHZiQSryEHSDzxyOmy9NPncESwy9T78KZIFdWEP9A48Jr5sa0TxLFRzOsKYvCr1L1KmBPiihgwQmBDK82SKFDW50jk1eTRVx5OjLHgu03CPDzkn5kj91dsT0drPtEwkBvPGyy4P7KXO_QE1yWyzv96yhoVqb_YxiwUGafSoE-7QYZUeofMGosE4-8Uk8FcVsapCj7fnnEaEArsRZrDoGe6NLmfqojgBgR2wVnSy-LovrRU=",
+    "price": 15950,
+    "rocket": false,
+    "src": "search:나우푸드 글루타치온"
+   },
+   {
+    "name": "뉴트리코스트 글루타치온 500mg 240캡슐, 240회분, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1638544583&itemId=25322039091&vendorItemId=84131433181&traceid=V0-153-ec9ef1e7a2073cec&clickBeacon=737e46e0-fce2-11f1-a0bd-4c0964b2862e%7E3&requestid=20261221110135484108260378&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/89yJz9Nppvtko4B183Vi1j_WotsFpW4os1o93Lf3QJqyAlzpCeOUTfJK1h5nsqS6Zv12q2pEHofC5mXVgVxHBAfbS0vI_NM0-dImKiqHSC6ys6rPOkcvAfNPyXCEQn3zawrFURue0W4NhzJzsxY9_qg51pkqG2euxgnQNKGKHofO209hRBZXJuoz5OQ6ZI2DDzGfLMsFelM3TejIq3KwUxJCo586JIsZ0tH6jDGrTudVe7FH1YjfKOgJqmaDWpWW-t3sxZL-CWXMeZlbSQ7Uah1c0915VTCN6BWAViXg0_jccL7QC_B_bMtdkbjrXK2TQ50hg-yGC_cfV1XbpXTkBWv4QkN2-E5mIQ0FjDLR3VNZMQjpe0WdJ4_8nei8ljh-na0X8qPnVCc5fuKTLbqv_rYN44XUoqcsDgKkSv66qkuosLvyNlquhz-sE88sT4MxLK-sfqhD6HiWnPUWmGEM5U9_uM4cadJH7L6PTma1lM4BeRihvyQC76rySshnGOItXV1--AuFkw8OMlIIXjQK6O2W7s6NdqaM5DJEOVxxvJE=",
+    "price": 59900,
+    "rocket": false,
+    "src": "search:글루타치온 500mg 캡슐"
+   },
+   {
+    "name": "마이라이프 내추럴스 Reduced L-글루타치온 500 mg 원어데이, 2개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8203708135&itemId=29092612379&vendorItemId=96018039539&traceid=V0-153-8e0163e777e031fc&clickBeacon=722f7fc0-fce2-11f1-add0-708476409525%7E3&requestid=20261221110133289053914014&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/C1kjeVivBMzvUpOuC1obtrFwV2DoOuyqhAOzVEu4S8Hdh76JOsYy91rn2K76moOO3h7AQ68y46IzXtWdGrHcA0DzX95qPNPEDF3zwZzadPtS0jxirbN8EnFrrbjD_57S0gI-umhMZA6nL1nvc3OAntRMQg4N9I2uKtRVRl7mVvuCi6871PacE21ki6MTYOhFjnC4o8JqUQCg7oih_z-M64qSf18Kdc4ivLe5pjswV_jiP7CLQJSutrMMpZLferqq7JHP8kQRzwLjtROoCy1nbW1XYKauujhvr8SCIbKPA7UhXkFn2Il6B5Ba1jnnVw79CFK2THuxDsC3CH_-JGUpU8C34nUhOsnHv5-YGvlqw4ZtP1X1GHJL4ipiF_nNe9u2yqqryoZ3HhM4KnaVj1psNDk9waZq1D_oGRq7GvBXfCi62WTyDY49OwTXB11tCSqZE1oOj3N0U--4CsuW5qIWWIaWCzm14_Y_h1xUB5VxfDLIzHArbcerT3suVLTrxQHKIobZnYvuQZG5fivIMme0wEaa8RsPpxgTVnhGs0PQXPQ=",
+    "price": 59900,
+    "rocket": false,
+    "src": "search:나우푸드 글루타치온"
+   },
+   {
+    "name": "재로우 글루타티온 리듀스드 인트라셀룰러 안티옥시던트 500mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1977823747&itemId=65817914&vendorItemId=3104854826&traceid=V0-153-165a76dfe59cbd09&requestid=20261221110135084291141314&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/cWSMc9VZ2ba7Wb_GceJ5TF2N7BNF-FMoiGAKziRGA0IAIYsgOyhGyRI5gTZPeGCM_e1B9f9cBu_hwUMpTWRAUs1cccZKuCEALafSgbcI8wzFdHb0Q5d0CpqhD6ezXGjorF9XO4KRGu4UB_2RJtwjCIBjjAtybnMgCtSk1o379zC06BRgBnrLhZs4KWC8nCixEQhgAKLlvtSHKMcEiuPRyPeraRTnygISL2HKyJaL6H_L2lWj8M35Ol1Wsn4G2FsepW4iTPNinjLcpigs0RHFxgQhY1W3iYW5Gkm7ZJD7O89-UCFp-ROO-TuUbEJc5nhPks7QXN7MhaRhSFJr9y2_Dxri1TguugyP4mBYuzWOES_zaD19mi-lSrPe8hVdp8bKoJYLqSOS8zZKhtJ_XsG_D8r77mFAc3sm0X9GsXUoWZFkeAT_Fr-VMnr_YdKGfkIKdC-duFbH17c3yh5MTKSr08sWwb2q6jIflxr_hf2pmgCCEM3OiILMSZ-rhH3EIldvoyEsmnEiJd1MpMgMdqt1DSEDdpFTZZ0wEtYhnSUwFa8R7ODPbaSCmwmrR7Y=",
+    "price": 32500,
+    "rocket": false,
+    "src": "search:재로우 글루타치온"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "나이 들며 면역 걱정",
+   "글루타치온 하루 250~1,000mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "글루타[치티]온|Glutathione"
+   ],
+   "not": "필름|크림|세럼|앰플|마스크|비누|주사|어린이|키즈|강아지|반려|젤리|스틱|멀티|패치|토너|로션|콜라겐|효모|오렌지|비타민C|밀크 ?씨슬|NAC|시스테인|아세틸|알파리포산|가루|분말|식약처|자주가게|직구"
+  }
  }
 }
