@@ -24301,5 +24301,69 @@
    ],
    "not": "칼륨|칼슘|아연|비타민|오메가|멀티|글리시네이트|리시네이트|산화|CoQ10|아르기닌"
   }
+ },
+ "htn-stage1-worse-fear-quercetin-28d-story": {
+  "title": "고혈압 1기 걱정, 케르세틴 고를 때 기준",
+  "point": "연구는 케르세틴을 하루 730mg, 28일 먹게 했습니다",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "케르세틴 단일",
+    "rx": "케르세틴|퀘르세틴|퀘세틴"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "하루 730mg",
+    "rx": "[0-9.,]+ ?(mg|g)"
+   }
+  ],
+  "items": [
+   {
+    "name": "엠알엠 퀘르세틴 500mg 글루텐 프리 베지테리안 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5695995017&itemId=1531384&vendorItemId=3212194965&traceid=V0-153-6fe19c08e0fd9795&requestid=20261221225115768156586746&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/sKoyx7-5q9d9tKzlsGd-iLma47W6kZ-smS-DrZNL76yoV_2aLf0LcuhxfEc13EgUzMrd76nTRB_3MWx-VqeUeAH9_8dxrWKZA1KM9CCdvWTf5dHc1UR3dLR3ferDMczvuhQ6bYUNTUTkit8lA8A-X8L60VVqLTZ9gvwX-zr1tFPS3TNWchazEx1SuDoh8p7GVGLY2-pw7uip9GTa_H0BgVaI6-pWDUV-qtnTqgI-zAuoPPltKS37pwYyGgvqLd8UGStBbIx0zwJog57cRtbmkOaKzwS5rU6-8bPl97qJ0t7GZerzQg9O3dZyVVhnDo1X_XXPH9A5INawv4Hxh7AU7YKlVO856NYOaxdpgACCQC21dvRDRML00QqiNSxGrMbpJQalXzKUixRhlNiJ8lRaTShiXcWg4UmojxVHn1PALrJ8jnPQ31iTfUkIAsInhhvsNllnvVhvLBQxQ9DFVgdFmyUaL47AnZ7zMMu01F9sPiAwtJ2XSI4ur77aHtMzXdKPlxuHD_MHWdVXTEMU8akjeysBt2adob2s_SQYqEiYamN-9eKd4eYJ99H4KQ==",
+    "price": 19980,
+    "rocket": false,
+    "src": "search:퀘르세틴 500mg"
+   },
+   {
+    "name": "나우푸드 퀘세틴 500mg 베지 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7028484515&itemId=17336945848&vendorItemId=88994199250&traceid=V0-153-55217d40e2234f23&requestid=20261221225116314039190547&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/gCsbao2PEKUwQATSgAIg1muCleHrV2826TpnPeMFrwAOJ_Etw-qBWbuWuNbnVCv5YmQh7z9ytmVb9-S2-yG3NGN9wFOmkQnI4bnry_4lnsiuS8MAH1C41LjVO-g5-9FRLTyXnVHgEg93IPKGpvF2ItjnB4z6xu_M2HPmiL1z5PDlhMh0WJGoJDjebmvXnEVVh7ojaygPNW6Wzc2Thq_tHBQKG1yz63Jpv84h_RMuvVbb9kGWy_XqsLXeubePOffnn4dH8FMw1-mJw1DfimCjbKZPrFy9LhuS1BSD5L_wbyOjbMwl3K7Lq04u7YW12OLjYvciVGJ5EG3M_Xyzyf4IMt6rww69EAmueijj_oZ5P_G4RxJx3JYnrlhdGOY-DUkJ78Wpd-y2_DJLLZxtUpX3ckyI_u1XmF-Vd2T-E9y5akrsM-_GdzcBGz8PB6UANYuQNcvhX_DGyhE7ow9GqfNdHzoNPK7cecelmerZ09kob34E1c3QHvSiELkhEG1ugUJGGr49H_cFqaYPyjM6c-Lle2cBHR5U9RA8lbAE3k3gqHKJFS0VdVJf2LE1CLI=",
+    "price": 30520,
+    "rocket": false,
+    "src": "search:나우푸드 케르세틴"
+   },
+   {
+    "name": "비타매틱 퀘르세틴 500mg, 식물성 캡슐 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6356101518&itemId=29176391569&vendorItemId=96097703574&traceid=V0-153-e9934bb0c4ac0d5a&requestid=20261221225115768156586746&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/KB92c1pnuBpWxiuOKMqNgTN5yEkYzd747Wl8yl5_1xM1oe5hEFknE0Wm-nklBB5_AViwojmRACMitW4T_jrvaa8slku-Oglng-Q74bJhQyzTXMV_ZWiR3yaglrwEup4gLEX7WbJ7yJ8IlqXwLUkJE6O4NyDYRoFyxarRUiNoAs6oOGNCfMx1k-4TRulJymE2jBrP7Z8JhSHscJA4TGpMmSpqyncoZhxoaZB5D87Ef_RJvnSE9hx_BPRK96dG2iWe7uxQTS6kztG6gxhe06v38gzE_vNFdb-x5WdqwWbVS4Xxl3VqrpgegbHFWNLadixJBya7TTZrRD2WAlmIFwtcyW3oL17OkVE2mjbqBtWGtJyUrI_C8sFdVE6QBuKUhfjzXPRNgNI78Cv0wkXQ43ggA5jHJyMOMloKAU9ggLnVDZelv7uH2T3HjBOyPnOlh3u9uIpf_0ghUQyN5nk2Mz9o6hpvkhwPEo01YyEhMoI7zMG6BEMDoe3kcyut4BSc_-57vZNIg_IiX25UFg4T8DwgG3A7ha7_weH6gFkOD2XaSQlg9t9-FIAFds4sFB_3",
+    "price": 42420,
+    "rocket": false,
+    "src": "search:퀘르세틴 500mg"
+   },
+   {
+    "name": "재로우 케르세틴 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7500184452&itemId=1087782&vendorItemId=3179554305&traceid=V0-153-4f7dea13b7db6bbb&requestid=20261221225218348152526324&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/sdqZnEX8EiLQviQCsbGTv5zlJOAfO5SOQV5MaYuT4Zpc7m4dHl2RTNuGOXp-5VuPj5Z_ykIEQJ2rh3kniVqQGB4QQKDKPv-j9RRahccBQcnWSgqVJkPpd58Oolq4rVB2l-LGnHKZqBiEeDopkeoNLaEIE_MyYfe3rhMf-KZlqfX3v_t76y3ori6uphIT48qYSMcCO-MzKDdg1TbGPHn0TMbDWzOkc0jCdp6-GqKEQmOmcsQYTxVN6DeCik_ppYUcGdofFH1RTgazjBUGGiNwF_ITS9EPiG-LtIf00Ckz91Sf1YiWUxG0s0KygFFtDwENVVEP2iDdlUPlHNvLdhbSaFDMIxoJbYV2p6ucKa-yte99mWnY1zp2l5e-DDeigyo4ibC-_xBQT3YesAatD4W-BkSLIw75tXZo0tVRwPqEnOo-V1_oL9VsrOX11_vHiUoiVeNsHyJop2YuTTacVpjHNDe6K92a2v008NlAnOw6zPSM5EH-N0ZpNLE1JYfwIhWOmaWthwK3itPwjD1d6i9ezYRakuy9ilGJ_CKEiNOa8jqJuYWEiE3u8HU=",
+    "price": 57480,
+    "rocket": false,
+    "src": "search:재로우 퀘르세틴"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "고혈압 1기 28일 연구",
+   "케르세틴 하루 730mg"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "케르세틴|퀘르세틴|퀘세틴"
+   ],
+   "not": "브로멜라인|애스터|에스터|비타민|커큐민|프테로|파파인|칼륨|코큐텐|메리바|피토"
+  }
  }
 }
