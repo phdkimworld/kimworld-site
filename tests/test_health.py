@@ -22,6 +22,7 @@ def main() -> int:
     test_app_install()
     test_go_short_links()
     test_fb_stats()
+    test_fb_daily()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -260,6 +261,22 @@ def test_fb_stats():
     assert fbh.pick_stats(done, {}, now, n=1) == ["a"]
     # 12-20 운영자 "다른 소스랑 동일하게": 페이스북 전용 칸 없음, 키워드 성적 플랫폼 버튼만
     assert "fb_stats.json" not in hb.ADMIN_HTML and "페이스북 페이지" not in hb.ADMIN_HTML and "'페이스북'];" in hb.ADMIN_HTML
+
+
+def test_fb_daily():
+    """12-23 페이스북 하루 1편: 20~72시간 된 글 중 조회 많은 것, 링크 없는 짧은 글, 같은 한국 날짜엔 한 번."""
+    import fb_health as fbh
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 24, 3, 0, tzinfo=timezone.utc)
+    b = ["원글", "원리", "연구", "한계\n통 뒷면에서 보세요.\n상의하세요.\n\n이 글의 기준을 정리하면 이렇습니다.\n· 원재료: 가", "제품 목록: https://health.drkimworld.com/p/a/"]
+    th = [{"slug": s, "at": at, "body": b} for s, at in (("a", "2026-12-23T01:00+00:00"), ("b", "2026-12-23T03:00+00:00"), ("new", "2026-12-24T02:00+00:00"), ("old", "2026-12-20T01:00+00:00"))]
+    v = {"a": 10, "b": 500, "new": 9999, "old": 9999}
+    assert fbh.pick_daily(th, {}, v, now)["slug"] == "b"
+    assert fbh.pick_daily(th, {"b": {"day": "2026-12-23"}}, v, now)["slug"] == "a"
+    assert fbh.pick_daily(th, {"b": {"day": "2026-12-24"}}, v, now) is None
+    t = fbh.fb_short(th[0])
+    assert "http" not in t and "이 글의 기준" not in t and "통 뒷면" not in t and "쿠팡 파트너스" in t and t.startswith("원글\n\n연구\n\n한계\n상의하세요.")
+
 
 if __name__ == "__main__":
     sys.exit(main())

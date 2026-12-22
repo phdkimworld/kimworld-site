@@ -7,7 +7,7 @@
   python scripts/fb_health.py unhide          hide 로 숨긴 글을 되돌림
   python scripts/fb_health.py refresh         이미 올린 글 본문을 지금 규칙(기준 칸 어긋난 줄 빼기)으로 고쳐 씀
   python scripts/fb_health.py cross           건강월드 Threads 글(social/threads_health/posted.json)을 본문 그대로 페이지에 올림
-                                              (START 이후 글만, 한 번에 3편까지, 기록 social/facebook_health/posted.json)
+                                              (12-23부터 하루 1편, 조회 많은 글을 짧게, 기록 social/facebook_health/posted.json)
 
 비밀값 FB_PAGE_ID·FB_PAGE_TOKEN(값 출력 금지). 결과는 'FBH:' 한 줄 JSON과 ::notice:: 주석.
 """
@@ -28,10 +28,14 @@ D = ROOT / "social" / "facebook_health"
 TH_POSTED = ROOT / "social" / "threads_health" / "posted.json"
 FB_POSTED = D / "posted.json"
 HIDDEN = D / "hidden.json"
-# 이 시각(UTC) 이후 Threads 에 올라간 건강월드 글부터 페이스북에도 올린다(12-06 운영자 지시 직후 글부터).
-# 12-17 운영자 "고민 질병 위주 포맷으로 다른 플랫폼도 다시 재개": 멈춘 동안(12-14~17) 쌓인 옛 성분 중심 글은 건너뛰고 고민형 글(12-17 02시 UTC 뒤)부터 — 블로거와 같음
-START = "2026-12-17T02:00"
-PER_RUN = 3
+# 12-23 운영자 "흥행 채널 성공공식 배워 반영"·"결과 나오면 알아서 반영해": Threads 복사(하루 20편 안팎, 글당 조회 약 2) → 하루 1편.
+#   올린 지 MIN_AGE_H~MAX_AGE_H 시간 된 Threads 글 중 조회가 가장 많은 것을, 그림 1장 + 원글·연구 답글·안전 문장으로 짧게. 본문에 링크 없음(건강몰 주소는 페이지 소개).
+#   14일 뒤(2027-01-06) 글당 조회·팔로워·몰 방문으로 다시 본다.
+PER_DAY = 1
+MIN_AGE_H, MAX_AGE_H = 20, 72
+REVIEW = ROOT / "social" / "llm" / "threads_health" / "review.json"
+OG = ROOT / "health" / "og"
+FB_TAIL = "고르는 기준은 페이지 소개에 있는 김박사 건강몰에 정리해 두었습니다. 건강몰은 쿠팡 파트너스 활동으로 수수료를 제공받습니다."
 SITE = "https://health.drkimworld.com"
 PROFILE = {
     "about": "영양제, 고르기 전에 확인할 것만. 연구 숫자와 통 뒷면 기준으로 고르는 법을 전합니다.",
@@ -121,7 +125,7 @@ def all_posts(tok, pid):
 
 def read(tok, pid):
     res = {}
-    for fields in ("name,about,website,category,followers_count,fan_count,link", "name,about,website,category,link", "name"):
+    for fields in ("name,about,website,category,followers_count,fan_count,link,is_published", "name,about,website,category,followers_count,fan_count,link", "name,about,website,category,link", "name"):
         try:
             res["page"] = call("GET", pid, {"fields": fields}, tok)
             break
@@ -134,7 +138,7 @@ def read(tok, pid):
         res["posts_error"] = str(e)
     print("FBH:" + json.dumps(res, ensure_ascii=False))
     pg = res.get("page", {})
-    print(f"::notice::페이지 이름 '{pg.get('name')}' · 웹사이트 {pg.get('website')} · 게시물 {res.get('posts')}")
+    print(f"::notice::페이지 이름 '{pg.get('name')}' · 웹사이트 {pg.get('website')} · 공개 {pg.get('is_published')} · 팔로워 {pg.get('followers_count')} · 게시물 {res.get('posts')}")
     return 0
 
 
@@ -231,19 +235,49 @@ def fb_text(entry):
     return "\n".join(keep).replace("utm_source=threads", "utm_source=facebook")
 
 
+def fb_short(entry):
+    """하루 1편용 짧은 글: 원글 + 연구 답글(두 번째) + 안전 문장 + 건강몰 안내(대가성 표시). 링크 없음. 고민형(답글 3개)이 아니면 ''."""
+    parts = [p.strip() for p in (entry.get("body") or []) if str(p).strip()] if isinstance(entry.get("body"), list) else []
+    if len(parts) != 5 or "http" not in parts[4]:  # 원글 + 답글 3개 + 링크 칸
+        return ""
+    safe = [l for l in parts[3].split("\n\n이 글의 기준")[0].split("\n") if "http" not in l and not l.startswith("통 뒷면")]
+    txt = "\n\n".join([parts[0], parts[2], "\n".join(safe), FB_TAIL])
+    return "" if "http" in txt else txt
+
+
+def pick_daily(th, done, views, now):
+    """오늘(KST) 아직 안 올렸으면 MIN_AGE_H~MAX_AGE_H 시간 된 글 중 조회가 가장 많은 것 하나."""
+    day = (now + timedelta(hours=9)).date().isoformat()
+    if sum(1 for v in done.values() if v.get("day") == day) >= PER_DAY:
+        return None
+    c = []
+    for e in th:
+        if not e.get("slug") or not e.get("at") or e["slug"] in done or e.get("deleted") or not fb_short(e):
+            continue
+        age = (now - datetime.fromisoformat(e["at"].replace("Z", "+00:00"))).total_seconds() / 3600
+        if MIN_AGE_H <= age <= MAX_AGE_H:
+            c.append(e)
+    return max(c, key=lambda e: views.get(e["slug"], 0)) if c else None
+
+
 def cross(tok, pid):
     th = load(TH_POSTED, [])
     th = th if isinstance(th, list) else list(th.values())
     done = load(FB_POSTED, {})
-    todo = [e for e in th if e.get("slug") and e.get("at", "") >= START and e["slug"] not in done and e.get("body")]
+    now = datetime.now(timezone.utc)
+    views = {r.get("slug"): r.get("views") or 0 for r in load(REVIEW, {}).get("posts", [])}
+    e = pick_daily(th, done, views, now)
+    todo = [e] if e else []
     n, fail = 0, []
-    for e in todo[:PER_RUN]:
-        msg = fb_text(e)
-        if not msg:
-            continue
+    for e in todo:
+        msg, img = fb_short(e), OG / f"b-{e['slug']}.png"
         try:
-            r = call("POST", f"{pid}/feed", {"message": msg}, tok)
-            done[e["slug"]] = {"fb_id": r.get("id"), "at": e.get("at")}
+            if img.exists():
+                body, ct = multipart({"message": msg}, "source", img)
+                r = call("POST", f"{pid}/photos", {}, tok, body=body, ctype=ct)
+            else:
+                r = call("POST", f"{pid}/feed", {"message": msg}, tok)
+            done[e["slug"]] = {"fb_id": r.get("post_id") or r.get("id"), "at": e.get("at"), "day": (now + timedelta(hours=9)).date().isoformat()}
             n += 1
             print(f"::notice::페이스북 게시 {e['slug']}")
         except FbError as ex:

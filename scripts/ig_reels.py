@@ -54,11 +54,14 @@ def caption(m):
             tags.append(t)
     # 12-03 운영자 "쇼츠나 릴스처럼 링크 안 눌리는 경우엔 바이오 링크로 유도하고 거기서 뭘 검색해야 방금 본 케이스를 찾을 수 있는지 안내":
     # meta 의 find(찾는 말)·find_title(그 맞춤 페이지 제목) → '프로필 링크 → 맨 위 찾기에 ○○ → △△'
+    # 12-23 흥행 릴스 조사: 정리표 영상은 첫 줄 저장 안내 + 표 내용을 글로(meta 의 reel_lines), 프로필 안내는 뒤로
+    rl = [str(l).strip() for l in m.get("reel_lines") or [] if str(l).strip()]
+    head = ["저장해 두고 통 뒷면과 비교해 보세요.", "", title, *("· " + l for l in rl), ""] if rl else [title, ""]
     if m.get("find"):
-        lines = [title, "", f"영상에서 말씀드린 기준에 맞는 제품: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색"
+        lines = [*head, f"영상에서 말씀드린 기준에 맞는 제품: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색"
                  + (f" → '{m['find_title']}'" if m.get("find_title") else ""), "찾기 어려우신 분들을 위해 기준에 맞는 제품만 한 페이지에 정리해 두었습니다."]
     else:
-        lines = [title, "", "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
+        lines = [*head, "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
     if notes:
         lines += [""] + notes
     lines += ["", " ".join("#" + t for t in tags[:5])]

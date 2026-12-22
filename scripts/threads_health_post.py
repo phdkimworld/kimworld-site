@@ -282,7 +282,8 @@ def main():
     parts = [p.strip() for p in (x.get("reply") or "").split("\n===\n") if p.strip()]
     if re.search(r"https?://", x["text"]) or any(re.search(r"https?://", p) for p in parts[:-1]) or \
        any(not LINK_OK.match(u) for u in re.findall(r"https?://\S+", parts[-1] if parts else "")) or len(x["text"]) > 500 or any(len(p) > 500 for p in parts) or \
-       len(x["text"]) > 110 or len(x["text"].splitlines()) > 3 or len(parts) > (4 if x.get("kind") == "story" else 2) or (x.get("kind") == "story" and (len(parts) not in (3, 4) or not re.search(r"https?://", parts[-1]))) or SIG in x["text"]:
+       len(x["text"]) > (170 if len(x["text"].splitlines()) == 3 else 110) or len(x["text"].splitlines()) > 3 or len(parts) > (4 if x.get("kind") == "story" else 2) or (x.get("kind") == "story" and (len(parts) not in (3, 4) or not re.search(r"https?://", parts[-1]))) or SIG in x["text"]:
+        # 12-23 운영자 "흥행 채널 성공공식 배워 반영": 원글 셋째 줄(원글만 읽어도 얻는 정보 하나) 시험 — 3줄이면 170자까지, 2줄은 110자 그대로
         # 12-20 운영자 "2번 타래는 tmi인거 같아 그냥 3번으로 가도 될듯": 고민형 story 는 이어지는 글 3개(원리·역할 → 연구 → 한계·기준·링크)도 허용
         # 11-30 운영자 "각 타래가 각 파트가 되도록": story 는 원글(발단)+이어지는 글 4개(전개·위기·절정·결말), 결말 끝에 링크 필수
         # 11-30 Threads 25개 점검(제미나이): 3줄·100자 이하 원글 중앙값 136뷰 vs 그보다 긴 글 38뷰, 4~6단 자기 답글은 몰 링크 전 이탈 → 원글 110자·3줄, 답글 2개까지
