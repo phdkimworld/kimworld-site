@@ -23,6 +23,7 @@ def main() -> int:
     test_go_short_links()
     test_fb_stats()
     test_fb_daily()
+    test_reel_caption()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -261,6 +262,18 @@ def test_fb_stats():
     assert fbh.pick_stats(done, {}, now, n=1) == ["a"]
     # 12-20 운영자 "다른 소스랑 동일하게": 페이스북 전용 칸 없음, 키워드 성적 플랫폼 버튼만
     assert "fb_stats.json" not in hb.ADMIN_HTML and "페이스북 페이지" not in hb.ADMIN_HTML and "'페이스북'];" in hb.ADMIN_HTML
+
+
+def test_reel_caption():
+    """12-23 릴스 캡션: 첫 줄 대가성 표시, 정리표 영상은 표 내용을 글로."""
+    import re as _re
+    src = (Path(__file__).resolve().parent.parent / "scripts" / "ig_reels.py").read_text()
+    ns = {"re": _re}
+    exec(src[src.index("def caption(m):"):src.index("def main():")], ns)
+    a = ns["caption"]({"title": "제목 #Shorts", "reel_lines": ["가: 하루 3g"], "tags": ["영양제"]})
+    b = ns["caption"]({"title": "제목 #Shorts", "find": "마그네슘"})
+    assert a.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" in a and "· 가: 하루 3g" in a and "제목\n" in a
+    assert b.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" not in b and "'마그네슘' 검색" in b
 
 
 def test_fb_daily():

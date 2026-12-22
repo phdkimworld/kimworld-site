@@ -57,6 +57,8 @@ def caption(m):
     # 12-23 흥행 릴스 조사: 정리표 영상은 첫 줄 저장 안내 + 표 내용을 글로(meta 의 reel_lines), 프로필 안내는 뒤로
     rl = [str(l).strip() for l in m.get("reel_lines") or [] if str(l).strip()]
     head = ["저장해 두고 통 뒷면과 비교해 보세요.", "", title, *("· " + l for l in rl), ""] if rl else [title, ""]
+    # 12-23 독립 검증: 릴스 캡션에 대가성 표시가 없었음 → 항상 첫 줄
+    head = ["[광고] 쿠팡 파트너스 활동으로 일정액의 수수료를 제공받습니다.", "", *head]
     if m.get("find"):
         lines = [*head, f"영상에서 말씀드린 기준에 맞는 제품: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색"
                  + (f" → '{m['find_title']}'" if m.get("find_title") else ""), "찾기 어려우신 분들을 위해 기준에 맞는 제품만 한 페이지에 정리해 두었습니다."]
