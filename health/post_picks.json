@@ -25563,6 +25563,14 @@
     "price": 7270,
     "rocket": false,
     "src": "search:아마씨 가루"
+   },
+   {
+    "name": "특별한효과 Bob's Red Mill 유기농 아마씨 통분말 453g(1lb) 곧일시품절됩니다",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8444352977&itemId=24911881097&vendorItemId=96201239157&traceid=V0-153-fb239d1f7c5ecfc8&requestid=20261222204200803279330471&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/NlVDyVsJa1qrFGz4NlodoNJCSR79yQpNNzY9cHI-8zA5PIaX40fCRdPjQJZjO7y9H6yEdXAsc4D3YVv1oKxy1HrtDUDY-Ybd2GnQV8-JRhSLh7C2A5IDwjZMPvrsp-sBKKhzO7SFUET9OrPk4hlTBEI3mG7BSnAjZl_KeliSwL2XFnhkEBe89N-dvi_yy0DgO65kR7MeeVDJ-RDHbod5dfNw7TfKBRoEsNCZBPYsdUg2KeRoAFfeUroDtOG_UbFGVC1bcqp70MpL0JRHvQjUNa23cPAxD1sbvZ5Ma58zev0bvDipipDIqMYzk9UgaBUPVzQq04u8uuGG4lgkq08r_v2y5qvROz2u6nNWAI2DQo1Mpc1kaqvVOyD79c9jmxMdrSRK2X3DEikbkW-qSvDjSD4ZDcvnX5JCFAg0xlxthD0JNfpZTeH4CoZzXZRRp14U1vO47Kq8ADRrFIUHyV4jBip94Tz1TZz4m0HUbGV22dGcqRt3LxmZ6Q5aFyXD7JfK-r6sxDKCWVBaUZCMrdeVFZU73_MROmM3fQ7jDcW6UbZr5Krg6SizBCE=",
+    "price": 13690,
+    "rocket": false,
+    "src": "search:밥스레드밀 아마씨"
    }
   ],
   "order": "fixed",
@@ -25588,6 +25596,7 @@
    "not": "오일|기름|캡슐|선식|혼합|복합|미숫가루|귀리|치아|햄프|렌틸|강아지|반려|고양이|추출|효능|다이어트|쉐이크|그래놀라|쿠키|빵",
    "done": [
     "골든 아마씨 가루",
+    "밥스레드밀 아마씨",
     "볶은 아마씨 분말",
     "아마씨 가루",
     "아마씨 분말 1kg"
