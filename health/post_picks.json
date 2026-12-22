@@ -25312,6 +25312,22 @@
     "price": 8990,
     "rocket": true,
     "src": "search:차전자피 껍질 가루"
+   },
+   {
+    "name": "뉴트리코스트 실리엄허스크 차전자피 파우더 1LB 무맛, 1개, 454g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=286992221&itemId=21967701982&vendorItemId=5276336657&traceid=V0-153-57f1debf415830ad&clickBeacon=a43f3960-fdb9-11f1-abe0-32de9efc1019%7E3&requestid=20261222124159065121201129&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/LFUPD80ynvMfv-R_LBjQRYRBtYDqEgvZCeodoEOQQY7usLelTjFdcPaRd-5y9tnp9j3TWfXxYOUEcAF8r3kwkrHLOnMU7AXIoXL4ic47_H2h0qWqjEjrwllZXR6aDbreLRPBwfecMznehL9Oiq_Nw7EgBT2id1lpjcKNqb3XqfiVZOIsTnhqKQB9sI8g1mfXqfWWBCRegPDw6whn7AiXjLEpsJBvHTP-VLxWiYzR5DWj9lYUiP0HCf8_RfeaUMMpOGJJoqbIU0vc091BL56sIhTXMRc7v1QuDEfhQpHL1kgVzXnZWup9K37Eh9SxieMacZI0raEl9YKZpSonbgXORTbfk-1LkYZxmBIVseJowRfwxK_GKeostnW_pPyEtsWAxOuFXiLUIpW5G9Q2exgGwwf3jBLYwT3tahKSl580nvOgr9_kAT_JX9w-m4HhHu15jHJSiQa0tjJpZrU582rNKCZ2TalssDQvTtD3MRmomqv3UcXWomCG7HJo4STwJp3D1naEETkZurnEWIo71VfT9aHtGMbuIkSNym3n",
+    "price": 28900,
+    "rocket": false,
+    "src": "search:실리엄 허스크"
+   },
+   {
+    "name": "뉴트리코스트 실리엄 홀 허스크 차전자피 파우더 8oz 무맛 2개, 2개, 227g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=286992221&itemId=24439650086&vendorItemId=89270068296&traceid=V0-153-57f1debf415830ad&clickBeacon=a43f3960-fdb9-11f1-a7fa-e3558c24c590%7E3&requestid=20261222124159065121201129&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/fBGPASo2y3_5lWpkfEydBLvMweczNc2bFdfdeC4ZYzzQ5ytxVNY3IkLU-bsMZzpWWsSSeYtTkQDkOE13oTPk3ANLmdF5oHJfIGnYyrp6J0eVGzszIOtzOyRaP1WJT_qS_f_oSiQRhTOaGvtoQcpz7A0oPQLPVSKYiueyGTSE04l7evnZUFUly7CnK5bNdgD7E6ujw9q1e12A-OxGh0rAcKrqPhltJg2mJOGA-f4UpZxjrD0QDS2gXhjRHJNw9AuYcS7gMNzTDo4CbXDOXr5-OBh69JOctQSKY0hR5oE7webtKVwxI_rs7rWEUArY04G1k7qNgBcTSbkuisUsHSBBdZ1nQkAYuBnlB0oZIga1HDTmY80P3Qy9Blbm5e0H8q6Jfn7RFQlQHejn2hvApRwDi1LUgExwqavxc4pWMKVTSGxnUN32_W47inmA2ME5KnZM3rdsoLnxaFt8ZwN4SEqYKv8MuQx0oUg7VV-TZwrwQ9uZ8c0Qc_plTq_BEi1BnprKXwmPVLWwQOKBk-rwSHih9DiMYHmBiWTcGweF7aXA",
+    "price": 47800,
+    "rocket": false,
+    "src": "search:실리엄 허스크"
    }
   ],
   "order": "fixed",
@@ -25331,6 +25347,7 @@
    ],
    "not": "푸룬|유산균|프로바이오|다이어트|쾌변|장건강|장연화|젤리|어린이|키즈|강아지|반려|멀티|콜라겐|레몬|자몽|티백|추출|캡슐|효소|혼합|복합",
    "done": [
+    "실리엄 허스크",
     "차전자피 가루"
    ]
   }
