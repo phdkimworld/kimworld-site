@@ -26418,7 +26418,7 @@
  },
  "diabetes-meal-spike-fear-vitc-4mo-story": {
   "title": "식후 혈당 연구에서 먹은 비타민C, 500mg 하루 2번",
-  "point": "2형 당뇨 환자 31명이 4개월 동안 먹었습니다. 1,000mg 한 알은 연구에서 한 번에 먹은 500mg보다 많습니다",
+  "point": "2형 당뇨 환자 31명이 가짜 약과 4개월씩 번갈아 먹었습니다. 한 번에 500mg, 하루 2번이었습니다",
   "crit": [
    {
     "k": "원재료",
@@ -26427,8 +26427,8 @@
    },
    {
     "k": "한 알 함량",
-    "v": "500~1,000mg",
-    "rx": "\\b(500|1000) ?mg"
+    "v": "500mg",
+    "rx": "\\b500 ?mg"
    },
    {
     "k": "연구 하루 양",
@@ -26452,14 +26452,6 @@
     "price": 17620,
     "rocket": false,
     "src": "mall:vitamin-c"
-   },
-   {
-    "name": "바이탈 뉴트리언츠 비타민C 1000mg 퓨어 아스코르브산 캡슐",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7572767390&itemId=23548135426&vendorItemId=91529244736&traceid=V0-153-2c5daa2c492bc6b9&requestid=20261222235334863306673017&token=31850C%7CMIXED&pt=0&slot=3",
-    "image": "https://ads-partners.coupang.com/image1/UAdQyONr8vUX3-6QUFIVvqcT2u4DUP_cfelUELkDCrkaKzpCdKpkP1low2_Mvj9rXRHOoincfKNeG4JNyCA8fRD68CpUXgE4iVewiWq-RHx8ezlKM3XGzVBt7pLorsgsTKzMYEofNBzcb07QBrdwc6pH6mIbKD77Ipmo_fxh82yAexmkQMfrWo1BSaicMXMQ62__QRRsv0POxCn1Zh0SYY9MOIPXV9JnebDgrgdVhETn67soK06M0Q2ie9E_GuML4u2aKfD92oIeIfKNBSIhqt2ssvzEsErTqV6We23QJ1AlEiuxJeAd19paGUKG-LQZvrTPjgYzLC1aghi0rjHm-Hc-nOp52luh2XoRwXVi-7cWPiuLoOVNsQu6T1vFrO_Z2GejevrzvSQ9MMKbpZGjtxWxRN3ySr6VjOLKU1PrZE0OXe6U2tuG15F-XV4c4PbUXvZdyjTPIbF1nOrLLdoGVgHwjsjhwrrbbZdTlhhKHR1Sb-nceWVAhl0jxTCFM_3rmd1VefSNRdJENHRaaTFCXguw0V9o9aIP0k78EqDqTv2oG-ZpGr77sFtRwQ==",
-    "price": 185500,
-    "rocket": false,
-    "src": "search:아스코르브산 1000mg 캡슐"
    }
   ],
   "order": "fixed",
@@ -26472,10 +26464,10 @@
    "queries": [
     "비타민C 500mg 캡슐",
     "네이처메이드 비타민C 500mg",
-    "아스코르브산 1000mg 캡슐"
+    "아스코르브산 500mg 캡슐"
    ],
    "all": [
-    "\\b(500|1000) ?mg"
+    "\\b500 ?mg"
    ],
    "any": [
     "비타민 ?C|C ?비타민"
