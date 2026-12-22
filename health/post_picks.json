@@ -26205,8 +26205,8 @@
   }
  },
  "period-pain-again-fear-cinnamon-3day-story": {
-  "title": "생리통 연구에서 먹은 계피, 420mg 하루 세 번",
-  "point": "생리통이 있는 여대생 76명이 생리 첫 3일 동안 먹은 형태와 양입니다",
+  "title": "생리통 연구에서 먹은 계피, 420mg 캡슐 하루 세 번",
+  "point": "생리통이 있는 여대생 76명이 생리 첫 72시간 동안 먹었습니다. 아래 제품은 한 알이 연구의 한 번 양보다 큽니다",
   "crit": [
    {
     "k": "원재료",
@@ -26215,18 +26215,18 @@
    },
    {
     "k": "한 알 함량",
-    "v": "500~600mg",
+    "v": "500~600mg(연구 한 번 양 420mg보다 큼)",
     "rx": "\\b(500|600) ?mg"
    },
    {
     "k": "연구 하루 양",
-    "v": "420mg 하루 세 번(생리 첫 3일)",
+    "v": "420mg 하루 세 번(생리 첫 72시간)",
     "rx": ""
    }
   ],
   "items": [
    {
-    "name": "뉴트리돔 캐나다 유기농 실론 시나몬 600mg 120식물성캡슐 Organic Ceylon Cinnamon, 1개, 120정",
+    "name": "뉴트리돔 캐나다 유기농 실론 시나몬 600mg 120식물성캡슐 1개, 120정",
     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9473665694&itemId=28199960514&vendorItemId=95154277567&traceid=V0-153-e65e308c5f408596&clickBeacon=155d53a0-fe07-11f1-a041-b46747e63b87%7E3&requestid=20261222215620097000615044&token=31850C%7CMIXED&pt=1&slot=3",
     "image": "https://ads-partners.coupang.com/image1/kzh2Kb98A4j4viOHk6OC8Ls9D85pB0N2GNZN5JEsgmhp0yG3rSc-0oyMc3lJMMLTvYpYN-pXr3_P0lDzD1TFTOQerOy_v0ypMwOMA2HWL-hp6ApXeqgzmqiTK40xBYwad7Z62y7UKv5c88_SQfJaUkkiD7dF1iQWZLeBTuAzrnfNhOh26E65jhQbppsS79EolXfOanmmBA9wNKpJD2LnHI1EsRflavHPNclFa8JR2Qn-yIz1fn37xYAs8uugTNYap8pkx4C_DJapLq1bI1nzYm5Ha7glwMQgNucr9OTDAIR6ULkcWN0xwd8_th153MJO3Qhe2doWjv346Uw9_AXeJyNG2kFPiY5Xn9lxrl_3-j3jTwNY9jh8R-m1l5-Lvr6aZq0UdTTnLY50EK37qAy7a35Cz--gUxMI7dDbsk84k1MGcsQnz5X66eOhqEz0yQyTRkJAjgAnNFYb2AYsYGvV-D6_F-u9s_5XxrQvaxaQrpRPQrn_egjvN5JL7rl5YHkLcSBAj_w3zp7KLjt0o5XpyAEps_mZZGGbSXH_70hYwuh9",
     "price": 35600,
@@ -26234,7 +26234,7 @@
     "src": "search:나우푸드 시나몬"
    },
    {
-    "name": "지엔씨 시나몬 계피 500mg 캡슐 GNC Cinnamon Bark",
+    "name": "지엔씨 시나몬 계피 500mg 캡슐",
     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4703102918&itemId=29451876424&vendorItemId=96361086477&traceid=V0-153-5db281c14238930d&requestid=20261222215619725090496094&token=31850C%7CGM&pt=0&slot=7",
     "image": "https://ads-partners.coupang.com/image1/dyuNibVd1c4Uju_Xd1p0p3l95FaarnFsdON9lYbtVBFoID4g6X1A4ecuQ9kfdfPd9caXkPbcpQNuc-IRrUssDZchdCrlQoFfRMJ6_yV8TG7EqZBHaXBu93Y2RJ-dTNlYS74DnBWZ8QaDk7xC24zqifTpr-dY7efQJOOoeu0zIZKxRdCrM_wF0epmdphBFVvKXzIEC1xcTlI49zB38u9A2YRx95CLNslMDiiAxY-o6AIUcI5bso9do34tjNuiGC_bwlOYQoXP4XTyOffIGEuTrQYELR6aHXJZa_G-ta6vpaAnq7ls1PuxxwX2IRX2mr0FrSWrMwbfX_QcLFQ76LNtNvb2S4z21wdrroP0c61ThI_BbI4eDBHGLjo1BQR7LEv9k2qVVXLvXYeJJ3YDl3GRDZqzzQr7KjFzv4UjKDYZ6fpjkEbfyHswBFje8NT63nAyXGwdiZOK3T_p2kqeUtKf62evH0lp3DheyWpkMbxWguTLRlwBffuNlCfLZdouUNxNyOdAvGpwxM0oGMGDxFJp1Z3Ty7iWWn65-n1jwwZOKT6MmYH67u7ZwA==",
     "price": 60400,
