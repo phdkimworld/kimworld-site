@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T05:48+00:00",
+ "at": "2026-12-22T06:20+00:00",
  "posts": [
   {
    "id": "18103100372451123",
@@ -209,7 +209,7 @@
    "id": "18230681530337800",
    "at": "2026-12-21T07:50",
    "hook": "2형 당뇨 진단 뒤 합병증이 올까 걱정인 분들 있으실 겁니다.",
-   "views": 1817,
+   "views": 1821,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -217,7 +217,7 @@
    "shares": 0,
    "slug": "t2dm-complication-fear-spirulina-3mo-worry-story",
    "their_replies": 0,
-   "score": 1817,
+   "score": 1821,
    "views_1h": 541,
    "views_1h_age": 0.9,
    "views_3h": 908,
@@ -227,7 +227,7 @@
    "id": "18175085335465658",
    "at": "2026-12-21T16:50",
    "hook": "2형 당뇨가 해마다 조금씩 나빠질까 걱정되는 분들 있으실 겁니다.",
-   "views": 1711,
+   "views": 1728,
    "likes": 0,
    "replies": 10,
    "reposts": 0,
@@ -235,7 +235,7 @@
    "shares": 0,
    "slug": "t2dm-worse-fear-chromium-4mo-story",
    "their_replies": 6,
-   "score": 1891,
+   "score": 1908,
    "views_1h": 197,
    "views_1h_age": 0.9,
    "views_3h": 350,
@@ -391,7 +391,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 1126,
+   "views": 1127,
    "likes": 32,
    "replies": 24,
    "reposts": 10,
@@ -399,7 +399,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 22,
-   "score": 2926
+   "score": 2927
   },
   {
    "id": "18095757137225430",
@@ -483,7 +483,7 @@
    "id": "17961008586276700",
    "at": "2026-12-21T11:50",
    "hook": "집에서 잰 혈압이 경계선이라 고혈압이 될까 걱정인 분들 있으실 겁니다.",
-   "views": 975,
+   "views": 978,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -491,7 +491,7 @@
    "shares": 0,
    "slug": "bp-24h-border-whey-protein-8wk-worry-story",
    "their_replies": 0,
-   "score": 975,
+   "score": 978,
    "views_1h": 425,
    "views_1h_age": 0.9,
    "views_3h": 688,
@@ -805,7 +805,7 @@
    "id": "17897475543686785",
    "at": "2026-12-21T06:50",
    "hook": "고혈압 전단계라는 말을 듣고 뭐라도 챙겨 보려는 분들 있으실 겁니다.",
-   "views": 572,
+   "views": 574,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -813,7 +813,7 @@
    "shares": 0,
    "slug": "hypertension-border-worry-nattokinase-8wk-story",
    "their_replies": 0,
-   "score": 572,
+   "score": 574,
    "views_1h": 209,
    "views_1h_age": 1.0,
    "views_3h": 320,
@@ -1206,6 +1206,24 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "18109527242374535",
+   "at": "2026-12-21T23:50",
+   "hook": "차나 배만 타면 속이 울렁거리고 식은땀이 나는 분들 있으실 겁니다.",
+   "views": 407,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "motion-sick-queasy-fear-ginger-4h-story",
+   "their_replies": 0,
+   "score": 407,
+   "views_1h": 300,
+   "views_1h_age": 0.9,
+   "views_3h": 357,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17973074301203264",
    "at": "2026-12-21T10:50",
    "hook": "대사증후군 판정을 받고 당뇨로 넘어갈까 걱정인 분들 있으실 겁니다.",
@@ -1244,24 +1262,6 @@
    "views_3h_age": 2.6
   },
   {
-   "id": "18109527242374535",
-   "at": "2026-12-21T23:50",
-   "hook": "차나 배만 타면 속이 울렁거리고 식은땀이 나는 분들 있으실 겁니다.",
-   "views": 392,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "motion-sick-queasy-fear-ginger-4h-story",
-   "their_replies": 0,
-   "score": 392,
-   "views_1h": 300,
-   "views_1h_age": 0.9,
-   "views_3h": 357,
-   "views_3h_age": 2.6
-  },
-  {
    "id": "18123130310008945",
    "at": "2026-12-19T22:08",
    "hook": "좋은 아침입니다.",
@@ -1296,6 +1296,24 @@
    "score": 423
   },
   {
+   "id": "18456336226134581",
+   "at": "2026-12-21T21:50",
+   "hook": "갑자기 얼굴이 화끈 달아오르고 땀이 흘러 괴로운 분들 있으실 겁니다.",
+   "views": 380,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "hot-flash-sweat-fear-evening-primrose-6wk-story",
+   "their_replies": 0,
+   "score": 380,
+   "views_1h": 321,
+   "views_1h_age": 1.0,
+   "views_3h": 358,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18133605742846566",
    "at": "2026-12-11T19:01",
    "hook": "글루코사민 가격을 견줄 때 많이들 통 크기와 알 수부터 봅니다.",
@@ -1308,24 +1326,6 @@
    "slug": "glucosamine-1500mg-24wk-2yr-compare-story",
    "their_replies": 0,
    "score": 380
-  },
-  {
-   "id": "18456336226134581",
-   "at": "2026-12-21T21:50",
-   "hook": "갑자기 얼굴이 화끈 달아오르고 땀이 흘러 괴로운 분들 있으실 겁니다.",
-   "views": 377,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "hot-flash-sweat-fear-evening-primrose-6wk-story",
-   "their_replies": 0,
-   "score": 377,
-   "views_1h": 321,
-   "views_1h_age": 1.0,
-   "views_3h": 358,
-   "views_3h_age": 2.6
   },
   {
    "id": "18457401673131869",
@@ -1348,6 +1348,24 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "18129102944316080",
+   "at": "2026-12-21T19:50",
+   "hook": "콜레스테롤 수치가 매년 올라 혈관이 막힐까 걱정되는 분들 있으실 겁니다.",
+   "views": 375,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "high-cholesterol-worse-fear-artichoke-12wk-story",
+   "their_replies": 0,
+   "score": 375,
+   "views_1h": 235,
+   "views_1h_age": 0.9,
+   "views_3h": 301,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18093819020290065",
    "at": "2026-12-19T03:50",
    "hook": "폐경 뒤, 회의 중 갑자기 얼굴이 확 달아올라 부채질부터 합니다.",
@@ -1365,24 +1383,6 @@
    "views_1h": 213,
    "views_1h_age": 1.0,
    "views_3h": 277,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18129102944316080",
-   "at": "2026-12-21T19:50",
-   "hook": "콜레스테롤 수치가 매년 올라 혈관이 막힐까 걱정되는 분들 있으실 겁니다.",
-   "views": 364,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "high-cholesterol-worse-fear-artichoke-12wk-story",
-   "their_replies": 0,
-   "score": 364,
-   "views_1h": 235,
-   "views_1h_age": 0.9,
-   "views_3h": 301,
    "views_3h_age": 2.6
   },
   {
@@ -1514,6 +1514,24 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "17981605383170857",
+   "at": "2026-12-22T03:50",
+   "hook": "며칠째 화장실에 못 가 배가 빵빵하고 더부룩한 분들 있으실 겁니다.",
+   "views": 317,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "constipation-bloated-fear-psyllium-8wk-story",
+   "their_replies": 0,
+   "score": 317,
+   "views_1h": 225,
+   "views_1h_age": 1.0,
+   "views_3h": 317,
+   "views_3h_age": 2.5
+  },
+  {
    "id": "17909779509354489",
    "at": "2026-12-14T09:24",
    "hook": "코엔자임Q10은 먹어 봐야 소용없다고 흔히 말합니다.",
@@ -1638,22 +1656,6 @@
    "slug": "uc2-40mg-24wk-knee-flex-story",
    "their_replies": 0,
    "score": 294
-  },
-  {
-   "id": "17981605383170857",
-   "at": "2026-12-22T03:50",
-   "hook": "며칠째 화장실에 못 가 배가 빵빵하고 더부룩한 분들 있으실 겁니다.",
-   "views": 290,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "constipation-bloated-fear-psyllium-8wk-story",
-   "their_replies": 0,
-   "score": 290,
-   "views_1h": 225,
-   "views_1h_age": 1.0
   },
   {
    "id": "18140142676677788",
@@ -1818,6 +1820,22 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "18104377538676822",
+   "at": "2026-12-22T04:50",
+   "hook": "밤마다 발끝이 찌릿하고 저려 잠을 설치는 분들 있으실 겁니다.",
+   "views": 260,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "diabetic-feet-tingle-fear-b12-1yr-story",
+   "their_replies": 0,
+   "score": 260,
+   "views_1h": 210,
+   "views_1h_age": 1.0
+  },
+  {
    "id": "18138993637819596",
    "at": "2026-12-19T10:50",
    "hook": "마흔 넘어 바지 단추가 안 잠겨 숨을 참고 채웁니다.",
@@ -1968,6 +1986,24 @@
    "score": 252
   },
   {
+   "id": "18134116681884101",
+   "at": "2026-12-21T15:50",
+   "hook": "고혈압 1기 진단을 받고 혈압이 더 오를까 걱정되는 분들 있으실 겁니다.",
+   "views": 231,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "htn-stage1-worse-fear-quercetin-28d-story",
+   "their_replies": 0,
+   "score": 231,
+   "views_1h": 186,
+   "views_1h_age": 0.9,
+   "views_3h": 199,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17961661872341367",
    "at": "2026-12-21T09:50",
    "hook": "하지정맥류로 저녁마다 다리가 붓고 무거워 걱정인 분들 있으실 겁니다.",
@@ -1983,24 +2019,6 @@
    "views_1h": 197,
    "views_1h_age": 0.9,
    "views_3h": 223,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18134116681884101",
-   "at": "2026-12-21T15:50",
-   "hook": "고혈압 1기 진단을 받고 혈압이 더 오를까 걱정되는 분들 있으실 겁니다.",
-   "views": 229,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "htn-stage1-worse-fear-quercetin-28d-story",
-   "their_replies": 0,
-   "score": 229,
-   "views_1h": 186,
-   "views_1h_age": 0.9,
-   "views_3h": 199,
    "views_3h_age": 2.6
   },
   {
@@ -2190,22 +2208,6 @@
    "views_3h_age": 2.7
   },
   {
-   "id": "18104377538676822",
-   "at": "2026-12-22T04:50",
-   "hook": "밤마다 발끝이 찌릿하고 저려 잠을 설치는 분들 있으실 겁니다.",
-   "views": 210,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "diabetic-feet-tingle-fear-b12-1yr-story",
-   "their_replies": 0,
-   "score": 210,
-   "views_1h": 210,
-   "views_1h_age": 1.0
-  },
-  {
    "id": "18152361886597600",
    "at": "2026-12-21T12:50",
    "hook": "궤양성 대장염(대장이 허는 병)이 도질까 걱정되는 분들 있으실 겁니다.",
@@ -2360,20 +2362,6 @@
    "score": 273
   },
   {
-   "id": "18121030694155461",
-   "at": "2026-12-08T05:50",
-   "hook": "비타민B12는 흔히 고기를 안 먹는 채식인만 챙기면 되는 영양제로 생각합니다.",
-   "views": 193,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "b12-older-1000ug-story",
-   "their_replies": 0,
-   "score": 193
-  },
-  {
    "id": "18040069940913687",
    "at": "2026-12-13T20:13",
    "hook": "눈이 뻑뻑하면 rTG 오메가3를 고르라고 흔히 말하는데, 견줘 본 결과는 뜻밖이었습니다.",
@@ -2386,6 +2374,24 @@
    "slug": "omega3-rtg-2240mg-12wk-dry-eye-story",
    "their_replies": 0,
    "score": 192
+  },
+  {
+   "id": "17984792181150816",
+   "at": "2026-12-22T00:50",
+   "hook": "앉을 때마다 허리띠가 배를 파고들어 숨이 답답한 분들 있으실 겁니다.",
+   "views": 191,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "belt-tight-fear-cla-6mo-story",
+   "their_replies": 0,
+   "score": 191,
+   "views_1h": 149,
+   "views_1h_age": 1.0,
+   "views_3h": 181,
+   "views_3h_age": 2.6
   },
   {
    "id": "17892451809504330",
@@ -2414,24 +2420,6 @@
    "slug": "curcumin-500mg-24wk-fatty-liver-story",
    "their_replies": 2,
    "score": 270
-  },
-  {
-   "id": "17984792181150816",
-   "at": "2026-12-22T00:50",
-   "hook": "앉을 때마다 허리띠가 배를 파고들어 숨이 답답한 분들 있으실 겁니다.",
-   "views": 189,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "belt-tight-fear-cla-6mo-story",
-   "their_replies": 0,
-   "score": 189,
-   "views_1h": 149,
-   "views_1h_age": 1.0,
-   "views_3h": 181,
-   "views_3h_age": 2.6
   },
   {
    "id": "17924981538524018",
@@ -2758,6 +2746,24 @@
    "score": 159
   },
   {
+   "id": "18009637857002088",
+   "at": "2026-12-21T08:50",
+   "hook": "불면증이 만성이 될까 걱정돼 뭐라도 챙겨 보려는 분들 있으실 겁니다.",
+   "views": 151,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "insomnia-chronic-fear-ashwagandha-10wk-worry-story",
+   "their_replies": 0,
+   "score": 151,
+   "views_1h": 119,
+   "views_1h_age": 0.9,
+   "views_3h": 129,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18213597787369645",
    "at": "2026-12-15T17:28",
    "hook": "나이 들어 크레아틴을 먹으면 몸에 부담이 되니 조심하라고 흔히 말합니다.",
@@ -2800,24 +2806,6 @@
    "slug": "ubiquinol-300mg-exercise-story",
    "their_replies": 0,
    "score": 151
-  },
-  {
-   "id": "18009637857002088",
-   "at": "2026-12-21T08:50",
-   "hook": "불면증이 만성이 될까 걱정돼 뭐라도 챙겨 보려는 분들 있으실 겁니다.",
-   "views": 149,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "insomnia-chronic-fear-ashwagandha-10wk-worry-story",
-   "their_replies": 0,
-   "score": 149,
-   "views_1h": 119,
-   "views_1h_age": 0.9,
-   "views_3h": 129,
-   "views_3h_age": 2.6
   },
   {
    "id": "18115991825177790",
@@ -2934,6 +2922,24 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "18362692513172112",
+   "at": "2026-12-22T02:50",
+   "hook": "별일 없는데도 가슴이 두근거리고 마음이 조마조마한 분들 있으실 겁니다.",
+   "views": 137,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "heart-racing-uneasy-omega3-12wk-story",
+   "their_replies": 0,
+   "score": 137,
+   "views_1h": 107,
+   "views_1h_age": 0.9,
+   "views_3h": 134,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17907149499377601",
    "at": "2026-12-17T02:04",
    "hook": "자다가 종아리에 쥐가 나서 깨는 밤, 나이가 들수록 흔해집니다.",
@@ -2972,24 +2978,6 @@
    "views_1h_age": 0.8,
    "views_3h": 116,
    "views_3h_age": 2.8
-  },
-  {
-   "id": "18362692513172112",
-   "at": "2026-12-22T02:50",
-   "hook": "별일 없는데도 가슴이 두근거리고 마음이 조마조마한 분들 있으실 겁니다.",
-   "views": 134,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "heart-racing-uneasy-omega3-12wk-story",
-   "their_replies": 0,
-   "score": 134,
-   "views_1h": 107,
-   "views_1h_age": 0.9,
-   "views_3h": 134,
-   "views_3h_age": 2.6
   },
   {
    "id": "17970489408233663",
@@ -3164,6 +3152,24 @@
    "views_24h_age": 26.1
   },
   {
+   "id": "18584767270078503",
+   "at": "2026-12-22T01:50",
+   "hook": "이러다 앞이 안 보이게 될까 겁나는 분들 있으실 겁니다.",
+   "views": 120,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "ntg-vision-fear-nicotinamide-12wk-story",
+   "their_replies": 0,
+   "score": 120,
+   "views_1h": 114,
+   "views_1h_age": 0.9,
+   "views_3h": 115,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18101280572398128",
    "at": "2026-12-18T18:50",
    "hook": "검진표 중성지방 칸에 올해도 빨간 표시가 붙어 있습니다.",
@@ -3201,24 +3207,6 @@
    "views_1h": 88,
    "views_1h_age": 0.9,
    "views_3h": 104,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18584767270078503",
-   "at": "2026-12-22T01:50",
-   "hook": "이러다 앞이 안 보이게 될까 겁나는 분들 있으실 겁니다.",
-   "views": 117,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "ntg-vision-fear-nicotinamide-12wk-story",
-   "their_replies": 0,
-   "score": 117,
-   "views_1h": 114,
-   "views_1h_age": 0.9,
-   "views_3h": 115,
    "views_3h_age": 2.6
   },
   {
@@ -3300,6 +3288,8 @@
    "slug": "legs-tire-fast-older-beta-alanine-worry-story",
    "their_replies": 0,
    "score": 102,
+   "views_24h": 102,
+   "views_24h_age": 24.5,
    "views_1h": 74,
    "views_1h_age": 0.9,
    "views_3h": 92,
@@ -3482,6 +3472,20 @@
    "views_1h_age": 1.0,
    "views_3h": 74,
    "views_3h_age": 2.6
+  },
+  {
+   "id": "18120370583120821",
+   "at": "2026-12-22T05:50",
+   "hook": "밤마다 두드러기가 올라와 긁다 잠을 설치는 분들 있으실 겁니다.",
+   "views": 78,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 1,
+   "slug": "hives-night-itch-fear-vitd3-12wk-story",
+   "their_replies": 0,
+   "score": 128
   },
   {
    "id": "18083057783727060",
