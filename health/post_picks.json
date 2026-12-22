@@ -25578,5 +25578,73 @@
    ],
    "not": "오일|기름|캡슐|선식|혼합|복합|미숫가루|귀리|치아|햄프|렌틸|강아지|반려|고양이|추출|효능|다이어트|쉐이크|그래놀라|쿠키|빵"
   }
+ },
+ "wrist-fracture-burning-fear-vitc-50d-story": {
+  "title": "손목 골절 연구에서 먹은 비타민C, 하루 500mg",
+  "point": "손목 골절 416명 50일 연구에서 먹은 비타민C 하루 500mg 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비타민C 한 가지만 든 제품",
+    "rx": "비타민 ?C|비타C|아스코르빈산"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "비타민C 하루 500mg, 50일 (손목 골절 416명)",
+    "rx": "[0-9.,]+ ?(mg|㎎)"
+   }
+  ],
+  "items": [
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261222010521243265219993&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/eMqY97pE2iTzBHMfeFldiAega54dVw5JeHJQPdCXf2jpEMZA6FODHXUiKVAvqY23S70hDAXQP0c4nprTSpwLi9QbOOYpT_BBvCfsmHCyldNrbE1EGoBw3-07GGHZFcssjpmtvlhA2-N_B18yHXAU7YXGu3ObOvdjGRA4t1IRZoUO7gaNK1Eo8mNQG0nFMHaU7_vA2ggcmDj6WWPqkVdjM6X9F3tRY40ePDMUTPkSaeigpdD9n653hgT6kcBGViXcnLHcHCPmA-7NfWEnU4aFWajRvhBIILFjTx8FGMFUVoYYx6-9kudZar-ikTheeqZZzAsInUTu-xasJ-G3FTk-8gNI1RNP-OCRaLAMbJDmheTNI8O79mm3et21ZBwxkRX44FBc-ogbFFpLrQLWl6EVCHfG_76hST2W21PYMGvnTLXjP29DrA_LeVKkfUyfCnyN2Gk6lph5_WEpn_pWZeaNf-Whc4ZmIz5iRal-h_OaH_rHc4MwHUQ-jtdXaGylCV_AiJiUbRvOtVA8VkUeO6hK-Mo67KFUeR2C7oiKGYSFAYF35bFQFWo=",
+    "price": 17620,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "커클랜드 커클랜드 비타민 C 1000mg 500정 x2통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=5972961490&itemId=20959341888&vendorItemId=88888444215&traceid=V0-153-c17cc4b30104ca29&requestid=20261222051444946202881179&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/SjapgZ9x6NhhnZhUStUK3JYH6GvLD6jA0JGwGZX2gbSgAtB8YDp8Ae2SYIKJdplgKAnk2VKZMk-38w-Vz4cC5kCDQ96xm-gz-OaECRRj1fkCgfbB4InpZJdh-GW2UjlVNsb4-GFy9qnK4w44Mnc-vkMOqd2oVgzo6Jl6aBdsVw0601ysuX15pwTVb9G8ZEGYtJqVY1elQpTEH7wyqFoOtWeufdNQmX3r5TY1QSZkF4Ra6b-Ix2MUjb6-DSddKv1gT2Fb8FkiTapvQU5sOq_W24_e9IItoAJRhHccEsALs56vohdJ5utvQkNszW5KZ1ga53sAkiM_w504_2eMGWr37kb-Mg6VqC9Vk7e6OlaYJtmXfnRK4KHCoHZXPXZB0FEpgCRNpwPfmzTap8pnUMmFICX-TyEFhcNVDxqVy4YLxkcwfjIx2XsGiFDr7Elt_b9uOh2Gb1qLlg-FVVdeou9hky0v7RqeeRI2DcigveH11Inn2AsIuzkQ4SfwqICgUwBV3zhT3KxCkL_w6R-9Kdgntt0jNcBkl66Pjs8vWZ-LpdMlLpD7Yc_S",
+    "price": 21000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터헤디슨 비타민 C 파우더",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=6062905566&itemId=11157378664&vendorItemId=78435657105&traceid=V0-153-ebb0b2349db4bd90&requestid=20261222021506407119982109&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/nnCcdaPyNYjI7ygEnikoQyuJZePAkYpE-FfRC1TXJwkSKEi0gAtJHd7u88zNHZx43kwTD8eoCEOTl8uB4rcRTUH5CBAugNBzeE-rDwiZS9w19BUABG7qM02g6j9vVM3Ni5M27-6TXV-e0HLeuYp2J0z0a3j2gb8Ugi7xGCBTShs1hsXkf6rThqq4xQJ-qIjvRIjpZI1xUOk6YaZ_u7CvvrtNE70qzkY8kWgd71-_JlXT369r2p2omh7G-czc9cp-tiqXNNYWsMF1wZ6q2Pq4PMkG36tGoecezUlf8pj0da7XTqQjyZLg_pygXYvJxibx3mA82SsNakO840-2pZFPWoEbNqumaUo5TNXjD_uMYZidqSppyajs1_eWr9BTNw8m3QcG7pdjqM5MxFUA-P-zypiajHTn8ZALSf_mwWuX_2t59mHe_MkM3mVEovWEXZCE0K_6OgiyK4HmCPVwZnZOKuGm48U6dZbV1FhqcFkejCHN2piOg_AYXC_0b0J3lL1eXwu6CzgLYvlKsen8s03FxGRIU0-Ulh3Z5g==",
+    "price": 18900,
+    "rocket": true,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "일양약품 속편한 10시간 지속성 중성 비타민C 영양제 48.6g, 60정, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8943708420&itemId=28474220292&vendorItemId=95739979468&traceid=V0-153-349167d6ff764632&clickBeacon=c9365460-fdcd-11f1-9f73-c8320401d6e0%7E3&requestid=20261222150611030044466594&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/VSiLp0G7MULWS6llVc20xMPnRm-vJTqx2PV7y5-5fQzJpEbjd-nYKjMxIc3MFv5P2BHhxosr05OqIzAA6hicQXuUXFI0xFyK-1JSmtSfO37UOon5kN14lrIfSwjp_obnK0YuenmC8BvmfoS9rd86gD478XhwqlyV-8mZhPFB-oTwy1QkSPizwqUPYqwFdfX81FQ5gg5UN6WpDDYp1UL7QT8v_ZFCJ7U9nWXA_O-3opgYKVFF_0LrgKi3R32_fbBYDkUbvRgteMknp2hZeURiwvuNBTDaRsC2LS4yVZKv19i11AZd8Vr0LQInUtBSLlkjwL00lQKqNuCrTmrnTn2L198cMMAl3W-ZQJEF4_AFAO-4uNzBi9cOS_Mg0xV0pJp4-d0TRMnumsrIzn01lBE65fEYQ3lX5Rl1o-t5oCFVa0zZpWfycKPzW7Akhcw1deQiFDfZo1bTlVhwppp0SbfTtKcW3lobS7Q-Zcf0ULtW2mmozF8BhBeg8Kr71iQy_IHW7aF8s4fduzu_1mPVnJULCXBa_oIQGz2YG0FJDo8e",
+    "price": 35820,
+    "rocket": true,
+    "src": "search:비타민C 500mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "손목 골절 뒤 화끈거림",
+   "비타민C 하루 500mg"
+  ],
+  "rule": {
+   "queries": [
+    "닥터스베스트 비타민 C 500mg",
+    "커클랜드 비타민 C 1000mg",
+    "일양약품 중성 비타민C"
+   ],
+   "all": [],
+   "any": [
+    "비타민 ?C|비타C|Vitamin C"
+   ],
+   "not": "플러스|컴플렉스|크랜베리|타우린|B 컴플렉스|아연|비타민D|비타민 D|콜라겐|레몬|구미|젤리|츄어블|어린이|키즈|면역|피부|미백|앰플|세럼|크림|마스크|리포좀|발포|분말스틱|음료|병|멀티|종합"
+  }
  }
 }
