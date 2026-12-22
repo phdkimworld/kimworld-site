@@ -861,11 +861,11 @@ check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 
 _tps = (SRC / "scripts/threads_health_post.py").read_text(encoding="utf-8"); _tks = (SRC / "scripts/threads_health_kicks.py").read_text(encoding="utf-8")
 check('"nolink"' not in _tps and "마지막 글에 제품 모음 링크 없음" in _tps and 'arm = "link"\n' in _tks and '"nolink"' not in _tks.split('arm = "link"')[1][:200],
       "Threads: 링크 없는 이야기 글·리포스트 갈래 없음, 링크 없으면 올리지 않음")
-# 12-18(KST 21시) 운영자 "하루 상한 24개로 하고 매시간 올려": 시각 제한 없음(즉시 글도 언제나 바로), 하루 24편, 간격 50분
+# 12-22(KST 23시 반) 운영자 "그렇게 해"(하루 12편 시험, 12-18 "하루 상한 24개·매시간" 대체): KST 홀수 시만, 하루 12편, 간격 90분. 댓글 파생 글은 시각과 상관없이 바로
 from datetime import datetime as _dtm, timezone as _tzm
 check(not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 16, 0, tzinfo=_tzm.utc))
-      and not _thp.now_deferred({"src": "comment"}, _dtm(2026, 12, 15, 14, 0, tzinfo=_tzm.utc)) and _thp.DAY_CAP == 24 and _thp.QUEUE_HOURS_KST == set(range(24)) and _thp.MIN_GAP_MIN == 50,
-      "Threads: 하루 24편·매시(시각 제한 없음)·간격 50분")
+      and _thp.now_deferred({"src": "now"}, _dtm(2026, 12, 15, 15, 0, tzinfo=_tzm.utc)) and not _thp.now_deferred({"src": "comment"}, _dtm(2026, 12, 15, 15, 0, tzinfo=_tzm.utc)) and _thp.DAY_CAP == 12 and _thp.QUEUE_HOURS_KST == set(range(1, 24, 2)) and _thp.MIN_GAP_MIN == 90,
+      "Threads: 하루 12편·홀수 시·간격 90분")
 # 12-18(KST 23시 반) 운영자 "전문용어는 적당히 쓰되 비전문가를 위해 부연이나 비유를 하는 방식으로 해": 풀이 붙은 용어는 통과, 맨 용어·5개 이상은 걸림
 from tone_ko import ai_style as _ais
 check(not _ais("메타분석은 여러 연구를 한데 모아 다시 계산하는 방법입니다.") and _ais("위약을 먹었습니다. 결과는 같았습니다.") and _ais("위약(가짜 약), 대조군(비교 쪽), 메타분석(모은 분석), 코호트(따라간 무리), 점막(얇은 막)"),
