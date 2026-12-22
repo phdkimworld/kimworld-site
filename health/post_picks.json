@@ -25646,5 +25646,83 @@
    ],
    "not": "플러스|컴플렉스|크랜베리|타우린|B 컴플렉스|아연|비타민D|비타민 D|콜라겐|레몬|구미|젤리|츄어블|어린이|키즈|면역|피부|미백|앰플|세럼|크림|마스크|리포좀|발포|분말스틱|음료|병|멀티|종합"
   }
+ },
+ "ra-joints-swell-fear-coq10-2mo-story": {
+  "title": "류머티즘 연구에서 먹은 코엔자임Q10, 하루 100mg",
+  "point": "류머티즘 관절염 54명 2개월 연구에서 먹은 코엔자임Q10 하루 100mg 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "코엔자임Q10 한 가지만 든 제품",
+    "rx": "코엔자임 ?Q10|코큐텐|CoQ10|유비퀴논"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "코엔자임Q10 하루 100mg, 2개월 (류머티즘 관절염 54명)",
+    "rx": "[0-9.,]+ ?(mg|㎎)"
+   }
+  ],
+  "items": [
+   {
+    "name": "안국건강 코엔자임Q10 미니",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=7398423114&itemId=19143799160&vendorItemId=71291280700&traceid=V0-153-08a8c8d15b2fdb5c&requestid=20261222071629104277638609&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/BMBGl3gNw6E4BmlxBJiZes3mEcKADJXQnUshi1lV4VBcCSLedWH162dJZ_ImWTm_U6KXF5_grhdcbVV_lJw-0Wm5vTjecNpxOECUOULSzVkPoW_TsPWpHc7Vaq04FU8pz6hIJLfo-sUMkuUjTvUXzsBea2XYRX3RJupRw-uqMpA_b5qTav1BvOPtFHy6TTRDYCqeQ7iBWLud1g9cgiIYHbI24k4nEXfYTu4nv9Od3yPVK0KTBo6H_9dmleKf3jnCc9Ct93M952sk_0m4smMYombHDyvz2VubAS4sySR8CR1B9HJh4BCymtyC9kBotnwP0NGOkbbPsXnEZtGAyvMAk5O-OeB0StvJxc_ma785dUsHT4QJrcUAE6MTq36zFkurUwlc_8tVxiA4-O-KA4vX5729mazAbkeCu00lZn6tNp_Jw1iLpyVjSjlETcr6VY2bVpyxrM6BjW4twlMTBS_AKXFUipBic62O2Xbd1vvIR983xFqBD4S7Y4FaMp_tFnyHfDb0BY8Y1pm8xixDXZRl6HN4H6E-k7h89Sc=",
+    "price": 21400,
+    "rocket": true,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "스포츠리서치 CoQ10 100mg 베지 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=220719134&itemId=688523712&vendorItemId=4765825175&traceid=V0-153-7c4e03dc81fdaaf6&requestid=20261221195403297073832635&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Pn0krWybNfvyVtxWPmddRnXGS8Oc37uxbhdXo-g_FbOJL0oV4FW9C6xmLs_c94LQr0CJDcgoIkdJ-PVCOCEyc1rw_oK7CEErPTPxONYkrV85PcuiBpPXkQY0Hi8uQgNTgYjBax7uNnj7LY5UTXiVQfWldadQyoyeQFA-Wq7SdtBVt5ljZ-1VTeMQUjDJRhFT5UV4v9mLpe7977xVH2pzUN-Cd2MXcUqMLK12fWjCqJTK2TL3E60vNg8PDbKbLri1up6xhcD_qipDJc3F0xP14-VOal7b-_xPA1ygr8Ar7iKZXgoe4ilrkNKFx_ke_4JbfQ99_zcNh9HbDHX948zltSD5P2ydTe9Omu2QM91kIPHy_EeOo7qDmXctZXzsIAoExysMSlzNRdh01-cH2tTKhy0NrBFfXKUM2ktc3_qHuDw6YDGAtgGmRNmhR28ntsh4pTdQI0ag07Vr4zq3vCdQvefE4dZBkxCkrq8k0NwyARWADmHnQGVeDmle4J9xYeNsVCoKmXk3h2zvZHGNXYNHmwe_IwxAs4o6-5Ra2cJHtHBtrpJEWA6A",
+    "price": 29020,
+    "rocket": false,
+    "src": "search:스포츠리서치 비타민K2"
+   },
+   {
+    "name": "Heart & Harvest 100mg 코엔자임큐텐 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=9166966389&itemId=27010516176&vendorItemId=93979181482&traceid=V0-153-be8a893c0328e58d&requestid=20261222071629104277638609&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/ntBjkuG3Tqpn3MlZnkD31h07QLoa8m8_jey8bsWw8WKDhGrUZzLeDCNKoHwkdjdpxUJUUQHiP5gwqv-XsGhZIaAog2LZkdWkNPxYnjcXjZZTHNdBqVAqXTlv8BHYZl6MVDXOed1oYTJbKykTzeR4DQWiKShINAO-5ToierEuJNmJbPy40JxyeVd9uu59wugAyCiMaD1FzDoNOXHgFjG_IjohH2hzOlBkVAYekyr6kcbyu-cap-z6KWNk_zxv359YmhHMxAjW-zdMEs_9INZ1Yn0gxH-LN3m8DfJX2XgxEtKOfYSWBcoaVD3Tf0eTJ168oj-Zvv8NkYgllxI_hiT_uIR7LzLSuZQhjkVilNq3c_XeNO8XvCIZ_XM1JKy8i_g-P3yL5yLi0bgWAcQAf9CkWuf6oWycgTNd20Tt_PySYrjQcaFZVnFO__ZdjcJLwqNDcVw1mWKx6Z9eCdhnlSWzcW3ZWuK8V6wFI8WoArNSrocww7Min7x_jriL8RTJOwJHNXD9nQ-N5DE_7JU1RCEkcIBcS-o9GOAVtfb-76H0ONDoZx4E4BtvZFb_",
+    "price": 13300,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "바디닥터스 코엔자임큐텐 15g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=4855388184&itemId=27206432818&vendorItemId=94490484997&traceid=V0-153-dc9fec9b6849645a&requestid=20261222071629104277638609&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/T72Fq0f46jmWexWRTxIR4dQy9puduqcg7YRVAmhs4f17rY4msgfRfQJu7Hh4P5CEHdF5KoPJP4O9WLAqdEI1fuzih-Lyj5dRoch5VXKU9X_47qloxB3909exMXa_aZndyh7Gm5EFWEpWz8qotvohLMTgo9wNhijswSI4nPFmKOkR7DeGMHQgDF3a9MAIV9izNGdl32KShENxETI9iIQECj4FiZVCbjmP8MRJX6uklyJZUATvZMmwg1f2oYbK4K-2xAqaMBP84w57FEcpuvKGumB4HvjGy19lE7OzlzGgr0vYxhrRFC919UD3J509r9OXwwYXmeLhLNv12urjY_j6iNbX35P2VJbVrySqDP_-6wOfW9tQE29QqIiLdXBIdxNemIbz3cZZWNSHHoMaU6q0E_FQY-rvyPGyU3KJvHk6KvUm2rot6E9CQBxyhAHqimIjN1FzrDb7wt7oie0XMUN24sEeD4SUty0-Qo1cpXcxixGOpMSfHxpQ337cHQb5_J0YPy-eUPkDKHAUO4VLNmsW5n-iqQ0pceVKi87z-TG9tbLgKqRZpNI4JQC0NaUmvYemYJLZ7Z2FneUxnqNDdgZJ0Ib3Wsi8hg88CsclsA==",
+    "price": 19700,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "99바이탈 코큐텐 코엔자임Q10 미니",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmcoq10&pageKey=8936258593&itemId=28613377067&vendorItemId=95556757757&traceid=V0-153-48f112945ebce8e3&requestid=20261222065549812164732931&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/rxBqK1gXLtao9Gt0r98a6tmRLDi9d97tenK4lvZL0578nkr4SVf5YKzH1_bIZzgBXvV8jL9slXXoz_eICHuTR4gOqBSDDuEk9sFZSSpn4yi6H5_8ISqVYiOIs2IP6kAu8pbusbF3-COfeZXPOZdztgTSn29AXXH1ItJDshFrDed6s5ACTKD6iQnVJLRPb225UhVpSQGWR7uYqnyqnBl1MA0TqBO9WEkIGMddAJDZ488goEHGSzVlM4bdbtud1eJK8lxw1kWm_u8JPvrvyYWOHORCxXHhP0HZuJN5y_Qlv-ygON6dHItReK7k36V4L3ObhZauhxGmOa8SZrzdzYy2aQl4M5_XLCtu8s6IraWZrKegzNl70NY3_CS0O69oq020P7Cf0okOtYhs4SwZe8_YmcGT8qJikNHNdq10oQVxIoQf68syIEAsjBzJheeiOR4aqDXm5cAPmWofLfxckOSLbkbvm97rLauWNbqnvZw5xlvubBZaERSxVYOafYWEzDY80wVEadTQ7Ggi_4m2TDcdKI84JqgcrBRQAoxbztSy81ENpVS0w8BFoBY=",
+    "price": 19990,
+    "rocket": true,
+    "src": "mall:coq10"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "류머티즘 관절이 붓고 아플 때",
+   "코엔자임Q10 하루 100mg"
+  ],
+  "rule": {
+   "queries": [
+    "코엔자임Q10 100mg",
+    "코큐텐 100mg",
+    "나우푸드 코큐텐 100mg",
+    "닥터스베스트 코큐텐 100mg",
+    "뉴트리코스트 코엔자임 Q10"
+   ],
+   "all": [],
+   "any": [
+    "코엔자임|코큐텐|CoQ10|Q10"
+   ],
+   "not": "비타민|미네랄|마그네슘|카르니틴|오메가|셀레늄|복합|플러스|컴플렉스|추출|혈압|항산화|케어|듀얼|10종|구미|젤리|어린이|강아지|반려|유비퀴놀|개선|효능|피로|활력"
+  }
  }
 }
