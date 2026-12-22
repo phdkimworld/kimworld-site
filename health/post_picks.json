@@ -26597,6 +26597,14 @@
     "price": 11210,
     "rocket": false,
     "src": "search:타우린 1000mg 캡슐"
+   },
+   {
+    "name": "나우푸드 NOW Foods 타우린 1000mg 100베지캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8104064905&itemId=25147005618&vendorItemId=70483282546&traceid=V0-153-74fd7003215a1f78&requestid=20261223054201374040214025&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/GJGQWqskJFK4vdhcGGdFqyBkmPvEim8uX0UlCk05JDwlKEtLlIcJOKjGxzVxifZONw7l1j6tpxJTzENdf8mvREelJE1-hXMrZ9OMY3_M61Vk3ofkJbA8fKlAFcsnyh-0WZR7rpF3_MwkVU2FC3BRi9bkcC9ncfVMB5IbNzUaplOOKqrD4ll6fBLpITbHZZWmJshyVcS4cZdJWtI9LsesQy8TFEnFjvCaPNJzO3yRPeypXq9N8zHPIFJjAw4WmgYpwiuD8Ds_bXdT2sUT9esF5QPqJPD3aTCI2MaLLivP5Tmw-sWBQ-M55eiUUMd3jH9mH0xdGRd1egfV7waK7F-qZTlCCJG67gfhJ-PhRoicm39kKlFsmaStNaR91KEWrpp8101Ea1gtwnH-5aRHgR4-ae6FHxSFZ-UBH2b-BWHLdLK4LW1DILBjPj65mdJB9S7EGB8n8HhUrXG06AJQZmjiqZQaVeVzeCZtzl1O9bIey3rgV2Xszn2AOs7U9Yw-dGQiM4tY-YAcsPI-OeEqeOCjFs_HI2AZrD72gS1kvx05gVMfvPhoe6v83-V2t9zmebLkA7oBSid4aWepp0xSwbbTsqQXO1j17eWpYyPztXRVJ20ubXT8vQ==",
+    "price": 26900,
+    "rocket": false,
+    "src": "search:나우푸드 타우린 1000mg"
    }
   ],
   "order": "fixed",
@@ -26615,7 +26623,10 @@
    "any": [
     "나우푸드|NOW|소스네츄럴스|소스내츄럴스"
    ],
-   "not": "파우더|아르기닌|마그네슘|타우레이트|GABA|테아닌|이노시톨"
+   "not": "파우더|아르기닌|마그네슘|타우레이트|GABA|테아닌|이노시톨",
+   "done": [
+    "나우푸드 타우린 1000mg"
+   ]
   }
  }
 }
