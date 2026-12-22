@@ -164,6 +164,15 @@ def my_roots(days=14):
     return out
 
 
+SHORT_REPLIES = [  # 12-22 독립 검증 반영
+    "들러 주셔서 고맙습니다. 오늘도 편안한 하루 보내세요.",
+    "반응 남겨 주셔서 고맙습니다. 건강 잘 챙기세요.",
+    "읽어 주셔서 감사합니다. 따뜻한 하루 보내세요.",
+    "함께해 주셔서 고맙습니다. 오늘은 무리하지 마시고 편히 쉬세요.",
+    "고맙습니다. 몸도 마음도 편한 하루 보내세요.",
+]
+
+
 def load():
     return json.loads(STATE.read_text()) if STATE.exists() else {"answered": {}, "flagged": {}, "skipped": {}}
 
@@ -310,7 +319,15 @@ def main():
             st.setdefault("ai_q", {})[x["id"]] = {"who": x.get("username"), "text": txt[:200], "hidden": hid, "at": x.get("timestamp"), "todo": "앱에서 삭제·차단"}
             changed = True; print(f"::warning::AI 질문 댓글 숨김 @{x.get('username')} ({'숨김' if hid else '숨김 실패'}) — 앱에서 삭제·차단 필요"); continue
         if len(txt) < 4 or re.fullmatch(r"[\W\d_ㅋㅎ]+", txt):
-            st["skipped"][x["id"]] = {"why": "짧음·이모지", "at": x.get("timestamp")}; changed = True; continue
+            # 12-22 운영자 "모든 댓글에 뭐라도 답해": 짧은 반응·이모지에도 독립 검증 받은 짧은 인사로 답한다
+            ans = SHORT_REPLIES[int(x["id"]) % len(SHORT_REPLIES)]
+            if dry:
+                print(f"[dry] {x['id']} → {ans}"); continue
+            c = call("POST", "me/threads", {"media_type": "TEXT", "text": ans, "reply_to_id": x["id"]})
+            time.sleep(5)
+            p = call("POST", "me/threads_publish", {"creation_id": c["id"]})
+            st["answered"][x["id"]] = {"answer": p.get("id"), "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "by": "short"}
+            changed = True; print(f"::notice::짧은 반응에 답함 {x['id']} → {p.get('id')}"); continue
         if FLAG.search(txt) or re.search(r"https?://", txt) or len(txt) > 400:
             st["flagged"][x["id"]] = {"why": "의료 판단·링크·긴 글 — 세션 확인", "who": x.get("username"), "text": txt[:300], "root": t["id"]}; changed = True
             dry or keep_idea(t, x, txt, "flagged"); continue
@@ -332,8 +349,9 @@ def main():
             cur = par
         hist = hist[::-1]
         if mine_n >= 2:
-            st["skipped"][x["id"]] = {"why": "같은 분과 자동 답 2번 넘음 — 세션이 필요하면 직접", "who": x.get("username"), "text": txt[:200], "at": x.get("timestamp")}
-            changed = True; dry or keep_idea(t, x, txt, "skipped"); continue
+            # 12-22 운영자 "모든 댓글에 뭐라도 답해": 넘기지 않고 세션이 직접 답하도록 flagged 로
+            st["flagged"][x["id"]] = {"why": "같은 분과 자동 답 2번 넘음 — 세션이 직접 답", "who": x.get("username"), "text": txt[:300], "root": t["id"]}
+            changed = True; dry or keep_idea(t, x, txt, "flagged"); continue
         dry or keep_idea(t, x, txt, "answered")
         facts = facts_for((t.get("text") or "") + " " + txt) or facts_for("오메가3 비타민D 마그네슘")
         body = ctx.get(t["id"]) or (t.get("text") or "")
