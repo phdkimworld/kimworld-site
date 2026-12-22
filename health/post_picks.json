@@ -25430,5 +25430,77 @@
    ],
    "not": "히알루론|비타민|엘라스틴|글루코사민|MSM|보스웰리아|추출|효소|혼합|복합|젤리|어린이|키즈|강아지|반려|고양이|네츄럴코어|황태|딸기|스틱|밤|헤어|모발|트리트먼트|멀티|다이어트|뷰티|이너뷰티|관절|피부|탄력|미백|주름|석류|레몬|앰플|크림|마스크|사은품증정"
   }
+ },
+ "hives-night-itch-fear-vitd3-12wk-story": {
+  "title": "밤마다 올라오는 두드러기에 비타민D3, 하루 4,000IU",
+  "point": "만성 두드러기 42명 12주 연구에서 먹은 비타민D3 하루 4,000IU 기준으로 골랐습니다",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비타민D3 한 가지만 든 제품",
+    "rx": "D3|D-3|콜레칼시페롤"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "비타민D3 하루 4,000IU, 12주 (만성 두드러기 42명)",
+    "rx": "[0-9.,]+ ?(IU|iu|㎍|mcg|μg|ug)"
+   }
+  ],
+  "items": [
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=2878707&itemId=13411800&vendorItemId=3272323354&traceid=V0-153-097d713493af97bc&requestid=20261208030617091042541125&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/8KsGBL0IOv8h75Ue8Htw0a6jNWiLTYrnhN0EJ4Eryq9PWbohLphtH9pjk4SPho0HZ5dxJeClAwq-VtNcXxd1h_vjpIiWGtvKhohyRUsjW7v1C8RwL2bXZMlzKyzm0few34jopI7NoYD9iYGfw66k1zS-wpIKqXANxVvbvUzlCY6XEZhoAhCR6SLB0xB0wquBKIVEc5NDqldOu24Wnp61be4ZCiAsZtsOpLeTL4t0iSle8goMz7ZkA53Bvt21RHbruyQHR76UtE0BvZX27QmL05nTCohN1drhEfuOuIy6nWli-Xqau_-cr3WLtosnat5HUI2YM7b5m_DbevT2UmIu2gh59VPwniO8d7YxYkHePtwD-_f0X2R1Y8xCWW0O8bGOB2GJXR8AMDBB4TYiEgpEH3wTcZOR0VXMd_NHoH2YURK80h3nHNdptdHzxmu_IR0_ZZov39zQklrFubv_iABD7vcvVRCeMllqY6uyjgsuLtsbElCTCBjC2WnLu9TubDBALyXqoBhNLME2zRUeikImKbggPkD2zRsRCTAM7vEdKkqTSGnxwAR0XvmuMkHVJw1mnPzY4IxgbXlB_WEQ6dBsrMVqwIqlfBI5pg==",
+    "price": 11990,
+    "rocket": false,
+    "src": "search:비타민D3 1000IU"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261221221644535274828194&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/4sVwu9MHbuZkT6Dy4pi6H1yaIfL7ih7gdEMne6BCoFPQkvaIi_lTtnUzVgWiTcORdXQDexjD1aJvRVSokqXxKxT543YsPzf4_vQvj4y7miSmiw4W2UjN2f2pm9PiXUcEJqlzlKo_kRbDwVL7yrBrAG0xkkDzfPJ19U6JyUF3x62kf7bZnkvsNxa74QP9o6v2V1gNmwJCfA_wnyuhNXCB5GN7RtbXGne0oCg7Zjszg7_Z3107aJiHYLMrKLuzodrT4lnp95hpXFwb_TQgVTBpj3K5IP8TL6MCm6NxrauhSX3tOzAu9BgLA593VJh0aYayjTer0vWVmZ3wt0LoZGYKrh6yONBAFUeoA3kUlBXBC07ZU09JZQ2yJI3ueUtxgDWvTLm-6VUYg0d005QEEA1H38byB2Wzy3k7KKLM7QukxwJDDeTm1VlLoHtKlnQGChlJlJRu6ORjwjKXYdxB5HVNch-lNX1BfrpF9DUHVICtiEylN3L3gh4qpj2gtziNSa8HE8Qd56tG2USord-t-9FYsyDsYM911AfNowslgNiz7cz65pHn6BN2",
+    "price": 12660,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "스포츠리서치 비타민 D3 50mcg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=220719092&itemId=688523648&vendorItemId=4765824772&traceid=V0-153-95368a167719bac6&requestid=20261214070846703091284757&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/V3tzWPEgxDyuZZW7VyEFgsii5nJRkTEdDN47DA6b-kYICw5uB3U323WtXXfp2bzvfWd3XHsyGjGmaM5fsWTV7m77m_-LW-8Is8XCdqZRGcalEE4T7iVM0F57hU7xVo3YkO8sylCu-0fDhQZTb1II-RupwFebC7gsQYvavNXkkFcMLS4Bl8l04g6vluNd1t20a2uhxrPNgn3QEdwuLJepwibXduAF6z216QVwdOlV90YnlB5judcnhKBYUpZVWKO4-9mPJfCkRoDZLAggA6AItWRFwqMFP_0Ct3yDC0kc4iYE7E0FVb6Z4dBQCL2jMmGyzoAgAoJRw2QfveYfNBmZJHU76Exa4Ax_fDv8CltJAdf51aeD5hZP30ej5fcKOmCv0xP_SWPGZzb-3pcObHZn5pp730C4pafWXAsFcz93HjTIMukwnNWqyni40z--mlhPxjAcYBrtzh46BXZwc2fJuF4_3emg3Jb29l8ASfIwSjJLHdfq5Cj5c-Igpi0bBJ0482DrmyMMmo7whMwLfN8qaK9Z_hTaHPBCl1oSJ7kbLi15gmjv",
+    "price": 22720,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6731355502&itemId=15685725858&vendorItemId=3000274541&traceid=V0-153-8914dd760a1c9fe9&requestid=20261222001436446010864784&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/I9ITJzrPrddOgdjvI8jKxditWOXjNiT6k9MSDivL-k-kN85hDnO7IdF1N2WRti9yT8YeHyWtkdMu9yd_2dj2qmP1Bw2-rwBYZ8l23loNjhr5Q4s5U3r2PRHWITiqjwmK8gnuirWdGurC0_-nVgTZfT_oKP8Rp02PIOZ2fk5MZmQHb93Gl-3Umat92j_9cc_NXiBNirNfK6wz92WkjPCjbcj_wZFUVqbPbGZJ2vJq1HeoIeY0Xu9OelS-CsJkn-PgK9s_0QTSjNag3UkNw14WTNLChYo8cnACxeI9J05OeJg_giF0wejnEY2OCQiZjSL270zmTpiPm_ujj7WlREoboXlXp9SMQsrLG7WjZNh3bFQMOc6DPX2Wx_XgRd3_vU-RpTqbfc2Y7FrYdwzdeFdFKG6TQbtTzW10DBHcXHQf8rLiydLsQyMJdCWzbgKJhsTwbJW6BSnZRW8dPfJZFwf5M0sdd39MCIcpgOB-1XIk2zZZW6LIEAdd5t8YtPbuGgS8k0l6thMrSl_1FnT-1fXFYm9Dbfh4",
+    "price": 11540,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "밤마다 올라오는 두드러기",
+   "비타민D3 하루 4,000IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 4000IU",
+    "비타민D3 2000IU",
+    "비타민D3 1000IU",
+    "솔가 비타민D3",
+    "나우푸드 비타민D3 2000"
+   ],
+   "all": [
+    "D3|D-3|디3|콜레칼시페롤"
+   ],
+   "any": [
+    "비타민|Vitamin|vitamin"
+   ],
+   "not": "K-2|K2|케이투|5000|5,000|10000|10,000|50000|칼슘|마그네슘|아연|오메가|멀티|종합|복합|어린이|키즈|유아|임산부|강아지|반려|고양이|젤리|구미|스프레이|드롭|액상|추출|면역|뼈|건강|튼튼|활력|피로|이뮨|맘"
+  }
  }
 }
