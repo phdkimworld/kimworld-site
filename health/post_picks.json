@@ -26027,5 +26027,79 @@
    ],
    "not": "추출|스피루리나|비타민|엽록소 90|면역|해독|세척|분말|파우더|쿠로틴|1kg"
   }
+ },
+ "asthma-night-breath-fear-blackseed-4wk-story": {
+  "title": "천식 환자 연구에서 먹은 블랙씨드 오일, 500mg 하루 두 번",
+  "point": "천식 환자 80명이 쓰던 약에 더해 4주 동안 먹은 형태와 양입니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "블랙씨드 오일 한 가지",
+    "rx": "블랙|커민|쿠민|니겔라"
+   },
+   {
+    "k": "한 알 함량",
+    "v": "mg 표시",
+    "rx": "\\d+ ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "500mg 하루 두 번(4주)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "네이처스플러스 프로 티모퀸 블랙 시드 오일 500mg 60 전 스펙트럼 냉압착 60회분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9783399470&itemId=29290196465&vendorItemId=96420383924&traceid=V0-153-b14f571dadb61a12&requestid=20261222195515053256956808&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/3MQ-qqGZxo8TPkOX3Lz68eFhoq_9PSrQGaxrxJFVpHs3GjX0VEIdlxEzl1Z7mLsuxwP485CUufYzyZmurk28J_xxzNXG-bqBVb6HAf21JPmtWWnzx9tTzd-mq1Cz__4pu_nSJZyPj7A-UT22KChKoUZM1ttpsZapM74NquiNEllmtm-BKf_F2eRNzTJgNrmTWihLjkVBEtPUDp01_HvZLOcYFq8YUztXmWH0pKrJbFhRsuvMEJrSror2Ijw3WvMdEX7yf9pMihnrsd0f8gzqn_UhqhIu47Bes9Lhq47Kwtr7za1IZpQuv8SIjB8Ybtlnpka7ePydvwvSlPmdHTcEjMhKZhz2QbWkLJtem5biyoq0h-EGARCmUkedmVbTLnO7GH6JRLk_IRJUVDeIhvERCprmvTP0YmOioW1q_p42N41zaoSMngK08F9ZM3z7JtXoXrLHoQJqk_kDovm-CUpJJYa6vbzbS7RrgwkxzyWM9VACD6hU9CFSLpNLDiS9JEZydFw0Q4umLz3tp7CrkDmjQx6pdee_viwPre4bbT-cbnAxsOQ68_gK4JZvCjY4jg==",
+    "price": 51740,
+    "rocket": false,
+    "src": "search:블랙시드오일 500mg"
+   },
+   {
+    "name": "어메이징허브 100% 퓨어 냉압착블랙씨드오일 500mg 캡슐 니겔라 사티바",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9433184982&itemId=28048984372&vendorItemId=95005820135&traceid=V0-153-386ab5e42bf4aedc&requestid=20261222195515883049405025&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/yByjpa98ZCSvvFr0yAS0wrcitOhP4i-JObwh9e9cs1vQeb4OfqUEj-r-4jmIMD1d2f7fAqDd8SuhEHjYHnI7_f51te7GqJdL6ybqOgkSa4nC9Dz0Pbx1WCvxP1DLYPdnMF6tm4Zn3jkYKHGyiu83vQTSZjY2K6d67F3tqErdBvnTr0SwuFTjjkpnFY4EvXKvvw9OINL7_SFLOPcf93hZ89EVQgJb1zfbBVJyNyFShltDFh9FXvWJG0E-i-8D8XLw_n_iuJ2WB74tfaVk_bb5SK_UXuZ0NdX8hFeLCiMG1mTiYCp2HcloFI7zyQBcHfSuhkc5HbfGfRZPcBPS3DBZCOAffncNZ-OgZwqcJMGCXrbhM54ycOGvqaujm-kT-oaz2s6w1hIzWvcfNKePMLnIA7fE-h1FWIa3MJ0advkyckDyhzgBycLRHnFIT5lH_zrlD7ZN_nJhZkGUf0u7Jjikww5tHKisrMFxbpNKQpgl3dMJIQRPAt-ZoUEafGcYUxFWk32tLtfPU7f87D-iF8fYg8ePuVItZDHG4-Xerr6-pLKW_Ozf54RMncGBbvY908sZgTTAtFSAl_QbJE1DFOyU0DEx_UU_x4bB_zXdmtqsTCwu5Vhr2A==",
+    "price": 69300,
+    "rocket": false,
+    "src": "search:니겔라 사티바 오일"
+   },
+   {
+    "name": "뉴트리코스트 블랙커민씨드오일 1000mg 소프트젤 60g, 120정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8638280701&itemId=28637866810&vendorItemId=95580721806&traceid=V0-153-1fb31b3e6924569b&clickBeacon=fd80fd60-fdf5-11f1-a3af-f7bc54e195a8%7E3&requestid=20261222195358642049405688&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/dlG2S9rDIN3kH9Yxdt_RS6GHypHbAf2SnvApjumLcbYWdPbwJYfu3gYAHwuMgQLfoVLJ_1N3_MgojRDNoWFlAF27ORJYe4u_zBD_Tyo6vvvJFp4FnPqD00dJCkgxz5SXantcUaWnekw6PTyHdGECcnuQIsN7m1VdRpS5uWIfN5RvhwtXCg7-p1TYllz-7Dk9xRTcNQ2A_yunGTIFvt2nm8z-t78MYoQroSWoJ1Okpd6vMjKUg2-SlcxThLpj7I1_yxa1lI-elVPhCbs5X-0TzMIIkIsvcZM40vandF010QRJ-WEjwV7B7zxU2I5q0LoUZJkx98xS7z15LuFgM7QTSh161qs2H6EyVrgc3avLSy1pN0Xj4gkeNEiHyxN8LRxUkQuh9VRBY1lW6dU25SXdK5e-SLx5YqdP9QiY-RwpC8i-RWWxWBnN5Zpf10brH_f-_aY49v5U5Avv7JuHn4xMbcrBwGSsW9zUP_HNAvSakU86tpYkiYXR_dOP2b2-E2i4Eoosfkf6nN245ieYgROl6A==",
+    "price": 23660,
+    "rocket": true,
+    "src": "search:블랙씨드 오일"
+   },
+   {
+    "name": "나우푸드 블랙 쿠민 씨드 오일 1000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1366688780&itemId=2398832817&vendorItemId=70393847161&traceid=V0-153-cf381ce3c35468f3&requestid=20261222195514381156586397&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/9ET8KUUB4bhCBsDn9KEpexxpdpeQgvajfojChuFWhPuxVIO-KYleJ592mmgO1W7CWyW5AtgG-KS5-rGgBD4ix8HKb_luNrMTw6-URMy66I5_F4SHfh3iNUhaPb5oBj1aIRumrN2a4sM3Mhy8Wo7MW-7B6O3tXRs5i7Ra0xlhYCNp8rCtqBTvDBmhp1liL1giMX5m-LvrlqRtHIfJ7G2JwgSkDsJy9ElfdUlKyi0bCblnuuOwr7CwYkR2leybHkpSaFkr78xD14AFvTse9oIqeiCEQSbxCF9u5C_rplBalB4kpLNCWRegXWgp2KX4sREflMzDDKa5C05_q4U4ahUUSmUCzDp5NJ9MHVqfqlsx_QogNq5lNhB6CwLc-j3imiGPW5r_CvQNGgLSW8qJWTrU7mL1_tNw8vv6a0_ZBhEVjW4-4pPuEK9JAn8uOnPTWV1SU8DKAFTY2rsh3shXxrr7R6jswrjJ4FNphnfIfJcWsO9-qqcPKUptgqvbWIy52kt8YqQVRV34xtxsDrP8OqHDK_7QTKCDq5QEdtOwhuNdfqKaV7dCLo6O3jAPh7vqBHKIYmM-Z23D81QDjr3wn2BGfwRMMYjUxFPxjAGyZpoRPl8o9iX6cQ==",
+    "price": 17740,
+    "rocket": false,
+    "src": "search:블랙커민씨드 오일 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "천식",
+   "500mg 하루 두 번"
+  ],
+  "rule": {
+   "queries": [
+    "블랙커민씨드오일 1000mg 소프트젤",
+    "블랙시드오일 500mg 캡슐"
+   ],
+   "all": [
+    "\\d+ ?mg"
+   ],
+   "any": [
+    "블랙 ?커민|블랙 ?쿠민|블랙 ?시드|블랙 ?씨드|니겔라"
+   ],
+   "not": "오레가노|2in1|ml|액상|비정제|원액|6000mg|티모퀴논 19"
+  }
  }
 }
