@@ -25071,6 +25071,14 @@
     "price": 51800,
     "rocket": false,
     "src": "search:나이아신아마이드 500mg 영양제"
+   },
+   {
+    "name": "나우 나이아신 아마이드 니아신 1000mg 90정 비타민B3 Niacin 5개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8289191541&itemId=26025148437&vendorItemId=96418431270&traceid=V0-153-ddda6b6ae4976ff8&requestid=20261222094159504001290609&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/LxRGiRiMlCsvqachL0OWjNGm2NwC2VXKLciMXpT5ixv0l7eyfV44XcB_J3LifITg75ygflarkrOTuhBSb9MnhSqBqKwf0ddi2aTlXka9XFRFhWsrw8n26H5HcHg0xW1CLJ1vwJlA6qBT3vgnmCOEAjabEvibkMkL4YazH_4JhOx_PS5NrS2-yWeGnYoozv-qWu-fkA0BtUCbPO6qZ2gFPwXFioX2JAKMSfPujtPRaWEOuyuPSQaNorMZISyaiSysnr7I63B8FmSgsjN8Bf-gaP65ynj2PM3Q1UCdfT-G81xnrA3Jqp2jMUkvQXvovyoAU3OcyNfkGsgrRGlDYZAOoejnr1XG3evMXdR84f-ZkLXgA4qtM7JxvpZ8U75qmeJASkuyEEReqmZujPrTdyLRK2JaNnudOcXoKzMRETosjZp3_gmZpOASmpyEOGPBF_xIwiMn-bGYn_GgM_b6lDCNBodOWegmFXyPTOSpVCFiaVlwwsVfXGgJo-uKDnRAEA7Ufcy0_bp05JMKXHfPT9pMVPPOl2lAgzimU9zs8YKQWawKZRvSTA==",
+    "price": 150900,
+    "rocket": false,
+    "src": "search:나우푸드 나이아신아마이드"
    }
   ],
   "order": "fixed",
@@ -25089,7 +25097,10 @@
    "any": [
     "나이아신아마이드|나이아신 아마이드|니코틴아마이드"
    ],
-   "not": "크림|세럼|비누|토너|앰플|마스크|트라넥사믹|복합|B 컴플렉스|B-50|B50"
+   "not": "크림|세럼|비누|토너|앰플|마스크|트라넥사믹|복합|B 컴플렉스|B-50|B50",
+   "done": [
+    "나우푸드 나이아신아마이드"
+   ]
   }
  }
 }
