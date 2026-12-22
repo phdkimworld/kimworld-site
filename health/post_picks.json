@@ -26719,6 +26719,14 @@
     "price": 39270,
     "rocket": false,
     "src": "search:크레아틴 100% 무맛"
+   },
+   {
+    "name": "나우푸드 크레아틴 모노하이드레이트 퓨어 파우더 비건",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8289046767&itemId=24444244447&vendorItemId=3531369642&traceid=V0-153-8fd07c7cc661189b&requestid=20261223074202511147743291&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/tEUMdSQMnKqOsMc3tLaVWFV-7xFH6liZdH05bTDJ6XtvVoKwWok2_Vu3QckRMF2XQ6UTcCRkoqo6WcF-YsUUj9UYVr3y5V6IAG1zD249-qHqNgrpm9-uMGE9gwgrTD2XTFvhSFPveu3eqyV56-NIaKiCi-qg5dvKp7dtEGM0dHptu39Q0_V_q6mtWpFUXay961KsSduJ2ywJGukQVZwyY0dDqtiloMfFDVwndAehS7mAYdx4yhcSXygWooIR1ekqYvKEfw5JJzciuVLcpOO-Nk0b-HuYtQyBpmLlTvAcJewZwoX1qmBDR_utRnIGEViNYJk4p5YjAysofTTNJjwiK5O_s_BMr_duRwDzGHtOgu8FqGlAwwxgy7dalEtho9odSKnGph_wr-xnMVdRuMSUkSdjd39CqcVu1zW2cL_A8JYE0uR2x3eyj6v5TxRJO9lJnP_7qfwYH6LCNt1-76_9JUudJq-CGWGsUg1i2mIELqywnEhDbXuBcB9P8iagCvCc_F5HD46gEx_9LxA5A7c3inkD_unZq3aU2txU_FA8iGzdj_W4zFfTKWc=",
+    "price": 12750,
+    "rocket": false,
+    "src": "search:나우푸드 크레아틴 모노하이드레이트"
    }
   ],
   "order": "fixed",
@@ -26737,7 +26745,10 @@
    "any": [
     "나우푸드 크레아틴 모노하이드레이트 퓨어 파우더 비건|쏜리서치 크레아틴|스포츠리서치 크레아틴 모노하이드레이트 무맛"
    ],
-   "not": ""
+   "not": "",
+   "done": [
+    "나우푸드 크레아틴 모노하이드레이트"
+   ]
   }
  }
 }
