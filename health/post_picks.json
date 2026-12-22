@@ -25650,6 +25650,14 @@
     "price": 35820,
     "rocket": true,
     "src": "search:비타민C 500mg"
+   },
+   {
+    "name": "닥터스베스트 비타민 C with QC 500 mg 120 x 4 식물성 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8402642643&itemId=26749709930&vendorItemId=93720774546&traceid=V0-153-96657875e9f26782&requestid=20261222214204024001830237&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/pW1c2rzR5thIsjyYpan1XX0hUprNWEvy4U82Cm77BisCoOZkBV6gUToW-33NK5tWnsY1WrubEPIfNlMMfTXSJ9VktdC7Q6ipQFy-DfuEfPcUsH36MJtmS_WlB4oUylZEe2B68V8uwS2-MSQYcH9Y89r8oY6eaPRldjRPQdg2afC0rPOLYgPo11V6HSo7eRs318i23lgnD2LbYZ7J7gmXt2D97TNx9KehVKbMe8fYdVFxNXw6RjF-K_5N3_rZRg55gjS8LXdkPnQE7ANfWf2Uj3vaWqnpP9-jdvjUr2g9_e0tYDTSuEMXMfKWQP4qTKQoru8-NkaPQ5lIYZn6g-cq5QC0GtCml80syl_yJW5jNUcD7DH8PUx4J-HswiI2UGhfcBOh2lgaFlsivBiIwU6KO0fuhpVNKjKbtG9pzDgzHL4eAEdYXZxJedtMInUX8YpgnstTNaQyEbNDL8aAbj2oCN4mPwPlG0igbYnbXGs0_LMD44P4KEURL3R1Gn650ND7btYhaVKsMMcsXeVzp4jTHgiqwBofni58VdpVy1mAe6K0wh_jstZL",
+    "price": 84600,
+    "rocket": false,
+    "src": "search:닥터스베스트 비타민 C 500mg"
    }
   ],
   "order": "fixed",
@@ -25668,7 +25676,10 @@
    "any": [
     "비타민 ?C|비타C|Vitamin C"
    ],
-   "not": "플러스|컴플렉스|크랜베리|타우린|B 컴플렉스|아연|비타민D|비타민 D|콜라겐|레몬|구미|젤리|츄어블|어린이|키즈|면역|피부|미백|앰플|세럼|크림|마스크|리포좀|발포|분말스틱|음료|병|멀티|종합"
+   "not": "플러스|컴플렉스|크랜베리|타우린|B 컴플렉스|아연|비타민D|비타민 D|콜라겐|레몬|구미|젤리|츄어블|어린이|키즈|면역|피부|미백|앰플|세럼|크림|마스크|리포좀|발포|분말스틱|음료|병|멀티|종합",
+   "done": [
+    "닥터스베스트 비타민 C 500mg"
+   ]
   }
  },
  "ra-joints-swell-fear-coq10-2mo-story": {
