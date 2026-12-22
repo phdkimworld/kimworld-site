@@ -25150,6 +25150,22 @@
     "price": 14500,
     "rocket": false,
     "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "비타민 B12(메틸코발라민) 1000mcg, 120캡슐, 비타민 B12 보충제, 에너지 대사 보조제",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8853172952&itemId=28238781152&vendorItemId=95192385992&traceid=V0-153-5cc2dbfa0ebdeadf&requestid=20261222104204312254357541&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/gh6Pova5fiGChudGgh7j7QuyLhpmDDFD1MGfD1FWdtMir88XT5AhMGcY6iZkTKodP8Pf8ykANJ8qs7ThytGnj91wCIMFCS6UL9lLlNeORQ6WSMxhKAq7OSiOww18aOFYF3GRfaD5k67sn5bSzFPr7_DlYHP6WJrd_1jyaqa5oOcbIwYnuELreCC93yfcrgIK_IL-Jv2DOcg39csdNKkKM0US3V-11r3CKgZpmoA-r7HgXcvExpGZgvzQ6qiW1bOk7te7n7QEdwHnJYNKkPQd9U5-t99FIb1WUR7eC3uqqeyLZFQGdwJj0g4ST2fYCxtOxG1F5uOb2RCvCLO7I40w9L07t9NwLOp7caxWO428e3B7t-e7LFBqQPL_eVjA-nWOmCgvYBr5Uld0omp0YArhA9lNGSGqhN_pMQ2OglwE_ZYPtsfONPRf0NwE16gyIq8SpcJ1-HWjAhDKwOD4xoTNS2neT8XR4kooEMnlp1njKgcv4jfvi_-gi4VMRgtXBJDiLHTJjZ_c7vAsrQBkTeIUbE-mnn8ZI6whFkfyc0uKr-ean22CUzYSbQ==",
+    "price": 16100,
+    "rocket": false,
+    "src": "search:메틸코발라민 1000mcg"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 240캡슐 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8213688394&itemId=25482393353&vendorItemId=92122597359&traceid=V0-153-97d9f5a20666b434&requestid=20261222104204312254357541&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/sBNj-lt--meKfJZBsDCD7xE4YdD78xq3SQymspakBFyNt-XL1LzcdZe3V3MUE_JQcEQ5nV0gJ3LOISEWq2_Ad9tdf2WMl0ENGA7DABQz_yb3UxhTyLpQKDBRuUgQDEUdYxG5XexoV6NSpw0_-w8DEffxM0JLycuewpj5sLRM2YnnDwf4TudjS4Qehm1mqQD7nLbRqE5YMCap2mgJ6r45UvUQSc6z10z2-g0UfnOSxh930fF0Dl5Qrbo_R2-jYSrmSJpWQLZ9rBedzzYG5dgR4IPOs3nIVbfJB-1Uxe9U5R_HMGYH0xotUO2yf7PUEBidxKO05Dv14gxxZhtqGHHNTbngbOCXyCx1V-Agvo8kkE7NvLJaj_yWsx3OkthyVpFvH-Rlk9ir8eIGvwT3qQ9Bo6bu2eYWzoQNsfifYSx6tLudF-QhgZyn-4GX-Qyk1q7A3WINKgwONWoUh7lL7UBYT6kHic_Ptzva-0L4NKms32YRYcXmrXO31tbHrzSNkt1EH9s8uILemtaMpfLCvVaKGcxCiVeJvidyVRXhX-qjMHM8QiNDYYUHXNw=",
+    "price": 37800,
+    "rocket": false,
+    "src": "search:메틸코발라민 1000mcg"
    }
   ],
   "order": "fixed",
@@ -25167,7 +25183,10 @@
    "any": [
     "B12|B-12|코발라민"
    ],
-   "not": "증진|기분|신경 혈액|5000|복합|B 컴플렉스|B-50|엽산"
+   "not": "증진|기분|신경 혈액|5000|복합|B 컴플렉스|B-50|엽산",
+   "done": [
+    "메틸코발라민 1000mcg"
+   ]
   }
  },
  "heart-racing-uneasy-omega3-12wk-story": {
