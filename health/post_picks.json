@@ -26366,8 +26366,8 @@
    },
    {
     "k": "한 알 함량",
-    "v": "575~1,000mg",
-    "rx": "\\b(575|665|1000) ?mg"
+    "v": "575~665mg",
+    "rx": "\\b(575|665) ?mg"
    },
    {
     "k": "연구 하루 양",
@@ -26391,22 +26391,6 @@
     "price": 31500,
     "rocket": false,
     "src": "search:스완슨 글루코만난"
-   },
-   {
-    "name": "더 지니어스 글루코만난 1000mg 캡슐",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8404542590&itemId=24778637354&vendorItemId=91786619555&traceid=V0-153-d7b818017411e946&requestid=20261223000213503059222664&token=31850C%7CMIXED&pt=0&slot=2",
-    "image": "https://ads-partners.coupang.com/image1/Neo7z7cpFQuGxE6WNQUeI43bY2eh6hh7vWaGrPRVRws2z9iaCb3lmSsICqnlHJfMeLQpamKzOf5X2ahxPx6Wy7X9EoMmsSTjf9S5icpWlYWJhmYFzDQdlp3otg778VO4NHiNE9iy5JaKIzA50DIoZ_NUUTk1QDYk8Qjcs7schN44apsk9qhMXEbYL08BXhVGnnRTnyzou2VsVf28WNQl3vtkDltHE576c29wDJatCxf2grDzxSkJZMiWNQdrQElfIUUJKojbj-mG9OnCV3d_U4XLPlUVsipGwYJzPR6k2QDND68kgw66MpVNOd7AwTPhV3nguJLoFz34FzlJvq-TICyezpRKFOb3lWnJQ_bBrgcW4BU6mgPmiahbPaExTOosUdu9SqiNw7gKatw1auVg2I__zpa3ZAsbAijdAY7C7yuSK3phectDCOqYko9nUNXUfdpgYik_u4Fcuk0IdeR4XhFacKtfnAAvmgJbws2uN6omFSTat0jvVYClBs2cRCCBuZljkqAfGmD8a2xjxXwfQoIfcZAxy63aIHlwi3AdYks7Z-noFT1FwB-U",
-    "price": 54300,
-    "rocket": false,
-    "src": "search:글루코만난 1000mg"
-   },
-   {
-    "name": "푸드스프링 곤약 글루코만난 1000mg 120캡슐",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6499766431&itemId=16699743871&vendorItemId=87020236753&traceid=V0-153-85f2ea91b487530d&requestid=20261223000213503059222664&token=31850C%7CMIXED&pt=0&slot=4",
-    "image": "https://ads-partners.coupang.com/image1/oJsrndsC95KPxVtRoFaZ_DJrogSQn_tbNLie9aDuRKJ4Ew5KR53oXn9va1TC5d8mCcVjaYEAVAKcQo7AppvhWYcrgOV6n30CAlCgqWqLrX8hOnMHB3ruGT_jbiVgSUGQwucRkZhCM6lRe3KkKO-ZCY2cUbsI5LfITyyPkhstmDOJxZXIU1x_STN1eEkor6GH9j1rwt6QmCxKCfsrGS4zzV0E4RDN9fA8pCdwpMWM7YY4nCdW-3BoO5QVxHm3Y3zVVJG8WvR1-qPsGu_cf6wz1XPrcTZlumYX7N7Z9vu2ShL2MDvbgJecLPwCecFIW4fg0JSfITHL0LQlMh76gt4zAuf7D21UXr8dVNZtGaZRVOyxf1d30444M2xQqLEUUf_ttBFltY25GOEksWjPqQP8lwtCT0bCJBU7tH2vE2ViK2ZKdTXV8GK6-c9DjIF6-Z1uYqzsCvX0J3cEN8LjqmEABxmKZ0blV3gPyZt3wP23XakcBRuzxwWQYF1Y2weoAXyeFYBjNI9F4r-vYXNt_XASjF3guF8zEF46I8qxvAFMenUOcbcIZN057saYYhU=",
-    "price": 99730,
-    "rocket": false,
-    "src": "search:글루코만난 1000mg"
    }
   ],
   "order": "fixed",
@@ -26418,10 +26402,10 @@
   "rule": {
    "queries": [
     "글루코만난 575mg",
-    "글루코만난 1000mg"
+    "글루코만난 665mg"
    ],
    "all": [
-    "\\b(575|665|1000) ?mg"
+    "\\b(575|665) ?mg"
    ],
    "any": [
     "글루코만난"
