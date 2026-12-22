@@ -25953,5 +25953,86 @@
    ],
    "not": "시트룰린|오르니틴|복합|아연|마카|쏘팔|흑마늘|효능|활력|남성"
   }
+ },
+ "cholesterol-eggs-fear-chlorella-4wk-story": {
+  "title": "달걀 부하 연구에서 먹은 클로렐라, 하루 5g",
+  "point": "건강한 성인 34명이 4주 동안 매일 달걀 3개와 함께 먹은 형태와 양입니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "클로렐라 한 가지",
+    "rx": "클로렐라"
+   },
+   {
+    "k": "한 알 함량",
+    "v": "mg 표시",
+    "rx": "\\d+ ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "5g(4주)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "KIKI Health Chlorella 500mg 키키헬스 클로렐라 200정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9183683002&itemId=27086987352&vendorItemId=94055225680&traceid=V0-153-cc679e1ff4babc69&requestid=20261222185351841189420287&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/taqxAz6X0-5pq0Pxtb5vOqLgynZPSh0nwcJ9ToQkj0jqjkhSRcwsfHu4KLvrkSghxUS0H73GlHRdXTZA8laT0Bs9awxc-f33XkvhIgvqcpMZlXVKCDBUFz8a4p1clT--PmnTglijMsBPDSGf-qNjeNkt5funn2j_V8S7p6YSsOJUWn8twhwXDGAZSPki7mR7G5gU4ynQQNjdIA69jxaZHyVAM0uFUpXTDhUmyMFrE-N1V1vhA-pccWNnAxoRlf5EmyaDkVKvJ3Jc3ACa88la-l0F4-quWlH2D16RfWhwLCrTzNTdDv9thWBJGF4ooohcNh-fspvAMecKgmBjWoiBtrNn5j7OV2e0YzKCC-SJiodi9S1ghkG4Zzb8MDhs5V6rAH3MxW8C4NtoyRYQgCOFcWSxfu7nq6XA6HymFECDPOBLVAPrO3D8IiDND9Ya0UQ94RMFB9dUc4qwtcNWsLeSeKOxIyoL6AeIvFAeIiOrERsV9cpQB0sWtmU1rgYQFX_mjW6oB9hYAHYGB2R3YScNGzngSa8eAt2oKrfPFGjPo_C_kFuKbyM8KsTYWRKMTq0emlsTXhes98r8Ejj5yEUjS0A5-1__JquOhl--HsMR90gMWVgTsgVcxiHp",
+    "price": 29800,
+    "rocket": false,
+    "src": "search:클로렐라 500mg"
+   },
+   {
+    "name": "썬클로렐라 클로렐라 500mg 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7821833792&itemId=24885814569&vendorItemId=91316797611&traceid=V0-153-f0832049fcb07332&requestid=20261222185351841189420287&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/RnNArStW4QIPgfHqRtYGZTZ8oQz5Ir8zoI8bxPlfHyp8npwj32Er9p2WDhuWSyoathzqDbKLXIzkPJgQnH2YUokr5YezK6OT9Xx04DtdIktETDbAMxVANCtOYQZvM3gFWDeD7_7q3h2jC_6om0Wx-A3HYW6NyHBsap3l805kzH0cWT589V10De4xfkDtSn3Ho20sWLL9Aj6-QQACZb5A1vQGHyQ2pjwx2Rrkcm7ZrHTTOXzoFFxEk6Zm621U1ftvCGF3hzcQu5C5gXOUCOBos4hpHovsohFrMbUwh_jJF-ALVhOV9gHbxnVZh2UrN6gA5mq8yjjldiRauvks3Bl8M4gYPcy_GUCmtxrW0RSQt-wL1dslLANxXRfZGHCpmqem4j5EZHKoRPIEdm0ZyQriHNcLbPDwKxG7DmoayZVNJCwlWLrBHRmIRQ5Z0MpSkUUciN-tvbL3g_c5YGUfOMji97Nl05dvNkrcC3lEMsjx64PrqUA9iFmJ4t13AkQh8G9eQDsazl16kxs-UkPC6QaCT082jjS1BLRR4IlzHoPBZrB07XQobWUBvP4gtXBeHtN_i_nYdo5v7T_WzRe3kYMnsxDVugxWUMC9UGJqzdi3B_2DqtkAzPmgiNs=",
+    "price": 55400,
+    "rocket": false,
+    "src": "search:클로렐라 500mg"
+   },
+   {
+    "name": "일본 아사히고도 아사히뉴클로렐라 클로렐라100% 200mg x 1550정 310g 1일 총엽록소 85mg 세포벽파쇄",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7593483681&itemId=20381598108&vendorItemId=96210656749&traceid=V0-153-5c421af5f5682541&requestid=20261222185350218218084760&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/CKToKj_HLORNUwu3CI7QAhdfQoDkcqUNfD1jwLLTZgwPGPozQWidfPZxzhNk1aj7FIxK69HzNwPS3B6VVtcNqJ82Es6Mp4PhFu4QY-FEUmqcYIIlGF7Sjx5qCCCcB0VH4E3YwuT0kOtt0GsdUTndrgUnQ2-l1-UO5mNsF_FstQXamsy5r6zg_p63JrL3qR5DK8W7O1sDpu32_hrGiMKriCRTTZBKE78iaym93kWdvVLgU2DfZSXrdT9EJ6kDW59-6pPGR4jmxFTlGkB_AuWxKVUsrhS4EamD4Mu9RxGuaa-qQGAS2Wb2GpsMK7fabn8pV4awnTySoDEj-s3vkwmIp06TdI7lXhodjZJx-dInh1hGrprWt_hnJcSO1nUxTCFTH9j52halz4pw50XtanMNO3rNu_oOUgRLGcsyv_Yv40cFZaDSQVs70Y8NwH6pNgK3fQOjacPP3VdJSeJNHK4mvFHg_GnSrPtsf9mutf9HgXPbIYFsBVJIhTz3z5z--YdMuoSEjUcVJ1YI0ubr58haZe0M3ihHC3KkWNuucxJtxBf381pgS3YWkF6BC7tJ",
+    "price": 45800,
+    "rocket": false,
+    "src": "search:클로렐라 100%"
+   },
+   {
+    "name": "검증이된브랜드 Nutricost (뉴트리코스트) 유기농 클로렐라 500mg 240정 다아시잖아요",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8445564445&itemId=24905519959&vendorItemId=96173236186&traceid=V0-153-71ba27e95271e8d7&requestid=20261222185351841189420287&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/IISbLvcmQQS__LApIMySo1uN2Crs9U78uK2dA6exD-ECGBLE0T02fqhUu0t_oiUWVze82jpfF4VRtGX5CTMyuyk-VBrvEyfz7bOWVirbOQrbCsj_hR14qeDtEAVEZ9n-r6EOYxW3VgisV797we3osd61j2Mc-_TqbvDWjuATjtciZkwtp_uRzss6nobegxvfb91VAGJBCWypXLCxdlWEjU737enYBJCtT08P7Oas5rAxAhy135b6v1joCG5zlxsWF_UzvQ-tu8ae87OHBO3hSe1DK8x8Z6CBWZZatEAIxr6RUB2xJYxuhskSKrXp0yAPnsYxQbHcnhClZ8z-aQ43FMozDrpTmKARMvyXGtNZcoTin5KzC9I8-m4tS8tZzn2CJ0aIOsP-nDbt9VIKT1pF8GpDDQFLPvPT8RHo91t-dQDR1e6eBL2hznfURFaiHqQDBSFoS2WyR7SR3CEEpg5F0AuHM37XGC1nk8DH7zcrBoh4ySrmhYtFej69xP53kdb_q0iybdvOw3tb7j1SCetkXpFQb-llzAizbyKRPWVBTASVjt7XgqsQnDuuHfO22Nwosr8hlYPfKfjGM1nEtOMMoY7uFNw3KuLucKmnhYErAyGELfhm2yFwJA==",
+    "price": 30080,
+    "rocket": false,
+    "src": "search:클로렐라 500mg"
+   },
+   {
+    "name": "뉴트리코스트 클로렐라 브로큰 셀 월 500mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=216731048&itemId=666483589&vendorItemId=4722783213&traceid=V0-153-d49cb40e161ad0ca&requestid=20261222185351841189420287&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/sbMPL-imeKIPAaANsZcIVgsxgQeUhZhdObd1qcabV1piwsKSgRg1UA2d7liuDXYTQap7k28Nj0w2gXtBddF8hV4pYiccgFC0iYA_-3Kr4xTECr15Pz3e7k86JAsAnNRCE4B7AuRyhaFiu9RLLlCBxFDRKmoknslaptVjee1ZMFoyD4yQXFganUtoX39gxZlZFeTAYvJP6RZ1ppnyuz-b4-Wb-78P18GDiy2gWSNu8uCK5nFCL6T96xnO9BHlUN-gI_AnMRjUT9Orugr8iugx_S8ewn3qvR6T5yTSFi7xVLOqOnHCB4fzfXceUsgYv316XGMGwjIdf55W2E5NeKFmRA2AJ2FE2utvmbcRpDraQcrX0aQuLwGeQSLHcrdpZfV3oC5l7byuWCt3SlKsJ30T7bES8aMSPPk2fSaDw7xGcS6f5nsXtXqZZ47jWHFc3F1Mme3fO8GFctF8aOxosifZ8NJ5QKb_fwnPX7kG1DH2ur0rxSUiluD6iILwt-XwT-W_wTWwM5ngArnFUkZGUU78W6cfAYtEf0WayIxilkPurfJ0IMB9yYxDIm4k8yaOWlIoODK7D0t9DJNobdd8SC1YlGJObIPLluxnoyLlOzviZ9xY4OYCxn8h",
+    "price": 19530,
+    "rocket": false,
+    "src": "search:클로렐라 500mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "클로렐라",
+   "하루 5g"
+  ],
+  "rule": {
+   "queries": [
+    "나우푸드 클로렐라 1000mg",
+    "클로렐라 500mg",
+    "클로렐라 100% 200mg"
+   ],
+   "all": [],
+   "any": [
+    "클로렐라"
+   ],
+   "not": "추출|스피루리나|비타민|엽록소 90|면역|해독|세척|분말|파우더|쿠로틴|1kg"
+  }
  }
 }
