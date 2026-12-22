@@ -26415,5 +26415,72 @@
     "글루코만난 575mg"
    ]
   }
+ },
+ "diabetes-meal-spike-fear-vitc-4mo-story": {
+  "title": "식후 혈당 연구에서 먹은 비타민C, 500mg 하루 2번",
+  "point": "2형 당뇨 환자 31명이 4개월 동안 먹었습니다. 1,000mg 한 알은 연구에서 한 번에 먹은 500mg보다 많습니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "비타민C 말고 다른 영양 성분 없음",
+    "rx": "비타민 ?C|C 비타민"
+   },
+   {
+    "k": "한 알 함량",
+    "v": "500~1,000mg",
+    "rx": "\\b(500|1000) ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "500mg씩 2번(4개월)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "네이처메이드 C 비타민 500mg 캐플릿 글루텐 프리",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1281743580&itemId=34128075&vendorItemId=4041694524&traceid=V0-153-0dc5ed511e1f7e16&requestid=20261222235156908001839742&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/WCE7XzecNxCIG2hVWFPC9TnAUy7Cn9JlDTZiNVpfRjrfXwmXz0WZ_dfy4lpAvuwQclutryB85BwnAOi_oRXP8RZGABFaImCpxpNNwQjVwRSQ_eFg3LVdlFAD-D2OHtDgNmTro9Y9BGiYskPtyreHhymrabEoU1X0j9MjSSh5_FMpXGml1Dlt4sckuHa40fl714Wb-wZLAejvIy2jdWDkKXYZUYfQQTFvMLweXhSLRuiKRHNw-vEmkVCtaWw9wFWM8kFXKJUEKTRQb_us0bfRFi_UKVzBqnRtu6RoO3cVYlwN4OmWJwMa-QSpTm23UkNyonbO_quNpu1RGCnxEHkUgJf49HV9FfYSQVSnf8Mlvd23QkdvKpRV25zFrJmui6gCaGm6xV5ZF8Dsd0euOCNtxnLryIyqirfvTSX5SW3ov1ux88dXfbr6DGGmgE_W5cRUxqTfwMC3erZOpTQuPdO5B8LwJ3mMiocdVDCCVp6iO8Qew0MS1Wz6t0wdjSZ-Cz9M4XFzcsMz9UWGFP8J25N4DItOPngC8UdrYmsMivMbqtk=",
+    "price": 14610,
+    "rocket": false,
+    "src": "search:네이처메이드 비타민C 500mg"
+   },
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261222010521243265219993&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/eMqY97pE2iTzBHMfeFldiAega54dVw5JeHJQPdCXf2jpEMZA6FODHXUiKVAvqY23S70hDAXQP0c4nprTSpwLi9QbOOYpT_BBvCfsmHCyldNrbE1EGoBw3-07GGHZFcssjpmtvlhA2-N_B18yHXAU7YXGu3ObOvdjGRA4t1IRZoUO7gaNK1Eo8mNQG0nFMHaU7_vA2ggcmDj6WWPqkVdjM6X9F3tRY40ePDMUTPkSaeigpdD9n653hgT6kcBGViXcnLHcHCPmA-7NfWEnU4aFWajRvhBIILFjTx8FGMFUVoYYx6-9kudZar-ikTheeqZZzAsInUTu-xasJ-G3FTk-8gNI1RNP-OCRaLAMbJDmheTNI8O79mm3et21ZBwxkRX44FBc-ogbFFpLrQLWl6EVCHfG_76hST2W21PYMGvnTLXjP29DrA_LeVKkfUyfCnyN2Gk6lph5_WEpn_pWZeaNf-Whc4ZmIz5iRal-h_OaH_rHc4MwHUQ-jtdXaGylCV_AiJiUbRvOtVA8VkUeO6hK-Mo67KFUeR2C7oiKGYSFAYF35bFQFWo=",
+    "price": 17620,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "바이탈 뉴트리언츠 비타민C 1000mg 퓨어 아스코르브산 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7572767390&itemId=23548135426&vendorItemId=91529244736&traceid=V0-153-2c5daa2c492bc6b9&requestid=20261222235334863306673017&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/UAdQyONr8vUX3-6QUFIVvqcT2u4DUP_cfelUELkDCrkaKzpCdKpkP1low2_Mvj9rXRHOoincfKNeG4JNyCA8fRD68CpUXgE4iVewiWq-RHx8ezlKM3XGzVBt7pLorsgsTKzMYEofNBzcb07QBrdwc6pH6mIbKD77Ipmo_fxh82yAexmkQMfrWo1BSaicMXMQ62__QRRsv0POxCn1Zh0SYY9MOIPXV9JnebDgrgdVhETn67soK06M0Q2ie9E_GuML4u2aKfD92oIeIfKNBSIhqt2ssvzEsErTqV6We23QJ1AlEiuxJeAd19paGUKG-LQZvrTPjgYzLC1aghi0rjHm-Hc-nOp52luh2XoRwXVi-7cWPiuLoOVNsQu6T1vFrO_Z2GejevrzvSQ9MMKbpZGjtxWxRN3ySr6VjOLKU1PrZE0OXe6U2tuG15F-XV4c4PbUXvZdyjTPIbF1nOrLLdoGVgHwjsjhwrrbbZdTlhhKHR1Sb-nceWVAhl0jxTCFM_3rmd1VefSNRdJENHRaaTFCXguw0V9o9aIP0k78EqDqTv2oG-ZpGr77sFtRwQ==",
+    "price": 185500,
+    "rocket": false,
+    "src": "search:아스코르브산 1000mg 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "식후 혈당",
+   "비타민C 500mg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민C 500mg 캡슐",
+    "네이처메이드 비타민C 500mg",
+    "아스코르브산 1000mg 캡슐"
+   ],
+   "all": [
+    "\\b(500|1000) ?mg"
+   ],
+   "any": [
+    "비타민 ?C|C ?비타민"
+   ],
+   "not": "버퍼|로즈힙|리포|타임|서방|츄어|구미|분말|파우더|플러스|면역|QC|퀘르|아연|징크|칼슘|크랜베리|타우린|커클랜드|Kirkland|완충|에스터|콜라겐|플라보|츄잉|젤리|글루타|멀티|추출|2팩|x ?2|세트"
+  }
  }
 }
