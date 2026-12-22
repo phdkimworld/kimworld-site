@@ -26203,5 +26203,78 @@
    ],
    "not": "노화|미백|피부 영양|셀레늄|오메가|복합|멀티|크림|오일 ?\\d+ml|2\\+1"
   }
+ },
+ "period-pain-again-fear-cinnamon-3day-story": {
+  "title": "생리통 연구에서 먹은 계피, 420mg 하루 세 번",
+  "point": "생리통이 있는 여대생 76명이 생리 첫 3일 동안 먹은 형태와 양입니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "계피 말고 다른 성분 없음",
+    "rx": "시나몬|계피"
+   },
+   {
+    "k": "한 알 함량",
+    "v": "500~600mg",
+    "rx": "\\b(500|600) ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "420mg 하루 세 번(생리 첫 3일)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "뉴트리돔 캐나다 유기농 실론 시나몬 600mg 120식물성캡슐 Organic Ceylon Cinnamon, 1개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9473665694&itemId=28199960514&vendorItemId=95154277567&traceid=V0-153-e65e308c5f408596&clickBeacon=155d53a0-fe07-11f1-a041-b46747e63b87%7E3&requestid=20261222215620097000615044&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/kzh2Kb98A4j4viOHk6OC8Ls9D85pB0N2GNZN5JEsgmhp0yG3rSc-0oyMc3lJMMLTvYpYN-pXr3_P0lDzD1TFTOQerOy_v0ypMwOMA2HWL-hp6ApXeqgzmqiTK40xBYwad7Z62y7UKv5c88_SQfJaUkkiD7dF1iQWZLeBTuAzrnfNhOh26E65jhQbppsS79EolXfOanmmBA9wNKpJD2LnHI1EsRflavHPNclFa8JR2Qn-yIz1fn37xYAs8uugTNYap8pkx4C_DJapLq1bI1nzYm5Ha7glwMQgNucr9OTDAIR6ULkcWN0xwd8_th153MJO3Qhe2doWjv346Uw9_AXeJyNG2kFPiY5Xn9lxrl_3-j3jTwNY9jh8R-m1l5-Lvr6aZq0UdTTnLY50EK37qAy7a35Cz--gUxMI7dDbsk84k1MGcsQnz5X66eOhqEz0yQyTRkJAjgAnNFYb2AYsYGvV-D6_F-u9s_5XxrQvaxaQrpRPQrn_egjvN5JL7rl5YHkLcSBAj_w3zp7KLjt0o5XpyAEps_mZZGGbSXH_70hYwuh9",
+    "price": 35600,
+    "rocket": false,
+    "src": "search:나우푸드 시나몬"
+   },
+   {
+    "name": "지엔씨 시나몬 계피 500mg 캡슐 GNC Cinnamon Bark",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4703102918&itemId=29451876424&vendorItemId=96361086477&traceid=V0-153-5db281c14238930d&requestid=20261222215619725090496094&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/dyuNibVd1c4Uju_Xd1p0p3l95FaarnFsdON9lYbtVBFoID4g6X1A4ecuQ9kfdfPd9caXkPbcpQNuc-IRrUssDZchdCrlQoFfRMJ6_yV8TG7EqZBHaXBu93Y2RJ-dTNlYS74DnBWZ8QaDk7xC24zqifTpr-dY7efQJOOoeu0zIZKxRdCrM_wF0epmdphBFVvKXzIEC1xcTlI49zB38u9A2YRx95CLNslMDiiAxY-o6AIUcI5bso9do34tjNuiGC_bwlOYQoXP4XTyOffIGEuTrQYELR6aHXJZa_G-ta6vpaAnq7ls1PuxxwX2IRX2mr0FrSWrMwbfX_QcLFQ76LNtNvb2S4z21wdrroP0c61ThI_BbI4eDBHGLjo1BQR7LEv9k2qVVXLvXYeJJ3YDl3GRDZqzzQr7KjFzv4UjKDYZ6fpjkEbfyHswBFje8NT63nAyXGwdiZOK3T_p2kqeUtKf62evH0lp3DheyWpkMbxWguTLRlwBffuNlCfLZdouUNxNyOdAvGpwxM0oGMGDxFJp1Z3Ty7iWWn65-n1jwwZOKT6MmYH67u7ZwA==",
+    "price": 60400,
+    "rocket": false,
+    "src": "search:시나몬 500mg"
+   },
+   {
+    "name": "아이허브 실론 시나몬 1000mg 120정(1정당 500mg)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8011333046&itemId=24308521598&vendorItemId=91324405432&traceid=V0-153-2503c6e13fb21180&requestid=20261222215619725090496094&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/P-dM3LT1SdSpneaWP9Jj5IUV82gUWQIIGFKp3VP6ltPDYwfh1ORVf6FRtVFcz0EMR3IPtM9KClGvd-hswjMULdpHNaFH6ZofKoB5MBlsy1tLSyiwDZxC3c1tcTaiRO51Ads9KXy0c6MaAQSExB67j8bij2oLbU7WbLou17ECUblVKfjCpWZCKc_BW3JolUdOh9qNCfm36y0x0shAV9S2iqsK5htqk98pwFk0M_wb0O0ploPk_uFJXsMGUPl8xLDIui9qdwCettlgpiwmRa3ZQLi8a1wSRheda2PPRhSYOVS-ICjvdpT4pN1uwSHlcCqbaFUncDSH65Bq6ijaPOSSd51lTaTwE0uGiD4yc2zUituCiVSqBp_FOUvQ3IUpStLt-JCDdBzDh9CV6UA0u1Yv5MqlgYTeqyoShbLu1LvmUEmXNqDDaeB9sWudj_GaniIBhhuYElStHGRH9RWtzUMwOXfgzQ4m75GUQMnUBb2CEaT6degpEluFT95mgsBQXuef5ArwFhv6RS6iPCtVJOHXKuorEXfayjn5gxiDLJBiSEOcrk7zG2Wd2Q==",
+    "price": 24100,
+    "rocket": false,
+    "src": "search:시나몬 500mg"
+   },
+   {
+    "name": "나우푸드 시나몬 바크 600mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=29204&itemId=22232044907&vendorItemId=3086380544&traceid=V0-153-d025252f34a32317&requestid=20261222195357018164732062&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/cd11DdafZSBAOyL6cZvv18d2gy0rAXsSxxpuXUhfb2X60jlxQjPSK69vYZO3uOVjw3iY1EK2mb3WkZJemUtEZdPP3hioJJEI58TbRWEFWYAw8eVAXIHXpfKzAlhqFDQ5TdIlT1wxcF3FKFvyi2AXXCR4_xbw4s7GGX_CB17TpAjeytS3GjQJv0LfSJ8nM8XOpVEACxk-geW7RIN3fT20KTZ9fXUkdJ2xdKP3PiMAzvADv45oGmv5IesllLsTWx--bueB1RVXsCFRYV1IF47VL67-5eu6hhNayDl3Q5g5LRgeGrALYL4s1R0ERRasSDFoN8oVseJ1EzTsqC6mDs09Rapx_FNkxN3QzmZTxUTKvyiQuj6wCaaUsCrCmS_N06ZRdsCEOSh4_T70t3sbxSL04TujduBDRRKpWfleI9RfYrHDlGIOAxn7U_k6XiEdMdWVGWzouHAGzger7hFTkk5p27O3bH0Sp-qR0wj37YaQA1HPiQFjCQYCwCQf6b_9af2nGUVGTqp8GFlI9fr6sIPIf1rN1CJLCuFA0y0qOElI29CG-OmQKJQ96dSNBpTrV6v0VkT-EbQgl748OKfA9f81oLDN0cH9XakuHZ4qA7ltLiqjH10DlJmwyA==",
+    "price": 21170,
+    "rocket": false,
+    "src": "search:시나몬 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "계피",
+   "420mg 하루 세 번"
+  ],
+  "rule": {
+   "queries": [
+    "시나몬 캡슐",
+    "나우푸드 시나몬",
+    "시나몬 500mg"
+   ],
+   "all": [],
+   "any": [
+    "시나몬|계피"
+   ],
+   "not": "크롬|크로미움|chromium|베르베린|농축|추출물|4000 ?mg|클리니컬|20:1|20배|플러스|1200 ?mg|스완슨"
+  }
  }
 }
