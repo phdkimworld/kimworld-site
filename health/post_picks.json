@@ -26354,5 +26354,79 @@
    ],
    "not": "크롬|크로미움|chromium|베르베린|농축|추출물|4000 ?mg|클리니컬|20:1|20배|플러스|1200 ?mg|스완슨"
   }
+ },
+ "diabetes-chol-both-fear-konjac-28d-story": {
+  "title": "당뇨·콜레스테롤 연구에서 먹은 글루코만난, 하루 3.6g",
+  "point": "콜레스테롤이 높은 2형 당뇨 환자 22명이 28일 동안 먹었습니다. 한 알 양이 연구의 하루 양보다 훨씬 적어 여러 알을 먹어야 합니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "글루코만난 말고 다른 성분 없음",
+    "rx": "글루코만난"
+   },
+   {
+    "k": "한 알 함량",
+    "v": "575~1,000mg",
+    "rx": "\\b(575|665|1000) ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "3.6g(28일)",
+    "rx": ""
+   }
+  ],
+  "items": [
+   {
+    "name": "나우푸드 글루코만난 575mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=29319&itemId=70373&vendorItemId=3086593695&traceid=V0-153-ad5f936f6378e0d1&requestid=20261222235955739049408555&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/epGFr-ZnV-KmjbLqeozV2BPNp_2Qy7feFioZ7HxHLPvgHY1CsW0is-Vj9XDfd6njROf0vgwD3qiOWordlWjm0kKyzsghAezcOlxJBfacwHOT8fJw2LKxFUqfkdCNeurzoOns-80FyN451iPJI_9WRa5f04guz_oKe_3961jctl4eXGxN0jABQK625Kybmy13gT1whqjaOhDhxkexejttjSrmB4yXqX8d49YqJpuZroF37Td6k5NmulJR-cuTOj044WpnQfiWSaQRA47lEFQtxhjp99ieVKaMDbPrSVsWH-qp0WXpjOY3NlP4nqKq5DoeB4wAlkZBmeqqcrHLYia1K94Z6BBNdexsLSS5I0WYdA50twi_KiArxINOCCBuGmjcr6tl27SRsJr11RwzvJJObcSkx6-mObAcwbXGKoJOZbeOkrVDkDp58-FZ9pWwxg6lv8xZEiQnb3igONZUiK9TgXs7BNj_KjFhghfyKmJSx90v21vaSAC2E3A4DvXl8g--dfWrRhI9FgKo00Thx6klZhg5KEYlt86Tj5LblNKSfO3dt9o=",
+    "price": 21850,
+    "rocket": false,
+    "src": "search:글루코만난 캡슐"
+   },
+   {
+    "name": "스완슨 글루코만난 665mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8340045244&itemId=24084787626&vendorItemId=91104317642&traceid=V0-153-ccbe39eb5e52b454&requestid=20261223000108536001834464&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/yHVogseY35-yGHuzyMbc7GLi81vbw8xIMR6fpZkzY11WLE8d7J2TYnLBFT443pjX6HGXMSoq9V6YJKCGYqlOhTCaIklpkc6lCF2ttCP9gaomBUE-VIvvOMa5iRrZ0TjARENFLmnef6STVu1AGcjHivrpnP8kSQuM6eVGeNynks0W20f5Vcphr-IXPngX3yspWLD_1xi5pxYkFhn4wmmvhf73qT1tArLfaBhezfeqYAMEz90sLszUTK4yctxe42ZCVrBS5ChrVoANP8fgL7yXh-LJypeioO74fOsdno0svqlYwGWvwUYwjZMYQR1hMYz8Q-MktfzVLuf6vGfJJeUaE6X56Umre7Ucg3uyzw4CtzM5SwSqcEUnxc94W0WdK4wjhMw2Wxj-pzq7owxw52MF100t4MMsisQmeDC21eA5rosiAAodFKTPBkat4lEDYKECJdvbuvlyGRRrQzEMUaRzj0aB-ml1t0WLCuZWEl5sFFVf4-_em7WgxNJMJMk1_l3kyZtIMH5NnR97kf-2kI1VcKBjw0PnkP3pER2pGpZdQhHsYa0PDzwbCA==",
+    "price": 31500,
+    "rocket": false,
+    "src": "search:스완슨 글루코만난"
+   },
+   {
+    "name": "더 지니어스 글루코만난 1000mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8404542590&itemId=24778637354&vendorItemId=91786619555&traceid=V0-153-d7b818017411e946&requestid=20261223000213503059222664&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Neo7z7cpFQuGxE6WNQUeI43bY2eh6hh7vWaGrPRVRws2z9iaCb3lmSsICqnlHJfMeLQpamKzOf5X2ahxPx6Wy7X9EoMmsSTjf9S5icpWlYWJhmYFzDQdlp3otg778VO4NHiNE9iy5JaKIzA50DIoZ_NUUTk1QDYk8Qjcs7schN44apsk9qhMXEbYL08BXhVGnnRTnyzou2VsVf28WNQl3vtkDltHE576c29wDJatCxf2grDzxSkJZMiWNQdrQElfIUUJKojbj-mG9OnCV3d_U4XLPlUVsipGwYJzPR6k2QDND68kgw66MpVNOd7AwTPhV3nguJLoFz34FzlJvq-TICyezpRKFOb3lWnJQ_bBrgcW4BU6mgPmiahbPaExTOosUdu9SqiNw7gKatw1auVg2I__zpa3ZAsbAijdAY7C7yuSK3phectDCOqYko9nUNXUfdpgYik_u4Fcuk0IdeR4XhFacKtfnAAvmgJbws2uN6omFSTat0jvVYClBs2cRCCBuZljkqAfGmD8a2xjxXwfQoIfcZAxy63aIHlwi3AdYks7Z-noFT1FwB-U",
+    "price": 54300,
+    "rocket": false,
+    "src": "search:글루코만난 1000mg"
+   },
+   {
+    "name": "푸드스프링 곤약 글루코만난 1000mg 120캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6499766431&itemId=16699743871&vendorItemId=87020236753&traceid=V0-153-85f2ea91b487530d&requestid=20261223000213503059222664&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/oJsrndsC95KPxVtRoFaZ_DJrogSQn_tbNLie9aDuRKJ4Ew5KR53oXn9va1TC5d8mCcVjaYEAVAKcQo7AppvhWYcrgOV6n30CAlCgqWqLrX8hOnMHB3ruGT_jbiVgSUGQwucRkZhCM6lRe3KkKO-ZCY2cUbsI5LfITyyPkhstmDOJxZXIU1x_STN1eEkor6GH9j1rwt6QmCxKCfsrGS4zzV0E4RDN9fA8pCdwpMWM7YY4nCdW-3BoO5QVxHm3Y3zVVJG8WvR1-qPsGu_cf6wz1XPrcTZlumYX7N7Z9vu2ShL2MDvbgJecLPwCecFIW4fg0JSfITHL0LQlMh76gt4zAuf7D21UXr8dVNZtGaZRVOyxf1d30444M2xQqLEUUf_ttBFltY25GOEksWjPqQP8lwtCT0bCJBU7tH2vE2ViK2ZKdTXV8GK6-c9DjIF6-Z1uYqzsCvX0J3cEN8LjqmEABxmKZ0blV3gPyZt3wP23XakcBRuzxwWQYF1Y2weoAXyeFYBjNI9F4r-vYXNt_XASjF3guF8zEF46I8qxvAFMenUOcbcIZN057saYYhU=",
+    "price": 99730,
+    "rocket": false,
+    "src": "search:글루코만난 1000mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "글루코만난",
+   "하루 3.6g"
+  ],
+  "rule": {
+   "queries": [
+    "글루코만난 575mg",
+    "글루코만난 1000mg"
+   ],
+   "all": [
+    "\\b(575|665|1000) ?mg"
+   ],
+   "any": [
+    "글루코만난"
+   ],
+   "not": "추출|파우더|분말|가루|특별한효과|1\\.5L"
+  }
  }
 }
