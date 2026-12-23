@@ -151,6 +151,12 @@ def crit_link(link, story=None):
     return summ, short
 
 
+def short_link(p):
+    """12-24 운영자 "링크 왜 자꾸 접혀": 안내 문장은 짧은데 주소의 utm 꼬리표가 길어 링크 답글이 163~191자였다.
+    → 올릴 때만 이 글 맞춤 페이지 주소를 /p/<글>/?t 로 줄인다(몰 추적 mall_track.py 가 같은 값으로 풀어 읽음). 기록(body)은 긴 주소 그대로."""
+    return re.sub(r"(https://health\.drkimworld\.com/p/([a-z0-9-]+)/)\?utm_source=threads&utm_medium=reply&utm_campaign=\2(?![\w&-])", r"\1?t", p)
+
+
 def find_existing(text, parts):
     """최근 내 글 중 원글이 같은 것이 있으면 (원글 id, 이미 단 이어지는 글 id 목록[순서대로])."""
     r = call("GET", "me/threads", {"fields": "id,text,timestamp", "limit": 15})
@@ -324,7 +330,7 @@ def main():
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
             # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
-            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
+            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); p = short_link(p); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1

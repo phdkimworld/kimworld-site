@@ -36,6 +36,8 @@ if(/(blogger|blogspot|blog\.naver|tistory|cafe\.|dcinside|clien|fmkorea|ppomppu|
 if(/mail/.test(h))return 'email';if(/drkimworld\.com$/.test(h))return 'internal';return 'referral';}
 var S=null;try{S=JSON.parse(ss.getItem('mk_src')||'null')}catch(e){}
 if(!S){var u=new URLSearchParams(location.search),us=(u.get('utm_source')||'').toLowerCase(),um=(u.get('utm_medium')||'').toLowerCase(),uc=(u.get('utm_campaign')||'').toLowerCase(),rh='';
+// Threads 링크 답글의 짧은 주소 /p/<글>/?t = utm_source=threads&utm_medium=reply&utm_campaign=<글>(12-24, 긴 주소가 접히는 것 줄이기)
+if(!us&&u.has('t')){var tp=/^\/p\/([a-z0-9-]+)\/?$/.exec(location.pathname);if(tp){us='threads';um='reply';uc=tp[1]}}
 try{rh=document.referrer?new URL(document.referrer).hostname.replace(/^(www|m)\./,''):''}catch(e){}
 // 블로거 글을 네이버로 그대로 옮긴 글(12-23 운영자): 링크에 blogger 표시가 남아도 네이버 블로그·네이버 앱에서 눌렀으면 naver-blog
 if(us==='blogger'&&(rh==='blog.naver.com'||/NAVER\(inapp/i.test(navigator.userAgent)))us='naver-blog';
@@ -57,9 +59,10 @@ if(h.host===location.host)return;var k=/coupang\.com$/.test(h.hostname)||/coupa\
 if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0-9]{1,20}$/.test(si)&&si.slice(-PFX.length-1)!=='p'+PFX){h.searchParams.set('subid',si+'p'+PFX);a.href=h.toString()}}
 // 12-24 운영자 실기기: Threads 앱 안에서는 쿠팡이 '사용권한이 없습니다'로 거절하는데 크롬에서는 열림 → 안드로이드 앱 안에서 누르면 그 링크를 크롬으로 넘긴다.
 // 1.5초 뒤에도 화면이 그대로면(크롬 없음 등) 전처럼 같은 창에서 연다(cp-fb)
-if(k==='coupang'&&OSN==='ai'&&!e.defaultPrevented&&!(e.target.closest&&e.target.closest('button'))){e.preventDefault();var hu=a.href;clearTimeout(FX);
-FX=setTimeout(function(){if(!document.hidden){hmEv('cp-fb-ai');location.href=hu}},1500);
-location.href='intent://'+hu.replace(/^https?:\/\//,'').replace(/#.*$/,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(hu)+';end'}
+if(k==='coupang'&&(OSN==='ai'||OSN==='ii'&&/Barcelona|Threads|Instagram|FBAN|FBAV/.test(UA))&&!e.defaultPrevented&&!(e.target.closest&&e.target.closest('button'))){e.preventDefault();var hu=a.href;clearTimeout(FX);
+FX=setTimeout(function(){if(!document.hidden){hmEv('cp-fb-'+OSN);location.href=hu}},OSN==='ii'?2500:1500);
+// 아이폰(12-24 운영자 "아이폰도 어떻게 해봐"): iOS 17+ 의 x-safari-https:// 로 사파리에 넘긴다(애플 공식 문서 없음). 안 되면 2.5초 뒤 같은 창
+location.href=OSN==='ii'?hu.replace(/^https?:/,'x-safari-https:'):'intent://'+hu.replace(/^https?:\/\//,'').replace(/#.*$/,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(hu)+';end'}
 if(k==='coupang'){if(IA)a.target='_self';CT=Date.now();clearTimeout(CX);CX=setTimeout(function(){if(CT&&!document.hidden)hmEv('cp-stay-'+OSN);CT=0},4000)}
 if(k==='coupang'&&!ss.getItem('mk_cu')){ss.setItem('mk_cu','1');U=1}
 var b=a.closest('[data-sub]'),bre=k==='coupang'?a.closest('[data-br]'):null;if(ks.length<10)ks.push({k:k,sub:b?b.getAttribute('data-sub'):'-',br:bre?bre.getAttribute('data-br'):''});if(k!=='coupang')send();},true);

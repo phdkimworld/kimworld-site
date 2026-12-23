@@ -853,6 +853,9 @@ _sl = next(k for k, v in _pp.items() if v.get("crit"))
 _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: https://health.drkimworld.com/p/" + _sl + "/?utm_source=threads&utm_campaign=x")
 check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "위 기준으로 체크한 제품 목록:" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
+_lk = "위 기준으로 체크한 제품 목록: https://health.drkimworld.com/p/a-b/?utm_source=threads&utm_medium=reply&utm_campaign="
+check(_thp.short_link(_lk + "a-b").endswith("/p/a-b/?t") and _thp.short_link(_lk + "a-b-c") == _lk + "a-b-c" and _thp.short_link(_lk + "a-b&utm_content=r1") == _lk + "a-b&utm_content=r1",
+      "Threads 링크 답글: 올릴 때 주소를 /p/<글>/?t 로 줄임(다른 캠페인은 그대로)")
 # 12-20 운영자 "마지막에 용량 스펙 정리하라고": 용량 숫자가 글 앞쪽(연구 답글)에 있어도 결말 기준 요약에 용량 줄이 붙는다
 _bw = _thp.split_link("고르신다면 통 뒷면에서 보세요.\nhttps://health.drkimworld.com/p/knee-oa-walk-afraid-boswellia-worry-story/?x", "인도 105명이 150mg을 하루 2번, 90일 동안 먹었습니다.")
 check("보스웰리아 추출물 150mg 하루 2번" in _bw[0], "Threads 결말 기준 요약: 용량 줄 빠지지 않음")

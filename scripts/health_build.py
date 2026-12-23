@@ -1180,7 +1180,7 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                         + (f'<a class="sl" href="{esc(v["permalink"])}" target="_blank" rel="noopener">Threads에서 글 전체 읽기 ›</a>' if v.get("permalink") else ""))
             sbox = (f'<section class="sbox" id="sbox"><p class="pl">이 글의 요지</p>{_sb(sts[0][1])}</section>'
                     + '<script>(function(){var S=' + json.dumps({k: _sb(v) for k, v in sts}, ensure_ascii=False).replace("</", "<\\/")
-                    + ',c=new URLSearchParams(location.search).get("utm_campaign");if(c&&S[c]){document.querySelector("#sbox").innerHTML=\'<p class="pl">이 글의 요지</p>\'+S[c]}})()</script>')
+                    + ',q=new URLSearchParams(location.search),c=q.get("utm_campaign")||(q.has("t")?location.pathname.split("/")[2]:"");if(c&&S[c]){document.querySelector("#sbox").innerHTML=\'<p class="pl">이 글의 요지</p>\'+S[c]}})()</script>')
         tx = texts.get(slug) or []
         tx = sorted(tx, key=lambda t: t["slug"] != slug)  # 이 페이지 이름과 같은 글이 있으면 그 글이 먼저
         ptxt = ""
