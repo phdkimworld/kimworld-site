@@ -25443,6 +25443,22 @@
     "price": 55000,
     "rocket": false,
     "src": "search:콜라겐 분말"
+   },
+   {
+    "name": "바이탈 단백질 콜라겐 펩타이드 분말 보충제, 가수분해 여행용 팩, 개별 포장 20개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8588573313&itemId=28817245110&vendorItemId=95752101885&traceid=V0-153-dacec4e68922427a&requestid=20261224054218232213882077&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/JoQODL7ReoqzMYTRJu-928xbAyZ8FvLpGhfDzdbxoilWcDRX0ExPZ0uvfkCTXHC3b46DLvakN_pGBAUUv3SO-hXOOuPVHvnonS16xhR4UJl6u4s6nYsxnMV1ZM_D6e8Bkjh9lv6AhxUOCodvvd7vE26bF6EeOO5Dt16UZrUbixkAcKQe3RSeVUklv67KqAXw-Kg0rLgIW8Atm-HS2H2qm_Sbk5erSaveKEh4O3IJrfqQo9XusujC5AoHdu4JswEm6O7b3ustyo1TS_y483CcpxEk-97rA6D4AtI5OLbbukUI1Y3GIgfeRjcDxLs13xOP5Q2r28HUBZoNv3ezJlxjpAsQdWrEtUN4nfYa27lmheiz7Sw4-2ufhX_inSq49tUHvRFTQA8fAA1dlaCz_784-XZiPHvzUsPqEX1wfMtwL-gn3soENr20xGBtg6YHFT3W7vPrBgBRhuHd8_3xnPBsaJ8CKdYBVahB8BHNjgdPq6PMekXkX6QjnB_Jl4tr7Hpv54IBSTm1ItkfWxDA-GNZOWq_YJtt6YOHh4jneFlN0nwzmtXQrbOI",
+    "price": 86900,
+    "rocket": false,
+    "src": "search:바이탈프로틴 콜라겐 펩타이드"
+   },
+   {
+    "name": "바이탈 단백질 무향 콜라겐 펩타이드, 567 GR",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9345777087&itemId=24508593135&vendorItemId=95752103591&traceid=V0-153-6c405e51fbfbb751&requestid=20261224054218232213882077&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/aQLjkKS0J5e2n7fjaRbUvMiYI1JsO3xxydKimpgNg15fbMRCTZAWyuqGjkpjdVxGoXAjiyIucbcdk4oleXR30XbgZLxtaub41HqW9_3AOfH-zaBcnsJrCnpZF9OMEcoKFoKD0uFSZGCE9csDbf7vptBnUPAvXOaZ21vEnBcgul7HepJR95WbjdHdU6_i5gNfcPesQt41AzvcPgUUsiwzNaB9Ib_GnEzsHA7c16SZAbknSEuqtULbcO6cvQ9SEzyEPmQFVkMi5YCRKrJ_9ybam9eIPR9FlksP4m4beUngsVsLShtkKnVPiv3d0RB6WsbDZSYHl50KP7OANqHNWSNVHoSazLoye9B1Z2vq9FsQEnU7WvJXp4XucuhNDniZ9m4XV-MqTOGJjuw5UvwyDQd2TuOeEVPmEiZTa09dL7QLKKTVgY8Uzr0x8RJiLx_6g5NnV3D4uhwabNOgd6biqeB3I_mIk7yQEkwPXw56oYCGndnpw83MKbDtwLMxEyy3MiT4yhjTgy7YZuiFXY-rz8p7t5veW_PFZoIgJ6kazG6ApHmb8KKG2A==",
+    "price": 121900,
+    "rocket": false,
+    "src": "search:바이탈프로틴 콜라겐 펩타이드"
    }
   ],
   "order": "fixed",
@@ -25467,6 +25483,7 @@
    "not": "히알루론|비타민|엘라스틴|글루코사민|MSM|보스웰리아|추출|효소|혼합|복합|젤리|어린이|키즈|강아지|반려|고양이|네츄럴코어|황태|딸기|스틱|밤|헤어|모발|트리트먼트|멀티|다이어트|뷰티|이너뷰티|관절|피부|탄력|미백|주름|석류|레몬|앰플|크림|마스크|사은품증정",
    "done": [
     "가수분해 콜라겐 펩타이드 파우더",
+    "바이탈프로틴 콜라겐 펩타이드",
     "저분자 피쉬콜라겐 펩타이드 분말",
     "콜라겐 펩타이드 분말 100%"
    ]
