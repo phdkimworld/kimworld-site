@@ -2210,9 +2210,9 @@ export function threadsSlot(ms) {
   const hm = String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
   return THREADS_SLOTS_KST.includes(hm);
 }
-// 12-01 건강월드 정시 작업(KST). 블로그 하루 10편(상한 10), 인스타 카드 10칸(계정 하루 10개면 쉼), Threads 덕담·셀프 리포스트.
+// 12-01 건강월드 정시 작업(KST). 블로그 하루 12편(상한 12, 12-24 운영자 "쓰레드 만드는 만큼 다"), 인스타 카드 10칸(계정 하루 10개면 쉼), Threads 덕담·셀프 리포스트.
 export const HEALTH_SLOTS_KST = {
-  "blogger-health.yml": { inputs: { mode: "post" }, at: ["06:47", "08:13", "09:43", "11:07", "12:51", "14:23", "16:19", "17:47", "19:37", "21:13"] },
+  "blogger-health.yml": { inputs: { mode: "post" }, at: ["06:47", "08:13", "09:43", "11:07", "12:51", "14:23", "16:19", "17:47", "19:37", "21:13", "22:33", "23:37"] },
   // 12-02 운영자 "카드뉴스는 안되는거 같으니까 그냥 하지 말고. 쇼츠만 릴스로 다 올려": 카드 칸을 릴스 칸으로(칸마다 안 올린 쇼츠 1편, 인스타 하루 상한 안)
   "ig-reels.yml": { inputs: { tag: "hw-2026-11-20", mode: "post" }, at: ["07:29", "08:53", "10:23", "11:41", "13:17", "15:07", "16:33", "18:21", "20:07", "21:57"] },
   "threads-health-kicks.yml#greet": { inputs: { kick: "greet" }, at: ["07:07"] },
