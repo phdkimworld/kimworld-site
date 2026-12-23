@@ -26264,6 +26264,22 @@
     "price": 17740,
     "rocket": false,
     "src": "search:블랙커민씨드 오일 캡슐"
+   },
+   {
+    "name": "뉴트리돔 유기농 블랙 커민 씨드 오일 1000mg 블랙시드오일 티모퀴논 2% 콜드프레스 소프트젤 캐나다 제조, 3개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9655372819&itemId=28861569287&vendorItemId=95795090305&traceid=V0-153-9dda20686752382c&clickBeacon=cebc5a50-fe82-11f1-b727-3fb8089f8e28%7E3&requestid=20261223124159156069200275&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ThqCeUd6Ajo1amDnTn8blNmucklDf7lso3oFwq_bLW9-I4FY0hNhlxAwOlV0G88nzd_Eu79BM-y3oPAzsBuiK73M6T3k9GN8yRuFJYRlv1GVjETD8gWDDJOCNNr3trhY5pPVCCQM5KN9jsocRaam1SzdWEbj2kXyT921ADVO68EXtKJDTzaMtvbTLMdB8Rn_0EZKIGOwEYvvFHHHBzVnIK1q0odxsD0z6R_wtG1wL-b0ZK7WG6UaVMcsvQznawlLDhfFVajqLOeDfYQPOwXkY_2qwG5kEn36mOP3HjIdEJRtqe7zsTvB414VN8LFa_Jnw1qClWX7KP4hJHoeIPaxUP74X2u8RLC9iBDF1P-qUpxwBqHXP416mDTyWPkR3hAfShEJ54CPh2NPc9G9zm_vnI1w7BY_ygshkIylsqO540D8TQQME-gM-qAGqi69q3eS9oFPjg8ncRG7TOPhno738DVUBjWOueRba6Sor_wgTolqSYI-Ke47AWVpuio5Q0H5PMwFt6NwgMssX_jta1LQPnJYxVEw646-89S30_yDpw==",
+    "price": 88700,
+    "rocket": false,
+    "src": "search:블랙커민씨드오일 1000mg 소프트젤"
+   },
+   {
+    "name": "뉴트리코스트 블랙커민씨드오일 1000mg 소프트젤 60g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8638280701&itemId=28643933915&vendorItemId=95586589244&traceid=V0-153-1fb31b3e6924569b&requestid=20261223124159156069200275&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/QFaptlH1B-9kA_13QHQhZbNtwFF7obQnIN5KuvM7W_EHs9PgaTg8Fryxf5ty-dFGeoBEdODIWGlAodVEmYWq8dAep2ww8v4R5v5vdS0iOl7bJP7Xa0KxhK1iwesMoFIwXxmPMCpAnPaHxWJXezZxaQHztTLnGYhMvBSa2uz9JkBOc3IjSBcI6bULYvZyWnNyPiXQSa6XPDebmpFg14py_Povbh0fG1Vr0WHebh4OuF0BdXRkTW4uBpP8e1mNxh0mKk9UuhXQqJuoHpHsTRfoWEsaXrrqvAuDY4LvH-EnWJxI9jFZwnKcN8Ce1fCOIPxtdypQMSL2exXGDu1K58HfKvBzwwpZHreMJhHk0Nn_Cn7funZW1qey2CluAmdVXAki7V1hfQ-BeVk59v5I_MfObcBq419GrPEd_zeB-OSiKn0GsRazYnFrBzmgnzjzqxeACO2O4PPpRRADdvKyQUBLqQ7-viGvymH5RKm0J8MofXK97pBa78aufyCcsQvz0ELKGUrHUtPf2eDKDTVqXdA2BytEgyw9Qu4RWitz58g=",
+    "price": 55800,
+    "rocket": true,
+    "src": "search:블랙커민씨드오일 1000mg 소프트젤"
    }
   ],
   "order": "fixed",
@@ -26283,7 +26299,10 @@
    "any": [
     "블랙 ?커민|블랙 ?쿠민|블랙 ?시드|블랙 ?씨드|니겔라"
    ],
-   "not": "오레가노|2in1|ml|액상|비정제|원액|6000mg|티모퀴논 19"
+   "not": "오레가노|2in1|ml|액상|비정제|원액|6000mg|티모퀴논 19",
+   "done": [
+    "블랙커민씨드오일 1000mg 소프트젤"
+   ]
   }
  },
  "atopy-flare-again-fear-vite-4mo-story": {
