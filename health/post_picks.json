@@ -27092,7 +27092,7 @@
  },
  "winter-dark-commute-vitd3-12wk-story": {
   "title": "겨울 햇볕이 모자랄 때 · 비타민D3 고르기",
-  "point": "20~71세 105명 연구에서 겨울 12주 동안 비타민D3를 하루 800IU(20㎍) 먹었습니다. 한 알 800~1,000IU이고 비타민D3만 든 제품을 모았습니다.",
+  "point": "105명을 나눠 한쪽(54명)만 겨울 12주 동안 비타민D3를 하루 800IU(20㎍) 먹은 연구가 있습니다. 한 알 800~1,000IU이고 비타민D3만 든 제품을 모았습니다.",
   "crit": [
    {
     "k": "형태",
@@ -27105,29 +27105,13 @@
     "rx": "\\b(800|1,?000) ?IU"
    }
   ],
-  "note": "종합비타민이나 칼슘제에 든 비타민D까지 더해 하루 4,000IU를 넘기지 마세요. 콩팥이 안 좋거나 콩팥에 돌이 생긴 적이 있는 분, 핏속 칼슘이 높은 분, 이뇨제나 심장약을 드시는 분은 의사·약사와 먼저 상의하세요. 통마다 표기가 다를 수 있으니 뒷면에서 다시 확인하세요.",
+  "note": "종합비타민이나 칼슘제에 든 비타민D까지 더해 하루 4,000IU를 넘기지 마세요. 콩팥이 안 좋거나 신장결석을 앓은 적이 있는 분, 핏속 칼슘이 높은 분, 이뇨제나 심장약을 드시는 분은 의사·약사와 먼저 상의하세요. 통마다 표기가 다를 수 있으니 뒷면에서 다시 확인하세요.",
   "items": [
-   {
-    "name": "신바이오 비건 비타민 D3 800 IU 30개입",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9349859502&itemId=27736958022&vendorItemId=94698116347&traceid=V0-153-520ce1a8ad2940fb&requestid=20261223160019967266555181&token=31850C%7CGM&pt=0&slot=1",
-    "image": "https://ads-partners.coupang.com/image1/D3MTJgRbif-TqvDeDygJmpjDzseYLKZFlP43eoDlZ_qK6M03BZhXhsqEHaaGNBKIyLs_ORgOzBgy9UCgwD7t_MWMWRXLM6i6efrkxOhejg8lKVKRJcJ8qn0iIERdnvq9FGF5S1C2ksOagxR-UDKYeCeQXs7xoAG-jW-aEm6KFOXGFzNRgk7vJ7DexPUZiY5osXhjJCyiSH2f4BGw0MFdoI9FzNOAlX0IRGwJe-MhfRHkoWx3dH7ElulHd8fuLEOkC1WY53jP89Vopk2kqQJ6HLhugIbDOiSz9EoUASwQLC3Q4Q0g9ZBM1laSkZr-EzjE91tn33hwqHO5-4vxBG4lYHhKEFc6pgD-hpZB-KCbHY5mqxYh0kbWM3SVsMUeh-wTeZA9KEX5DveHMfmHYK9sMAD0yxapor_WHxm_-lTrooO8kB5ukwPssRxi3r9dmNP90MYNovsd4NMo6beuvoLe_30p5RGp1OkhE1775Y8B_9JAybcKdm46PmR0AxE1B2uUt4c5Vf390lcQuyxRkNSf_brTD1m1iE0Uq9AcbqTsMheBwJ6mHG7x6Q==",
-    "price": 45900,
-    "rocket": false,
-    "src": "search:비타민D3 800IU"
-   },
    {
     "name": "스완슨 고효능 비타민 D-3 1000IU 25mcg 캡슐, 1개, 60정",
     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=19174698&vendorItemId=3279039720&traceid=V0-153-097d713493af97bc&clickBeacon=d6f67510-f726-11f1-875b-6fcba252c1c7%7E3&requestid=20261214035601116077024674&token=31850C%7CMIXED&pt=1&slot=1",
     "image": "https://ads-partners.coupang.com/image1/EurT8yv7GmsM2Ql6EqgxtQUS1WEHT_oQsG6TKT5co8B1aZRUYFmb9KaKJEFZPQF4kH6shA8SxliCbY9esAhCdUHnvdo-EVRhDqS3ChbRM0NflxuBtNQqjshTcb6zlNDmUiNwsNjdYuS3E8Vi0G5WqkxlO9Qni5Y-DGwN0ZpU60r9XbUjFxvYHEAew-RbXZt44uFYB0nYATMCiGjtpruP5ty3o6J4O7nUD26EotLw2U45cQov9dwad8dHGGvLfiZAJYFE21jANoo4fw8riaG9lcPOdaTXoCEQUCe59mZEbnaCIyc7uL_EeNSiSvBbJfZXyXU8agzI4dj6y9Sls8spyOaykTjED_j19Z6MdiivfvZRXSlAGv7p8tHrmpb7CThfHWQcpT3lfBNfVe3jD6OAUPFrIBaUydNPnZ7K3twjPEbWo4hIZdOJAbEoTnx71bBhVb6q_TCxiCzlDakfvDeyJ9cYghkNX87k5Cq-Gy_QEVogM4TWCT2pehjxv84zxBcZf1d9MiWt386vdikcbs6kPmkM",
     "price": 8650,
-    "rocket": false,
-    "src": "mall:vitamin-d"
-   },
-   {
-    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
-    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=2878707&itemId=13411800&vendorItemId=3272323354&traceid=V0-153-097d713493af97bc&requestid=20261223112440909069558998&token=31850C%7CGM&pt=0&slot=2",
-    "image": "https://ads-partners.coupang.com/image1/SYUYhYikXEgShtTlSeV7J8P8d-Z45PHnsATNmgXATLQtzzAFu29W-Rm44NmQ3YX8Uwn0mlp4l8TPhjxQhTnPXQm82sFjOTVBwAZMfdI9WWFg7_Yf3AFDaO5huBnIJyFc-ey9pP_wLqcsv8mWGGaM6_uasPvydNQQarWq0k4S73Cz5HxOJAxW1RopEgdjcCSdgTwU-V8bmd4mkPMjxIo4tKhwbT_PXZ_618G6-Ll0XGUll4y4QvK0SHjjE_QrHzQ3WpIA3hmGzp5Ss6t7-CmJAbX8SRqaea6jVV6iBL1-iEA3Ai4BqkUa1DMn-yA3mypb8gz6e-MRbyQXIWj8ZYzZBgaEnlNY1qHg9dMz1AP40vSrW-9sdlFHcfoQ0kGsQoY_MsJhibIUiFsInAixoteQFMLny97HfCopj5IxyertrX8I1n5jvD_y2ZyKuF0HUIcB7KJ8TW9c_9NehHEkoVlCKZzNVAFqwZJfig5yCKu52kTWQIEDXBkDrAaX5FPVtyf9x1kX24qX7Z2bHECV2B-zrFp_1AQio3fyEfkUag==",
-    "price": 11570,
     "rocket": false,
     "src": "mall:vitamin-d"
    },
@@ -27138,6 +27122,14 @@
     "price": 12880,
     "rocket": false,
     "src": "mall:vitamin-d"
+   },
+   {
+    "name": "신바이오 비건 비타민 D3 800 IU 30개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9349859502&itemId=27736958022&vendorItemId=94698116347&traceid=V0-153-520ce1a8ad2940fb&requestid=20261223160019967266555181&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/D3MTJgRbif-TqvDeDygJmpjDzseYLKZFlP43eoDlZ_qK6M03BZhXhsqEHaaGNBKIyLs_ORgOzBgy9UCgwD7t_MWMWRXLM6i6efrkxOhejg8lKVKRJcJ8qn0iIERdnvq9FGF5S1C2ksOagxR-UDKYeCeQXs7xoAG-jW-aEm6KFOXGFzNRgk7vJ7DexPUZiY5osXhjJCyiSH2f4BGw0MFdoI9FzNOAlX0IRGwJe-MhfRHkoWx3dH7ElulHd8fuLEOkC1WY53jP89Vopk2kqQJ6HLhugIbDOiSz9EoUASwQLC3Q4Q0g9ZBM1laSkZr-EzjE91tn33hwqHO5-4vxBG4lYHhKEFc6pgD-hpZB-KCbHY5mqxYh0kbWM3SVsMUeh-wTeZA9KEX5DveHMfmHYK9sMAD0yxapor_WHxm_-lTrooO8kB5ukwPssRxi3r9dmNP90MYNovsd4NMo6beuvoLe_30p5RGp1OkhE1775Y8B_9JAybcKdm46PmR0AxE1B2uUt4c5Vf390lcQuyxRkNSf_brTD1m1iE0Uq9AcbqTsMheBwJ6mHG7x6Q==",
+    "price": 45900,
+    "rocket": false,
+    "src": "search:비타민D3 800IU"
    }
   ],
   "order": "fixed",
