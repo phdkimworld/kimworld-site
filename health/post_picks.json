@@ -26999,5 +26999,80 @@
     "히비스커스 100% 티백"
    ]
   }
+ },
+ "morning-glucose-propolis-12wk-story": {
+  "title": "아침 공복혈당이 높을 때 · 프로폴리스 고르기",
+  "point": "2형 당뇨 환자 66명 연구에서 프로폴리스를 하루 900mg씩 12주 동안 먹었습니다. 통에는 추출하기 전 무게와 캡슐에 실제로 든 추출물 무게가 따로 적힐 수 있습니다. 실제로 든 무게를 보세요.",
+  "crit": [
+   {
+    "k": "추출하기 전 무게인지",
+    "v": "'10:1 추출물 5,000mg'은 캡슐에 추출물 500mg이 들었다는 뜻",
+    "rx": "프로폴리스"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "900mg(300mg씩 세 번), 12주. 뉴트리코스트와 비타코스트 240정은 권장량이 하루 500mg으로 더 적음",
+    "rx": "[0-9,]+ ?mg"
+   }
+  ],
+  "note": "벌, 꿀, 꽃가루 알레르기나 천식이 있으면 드시지 마세요. 당뇨약이나 인슐린, 피를 묽게 하는 약을 쓰시면 먼저 의사·약사와 상의하세요. 해외 제품은 플라보노이드 양이 국내 기준(하루 20~40mg)과 다를 수 있으니 표시를 확인하세요.",
+  "items": [
+   {
+    "name": "비타코스트 꿀벌 프로폴리스 추출물 500mg 캡슐 240정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8736068771&itemId=25388557872&vendorItemId=95424936112&traceid=V0-153-e658271090ccb201&requestid=20261223125037761260436594&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/b1k_KxgVxpt5NiHOb-at8bsrxooisiLaBRKRVt4UZdewH5XHu-EM2e2MnC0nQ-p5g9G4usQmKyx18GiI_h4JLgR8P7iEs58j6IjKY18L8swHRw7_begmZJME0atW-Bo97X6V7_XX2a8KfAnQ6r5FeXgcAZteV7p2-XXBrxDziNG_yWkpTTTyIBlZVsrWiMuANdC1XWV3aTLSrJoeOsV9STfk0WlrzL8NlwD4DDd003Idqqdsshso-eNosr-O6qQlOCQHcjA43M-_L2ZbJlE7l1ghuWHNHPZlmD7gp5BxIWC4gNO53IBxYVF-o1cOYQM4t2cpj8wKdSfFlI5icqpz4ph1e0yNvM58D6gVPJciwg4twvZ7rEzrpQJPIsFbS8YsDzytmJM_DaMmAZw6p277-PjE7HPlmatMQAn-IIyRYQ06-JmKz2W_ptFsXmYjZHurdcNGKxnwBwP8MOmwQCSdtPcToCJHlMCS-xerQKnF2MJdOxs1rz2ZcumCZZMlugOzhD6GEXz4OHbmUnKLsVRXaTEZa4DL25N1fR1G4Q2kh3iUEwAcrqPqGQ==",
+    "price": 69500,
+    "rocket": false,
+    "src": "search:비타코스트 프로폴리스 500mg"
+   },
+   {
+    "name": "비타코스트 꿀벌 프로폴리스 추출물 1000mg 캡슐 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8736068763&itemId=25388557794&vendorItemId=95424935671&traceid=V0-153-70d919116e4f9a2e&requestid=20261223125142137218164690&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/-eZcFEDelx0XKlD5-VGV9Sj3t6aXApw8qyQ5N9OCIM4mNnoXWMQ-GbjAer9L0jib00ky1mAVviIu2OI1A9pxs-0BHPkSASZAp99sH5TYYLUNYVwUIGyqvEistbLqeIsO8CeSEhLfuI8Ay514SG3YgmklUjBwFlaPBmFCzTWITLSKCVYaqi0y7C4td1-ERn-vmcDNWxk4IoaG8Fzc41K2DCJyN0Xh_Sm8F9ZKeKy5ehyqyWCplzHrssvZcsc-3BRV3SwNvapWn7IrQTeuPQzzrAwIn8w4W75WGt3xrnuZLP6xT_IFMEKtNA3x6JS5yumaPl7TG0Wv2RmHcIaHg3RDviwYG8ogowZIgiNrhxo00QxegiBK8tYwMGbiTAphpHAtTO82kX8ELHpPbDXswDCVgVJuYBjzbB4EQKlK3_MMdBwFQ43QbJ9Xl1fAagbD87Tv9nq64sz5lZ1tYIINgCkKv3ykyMD5jWH4zfBfoh_0R-2IH1qdyGrof7VX54M3eJuBDcpxgRl7KmmgHlJSbUs2Fuwl4S0TJc-o28WPKYNP5BFzywzX4_RM",
+    "price": 43200,
+    "rocket": false,
+    "src": "search:비타코스트 꿀벌 프로폴리스 추출물"
+   },
+   {
+    "name": "뉴트리코스트 비 프로폴리스 10:1 5000mg 120캡슐 3병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7816507469&itemId=22288970132&vendorItemId=91701124205&traceid=V0-153-2f3b32b19a6dd7e7&requestid=20261223124531264147714623&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/JHgMtzNmNolxnUd5JPZsghZ70KC38xqwc6VRnF2Fi6AuSv8NKaZgD33Z_jdqrtedVCF9KZl6u62YtB3yMKEq53lzpa7rkWs12NgttJaGFKAXKHM4a3qqowtqmXxVKJBjQtZFvweWqEvu6zYyBGg9kS5506AspDXDMaJ4m2CbCCy-WUHpUUcPU3N3pubInYgUYKG_lWf3Fnk-F2PkkPW3NEjuOcmwtXbnmteF7Y14kPM57Bj8JjSxzQsUhMk2nUZzKZaCwy0CtDOqfyY-uq4h6_krk038SOdEIhI6u4zV_2mxn_t2Y3A5RNvdYQBmtqXfeG3X2F3cCW0FZwSUNDt6Rsm8f2PnnQI0CjgiziYm2XznRZuSZBiHKi-wBS6NJv6XpawFJJVBZvKhTQLgkU88lb7e_ZodS84b48LjRnancWob9C-F0JrucoRmIHfct5d-WGi23nhy2B7c7UJBsISonapOTmvyML-kLMmsSDdX3uYZPa1Msrf2Qm52eS46FEP8PIpLnuhT8gyjZLQaECYtPpLYbiTD-QKbZUcb6jb-GWjFZcZy84BU-gzuLr5Egn3ZmIxippe4D1YexozVjVkZ-XvRRmEMOdCWFrcCNOz1skpkpF1SYLU=",
+    "price": 64200,
+    "rocket": false,
+    "src": "search:뉴트리코스트 프로폴리스"
+   },
+   {
+    "name": "Nutricost 비 프로폴리스 5,000mg 120정 2팩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7816507469&itemId=22064700137&vendorItemId=89111849613&traceid=V0-153-2f3b32b19a6dd7e7&requestid=20261223124531264147714623&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/6P92EypOk1MT8vZH6MJLjid4NHgfru-DAL0yAX5KBEF2OxW3RJwhz_P_o0nb7t9FzxDstjExxe3xEL2MUeU9aIskdzz9SnxJovejcn_jO3qdwznB0PJ85zO_qyAmyWTPnenvvyugYqNUd9nh_IBGQ_O8DCxYN2M8Dv1NArzJC6u-P-oyx6-6mTHbDgvityqq5NJPXOOV4jjo-86zLp4aCMa2zMLamcsTKIPLKuXR9QxVu6Njaj4UarDNGldkoTta11hUcW46AsKHOqSbbMHmOQk-XMffojVdnxBkmmDLdcw2OlmR2a4IdDXSm6JtnMzP2WQpJwv6cxDttGHswTOnQ1kBgW4XwzPwr6siPbLvJkjelgI9xVfJbKOla2NPuXl3CRw3FkMl1Y5tx4IUJw9H6h15A6WaLXHlcDuC8TofsTbyxL3jY5ax3oMWk1cEvI3Almgab2bm8VsUNvHQ-9uoJTMp2b4MO5RU3JV8PMFn93GeqhbVEhvAsw7rgqW9sIi1ExZMUR9UuowAm3ogyrCR02FvsR_TvdvG5_FC3MN5yLh58zRLckbQjrbOCgxYkUMZigjQDbklPSKZFdnZ-MpzuO72tGXqadBebh0fREhRLh2JInQUJH7K",
+    "price": 43800,
+    "rocket": false,
+    "src": "search:뉴트리코스트 프로폴리스"
+   },
+   {
+    "name": "뉴트리코스트 비 프로폴리스 10:1 5000mg 120캡슐, 120정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7816507469&itemId=20782105112&vendorItemId=87851885654&traceid=V0-153-2f3b32b19a6dd7e7&clickBeacon=4d23f8d0-fe83-11f1-8748-795399495a9e%7E3&requestid=20261223124531264147714623&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/AzCRGy1HAQ94_DC0Awlci4yAIrC7zcJ31gvaJnHy0zub3ROn_87KoibIwaLWnkcG90npxAo9bt9sNHozfJ_oK8zIWw-7V10UatuYkxO4jp7OgKHXxZcvGiiSluox-ajapCCPPQ2VW9Hmm3BRNMKLLkcKuKzYV4mjWZPSNXq1n8ZxPzSRo19HQ3SEwTIfz8ImOk2kKw5LHFPz4swRAzyVU_GRtG90BT5Tw7AL_ronq9-zu-0NvVzgntQmqkEJ2Qi9VQTcnyDqulBRdezackeNGPOIpuX56Jgvt3ob_zqHVbSuOLpzetK3VU5aR4c0AnP-en9eqlqXul0Yl8GxCVxpJe77ZkskE2Srl-MawAkb3q4IrCOaayYktRuFED8de2JVtFSf44xZAfi_mSEiUdNIG1qvOKV7tLs64Iza9ZdeWafps-O3E4-e1VQnPSgYftR6Q28WS9TMHc2cwttKdDiJ2yvsHTe9kA9x84-AyqdOjxJPeGH2xIENdA5nvkLO5ZaeWyLEhVEmYiDsPO4TKhaBgXAop9X6CtgMizKCv9wu4hEFZKWW_DFP2RVwMh2JkxWbtq2qY04EuGnpazLMX2bcYbH64OoB9hOgxQnksA==",
+    "price": 22900,
+    "rocket": false,
+    "src": "search:뉴트리코스트 프로폴리스"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "아침 공복혈당",
+   "프로폴리스 하루 900mg"
+  ],
+  "rule": {
+   "queries": [
+    "뉴트리코스트 비 프로폴리스 10:1 5000mg", "비타코스트 꿀벌 프로폴리스 추출물"
+   ],
+   "all": [],
+   "any": [
+    "^뉴트리코스트 비 프로폴리스 10:1 5000mg 120캡슐|^Nutricost 비 프로폴리스 5,000mg 120정 2팩$|^비타코스트 꿀벌 프로폴리스 추출물 (500mg 캡슐 240정|1000mg 캡슐 90정)$"
+   ],
+   "not": ""
+  }
  }
 }
