@@ -24,6 +24,7 @@ def main() -> int:
     test_fb_stats()
     test_fb_daily()
     test_reel_caption()
+    test_liver_note()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -289,6 +290,15 @@ def test_fb_daily():
     assert fbh.pick_daily(th, {"b": {"day": "2026-12-24"}}, v, now) is None
     t = fbh.fb_short(th[0])
     assert "http" not in t and "이 글의 기준" not in t and "통 뒷면" not in t and "쿠팡 파트너스" in t and t.startswith("원글\n\n연구\n\n한계\n상의하세요.")
+
+
+
+def test_liver_note():  # 12-23 강황·커큐민 제품이 있으면 간·담석 주의가 제품보다 위에
+    import health_build as hb
+    n = hb.liver_note([{"name": "재로우 커큐민 95 500mg"}])
+    assert "간 질환이나 담석" in n and "진료" in n and hb.liver_note([{"name": "나우푸드 오메가3"}]) == ""
+    src = open(hb.__file__, encoding="utf-8").read()
+    assert src.index('liver_note(d["items"])') < src.index('id="picks">기준을 표시해 둔') and "liver_note(its)" in src
 
 
 if __name__ == "__main__":

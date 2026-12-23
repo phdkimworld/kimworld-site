@@ -1081,6 +1081,16 @@ def order_items(items: list, rank: list | None = None, ok=None) -> list:
 DISC_RX = re.compile(r"쿠팡\s?파트너스|수수료를 제공|일정액의 수수료|https?://")
 
 
+def liver_note(items) -> str:
+    """12-23 독립 검증: 유럽 의약품청 강황 단행본(EMA/HMPC 2018)은 간 질환·담석·담도 막힘이면 권하지 않음(PMC13312837 에 인용), 드물게 간 손상 보고(PMID 36252717·32656820)
+    → 강황·커큐민 제품이 있는 화면에는 제품보다 위에 주의 상자."""
+    if not any(re.search("커큐민|강황|커큐|터메릭", i.get("name", "")) for i in items):
+        return ""
+    return ('<div class="lvn" role="note" style="border:2px solid var(--ink);padding:10px 12px;margin:0 0 14px;font-size:14px;line-height:1.55">'
+            '<b>드시기 전에 간부터 확인하세요</b><br>드물게 강황·커큐민 보충제를 먹고 간이 상한 사례가 있습니다. 유럽 의약품청은 간 질환이나 담석이 있으면 강황을 권하지 않습니다. '
+            '지방간이 있거나 간 수치가 높으면 의사가 괜찮다고 하기 전에는 드시지 마세요. 배가 아프거나 소변이 짙거나 눈이 노래지면 바로 끊고 진료를 받으세요.</div>')
+
+
 def post_texts(picks: dict, stories: dict) -> dict:
     """12-05 운영자 "쓰레드 랜딩 페이지가 개별 포스트처럼 검색엔진에서 노출되도록 조치해 줘":
     올린 Threads 글(social/threads_health/posted.json 의 body = 원글 + 이어지는 글)을 그 글이 링크한 맞춤 페이지별로 모은다.
@@ -1214,6 +1224,7 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                 f'<div class="pbox">'
                 + (f'<dl class="pc">{crows}</dl>' if crows else f'<p class="pp">{esc(d["point"])}</p>')
                 + (f'<p class="pn">{esc(d["note"])}</p>' if d.get("note") else "") + '</div>'
+                + liver_note(d["items"]) +
                 f'<h2 class="ph" id="picks">기준을 표시해 둔 제품 {len(d["items"])}개 <small>제품명에 적힌 기준은 ✓로 표시해, 하나씩 찾아보지 않으셔도 한눈에 보이게 했습니다</small></h2>'
                 f'<div class="grid" id="pgrid" data-sub="p-{slug}">{grid}</div>'
                 + (f'<p class="pp pp2">{esc(d["point"])}</p>' if crows else "")
@@ -1397,6 +1408,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 f'<p class="bl">글에 나온 조건을 맞춘 제품을 찾기 번거로우셨다면, 그 기준과 제품을 아래에 정리해 두었습니다.</p>'
                 f'<h2>글에 나온 기준으로 고른 제품<span class="ad">광고</span></h2>'
                 + (f'<ul class="bcr">{"".join(f"<li><b>{esc(x["k"])}</b>{esc(x["v"])}</li>" for x in crit)}</ul>' if crit else f'<p>{esc(d.get("point", ""))}</p>')
+                + liver_note(its)
                 + f'<div class="grid" data-sub="{esc(sub)}">{"".join(card(x) if x.get("image") else shop_card(x) for x in top)}</div>'
                 + (f'<a class="ball" href="{esc(to)}">기준에 맞는 제품 {len(its)}개 모두 보기 ›</a>' if len(its) > len(top) else f'<a class="ball" href="{esc(to)}">기준 자세히 보기 ›</a>')
                 + '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p></section>'
