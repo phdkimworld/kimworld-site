@@ -27653,5 +27653,96 @@
    ],
    "not": "발아|카무트|혼합|가루|차|미숫|새싹|빵|국수|쌀보리밥|볶은"
   }
+ },
+ "bp-home-high-arm-size-cuff-story": {
+  "title": "집에서 혈압 재기 전, 팔 둘레 줄자 고르기",
+  "point": "195명 연구에서 팔에 맞지 않는 커프로 재면 혈압 숫자가 어긋났습니다. 줄자는 팔 둘레를 재는 도구이고, 혈압을 바꾸는 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "몸 둘레를 재는 부드러운 줄자(cm 눈금)",
+    "rx": "신체|둘레|피팅|허리|셀프 측정"
+   },
+   {
+    "k": "길이",
+    "v": "150cm 이상",
+    "rx": "150 ?cm|1\\.5 ?m|2 ?m"
+   }
+  ],
+  "note": "제품명으로만 골랐으니 cm 눈금이 있는지 판매 페이지에서 다시 확인하세요. 위팔은 어깨 끝과 팔꿈치 끝의 한가운데에서 팔을 한 바퀴 둘러 재고, 그 둘레가 혈압계 커프에 적힌 범위에 드는지 보세요. 커프가 맞는데도 집에서 계속 높으면 진료를 받으세요. 혈압약은 마음대로 줄이지 말고 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "론릭사 허리둘레 줄자 150cm 한 손 고정 신체 치수 측정 의류 가정용, 블랙, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9795359107&itemId=29329256400&vendorItemId=96243348564&traceid=V0-153-d9f0786f871f7898&clickBeacon=f78283a0-ff23-11f1-b971-0032882b4a3b%7E3&requestid=20261224075536576074868408&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/D1cqyDrbtseh38lED-dNi_ynEsFZ2gVqLmBFAAWcIPQbVBf3ta2AUMXuiSAh6sa-ANerFa_BObxXS6WPYlqXjGb95FcybZ02ZX3Y5J5X11p6yjdsmttS4iYrBBFpAqlBcHy8WRkT2F_qd6QWt3DWfhP7v2SgzTvw293zGmDUhGI_QJmRNcVFGUZpViEdhSlEnth8qLFTe6zDZz-zuFxoEbqNyhCnfDuDZWRPCFqQUrHSFQtnfl1fJwMqXa211Hbn_5BRBjZjBp1NskNueUgCfe8tSFBfiYxJkJPfpl4JFUjs6jpXe3BmltDbt4LJqj8wbkSOMqxZCkxzo8xEVmweO6VmDgQOOxFV9pB1XBikON738_UEA_mP3AC5d_LATUoSaWMZepvh7h7r67mhNkUPUFRKMrN4dIU8rGgA1wQpDg0dQ7fS6fgvACG5VpJhhlLHP50K856VuwLNN7dSd6cpmdmJxTBXlshWFgq9NFq5aUeOyBcBfKbSEf17E8bDLlM_j9QooBlfi3EPaWfzEn3VZmLfl3sYRecgGF5_qcaiQSY=",
+    "price": 14900,
+    "rocket": true,
+    "src": "search:신체 둘레 줄자"
+   },
+   {
+    "name": "쿠레블 다용도 원터치 줄자 피팅 다이어트 줄자 150cm, 1개, 크림 화이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9681925975&itemId=28952130660&vendorItemId=95882685818&traceid=V0-153-8aab2b137e99a172&clickBeacon=f782aab0-ff23-11f1-b0ba-5fbfaed7be2f%7E3&requestid=20261224075536576074868408&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/ssh8My32pkCzC6YGsmf1s0dOINmAGrLxem3lflrqbHg5TaID3yrF9BCJRs3yM_NDebr3itlMFdAUhsrSiFxu992zCwleYnDjIH1s_mgueaFdVRsw8ltexEUqDfekP1M6eUOAWcCHQKWTI3l28Lrj-NhufRThYP_ui_lB76r45_NHOX0R0mnhyGUHavwtNBC6VykE7J5kLgw72gJ6v6SxDcNeNp6Mkvcn0CYDEsE1D-mE4vDXnVovBocZmJirb6PThhwSX5b8CTTzno10GGpb5E_IPsj5BQODEyGK6AO8SwWr2U3T4ktEpietHaZ3oc1dcHaD67WXoe4PiGw37C5adAw5Vrg7k7k_l4njcj4Y5GK0iq57IqDERee4eJ43zTiU9fKVjFMz61y6NyLN26xXON6Sw_CZ85nWT8OPrh-gPw7x13-j8ZN0xEcn6QECwooz4Pth3J7hWv5tTTMuZAi-oZbAFTVZOwat8fA3isiR-WpJV0z3btMPFRHuNWi3jrk2FothpiLUSjdeVtqumV9_1LegZMTrI8wF_v-O52WJtPY6QuoZH1t5-FmI7fMP4ImyHjCHFrt9B-9fQxvTxyRcR7buFA==",
+    "price": 8920,
+    "rocket": true,
+    "src": "search:신체 둘레 줄자"
+   },
+   {
+    "name": "소소무역 미니 줄자 허리둘레 치수측정용 자동줄자 파스텔핑크, 1개, 150cm",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9246284370&itemId=27345611107&vendorItemId=94373353017&traceid=V0-153-2f4a42224b48d21a&clickBeacon=f7dd26c0-ff23-11f1-8907-130fcdd926be%7E3&requestid=20261224075537192147291212&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/i6q3cK9qH6NpYiPTi1sbhs7g2iK8W2b7GtrdjlhmYvWePJtwBCll6GF6bO0b0qF3Yjtnh7R18A8wxtB9L_gG1Kv0jsyHJg6ub4xkNCfSpvdeaLMB_oPIhvtOEx3BS1AikKZtUihQ-_ZMOqhJB_T7-5JkCp44yPvdfQ_V_FcgKnqxubqu_1S3b5EBo12mQZbav262psKjfSoaFhjqIxlgq8jp0KAd0N6pfuhWdom7pj3r-3VzvektZC1Cqd7A0YNUvwSKAa9-r80rUeGuZukTagi5h-rgvDAFnT15zf4ifKBdnQVHhyI7Q5P52JgLLHPPs7sqk-BYrujM7pIeKOOLqYHUwl7Rzh-NcnatzNOFlMBvo-3ilLVbHNuVfUBaBoKVDyFplAmhkLE99iID1hMEq6Tiuz7uMWV07WspHbISXm-G7kk9IcCux_sWPa4ug_i45hJq33KnByFoSUy_rC6J60yZP11KU3-44tk00_4m-EM7hiY3ehnALcUGacbHLqCWcKnXzpp9RagEhzkHE_XFmBoBzoasFszpTEKcZce_Rg==",
+    "price": 5990,
+    "rocket": true,
+    "src": "search:팔둘레 줄자"
+   },
+   {
+    "name": "조앤뉴 원터치 셀프 측정 미니 줄자 2종 세트, 화이트 세트, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9706090526&itemId=29037814211&vendorItemId=95941035406&traceid=V0-153-132d1791db6098c8&clickBeacon=f7dd26c0-ff23-11f1-b8ad-aec4e390addb%7E3&requestid=20261224075537192147291212&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/XSV71Byz4ZslKCuGXUUKVBamF4COslsBNLUzJyDDNBSUsd4HxQOgh76cPSc-imJDC57yiRxTo_TGuQmI2kzF8C7TngYy3k9iwkXIHYCpZ-8oXL-vEJitFgcYKy229e4FHXW3nVp61x1ue0RcNwhyB_sE28Z3-XXcxsqkMeGRRIkuNsIc8enf30PaJyPvNyHQtMwCCILZUymFpJxy9ptLheW8b8zQ9jMeBDGcNkBmiHNGF4bH44hSLOCQZ40o6zveT-GZ06OeNsQiyg3DVPMONsVVoYo8IVSTX1KZEzhZRrVTV-Gc-u_dxJ8vwEPiKDzr7KDkjwTsiBHsOBabWwqQVckXvyqZi-WKCPjQEakw5-TX3mQc4QIW3dypw-LxxTElhDArjPFc6h1y87hXSxpEOJQZ4MyFWeb5doWDq3f15oZmwjWEY43x1zflPegSCluZASBESQfYIY8MvEykK2SBfQH7mH7mIU6xLP6xEftINmwfiCzayO4ag5DfO0aCpsQoRSyERejAlp-oFvGZFuKx3aabbV5WfPfKhw5oAVXYCF0=",
+    "price": 9900,
+    "rocket": true,
+    "src": "search:팔둘레 줄자"
+   },
+   {
+    "name": "끌릭 2m 미니 피팅 줄자",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9685156444&itemId=28963528402&vendorItemId=95893530418&traceid=V0-153-fc1027e79a1a0928&requestid=20261224075536576074868408&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/4_BM22K0d2b5EV2d40OkXGAsdvnCjzp7YQ7pXnVMaXhOyJXZTztH5DXJAbEwR2zCxxRApgn64goGc-90qxfJQoLW3_KdigvOe_CLs48x2PeH_J2E9astY-j44G7XeHyW7-VxhCDiMD-Bw8DLHWQK39jgd68n6_Z4ahIhIkxtoKSyOd6yNNJGIUvkg-8tpAYj39oNEypb-oNCIfZ6R3rBD4ASo56-BtffBGR6FYnGhU31heTS4x5LAHJ1vAL_UZGLwXDH3k4T61MEcpQfRG0UQKWFTcbQ5Q1588kB51TVfyeatQJJAIQ4BGtrlY6cxezdyid8ZFr3fUgPHe6SfHzCV-n88DcHJXrHUYNDxZ9PLhjWKnvBv5wu7vmZ6IQDQTTMR2h1jGYeEvX3soulYd3BCCnJSSEAns_BLkNJ8BBEBGN9h5YsLN6n59CUlHd23wAZ8H-gqdTLKre2xjJnUn5gF2lTXzjsyerc5W6Dmuqzhwgn5-TpJEC2FrmAyabFfJpemj1R54ptZLul0s1kzyhsp5sA0I_mfYKumx8CXMlYGW4tJgyYlhC-xqchYA==",
+    "price": 4130,
+    "rocket": true,
+    "src": "search:신체 둘레 줄자"
+   },
+   {
+    "name": "베러댄홈 휴대용 미니 줄자 원터치 원형 1.5m",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9663421214&itemId=28918440868&vendorItemId=96218054559&traceid=V0-153-e90b0e7205ca3461&requestid=20261224075536576074868408&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/OwzX77kf7S5pIMLQOySptSay4aipCabmbMLKLFaDcZtoZyv4PD9ivZ7RuSEjAqus-DSja4-7CgQkY_GJjVJvfBOOyMfbTVmPTaXgzARHBO8AOqFJ_gtMCceUpGDDIkpLvsr-R6GRe5XT7xYCGDKvy6C1vQC1MBsOKPLvgLOf2u8Zzyp2Wy86hbWR6etGlPAX3VdgjyqSs98_xLSla2R9tji8v1PEKmKctaCATUiNZbapUg5rfzdmEYDlCT_MZ5GhAgCrZOnpxGX2e3vM0y6OnhmhI7fYlnPLHG7aIF9c7FuflOSOaYq8Ppznn7AgRmWB3L__YXcg3OqH4B6ZdcE4xA6H9L9xSgZ2kmhWegDoEa2eAhmHKBezhyXIRejTXYmSh1kLICtqWA91baMkNKv2NDdp_7Da6bnNUhEF0rK3z3ztApM6uOWobwKUJs5Q-ZsjKIKqTO6xWnX926z7jyeO_dTeFmJXzBLDk-OaNYMfwWcDygnQ97R8U3Om0GSMc5_Nk9v2pkq62fFAsuECU_lVC9gPHKrLaoSkvpSwAQQ6dJFQw3ckquIA_vT_9vVG5-dbQFZrNSvpIGQKQwD-34Ip1nDcgZ3rwIUAvBHaqCc=",
+    "price": 2800,
+    "rocket": false,
+    "src": "search:신체 둘레 줄자"
+   },
+   {
+    "name": "둘레 줄자 1.5m 원터치 화이트 허리 허벅지 신체 치수 재기",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9882908913&itemId=29610004834&vendorItemId=96512656129&traceid=V0-153-6586c775e5a6681c&requestid=20261224075536576074868408&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/-zs9sPeb2IeEiZfk-7kHge6-mXiIN0OeQ1g5XcsZ_1GbM-tZUtOYwhh6uKPQOa6OYuNRd4RM15bFDg3oPTerR_VxiHdvwWku_y_wOXBuXaGikhLCkiKajeMHjmcrnq2O-8jWwoqTxXTUOT3ESk1v3ES9l8mMcH-zrruqSObGtFLn2j2mRnGPIDgCYzcvIAdCz6qHtiKI_Fy46tZQY-4qnfWqa2lq33hU7ctJ9zak94ZT0B4pfh6o1jWWrdWG8aaMu74L8Xf7Wd3t8ZHm3TFF5VTAW72Dz-trWPo2dUwcN_75-bGZO0HiD5z9JI-auUUpS36Z2TSDR1z-g4q_0AFLG0M7DvecqLnDxxciHgkdZ6h2NARjnDBHNvIttAN3vKu3BkpW84g1kLWDvpmhI85ypl5cMmLe-DQXFSeTBNFf45JXFaTPomRsGaAdDecuFng5qM3fAmkQS-oDX2wvuu9hXuHWLVACuPrDrPcJ0eYz3yL-IgfeOe45nYwnYNLLGEF7X3luUFQ_jppwn9veZ-HA3j3xVaESzKepsWPeh9qjVjWUqL52hGLyJrcs",
+    "price": 2600,
+    "rocket": false,
+    "src": "search:신체 둘레 줄자"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "집에서 잰 혈압",
+   "팔 둘레부터"
+  ],
+  "rule": {
+   "queries": [
+    "신체 둘레 줄자"
+   ],
+   "all": [],
+   "any": [
+    "둘레 줄자|피팅 줄자|셀프 측정 미니 줄자|허리둘레|원터치 줄자|원형 1\\.5m"
+   ],
+   "not": "탄소강|10m|5m|3m"
+  }
  }
 }
