@@ -27544,5 +27544,97 @@
   },
   "kind": "tool",
   "kw": "만보기"
+ },
+ "white-rice-chol-barley-5wk-story": {
+  "title": "흰쌀밥에 섞는 보리쌀 고르기",
+  "point": "콜레스테롤이 조금 높은 25명이 보리 양을 달리한 식사를 5주씩 한 연구를 기준으로 했습니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "보리 100%(다른 곡물이 섞이지 않은 것)",
+    "rx": "보리"
+   },
+   {
+    "k": "하루 양",
+    "v": "베타글루칸 3g 이상(유럽식품안전청 기준)",
+    "rx": ""
+   }
+  ],
+  "note": "제품명으로만 골랐으니 원재료와 원산지는 판매 페이지에서 다시 확인하세요. 베타글루칸 함량은 적혀 있지 않은 제품이 많고, 품종에 따라 보리 100g에 2.4~7.4g으로 다릅니다(유럽에서 키운 품종 기준). 흰쌀을 덜어 낸 만큼 섞고, 배가 더부룩할 수 있으니 조금씩 늘리세요. 글루텐이 있어 셀리악병이나 보리 알레르기가 있는 분은 드시지 마세요. 당뇨약을 드시거나 신장병이 있으면 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "혼식 국산 늘보리쌀, 4kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7444910508&itemId=19747815914&vendorItemId=86940391179&traceid=V0-153-3a536f1c5c55d530&clickBeacon=1db7f130-ff1b-11f1-804e-78a19c69a89f%7E3&requestid=20261224065215238262812209&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/ilju-0afWWTEUMIfigsHTY1HJeLZ276GdlWb5-DfgcmYlx7UKRv6WwCKpYO6GqxcWyIh4xrNOahwfBlj2clPzGGT6dC3sHkJhZG1mnmDOJVp8Ya_3eIHlKPAgF5y2du1AmzJ2c0sUXh-JJp5I9hKqZlyTcI15KqGh5Nzbvf4XJpuUznmvsmvWw4PutL2Ud3Gr9sq92yxUMvUd2hCDhlIjBhQ_FR6EvB02yFZyamHIdDQM1YnrQ-evGMJpBtRDYHUjYApYfXxu-RPa2y6cLhOVeS_TmWwkkegiew6ZbKK-yrGD3GwHnJ8omyrhajy1bzJR8RC1lYT75HAB4oTNWWUNZ_q3aWJ7ufXnQ-qPsvqn31oRdLOkR6UsUSIQTv_wim4CQKnVTG466CF6uKl3hz1Wjqs_NjFDM9QlCmqAsdiEkHG2AqKiBNjqUc4_6oCAY2Pi-5wT8negl88BRZC6oYbNH4AjHmWf0hFaIkwJ9CEvWtOhAVuGXbGB9ixFlPd_BSdmjya32EvhoRKFsj-CaT_2TVhkhyuH0j24MPK7XJSjws=",
+    "price": 7980,
+    "rocket": true,
+    "src": "search:늘보리쌀 국산"
+   },
+   {
+    "name": "혼식 국산 찰보리쌀, 4kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7523383205&itemId=19736772927&vendorItemId=86940403025&traceid=V0-153-5be8611239366d6f&clickBeacon=1d8177e0-ff1b-11f1-9322-dd569e7239b5%7E3&requestid=20261224065214854318039573&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/19kZqSUqJKS5cN351_fnV-RUcISVjlabF2_kIOtdjHfUs-mIVeORfNI1_K39eEce3m6yCUNtGhbTR9CWGk1DVM0xoYAY7zci0JzqayAFnWkxUIIQIKtXgwGK7f3Zu97qm54w59IgYP4xSxYqaoWfNQRjce8zY2oArr5YhMu-7OEwAaj5ajphR_3JrjmvxVXe7oJRczkw65rcJIQ6wblgbTibLi8rMYm6akKV1Z2lxgrmI9-WZdq6Claz04m9lw4rAJUWHzLTZHhXwvHNQ8vd4lJExAPzoLDqz1s1onHQY_BLMEXS8DO-U0xkeRHUOyLQWn-RVHgOWGsbJ9jc6MT9wR_KRJk6d0tLlY1zH_8dRyM-k2Q_3iJTcyfpzxfK6peVqGkXW6qdFCBEtjAg9m8TpRygLnb4TIz6M5Mk9KFlsfHTuPdgX5FvC8VwEiCKkvXPauHoN16bjQnXhM3Qo1T9xHLqqsbiyq9Av8ii9NSDvkULcyTDxhquedrkiqSOD8NvXa8XupLBCfIGeKXWk6WHUZs5FyW00KV-X4lGY2KxRQ==",
+    "price": 7980,
+    "rocket": true,
+    "src": "search:찰보리쌀"
+   },
+   {
+    "name": "대구농산 미국산 보리쌀, 4kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1848953239&itemId=23653524727&vendorItemId=90678889999&traceid=V0-153-96a01cb6f722d992&clickBeacon=1e2f9230-ff1b-11f1-904f-bd3f1fff8a69%7E3&requestid=20261224065215963097876242&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/MT-QfwDK7JU9FftcMUq6Mq-9N2cRfr7GAu1GmgGPmHeSox_gFCvNlqQ4l-2gdVwHeqy5QBrp9RDCA5BSRj6QIj3ZD859IAk1-LB5Va8HE35mGytM5EgQtoE5QS6ufhtwriOvFb7ZhbBwrMmYQaYWRrxBN_SJs0SRwRruqBVveCH1fhK5bfWch8hy-WvXrRjcNObDj0PKtp-NYCk4jNSkrdPmn9_AfvEofG0I4B7Gzcloj5FwR07d54hKVgc0kvVwME4m-jxn7rZQZZTEHRDcnjS0IdpjR-nftsaCTPVYPWnlWvZSa3oQyiK2XDglzxeBYxdgcuGZ_oVdGTKPuaHkhwLKKj3rPL8OgtnxQgCu_8dmYny-TcZDf5M-HAJP9p8_G-g2ahLzCf4K7l8sw6gXmJ5Gecr1ZycISZp-a4kBHjO5sz1AU97C9HdXMkARdAfIarmbUhKePnPFbK7ENnND2IR8mTIK-I7f228VKXvnjYL9tGjeZHqATMdORwnXQuEqwgYtNBhKDARM7-6-4gtW",
+    "price": 8980,
+    "rocket": true,
+    "src": "search:베타원 보리"
+   },
+   {
+    "name": "초록숟가락 유기농 눌린보리쌀, 2개, 1kg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8180331982&itemId=24536276899&vendorItemId=91548826687&traceid=V0-153-e94fbd74f7576600&clickBeacon=1d33f420-ff1b-11f1-94d5-679caea7b54c%7E3&requestid=20261224065214370205713544&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/lAZ8gR0XxtalqlSXlB7_xaj-1nECD_GU-UCMzYuHygWecHhzXSwyT91PxK90-baKIR_vv8OfclBm16NH_ZKP9tHADBtlsscqQNIeqkNzG72YV8d9ILM5CmpXPguWWQpVBONuPhscJRChKXGh4sgaPDxQ4qhz7QZz-msSS-b2uN1-l2hQAWpR6Fc8RIHa1gZtuL08pi33FDDlxipl6xLLFySx3-ju0U6G-Q4PCQrgxh7GbfChWBIGc3rgLmYClQJn6EpyOahSoJ-EO6yihndoBFRdSfCRhyghXey0sOrGxQnTP3ZCnfYWidO8aZ4aFze7y_DHhA92ufe5n_ONpn31bajBewW4R47JIRq5D3JjLM7DlCwOe-po-YeXgXvIDtHqLOIYfVpBzpR7ydmzyaM27lalg4kSeU8Ao_00LU83J4SVwtcAdxKYh14GYwSLpoDCbYmoVXiV7qCxmcvBTUbru46ws_0G9M2iHqVd48D7TOthhMfxMAJGN8XWtsiEnwAUz2zi_nkgNiBUA6J1GpQTWQ==",
+    "price": 11880,
+    "rocket": true,
+    "src": "search:베타글루칸 보리"
+   },
+   {
+    "name": "건강한밥상 국산 특 늘보리, 2kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7060655359&itemId=17505762806&vendorItemId=5513884483&traceid=V0-153-44b5eaf3a8b9970a&clickBeacon=1d33f420-ff1b-11f1-91e4-80642b7e14b1%7E3&requestid=20261224065214370205713544&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/dsf8wxDi5K_8AqjYdt1AUuONfhOcbHnDtgqDX6rjLuslLu8hAAy2IFfxl_hQqjuYYW39ZZLT3ClJnRGcxPw25Ot6P7ggnACxw9xfhMUcEjwEh3KtRJ7uJjWV8fPOHd97oiNZFi6zJpzJJh96Hov91DnMI0GTvGEpo8sHGQxM3V-1VuuwS2cenrsj7kb83fZsQFIQeEmSBpsdxpJdh6S5AXLKdbkhpjJGTabnJFUumleF9tOeL0tD1gHoFf2oyHc1_tdZZUy9vrLQJ6jW6a3SeydggcDABERVQWGeH32VFHnAwmqDWlG__1KR6TsMnsjhwV14JGV9K49Z1sD3BWRau3yOEtDaJ_eBCYRrZSbufnhvK5O2HvuzZs2aQNqOXO1DMPHaC9zgIgS-VInV4ZnzSA-UmTlVD5n7Fe9cnHq7CTWw8THAvY_Yv1NcTY8BL5588nVnv8phfyBBHTBpywJ4LPYVu-ECpfVX17kv9Z20P47Q-XoxGuJoaK9DvOquXeq7KSPkFrD2YTE3HYOX8mWiOg==",
+    "price": 6980,
+    "rocket": true,
+    "src": "search:베타글루칸 보리"
+   },
+   {
+    "name": "베타헬스보리쌀 베타글루칸 함량 풍부 식이섬유 보리 햇곡 특수곡 26년 햇곡 방금 출하",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9677559359&itemId=28937499728&vendorItemId=95868515923&traceid=V0-153-7d1400a7e284df0a&requestid=20261224065214370205713544&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/4kVIPdhZGwINjqO94pCKhPVRhracoD-usXHQ88L8K5XqcxgxngRIEPeypts0vO96IimFDyTm9RDl4pAFLQeUEKr17CNcalSNgYIKBU4w3imBDuo9SAcVquCg6d5V-_StU3BI-y0F2LCSJqDNn39IdHKjynzPXI6PpaFdco59QpNZ2Ga6q5ef2qCJ8B5hV0f1Hb3XSnZmOIdWe_dXjbS4uZIo1TzNjGN9nVDhB3uu8ZWRP45sSZJVLUTJuha9dccFHhca0e7rt4pVpY3EYm6-U1bIL4zeLMjRa2IAHlPAGa0StCi_HIHXrsbM7dCKa_UCEotOTh_xL0fzP27cWUwi2ffn9QQKeQl974-_pB2swlirnTfRuyGoNxhQvU41ZjNmpCh7YQuIHf0gTkDPaUSMQ1VnFS0x1HYrKqYrLWvSQXlmUiBenQS9UFRmSeSlHfjtHKWt9hBjXVojJoRaCu20gI3d1VV02awWM3lDThm_xBaMaJaWYPo0Yc8AwAAVM5ZlphrJkSXS0ni45YGinWbwNrf4aDEfXwNT1wKuaeE3TuTMnPo9OVR2cNz92w==",
+    "price": 11900,
+    "rocket": false,
+    "src": "search:베타글루칸 보리"
+   },
+   {
+    "name": "두보식품 국산 늘보리쌀, 5kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9187202728&itemId=27097825316&vendorItemId=94066003128&traceid=V0-153-391509add718af78&clickBeacon=1db81840-ff1b-11f1-abaf-34ea42818550%7E3&requestid=20261224065215238262812209&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/mk68ELghk3_UhQnLmnI9uIw70ri0voz8mW0jv3dFrafY2XHqPMSoqk33I_EF1sKpF0G6OdYXen-BDGOTLe970trxiOfYkWD_s_ReBYjANdu-GNUzwfXAdpJCPMyBGkmv99LitXKqcQ-bE0FejMjLDlPaEfGuVJzaAsn299m2RpVU3E-kxtKBrotcD4josPkAUyPP24vn1NKM1I8koH6N4Gge6SARhpXcpKuGY_LFEYouL2szeky5EHPCVXY5ls9SNK-zXVWD0FY5i1yl7gYBTDjAQGC30vqtN5cUDE7e9V1PNNIwpJrR4xM1dacKjbJRhNPDFd9gustGi-LsGSWKdAA4QliKNjRt6yhesWy9cRgZUnVSJ-YzmLt7EadkpGpnwH5divOgJqb4MpFFKSUk_PtzfeyoLCRqoVBDqW5D6EpBq6Ce0a6VL6XO-dGdTqdNRv_14gUr0ZAQaA4io4BYBlB1lROfPPtWtYmBhVHpj7m1qjzCTvAcytIDdtzx1WfQkjHt5HxYyMTphPQ92uvY",
+    "price": 12980,
+    "rocket": true,
+    "src": "search:늘보리쌀 국산"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "흰쌀밥과 콜레스테롤",
+   "보리쌀 고르기"
+  ],
+  "rule": {
+   "queries": [
+    "국산 찰보리쌀",
+    "늘보리쌀"
+   ],
+   "all": [],
+   "any": [
+    "보리쌀|늘보리|찰보리"
+   ],
+   "not": "발아|카무트|혼합|가루|차|미숫|새싹|빵|국수|쌀보리밥|볶은"
+  }
  }
 }
