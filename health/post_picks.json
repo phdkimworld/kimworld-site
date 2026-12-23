@@ -26439,6 +26439,22 @@
     "price": 21170,
     "rocket": false,
     "src": "search:시나몬 캡슐"
+   },
+   {
+    "name": "네이스팜 실론 시나몬 파우더 (스리랑카 최상위 Alba 등급 시나몬가루 계피가루), 80g, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9061110451&itemId=21326291154&vendorItemId=88386082690&traceid=V0-153-ab580f7683d99de1&clickBeacon=929fa660-fe93-11f1-9f5c-b190c7c6ab3b%7E3&requestid=20261223144159774297896190&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/KNXPUCDJsEGwtk7zKBLGszTLl5mDsdNj1fUDzXbGn72caMxREjCU_udFXi5agwkGIOQB_HCNMkx9YGSImkjWwdZzB1lG98BQ-8fj7LsbVLgcv0b1ZoEGD3jdS-xs61ikPp1SiCzuGvKzATW-uiCH6SS6MjV9h3Nhzsq5jfFvrv6mWEQYDr7R_H9N4ZA6XvRaZAKdApyumkNuc2unkb40zromQOLHLub7SycI_CuwhZjO3y1YVkuArIGPgF4vPcTYekKEGYxRGullk5N5xz7C_LQV8JQt4RcKVzUohiAiXLxGI1wkVn4Nb1F66rvzpFBemUqbQlpEHXwrOeJosp9kDfvYXSPJp09Cx5i4CDuY74ct3xD6aT23T-f6L1b-bL8-HugE-vJ3VIzHmy60JOngKDqOqZMfXNPv9hbIWX-RQarMkTVpm6IT9lZF4ulb6XIIADyX1vxGO1jr_bZiug79aJRP_bjKb8yYkybbVyjvgtes3d097tMEv73TeCxVNO5G1eDzsOWtsovtNXgDlZfUYyBBEIj5soYMCJ5zvw==",
+    "price": 31320,
+    "rocket": true,
+    "src": "search:나우푸드 시나몬"
+   },
+   {
+    "name": "네이스팜 실론 시나몬 파우더 200 (스리랑카 시나몬가루 계피가루), 1개, 200g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8066301066&itemId=22685442680&vendorItemId=89721254040&traceid=V0-153-5b1e0d2a1292afed&clickBeacon=929fa660-fe93-11f1-ab4b-0e5e00d155d0%7E3&requestid=20261223144159774297896190&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/9tyMiDQp0lFgFXtj9totgGEfv-4-4x24KE4Wsd5oQ5aCvk_2Jh_8OIqLaDEdIwPXZ95w005dApJhw79Ebzt40s-B9C0KBZLkjNh8VyE6scsBI2eu-o_KmznI3llV10PMRzpJ2pm_4UFf2sS2Gu2-cO_7r0fOk7si__E9XFY-zAjmWRwMib5wssHKrKkzvh283Ajmdmg_VhDZAxSzDUpam_e9soBS7spV75OAnADqwc3nnDuz0QDfUhX-J_t0sc7MWK2KWN-_7m2c4cd5quo09_bQOc_U41vZqziqCL9GjQGokNlJhCDy5v-UJHQFzoRKBoSBUN-KTz4gE6FXSmGyqXCLhvYrSrK82sONLpji2UvycT9IShGqF3l5oXpkYEmn-9zZ6jIrSE1n61XaeQGML3IMdgaTjqBgrJqSvLgfEnlH5ce5KVd7R5gAz99eXDo_PLnWFbezynajphMRIAJF-LcRJkMa_CV2c2VdqLaYP04R9t51YY1bti3aWvdKdOfqYZTRdk8drOqPsa7oGFVh1GVRN-PW17cPYO5ZhXsS",
+    "price": 19200,
+    "rocket": true,
+    "src": "search:나우푸드 시나몬"
    }
   ],
   "order": "fixed",
@@ -26459,6 +26475,7 @@
    ],
    "not": "크롬|크로미움|chromium|베르베린|농축|추출물|4000 ?mg|클리니컬|20:1|20배|플러스|1200 ?mg|스완슨",
    "done": [
+    "나우푸드 시나몬",
     "시나몬 캡슐"
    ]
   }
