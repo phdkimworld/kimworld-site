@@ -48,13 +48,18 @@ var PFX=S.pf||'-';document.documentElement.setAttribute('data-pf',PFX);
 window.hmEv=function(x){x=String(x||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30);if(x&&ks.length<10)ks.push({k:'ui',sub:x})};
 // 12-23 운영자 "웹페이지 클릭이 쿠팡 클릭으로 연결되는 비율이 너무 낮아": 앱 안 브라우저(Threads 등)에서는 새 창 대신 같은 창으로 열고,
 // 누른 뒤 4초 안에 화면을 떠났으면 cp-go, 그대로면 cp-stay 를 남긴다(뒤 글자: a·i·o = 안드로이드·아이폰·그 밖, i 가 더 붙으면 앱 안 브라우저). 자동으로 쿠팡을 여는 일은 하지 않는다
-var UA=navigator.userAgent||'',IA=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|Threads|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(UA),OSN=(/Android/.test(UA)?'a':/iPhone|iPad|iPod/.test(UA)?'i':'o')+(IA?'i':''),CT=0,CX=0;
-function gone(){if(CT){CT=0;clearTimeout(CX);hmEv('cp-go-'+OSN)}}
+var UA=navigator.userAgent||'',IA=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|Threads|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(UA),OSN=(/Android/.test(UA)?'a':/iPhone|iPad|iPod/.test(UA)?'i':'o')+(IA?'i':''),CT=0,CX=0,FX=0;
+function gone(){clearTimeout(FX);if(CT){CT=0;clearTimeout(CX);hmEv('cp-go-'+OSN)}}
 function secs(){return Math.round((vis+(last?Date.now()-last:0))/1000)}
 addEventListener('scroll',function(){var d=document.documentElement,h=d.scrollHeight-innerHeight;if(h>0)sc=Math.max(sc,Math.min(100,Math.round(scrollY/h*100)))},{passive:true});
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h;try{h=new URL(a.href,location.href)}catch(x){return}
 if(h.host===location.host)return;var k=/coupang\.com$/.test(h.hostname)||/coupa\.ng$/.test(h.hostname)?'coupang':/^health\.drkimworld\.com$/.test(h.hostname)&&/^\/guide\//.test(h.pathname)?'guide':/(youtube\.com|youtu\.be)$/.test(h.hostname)?'youtube':/^(www\.)?drkimworld\.com$/.test(h.hostname)?'site':/^(mall|health)\.drkimworld\.com$/.test(h.hostname)?'mall':'other';
 if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0-9]{1,20}$/.test(si)&&si.slice(-PFX.length-1)!=='p'+PFX){h.searchParams.set('subid',si+'p'+PFX);a.href=h.toString()}}
+// 12-24 운영자 실기기: Threads 앱 안에서는 쿠팡이 '사용권한이 없습니다'로 거절하는데 크롬에서는 열림 → 안드로이드 앱 안에서 누르면 그 링크를 크롬으로 넘긴다.
+// 1.5초 뒤에도 화면이 그대로면(크롬 없음 등) 전처럼 같은 창에서 연다(cp-fb)
+if(k==='coupang'&&OSN==='ai'&&!e.defaultPrevented&&!(e.target.closest&&e.target.closest('button'))){e.preventDefault();var hu=a.href;clearTimeout(FX);
+FX=setTimeout(function(){if(!document.hidden){hmEv('cp-fb-ai');location.href=hu}},1500);
+location.href='intent://'+hu.replace(/^https?:\/\//,'').replace(/#.*$/,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(hu)+';end'}
 if(k==='coupang'){if(IA)a.target='_self';CT=Date.now();clearTimeout(CX);CX=setTimeout(function(){if(CT&&!document.hidden)hmEv('cp-stay-'+OSN);CT=0},4000)}
 if(k==='coupang'&&!ss.getItem('mk_cu')){ss.setItem('mk_cu','1');U=1}
 var b=a.closest('[data-sub]'),bre=k==='coupang'?a.closest('[data-br]'):null;if(ks.length<10)ks.push({k:k,sub:b?b.getAttribute('data-sub'):'-',br:bre?bre.getAttribute('data-br'):''});if(k!=='coupang')send();},true);
