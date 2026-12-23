@@ -16,6 +16,7 @@
 - 브랜드(12-03 운영자 "제품 브랜드 별로도 전환 트랙킹해"): 쿠팡 클릭에 제품 카드의 data-br, 페이지뷰마다 한 번 bs = 그 페이지에 보인 브랜드 목록 → 워커 hm_brand(노출·클릭)
 - 화면 안 행동(k=ui): window.hmEv('<이름>') — 프로필 상자·자가 점검·정렬 버튼(sub = 이름)
 채널에서 몰로 보내는 링크는 utm 규칙을 따른다: ?utm_source=<채널>&utm_medium=<자리>&utm_campaign=<주제>
+  네이버 블로그(12-23 운영자): utm_source=naver-blog&utm_medium=blog&utm_campaign=<글 slug>. medium 을 blog 로 두어 Threads 글 성적(.reply·.post)과 안 섞이게
   (예: youtube·pinned·omega3-long / threads·post·omega3 / telegram·report·nvda / site·footer·mall)
 """
 from __future__ import annotations
@@ -24,7 +25,7 @@ API = "https://api.drkimworld.com/v1/mhit"
 
 _JS = r"""<script>(function(){try{try{if(/[?&]notrack=1/.test(location.search))localStorage.setItem('hm_nt','1');if(/[?&]notrack=0/.test(location.search))localStorage.removeItem('hm_nt');if(localStorage.getItem('hm_nt'))return}catch(e){}var SITE='__SITE__',API='__API__',ss=window.sessionStorage,t0=Date.now(),vis=0,last=document.hidden?0:t0,sc=0,ks=[],sent=0,BS=0,U=0;
 var PATH=location.pathname.replace(/index\.html$/,'');var n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n);
-function cls(h){h=(h||'').toLowerCase();if(!h)return 'direct';
+function cls(h){h=(h||'').toLowerCase();if(!h)return 'direct';if(/(^|\.)(blog|cafe)\.naver\./.test(h))return 'community';
 if(/(^|\.)(google|naver|daum|bing|yahoo|yandex|duckduckgo|zum|ecosia|nate)\./.test(h)&&!/mail\./.test(h))return 'search';
 if(/(chatgpt|openai|perplexity|gemini|copilot|claude|wrtn|you\.com)/.test(h))return 'ai';
 if(/(youtube|youtu\.be)/.test(h))return 'youtube';
@@ -35,7 +36,8 @@ if(/mail/.test(h))return 'email';if(/drkimworld\.com$/.test(h))return 'internal'
 var S=null;try{S=JSON.parse(ss.getItem('mk_src')||'null')}catch(e){}
 if(!S){var u=new URLSearchParams(location.search),us=(u.get('utm_source')||'').toLowerCase(),um=(u.get('utm_medium')||'').toLowerCase(),uc=(u.get('utm_campaign')||'').toLowerCase(),rh='';
 try{rh=document.referrer?new URL(document.referrer).hostname.replace(/^(www|m)\./,''):''}catch(e){}
-var ch;if(us){ch=/^(yt|youtube)$/.test(us)?'youtube':/^(threads|ig|instagram|fb|facebook|x|twitter|tiktok)$/.test(us)?'social':/^(telegram|tg|kakao|kakaotalk|band)$/.test(us)?'messenger':/^(blogger|blog|tistory|cafe|community)$/.test(us)?'community':/^(site|drkimworld|mall|health)$/.test(us)?'internal':/^(email|newsletter|mail)$/.test(us)?'email':/^(google|naver|daum|bing)$/.test(us)?'search':/^(chatgpt|perplexity|gemini|ai)$/.test(us)?'ai':cls(us+'.');if(ch==='direct')ch='referral';}
+if(us?/^(m\.)?blog\.naver(\.com)?$|^naver[-_.]?blog$/.test(us):rh==='blog.naver.com')us=us?'naver-blog':'',rh='naver-blog';
+var ch;if(us==='naver-blog'||(!us&&rh==='naver-blog'))ch='community';else if(us){ch=/^(yt|youtube)$/.test(us)?'youtube':/^(threads|ig|instagram|fb|facebook|x|twitter|tiktok)$/.test(us)?'social':/^(telegram|tg|kakao|kakaotalk|band)$/.test(us)?'messenger':/^(blogger|blog|tistory|cafe|community)$/.test(us)?'community':/^(site|drkimworld|mall|health)$/.test(us)?'internal':/^(email|newsletter|mail)$/.test(us)?'email':/^(google|naver|daum|bing)$/.test(us)?'search':/^(chatgpt|perplexity|gemini|ai)$/.test(us)?'ai':cls(us+'.');if(ch==='direct')ch='referral';}
 else ch=cls(rh);
 var au=(u.get('aud')||'').toLowerCase(),PF=__PF__,PM=__PM__,pf=PF.indexOf(au)>=0?au:(PM[uc.replace(/-(long|short)$/,'')]||'-');
 S={ch:ch,sd:(us||rh||ch).replace(/[^a-z0-9.-]/g,'').slice(0,40)||ch,c:(uc?uc+(um?'.'+um:''):'').slice(0,60),lp:PATH,pf:pf};ss.setItem('mk_src',JSON.stringify(S));}

@@ -595,7 +595,7 @@ ADMIN_HTML = r"""<div id="hm-admin-page"><h1 class="t">건강몰 관리 · 트�
 <script>(function(){var API='https://api.drkimworld.com',D=14,box=document.getElementById('adm');
 var f=function(n){return (n||0).toLocaleString()},pc=function(a,b){return b?Math.round(a*1000/b)/10+'%':'-'},esc=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 function tb(h,rows){return '<div class="atw"><table class="at"><tr>'+h.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+r.map(function(x){return '<td>'+x+'</td>'}).join('')+'</tr>'}).join('')+'</table></div>'}
-var CH={search:'검색',ai:'AI',youtube:'유튜브',social:'SNS',messenger:'메신저',community:'커뮤니티',referral:'다른 사이트',email:'메일',direct:'직접·앱',internal:'내부'};
+var CH={search:'검색',ai:'AI',youtube:'유튜브',social:'SNS',messenger:'메신저',community:'커뮤니티·블로그',referral:'다른 사이트',email:'메일',direct:'직접·앱',internal:'내부'};
 function load(){box.textContent='불러오는 중…';fetch(API+'/v1/hm/admin?days='+D,{credentials:'include'}).then(function(r){return r.json().then(function(d){d._s=r.status;return d})}).then(function(d){
 if(d._s===403||d._s===401){box.innerHTML='<p>운영자 계정으로 로그인해야 볼 수 있습니다. <a href="/me/">로그인</a></p>';return}
 try{localStorage.setItem('hm_nt','1')}catch(e){}  // 12-03 운영자 "운영자 트래픽 제외": 관리 화면을 연 브라우저는 몰 집계에서 뺀다(워커도 운영자 로그인·그날 IP를 뺌)
@@ -611,8 +611,9 @@ html+='<h2>구매(쿠팡 실적, 하루 늦게 채워짐'+(O.last?' · 마지막
 html+='<h2>날짜별 방문 <small>초록 = 방문, 노랑 = 쿠팡 클릭</small></h2><div class="bars">'+days.map(function(k){var x=dy[k];return '<i title="'+k+' 방문 '+x.sess+' · 클릭 '+x.clicks+'" style="height:'+(x.sess*100/mx)+'%"><b style="height:'+(x.sess?Math.min(100,x.clicks*100/x.sess):0)+'%"></b></i>'}).join('')+'</div><div class="bl"><span>'+(days[0]||'')+'</span><span>'+(days[days.length-1]||'')+'</span></div>';
 html+='<h2>일별 전환율 <small>쿠팡 클릭 ÷ 방문, 최근 날짜가 위</small></h2>'+tb(['날짜','방문','쿠팡 클릭','클릭률',''],days.slice().reverse().map(function(k){var x=dy[k],r=x.sess?x.clicks*100/x.sess:0;return [k.slice(5),f(x.sess),f(x.clicks),pc(x.clicks,x.sess),'<span class="cvb"><i style="width:'+Math.min(100,r*2)+'%"></i></span>']}));
 html+='<h2>들어온 길(채널)</h2>'+tb(['채널','방문','참여','쿠팡 클릭','클릭률'],H(d.channels).map(function(x){return [CH[x.ch]||esc(x.ch),f(x.sess),pc(x.engaged,x.sess),f(x.clicks),pc(x.clicks,x.sess)]}));
-html+='<h2>출처</h2>'+tb(['출처','방문','쿠팡 클릭'],H(d.sources).slice(0,15).map(function(x){return [esc(x.src),f(x.sess),f(x.clicks)]}));
-html+='<h2>캠페인(utm)</h2>'+tb(['출처 · 캠페인','방문','쿠팡 클릭'],H(d.campaigns).slice(0,15).map(function(x){return [esc(x.src+' · '+x.camp),f(x.sess),f(x.clicks)]}));
+var SN={'naver-blog':'네이버 블로그'},sr=H(d.sources),nb=sr.filter(function(x){return x.src==='naver-blog'})[0]||{src:'naver-blog',sess:0,clicks:0};sr=sr.slice(0,15);if(!sr.some(function(x){return x.src==='naver-blog'}))sr.push(nb);// 12-23 운영자: 네이버 블로그는 방문이 0이어도 줄을 보인다
+html+='<h2>출처</h2>'+tb(['출처','방문','쿠팡 클릭'],sr.map(function(x){return [SN[x.src]||esc(x.src),f(x.sess),f(x.clicks)]}));
+html+='<h2>캠페인(utm)</h2>'+tb(['출처 · 캠페인','방문','쿠팡 클릭'],H(d.campaigns).slice(0,15).map(function(x){return [esc((SN[x.src]||x.src)+' · '+x.camp),f(x.sess),f(x.clicks)]}));
 html+='<h2>브랜드별 전환 <small>노출 = 그 브랜드 제품이 보인 페이지뷰, 클릭률 = 쿠팡 클릭 ÷ 노출</small></h2>'+((H(d.brands).length)?tb(['브랜드','노출','쿠팡 클릭','클릭률'],H(d.brands).slice(0,30).map(function(x){return [esc(x.brand),f(x.seen),f(x.clicks),pc(x.clicks,x.seen)]})):'<p class="note">12-03부터 쌓입니다.</p>');
 html+='<h2>클릭 자리</h2>'+tb(['종류 · 자리','클릭'],H(d.clicks).slice(0,20).map(function(x){return [esc(x.kind+' · '+x.sub),f(x.n)]}));
 html+='<h2>시청자 프로필별</h2>'+tb(['프로필','방문','쪽수','쿠팡 클릭'],H(d.profiles).slice(0,12).map(function(x){return [esc(x.prof),f(x.sess),f(x.pv),f(x.coupang)]}));

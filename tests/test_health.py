@@ -303,5 +303,16 @@ def test_liver_note():  # 12-23 강황·커큐민 제품이 있으면 간·담�
     assert src.index('liver_note(d["items"])') < src.index('id="picks">기준을 표시해 둔') and "liver_note(its)" in src
 
 
+def test_naver_blog_source():
+    """12-23 네이버 블로그 링크(utm_source=naver-blog)는 건강몰·본 사이트 모두 '커뮤니티·블로그'로, 네이버 검색과 안 섞이게."""
+    import shutil
+    import subprocess
+    import health_build as hb
+    assert "'naver-blog':'네이버 블로그'" in hb.ADMIN_HTML
+    if shutil.which("node"):
+        r = subprocess.run(["node", "tests/track_sources.js"], cwd=Path(__file__).resolve().parents[1], capture_output=True, text=True, timeout=60)
+        assert r.returncode == 0, r.stdout + r.stderr
+
+
 if __name__ == "__main__":
     sys.exit(main())
