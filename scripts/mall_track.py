@@ -50,7 +50,7 @@ var PFX=S.pf||'-';document.documentElement.setAttribute('data-pf',PFX);
 window.hmEv=function(x){x=String(x||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30);if(x&&ks.length<10)ks.push({k:'ui',sub:x})};
 // 12-23 운영자 "웹페이지 클릭이 쿠팡 클릭으로 연결되는 비율이 너무 낮아": 앱 안 브라우저(Threads 등)에서는 새 창 대신 같은 창으로 열고,
 // 누른 뒤 4초 안에 화면을 떠났으면 cp-go, 그대로면 cp-stay 를 남긴다(뒤 글자: a·i·o = 안드로이드·아이폰·그 밖, i 가 더 붙으면 앱 안 브라우저). 자동으로 쿠팡을 여는 일은 하지 않는다
-var UA=navigator.userAgent||'',IA=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|Threads|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(UA),OSN=(/Android/.test(UA)?'a':/iPhone|iPad|iPod/.test(UA)?'i':'o')+(IA?'i':''),CT=0,CX=0,FX=0;
+var UA=navigator.userAgent||'',IA=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|Threads|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(UA),OSN=(/Android/.test(UA)?'a':/iPhone|iPad|iPod/.test(UA)||/Macintosh/.test(UA)&&navigator.maxTouchPoints>1?'i':'o')+(IA?'i':''),CT=0,CX=0,FX=0;
 function gone(){clearTimeout(FX);if(CT){CT=0;clearTimeout(CX);hmEv('cp-go-'+OSN)}}
 function secs(){return Math.round((vis+(last?Date.now()-last:0))/1000)}
 addEventListener('scroll',function(){var d=document.documentElement,h=d.scrollHeight-innerHeight;if(h>0)sc=Math.max(sc,Math.min(100,Math.round(scrollY/h*100)))},{passive:true});
@@ -61,6 +61,7 @@ if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0
 // 1.5초 뒤에도 화면이 그대로면(크롬 없음 등) 전처럼 같은 창에서 연다(cp-fb)
 if(k==='coupang'&&(OSN==='ai'||OSN==='ii'&&/Barcelona|Threads|Instagram|FBAN|FBAV/.test(UA))&&!e.defaultPrevented&&!(e.target.closest&&e.target.closest('button'))){e.preventDefault();var hu=a.href;clearTimeout(FX);
 FX=setTimeout(function(){if(!document.hidden){hmEv('cp-fb-'+OSN);location.href=hu}},OSN==='ii'?2500:1500);
+// 아이패드는 자기를 맥(Macintosh)이라고 알릴 때가 많아 터치 점 수로 함께 가린다(OSN)
 // 아이폰(12-24 운영자 "아이폰도 어떻게 해봐"): iOS 17+ 의 x-safari-https:// 로 사파리에 넘긴다(애플 공식 문서 없음). 안 되면 2.5초 뒤 같은 창
 location.href=OSN==='ii'?hu.replace(/^https?:/,'x-safari-https:'):'intent://'+hu.replace(/^https?:\/\//,'').replace(/#.*$/,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(hu)+';end'}
 if(k==='coupang'){if(IA)a.target='_self';CT=Date.now();clearTimeout(CX);CX=setTimeout(function(){if(CT&&!document.hidden)hmEv('cp-stay-'+OSN);CT=0},4000)}
