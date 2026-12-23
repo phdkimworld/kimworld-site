@@ -25079,6 +25079,14 @@
     "price": 150900,
     "rocket": false,
     "src": "search:나우푸드 나이아신아마이드"
+   },
+   {
+    "name": "뉴트리코스트 나이아신아마이드 비타민 B3 500mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8204097737&itemId=16622658779&vendorItemId=85934989240&traceid=V0-153-ab65e6d911585283&requestid=20261224004216445218164370&token=31850C%7CMIXED&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/AVfu29aJXoTv-WQ1Ac1e4XKwofG9KN-i3ncnBGwNNsw9OXV7juWUDYLYsb8gAhpNaK7Z7eTJ7G8jGHN4EvBeiNQqBpZa9E7cfWZg4BE1HsmOuTETxNsZR2UxfYfO5DVEfk2GN0ywSGndCAByLAlc1VW60EUVUEEhlO64gIspkb3UKhofSLgI9so4WHqqjU4Ih7p-cww12xbXo4LGjc-nKsvXgoOdlhUKNCswg75sWNudB_ajkhoGRfwouAs0qbV66OaBswljWdVyzMaHGMevTak0-U6yfAXdfvhmUB5dYEH99VRI_7SLoItYkLdYJkwUpHTCDOKwrWKrnVmw6GgtEuosWSlSG58gB7L306_HAxrfxdS26FUzAxQ6BkpARpZzJ7o1CQnq2yXSbz8uDc_udypPFQ96cjj2wUOYR4R8iY_SlAHuty3hwTop2b0ZOVb4iGwSn2crFnVfsBVBfRrhvK20gS92mjzbwpMjb0HD2k9tijhuub0t9M4umJvj8IWxo0XpOhMg0oEtHsBwJH2eDfGvm57fZlQmthkhjVn4AGYXI5BDSp6v8Wsk",
+    "price": 72400,
+    "rocket": false,
+    "src": "search:비타민B3 나이아신아마이드"
    }
   ],
   "order": "fixed",
@@ -25099,7 +25107,8 @@
    ],
    "not": "크림|세럼|비누|토너|앰플|마스크|트라넥사믹|복합|B 컴플렉스|B-50|B50",
    "done": [
-    "나우푸드 나이아신아마이드"
+    "나우푸드 나이아신아마이드",
+    "비타민B3 나이아신아마이드"
    ]
   }
  },
