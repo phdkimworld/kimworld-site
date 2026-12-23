@@ -27747,5 +27747,82 @@
    ],
    "not": "탄소강|10m|5m|3m"
   }
+ },
+ "prediabetes-veggies-first-meal-order-story": {
+  "title": "브로콜리 고르기: 밥보다 먼저 먹을 냉동 채소",
+  "point": "당뇨 전단계인 15명이 같은 식사를 먹는 순서만 바꿔 먹은 연구를 기준으로 했습니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "브로콜리 하나(양념이나 다른 재료가 섞이지 않은 것)",
+    "rx": "브로콜리|브로컬리"
+   },
+   {
+    "k": "연구 순서",
+    "v": "채소와 단백질을 먼저, 밥은 10분쯤 뒤",
+    "rx": ""
+   }
+  ],
+  "note": "제품명으로만 골랐으니 원재료와 원산지는 판매 페이지에서 다시 확인하세요. 연구가 브로콜리의 효과를 시험한 것은 아니고, 연구 요약문에는 채소 종류와 양이 적혀 있지 않습니다. 인슐린을 맞거나 당뇨약을 드시면 순서를 바꾸기 전에 의사와 상의하세요. 신장병이 있으면 채소와 단백질을 늘리기 전에, 와파린을 드시면 채소 양을 바꾸기 전에 상의하세요.",
+  "items": [
+   {
+    "name": "[로켓프레시] 중국산 브로컬리 (냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9514064175&itemId=28354108676&vendorItemId=95306188454&traceid=V0-153-350aea522376a0bb&requestid=20261224085239617129929732&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/m3EmoPBfodZ_fRUem5oC1HPMr3o1FJkGwAc-JXGePDog4ikRzFH3uIdG3roecVCOoNWrH9yQGuyXK8HjHQwgzR6QKhGQqxJnos9yZoFqBbzO1SGhAtLIm47J-um_NrwRmRrPwD-Cm0qAcbLjCx6EFGmfCEkVmbH4OiaLayp4Rs9itAOxapsipJMDMbLzOqzC5PrRWkhX3NzRfcu2QNUd6TV9nyXQ0suj-TX258PEwbAGFvTArIL9sv0kpxFfQWeuofAiw096SUgLLFqW2gRK1B4ijSrdm7HcPYi7BONXRQg4BWXXAVsTEuuCvFMclalsORjPoOPI13Xe3v8b-VCaZVvlAu0Tz7pIQyg5-MXlRYB4gYVk1jbovvkMOjWhYoqq939LuxQ5hihuAClKzNB3e-pANYSmKAk-Npcs5BK-IZpL6cjyBvswU0t57Ru_51dknugcP0jWsxgdPY2hrxmqVE_fHCUukh4gpTJGumqM71zEedAvd3TZnixWXMkUQYWHtoRrrErfC3amnktxQGn0DXbzNq-S",
+    "price": 31000,
+    "rocket": true,
+    "src": "search:냉동 브로콜리"
+   },
+   {
+    "name": "기타냉동 식자재 냉동브로콜리 1KG 간편조리식품 냉동",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7516028661&itemId=28305335370&vendorItemId=92088267232&traceid=V0-153-f3388a94675ed094&requestid=20261224085239617129929732&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/pTMr93sGztZXtosjpR-KIKEK6wWfgAUvw33LrSoz610Izlwjv0ef1iNIM6eTCIVDaSEG5V1P3SY6IsnKRif76lUVGusX3Ljbcr3tOwsHP7CTai02Sl4PW2aXKdq5AVHf9izK19bzK55h-qg7jXlDFHgcGLsOm7xGD78H1gO_Mo0j7qROpB6IlgBcjW9XEDazXP6n6MWBkr1ENL2AKrP7xdHEUnHMbGjRYHKfrWS_jswFnxwLaCQPWSdw2P-KduCRjSLG4nI0xLiqWcSeye5fh5SGoi8zS3fxBy4AxOLqHzJwf2OH-v0tIYQ8gyPUWZLBt95fbsbbn2nwCx71f-LJQfS4G6NJB48fSRj9e5klaU3N4-lqmHfbBbZR09Yxansb4jL0xb9xMTcShxhJLD5k-H5NzPB7DC3abBDtcTcC0wytkhfFm3Ev1Q8ByaCzhAApP3mOJ4BtnLHkhEV3VwKR2v3f-8-B3sDeiInX16oKd1AX3uH30kRjzXiJotzIcKWQm1Ms1a_0KdJt9QcuzTWKQJffHF6WBTseEMkaC4oqzLYkJAZxcQQq3635hQ==",
+    "price": 5900,
+    "rocket": false,
+    "src": "search:냉동 브로콜리"
+   },
+   {
+    "name": "거성푸드 브로콜리 슬라이스 (냉동), 1개, 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7680164780&itemId=20511381496&vendorItemId=87589059321&traceid=V0-153-4f0b8fd2b3b08f87&clickBeacon=efc94e20-ff2b-11f1-82e1-6246d274e5af%7E3&requestid=20261224085239617129929732&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/L03lkRAC0UOPy8W2L8NzQbZsC8Z0STQz_9qCHPj24gHb8_V-leLWzXLCW6Dq4Fyt_Er8u7033mRvGG-yhOzl3bCBajJSVDP8by5lNq9KgMtROaOCRdCWIwhg8AIs8QJ3h9xpDm5-gzqU4CptRPTZtUV9IjiGq6xz7WaFBaX-GVVm4Mx1swG2PFjvnK5BAC3_nONe7kDfUlFkfYW1U9D1vxydJSnDSsNDbZ01QXsozl5ryUcUHDYr6yXfFtrHWbtR-ztkQGRx4JskhyE_tV9MKjldeiP43yYtItG0yTm27Gv70H4Sp--yoeO_xA3Yx11z6Yx1qX0D2Bha-Gp6SS5vG8LC5jY_X3DYEg4aPngDY54XG5FSY7ZL4ybOa9YotZBg5EXR58Jygoi1m1eXhPavhJKEyGytMBTrmvYF5vYG5ivkxd2Gxl1SXaXEFbI0T844bOB9Omi17vAuagkYIgsljilQscATxrEfKmFYdqHO-AEYPecNXDVfL7RmDFfzk1ZfQjsrM42pXqODyJ49068F0tnfWuZ4qRp_GtnRLuxTQWE=",
+    "price": 3000,
+    "rocket": false,
+    "src": "search:냉동 브로콜리"
+   },
+   {
+    "name": "[로켓프레시] 프로즌프레시 맛있는 제주 브로콜리 (냉동), 1개, 700g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8866141444&itemId=25857807704&vendorItemId=92844164767&traceid=V0-153-ec6137d797cdae83&clickBeacon=efc92710-ff2b-11f1-9172-c35b8da3542a%7E3&requestid=20261224085239617129929732&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/II4aqL66MFr9D7P6IAXPwnhePCg0229ZhEctuG2-kJFGz2aifEBY8vA_qwncobILaKBpqYaMVCOoiQxeLra_hwaWpC0A_sY4P8EPgkVzP9y96eo22ejVugy6g3o9ejbxbT_mcOpJCLaByG0z1XW1nk-7FaF2kAQ-lxuiArdpjvGQgCRaAvtEjEd_HqbJfVLUnEfvfvfWsYCRlYagG6h7sDwU3vND-kUqauYhrzNU8rH0j2rbYwfdFaGvj7E8x9Q8kM6JgvpKS42Fsv3KCGfoRlrBlMy52mSxST2E5RME2u7UZ1NYBygMPSgFxqHUhnaEmBmirXzAkVsSrIH2Fvaj5n4CjqPN2AoqUtcpkDDS-3XIYfRMRBSQDtgvgmJ9cyTNhHn5_DTd36SyIoFt9cxPvB_4mfYVxWZJR5zf6qQUaWAp-y_xgbWgk1bdJ44LfzQgu3Ciete8an_he55dRvF_ANT_IUSii5J7VRWcdmu207BGCweWR4-FJzInYCPq9-N6_Uqy5CmoLc9B",
+    "price": 15900,
+    "rocket": true,
+    "src": "search:냉동 브로콜리"
+   },
+   {
+    "name": "브로콜리 (냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7762667800&itemId=20937085720&vendorItemId=88003421382&traceid=V0-153-87e60c6f6438bb10&requestid=20261224085239617129929732&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/iGfR9XU5cSnyxAcEiMz5N5YrzLAAjw90yvUxds862R1NXc01LDFQ59JgrCi4HDKEXUNeMTg6j3fgeOlPImXe24Ve0hsLDH5GkdRsBobhs6zFXX_ZClnlLpISlFA8EUgeG6CsUQFd7Xy8jl9kPLarmWPc5dDhBaLDbCzB3H49LaBp5MDy9O7-KjH7UiTuoAdYP3F4BocKejhOdCVtlasU_ov2ithXFadJzT83XbZEzi5iscPdjgG1jOdE-wFqtaqe-YC5zs5NIZsW_4rVwxdq4XYsE5zB6CjLvfY1xN9vgpTH3zZNvZNtF-yjXmEOORQYjflzbrTnJwEGYfB8frhMrmgaIY5BSrKHobGbja-AOkPwM1OzJ4iPYRTOrOcydJyXnixVrJtyMGFZwABvcRhw4Wv3w_HZS2u4kfa8N-o9J4_2mkpv8oikaf3oGyAanLwyLaJalEhzjV7MwBQlfxM2eoyDwOLxop7hSdygrGl_EGwN3jhEOlC9PfkQDxzd4cCThoHFED0sorz_lyu8oP7H3WHq_yeHWpMWCEE=",
+    "price": 4430,
+    "rocket": true,
+    "src": "search:냉동 브로콜리"
+   },
+   {
+    "name": "글로벌 냉동 브로컬리",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7516028661&itemId=28940556031&vendorItemId=95871498147&traceid=V0-153-f3388a94675ed094&requestid=20261224085239617129929732&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/ba7tU1QZTjBsaXBubYy1S6OJrlH1L98d663Rc2DyN6g-78GjfyR_tFou8QWNLDKqGETY3g6Ugbmv6Q0su1EHX3qRB5QnaBhnOs1nZu9mxBBfNPIFYH429kIyC3bZS_TNa3ZpZlKi0ac3_X1pRoi5I-BgjYGAynPd6wOlwnf_sU4np-KxvzjiJz3YEd95BKOWyFJdd_Ac05cre2K4bbRYNh_HHZosJBXXrcac4OLI93J5RdvghtFpocHs3041R61Yevpgp3u4Uk-vHRqlRU93l_RNKYxf5PC0SWtYF7PQEF4Jr5N7spoM02VVd5wjd9T7dxwBaIJumRlVX4M4eGWb6_wOnfU9c7dWweASyrEO1BvA8x0tUJjDskeW8RBTDCBfnmSa4TrQCjMwHbxKtOiCnozhzSPgCaF34fEuVRHsB0auEcm1zGjEwxnlCwVKrkdY3SVbqtwXaayWZEp7zzXXgSYBIVb_LqKQSdWx_xiR2SQrOlzE093p7LlhAZFx4P0Y9m_i08meDT7UzFWxRoQIpLHwrhdWz7UY2IbXD7aFf7vTVZtvdTxlXCVCOQ==",
+    "price": 15400,
+    "rocket": false,
+    "src": "search:냉동 브로콜리"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "rule": {
+   "queries": [],
+   "all": [
+    "브로콜리|브로컬리"
+   ],
+   "any": [],
+   "not": "콜리플라워|믹스|새싹|분말|씨앗|스프|이유식|추출|설포라판|캡슐|냉장|햇"
+  }
  }
 }
