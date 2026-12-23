@@ -36,6 +36,8 @@ if(/mail/.test(h))return 'email';if(/drkimworld\.com$/.test(h))return 'internal'
 var S=null;try{S=JSON.parse(ss.getItem('mk_src')||'null')}catch(e){}
 if(!S){var u=new URLSearchParams(location.search),us=(u.get('utm_source')||'').toLowerCase(),um=(u.get('utm_medium')||'').toLowerCase(),uc=(u.get('utm_campaign')||'').toLowerCase(),rh='';
 try{rh=document.referrer?new URL(document.referrer).hostname.replace(/^(www|m)\./,''):''}catch(e){}
+// 블로거 글을 네이버로 그대로 옮긴 글(12-23 운영자): 링크에 blogger 표시가 남아도 네이버 블로그·네이버 앱에서 눌렀으면 naver-blog
+if(us==='blogger'&&(rh==='blog.naver.com'||/NAVER\(inapp/i.test(navigator.userAgent)))us='naver-blog';
 if(us?/^(m\.)?blog\.naver(\.com)?$|^naver[-_.]?blog$/.test(us):rh==='blog.naver.com')us=us?'naver-blog':'',rh='naver-blog';
 var ch;if(us==='naver-blog'||(!us&&rh==='naver-blog'))ch='community';else if(us){ch=/^(yt|youtube)$/.test(us)?'youtube':/^(threads|ig|instagram|fb|facebook|x|twitter|tiktok)$/.test(us)?'social':/^(telegram|tg|kakao|kakaotalk|band)$/.test(us)?'messenger':/^(blogger|blog|tistory|cafe|community)$/.test(us)?'community':/^(site|drkimworld|mall|health)$/.test(us)?'internal':/^(email|newsletter|mail)$/.test(us)?'email':/^(google|naver|daum|bing)$/.test(us)?'search':/^(chatgpt|perplexity|gemini|ai)$/.test(us)?'ai':cls(us+'.');if(ch==='direct')ch='referral';}
 else ch=cls(rh);

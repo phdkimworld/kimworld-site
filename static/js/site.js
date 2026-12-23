@@ -755,7 +755,7 @@ window.kwEv = function (name) { window.kwEvents[name] = 1; };
         var app = /kakaotalk/i.test(ua) ? 'kakaotalk' : /instagram/i.test(ua) ? 'instagram' : /FBAN|FBAV/.test(ua) ? 'facebook' : /Line\//.test(ua) ? 'line' : /NAVER\(inapp|naver/i.test(ua) ? 'naver' : /threads|barcelona/i.test(ua) ? 'threads' : '';
         return ['messenger', 'share' + (app ? '-' + app : '')];
       }
-      if (/^(m\.)?blog\.naver(\.com)?$|^naver[-_.]?blog$/.test(us)) us = 'naver-blog'; // 12-23 네이버 블로그 글 링크(utm_source=naver-blog): 검색이 아니라 블로그로 센다
+      if (/^(m\.)?blog\.naver(\.com)?$|^naver[-_.]?blog$/.test(us)) us = 'naver-blog'; if (us === 'blogger' && (/^(m\.)?blog\.naver\.com$/.test(h || '') || /NAVER\(inapp/i.test(ua))) us = 'naver-blog'; // 블로거 글을 그대로 옮긴 네이버 글도. 12-23 네이버 블로그 글 링크(utm_source=naver-blog): 검색이 아니라 블로그로 센다
       var uc = /youtube|yt/.test(us) ? 'youtube' : /naver-blog|blogger|blogspot|tistory|brunch/.test(us) ? 'community' : /naver|google|daum|bing/.test(us) ? 'search' : /kakao|telegram|line|band/.test(us) ? 'messenger'
         : /mail|newsletter|stibee/.test(us) ? 'email' : /x|twitter|threads|instagram|facebook|tiktok/.test(us) ? 'social' : 'referral';
       return [uc, us];
