@@ -26658,6 +26658,14 @@
     "price": 82000,
     "rocket": false,
     "src": "search:콜라겐 펩타이드 100%"
+   },
+   {
+    "name": "마린콜라겐 펩타이드 무맛 200g 캘리포니아골드뉴트리션",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6751140446&itemId=29601148297&vendorItemId=96504410025&traceid=V0-153-aacf37b20ee05be9&requestid=20261223174200998322682838&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/BUQD9rHDWaOu21vfBVkFbNY956WM39M_eoSfC5TdMjo4vMcU06Q3_Zt5dFHd21boePEsnC3roke_w1FDPe_5NU1CYvg6eyDOhy0EKAyVsvTIkwDAjgSN3Sh5UNqt8KMGNGldt1i1RKyj7ymltOJIgn6CdVFxLCKKuo7pFC0jYMvTIYPFc26GLKH2Xnr1O7bKrKg2-Xt0gKw6au071HfcB93AX1AHK1yegZ1v2bUmuOyn77raQD1Wi-lI8fvKkoBnlqA1vaHsSglhtXpcP6VyMEnpnmzDBigeCHwnK-k9NsEwI2H9fmbqDVv_b9hGlMSLrHnIQ8rzRfSqUp6NuyxFX3KYniBBFpp4k8QjvUjvhtskb7NmkPM_UwRKbM4ZF2GADw0MQkoTJifDytrRM2VcGAPhRpvsIAP4EM0Hcc0dVtCjeBi-f_IxKDdQ1VHs5oBB6glj4tIiJrgsBg21GBXVTeWODackAyKrL5B7KcUT7TXdQS_bNfkFhB9Sg-sk9_M1U_R7pdOJb6Uo4LovP0kunokAu0f7dJZ-NomapOipKk5X1alhB_k=",
+    "price": 69800,
+    "rocket": false,
+    "src": "search:캘리포니아골드뉴트리션 마린 콜라겐 무맛"
    }
   ],
   "order": "fixed",
@@ -26682,7 +26690,8 @@
    ],
    "not": "히알루론|비타민|엘라스틴|글루코사민|MSM|보스웰리아|추출|효소|혼합|복합|젤리|어린이|키즈|강아지|반려|스틱|석류|레몬|앰플|크림|마스크|비오틴|관절|피부|탄력|미백|주름|다이어트|식물성|글루타치온|리포좀",
    "done": [
-    "저분자 피쉬콜라겐 펩타이드 분말 100%"
+    "저분자 피쉬콜라겐 펩타이드 분말 100%",
+    "캘리포니아골드뉴트리션 마린 콜라겐 무맛"
    ]
   }
  },
