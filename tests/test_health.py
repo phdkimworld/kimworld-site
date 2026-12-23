@@ -274,6 +274,8 @@ def test_reel_caption():
     a = ns["caption"]({"title": "제목 #Shorts", "reel_lines": ["가: 하루 3g"], "tags": ["영양제", "Shorts"]})
     b = ns["caption"]({"title": "제목 #Shorts", "find": "마그네슘"})
     assert a.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" in a and "· 가: 하루 3g" in a and a.split("\n")[0].endswith("| 제목") and "#영양제" in a and "horts" not in a and "일정액의 수수료를 제공받습니다" in a
+    c = ns["caption"]({"title": "제목", "find": "마그네슘", "find_note": "양은 통 뒷면에서 확인하세요."})
+    assert "기준에 맞는 제품만" not in c and "마그네슘 제품 모음" in c and "양은 통 뒷면에서 확인하세요." in c
     assert b.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" not in b and "'마그네슘' 검색" in b
 
 
