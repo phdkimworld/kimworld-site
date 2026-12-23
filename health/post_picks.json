@@ -25544,6 +25544,14 @@
     "price": 44000,
     "rocket": false,
     "src": "search:비타민D3 1000IU"
+   },
+   {
+    "name": "솔가 내추럴 비타민 D3 콜레칼시페놀 600 IU 베지터블 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6298679614&itemId=9354921&vendorItemId=3276014600&traceid=V0-153-ab593d7068a181ef&requestid=20261224064222588098023621&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/pJpIW6NTAC7LMKTWpCVU4MHwQXQPkzPzWBet9SwAS-s_PcUQpmiRx9SvlknvoJMIX8Y_K-0afuOit1llk0CUd_edYsyRN5HQkXou9gR8FevlDdtaY5u37VyRJJbCfDeq3hTrFaCCxGQULru84mPHLIDXo6LSUHulFnJPfNzhISaoniLBh8ALgq2uWHr8X77N6d7etiZNcuyEQd5DaPWTqFGT-NZN_1aKz_6OfzMKahyttGWcB2jbue6wCKFOOcKN1h330KLCfxNWCJ-UUTUdE1PD9wIu3hv7_XSs77_Rut7GcS6Tg-o6hgny1iBl8OH1Xokw8E4kEGEqa7qMYZo27l7n5tPB1yXvdX56BkE3RKhy3rRYfY6HNbB0kiz-HUA17IkL7M0VWe8f8wEqy-X4Z_sfLy-2K9JIs2wDIJlxdkgTgRkkxa8SNvC8pCnrDDOGGjS24aVyyUaB2k-OObi5CICDRZI54PP9XJQBsUGLdEr2gQLZLXffoueiTtAQf4DPiFwezCMG0CrKegFY_kUPfByBLOVbDBPubsNzuk8_3M1JQFYTNA==",
+    "price": 17070,
+    "rocket": false,
+    "src": "search:솔가 비타민D3"
    }
   ],
   "order": "fixed",
@@ -25570,7 +25578,8 @@
    "done": [
     "비타민D3 1000IU",
     "비타민D3 2000IU",
-    "비타민D3 4000IU"
+    "비타민D3 4000IU",
+    "솔가 비타민D3"
    ]
   }
  },
