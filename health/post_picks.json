@@ -25725,6 +25725,22 @@
     "price": 84600,
     "rocket": false,
     "src": "search:닥터스베스트 비타민 C 500mg"
+   },
+   {
+    "name": "커클랜드시그니춰 비타민C",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9880677655&itemId=29603350490&vendorItemId=96516246901&traceid=V0-153-4ca04e83cda1d8c2&requestid=20261224074215169140676055&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/mCBt98qExI4Ga8z8mPYtNkXZGA5A89hcA7Ruwm7bUG9MlL8kw96Bzxi81qXyES2a1d51kjpoZUurC4N4m5cyUQ7N4BmA6kB7Hc-NfZSlngadBEk2ehq2CT_5kro-jBZqc3I6K5jzxXsD0UDTeoh1XeIFi25XOFbg2nXJx3yv4gpDUsSnGRx2kO5TmHQlLDNB8EtA7a9vPqfiWKPHEkIiFDirOiw_VSHlHEHTKEEB2sH639VJQ1V0NzlS7NnLPRd1xSLi6nlFEoZDBHZkKt_GrLyCGhGxs-Hnv0HDENZAuUhAErigegh0xPVYqyqTDdWxa9UPcRzY4QaPt59SNYax75jVPixl64aBEligGzuURxJjA6y-sPTTay3oAcZ1wjEETtP1proP8C9BTWIFO-l-YF1qFwS3KVV4q3Ks4IksxTVgtRVs3ozT74nShzxFS3Md6DS84ugwANIh_t4OHdPGTI6T5awEyWaNGQV5ZQDvK5DqnvRooBn2LtnOBeserjBQB-C_KtIYzqQ-Ais6Nw_7hyR2G9rvF6hEtMCv9Hbgr0iUXzO1aCMA",
+    "price": 11280,
+    "rocket": false,
+    "src": "search:커클랜드 비타민 C 1000mg"
+   },
+   {
+    "name": "커클랜드 비타민 C 1000mg 500정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=5972961490&itemId=13622737798&vendorItemId=91673937074&traceid=V0-153-c17cc4b30104ca29&requestid=20261224074215169140676055&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/dMVlLxEYQSNmL-5ZdHvLN_z9xHIgoGqAJCiV518PBJOE6VL4aAg4nyDKm8kMRcyb0tzxoj6LfFSd2xfU8fltjw42xpmfGMUH7fzfx0x4yzP7VYugwQiAeTjIwzRWjDRj4zpFhRKP5CC9TUa8tbKWibqxs425LJkhx6tl_r-CoUgUwvZBHsIjixiLNihpb5A9t5DIBeUkfmtJbOLFcX86Bv4ui9tgr4buO7tTSS00yuAktYR4W9-lhvhKcqS9JCfYEn_wrsiRqQjbPxKpIaG3ZilRQBAQ-IQhjM7UQCmrFVV8B21784Pz4tM3cVfJUNwYpQ3ZBkWHXQ1joecFaw7kB9edMtYOjhjBzdM9zYOQeD_YjBtL632bVXbyBb-RhrYmP1brYBAW0j_m6zyxbLUZPTQ9BIbdoaLmNyrDDerGLUHl2nEcD_2xDo2Y3vLfSuo51a5S1NL9Odke8ablGu8yhzzAGPEfkuK8v4yOH5JnfaXG4Zx0gKRAxXZaEDyVfQ9zGCzP5pel8u9Wd_xR4NgEq0eS11NvETgAkF4iDRatyVl0vnP1QQ==",
+    "price": 17800,
+    "rocket": false,
+    "src": "search:커클랜드 비타민 C 1000mg"
    }
   ],
   "order": "fixed",
@@ -25745,7 +25761,8 @@
    ],
    "not": "플러스|컴플렉스|크랜베리|타우린|B 컴플렉스|아연|비타민D|비타민 D|콜라겐|레몬|구미|젤리|츄어블|어린이|키즈|면역|피부|미백|앰플|세럼|크림|마스크|리포좀|발포|분말스틱|음료|병|멀티|종합",
    "done": [
-    "닥터스베스트 비타민 C 500mg"
+    "닥터스베스트 비타민 C 500mg",
+    "커클랜드 비타민 C 1000mg"
    ]
   }
  },
