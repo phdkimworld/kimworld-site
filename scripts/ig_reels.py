@@ -50,15 +50,16 @@ def caption(m):
     tags = []
     for t in m.get("tags", []):
         t = re.sub(r"[^0-9A-Za-z가-힣]", "", t)
-        if t and t not in tags:
+        if t and t.lower() != "shorts" and t not in tags:
             tags.append(t)
     # 12-03 운영자 "쇼츠나 릴스처럼 링크 안 눌리는 경우엔 바이오 링크로 유도하고 거기서 뭘 검색해야 방금 본 케이스를 찾을 수 있는지 안내":
     # meta 의 find(찾는 말)·find_title(그 맞춤 페이지 제목) → '프로필 링크 → 맨 위 찾기에 ○○ → △△'
     # 12-23 흥행 릴스 조사: 정리표 영상은 첫 줄 저장 안내 + 표 내용을 글로(meta 의 reel_lines), 프로필 안내는 뒤로
     rl = [str(l).strip() for l in m.get("reel_lines") or [] if str(l).strip()]
-    head = ["저장해 두고 통 뒷면과 비교해 보세요.", "", title, *("· " + l for l in rl), ""] if rl else [title, ""]
+    # 12-23 릴스 진단: 인스타는 앞 한두 줄만 보이고 접힘 → 대가성 표시와 제목을 같은 첫 줄에, 표 내용 → 저장 안내
+    head = [*("· " + l for l in rl), "", "저장해 두고 통 뒷면과 비교해 보세요.", ""] if rl else []
     # 12-23 독립 검증: 릴스 캡션에 대가성 표시가 없었음 → 항상 첫 줄
-    head = ["[광고] 쿠팡 파트너스 활동으로 일정액의 수수료를 제공받습니다.", "", *head]
+    head = ["[광고] 쿠팡 파트너스 수수료를 받습니다 | " + title, "", *head]
     if m.get("find"):
         lines = [*head, f"영상에서 말씀드린 기준에 맞는 제품: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색"
                  + (f" → '{m['find_title']}'" if m.get("find_title") else ""), "찾기 어려우신 분들을 위해 기준에 맞는 제품만 한 페이지에 정리해 두었습니다."]
@@ -66,7 +67,7 @@ def caption(m):
         lines = [*head, "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
     if notes:
         lines += [""] + notes
-    lines += ["", " ".join("#" + t for t in tags[:5])]
+    lines += ["", "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.", "", " ".join("#" + t for t in tags[:5])]
     return "\n".join(lines)[:2000]
 
 

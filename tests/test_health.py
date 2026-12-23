@@ -271,9 +271,9 @@ def test_reel_caption():
     src = (Path(__file__).resolve().parent.parent / "scripts" / "ig_reels.py").read_text()
     ns = {"re": _re}
     exec(src[src.index("def caption(m):"):src.index("def main():")], ns)
-    a = ns["caption"]({"title": "제목 #Shorts", "reel_lines": ["가: 하루 3g"], "tags": ["영양제"]})
+    a = ns["caption"]({"title": "제목 #Shorts", "reel_lines": ["가: 하루 3g"], "tags": ["영양제", "Shorts"]})
     b = ns["caption"]({"title": "제목 #Shorts", "find": "마그네슘"})
-    assert a.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" in a and "· 가: 하루 3g" in a and "제목\n" in a
+    assert a.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" in a and "· 가: 하루 3g" in a and a.split("\n")[0].endswith("| 제목") and "#영양제" in a and "horts" not in a and "일정액의 수수료를 제공받습니다" in a
     assert b.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" not in b and "'마그네슘' 검색" in b
 
 
