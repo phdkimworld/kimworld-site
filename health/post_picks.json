@@ -27450,5 +27450,90 @@
    ],
    "not": "골드|주스용"
   }
+ },
+ "diabetes-after-meal-10min-walk-story": {
+  "title": "식사 뒤 10분 걷기 · 만보기 고르기",
+  "point": "2형 당뇨가 있는 41명 연구에서 하루 30분만 권한 때와 세 끼 뒤마다 10분씩 권한 때를 견주었습니다. 만보기는 시간과 걸음을 재는 도구이고, 혈당을 바꾸는 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "시계와 걸음 수가 함께 나오는 손목형",
+    "rx": "시계"
+   },
+   {
+    "k": "걷는 때",
+    "v": "끼니마다 식사 뒤 10분(연구 기준)",
+    "rx": ""
+   }
+  ],
+  "note": "화면에 시계와 걸음 수가 함께 나오는지 판매 페이지에서 다시 확인하세요. 인슐린을 맞거나 혈당을 내리는 약을 드시면 저혈당이 올 수 있으니 걷기 전에 의사와 상의하고 사탕을 챙기세요. 발에 상처가 있으면 걷기 전에 진료부터 받으세요. 걷다가 가슴이 아프거나 어지럽거나 식은땀이 나면 멈추세요. 저혈당 같으면 바로 사탕을 드세요. 가슴 통증이 이어지면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "베이스인 초경량 스마트 만보기 방수 시계 만보계 스트랩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9731730966&itemId=29121834634&vendorItemId=96046149987&traceid=V0-153-a9d18a94ee5ca2b3&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/bQqbtOh6KzzwsaihbbjXsv-d0rHx-iC_F1JcjtA4X-9LrMD7d4PW3dfDbPOokh4Y9MTsw12Iw5kYkA-KKKfAtkyyGGWvjPV7ES2VQrgiLtAfGu4P2DyjTbsQKhx5SeAni8mMpI1xTpDevc2aOEMEYC1NG7bWVmKFNVEBeSl-GknhvZeq-E8a2SmkYItyhwbe7SMwX-3BNCqKEeWHAI2y1q2tfL-18BNcGGq8WsYh9D1sajfxSHswtSzrsHCC9i-rwKEpphzTWN5nG4hGuDmHHO0VvbiuZs4zXWcS93YNy2YAH_oh0II-7ZvjSOxIPv0vOqc7scvlA14bSpTnnpyKmKD9mAg6WrLhS7j5g6HrNQE1HLMN2y_avcZIYgX-AqnYw6XAbYJtPRQzrz0WvdEn8QqpXB1iIp_yY0V3p8XW7Hh28gkc1awcsje3ugUi9AQYLB6TaKSxP_H12meV--wyV-0hg6Iz60fRLbJ1u15k0-SEC8_8rmxQ0X9tdPEMF1yzZRZT2i15gWjQggC85dpwZFILGjd6F2pHTVJtf0q0iqHx7vPA8-m3f21sbg==",
+    "price": 13500,
+    "rocket": false,
+    "src": "search:만보계 손목 시계형"
+   },
+   {
+    "name": "[나무처럼] 고급형 실리콘 만보기 시계 4가지 기능, 순수한 퓨어 화이트, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7585703392&itemId=18258973686&vendorItemId=95036930374&traceid=V0-153-9c7931490addd3ee&clickBeacon=0ca75370-ff13-11f1-b9b7-cd75db1451d6%7E3&requestid=20261224055430616326924280&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/UbXLjNp65ER0AwamUeoAbtLe5Ja1Z6hc_p27FRzyZ2B9MTIPIuJrWPwUXyQs7tFadzequnFm7oeDe1dWAkn6pJj7xqYNYpevOesE2CS_Wu9j0QHbLXb966RS2UYE4CmCrxKj5lWFyAkVQq8Ze88PBrEQoA2d_WxMyGYuXQxls-h_UGoqA9ItJw8tiE9kBloT5Dc34yH1tF2aAIPS7ysUql7rngIb_EF47Wz41NIeqKOP1S4SrCUjmto-H-7fkKCPj31Quxc9H-GP4tzAi2i3sNo7SkCqBMdW88G_QMEVPUId0TkXDofMFuoNT_j1a9LIwrloUwrAN7704o4CxQxXBPCyDNPnjlvvoSkAg6XHCCKFMGi03vGR58B07UM2XyiUKwTGhBbh5cBjw7NTTzUEufDQ-msIP2fO6XiF6rrAxLAQHC4onop43gbndkNIqrtfAeLuCLQ3oQj-l3r7j1CkWm7B_fI9DZ9aRXuyTsAmerepyLwxUQ5qvxH3b7HAnaFCxAvCtSEcZfkHitDdBmnV46Ae8J7WmhiAVu10Uskcw_RIIuxbz2_J3EJaIjPg5-pAfNibYYbUHfKgp-cVST7UUZiGIICaetfxoV4H",
+    "price": 4820,
+    "rocket": true,
+    "src": "search:3D 만보기 클립형"
+   },
+   {
+    "name": "[29g 초경량]비라미 디지털 방수 만보기 손목 시계, 1개, 싱그러 그린",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9678644602&itemId=28941210516&vendorItemId=95900592836&traceid=V0-153-179926abd9f524e4&clickBeacon=0c5dee60-ff13-11f1-bb11-7a0512122746%7E3&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/EIXQa647vjRp98cJEKW6scfZeb9uEvVBqhLGRqv181vO569wl0jpgBYMvuJdIdkFAzeiaVrO84gZVaS9_jRcIgQ-ltm7SSiAtMUXQBpCz9oJJE4iAA3WXY93al041oaceAVVylWsKmr3xVYtU4Fy5T5T6wh9TyRm-hdIgFYDnJRcIsAi1dGNlyrYQHVa-kvsqL8aMPuC3B2Gq0ld9dEv3YDl76hRyinigtYX1kSB5XQrpLjvAAbb3jJZeViKk9d_Myl1svJ8kB-9BDIU9C4r0oNeqeuIQGNnAyxEMZbG9E_K_JASCpu28vcDwqBvhSVIpappW-hgqmJ6R4EcOE7iQwSfncBDsyrOrD8cIJQpeUzt_jmiywUEy6wRUv37EtJ_vK7CCYQlxlNkq9B7_pYDVZQD-4AafM44z8Oeru99VpH9xpWDMc6jzsZU5K3OrUIcMOH767osPliWRwvchoo2lqYyOJeC-5tyrLK5y-BEBTe3wDZXsHD_kpq7l3jUe9p-9lHCWslxp8h9dMET64mFpHkepYfih6I7k-EwkgLqNzs=",
+    "price": 12800,
+    "rocket": true,
+    "src": "search:만보계 손목 시계형"
+   },
+   {
+    "name": "브레베네 만보기 손목시계",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8962837650&itemId=26015711296&vendorItemId=93003732254&traceid=V0-153-fd4e0270c76fa985&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/e84r41dWFtWS8dp7e46bcYVg-wtVzjyUkL--1XudOa1tj5J2uak-WIud6ICg9UOUfdhwrXJl5iw7G_5Dol4njoZMFDS9BgBUE6Im_JYvhrru8QS4oxOGZcfHca8ZbdnOIKMW5DlciVUX9aNhuQ7kpVSFxBsDCslZSVBYkjooPB0QfXlBTxvdoZStoD9OJgSSlQxpUEE2-nws3Qd_PRePk_vpZ6NdkxasShP1v1xWSaSwdVeeC14ulRSYqoX8aYQSxtkqSxxVrlYdDGZ6QKTYmF4wkDWz0ZM4diG2WqUKbRA17IBEdFxSCPinoVNNwm1KM-QuGyLgUElVMm6AvZae9PgoEh15fZ--IgBWErKQMhr-9dKks_XN99PPWSiKay491daSUW_GbiFvMB1fnllyj3-ApQAShEiTeG1D8EzhVLjvcp_Czv1_JQtSu5gzZlCyDyVTcRXIR8oLsys_jNDQX72F_kKBYvfsQNWhUGDPqGoUpBncw5TwcADlq8jzSl-c8Z_TkT4okplOJFfEoKSNfLIjMkrVmdzC5EDGNoHIZ4fCWtMcoQl4HU9K",
+    "price": 10800,
+    "rocket": true,
+    "src": "search:만보계 손목 시계형"
+   },
+   {
+    "name": "지크호 초경량 스마트 만보기 시계 만보계 방수, 1개, 리얼퓨어 화이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9077599127&itemId=26665068023&vendorItemId=93943022079&traceid=V0-153-0e8250b2991fd59d&clickBeacon=0c5dee60-ff13-11f1-a290-86a902ffd190%7E3&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/O5te_xHn8Fcy9sBcO7CeW5gPhEH0v5Rh6No_2RTG3JFOwgA_31wCh1nkWP_wZ7ZPf1rekGJlDxEvObIVui8clgQTX47JoauVg7ScvjaDNNiYER1FIYWVPYlWgBlzt2_g07vaF3DGo1I1___sB6GLJVB7Ufq9MPVAd3d7Y_V1p9BqwzINuywBb0CQtanoW6a9j-RBEReQgWclkKsiSibfFWUVnoizzbJooBPN2ah3xZVQ6NfbOOIVrCsPLCGs4WCW-DkvROTFwwOxTlrLL8u1QuMwDBuGG50qyt7m6mxbSDXY8b5GO0t2BI-oDy9bLx6S3tNLrgecvIeCbi7-4_hu3hOYG6Aftv4zIAujbj1ILk3NhRoBE_VWyMwyDnQiBqhNcKtO3iEb0NSRNkVnB9ei1AwmBhbr9vCVPIuU5m0dznWFtQmz2jazp33v6PZdn2WUG8mYlVX-Q6nFv2FzbDKpR1O0HQRPegtUacLIzNZRi2NKzWgXr3WEiJCslIRRqLHk7ndOEbd9w6LsvLqnEnKkEFERXzl6Tp_0B_QODUygRQ==",
+    "price": 11400,
+    "rocket": true,
+    "src": "search:만보계 손목 시계형"
+   },
+   {
+    "name": "팬지스 스마트 손목 만보기 시계 초경량 방수 디지털 만보계, 1개, 퓨어블랙",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9822470990&itemId=29419317155&vendorItemId=96329431282&traceid=V0-153-c2f239da0db5f92c&clickBeacon=0c5dee60-ff13-11f1-8a78-3ea312dddff1%7E3&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/RLsGeVNYJkPjFh_tRH9vdwfzkMolxiZzgCYCEbbWJoXO49iIJTSopQojCYvdHa2UafQ1cVKFu1E0VaDkG8TLXAiF-Lb21Kf2fxLW02S4b168bAqmGRcsHAA9Y1hDfoJqmunPNuIZREqoZ28f8GCrfHF6DKDIzV-GkuADKJpWWjaoJ-vZWi7f7B7qYDLmS3C74cMEeZJRz6Cbw6GjNrpuHlEmw5AfkoQDyfnqgTgpZY_wYCnCXN9tT_2J1j3ZDYMRU18nGNbpw0m8sZ988_K8MvCfufYiimIVrVfT9_awOLPSjpg4Oi3VOBFIN_6li_93aVDLU0gBzQaBMvTrFj0E_nZkwJJe31aLeH5w5LqIjfgUomtMy33gtY8C_XWXx4JnvyaUjVjURTSxQOweT9S92a3otH6ChBMSBzPJFyym3OBCnMkLjlcmwuXMcDzeCWNUUN_BqZxLVWnt4fkscSLmjiLrA8Ej2G0tW0g_U37JfpH8MhBCzvt84_MmGAD_kSyFKePuadFnTK4swzSv1CMs57O-Tc60dKGMlDK9j_AYNXuT",
+    "price": 9900,
+    "rocket": true,
+    "src": "search:만보계 손목 시계형"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "저녁 먹고 오르는 혈당",
+   "식사 뒤 10분 걷기"
+  ],
+  "rule": {
+   "queries": [
+    "만보기 손목시계"
+   ],
+   "all": [],
+   "any": [
+    "^팬지스 스마트 손목 만보기 시계|^지크호 초경량 스마트 만보기 시계|비라미 디지털 방수 만보기 손목 시계, 1개, 싱그러|^베이스인 초경량 스마트 만보기 방수 시계|^브레베네 만보기 손목시계|나무처럼\\] 고급형 실리콘 만보기 시계"
+   ],
+   "not": "오토|어린이|2개"
+  },
+  "kind": "tool",
+  "kw": "만보기"
  }
 }
