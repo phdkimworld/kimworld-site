@@ -27132,13 +27132,6 @@
     "src": "mall:vitamin-d"
    },
    {
-    "name": "Pure Encapsulations 비타민 D3 1000 IU 캡슐, 1개, 120정",
-    "url": "https://link.coupang.com/a/e8NQMPio2K",
-    "brand": "퓨어인캡슐레이션",
-    "form": "캡슐",
-    "src": "list:비타민D"
-   },
-   {
     "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitd&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&requestid=20261223112440909069558998&token=31850C%7CGM&pt=0&slot=1",
     "image": "https://ads-partners.coupang.com/image1/h6WBctZAXzecrvTIhwTHePV-yWKZnm-MYiiyw6lTfQDDlWocUb3pccvd_RZJ76zN_XihsjSOwhZuz3i4DCBNvX28lIzCmNKI5I5oL9Mj_HNKgCGg-Ba9H5wLrx7oV1w9iQsLsUsDxqAm_sFCiBbtXymwSEwPB0J1oEffv82IWhkc5mSyBps07Zt2NgabRjyd7V3rM9z2mY_OcfeRiUaVPVriEqiACIZqaeJcE5VbIqxjIFyMpq530E7vUKWDWLuOzkD9PyuXvqMvEX1yTaxskT1ugOhZagJuLxi-3t7ZXFEGjMQ-GcmluuLU7xjH5vS1s4e5duN_IRkOPS0dsSP_w9hLne0o_A5ZDAiCZl83rYXnuDJNHlWqfQ8BN6HHIPHrApFIhDATmru8Z4bNIUuczyCFerdSwYZx9wnXs3t_8CEk5J98ZJ4tVDRDA66AQ8uVvblyx2UKmorJJgfioYhJpZwtX-plh1Hx9w4YnrkGq5GbmB2y6VY8PSupoixXtNwlD_6bocA-GQ9BMUNr3eV6anCQUbA_n4bQ2zv9m1mLkPg-DagwLA==",
@@ -27161,7 +27154,7 @@
    "any": [
     "비타민 ?D-?3 (1000 ?IU (소프트젤|캡슐)|800 ?IU)|D-3 1000IU 25mcg 캡슐"
    ],
-   "not": "K-?2|리퀴드|테아닌|\\(25mcg\\)|츄어블|구미|어린이|키즈"
+   "not": "K-?2|리퀴드|테아닌|\\(25mcg\\)|츄어블|구미|어린이|키즈|Pure Encapsulations"
   }
  }
 }
