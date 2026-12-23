@@ -14,6 +14,7 @@
   profile_map 으로 바꾼 값, 모르면 '-'. 세션 동안 유지. <html data-pf> 로 화면(프로필 상자)에 알려 준다.
   쿠팡 링크를 누르는 순간 하위 ID 뒤에 p<코드>를 붙인다(hmomega → hmomegapblood): 쿠팡 실적에서 프로필별 주문을 본다.
 - 브랜드(12-03 운영자 "제품 브랜드 별로도 전환 트랙킹해"): 쿠팡 클릭에 제품 카드의 data-br, 페이지뷰마다 한 번 bs = 그 페이지에 보인 브랜드 목록 → 워커 hm_brand(노출·클릭)
+- 쿠팡이 실제로 열렸는지(12-23): ui 의 cp-go-* (누른 뒤 화면을 떠남) · cp-stay-* (4초 뒤에도 그대로)
 - 화면 안 행동(k=ui): window.hmEv('<이름>') — 프로필 상자·자가 점검·정렬 버튼(sub = 이름)
 채널에서 몰로 보내는 링크는 utm 규칙을 따른다: ?utm_source=<채널>&utm_medium=<자리>&utm_campaign=<주제>
   네이버 블로그(12-23 운영자): utm_source=naver-blog&utm_medium=blog&utm_campaign=<글 slug>. medium 을 blog 로 두어 Threads 글 성적(.reply·.post)과 안 섞이게
@@ -45,11 +46,16 @@ var au=(u.get('aud')||'').toLowerCase(),PF=__PF__,PM=__PM__,pf=PF.indexOf(au)>=0
 S={ch:ch,sd:(us||rh||ch).replace(/[^a-z0-9.-]/g,'').slice(0,40)||ch,c:(uc?uc+(um?'.'+um:''):'').slice(0,60),lp:PATH,pf:pf};ss.setItem('mk_src',JSON.stringify(S));}
 var PFX=S.pf||'-';document.documentElement.setAttribute('data-pf',PFX);
 window.hmEv=function(x){x=String(x||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30);if(x&&ks.length<10)ks.push({k:'ui',sub:x})};
+// 12-23 운영자 "웹페이지 클릭이 쿠팡 클릭으로 연결되는 비율이 너무 낮아": 앱 안 브라우저(Threads 등)에서는 새 창 대신 같은 창으로 열고,
+// 누른 뒤 4초 안에 화면을 떠났으면 cp-go, 그대로면 cp-stay 를 남긴다(뒤 글자: a·i·o = 안드로이드·아이폰·그 밖, i 가 더 붙으면 앱 안 브라우저). 자동으로 쿠팡을 여는 일은 하지 않는다
+var UA=navigator.userAgent||'',IA=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|Threads|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(UA),OSN=(/Android/.test(UA)?'a':/iPhone|iPad|iPod/.test(UA)?'i':'o')+(IA?'i':''),CT=0,CX=0;
+function gone(){if(CT){CT=0;clearTimeout(CX);hmEv('cp-go-'+OSN)}}
 function secs(){return Math.round((vis+(last?Date.now()-last:0))/1000)}
 addEventListener('scroll',function(){var d=document.documentElement,h=d.scrollHeight-innerHeight;if(h>0)sc=Math.max(sc,Math.min(100,Math.round(scrollY/h*100)))},{passive:true});
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h;try{h=new URL(a.href,location.href)}catch(x){return}
 if(h.host===location.host)return;var k=/coupang\.com$/.test(h.hostname)||/coupa\.ng$/.test(h.hostname)?'coupang':/^health\.drkimworld\.com$/.test(h.hostname)&&/^\/guide\//.test(h.pathname)?'guide':/(youtube\.com|youtu\.be)$/.test(h.hostname)?'youtube':/^(www\.)?drkimworld\.com$/.test(h.hostname)?'site':/^(mall|health)\.drkimworld\.com$/.test(h.hostname)?'mall':'other';
 if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0-9]{1,20}$/.test(si)&&si.slice(-PFX.length-1)!=='p'+PFX){h.searchParams.set('subid',si+'p'+PFX);a.href=h.toString()}}
+if(k==='coupang'){if(IA)a.target='_self';CT=Date.now();clearTimeout(CX);CX=setTimeout(function(){if(CT&&!document.hidden)hmEv('cp-stay-'+OSN);CT=0},4000)}
 if(k==='coupang'&&!ss.getItem('mk_cu')){ss.setItem('mk_cu','1');U=1}
 var b=a.closest('[data-sub]'),bre=k==='coupang'?a.closest('[data-br]'):null;if(ks.length<10)ks.push({k:k,sub:b?b.getAttribute('data-sub'):'-',br:bre?bre.getAttribute('data-br'):''});if(k!=='coupang')send();},true);
 function send(){if(sent)return;sent=1;var a=secs(),cum=+(ss.getItem('mk_t')||0)+a;ss.setItem('mk_t',cum);var en=0;
@@ -57,8 +63,8 @@ if(!ss.getItem('mk_e')&&(cum>=15||sc>=50)){en=1;ss.setItem('mk_e','1')}
 var OP=0;try{if(/^\/admin/.test(PATH))localStorage.setItem('hm_op','1');OP=localStorage.getItem('hm_op')?1:0}catch(x){}
 var b={op:OP,site:SITE,p:PATH,lp:S.lp,ch:S.ch,sd:S.sd,c:S.c,pf:PFX,s:n,a:a,sc:sc,m:/Mobi|Android/i.test(navigator.userAgent)?1:0,en:en,k:ks,u:U};U=0;if(!BS){BS=1;var bq={};document.querySelectorAll('[data-br]').forEach(function(e){bq[e.getAttribute('data-br')]=1});b.bs=Object.keys(bq).slice(0,40)}
 try{navigator.sendBeacon(API,new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(x){}}
-document.addEventListener('visibilitychange',function(){if(document.hidden){if(last){vis+=Date.now()-last;last=0}send()}else{last=Date.now();sent=0;ks=[];vis=0;n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n)}});
-addEventListener('pagehide',function(){if(last){vis+=Date.now()-last;last=0}send()});}catch(e){}})();</script>"""
+document.addEventListener('visibilitychange',function(){if(document.hidden){gone();if(last){vis+=Date.now()-last;last=0}send()}else{last=Date.now();sent=0;ks=[];vis=0;n=+(ss.getItem('mk_n')||0)+1;ss.setItem('mk_n',n)}});
+addEventListener('pagehide',function(){gone();if(last){vis+=Date.now()-last;last=0}send()});}catch(e){}})();</script>"""
 
 
 def snippet(site: str, profiles: list[str] | None = None, pmap: dict | None = None) -> str:
