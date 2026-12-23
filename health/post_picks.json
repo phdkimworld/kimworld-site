@@ -26813,5 +26813,75 @@
     "스완슨 징코 빌로바"
    ]
   }
+ },
+ "checkup-tg-red-krill-12wk-story": {
+  "title": "검진에서 중성지방만 높을 때 · 크릴오일 고르기",
+  "point": "중성지방이 높은 300명 연구에서 크릴오일을 하루 0.5~4g씩 12주 동안 먹었습니다. 크릴오일 전체의 무게입니다.",
+  "crit": [
+   {
+    "k": "어느 쪽 숫자인지",
+    "v": "EPA·DHA가 아니라 '크릴오일' 줄의 무게",
+    "rx": "크릴 ?오일"
+   },
+   {
+    "k": "한 알",
+    "v": "크릴오일 500mg 또는 1,000mg",
+    "rx": "(500|1,?000) ?mg"
+   }
+  ],
+  "note": "크릴은 갑각류입니다. 새우나 게 알레르기가 있으면 드시지 마세요. 피를 묽게 하는 약을 드시거나 심장병, 부정맥이 있으면 의사·약사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "메가레드 남극 크릴 오일 500mg 3 지방산 보충제, 엑스트라 스트렝스 EPA & DHA",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9078502865&itemId=27414942717&vendorItemId=94971247901&traceid=V0-153-6e30a34c5c380775&requestid=20261223100757270275658365&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/PnoUU-PmliXVfOb2PjG1MrdpHtarNq_9xmSNdPKVFW7MDmHUyi7wZUolespofnu673dysE6vFglj2pYg5J9K45Y50CdF3cb-OuI0JEUIYFEHh5eTCyBHm2nCUYW4SqdgmU4vsUqvvXkbTuZ1VfB3PWx2y_XHXFHzqZ3TO6gkP_wQHYZjLYgI3AJRFxVt05KPqWj3LvHig4EfPXf2D4LPaFuZNFl-kX-MMJkDkmXT7vwC-cJWDhMCuodWCJ0XPFMUe8A2tzABzzq2CavDAv3jY7Kw7bLd_6CVt3eJjBT4tdoT97e21VJ7t8sYcv7d5Y35uA4rW5ro9aaqXChecWXVF8CmAQFn6KM7HfyJ8fIOUL_mPb0RKEalupemTeAUhgzrYNywh3tl1GNth5FV6rC57Hzy4wwU2bigRb9bkeHSRP1Ctr4dt_tB86X4iMy3FV0Y2DKjP5b_LSCpSMKRfOT3wSC1xx9Fp1YPQ6u9Tr_xtwVslj1rRs9EBXOrFDKVK0sL3zmKOsHXGX6p8-4fShivIpQooESh4jxJJ1A4Z3O-9sS0mnkaPRMFew==",
+    "price": 81700,
+    "rocket": false,
+    "src": "search:메가레드 크릴오일"
+   },
+   {
+    "name": "커클랜드 크릴오일 500MG 180정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9729361110&itemId=29115098208&vendorItemId=95132543792&traceid=V0-153-ed2d5920060dfdc0&requestid=20261205235350561262419561&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Z20xc8jZ63QIs8PbZ8HtUTBrj58olagNc-e6CxStnEdPN163o559ZR3y-a1apFTTeIexn0aHPYDZBRz-2l1r2kKRE5tVSqsMSOTkDe4hdwfqh8fGTJhqXAMKu1WD2WR4P8WPUnc3cu3BL0AF7XCN-ViqyAlN7aqw8EwAqYFzCWQGKS1flYUKd37J48ZMvxTNFCcv-qn57fo3O0GUT_zz91y5IkgaT0h1JTr5DbQLzQiM1moASHGnKo6q7_5v9BBYTE-9iwH-m5-3hQAUM41qRbHNOkFhsdZMxGcexZqqGiaHaqRJ4Gmy9HqSwkF0x0_j6SJDe9Iuvj6kY9vsBEHHLzIqIL1xc8x6AByB-cA3jdFMdgLK7s9VnNGkZ_pSdxKjrJjflKIHfghIAAe6IKcDKynWXrHFlIrDV5NwdxUYMg_HHeHiLbdBCKQbRbHJlhYJa-yAxIze4r-vVTo7q_t7nQLG8k9jtZx-PASxo-3Op8MQq_Rg9MeekLDjrXULIULyKIfmSYrth2jtTtk6SacgjPwxhTv0Y9lYMaZ57kvRov53ud1kiaN7Yz0=",
+    "price": 27300,
+    "rocket": false,
+    "src": "device:크릴오일"
+   },
+   {
+    "name": "CGN 캘리포니아골드뉴트리션 남극 크릴 오일 500mg 120 정 아스타잔틴 오메가3 DHA EPA 도코사헥사엔산 에이코사펜타엔산 RIMFROST",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289838135&itemId=15789266623&vendorItemId=83235725898&traceid=V0-153-f151c18e73b6bb32&requestid=20261223100756935001832991&token=31850C%7CMIXED&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/Z2yZfgs0VCp6p-A_Zzu3sGg6Wa4lRfTQv-jDzFlWY2QLekr-UFj_gpqjEr08J0ybUphbXJhZ1kMQLhUJK2IhU3v4P3JNF0Y3nREqQTgswTzpxR0L7ZuEGcYyjI91XUq_UWRLobm3tI1Nudu9ILuieGWld8O785vCjyA7UmgI0ktfcEpApfoBL1fQlOIlSiwGGDnyYCzo1qPgn7yhC4xLzAPepjFOdFPZOICRlaMdggLfLwMyjgloO-EUP94Tm9g-TKCLAJQpcQcMIk4QcFc3pnniq5jIByxwcBjiuSkEBRdWwTBYLBF7K0cxlVh-PBPsn9i3KxFEuPcZbLtklk0E1hMBUnzn4GH5B4V0KEgfP4pg2Z1TwqXa7tiBb97_B1zOGFQ2ZW6xzGSRxs1qkvUNNWY7ykxIaPu6_6D5f7FpF6l-bzMg9i_ZpQN6CpeWWnU5ilbsy-GU_lcRy-k9kA8XRnM1P_wMS4r4vRcVmiPBDW2G5tunmB6JHpl-fkpojo70kVGddWN0ClTBdKx5ZncO8MNevb4EBLpZzHFFE3g0NwtYsMK2oWbbXCZ_lz4=",
+    "price": 47200,
+    "rocket": false,
+    "src": "search:캘리포니아골드뉴트리션 남극 크릴오일"
+   },
+   {
+    "name": "CGN 캘리포니아 골드 뉴트리션 SUPERBA2 프리미엄 크릴 오일 1,000mg 소프트젤 60정 오메가3 지방산 EPA DHA 인지질 아스타잔틴 틸라피아 함유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9228037950&itemId=15624243687&vendorItemId=81645612737&traceid=V0-153-55c291ec612cfd93&requestid=20261223040345932164730881&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/BgHM1XHwHgIOcZLgBl4hU3zzci_3IdKlOPN4EE4Y_nnlzsR_5wBFxCH3RNod3fkHyXZnUN1Ueenb0LzpCvpwu3e95gBvQekNvlJYP--4iE1ro8JZJ6JtIWoyqxUXUM4E-bwC2CIgNjXiKp2v4XVRlHW5XktySZ93GTW4GEOWuoiRTP6Tca_wSIpfBk5yRRPRiuno2PYdyqR0Rk5HcCWtbq7FYhG2-AnBWFvGizRpMTtOH0_HwTZ8XqQkYXa2Rba7VxGMzNTWqaLYpEfiJowY3ti7yzy781xG7cjfMYm5HFHUKxj1HgRiKLgpiIaGRaaOoVbHPR91Vc2RJJbsOPYLXrgMW2EX3efbpgf-76lZ69nM5DccwlkF7tP1CgXieuNQEDQOJqy-V13eHxPGPZVpv996se3XxMF_CWKW7hRY8_uuu5nRumhXcTX1lK_NzQNJdpnAxxQ4FxcD2moQmYs7zMkBiWDjNAT0zeUuuESfr5yqJ6rdpH5TXNdN16lXq3k5k9pVL4rfwsWv2oHjjtN6q5feIaU2eOFDv7vOXbPtARmLV0tmyXYzvP8=",
+    "price": 47680,
+    "rocket": false,
+    "src": "search:크릴오일 1000mg 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "검진 중성지방",
+   "크릴오일 하루 0.5~4g"
+  ],
+  "rule": {
+   "queries": [
+    "커클랜드 크릴오일 500MG",
+    "크릴오일 1000mg",
+    "캘리포니아골드뉴트리션 남극 크릴오일",
+    "메가레드 크릴오일"
+   ],
+   "all": [],
+   "any": [
+    "^커클랜드 크릴오일 500MG 180정, 1개$|^CGN 캘리포니아 골드 뉴트리션 SUPERBA2 프리미엄 크릴 오일 1,000mg 소프트젤 60정|^CGN 캘리포니아골드뉴트리션 남극 크릴 오일 500mg 120 정 아스타잔틴|^메가레드 남극 크릴 오일 500mg"
+   ],
+   "not": "깔라누스|피쉬 ?오일|\\[[0-9]\\+[0-9]\\]|[23]통|강아지|고양이|반려|분말"
+  }
  }
 }
