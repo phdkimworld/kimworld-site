@@ -26918,5 +26918,80 @@
    ],
    "not": "깔라누스|피쉬 ?오일|\\[[0-9]\\+[0-9]\\]|[23]통|강아지|고양이|반려|분말"
   }
+ },
+ "bp-recheck-breath-hibiscus-tea-6wk-story": {
+  "title": "혈압이 살짝 높게 나올 때 · 히비스커스차 고르기",
+  "point": "혈압이 조금 높은 65명 연구에서 히비스커스차를 한 잔에 1.25g씩 우려 하루 세 잔, 6주 동안 마셨습니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "히비스커스 한 가지",
+    "rx": "히비스커스"
+   },
+   {
+    "k": "연구 한 잔의 양",
+    "v": "한 봉지 1.2~1.5g(연구는 한 잔 1.25g, 하루 세 잔)",
+    "rx": "1\\.[25] ?g"
+   }
+  ],
+  "note": "혈압약이나 이뇨제, 당뇨약을 드시거나 평소 혈압이 낮으면 의사·약사와 먼저 상의하세요. 임신 중이면 피하세요. 다른 꽃이나 과일이 섞이지 않았는지 원재료명을 확인하세요.",
+  "items": [
+   {
+    "name": "유리아 히비스커스 삼각티백, 1.2g, 100개입, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7102978548&itemId=17734776261&vendorItemId=85156398227&traceid=V0-153-03fc0e172318a88c&clickBeacon=a167bae0-fe73-11f1-892f-c1b7a9afeb7e%7E3&requestid=20261223105320717286191700&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/eKM1hWSc3bELpS0peOc2tc47KJNXNg2PcJMIKosfrKZXO_lPoZH9woAQ4qgA0E6QdJaJ1AkXFTXEwc9Aau6dRM0E8jr_BOuJNFLe-vLMWoPwLC1s6lth3uJIF3V3Ha_WE4lqDxUi0JdJRhYSbF7o72h3ujD5s3LnKCzM9kHDSfIRM-Q017_22ysbB3spRHab2IajjQpBxGsVEZFLX461nSsTckTLWUrKP9dAlUONwHRF5PM_mhWTLGrGA48ZzY2RgtBS9oamBVov_CyH7TghzcW4X3I6wmTAqf_pvp_XjffcJDdXNovfnUiufm-bbbSvYJPtobjNZ-QHtE-LqcuQyPGMb0qCfHhIE8AmPh4J9g_TyvXdAxftu_APu2VC991Tp5_Aj0XUCLGxeqUPBGBsL0OVSJMD432C8FWnB0Km5y4tengSae6h2KwiwYfeFtvjEVaN03-MyMZfihBO4vOIpnGdZtPdwJbtihPxKj_8TqKZdXZ19NskJSd4f95_9T4lQ23qLhhNmKXp4vRiIjgmpm_HwbdgRtGXWCRHzlQlYXMn-IaRX-3CCuUndBsKBaOgQwTGsI1bkYcViF7_pA3oObq_fOyl3EFXe-gKhnL65LKqitygrWaYruKtlhBC3CVLsKouHhA1Aql6sO4PEwaF",
+    "price": 14890,
+    "rocket": true,
+    "src": "search:히비스커스차 100티백"
+   },
+   {
+    "name": "무아러스 [독일 유기농 시그니처 원료] 히비스커스 생분해 티백 꽃 차 허브 티, 1.5g, 1개, 25개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9492795625&itemId=28273893447&vendorItemId=91761864821&traceid=V0-153-a2d28eebe8c8d398&clickBeacon=a2203570-fe73-11f1-b8ef-97cccb343ad8%7E3&requestid=20261223105321903197931120&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/EyJb1Nv0hM1G1kTfE-RQyasTuoUKqJyvr0wXmL4gZFeupzFGfdiwmydgRow_3T2A3z6vr6AinvHmMhmcL-HnOZA1ulQ2CKlH4waoIFrp-bv9AKEitkeBqw-df4S1mbIxlKaRkwaUQ3mVR7ssWkHNXt6p3EqCGf11goiog5bbxvCRl66Vhb_WxfZY0x9Q5nWtIeyuuZ-9boVhaHK8kzik0dPRLvJ56-xBparlmyjlBfif75p9wZIdhwKoHlNt8-SQqv0WB5feC4QaT3QZFk4QszPgLos2SsL-JpqSkixJKdXodHtZI2DRr7XmSXqCe4mvdk_P12kqj2IcVxmj_b6-icqC2RylTs0PHXZXfTEXBycVWekiWBKywK8pzQsy46k7Ae7W7Zk1jaJFXXnNPYQ0OuaPMOB8yUvwCLFhoBcWZ8C79rkWjnygE0lEdA4BBiYVcAjFVW2_Ri1XGBMMAYC-dYYuz77qWOPKqS2cIqk_Ie0JrcqC2JsGeD02EjSg6no4KTJT-9uOVV2bBZWptEEGCHEUR98OUdM6bIGAJ5ry2yA=",
+    "price": 14690,
+    "rocket": false,
+    "src": "search:트와이닝 히비스커스"
+   },
+   {
+    "name": "대한다업 히비스커스차, 1.5g, 1개, 100개입",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8940892943&itemId=26145663960&vendorItemId=93125721157&traceid=V0-153-605a24be45a37aed&clickBeacon=a1e130a0-fe73-11f1-8d33-cf4344268fe5%7E3&requestid=20261223105321488154811556&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/g1ihNWEaodvZN6jAg8jwgrkfK3_54DsJPSev2tMdi8VZ8bFFBkrMDpvq9FIZHmYOlbMAHtMuOoZK3jIV5Eg_uYSI1S3uvQET9l0ktY24TH6NctJL7dCMjGexUuXsGYe2_J-zGsMdd4A5djomYQ3G7geAeA1AeiQlg6yZgoa2v_OJVQvJShT0TtePgBDZWgBeT4sL_fLiK8A3BWL7rSs3fT5cipo9u99wQiKtWlwIzthBP9-gqa0O5SIgccvqBdZyxYayg62y7Bvgc00A6ZRbhrHYV-MRlBfALgho_o2d6LXZ8dd7x6a1o_iTRn3GCkFo7inRhtR8AR1_ZSaFErG9XKHG09Zb2sIL9hddkjCcaycLjBWDetkJ1Cjxx-kKcv-46gKA3-lMwo9VPVtydnd99sHiOzWYEvaE-EmCzyEBTayjteCaVWdDwrca-G-KziVGR1e70sghFVFhWU_w1Jp24Rli4MnzqiEkL5dmQ8Yvr0oTFPgkdVyW-5SKo_jXoGne47EuvbShPUHveGsasIc5",
+    "price": 8390,
+    "rocket": true,
+    "src": "search:히비스커스 꽃차 100g"
+   },
+   {
+    "name": "미세플라스틱 없는 생분해필터 미담식품 히비스커스 차 삼각티백, 1개, 100개입, 1.2g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8570465707&itemId=24829456822&vendorItemId=93625704638&traceid=V0-153-cc32ee83b6ad58fd&clickBeacon=a167bae0-fe73-11f1-b1af-cf7dfbade363%7E3&requestid=20261223105320717286191700&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/lcC1ptFzTeD6so4nlWu17XnOqeX2ndg1wy1dKIVvDg26te-2kjTS5d8dgzzbbql1pt7dsJVf95WhS6Vs72Ygs203OLs18MUCqgcnuoDgKETcLqzStZ5Bpp5VlN-PXR6HTQz7M6Hci0u6WJZc67e_GuMVciA94jLmkX_Ler2ZfPy_k5gznECAD9AcdJ629MWroox0B38cJ9GJdvo6JWH52XzWFWPI6SzFwd3bPnbXUgCBPg9UWZFBmgJob8TJPXE-jUjescg_PJ4hI0RHiJ8hy1-dGboCz9_vOcXjKVXeNbu0O0CbvRq63EjrcrR3uJ7CZQpIaHcZIs8SJIBZZW79ObOu4-OWq8AaxSieY_yTyAYFRnjxKzDMRrliMZYVRAQdb0Xw4W5vTedp4yQborG7geftch6B108vMaTG4Ye1XwBBjMsQDdZ0-xPHzHCgijMr9bvxFL5Y0L7DIA2GJQ90-hVyuTLXD5Y-ioEvItir8qxzhXVQad0kCaoM5b1N7O0qrD0CdUxVhquvul4sCBhw5U2Y-OIMUMKnRVxhJSY0jDfWueAZrVD0SWeT5ceTYF3dIMLpxX4jtWV3kGW9NUIwAQ5S1b33NbCklZTY9y0=",
+    "price": 25900,
+    "rocket": true,
+    "src": "search:히비스커스차 100티백"
+   },
+   {
+    "name": "VOTEM 히비스커스 삼각티백, 1.2g, 50개입, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6802101642&itemId=20001761430&vendorItemId=87098861983&traceid=V0-153-c4e29d284e75b7f2&clickBeacon=a1a5fc60-fe73-11f1-a8fd-6362c24619f1%7E3&requestid=20261223105321108277705871&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/I40Jh0iGwKrnPjdvIzlmw2yDa7KuWnMLvT9kdhuiORXg4em3Fw9uBDzDjrSJ-z1nascI_f-DxDNTu5HRg0h0SlMNNPzTS7oS-DUA7lELm6hl1xnZK8yfI6seXZ7mGzuTx0X_1-FlcCtyTPDFC3qaD9O3B4wZ64NhPkX-lrWe9uLmWTg6-Hx7w6b5EAlyyrMwBBDjGg2KOB0BbMWUxDrvvEgF_QoAyD7RO8D9lsM79n_ZX3jZ2bOr173blsBBl5NAUtm8eiZDM7Sq39XdBNQIaCbk1kzCKxb_9DGzYKSNuqOyM7SKunF95_6zGSK620UxW92H1QIyrjLeT1sDMWHPzfDfEvFyFQKBA_vnspz1y0NOYgLUNMX7CVJXIhGGIRAkLxjvv8ghA-NUrDAJnquHl5jt15xIdz6Da6zyNVk5dhDbE-rceom1B20RBC1B9B4CcReGF0WYcken1xAuEz41Rfeo0Yn1LX-E6liuNvOmxbbN_Jy23WrN8E962ZMphiJMba8sH0SgNsIuPAkXmh4imQ==",
+    "price": 15800,
+    "rocket": true,
+    "src": "search:이집트 히비스커스 티백"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "히비스커스차",
+   "한 잔 1.25g"
+  ],
+  "rule": {
+   "queries": [
+    "히비스커스 티백 1.2g"
+   ],
+   "all": [],
+   "any": [
+    "^대한다업 히비스커스차, 1\\.5g, 1개, 100개입$|^유리아 히비스커스 삼각티백, 1\\.2g, 100개입, 1개$|^미세플라스틱 없는 생분해필터 미담식품 히비스커스 차 삼각티백, 1개, 100개입, 1\\.2g$|^VOTEM 히비스커스 삼각티백, 1\\.2g, 50개입, 2개$|^무아러스 .*히비스커스 생분해 티백"
+   ],
+   "not": "스윗|로즈힙|딸기|애플|라즈베리|디저트|블렌드|블렌딩"
+  }
  }
 }
