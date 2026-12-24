@@ -25,6 +25,7 @@ def main() -> int:
     test_fb_daily()
     test_reel_caption()
     test_liver_note()
+    test_landing_first_screen_and_badges()
     c = hb.cfg()
     assert hb.check(c) == [], hb.check(c)
     # 금지 낱말 검사가 실제로 잡는지
@@ -291,7 +292,7 @@ def test_fb_daily():
     assert fbh.pick_daily(th, {"b": {"day": "2026-12-23"}}, v, now)["slug"] == "a"
     assert fbh.pick_daily(th, {"b": {"day": "2026-12-24"}}, v, now) is None
     t = fbh.fb_short(th[0])
-    assert "http" not in t and "이 글의 기준" not in t and "통 뒷면" not in t and "쿠팡 파트너스" in t and t.startswith("원글\n\n연구\n\n한계\n상의하세요.")
+    assert "http" not in t and "이 글의 기준" not in t and "통 뒷면" not in t and "쿠팡 파트너스" in t and t.startswith("[광고] ") and "\n\n원글\n\n연구\n\n한계\n상의하세요." in t
 
 
 
@@ -312,6 +313,17 @@ def test_naver_blog_source():
     if shutil.which("node"):
         r = subprocess.run(["node", "tests/track_sources.js"], cwd=Path(__file__).resolve().parents[1], capture_output=True, text=True, timeout=60)
         assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_landing_first_screen_and_badges():
+    """12-24 제품 페이지 조사 반영: 아무 숫자나 받는 기준에는 ✓를 달지 않고, 먹으면 안 되는 사람 문장은 첫 화면에 남긴다."""
+    import health_build as hb
+    assert all(hb.loose_rx(x) for x in ("[0-9.,]+ ?(mg|g)", r"\d+ ?mg", "[0-9]{3,4} ?mg", "IU"))
+    assert not any(hb.loose_rx(x) for x in ("차전자|실리엄", "500 ?mg", "D3|D-3", r"1,?000 ?IU|25 ?mcg", "100%"))
+    note = "제품명으로만 골랐으니 판매 페이지에서 다시 확인하세요. 단단하면 말랑해질 때까지 익혀 드세요. 키위 알레르기가 있는 분은 드시지 마세요. 와파린을 드시면 의사와 먼저 상의하세요."
+    top, cut = hb.note_top(note)
+    assert cut and "드시지 마세요" in top and "상의하세요" in top and "익혀" not in top
+    assert hb.note_top("신장병이 있으면 상의하세요.") == ("신장병이 있으면 상의하세요.", False)
 
 
 if __name__ == "__main__":

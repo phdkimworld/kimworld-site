@@ -686,7 +686,7 @@ def rss_xml(c: dict, base: str, items: list) -> str:
 
 
 def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: str = "", noindex: bool = False, ld: list | None = None,
-         og_title: str | None = None, og_img: str = "home", ads: bool = True, og_type: str = "website", head: str = "", og_wh: tuple = (1200, 630)) -> str:
+         og_title: str | None = None, og_img: str = "home", ads: bool = True, og_type: str = "website", head: str = "", og_wh: tuple = (1200, 630), low_nav: bool = False) -> str:
     depth = path.count("/")
     up = "../" * depth
     base = c["url"].rstrip("/")
@@ -708,6 +708,8 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
     robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     upd = esc(cat.get("updated") or "")
+    sub = (f'<div class="wrap sub"><nav class="gn" aria-label="메뉴">{"".join(nav)}</nav><form class="hs" action="{up}search/" role="search">'
+           '<input name="q" type="search" placeholder="제품·성분·논문 검색" aria-label="검색"></form></div>')
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{robots}<link rel="canonical" href="{esc(canon)}">
 <meta property="og:type" content="{esc(og_type)}">{head}<meta property="og:site_name" content="{esc(c['name'])}"><meta property="og:title" content="{esc(og_title or title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="{esc(base)}/og/{og_img}.png?v=2"><meta property="og:image:width" content="{og_wh[0]}"><meta property="og:image:height" content="{og_wh[1]}"><meta name="twitter:card" content="summary_large_image">
@@ -715,11 +717,11 @@ def page(c: dict, cat: dict, title: str, body: str, path: str, desc: str, on: st
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' font-family='sans-serif' font-weight='800' fill='%23fff'%3E건%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>{lds}{adsense_head}</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="{up}">{EMBLEM.format(px=30)}김박사 <span>건강몰</span></a><span class="tag">{esc(c['tagline'])}</span></div>
-</div></header><div class="wrap sub"><nav class="gn" aria-label="메뉴">{''.join(nav)}</nav><form class="hs" action="{up}search/" role="search"><input name="q" type="search" placeholder="제품·성분·논문 검색" aria-label="검색"></form></div>
+</div></header>{"" if low_nav else sub}
 <style>/* 12-02 운영자 "가독성 개선": 위에 붙는 머리말은 로고 줄만, 메뉴·검색은 함께 스크롤 */
 .sub{{padding-top:8px}}.sub .gn{{margin:0}}.hs{{margin:8px 0 4px}}.hs input{{width:100%;box-sizing:border-box;font-size:15px;padding:9px 12px;border:1px solid #ccc;border-radius:12px;background:var(--soft)}}</style>
 <main class="wrap"><p class="disc">{esc(DISCLOSURE)}</p>
-{body}</main>
+{body}</main>{sub if low_nav else ""}
 <footer><div class="wrap"><p>{esc(DISCLOSURE)} 성분 가이드는 식약처가 인정한 기능성 문구와 공개된 섭취 시 주의사항을 옮겨 정리한 일반 정보이며, 의학적 진단·상담을 대신하지 않습니다. 질환이 있거나 의약품을 복용 중이라면 의사·약사와 먼저 상담하세요.
 상품 목록은 쿠팡 검색·베스트 결과를 자동으로 가져온 것으로 추천·보증이 아니며, 건강기능식품 여부·함량·가격은 쿠팡 상품 페이지의 표시사항이 기준입니다{f" · 상품 갱신 {upd}(한국 시각)" if upd else ""}.</p>
 <p><a href="{SITE}">김박사 월드</a> · <a href="{MALL}">김박사 몰(장보기)</a> · <a href="{YT}">유튜브 김박사 건강월드</a> · <a href="{up}about/">김박사 건강몰 소개</a></p></div></footer>{mall_track.snippet("health", [x["code"] for x in c.get("profiles") or []], c.get("profile_map") or {})}{PF_JS}{APP_JS}{UI_CSS}<script>window.HMG={json.dumps({g["slug"]: g["name"] for g in c.get("guides") or []}, ensure_ascii=False)};window.HMF={json.dumps(FOCUS, ensure_ascii=False)}</script>{UI_JS}</body></html>"""
@@ -856,7 +858,7 @@ def compare_box(c: dict, g: dict) -> str:
         for r in rows)
     return (f'<h2 id="compare">뒷면 표시사항 비교표 <small>{esc(cp.get("date", ""))} 기준</small><span class="ad">광고</span></h2>'
             '<p class="note">제품 뒷면 표시사항을 옮겨 적고 산술로 나눈 객관적 수치 비교이며, 추천·보증이 아닙니다. 가격은 기준일 값이라 바뀔 수 있습니다. '
-            '쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 수수료를 제공받을 수 있습니다.</p>'
+            '쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다.</p>'
             '<div class="tw"><table class="cmp"><thead><tr><th>제품</th><th>핵심 원료·형태</th><th>식약처 1일 기준</th><th>1일 참고 비용</th><th>뒷면 메모</th><th>확인</th></tr></thead>'
             f'<tbody>{tr}</tbody></table></div>')
 
@@ -1122,6 +1124,22 @@ def post_texts(picks: dict, stories: dict) -> dict:
     return out
 
 
+def loose_rx(rx: str) -> bool:
+    """제품명에 단위 붙은 숫자만 있으면 맞는 규칙인가(예 [0-9.,]+ ?(mg|g)). 12-24 조사: '하루 730mg' 기준 옆에서 500mg 제품이 ✓를 받았음
+    → 이런 기준은 ✓가 아니라 '제품명 표기 500mg'으로만 적는다. 엉뚱한 수 셋 가운데 둘이 맞으면 아무 숫자나 받는 규칙."""
+    return any(sum(bool(re.search(rx, f"{n}{sp}{u}", re.I)) for n in ("7", "913", "4871")) >= 2 for sp in ("", " ")
+               for u in ("mg", "g", "kg", "mcg", "ug", "µg", "㎍", "iu", "ml", "억", "정", "알", "캡슐", "포", "개", "cm", "%", "lb", "oz"))
+
+
+def note_top(note: str) -> tuple[str, bool]:
+    """첫 화면에 둘 주의: 먹으면 안 되는 사람·상의할 사람 문장은 모두 남긴다. (위에 둘 글, 줄였는지)"""
+    ss = [s.strip() for s in re.split(r"(?<=[.!])\s+", note.strip()) if s.strip()]
+    if len(note) <= 80 or len(ss) < 2:
+        return note, False
+    keep = [s for s in ss if re.search(r"마세요|마십시오|피하|금물|안 됩니다|상의|상담|의사|약사|병원|진료|응급|구급차|119", s)] or ss[:1]
+    return " ".join(keep), len(keep) < len(ss)
+
+
 def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
     try:
         picks = json.loads(PICKS.read_text(encoding="utf-8"))
@@ -1143,14 +1161,24 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
         # '통 뒷면에서 볼 것' 숙제 대신 정해진 기준값(항목 · 값)을 적고, 제품 이름으로 확인되는 기준은 제품마다 ✓ 배지로 단다(많이 맞는 제품이 위).
         crit = [c for c in d.get("crit") or [] if c.get("k") and c.get("v")]
         crows = "".join(f'<div><dt>{esc(c["k"])}</dt><dd>{esc(c["v"])}</dd></div>' for c in crit)
-        def _ok(p_):
-            nm = p_.get("name", "")
-            out = []
+        def _hits(p_):  # (맞은 글자, ✓를 달아도 되는지) — 아무 숫자나 받는 기준은 제품명에 적힌 값만 옮겨 적는다
+            nm = p_.get("name", ""); out = []
             for c in crit:
                 m = c.get("rx") and re.search(c["rx"], nm, re.I)
-                if m:
-                    out.append(m.group(0).strip())
-            return out
+                if not m:
+                    continue
+                k = m.group(0).strip()
+                if loose_rx(c["rx"]):
+                    n_ = re.search(r"\d[\d,.]*\s*" + re.escape(k), nm) if not re.search(r"\d", k) else None
+                    k = n_.group(0) if n_ else k
+                    if re.search(r"\d", k):
+                        out.append((k, False)); continue
+                    if re.fullmatch(r"(?i)[a-zµμ㎍㎎%억]{1,3}", k):
+                        continue
+                out.append((k, True))
+            return list(dict.fromkeys(out))
+        def _ok(p_):
+            return [k for k, y in _hits(p_) if y]
         _im = load_imgs(); _seen = set(); _its = []
         for p_ in d["items"]:  # 12-02 같은 제품이 판매처만 달라 두 번 나오던 것(쏜리서치 메틸코발라민) — 이름 앞부분이 같으면 하나만
             k_ = re.sub(r"[\s,·]+", "", p_.get("name", "").split(",")[0]).lower()
@@ -1164,8 +1192,8 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
         d = {**d, "items": _its}
         def _badged(p_):
             h = card(p_) if p_.get("image") else shop_card(p_)
-            ok = _ok(p_)
-            return h.replace('<div class="n">', '<div class="cb">' + "".join(f"<span>✓ {esc(k)}</span>" for k in ok) + '</div><div class="n">', 1) if ok else h
+            bs = "".join(f"<span>✓ {esc(k)}</span>" if y else f'<span class="nm">제품명 표기 {esc(k)}</span>' for k, y in _hits(p_))
+            return h.replace('<div class="n">', f'<div class="cb">{bs}</div><div class="n">', 1) if bs else h
         grid = "".join(_badged(p) for p in d["items"])
         more = (f'<p class="cta"><a href="../../guide/{esc(d["guide"])}/">이 성분 고르는 법 전체 보기 ›</a></p>' if d.get("guide") else
                 f'<p class="cta"><a href="../#t-{KIND_LAB[d["kind"]][0]}">{KIND_LAB[d["kind"]][1]} 전체 보기 ›</a></p>' if d.get("kind") in KIND_LAB else '<p class="cta"><a href="../../shop/">영양제 전체 제품 보기 ›</a></p>') + '<p class="cta"><a href="../">다른 글의 기준도 보기 ›</a></p>'
@@ -1218,16 +1246,19 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
         # 12-08 운영자 "너무 시각적으로 구려": 위 공유 단추·초록 큰 버튼 두 개·둥근 회색 상자·검은 테두리 카드가 섞여 있었음
         #   → 사이트 본보기(흰 바탕·검은 굵은 선·각진 모서리)로 맞춤. 순서: 제목 → 기준 → 제품 → 요지·글 전문. 버튼은 아래 고정 하나만.
         # 12-15 운영자 "상품 페이지 문구도 편의성 중심으로"(검증 반영: '미리 맞춰 본'은 과장이라 '표시해 둔')
+        nt, cut = note_top(d.get("note") or "")
         body = (f'<a class="pstk" href="#picks" id="pstick">제품 {len(d["items"])}개 바로 보기 ↓</a>'
                 f'<p class="pk0">Threads 글에서 말씀드린 기준</p>'
                 f'<h1 class="pt">{esc(d["title"])} <span class="ad">광고</span></h1>'
                 # 12-15 운영자 "랜딩페이지 전환성 평가받아서 반영"(독립 평가: 휴대폰 첫 화면에 제품 이름·가격 0개 — 요지 문단이 약 190px 차지) → 요지는 제품 아래로, 위에는 기준 줄만
                 f'<div class="pbox">'
                 + (f'<dl class="pc">{crows}</dl>' if crows else f'<p class="pp">{esc(d["point"])}</p>')
-                + (f'<p class="pn">{esc(d["note"])}</p>' if d.get("note") else "") + '</div>'
+                + (f'<p class="pn">{esc(nt)}' + (' <a href="#pnote">자세한 주의 ↓</a>' if cut else "") + '</p>' if nt else "") + '</div>'
                 + liver_note(d["items"]) +
-                f'<h2 class="ph" id="picks">기준을 표시해 둔 제품 {len(d["items"])}개 <small>제품명에 적힌 기준은 ✓로 표시해, 하나씩 찾아보지 않으셔도 한눈에 보이게 했습니다</small></h2>'
+                f'<h2 class="ph" id="picks">기준을 표시해 둔 제품 {len(d["items"])}개</h2>'
                 f'<div class="grid" id="pgrid" data-sub="p-{slug}">{grid}</div>'
+                + '<p class="note">✓는 제품명에서 확인한 기준입니다. 숫자는 제품명에 적힌 그대로이며, 연구에서 먹은 양과 다를 수 있습니다.</p>'
+                + (f'<div class="pnote" id="pnote"><b>드시기 전 주의할 점</b><p>{esc(d["note"])}</p></div>' if cut else "")
                 + (f'<p class="pp pp2">{esc(d["point"])}</p>' if crows else "")
                 + '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("pgrid");if(!s||!g||!window.IntersectionObserver)return;'
                 'new IntersectionObserver(function(e){s.classList.toggle("off",e[0].isIntersecting||e[0].boundingClientRect.top<0)}).observe(g)})()</script>'
@@ -1237,9 +1268,9 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                 f'<p class="pl" style="margin-top:14px">같은 고민을 하시는 분께 이 목록을 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 + cm_box(f"p-{slug}") +
                 f'{more}{SHOP_CSS}'
-                '<style>.pk0{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}.pt{font-size:20px;line-height:1.3;margin:0 0 10px}.pt .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;letter-spacing:0}.pbox{border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 26px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}.pp{margin:0 0 12px;font-size:17px;line-height:1.6;font-weight:700;color:var(--ink)}.pc{margin:0;border-bottom:1px solid var(--ink)}.pc div{display:flex;gap:12px;padding:9px 0;border-top:1px solid #d9d9d9}.pc dt{flex:none;width:5.5em;font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:800;line-height:1.5}.pc dd:before{content:"✓ ";color:var(--accent)}.pp2{margin:16px 0 0;font-size:15px;font-weight:600}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph{font-size:19px;margin:0 0 12px;padding-top:10px;border-top:3px solid var(--ink);scroll-margin-top:84px}.ph small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:2px;padding:2px 6px}' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.sbox{padding:14px 16px;border:1px solid var(--ink);margin:22px 0 6px;background:#fff}.sq{margin:0 0 10px;font-size:17px;font-weight:800;line-height:1.5}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}.sd dd{margin:2px 0 0;font-size:15px;line-height:1.6}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent)!important}.pstk{display:none}@media(max-width:640px){.pstk{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;padding:10px 20px;border-radius:2px;background:var(--ink);color:#fff!important;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:opacity .2s}.pstk.off{opacity:0;pointer-events:none}}</style>')
+                '<style>.pk0{margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}.pt{font-size:20px;line-height:1.3;margin:0 0 10px}.pt .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;letter-spacing:0}.pbox{border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 26px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}.pp{margin:0 0 12px;font-size:17px;line-height:1.6;font-weight:700;color:var(--ink)}.pc{margin:0;border-bottom:1px solid var(--ink)}.pc div{display:flex;gap:12px;padding:9px 0;border-top:1px solid #d9d9d9}.pc dt{flex:none;width:5.5em;font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}.pc dd{margin:0;font-size:15px;font-weight:800;line-height:1.5}.pp2{margin:16px 0 0;font-size:15px;font-weight:600}.pn{margin:8px 0 0;font-size:13px;color:var(--muted)}.ph{font-size:19px;margin:0 0 12px;padding-top:10px;border-top:3px solid var(--ink);scroll-margin-top:84px}.ph small{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:2px;letter-spacing:0}.cb{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.cb span{font-size:11px;font-weight:800;color:#00704A;background:#E6F4EE;border-radius:2px;padding:2px 6px}.pn a{display:inline!important;padding:0!important;background:none!important;border:0!important;color:var(--accent)!important;font-weight:700;white-space:nowrap}.cb .nm{color:#555;background:#F1F1F1;font-weight:700}.disc{font-size:15px;font-weight:700;color:var(--ink);line-height:1.45}#pgrid .card .im{aspect-ratio:auto;height:120px}.pnote{margin:16px 0 0;padding:12px 14px;border:1px solid var(--ink);scroll-margin-top:84px}.pnote b{font-size:15px}.pnote p{margin:6px 0 0;font-size:15px;line-height:1.6}' + SHARE_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.sbox{padding:14px 16px;border:1px solid var(--ink);margin:22px 0 6px;background:#fff}.sq{margin:0 0 10px;font-size:17px;font-weight:800;line-height:1.5}.sd{margin:0}.sd dt{font-size:12px;font-weight:800;color:var(--muted);margin-top:8px}.sd dd{margin:2px 0 0;font-size:15px;line-height:1.6}.sl{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent)!important}.pstk{display:none}@media(max-width:640px){.pstk{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;padding:10px 20px;border-radius:2px;background:var(--ink);color:#fff!important;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.22);transition:opacity .2s}.pstk.off{opacity:0;pointer-events:none}}</style>')
         _og = f"p-{slug}" if (PICKS.parent / f"og/p-{slug}.png").exists() else "home"  # 12-02 글마다 자기 미리보기 그림
-        w(f"p/{slug}/index.html", page(c, cat, title, body, f"p/{slug}/", desc, "", noindex=not indexable, ld=ld, og_img=_og, og_title=f"{d['title']} | {c['name']}"))
+        w(f"p/{slug}/index.html", page(c, cat, title, body, f"p/{slug}/", desc, "", noindex=not indexable, ld=ld, og_img=_og, og_title=f"{d['title']} | {c['name']}", low_nav=True))
         n += 1
     return n
 

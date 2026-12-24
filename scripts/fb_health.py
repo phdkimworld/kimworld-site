@@ -35,7 +35,8 @@ PER_DAY = 1
 MIN_AGE_H, MAX_AGE_H = 20, 72
 REVIEW = ROOT / "social" / "llm" / "threads_health" / "review.json"
 OG = ROOT / "health" / "og"
-FB_TAIL = "고르는 기준은 페이지 소개에 있는 김박사 건강몰에 정리해 두었습니다. 건강몰은 쿠팡 파트너스 활동으로 수수료를 제공받습니다."
+FB_HEAD = "[광고] 김박사 건강몰은 쿠팡 파트너스 활동으로 수수료를 제공받습니다."  # 12-24 조사 반영: 대가성 표시는 맨 끝이 아니라 첫 줄
+FB_TAIL = "고르는 기준은 페이지 소개에 있는 김박사 건강몰에 정리해 두었습니다."
 SITE = "https://health.drkimworld.com"
 PROFILE = {
     "about": "영양제, 고르기 전에 확인할 것만. 연구 숫자와 통 뒷면 기준으로 고르는 법을 전합니다.",
@@ -241,7 +242,7 @@ def fb_short(entry):
     if len(parts) != 5 or "http" not in parts[4]:  # 원글 + 답글 3개 + 링크 칸
         return ""
     safe = [l for l in parts[3].split("\n\n이 글의 기준")[0].split("\n") if "http" not in l and not l.startswith("통 뒷면")]
-    txt = "\n\n".join([parts[0], parts[2], "\n".join(safe), FB_TAIL])
+    txt = "\n\n".join([FB_HEAD, parts[0], parts[2], "\n".join(safe), FB_TAIL])
     return "" if "http" in txt else txt
 
 
@@ -330,7 +331,7 @@ def stats(tok, pid, n=PER_STATS):
             try:
                 ins = call("GET", f"{done[s]['fb_id']}/insights", {"metric": m}, tok).get("data", [])
                 vals = (ins[0].get("values") or [{}]) if ins else [{}]
-                row[METRICS[m]] = vals[-1].get("value", 0) or 0
+                row[METRICS[m]] = vals[-1].get("value")  # 메타가 빈 값을 주면 0이 아니라 None(못 셈)
                 bad.pop(m, None)
             except FbError as e:
                 bad[m] = {"at": now.strftime("%Y-%m-%dT%H:%M"), "err": str(e)[:160]}
