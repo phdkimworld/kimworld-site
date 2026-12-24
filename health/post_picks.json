@@ -27825,5 +27825,93 @@
    "any": [],
    "not": "콜리플라워|믹스|새싹|분말|씨앗|스프|이유식|추출|설포라판|캡슐|냉장|햇"
   }
+ },
+ "breakfast-butter-ldl-olive-oil-4wk-story": {
+  "title": "올리브유 고르기: 아침 버터 대신 쓸 기름",
+  "point": "영국 91명 4주 연구에서 버터와 비교한 엑스트라버진 올리브유를 기준으로 모았습니다",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "올리브유 한 가지(100%)",
+    "rx": "올리브 ?유|올리브 ?오일|olive"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "엑스트라버진 올리브유 50g, 4주(다 채울 필요는 없음)",
+    "rx": "엑스트라 ?버진"
+   },
+   {
+    "k": "영양정보",
+    "v": "포화지방 g을 같은 양끼리 비교",
+    "rx": ""
+   }
+  ],
+  "note": "제품명으로만 골랐으니 원재료가 올리브유 한 가지인지 판매 페이지에서 다시 확인하세요. 열량이 높으니 먹던 식사에 더하지 말고 버터 자리에 쓰세요. 올리브 알레르기가 있는 분은 드시지 마세요. LDL이 높으면 진료를 미루지 말고, 콜레스테롤 약은 마음대로 끊지 말고 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "오뚜기 엑스트라버진 올리브유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6136598859&itemId=18040597057&vendorItemId=85194932418&traceid=V0-153-8c8a918007bd2ed8&requestid=20261224095326259178334822&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/fEM7_-PEnoG532EmfJsR_G8zda5zk41HUHQwKaSAuMHI87e8c1rhbcf8FATyUUtG33b8bmaeMTpIh0jGnsszZBXfmsk7_9PcQlDFDFrtvfYjcb1ndJP9aGWSG8Y0rCWzH03lNQZjC_-Md0ZGgJl8iqpu7IRwCPEEFZBvjEtgnypyxwPUyE6HP_yaa1chj94Fp1-_y5LgA3hObJ3CzIfODPQUZnxnJeYN-BqZWuC3YIDM9WIy94m-aKogU5-a-wMnApc95qyWA7JO50cApRTBV-2GZwou7xlHfbojvWZOVPuVDc5kbwyjCY36ALXG75NG8utuPIaDJeCBO3NWRbdthj3Iud5lXFXs-GwsJ0LJ7aeJg07egtMJhmz-vaCXiYIvcNawkE-kPSXUjfBB91TuK7B2juBkPIR336pAYCyFr1LFYUFgzM0URla8xZ70f0rYjiEvnBcjHOTdAvpr4UM_qfZOa3ROEg7LDIwhuORgiRjkjx3HczCwZaMsUyEybw4X4Qsjb0EXMxHzInUV66gvai5VQGqTVgq0MOJ1",
+    "price": 24600,
+    "rocket": true,
+    "src": "search:오뚜기 올리브유"
+   },
+   {
+    "name": "백설 유러피안 퓨어 올리브유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8072930167&itemId=10395317758&vendorItemId=91044836003&traceid=V0-153-239c39f488c82bb5&requestid=20261224095325892097871044&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/z_CUH_iqOLCq-WXcz2JAQhJ4MccShUJmFm84CliYHY1eTScq3JuTrUR8qhFZ2ncy0G9Tb-CcILkl9IZT2CDBy7rdPzzzimcnNKYzLiIVCityJi0yJNyJYFhvrsrSFhIZbzGryl1Luo2sUXK8GpapiHwJ9rCmiwqK4v3XrWNkcLAmuKgmDAOiFRvpIVs9bB2pZS1m8t-Ps-1nnsaOyVW-VTUScB4PRhqINK9LDZFcm04ziEgwn_QzMjowJ1GwzCDcFGePxdHADAqJbFrJ1WBDhp-bfiHWNyQk6DgvfKSF5v6YJPC9KT66HymDba4I9aPZw8jluDsrUrvRFPskPP8NHzisFNoAUq3OqVyQohvkbDSScqDpPypeHs0v1dBRkALHmKLWn57JncWqfCwq-kzqlYK5fVyq7Cvph5fxy0xAf7EX9p6DDfm8dUdzPSmFUfa_KEDrrwooV4Vu6qtlGnskAEjKUc5vx479yrrn7XFE39vlx4D60Pv-yZLKejLE_JlynZaUI41lcUXa0wKAzoiiz-wooAEP0wn4hAT5",
+    "price": 11450,
+    "rocket": true,
+    "src": "search:백설 올리브유"
+   },
+   {
+    "name": "해표 압착 올리브유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6496339013&itemId=14282726009&vendorItemId=3010625715&traceid=V0-153-d8579be5ed9e4ecb&requestid=20261224095055294147299983&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/fRcuW-c0Fi0KUsbnfeucEfgYt5NvWnh7s8qKsI3gmcFkj0mjt3Y_9TTayaCBlkV90Z84YiG-8fUtyRw1GwjrZza31lhNHopPJDuxN9tzGpP3OmfPgOrK8Ddvv6Ow9G9DEN-A72ml997wvVZ1J57AUa6cFk-SXrZRlAeVxQckhf_OtnPKxLFcPvdnEl8IrDuvuKFaW1CHFeLJydYhGKxz2HfXZbdqU1qOdbdEAJH85xmGmJp0hABEaaziOSQvXaOSGuc5xmHEk3yeozH_LPuBTrjSH-x36wCmaiL98eiBATfyt5R8WFMPCu5IsrS3rzwykoGNQ__h4xCxTJnOlr3VifdntQ1QbT8TZ6AEGJhX9LUfeXXRP78KIUqlMnlJwHWoWPuJWrDIGsySSCRE9-hLr2qBl_CGZDOil9JzDlG95rUWGV0IFHoP83JISEI1M2Bl-o4CvF2x8noQnzbTHSDXLuImXLN6Yxjab0YUGylGbBndNJp4gNCzcCJy_Xb_xatIvo3xSBEfrVCbpwX44vuPQ9Am6xSA6MJ5IT4AMevcjRaxYf4VW9RrC1rhaOjuxFaRa90FF42p0TiUqB8wsVrnydy7",
+    "price": 13840,
+    "rocket": true,
+    "src": "search:엑스트라버진 올리브유 500ml"
+   },
+   {
+    "name": "오뚜기 압착 올리브유 900ml, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9335283863&itemId=29490674930&vendorItemId=74665996727&traceid=V0-153-8244715eeb9113f7&requestid=20261224095326259178334822&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/jEdzGAq0iHU3xw3ojIxsPqA6ASlF8vdD_ZQuVdOc6U6HP1IgNKZmKP6cxk_WhxEFsIjl147hd9tQki2mft-G_OsFiMN5RKOo9osmZh2Uk6Fkb3ZRDKmk1U9J_dpfqPzeBhbHB3StNOSS7t_Ia9v4yRBsb5FKZuuxAWgN26XWEIwAtYkwC7HflgvnrI6unqexWPZuBxgUQSwgiHBFgwOwMDVcoZcYssVn2O4CMg41f5w0tCe0rOM63BDnw1rZl34gCxytQCRrSGOToSuRxEVTPEUafIq9bHN5QwkQF2CN2d-KvsS9M7fWHblqCy1WW9npcJu0Y2kJCaYecUz-E4tIdUa0H42r19CL4ELqG4RTO_6vEj7ulDnWb4gmRcUbLkey6XUShQCZgsIx6dNHW2iFum8EFKGUXodAFEPNnzqXrdTJMsNbABU3JzKCzCYjSokZ77TlyufnXjwzd7T8EExcLjQ_HPFykvDhlugEj3siLq-IKJUcplzYoQK2cRNFjaDDEhQgr1l8WwcnElYXitCLYNt7vw1TJrPfE_-qkn957MkJYyC8uNppstWASQrH",
+    "price": 13670,
+    "rocket": false,
+    "src": "search:오뚜기 올리브유"
+   },
+   {
+    "name": "데체코 퓨어 올리브오일",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=62459373&itemId=213190275&vendorItemId=3508806137&traceid=V0-153-acd9fefe15c4eb47&requestid=20261224095327014287011226&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/lsM2YnoTlpXBz9q4ln4PtXo5GeMCBdafIeNhk3-2GTcDbTnS5fVNlxP1YetsZenI_8zzSBHOeJZrVr7SlGva91mdOooOnHV2VXMvSI3OpQjW3jYD9TaEUVMTf9tKjOUPWdsN_1exyyEwLrRF3k9LT_d2ELgOSDEDWUcX7OXJXQ-yDKofL2R92-OgocA4cBs5wVXFZ3-hazT4nht2gpXRZI10P8KfATVtTMX_6xb2ntaJmjMXGrvVhA1Nj3zpsgt83VB0DlshSZyVMgckwFypkdqXiPw-1KI4S1ONn4HH2dx6WLRzEAjCtDVvM7Zf2iyXADXOPnWVxSHhE32hXS0JUjOGnqiBX9p5sTpe4No2ZoOYIAauOE4vBBw2wDT0IVoQkgnOt_5bL34HM1Jn7LAMqqIKUOJTcQd6ZydPgiLZSkpUVELw6U_id5_dxk6v2wH9ejgyMqYWMHxpG5RB_6sVIjpUo-Y2Zknw01bcvBRHBwccETu03s_7v7CMdJIYXS_p_QX4cbnH1GeR57chX2aylFghmOn0_q5X8CysklIh8dA2ZWsoHA_Yepwnp8n1YQ==",
+    "price": 24050,
+    "rocket": true,
+    "src": "search:데체코 올리브유"
+   },
+   {
+    "name": "데체코 올리오 디 올리바 퓨어 올리브오일",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=62459373&itemId=14378352801&vendorItemId=84639397235&traceid=V0-153-acd9fefe15c4eb47&requestid=20261224095327014287011226&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/5qJ9MPhp50FVDQ2L5nhfFSJq1g1vWE8QPWQGyOpGgvzMelo5Bg4Vt32ko-xTZXsq9aLUY3mSomESBfiNNQo8u8kV4baJfWzTtt_p4Qnulasb4Eezyx6gmGGd-gMIylQoLmxS0DgDi_0rr-W7elxWJ9vaGC5XUTzrZGWBU2OkJcenY86iKcukfUdg6Diz3vUwriKx72CDYoj17V8VaG2Wj3tbAniCbfku3I3Xbwi3aitZ2BBGVPfGwsJ0osRGA03T4wlK273t8JUUeKaYKVstufyB-pBlK7RVVAt1jGB8dHD0flw7b8dAZtejkph1LaC-fRcLJgyPYob4i5QGWZJWfNFoV-9_9oLJAJx53rxc_rvI7GollSBTcLgCRbGCR-dFgs-itt-BkipIg-dgrGgjOzycqHd28O6gImk-O-k6xdwhfcVLMD9lQk7ddR0b8NUmlTbTHXu6zKgmaUyscYtNX763l6wvfJsD7Q3NFEcvcFAP78hyPtK0EJ7K-p_5BZ3DT9gxvdh970QQTrqwUCAEsmPWqzmOCuYl",
+    "price": 41090,
+    "rocket": true,
+    "src": "search:데체코 올리브유"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "올리브유",
+   "버터 대신 쓸 기름"
+  ],
+  "rule": {
+   "queries": [
+    "올리브유"
+   ],
+   "all": [
+    "올리브 ?유|올리브 ?오일|올리바"
+   ],
+   "any": [],
+   "not": "포도씨|아보카도|김자반|스프레이|발사믹|참치|비누|화장|마사지|캡슐|카놀라|혼합|블렌드|김\\b"
+  }
  }
 }
