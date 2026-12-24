@@ -28481,5 +28481,105 @@
    ],
    "not": "스프레드|파우더|초콜릿|햇견과|블루베리|하루견과|, [2-9]개"
   }
+ },
+ "ldl-milk-to-soymilk-25g-4wk-story": {
+  "title": "LDL이 높은데 아침 우유를 드실 때 · 단백질 많은 두유",
+  "point": "연구에서 우유 대신 마신 두유입니다. 단백질이 많은 것으로 골랐습니다. 연구에서 쓴 제품과는 다릅니다.",
+  "crit": [
+   {
+    "k": "단백질",
+    "v": "한 팩 9g 이상(9g이면 하루 세 팩쯤이 연구 양 25g)",
+    "rx": "고단백|99.9"
+   },
+   {
+    "k": "당류",
+    "v": "무가당·저당",
+    "rx": "무가당|저당|무설탕|99.9"
+   }
+  ],
+  "note": "더 마시지 말고 우유 자리에 바꿔 넣으세요. 콩 알레르기가 있으면 드시지 마세요. 갑상선약을 드시거나 콩팥이 안 좋으면 의사와 먼저 상의하세요. 단백질과 당류는 뒷면에서 확인하세요.",
+  "items": [
+   {
+    "name": "연세두유 고단백 플레인 무가당 두유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9716262156&itemId=29074070646&vendorItemId=96000150633&traceid=V0-153-ec362082d37d2a87&requestid=20261224235659673097873886&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/3-ILPb7X30SxpRMi3xCMSDUonkI3AVa8v7_HxLilTdZrrQuCRBfe9JG8Z8cN1nKFXFqcfezvp-n3yb1kkCY2QxH1gsy9VJ9k72dk8cW7vNT8VN-04DDe2ll8szWL7ZdnxaJ5J0ZsfUTBKfV-0ZxExHBZFx2UkROaGMbDmuXks3QneHAbQBcfgmiUnUnC0WGtJKzr3wvVxpJo2p2cGbqywFNLhFRAn_uC6Wj5GP-dPVjGJ7iXkTMnfDTlajIsRqSfrvLYEkWXEivc7oJ2nWNhLKGARQceR02I8u49-ye6RfyT1Su92XDRSU8trwHrY49eVTRa99Q6TNtSAcVqKwwSGP_jJwpd8uBWP2cAc-L6a9PLmHT6Xnw90YFzRjNvW7NMV1d4LFV-ckPoLV7tXtlGqWXOcrHPujSXDXpZ0k0NISuEEVseiY-Fwer3TMC2PMc8_lM2zJ8-e_wHcbYXOEp57O9X40ie_c_-qNJvy78qyEj5YzgfyofKh9ZjMRlVSjacHUvmTziVdTcNxsQPU7SSLjy9NW8wmfAqnq0g",
+    "price": 13900,
+    "rocket": true,
+    "src": "search:고단백 두유 무가당"
+   },
+   {
+    "name": "매일두유 99.9",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7757115239&itemId=27958411261&vendorItemId=94916488786&traceid=V0-153-3e137677fc87ec8c&requestid=20261224235700986082843461&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/zjmqgJfqMIWon-HuziCzmQhYDVO-p6ejKDAOYei2r3NiP9ZQGEH7vuv_XH4mIvw8hIAGZevACdv43cxVkkvslXbEsYjbE8i1hsDlcs8lF7PxOJC98UxlKP_UtMgU5l2t0M94ZrGt9NqWziY72sLskLs789j_yGJX6jg8o8euhfYS6MmZgTlyc7XXJmI-NWa8Rg5IffiW7PlcR096SClGVV4zInKoP6H8hQtfnHgYh5K-DF_H7VRbQ0ePUhQfmSgqxWj32yMPrQOxFFNIkT6iH_bbjDg2qfRihDGUZa3nYRuq4li2_e1saKktV7SMbiPOQetBa09o0yVLmbX9KpZaf3MGlLw4_Kahy3AZuchW2FCTo3cMShuQiVXMUad0P4QI0Qf7bHLx1cNNT_YAKbShS39JjLy0J-iPhgq9G7KGM879hf2nNTgvilc0iJJjpKblhcPFY1DkRmPOqTS8-0TgJTn-cg7dmZkB7qYA5iiAmXkKpFDymDbQ3N-Ae7zx7daVG5CRnLSLkvt0NDLTOxIoRJcYTHlLysGN-g==",
+    "price": 21500,
+    "rocket": true,
+    "src": "search:매일두유 99.9"
+   },
+   {
+    "name": "매일두유 99.9 플레인",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7757115239&itemId=20909737628&vendorItemId=95996608822&traceid=V0-153-3e137677fc87ec8c&requestid=20261224235700986082843461&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/Ha4Q1VoslQw7DBHiHTcW9UFS-cR0ifkDUsqcWV9p93vstz_e2vmuaBgQqF2ugh4EiaYDYYNzxcXOm1ZWWSrrjhAj1ueUlNOVthPYI0mbr2Ly-4REwJbaC6pnokfjMVK3hDsf0AvvZ7zrF2ny3gHfprOkdPr6TzoIW0wywikuQOV8qEh88HVd1jE2jFJP-uqDabLb8g6MIbpYsB1feZRL-padb65R80raj9aNUWQvqrmv3jQzPi8qbacaNiIH_1dlV7V9zCj17cU3fTNLKjCy8mWF7Hx6oJN-hMM5bd-v_5fPav0PmBqHmmXohlzIxJi7SNkD8uCGzgx_2S3pUseVYhVltqb5LqJNq6JGCBKfON3I4h0uGs30aO5Y6ieZT_1abbwnVymZiEiS6LzNjDDukpXGridH44Kf_EdRt96F2etMMJ_sB8SxrI0SFTj0pia9p10PRt3Q_D6ch0gnfwybLqHNVreDi2Qn0wAHuRN851QyBtMoEOW8EVYf2RI7XgnDP_vKGT3UUPd8cDLhegHTIDI-z7whDsVdEm1N2g==",
+    "price": 17000,
+    "rocket": false,
+    "src": "search:매일두유 99.9"
+   },
+   {
+    "name": "매일두유 99.9 서리태",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9517837745&itemId=28369947512&vendorItemId=95322345846&traceid=V0-153-eeae57216ff555e3&requestid=20261224235700506063315330&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/j1Fromi0ppSLNGmojydgYdL8_CW21H9gGz4ZbAnuHL64PcJ2eUsVKFyHdNHzrBdNpfeM50VtVIQXgLxkMv8CtUY5EBBlgs7FRHCyFdM1gGHTF55pr02TgaeGr7Jt5Rl2yZ1uQxH6eewRJIsiIj52GHAGAhxGNFmWPyC9j3cpwlM2QX0rn4KVke_C70WgdqhEgCG3j9lrKEJkMd6B4F_zSrcU7aS9SoDmoUmrJyo1uSM3xsx7_o44wnikML8FaQSxisOOla6vH5QsfZB6_rGZboHb-SWdy2nu9-utN9amr0_ahjsGZgRttk8fEkFYcoBXt1Pi2g0eNURbhFZ6SxINA0-wMUSj2iznBOxjsr8II6JZy--QILQw_K9sw547aSVNfgXJk5Wj59XIjh4dJtmSG0AvE2lmZ2pLu8CFVep3reAcp9PfnJo4fQDDwl1Xbdf_23DbtFWaY53CuA4dMDVDxh8zbqQWuh8SihtEIRvpuTyfFR0o4R7b4Es2H0mQyFx4FKhSsjzveFYeUSwqXy5vsoiYcKkNsAzmqSM=",
+    "price": 16900,
+    "rocket": true,
+    "src": "search:서리태 두유 무첨가"
+   },
+   {
+    "name": "매일두유 고단백 검은콩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8202447839&itemId=23559916960&vendorItemId=90678938357&traceid=V0-153-c67a4d62d105b72f&requestid=20261224235659673097873886&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/WBXD1pjaNaVwIlXHWKqshd-ysYVSnlMxrotry9R9diNrnaoZUO5bPpMMi5h0h7jf47dRtw-EUs8uz0HvC_guee0-slmdiVglM95Of06FFY-HVu3mQIhcdhTR09Hep4PB7Hc8sqNb6BOq2p7kUDpfcPJEmQpe4VtJZ_HJNoik0IL3GJIAyH3xdIMNWU9cTp1IcQSS3S7NoX3QAyTvZdjXDkgHTGJWxmSPWD4L31YtroZshqkwPxHwKGuUITJQP8W0rznIGc9shMr60TZiNEHz-GatJjqSlAH_gAkmnrPOkn3Lqqr_qOvYWvwQ9_hmtBXhqf-ZxPX3PWZLDpCFttOmBMmDmUeFKgiqegnCB2hiz4ZcPsE79_d84zdy5nIg43TGZRvM9pmxRTCtUbdAX8BwjdqWfk6l4_M3hJ_xjIbYxV_eDMqD658A3XqCp7U88INm8uZl2Uk9VfqjCjVPOOsCs7VqSYkZe9DLd3D-UQaKO6-cDPNlcuA-tHLBIW0P9jJGxWiYZ0l41edAOgg2xvYVtq3Xu63JOJmqdA==",
+    "price": 17490,
+    "rocket": true,
+    "src": "search:고단백 두유 무가당"
+   },
+   {
+    "name": "베지밀 고단백두유, 24개, 190ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8879938712&itemId=25127317884&vendorItemId=96150924482&traceid=V0-153-32a6533e4282ac81&clickBeacon=454bba30-ffaa-11f1-b43c-c80cfa2f8574%7E3&requestid=20261224235659673097873886&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/N6ZbbzprwpMDtG5BNxDpGhu0HNYVuvgmh2LoobyEip7VZ879CkpcTqHR0vBMTVdf9eXkqH9uB58E6pdv7YPh-6yEYLYGB7-kqwr1nQ3ylAdzd7ShBfvPimjMzja9jSUykjPHvH2glE3F7UniI1cH8ntfY9TsVsfuEoMwv7ZINHh5xcDVj-HHI3FJyvwgudLjsf_1G0PqGVSdxzoxvhErDpEpXMFwvh5Tz-9tg8U4QjGLk031xLjzVgdtIC2a-NOjnMPTPN9WwaugRBKzfkWdirG8eDZKClumCExe1wYieaTpm2Sf5MBjHQlCwX1kaggMncJdmzdhdMbbF1dOAz-d8sbHGeTIqgyxVm2oAVMzQXv0k6SvRK9sxH8v1YAEQg_FCuaJarMwHkGJViFAspmT_hF58_1UP1u1Jvw3zIqHTfO91_wl8uHDTR6ZTFPSI-TNLpI2dOPgczXXOP942D6rkBzQwex9tIcSw4-i6E4D8x6ts2V1-BJFqqFe3fK9yth4klZEvur7cG8A2AS_MXMcHQcsNarZhRzEkJBQc4PBTLFs",
+    "price": 19290,
+    "rocket": false,
+    "src": "search:고단백 두유 무가당"
+   },
+   {
+    "name": "그레인랩 담백한 무가당 고단백 두유, 48개, 190ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9620604823&itemId=28728460362&vendorItemId=95668691829&traceid=V0-153-142187eff7e6befa&clickBeacon=44f24f90-ffaa-11f1-9c53-091462761cb4%7E3&requestid=20261224235659070274822274&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/6CRoCSi3PeUcSa8D6CPpjIXbW_dGmGWx8E7jktPlbCTxH9Hyfi-hsJg60ohkqF3duDPX-7-n_BCnxJKH391bHsOrGRkoPtHCFffirq6xt3kWtSRkfPK26WoSfBs-pYBeVmHkJ7Z1UwrAw-M8duvyNYoxO_iUjyJxhF8omCtUHrt9QfuVHuzaHiHk0eT22QUK0Q1Zs0ifOnJqZ3BwqQp8smqeuFFUmHf43VCtFGLoKfgxIZrHk1Zjb982zq0UDGivG-WjQAWoiqylb72SsEYNy_3IL5DMycUbmKu0R3Cw8YuaoyA33Ag93hhDWMEIxhy1dfMfMOR_9eQdw90F3tb0qc4MNiTKUSPbo7ghN3h74Liu4wMtgPjluyO38ABbaMQ7Z3_8QENgCjFviIgAIGAKlRAwag20TbqU7en6E47261Isa_MTZKoS5d7SstHGP_hQK9Sh1tgTSkKRmN36HefwItNPgYfnLlLmFs8ry8JLQd00Ak8Wb3yocjT5h30vjwnO2oAcG9dkWpDbd8x6MrPOAnoGWgxVs8rt-g-Iem_IP6eI",
+    "price": 37900,
+    "rocket": false,
+    "src": "search:무가당 두유 190ml"
+   },
+   {
+    "name": "매일두유 고단백 플레인 두유",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7749071357&itemId=20867946919&vendorItemId=75943171647&traceid=V0-153-9d49685a4d2b4543&requestid=20261224235659673097873886&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/F7pMJItAhK9HhLatFwMPYsBynS-hDadjO_OxMV79XIvskYUQ6MrgjP8Bo4y29NXRBGxNEAzhOucXLaJgFGlnWlc8HFjhCt1EAhwA1D7srIKV8RG7MdTOF2VqCld8JbiPETpoOFZwRFly0jaxXHg4HqpOP1GRMI1rycYTmCBP1OyRS6Dc1seW6XbzFeNIdqGHBxcc0fZ5GhBti3yyKiYIyS54LF4ULAVedRPBfdvFtm7WEgI67etSECmI_WKpjBFrj5g75jhdw01KbAqq-n7PfOpm-BhrvhbTqATI5_emJn2YC8rqpkKgU0t6LBfs4bFna_9zhFwC9k6MVYnpvUvEKyaGQyYrCDj7uFuVWkPfaNy8txnwZ22U8ROL0xCo5E5e3o7Tix7gmUapykwiihDJqtUl_rCTwtbPzU1gdy2H6Qe1ykLfILZWLz5BQB71I3sa9xzXGdLP87sR-b0kMoIConAsZgBt4CjBpVB4BLbyqA5mUHK9i9peqcMfF1SAn18w0wU3DvhrfoaDyYVIOb_SxnhRDN5Ura__Er0W3NvlbNlafKq6Ap00Mksc",
+    "price": 17500,
+    "rocket": true,
+    "src": "search:고단백 두유 무가당"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "두유로 바꾸면",
+   "단백질 하루 25g"
+  ],
+  "rule": {
+   "queries": [
+    "고단백 두유 무가당"
+   ],
+   "all": [],
+   "any": [
+    "연세두유 고단백 플레인 무가당|매일두유 고단백|그레인랩 담백한 무가당 고단백|매일두유 99.9|베지밀 저당 무설탕 고단백|베지밀 고단백"
+   ],
+   "not": "80팩|60개|쑥"
+  },
+  "link_name": "단백질 많은 두유 8개"
  }
 }
