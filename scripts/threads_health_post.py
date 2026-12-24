@@ -55,7 +55,7 @@ def url_ok(text, wait=300):
             pass
         if time.time() > end:
             print("::warning::링크가 5분 동안 열리지 않음 — 그래도 시도"); return False
-        time.sleep(20)
+        time.sleep(min(20, max(1, wait)))
 
 
 def pub_retry(text, **kw):
@@ -346,7 +346,9 @@ def main():
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
             # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
-            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); p = short_link(p); url_ok(p); prev = pub_link(p, prev, x.get("link_image")); ids.append(prev)
+            # 12-24 답글 29편 실측: 앞 답글과 82초 안에 올라간 링크 답글 22편은 모두 이어짐(조회 유지 71~91%), 90초 넘게 걸린 7편은 모두 떨어짐(0~13%).
+            #   카드·글 길이가 아니라 간격이 갈랐다 → 링크 답글도 본문과 같은 12~20초 뒤에. 주소는 사전 점검에서 이미 열어 봤으니 여기서는 오래 기다리지 않는다.
+            time.sleep(random.uniform(12, 20)); p = short_link(p); url_ok(p, wait=10); prev = pub_link(p, prev, x.get("link_image")); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1
