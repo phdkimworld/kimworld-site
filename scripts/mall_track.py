@@ -37,7 +37,7 @@ if(/mail/.test(h))return 'email';if(/drkimworld\.com$/.test(h))return 'internal'
 var S=null;try{S=JSON.parse(ss.getItem('mk_src')||'null')}catch(e){}
 if(!S){var u=new URLSearchParams(location.search),us=(u.get('utm_source')||'').toLowerCase(),um=(u.get('utm_medium')||'').toLowerCase(),uc=(u.get('utm_campaign')||'').toLowerCase(),rh='';
 // Threads 링크 답글의 짧은 주소 /p/<글>/?t = utm_source=threads&utm_medium=reply&utm_campaign=<글>(12-24, 긴 주소가 접히는 것 줄이기)
-if(!us&&u.has('t')){var tp=/^\/p\/([a-z0-9-]+)\/?$/.exec(location.pathname);if(tp){us='threads';um='reply';uc=tp[1]}}
+if(!us&&(u.has('t')||/(^|\.)threads\.(com|net)$/.test((function(){try{return new URL(document.referrer).hostname}catch(e){return ''}})()))){var tp=/^\/p\/([a-z0-9-]+)\/?$/.exec(location.pathname);if(tp){us='threads';um='reply';uc=tp[1]}}
 try{rh=document.referrer?new URL(document.referrer).hostname.replace(/^(www|m)\./,''):''}catch(e){}
 // 블로거 글을 네이버로 그대로 옮긴 글(12-23 운영자): 링크에 blogger 표시가 남아도 네이버 블로그·네이버 앱에서 눌렀으면 naver-blog
 if(us==='blogger'&&(rh==='blog.naver.com'||/NAVER\(inapp/i.test(navigator.userAgent)))us='naver-blog';

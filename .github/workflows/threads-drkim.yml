@@ -233,7 +233,12 @@ jobs:
                       if x.get("username") != me.get("username"):
                           rows.append(f"(남) {x.get('id')} → {(x.get('replied_to') or {}).get('id')}"); continue
                       d = call("GET", x["id"], {"fields": "id,hide_status,link_attachment_url,permalink"})
-                      rows.append(f"{x.get('timestamp','')[11:19]} {x['id']} → {(x.get('replied_to') or {}).get('id')} hide={x.get('hide_status')}/{d.get('hide_status')} link={'있음' if 'http' in (x.get('text') or '') else '-'} att={d.get('link_attachment_url','-')} | {(x.get('text') or '')[:30].replace(chr(10), ' ')}")
+                      # 12-24 운영자 "조회는 나오는데 유입이 안되는 듯": 답글마다 조회를 함께 읽어 어디서 멈추는지 본다(못 읽으면 None)
+                      try:
+                          v = {i["name"]: (i.get("values") or [{}])[0].get("value") for i in call("GET", f"{x['id']}/insights", {"metric": "views"}).get("data", [])}.get("views")
+                      except SystemExit:
+                          v = None
+                      rows.append(f"조회{v} {x.get('timestamp','')[11:19]} {x['id']} → {(x.get('replied_to') or {}).get('id')} hide={x.get('hide_status')}/{d.get('hide_status')} link={'있음' if 'http' in (x.get('text') or '') else '-'} att={d.get('link_attachment_url','-')} | {(x.get('text') or '')[:30].replace(chr(10), ' ')}")
                   print(f"::notice title=타래 {pid} ({len(conv)}개)::" + "%0A".join(rows))
               sys.exit(0)
           if mode == "links":
