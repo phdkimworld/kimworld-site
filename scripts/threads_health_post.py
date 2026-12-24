@@ -71,6 +71,22 @@ def pub_retry(text, **kw):
             print(f"::warning::게시 일시 실패 HTTP {e.code} — {wait}초 뒤 다시({i + 1}/3)"); time.sleep(wait)
 
 
+def pub_link(p, prev, image=None):
+    """12-24 운영자 "이거좀 어떻게 해봐"(보리 글: 짧은 주소로도 링크 답글이 타래에서 떨어짐): 접힌 답글에는 늘 링크 미리보기 카드가 붙어 있었다
+    → 대기열에 link_image(static/social/health/…)가 있으면 링크 답글을 그림 글로 올려 카드가 안 붙게 한다. 그림이 없거나 거절되면 글만."""
+    if image and re.search(r"https?://", p):
+        if image.startswith("static/social/health/") and (ROOT / image).exists() and url_ok("https://drkimworld.com/" + image, wait=60):
+            try:
+                return pub(p, reply_to=prev, image=image)
+            except urllib.error.HTTPError as e:
+                if e.code >= 500:  # 이미 올라갔을 수 있음 → 겹쳐 달지 않게 실패로 넘긴다(다음 실행이 이어 단다)
+                    raise
+                print(f"::warning::링크 답글 그림 거절 HTTP {e.code} — 글만 올림")
+        else:
+            print(f"::warning::링크 답글 그림이 열리지 않음 {image} — 글만 올림")
+    return pub_retry(p, reply_to=prev)
+
+
 def preflight(parts, tries=5, wait=60):
     """12-02 운영자 "링크 문제 올리기 전에 사전 점검해": 원글을 올리기 전에 링크가 든 글을 미리 점검한다.
     ① 주소가 열리는지(최대 5분) ② Threads 에 게시하지 않는 컨테이너만 만들어 링크 첨부가 받아들여지는지 — 실패면 1분씩 기다려 다시(최대 5번).
@@ -330,7 +346,7 @@ def main():
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
             # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
-            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); p = short_link(p); url_ok(p); prev = pub_retry(p, reply_to=prev); ids.append(prev)
+            time.sleep(random.uniform(40, 70) if re.search(r"https?://", p) else random.uniform(12, 20)); p = short_link(p); url_ok(p); prev = pub_link(p, prev, x.get("link_image")); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]
         print(f"::error::{x.get('slug')} 게시 중 실패 HTTP {e.code}: {body}"); return 1

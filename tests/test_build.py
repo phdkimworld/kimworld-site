@@ -859,6 +859,12 @@ check(_thp.short_link(_lk + "a-b").endswith("/p/a-b/?t") and _thp.short_link(_lk
 # 12-20 운영자 "마지막에 용량 스펙 정리하라고": 용량 숫자가 글 앞쪽(연구 답글)에 있어도 결말 기준 요약에 용량 줄이 붙는다
 _bw = _thp.split_link("고르신다면 통 뒷면에서 보세요.\nhttps://health.drkimworld.com/p/knee-oa-walk-afraid-boswellia-worry-story/?x", "인도 105명이 150mg을 하루 2번, 90일 동안 먹었습니다.")
 check("보스웰리아 추출물 150mg 하루 2번" in _bw[0], "Threads 결말 기준 요약: 용량 줄 빠지지 않음")
+_pl = []; _sv = (_thp.pub, _thp.pub_retry, _thp.url_ok)
+_thp.pub = lambda p, **k: _pl.append(k.get("image")) or "1"; _thp.pub_retry = lambda p, **k: _pl.append("글만") or "2"; _thp.url_ok = lambda *a, **k: True
+_im = "static/social/health/link-bp-home-high-arm-size-cuff-story.png"
+_thp.pub_link("목록: https://health.drkimworld.com/p/a/?t", "9", _im); _thp.pub_link("본문", "9", _im); _thp.pub_link("https://health.drkimworld.com/p/a/?t", "9", "static/social/health/none.png"); _thp.pub_link("https://health.drkimworld.com/p/a/?t", "9")
+_thp.pub, _thp.pub_retry, _thp.url_ok = _sv
+check(_pl == [_im, "글만", "글만", "글만"], "링크 답글 그림: 그림이 있을 때만 그림 글, 없으면 글만")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
 # 12-18 운영자 "링크?" → "이런 일 없게 해": 이야기 글·리포스트에서 링크를 빼는 갈래가 다시 생기면 실패
 _tps = (SRC / "scripts/threads_health_post.py").read_text(encoding="utf-8"); _tks = (SRC / "scripts/threads_health_kicks.py").read_text(encoding="utf-8")
