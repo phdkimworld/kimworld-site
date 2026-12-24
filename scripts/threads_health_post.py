@@ -35,8 +35,43 @@ def pub(text, reply_to=None, topic=None, image=None, quote=None):
         p["topic_tag"] = topic
     if quote:  # 12-08 인용 게시(옛 원글을 요약 글 아래 붙임)
         p["quote_post_id"] = quote
-    c = call("POST", "me/threads", p); time.sleep(5)
-    return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
+    c = call("POST", "me/threads", p)
+    if not (reply_to and re.search(r"https?://", text)):
+        time.sleep(5); return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
+    # 12-24: 링크 답글은 거절(HTTP 400) 뒤 새로 만들어 올리면 타래에서 떨어졌다(재시도 7편 모두, 한 번에 올라간 15편은 모두 이어짐 — 간격이 아니라 거절이 갈랐다).
+    #   5초 만에 게시하면 링크 준비가 덜 끝날 수 있음 → 20초 넘게 두고 준비 상태를 본 뒤 게시, 그래도 거절되면 새로 만들지 않고 같은 것을 다시 게시
+    ready(c["id"])
+    for i in range(3):
+        try:
+            return call("POST", "me/threads_publish", {"creation_id": c["id"]})["id"]
+        except urllib.error.HTTPError as e:
+            if e.code >= 500 or i == 2:  # 5xx 는 이미 올라갔을 수 있어 여기서 되풀이하지 않는다
+                raise
+            body = e.read().decode("utf-8", "replace")
+            print(f"::warning::링크 답글 게시 단계 거절 HTTP {e.code} {err_code(body)} — 같은 컨테이너로 10초 뒤 다시({i + 1}/2)"); time.sleep(10)
+
+
+def err_code(body):
+    """오류 본문에서 번호와 짧은 설명만(주석은 공개라 원문을 다 남기지 않는다)."""
+    try:
+        e = json.loads(body).get("error", {}); return f"code={e.get('code')} sub={e.get('error_subcode')} {str(e.get('error_user_title') or e.get('message') or '')[:80]}"
+    except ValueError:
+        return "본문 없음"
+
+
+def ready(cid, first=20, step=5, tries=8):
+    """컨테이너가 FINISHED 가 될 때까지(처음 20초, 그 뒤 5초마다, 길어야 1분). 상태를 못 읽으면 그대로 진행."""
+    time.sleep(first); st = ""
+    for i in range(tries):
+        try:
+            st = call("GET", cid, {"fields": "status"}).get("status", "")
+        except urllib.error.HTTPError as e:
+            st = f"HTTP {e.code}"; break
+        if st != "IN_PROGRESS":
+            break
+        time.sleep(step)
+    print(f"::notice::링크 답글 준비 상태 {st or '없음'} · {first + i * step}초")
+    return st
 
 
 def url_ok(text, wait=300):
@@ -59,16 +94,16 @@ def url_ok(text, wait=300):
 
 
 def pub_retry(text, **kw):
-    """링크 첨부 오류·일시 오류(400 subcode 4279047, 5xx)는 10초·30초·90초·3분 뒤(첫 대기 12-24 줄임: 링크 답글이 90초 넘게 늦으면 타래에서 떨어짐) 다시 시도. 그래도 안 되면 예외를 그대로 올림."""
+    """링크 첨부 오류·일시 오류(400 subcode 4279047, 5xx)는 10초·30초·90초·3분 뒤 다시 시도. 그래도 안 되면 예외를 그대로 올림."""
     for i, wait in enumerate((10, 30, 90, 180, None)):
         try:
             return pub(text, **kw)
         except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", "replace")[:300]
+            body = e.read().decode("utf-8", "replace")
             again = e.code >= 500 or "4279047" in body or "link attachment" in body.lower() or '"is_transient":true' in body
             if not again or wait is None:
                 raise urllib.error.HTTPError(e.url, e.code, body, e.hdrs, None)
-            print(f"::warning::게시 일시 실패 HTTP {e.code} — {wait}초 뒤 다시({i + 1}/4)"); time.sleep(wait)
+            print(f"::warning::게시 일시 실패 HTTP {e.code} {err_code(body)} — {wait}초 뒤 다시({i + 1}/4)"); time.sleep(wait)
 
 
 def pub_link(p, prev, image=None):
@@ -96,7 +131,7 @@ def preflight(parts, tries=5, wait=60):
             return False
         for i in range(tries):
             try:
-                call("POST", "me/threads", {"media_type": "TEXT", "text": p})
+                call("POST", "me/threads", {"media_type": "TEXT", "text": short_link(p)})
                 break
             except urllib.error.HTTPError as e:
                 body = e.read().decode("utf-8", "replace")[:300]
@@ -349,8 +384,7 @@ def main():
         prev = done_parts[-1] if done_parts else root; ids = [root] + done_parts
         for p in parts[len(done_parts):]:
             # 12-02: 짧은 간격 연속 자동 답글은 스팸 탐지에 걸리기 쉬움 → 본문 사이 12~20초, 링크 글은 40~70초 뒤
-            # 12-24 답글 29편 실측: 앞 답글과 82초 안에 올라간 링크 답글 22편은 모두 이어짐(조회 유지 71~91%), 90초 넘게 걸린 7편은 모두 떨어짐(0~13%).
-            #   카드·글 길이가 아니라 간격이 갈랐다 → 링크 답글도 본문과 같은 12~20초 뒤에. 주소는 사전 점검에서 이미 열어 봤으니 여기서는 오래 기다리지 않는다.
+            # 12-24: 링크 답글이 떨어지는 까닭은 간격이 아니라 거절 뒤 재시도(위 pub 참고). 링크 답글은 pub 안에서 20초 넘게 준비를 기다린다.
             time.sleep(random.uniform(12, 20)); p = short_link(p); url_ok(p, wait=10); prev = pub_link(p, prev, x.get("link_image")); ids.append(prev)
     except urllib.error.HTTPError as e:
         body = (e.msg if isinstance(e.msg, str) and e.msg.startswith("{") else e.read().decode("utf-8", "replace"))[:300]

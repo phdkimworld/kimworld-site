@@ -869,6 +869,16 @@ _thp.pub_link("목록: https://health.drkimworld.com/p/a/?t", "9", _im); _thp.pu
 _thp.pub, _thp.pub_retry, _thp.url_ok = _sv
 check(_pl == [_im, "글만", "글만", "글만"], "링크 답글 그림: 그림이 있을 때만 그림 글, 없으면 글만")
 check(_thp.split_link("본문\nhttps://link.coupang.com/a/x 쿠팡 파트너스 활동의 일환")[1].startswith("https://link.coupang.com"), "맞춤 페이지가 아닌 링크 글은 그대로")
+# 12-24 링크 답글: 준비가 끝난 뒤 게시하고, 거절되면 새 컨테이너가 아니라 같은 것을 다시 게시
+import io as _io, urllib.error as _ue
+_cl = []; _sv = (_thp.call, _thp.time)
+def _fc(m, path, p):
+    _cl.append(path)
+    if path == "me/threads_publish" and _cl.count(path) == 1: raise _ue.HTTPError("u", 400, "x", None, _io.BytesIO(b'{"error":{"code":24}}'))
+    return {"id": "77", "status": "IN_PROGRESS" if _cl.count("77") == 1 else "FINISHED"}
+_thp.call = _fc; _thp.time = type("T", (), {"sleep": staticmethod(lambda s: None), "time": staticmethod(lambda: 0)})
+_id = _thp.pub("https://health.drkimworld.com/p/a/?t", reply_to="9"); _thp.call, _thp.time = _sv
+check(_id == "77" and _cl == ["me/threads", "77", "77", "me/threads_publish", "me/threads_publish"], "Threads 링크 답글: 준비 확인 뒤 게시, 거절되면 같은 컨테이너로 다시")
 # 12-18 운영자 "링크?" → "이런 일 없게 해": 이야기 글·리포스트에서 링크를 빼는 갈래가 다시 생기면 실패
 _tps = (SRC / "scripts/threads_health_post.py").read_text(encoding="utf-8"); _tks = (SRC / "scripts/threads_health_kicks.py").read_text(encoding="utf-8")
 check('"nolink"' not in _tps and "마지막 글에 제품 모음 링크 없음" in _tps and 'arm = "link"\n' in _tks and '"nolink"' not in _tks.split('arm = "link"')[1][:200],
