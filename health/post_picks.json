@@ -28664,5 +28664,106 @@
    ],
    "not": "훈제|어린이|통조림|후레이크|연어알"
   }
+ },
+ "tg-high-butter-toast-avocado-3wk-story": {
+  "title": "중성지방이 높은데 아침이 버터 바른 빵일 때 · 냉동 아보카도",
+  "point": "논문에서 버터와 단것 자리에 넣은 아보카도입니다. 바로 쓰게 썰어 얼린 것으로 골랐습니다. 논문에서 쓴 제품과는 다릅니다.",
+  "crit": [
+   {
+    "k": "먹는 양",
+    "v": "반 개는 알맹이 90g쯤(논문은 하루 180g쯤)",
+    "rx": ""
+   },
+   {
+    "k": "형태",
+    "v": "썰어서 얼린 것",
+    "rx": "다이스|하프컷|슬라이스|청크"
+   }
+  ],
+  "note": "버터와 잼을 빼고 그 자리에 넣으세요. 아보카도나 라텍스 알레르기가 있으면 드시지 마세요. 콩팥이 안 좋거나 와파린을 드시면 의사와 먼저 상의하세요. 설탕과 소금이 없는지 뒷면에서 확인하세요.",
+  "items": [
+   {
+    "name": "[로켓프레시] 트로피칼마리아 아보카도 다이스 (냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6925320106&itemId=19283073423&vendorItemId=86398011193&traceid=V0-153-25617997a349891b&requestid=20261225075317363044464245&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/I45yxqg5HlzM0gVzI5_MzuQ4HJme3u5E28ngwIMWW_pn34tMe0eweHpm0ztFhNaVekzwlStliAe_zfxaygeIaXHYWOELRqA8gn_0WZzJFtprXvcsXrnjKSm_WT6kMFwE-mbyalqwlCa3JPLu5Onl4L6p6nIt49rHYqgBwchSMgdmsDeYow19fox65MVz0LnUIbH8QioMLPDI69QzQ0dmDIM18jXYyMrzEIQ70WhshSfDl5OdvSPmaiCs5fWWnyOQ9OPUgx89izrzDCkpSALbBgKaVDhEQ_c3sfnHb5AKrQIVXujaz50hF55x7DE2U-ABELUMRfgGyYlrskBoB1X1aDllaEpGNeCJoWDDu1skP-T3EauTbQ9AC7sCY3iNDx1ECmVmTfFqyWJMMWQxc-wK7FhRAdiOWSOIGDxL6jy7CayejBkA8BK26qwrW7Hv_FG3NNw6pZfgM_u09ZxD5I68Y00FcyTio0YpG-Q1upzD_LUXOQtN2DuDekId7q_S9ALlz6FOp9fehV7GMvZxxxIlVE2z8UJExrCHPqEl",
+    "price": 20400,
+    "rocket": true,
+    "src": "search:아보카도 다이스"
+   },
+   {
+    "name": "[로켓프레시] 웰프레쉬 아보카도 (냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9735778762&itemId=29136142071&vendorItemId=96059945749&traceid=V0-153-8ba25e5abb4632fb&requestid=20261208220948207110079609&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/9tAxb4_tf0pKI4L99iCG3Ud1ZdgkIi-ZKmqN_ySOUIFbXinfkFuZ0OblzCv31zXijJqHPVXKhPmQ6iiBvD-F6o25fNeFtJb-4ouovVfPHf6mnsCNXVzc31_JUp0Xcu12FXXv5Hk4GGZ-ah1sMv4vBM16hzAH8Qrw1Rf4i0JdoHIN4aIFhLjCx1avUbX738ua_7y4zsY7QFXkxPn9A8W2Lc-wxSFdIb-F5gl1OvPN9jde8rDcspqWPU_Q4WZ9J7tAO1yh85Ebn4ns_dBybULaTiiOf67QhpVHWJ7DaBt4tWGN2D_5FhWDn3by0ac9AxmlIcnxqmd8jrUA85NEUd1bEbkBpZ1Q8655fJmXigA3IcuDDkx6Ij443EpCkKD0XATBcV02hQ5qzccPGm5fR4Iw7wMaHsMpacTCvudwRVbPrdhXiG63XuIKH0u3IQI64vRbZtdqe--A5r4H4Dy8-oSrWfZvL2_SdlZLm-aac9Zdl7J2lW6l4axqoAbg6D2RTH5_GqrE9T7QIeFr7kjvD0UdaWR34bU=",
+    "price": 4900,
+    "rocket": true,
+    "src": "device:아보카도 하스"
+   },
+   {
+    "name": "[로켓프레시] 이안상사 아보카도다이스 (냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9570525361&itemId=28593568904&vendorItemId=95537390328&traceid=V0-153-773b55c58f343eaa&requestid=20261225075317363044464245&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/CadJYgdrEER_SbmhCSDNBDWFcXylQWRVK_XFK3g3_-vpFfEoia09UzOLNovtIsup2mYomLO5lxdfU3xhkzVZMcCYHudjyAB3N9MFBDsJ9YHumXtg1ccoqL_G34lTaFLUD5iQfVxZc5OY4Aoq8NazVkXktd8IXr9EwLXFBM_UmHmfFkOosjWnp7s3oQz1uGC6iXy8ojfqpJdDrzsPJgL_EaEj2DqFMHJP_Tc7ZbTaXYtph1ZNmesGJRteRraKLAxSyqgVX-sAgznfjG-__eJf8kbeB5Bu2UN579ADdbR5YHlIc1JaYB2508Ziavhnu5b9OBf3YRDosaRvVfIEYjv8DkhPOOiAL3drSo8xqcyc77wnRFqiuOlliwm6UsNoYFSTtdOYGJjKp3PfvaagwSSB9M3wYHsq71Pnj2cuYJ5VJRC6lcprB3MjqUczqM87b4-Y0osq_s5BcM_O0W9wI1xXpOqck34moe1Z-xRVvjWkvjrHvbix6kxkfkfarjzVO4p_FRZUZKRjGkryE3WLhkNy0_Jnpgw-_jQdfQa_xhI=",
+    "price": 19800,
+    "rocket": true,
+    "src": "search:아보카도 다이스"
+   },
+   {
+    "name": "[지퍼팩] 프리미엄 아보카도 다이스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9719283021&itemId=29085021740&vendorItemId=96055860905&traceid=V0-153-fd0f76d6d7108ad7&requestid=20261225075317363044464245&token=31850C%7CGM&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/iGAY2IF1ukWyvWf6iJuTp43Sha34HHNO5olwEvpWLqPmnQ3APRoPJg58jVP4HgF2NQLnKwIht9zpM6fjFFj9i8eGLbGdF8tx-1xIdha4ayYct63YzzdTyFrNsDRFKBeY_KIOfxlb0HaAuLoBdMRjm1h-45FzbG-2YFUFk7iqM-AwHvh3S_USr-SJhDK-MV_CboqMX08pbPMSUp7EdTjuNQbP1csjJ3l2Z-dlt5EbSeGa9BYyYfQ3M6hNyaAgp7JYOnynT-LB8HCsD5KqHXQGfyYbX0AbqeT6imw2sqzcg7L1p6NYFLxYuoaImL9jNNBjuZSBngokA2g86PcWehTkjufh3os-0DSuEE6IylA1mAF3n3DTOtHl-Y1P0BtTWygjcliE-EPABzwqb75_El9N1YW112jRWaKa7rNSVWiLwk8eUVEqo9FWxh5A_f4AYj1vg-pdu2ii7BghquoCrXQu9gMfskKfuqIAnqH-Pyif6fFtVJGyGVDHSa-aGvvlvQ3ORqFswWEPufl2MtQZX7EBqVrcXld9aWBE2vX_pK-Ix0Nedc8yP8DWcdM=",
+    "price": 13500,
+    "rocket": false,
+    "src": "search:아보카도 다이스"
+   },
+   {
+    "name": "냉동 아보카도 다이스 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7645377576&itemId=18356387591&vendorItemId=86349789355&traceid=V0-153-2ef58fca70823383&requestid=20261225075317363044464245&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/ZGFUQNYW6U2wKaN4ZB4XC7OK_W4JICD_bbTx6EIcDKH_pMlBZ1OTq1haG8SGW7PbfI9aCzoF3FrmVsVe56HUrzUQdXP__9qLUP50G_VtT5sp8aNXHfqczdldQGx6hL3dGC7NFRjBV10M73C0e63ePct5H_swKG9OljiySLbkaTU4XxAJKBg5J2fx0gJ_4Gwm3wKK3bIciJ9EK_CTOtCAhsuCMeALAW23QnlZjEoD69P87IosZZuhkiCd0qNsGw3iZvOlEw70eWBM1F5ry6B7sUa8y1foSVcno7VGB8AfZb1aNAgSWHPaBaQsviZkKNdOs-noOF__iP6YRqVkwh9CMOWoZr-pflTpwXBUhi7_pvrkcLOhNLKSWi6PnnRcIMhz0GcKwLZ2C7SpQOa2_4m-MNeSUoYG4k2DvUjB0Bg0D-HGXxezubKcM-TfnGttz1SzKgv28SwmrQpS-k9JSxCN8KxI-UORVcLgWL5wkOJlh-dyOskcdBQtc1Y0VDNZwfUtutykq4tfyJy92q-G80hOWbnsIkDSyfjZEjGLM88gC5Uwp-R3Q4cO9Q9n1olbMl34wR1c",
+    "price": 8120,
+    "rocket": false,
+    "src": "search:아보카도 다이스"
+   },
+   {
+    "name": "냉동 아보카도 하프컷, 2개, 1kg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7865350661&itemId=21472958066&vendorItemId=96150819877&traceid=V0-153-9d5151beb95d59ea&clickBeacon=ceba0be0-ffec-11f1-bc47-c52d73f520c5%7E3&requestid=20261225075317053015778535&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/7NPu6_paRQ98csnc7AYAYyp78uevUyicwRxh_YOYRTaAlaE41HmFwYWBL2BJhXuatstls-xWP4Ird_3-RV3eLBw-KFioUe9djOZ9oyia2kYJ9wchX3UNzk70DprQuZeFBlBdn-gFBdEdItxO6hxlPe2ulHbhVlV_Am-AmHRchhF4LRiID63aFyZy9FKVSljT2O_RuA9nN04BwO6aE1MX4VKH3Qn0lSAHu4gOhm4DsPFLQvDoyQg4w7T4J3HbPJt9Q571_khOgg1LBoMiF5me9eYVsbMtFF8X92SXPGu_JveQFyTWlELlHs5RogpQVAdIY2cFNm-LjBAaL6s5AVaBwizt9Au0Haez0ui2mCuO4LY8vvNcsMfp8jhTKxmEu4i_tUjyMf6S2U3KX1wvy7ZVjPgpSslL7FjHuNJ_ZW8qddraYovmnPJ52Y5hjWIRlGv5SnIUPCTdxukqTqbjgUlJqBYgOoxncLyKShGXtCWyaORh5r2jnpYejWhhOZjLyDmmVGYgaM4BXHWOG0Iem57e4mLENscNNZs-iejkGQfYG1OoXUM0oSqZTpfm",
+    "price": 21220,
+    "rocket": false,
+    "src": "search:냉동 아보카도"
+   },
+   {
+    "name": "[개별급속동결] 간편하게 손질한 아보카도 슬라이스, 2개, 500g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8686192168&itemId=25216346291&vendorItemId=92212791139&traceid=V0-153-3d22e66db108ebe5&clickBeacon=ceba0be0-ffec-11f1-baa7-305d6889272b%7E3&requestid=20261225075317053015778535&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/eVfjFsv_O-F9XzwGeQhzMQVGiQ-cL9oghLHJh8zBaeFG1wZFDgMg8pTAwBv9OZeqmmVhczi0JZiPVTHYGtA32YTES3yuG3v0ymy-LYzKFdYnIjKeykx7thtWLtp8VOV6TsZ3ctdp1QBLzczl2aUDWcb2Iio5ER_qmP_4HFzfb_a9trohnv9qUnmSPunhAIHn8nF1x4JNnFvYW0gv0XGp0yjcfBQGLY9ykoohASzmPWoiaD8NGjDE1SevxyDFOfQ3ZEq74OHBV-5_o9m_dRkGoJ9hx-X90hEbtGjwvwXMzJHGiJlqsWooUPachpy9Mt47zqmn5q5tSCwNfCXnymRliotJDCMylR7c-bQFYw-LlING9Mz3MqOE04fuLHPI-CII3lxLa7xxEOh4e9DsoM7pUUkyj4n77ZDMhiYOi_CeBDFWeIK5Bl4v3shb1WE5rpzCDhHdeiVZ19pMjY-mk4IAaQeM_BcfzVbuji_PEKZvd7WPIUaoESoQ0FSGhLD7-OMfXakKk7_VjGaWP0TIZ4eIaggdd4VYhWnpRuQnBBha2Q==",
+    "price": 17900,
+    "rocket": false,
+    "src": "search:냉동 아보카도"
+   },
+   {
+    "name": "[로켓프레시] 딜라잇가든 페루산 아보카도 다이스드 (냉동)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9391270941&itemId=27888811445&vendorItemId=94847803368&traceid=V0-153-7f359ccd57ea5e5f&requestid=20261225075317363044464245&token=31850C%7CGM&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/agrt288JpNQvTRR2aqLm3yytuSY8ywa40CiwFdCEY_sBFgkIyqSnfAQZDl4zm0irt6qCoZJG3MsxRA428YbF74yyKxSLD6IQo7_AIo_LKytOhJbS3a7acmjLV-bBzPIhz2SG9IOTWq2c1iKeXFopf09ia1fyhBDF_p74gq1ChPjKu3kXbeEXVV8SeX0WthABKK9fYDP_l3m_YHLMexooZcm4N7mmeJu4nsUW8EsrbH5CjizvHM4qJvDjW7bRCTwwen6FemJwWhG12k0P-jYdgU9-oN_6OtxBFhQ7X_lcmnhtYe5F067CFeZXrRezJFStI4Zx2GHG7FJdiRrzQtFw3rN2jUZtOyetEHUZlM_5U_TBykWYYq273U7enjY4mqpB_2RYKd1dlzSAWCIs13rg58_cQh5rL68AhhtKntm6g8jzK-MQ51ngU9vu6nBpdbgHvoRlZMsL_ifda5ut_FM0j5WFlmeiqRBF7H441SgzCWaim5FcY5K8D9HdLOqYP5gjIKejwbAXVBT1mGEQ74r5eQ==",
+    "price": 6150,
+    "rocket": true,
+    "src": "search:아보카도 다이스"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "버터 자리에",
+   "아보카도 반 개"
+  ],
+  "rule": {
+   "queries": [
+    "냉동 아보카도 다이스"
+   ],
+   "all": [
+    "아보카도"
+   ],
+   "any": [
+    "냉동|다이스|하프컷|슬라이스|청크"
+   ],
+   "not": "퓨레|오일|생과|버터|피스타치오|스무디|과카몰리|소스"
+  }
  }
 }
