@@ -28101,5 +28101,89 @@
    "any": [],
    "not": "맛병아리콩|구운|삶은|찐|간식|통조림|캔|칙피스|렌틸|날아라"
   }
+ },
+ "bp-border-three-kiwi-8wk-story": {
+  "title": "혈압이 경계일 때 · 개수 보고 고르는 키위",
+  "point": "하루 3개면 일주일에 21개. 무게만 보지 말고 상자에 든 개수로 고릅니다.",
+  "crit": [
+   {
+    "k": "하루 양",
+    "v": "3개씩 8주(연구 기준)",
+    "rx": ""
+   },
+   {
+    "k": "상자에 든 개수",
+    "v": "일주일 21개",
+    "rx": "(4\\d|3\\d|2[12])\\s*(과|개입)|19~22과"
+   }
+  ],
+  "note": "신장병이 있거나 '사르탄'·'프릴'로 끝나는 혈압약, 스피로노락톤을 드시면 칼륨이 쌓일 수 있으니 의사와 먼저 상의하세요. 와파린을 드시면 먹는 양을 갑자기 바꾸지 말고 먼저 상의하세요. 키위 알레르기가 있으면 드시지 마세요.",
+  "items": [
+   {
+    "name": "국산 보성 그린키위 참다래 2kg, 1개, 2kg (대 19~22과)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9855454850&itemId=29518851049&vendorItemId=96425673084&traceid=V0-153-f143fe7d54849878&clickBeacon=4ae1ea70-ff67-11f1-b589-c8682bde68c1%7E3&requestid=20261224155732737129922277&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/z46u3WTDpmvHXZSSz_zC50HL4_HaqpbfuW2AX7e--7k543-9DHWRCE-zG9UB4mMaCNZPNdiC7mxNkb3X-HR31onf4Zc8Rd4d8z-PBM5uMRV8BqWdYUOiv1q-CP1sSa2aRF8O1lcqvhDRYoYG18HiYVCTmPlF4nSFZ0SZvJTOMuqiL-c1mMJH6nqSpGUcI29NnpstOfu1uhvcEnMHwkPRDJueiljqLE7CilJbcws-tqcyDtOxGMBG2JwTz0pSUFq4fnzl7142Hxc3vg_CePCoO_TfIAYTePrmOJGa0Pr22yyUwhVZr3l7s6uj_P31k96jn-DWJ9B4KJXIpjEJGHn5QoPzBrKbyk8MWIc2SyK9LjYf1R8Cp3AMQSMD7cqInZ_JpkcY3B8wN4g186Aan5WaZWCt1aenbrnWHrMExalKvmJHwTxzkHfuBtxwyYPQC_-StMtuOTsdvT45u5VzYgiWYVC_UKG2mMf9C8uU5oV33LsfBGZNH0M2spHTV12MqcItWx_Ka9_l7vNNvT0jBpfz9s4FwrfIFhC_w0W-7yVrweo=",
+    "price": 19900,
+    "rocket": false,
+    "src": "search:그린키위 30과"
+   },
+   {
+    "name": "[해풍]국산 그린키위 참다래 2kg 3kg 5kg, 1박스, 중과 2kg (22과 내외)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9873189510&itemId=29577864763&vendorItemId=94235460393&traceid=V0-153-4b15fb037d49451b&clickBeacon=4ae1ea70-ff67-11f1-a704-d8ba8e35d08f%7E3&requestid=20261224155732737129922277&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/RluTDeRAPjNdZXviRvKXdYcqZlXoZNvjga9EKdcQyo5T5WqriYHvy-Et06yBQmem1Ddn3fWwGZe1bx51SrVA7juttZbbhzQIYNmSBoy_kehdEPyfS0Y7wLc1UpKLkIAb7Ty8Jz9aT1ZAX_w7xoOhEfZLOQ4oHYg09cb8EYydyPKo92PcjjlekbUYl8dVtLAtkHeeJayjaa3IIjQK-Uw7nlqTbAlXymIp5YSs9-O-WDyyQSxwZU_wnG0l7IqMiXNetRLhyEbxbSkeZculECZoWFfAJ7AuC7ftVNj8bYyyARbNZMmGJmzoFUhJu7oimXkIypu37JXugCECUsAnow7QOdzvQR3hDr6e4cwgCLnNCNA5gOPZDmMamw7V5TvFOMfpi0rgjGxgH0Qm18y5hs5u24euilzUuUNOdvVfjoCwPWT6dmKjOmFGdp5wNrebKNlqa163mghCONMGaqw7iUjiKK3zqUAAvI2fnOSpfmY-oYGkCo4ktxwnxZb4W7sewbApRqrK7bNlqJYDrTK1ZvkxNzEmRTDEOq7eit6d8xcecw==",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:그린키위 30과"
+   },
+   {
+    "name": "국내산 그린키위 농장직송 신선과일, 1박스, 중과 2kg (22과 내외)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9875732586&itemId=29587279415&vendorItemId=96491317527&traceid=V0-153-e1567d844cf88025&clickBeacon=42169c90-ff0a-11f1-9ddc-28e1c306e24a%7E3&requestid=20261224045134818058069154&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/5wUmYRc9rwveAso05xPeg862373IPaqCKwkYFHvV4icoHvhXcc77aQvdJ7VxuvRZ8UvXil2EWMWRkZ5tXvRJ2SoZs4SblQLNt1naf04pur_Sri_dmDm4LDlPRehO08D2XV-S7I8zNBON42uP3HBIIATSt1PC4k-zxH9J3m1vXbyB1qom9HLGEeyqlx2L_WVWIYRuU6gTm0e0rV_Lq8B4_mtbAphZR8fQD3rxs7qdYFRRQM7fBi31o0PPuU9OhaqKyw9Mq4v7Uvclv2NkP_AIMPu8yWeguPBWkmEbFkjd0_myL7-EK_aiusKS7UqGDD4wYp7dtcDdzBbLz-f4-OkHmz9pfvObOeukQbjrKzn-T6hQ9HAxoMC2SFmnkFSiv_1UVRiISNuIkMRf4SqWNQVwjt6ac8l5-RjdTMUNpUWCo00v80JsfaNZf2RgKmDA4YrraFV_k4w0yDVHE0x3J50g4ONGmY6rVVJVuwPpVOFXd1CddQyB6rpgSSnErx_sw0LmKP9YLbilMzm5mUguph-_cJ1pDfTCg7JwA6B_6hbzaQ==",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:그린키위"
+   },
+   {
+    "name": "뉴질랜드 제스프리 그린키위 중과 40과 (개당 80g 내외)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9880164514&itemId=29601775900&vendorItemId=96505008147&traceid=V0-153-225a816b41153899&requestid=20261224045135204015775166&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/Lizu3qZftWneDisTLlYsQaGxsyJndkEbM-oJEUQbre-9G2wUpO_nwAfXtV3t2WfOdqknrULl1DAiUBpMRVNcod_flM7X9JaSnK6lxxgUR1kk1dJxtd9DSohZHPgy5Q7QW9bVYgM_KzZTFLZm6PvPRJ10kFTv5jKtWTdwUowuQh0NtATA0XNJOWEflGcez0SSTyLz__XpNNPClhPQWsiI5Ufvwq6k8OByCr8DEkpbi5uahOdmjW2wErcoSMlq5pPy5i7UjyB4vLYycge11pP-W8aLjRI8TcngAEkxXPOfbbNzIKmFnd5EdMb2-9pT8_CTqwL7cGGVljP9U3C2T5SlBmYvfvvLgs81_htKoLgQuRKqQySh4VJqj1G0vIN_yMGjJm-hLt6mibq_B-t5vABv_yC7kauaerqZB9wO0I-pwlACxQ6TyBQYbZLjYztLNGiFCRUdgC4TDPIL1g1T0pT2QV4-BAxk2kx4STVksMPsFVNFLBHZIZGStNKCDKB467DtFnruD6u5Tf_A61uJetgJPmnZFfQYlkat5BVfH3u5RRK1Mb04eLovtCkg",
+    "price": 24900,
+    "rocket": false,
+    "src": "search:제스프리 그린키위"
+   },
+   {
+    "name": "[자연농법]국산 그린키위 참다래 2kg 3kg 5kg, 1박스, 중과 2kg (22과 내외)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9873190957&itemId=29577870471&vendorItemId=94453890812&traceid=V0-153-854da02813fd95ba&clickBeacon=49fbd030-ff67-11f1-a041-22364e3015ea%7E3&requestid=20261224155731239262813516&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/IcH_v3c6HDlM2imzIbRfls6Ja-NUkHAPJVTEWhpZZZ4XNBX5iN2NcS_zkhUWMXDJ_-QyLA_hBBb0vZ8tDp1gUvpYz0L81mGqg8p145YEOyrdGN__sO__GjWR8A_m3srRr6ejliQFB85dhkVjZ2nm3wA8oDZiwkIPqimTy46_6xo6ryJ3whCf3a0tyUVQIJ5naUKWi92Dd5jL6g_2bOTCmhT7fOQaBY7nfUhCrMU_BfPQRuZZD154n0v0ZQwniRxgz2d5XVl53X3_vQOSpbbelW4OOEq-uDHpM24Toiz0DDo8LkhQUpxXFaABW0DY1yC173NWeGglFkCt8Gh8kgCr968BVe69I-eWrr-lOyyxM2FRPVmrmVChvRpg12acm3LMZvDJMSumuKjdbcvlgG8_vrwQl01P-6frnJuTq02ysRxnchrL49c5OGS6y0BY7YAeaACK2UbpkXOhHgJVV3Rrav3DG1lHH2IZ1gKWTusYf6AbrNWPkKzVotyWzeeqZjTotpkVsLa4r1slFgaZTZRElCANr_IRaliWdhEmGWmCgL8A",
+    "price": 16900,
+    "rocket": false,
+    "src": "search:키위 30개입"
+   },
+   {
+    "name": "뉴질랜드 제스프리 그린키위 중과 40과 (개당 80g 내외), 1개, 3.2kg (40개입)",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9880164514&itemId=29601775900&vendorItemId=96505008147&traceid=V0-153-225a816b41153899&clickBeacon=4a3ad500-ff67-11f1-8547-3136ce8f338f%7E3&requestid=20261224155731621204057946&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/_HpGE_9kqlxdz_Mr_G9q1WKzkaFdHtUbqF_nrWQBpi4xm0jnCl73E9RJlfKuu6tDd2C1lVbhzVymTi6qfP2M-uKghVbVDgrUrtTh2uLoggzu-93T-JS9m8ySU5C-ntTIRgbTbQkE4Tvm_aZMoOMzvVBHwEf-4xbuGwl7FN-6wn6K0b0kpMkRy5UpS0CtIdrC3JG6WwJZLSRkk8f4VQpn6ZvGZFVROxR9rum7G8JTbMJE86Rv3MG8vqcsIR77hZeD6-1MZ3u4BFiwbxaTKjz3VZGqmDCcQGWIZ50VwJq8z8dtf53O7IRitIN4ccsROSLNhtaEJtUSEYmSOSR_6egQx6M-ur7m-eyposIejzHSBOuUYPxJM0Y8axXo7wZB71GCBg0jGZZEftixCzOFg9iA_jZh0OviXuIaunW-fCH9slsFFKxCsV_pOYXtJt4lSxOGLbXFEXNqc9ARXo9ZjnbPWEadtWeD1tCsJ809nOhbZgsfVcqeauHjq_qeRpAyuNa9N5Gi8EVm8SMHC1mYJlraociAvJDqEuJcXzdIivlERUU=",
+    "price": 24900,
+    "rocket": false,
+    "src": "search:제스프리 키위 개입"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "키위",
+   "하루 3개"
+  ],
+  "rule": {
+   "queries": [
+    "그린키위 30과"
+   ],
+   "all": [
+    "키위.*(4\\d|3\\d|2[12])\\s*(과|개입)"
+   ],
+   "any": [],
+   "not": "골드|주스용|당뇨|스테비아"
+  },
+  "link_name": "키위 상자 5개"
  }
 }

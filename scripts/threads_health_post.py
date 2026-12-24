@@ -59,8 +59,8 @@ def url_ok(text, wait=300):
 
 
 def pub_retry(text, **kw):
-    """링크 첨부 오류·일시 오류(400 subcode 4279047, 5xx)는 30초·90초·3분 뒤 다시 시도. 그래도 안 되면 예외를 그대로 올림."""
-    for i, wait in enumerate((30, 90, 180, None)):
+    """링크 첨부 오류·일시 오류(400 subcode 4279047, 5xx)는 10초·30초·90초·3분 뒤(첫 대기 12-24 줄임: 링크 답글이 90초 넘게 늦으면 타래에서 떨어짐) 다시 시도. 그래도 안 되면 예외를 그대로 올림."""
+    for i, wait in enumerate((10, 30, 90, 180, None)):
         try:
             return pub(text, **kw)
         except urllib.error.HTTPError as e:
@@ -68,7 +68,7 @@ def pub_retry(text, **kw):
             again = e.code >= 500 or "4279047" in body or "link attachment" in body.lower() or '"is_transient":true' in body
             if not again or wait is None:
                 raise urllib.error.HTTPError(e.url, e.code, body, e.hdrs, None)
-            print(f"::warning::게시 일시 실패 HTTP {e.code} — {wait}초 뒤 다시({i + 1}/3)"); time.sleep(wait)
+            print(f"::warning::게시 일시 실패 HTTP {e.code} — {wait}초 뒤 다시({i + 1}/4)"); time.sleep(wait)
 
 
 def pub_link(p, prev, image=None):
