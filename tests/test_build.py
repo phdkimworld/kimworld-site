@@ -853,9 +853,9 @@ _sl = next(k for k, v in _pp.items() if v.get("crit"))
 _sp = _thp.split_link("그래서 통 뒷면에서 보세요.\n이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: https://health.drkimworld.com/p/" + _sl + "/?utm_source=threads&utm_campaign=x")
 check(len(_sp) == 2 and "https://" not in _sp[0] and _pp[_sl]["crit"][0]["v"] in _sp[0] and "위 기준으로 체크한 제품 목록:" in _sp[1] and _sp[1].rstrip().endswith("utm_campaign=x") and len(_sp[1]) <= 200 and "\n" not in _sp[1].split("https://")[0],
       "Threads 링크 글: 기준 요약은 결말 본문 끝, 링크 글은 짧게(긴 링크 글은 댓글로 접힘)")
-_sk = next(((k, v) for k, v in _pp.items() if v.get("kind")), None)
-check(_sk is None or _thp.crit_link("https://health.drkimworld.com/p/" + _sk[0] + "/?t")[1].startswith(f"{_sk[1]['kind']}가 위 기준에 맞는지 표시해 두었습니다: https://"),
-      "Threads 링크 답글: kind 가 있으면 제품 이름·개수로 안내(12-24 시험)")
+_sk = next(((k, v) for k, v in _pp.items() if v.get("link_name")), None)
+check(_sk is None or _thp.crit_link("https://health.drkimworld.com/p/" + _sk[0] + "/?t")[1].startswith(f"{_sk[1]['link_name']}가 위 기준에 맞는지 표시해 두었습니다: https://"),
+      "Threads 링크 답글: link_name 이 있으면 제품 이름·개수로 안내(12-24 시험)")
 _lk = "위 기준으로 체크한 제품 목록: https://health.drkimworld.com/p/a-b/?utm_source=threads&utm_medium=reply&utm_campaign="
 check(_thp.short_link(_lk + "a-b").endswith("/p/a-b/?t") and _thp.short_link(_lk + "a-b-c") == _lk + "a-b-c" and _thp.short_link(_lk + "a-b&utm_content=r1") == _lk + "a-b&utm_content=r1",
       "Threads 링크 답글: 올릴 때 주소를 /p/<글>/?t 로 줄임(다른 캠페인은 그대로)")
