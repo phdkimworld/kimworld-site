@@ -28286,5 +28286,107 @@
   },
   "kind": "tool",
   "kw": "안정화"
+ },
+ "coffee-ldl-paper-filter-24wk-story": {
+  "title": "커피는 마시고 싶은데 LDL이 높을 때 · 커피 종이 필터",
+  "point": "연구에서 LDL이 더 낮았던 쪽처럼 커피를 거르는 종이 필터만 골랐습니다. 연구에서 쓴 제품과는 다릅니다.",
+  "crit": [
+   {
+    "k": "재질",
+    "v": "종이(펄프)",
+    "rx": "종이|여과지|커피 ?필터"
+   },
+   {
+    "k": "크기",
+    "v": "02는 보통 4잔까지(드리퍼와 같은 모양)",
+    "rx": "(?<![0-9])(?:1?02)(?![0-9])|[1-3]~[45]인용"
+   }
+  ],
+  "note": "종이로 거른 커피도 많이 마시면 총콜레스테롤이 오른 연구가 있습니다. 커피를 더 드시라는 뜻은 아닙니다. LDL이나 간 수치가 높거나 약을 드시면 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "빈플러스 V형 커피 필터 1~4인용",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8214817079&itemId=23593607342&vendorItemId=90619475259&traceid=V0-153-81f9f2521d3e91f6&requestid=20261224205330817051146788&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/b0xQutbMQBwYkB0Nb9OwAiEl8Onxw8G3rSi-fz-k29isspHg8nNxYUslgtbJK1aiNPdt2xKJ6Hw7Uyk018Sl9MuUYcJPaK6nYZQ4BxX1VTUbTrw71pTdmGFH0qdEO_BTwJouu7ppMvlFUBD8apC_Q1t3oNT0CRf21DrdKcwj831Z9OE6rFNaEx4wkRyXlovHiJ_wU6cRBP2MqXkdwQtEe8XwKZsXFc2LZghf8H7PEcCha8UC6zqIDD_zdS0QLGknLvlAypyPWwYJ75iFmh9o7BNfLrV1ZpDDyzm_ng2D_r1rV-kqcXuJwMzdEH1fWsiqNwaGMNtpXSgdMA6MnH8tqBs3Ud-OmdQL2yuAvpUK7mC2ByC97omwpD5wa9vPdyjvPtQ6Z5iWFJOTM6YZ3VBGHOpxK9D65mjK-1p9mgB7nD45U6FAI1331CUKog617xMwsJRD53tqa9i43ELfSiXZJLhzoC6wqpLAFhd-0ItVtXRkgjeMrsenkUaqeL9pvVknruP2EbbcE4W37iAGpet7OaKNrNkg_NBYFNg=",
+    "price": 3200,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   },
+   {
+    "name": "칼리타 커피샵 커피필터 102 화이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1879704&itemId=21401436927&vendorItemId=89610532346&traceid=V0-153-15cc5fecaa1ecc17&requestid=20261224205331949129530053&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/VjLUxBt_hSBKtHygVulNrxqFMeWAcUqMt602_qPrDRCXdXLOo8SYToykGwwNHHgdEKESopBqeGrQ0K-mNvghiJpWS0ehjVMW1o2QAakLG2yBlH3UEO0GH5dLmqD_zpMQ0B1OlDybXCapmq-eM9bpJ0YulEJ4xW-FE_96W_H28_R1BkxvSgeo4ZCn9v5LzwtF0OfZ8YVfqMcjOIf_q1nbjUFFP7BjyOs482VNYOSUaAtVnEqJJ1K9cfWDcf2BxC2L4GgMQ4LqP0TslIPINkKZnXlVrrKjgqw90iZHhjWJlpcGCMzkA-H3zRuEydMP2ulcZ7is_FL2fWmvfwOZ-nU6tP1Ld31DL3ZMz2ZMZd6p4xK6OT0YITos_xY4xCehcn-zp5Fd2q-IzQo20donubR_om8MjNxJGq9lsF1Zin7O1vRQLtOrGpmGc2QuvuXBo4Cc_RqtV9EBrkzjjTVk81QABRJNapihSv9mGUc-1lhik5SsIvbvJV0QuUVQqVk3-EdW7Oa99BkYNEyZZJ0tra1rtEQeR-8vIbNW",
+    "price": 3820,
+    "rocket": true,
+    "src": "search:칼리타 종이필터"
+   },
+   {
+    "name": "하리오 V60 종이필터 02 화이트 VCF-02-100W",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8409997318&itemId=24316014768&vendorItemId=3000191132&traceid=V0-153-3ca002e0ad43cd80&requestid=20261224205330817051146788&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/UBXYBi_69NA_7ar6UG4JoTdqie-P1faObzJ6a9d5fo3EtIC92zA1olKav--Iu_MCdum51R-5_90C9cG-dd5T_EdBtNpyGi2ixVUwqZ6SlXR_EkazO4IM6CP3uroNMAWWWt3nuQN0I9I_qH1d-M3ourjy8xRVGRWxkHrGK7dfQ0XVLuUhINqJuAO0BJyJj4d2gjR7haFJ8B1KPftbpiwzVZ3JKA9UT3QCkubhQ1439egXhSYjih4x4D9XyWtNsxC_6xVfqOFllvDUee2BBN1KSilVV01ND9KQ-d4XuoTPXOgBDf-8zLmszpYZlAhzQXAIL08L1obnseCo1w7zh21uthF04bT5QTJiP1-QJLXZagDkh5j2veTyDcZyeuX1xInBl-GEACcIoDqsEso2N8LKxJ3H36n0oM8VqwhDeVP9cw6I0cPl4H6Lj9C_CovnmksGlvyt7JYeJwiia3uk8CkgYJNINox0hk1p41919jWCPQXzq9FL9GwK_nZa5lwc9K_XOZXf6ltnlmuubj1CNd0PXB3fuybl77E-DY2SLrjOFqQUeZydSnU5S-E=",
+    "price": 3970,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   },
+   {
+    "name": "칼리타 커피 필터102(FP) 여과지",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1879700&itemId=8311228&vendorItemId=3009683892&traceid=V0-153-df15abbaf90cf243&requestid=20261224205331949129530053&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/cI35phJ2MNYBzFZ0cKwD7ZCHGCiw7L_a_B_64CJrdKG6TMjArQ8FTCkOHVrLHEdHGPQQuz3ih_Hz4AQ-rIQDdYHrTWYfBcdpZD5iEyLMhRYwLVn9Gi9bKMTzj2IUHlFgomh7GP4RrmcRhl4c4OpvylDHsYttyfzkogUUVVZIBkeaIRGAa1idjycdv3sHGkpqsUmrvaFWyz7HOwzaXNVZq_R4hCGSmw1F2x_vmtEbEbOFqXfE9w0FCS5UBSOTsR1Q9HCfW5mrKVP3pOaGxgkoYDGOUGxQErLuzX9kfC2AS6Y9vc9LkJqnByiqN7TuA2Y3w0e7vO_4IIZWq3V4pPy4CWoo9pE21cfPX4YTeFp7S9c_YH8PhCNWP-sFof3Y03jDNdJxQQzhXbGeVe8FMc7M0tp6-8FwX3tkm4kK6NMRrlLX-Ab9kAmUoBz3XkB9sAYjk_OrGTXqBCW0wSqmI7q7rRUZCbL9FcxVWGJwD6ro2J7bCWFjiV5_8QtVxi0VTLUFtIfAGbEkeRQ8EWLjhVEyAbHPOscIje439hfoQ84dlZpj0qx67Z8cGw==",
+    "price": 3460,
+    "rocket": true,
+    "src": "search:칼리타 종이필터"
+   },
+   {
+    "name": "하리오 V60 종이필터 브라운 VCF-02-100M",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=32790580&itemId=25106610048&vendorItemId=3250864657&traceid=V0-153-68d65c34d6b95a3d&requestid=20261224205330817051146788&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/herAFenI1oFyOO1khSV2bTQSxAmEIOcKdlJQPbY8OC4jOaspZG9iScPG0iAFegcU8Ss7ttYoT4hV5s1vQuQE0CgG7WYK3qQcZjJC-cV3e6txeZAcfdqGlKKtCw0oHZWM9LcOjOf7lTfFgfkNyGeCPeysI9ECoJP1kBBpq3pi60a7c6AAj1gnI7xlU92KmKGwmpNbTQQwBzI5xr8iTbUeYmJm3mzZ3TRcfimR10oxWz92mc6TyafTooSWOIxNuO7ksKytRPhKqtD6hpkGZBO9mmbJvtb6Z5K1ZIX0y3_wy5gpaiohoTfY3b5bpdjYqVI-b7PoUfdLAKP2F0ZKnEWs25DW0jPy_iXx19rucaozbgZvE347Iu4kVP6rz2JnXn2B_owzP8pvbMa38fjQME1YXwtKrzvTmeO2Q6Asdlhp7EIoiS21eCHzSFa2-rzG92QO_36AvcAGqZ6d8ly_2TLGZO46AK801u4t255xmIWxKsogY3oduphl3Yn7vj3pBVQXX3C0akAdqhe8wTRa0crFmqeS9y1pIIY=",
+    "price": 3970,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   },
+   {
+    "name": "칼리타 커피필터 FP102 화이트 2~4인용",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1879700&itemId=32479590&vendorItemId=3048102023&traceid=V0-153-df15abbaf90cf243&requestid=20261224205331949129530053&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/yKeGhVi-dkMIavR-yG-2K57VaEMTcUh-B3Xuj8Kd66hXdGkwikUBt2G3ThCJeK_Xi3Go9pBpfSa4L6iMF6AntSzaXtslr3_bVnW-zdWbOPJUiwnFFKX8Xv5_y90B58Et3Hi4_rACc2FD-6N_BrWgOtgf3T0SI0VBhRBRec1VuxN8fsagEO3uYbrrfKGHz9XpB9cCFh9T3Lq74wOsnwQRlcBBu884y2YxkVB66itf2JXwv2ujDSfYOwWe_TwsatXXUfI4SyBSFlXTi1MA1qGxgb7qgn9YhSohgIjq_YdsbRJRCM6UJrzELHUWiy1Sy9r74Osct_zJamNaPEMZQ_zMLr2fAhPkvK2wl8A_Cbnw9-aOBEMhJX4-HTIbSPslHFllpas4MrueiLXKS_JAW7TEH3XsECHbrYpIeBw_nfYCY7ou7YuYY1kze3VzDvH7HiPlkMN-ifSWyWiEqSYuZe_YDnGgXJtfMS1rRaSm6QJLzzQG1xvaAd1lwtvUM3kjc-vWKiP39RdQp6mMqnvB1JBZ8QwBaSfbe3I4_FKIlQ765BKZWqzPuEVpNA==",
+    "price": 6420,
+    "rocket": true,
+    "src": "search:칼리타 종이필터"
+   },
+   {
+    "name": "코맥 커피여과지 2Y",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7077808046&itemId=17597601279&vendorItemId=3067096910&traceid=V0-153-461aa77116b3deec&requestid=20261224205330817051146788&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/9-YB2aSWLO-Nf_-293soEUX46o2K9fBW577X3ULX__MB9hIA20ChuugNE4UjoUcMbcM9vnR0E36wS3V3fUo6-ZC2gHOfwTVsGOdtQsJpWTf5xocqpJUmKQrxLle9HzwJtzlnw5OZZdzX7RBDlDSI8gzfEE8syr37HrRolP2KD0vJBZEX4_9CVWAuOOUEYXaYub0oB7D1KJLcF-sSG_eZx__9D144sfucg9x95eXVRNsog1Bn6ter_R32C2YaxC5DUhvtB1_qYptoVMe6iSOhfoEn8FWzvMsOukF0QJQIj4WVgdo1X2AXFzNK_isx7Ee2IQSdDK2-nn8FTMZDMc9SbUqtOHGLISR9fDFTUsmo8Dtz3eoCxmqFbqeM8jUgAbxmLq7zng479fA-XwJUVDEnhELf4seUgDZT3sdYKH4RuCccVLbnVvhxyEJ9DAruf5rQdzwni7XipnwGtDVdtQQh5_5xcx55x0-EqIC1nAyvzu0GWpVDRHWh4tJXDNqKHisuVdKInIDRGvtH20g6EQc0ExGwN501ciKS2EzHBw==",
+    "price": 8260,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   },
+   {
+    "name": "웰브루 커피여과지 2~5인용",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=565030&itemId=24414504996&vendorItemId=78415414464&traceid=V0-153-10f4e46816f9de6d&requestid=20261224205332346274821195&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/nm-S0l8lz-PdSxdKnpRSTwu5AFIWzHa9Tm2dupRBXZnpGlIa3cl70c8zUd8AT9AyoQ-8wanf9SGS7FOW1flPzuxS9iOa7R-ZKcv2O2n-JnuJv8kUTew1BBGtwVMb5NFeJBsvNt-013kW38Pn8kSncaADu8b5NRfRxHE8QPlSeZuik25Pjfq_-TZ8G1Ge31JTOQ9vZBCkxGD2skcReAhIX0jQ-C6MKb-x6qtqPtbZiu8gdAUq0b2gXF2bYiqlIcfObUidcBdOqmJ_5eQYm_CJtXcwB2saBmRk3KHKzmXJVIJblu4_pZWNdSIUdSF50Hk7KI70BfwMZMYWrUyUarzj4yTMAp7X49EMyO1krpv4nWIEbBJmmvLTN3tNnUbI7biuieyS2whlRUW081thWsZdQ1GcbcvwPa0xA0x8YuDXVHoX9T9qKai6fu0uCLC7zS5cCKMDYhst4nm0rTgSpxuWP4RaYDjQcYr4VF4OVQs31lWlvsx2DHRg-WUsMyyIbRst5MylVqJO4hm2xWTEdnw0H2F0aG0jUGy3Ma5cucZNN4Mh8ItQsRz8DQ==",
+    "price": 6000,
+    "rocket": false,
+    "src": "search:핸드드립 여과지 천연펄프"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "종이 필터",
+   "LDL 비교"
+  ],
+  "rule": {
+   "queries": [
+    "커피 종이필터"
+   ],
+   "all": [],
+   "any": [
+    "하리오 V60 종이필터 (?:02|브라운)|칼리타 커피 ?(?:필터|샵).*102|빈플러스 V형|코맥 커피여과지|프랜드커피|웰브루 커피여과지|UH홈데코"
+   ],
+   "not": "드리퍼|드립백|세트|옥수수|에코그린"
+  },
+  "kind": "tool",
+  "kw": "커피 종이필터",
+  "link_name": "커피 종이필터 8개"
  }
 }
