@@ -28001,6 +28001,105 @@
    "any": [],
    "not": "교정|재활|치료|아동|어린이|스텝퍼|밴드스틱"
   },
-  "kind": "탄력밴드"
+  "kind": "탄력밴드 6개"
+ },
+ "hba1c-stuck-chickpea-cup-3mo-story": {
+  "title": "병아리콩 고르기: 밥 대신 넣는 마른 콩",
+  "point": "연구에서는 콩을 하루 한 컵 이상 늘렸습니다. 마른 병아리콩 70g쯤을 삶으면 한 컵입니다. 처음에는 반 컵부터, 그만큼 밥을 덜어 내고 드세요.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "병아리콩 한 가지(마른 것)",
+    "rx": "병아리콩"
+   },
+   {
+    "k": "하루 양",
+    "v": "삶은 것 한 컵, 마른 것 70g쯤",
+    "rx": "병아리콩"
+   }
+  ],
+  "note": "인슐린이나 당뇨약을 쓰시면 밥을 덜 때 저혈당이 올 수 있으니 의사와 먼저 상의하세요. 신장병이 있으면 드시기 전에 진료받고, 콩 알레르기가 있으면 드시지 마세요. 배에 가스가 차면 양을 줄이세요.",
+  "items": [
+   {
+    "name": "건강곡간 병아리콩, 4kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9658448523&itemId=28872098020&vendorItemId=95805397906&traceid=V0-153-3eee9a0184005ee3&clickBeacon=f126bea0-ff54-11f1-b22a-541918e41b57%7E3&requestid=20261224134611261140672372&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/2tnLvSyaTJiD-RB02tujm-GNC8l6zKa1zqAO6J_skizCcVZmwHZD0pwh9AlA6GfMmiovxDW0wJrkshiWVr3VHvIuoYn5CmS3ygq6q0Y9F9klVOg3Akwxq8dUlGTK78TVPYs6glb1aHFDTMtLLg1n_vPQATzS0KNF9pW3cXsBZRJZaXNjB4TRJZULnbLx74oT6qLptPG_iIvH_MHpcRej7Hco48Zgl6IelHQeLBwBYLe66riOlnTbGJZWLC-bKNWY6MDh4ZRrQ9Dkkk2gtRk53nzfTbkBftZ4sszUFFm_7pm2tg9GNZkP7XGoaQJZLQfTvxSoeJLQenMl3imzWLWtx45Bb0AKg8oMRwmp98NaD2pqqT-YI7ma9E57nLSrfwk4wwKSXOiUiLBcrv4cBxQWxl9gGFbRLSwXQpDNEPtkhywoZX7FqE7Px4hkUPXWl-c9AKXqLII8EfBF7yohPj34Sdl-koEem10wtN5-GA_RF-s5WjI5rybavn4B0ZnbXYqlizHqdNZ-QAebuwpStsfbpBE=",
+    "price": 8900,
+    "rocket": true,
+    "src": "search:건조 병아리콩"
+   },
+   {
+    "name": "대구상회 캐나다 병아리콩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6928071041&itemId=16754689552&vendorItemId=83936237259&traceid=V0-153-a99ae1b41fdcff80&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/JlJ1IKKdsiGFDTyhJgkm-fO2H71c7Ns4vavpOxXSGCMd-KuxtQ-8nqXesP9Cr8_7WJ_jptRTDLu4aJ7dROrS9tQ574GrEPwiCtRehsvnLhp8A5b1KWHhiJZIuejs59Xt6DssALp60Sk2hbnlgB5hmVPsAgwgIgGqeezWSH2CKOLP2wh08cxlejo-jMBrqpfN4p4ywbYyrbXiI2-JtE9k5TZEkgK0twgFf1yoGsXcNL1wwKX8N0Bv7LgPgDJI9oZpvIXB3JFabRqoAV7qBzmxjHS9rw2qyzI7uacM1NxapdfbHPDtFKdrbULsd8iA2wAfqSI6gACK051LfC3VnzZPRiNejNIieGyBUmPVR_JE7LPae0zmEmBhDqSVFUMcXNYdvEOc3diaTkllgp2bWxAsnySRDLPQh8cVBKC4EHx6wsb7VKlyrmL4Mlo_q6Az-5wdnwglzt5QUYWgjjvzYgsFsTRejeF1Fkg7miYiQyLzNu35n_8_m_N7df0Kc-u4Jss33bX52HGl_w-Rc8XRWouVv8F3IM9qi_ufAOBObRNFf_lsoLn0_AZkNfry-gEqePTmODoz2w1T8d_TO4AWWeDR5qvRX2yTumdn9cLB-YXlFbXuJoM4kPG4CPdRnk-uM22J_w==",
+    "price": 2980,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "대구농산 캐나다 병아리콩, 4kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5690447614&itemId=9421129600&vendorItemId=76706075058&traceid=V0-153-4811969c010c328d&clickBeacon=f0e521c0-ff54-11f1-9e53-cac1d66d7962%7E3&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=1&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/DKH-RAdduhAmd2lkDIU_6WhZ7x4Umauja8L9bLI3i3QMUTJrwowzQRtOZAsd59xzq7-VhcdQgME9B5Zsr27yBFIVe6W5nkixQmqkhYnCX5nR3q74dZkvCfxhYAyqvD2A8XOPLCfkFPkOEkK35jqNEqMsA54-J95Fyv46YrPqm9jNsa688LxBSW6-Cnn_4xrUgym9Th9AvszFlULUix2zwzF-qEitTccn57ofR2RX2cMvYx-qLxV63anm46NCrx4_iffqlZLFj-L4WGs8bS4CzaOajxtq6X9k2YnUMG23YwtPMJ1pB_JpfhwwoyUNniPMCzZDHAFN6Brz1bSqLUgYDyaXndmDU6ichC7bjhGMxysFw3MX8vueoq7331Q2p32pmhE_pzzhNynQ2ERp-GqMqbtAV2QKAWImjxbWdhCjsdXs0E5H1UZY8oDvguUjjP0XTMZMcgkt2GwWGgJh1I8ogmdOqDy306j2_zYUjBXO1O-At2Cy1J7NL369AzM7Xd4br0-A3FYg4A8UPxWm5fY_SCx7ZDZW23mnAHBwx143pnz1pa8MKV1s_rvGb5oilUsQ6aS7ZYdO6UxlPWyl",
+    "price": 8980,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "더담은 캐나다산 병아리콩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6204190710&itemId=19296651848&vendorItemId=86411269407&traceid=V0-153-f5963b1bcd35f8f6&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/YrEuxOv_kGLdv5r3YrvGK3-Cv-gxmOA5X5sPyQdJG6Qm_HDK0P-OxGXk--bKG6pwlbmOdcFgOr_GJe5PaQ1OJosAx-YQYc4RqXlmMw2tq3NsfulKfdX23nbb_ECe-o9AA6LiR61iF7M1JtuRWtkUD4pnUBJPdsmnBuQ8FWbaE8DANzZG-0zuZIsemAzhXfAngvwt2hG5Wrg6nc-Ap_XjxzLnGkCQeMTmn_N73r6Vzc_MXO1eDFlcvsy78UQcL-Gym0Id1cfZajqoQVTwZSaq3zmJ8bmOW2TKHLsrMMmETJX0QjX8gejht709igTE90wKnZyMMdaTbIIWvO_lg6O6OQ354MTKrlmRQlUaIhTgweBLFfwIObpWocPnUfD8dCH-e4lLjlPXhNXgCIFFSPROrPqUsiczJRZool4LGkYYxaKMcgvxxYgXFlIIy9o2bjop4CnmkcNlvXyUfNEBIdw0hKMUA5jLlLslaoQXXhXqA9_lsiaOEqmewMKeTgnuB4c9pzYJOngkrL6eL0qWMT9vN13W57jWFuA_CFx0csrgTTW6vi0rsgFC586NusY-zMavmsh43Q82gkgVAXTRycu2JHVJWHZlIw==",
+    "price": 5080,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "건강곡간 병아리콩, 1kg, 2개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9658448523&itemId=28877994375&vendorItemId=95811058940&traceid=V0-153-3eee9a0184005ee3&clickBeacon=f126bea0-ff54-11f1-98e3-1fcc97d55746%7E3&requestid=20261224134611261140672372&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/8to5VtrmMH4yXXwW8gUdBErQt5Rai3xd3RgHsX-BX4llSQUxN77RB6omBcjw9tTR0PjXd6LK6Reiq9eXLk6S10ZhNvDPL_J1WsvKWdg5yFuv2ja3jV75K8RQ3X9OJBe4dOCX2YHnHsJuyQt011f6MILr0kVWAUcjWmejUuPPL9Y7hLwJnNantlN1d52KLFx0xYoxzntm5ykgkqxKKinDazAEds0Yv2L_4tSh35JXq92KWHJrwA2kl1SV8p_CHemJe0m0X0y6ii5UVx_bfE0Fm948SyfKwbb-ZytcobPDX4F7_gpYVF6huaiScBESZbxVGHejIp1rF5KS_pQnkxwTOcrZJcmTfxG8ldlgxtMb5kQkcavT_q1cVhYeQkGbar-axCqmUQwZrJ0NSJn9g4a1UajJ2xxWewHUBxOP4xKovfccTQGvMKoT-q2eb9MN4_FrmPKKbqBNPv89evBqMOCKgIMUNvbXTaHihsqglvMHXf9UDes5XnzdjUr7sY6XnEEtAo4GBBy8aXNWBTtPYnvlRQ==",
+    "price": 9000,
+    "rocket": true,
+    "src": "search:건조 병아리콩"
+   },
+   {
+    "name": "서래푸드 병아리콩 1kgx2, 1개, 2kg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9485130533&itemId=26024002131&vendorItemId=93005688705&traceid=V0-153-64e31d6b2172e498&clickBeacon=f0e521c0-ff54-11f1-964e-4bf070a7df08%7E3&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/F4TePWblESCfpMlLFyhABnfRQmmEOOVvhkMOR3yrAobOMcFefeOa1ZU8yHKkQEEwepGLgn--QV784Qjl28jMDZmzOR9CUD10_nTDpNqXoVvYvL9sf3720WcE7P4BohscANYadnBFhYpWkv4Xnugu2NnEW38PDcRKictDo7GkyLHmCnBsAdA0nkHxNB7gf-8_FbpXqH4muxqwfvYcrFICfSKJeHZb1gWbI38U9L-rG-Ln7J9-p066nDxOxevTy0QVvwNNDd2-Y7tfCSDcEi5p81nyo9omm97HA4_JcGVns7T_7bbgITyosr-EJyXTlpxMrNcR7glT4w88thzMLSCHy9omkGDczdHhchj2TmrBn6MyxVttdheJYDLfndxwOaiCHaSq0zIoaZG5OmEKLm-LSYF90WA6yus_7PpqEZzv1ufT7zrMOw-DmRFtoNs3xabS7agh4dAdjtr2fs9XU8LX2t0F-O37rlaHL4VG43Cm__llTa3Y8g9-y7s5cHIdyXo6wBEbpnns1LrDWkGoBfAXfeEFlXqlUntl-D173K5x72KQWlxVm8gkneB6mT1DZMw2CqEZfXO1gIX4JuHCWLLD6doT9pSx7nrQs66VFw==",
+    "price": 5300,
+    "rocket": false,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "두보식품 웰그레인 병아리콩, 5kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8485173864&itemId=24559527441&vendorItemId=91571749222&traceid=V0-153-7a1941673d9bf60b&clickBeacon=f0e521c0-ff54-11f1-a0c0-cdcd7aa9cd42%7E3&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/ZkYvAtUIWjHkVT1FZvbGBa6d7IxoxBJUhsxhkDIfUe_1LLXMt6RNp7UX-H_vc19ds9iH8p7uM-UAcZXV55x8J_s9ZDCsZZsWUt8h0youXuZBBsXVAnO9vd_fhqHUBHffWn-1Ei_t3spvByuKU6h023lMEwsDeKx5sbk1QAmo351gYkHGO4P-bV8bZMwGWd9Kc6kGwlgS1f5UzTG1taEShF3XE3z6YobZfWbdAnaFT92LjPVFLycRGN9reKswO7gOlMHTlwnOXYRTfxqfj3SNdwcVxZW73lIdrqsseMqpCONtHYixO9AeIHg1pKs-hmFU4tMb1sc9_IbYmH_H0a91xzgII4PITmzYcq_ZOBQUP-Tx5qa8pXr9abTH974Yip01EjdkEgir3ZHYZkXoJEp57y5EMwueqbLvWgPGNVU2C-Zxduy3J0TGz39KfkS1sAh5s6F1oRwEEDQP8yLSvWSbHYPgn9K3TGfGC3MNGvy_tXqVp2jd-tc4Z-3Q-qFK1EVp-PnIewWXXV0gkSUoieHmOB3Pqm_3geQScCRJ5_UnvzKi1YeG559RON287SvylR5ThM3uj3JprAsScHwiUw==",
+    "price": 8980,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "대구농산 캐나다 병아리콩, 2kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5690447614&itemId=17426777359&vendorItemId=76706075052&traceid=V0-153-4811969c010c328d&clickBeacon=f0e521c0-ff54-11f1-abc4-6eaab09fe9b0%7E3&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/f_ALyiqIcR68gxUnfyN_M0xJ-aS-XRL56uxAkDwnx7ucHJgwv8eFl-j2nv-ueZiAswZykCQgNfmbo4khISgLtik3NNv4uSkXlITaCRdTstyCBOUzFG4HJpyUIl59KxoxMlCuZUO5M_3sjaVQeW78rKsbMRagTI-A3N7aGJ5XLXkQurpiTzwPB8mPfDnSKtfQ4Z2Fe3A-MawiTnIaf9DMvzyEUITQNPflKk4Zy9sfNmWJK-crT0SeikERwzYCxK4Yld8ikXpeT3FD7ghrNzMDEs9kmSPbYOh59sPRl1l3HsxqpIss-k6W7rS63yTesQN5SUNIOkEOMVMyjYmfz8FosJfBT2MDM7DwthRiCedjB7IjdTJKUHvpwIdDbPKx3N5Wp9S8MFswVgWK-J5mmuvh0ZycqBJibYBKPWq1usMH5j0etPVwSGFpMHQwsPJT6xzK0nn_gYw4CCxdrZHJ--CANfR_vJOTaIukJfC4ZANRE1_tG-yZl1MFJ1LK646Q-6dlXSnnCAleNhqh1h9gtEYDozK1Bhs-H5qHHse8fCafqAlXyfZOPfApJhetHAuECtVpkzkhFe4Evt_eYQxF",
+    "price": 5080,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "병아리콩",
+   "하루 한 컵"
+  ],
+  "rule": {
+   "queries": [
+    "병아리콩"
+   ],
+   "all": [
+    "병아리콩"
+   ],
+   "any": [],
+   "not": "맛병아리콩|구운|삶은|찐|간식|통조림|캔|칙피스|렌틸|날아라"
+  }
  }
 }

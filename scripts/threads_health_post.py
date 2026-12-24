@@ -164,8 +164,8 @@ def crit_link(link, story=None):
     # 12-15 랜딩 전환 평가 ③: 페이지엔 ✓ 없는 제품도 있어 '기준에 맞는 제품만'은 과장 → 제품명으로 확인한 기준을 표시해 둔 곳(검증 반영)
     # 12-20 운영자 "막줄 멘트가 짧을수록 안 접히는거 같아. 핵심 메시지는 남기되 최대한 짧게"
     # 12-24 운영자 "글당 클릭이 너무 안나오는데": 링크 답글이 100번 보일 때 방문이 2~3번 → 무엇이 나오는지 이름과 개수로 적는 시험(post_picks 의 kind 가 있는 글만, 지금 문구와 번갈아).
-    n = len(d.get("items") or [])
-    lead = f"{d['kind']} {n}개, 위 기준에 맞는지 표시해 두었습니다: " if d.get("kind") and n >= 2 else "위 기준으로 체크한 제품 목록: "
+    #   kind 에는 페이지에 실제로 보이는 개수까지 적는다(예 "탄력밴드 6개" — items 는 페이지에서 겹치는 회사가 빠져 수가 다를 수 있음).
+    lead = f"{d['kind']}가 위 기준에 맞는지 표시해 두었습니다: " if re.search(r"\d+개$", d.get("kind") or "") else "위 기준으로 체크한 제품 목록: "
     short = lead + m.group(0) + ("\n" + extra if extra else "")
     return summ, short
 
