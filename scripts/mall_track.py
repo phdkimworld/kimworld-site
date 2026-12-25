@@ -15,6 +15,7 @@
   쿠팡 링크를 누르는 순간 하위 ID 뒤에 p<코드>를 붙인다(hmomega → hmomegapblood): 쿠팡 실적에서 프로필별 주문을 본다.
 - 브랜드(12-03 운영자 "제품 브랜드 별로도 전환 트랙킹해"): 쿠팡 클릭에 제품 카드의 data-br, 페이지뷰마다 한 번 bs = 그 페이지에 보인 브랜드 목록 → 워커 hm_brand(노출·클릭)
 - 쿠팡이 실제로 열렸는지(12-23): ui 의 cp-go-* (누른 뒤 화면을 떠남) · cp-stay-* (4초 뒤에도 그대로)
+  · 앱 밖으로 못 넘기면(cp-fb-*) 안내창: cp-copy 링크 복사 · cp-re 다시 넘기기 · cp-in 여기서 열기(12-25)
 - 화면 안 행동(k=ui): window.hmEv('<이름>') — 프로필 상자·자가 점검·정렬 버튼(sub = 이름)
 채널에서 몰로 보내는 링크는 utm 규칙을 따른다: ?utm_source=<채널>&utm_medium=<자리>&utm_campaign=<주제>
   네이버 블로그(12-23 운영자): utm_source=naver-blog&utm_medium=blog&utm_campaign=<글 slug>. medium 을 blog 로 두어 Threads 글 성적(.reply·.post)과 안 섞이게
@@ -52,17 +53,28 @@ window.hmEv=function(x){x=String(x||'').toLowerCase().replace(/[^a-z0-9_-]/g,'')
 // 누른 뒤 4초 안에 화면을 떠났으면 cp-go, 그대로면 cp-stay 를 남긴다(뒤 글자: a·i·o = 안드로이드·아이폰·그 밖, i 가 더 붙으면 앱 안 브라우저). 자동으로 쿠팡을 여는 일은 하지 않는다
 var UA=navigator.userAgent||'',IA=/KAKAOTALK|Instagram|FBAN|FBAV|Barcelona|Threads|NAVER|Line\/|DaumApps|everytimeApp|; wv\)/.test(UA),OSN=(/Android/.test(UA)?'a':/iPhone|iPad|iPod/.test(UA)||/Macintosh/.test(UA)&&navigator.maxTouchPoints>1?'i':'o')+(IA?'i':''),CT=0,CX=0,FX=0;
 function gone(){clearTimeout(FX);if(CT){CT=0;clearTimeout(CX);hmEv('cp-go-'+OSN)}}
+// 안내창: 다시 넘기기(cp-re) · 링크 복사(cp-copy) · 여기서 열기(cp-in). 쿠팡은 손님이 누를 때만 열린다
+function leave(ev){hmEv(ev+'-'+OSN);CT=Date.now();clearTimeout(CX);CX=setTimeout(function(){if(CT&&!document.hidden)hmEv('cp-stay-'+OSN);CT=0},4000)}
+function cpSheet(hu){CT=0;clearTimeout(CX);var o=document.getElementById('cpsh');if(o)o.remove();o=document.createElement('div');o.id='cpsh';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','쿠팡 여는 방법');
+o.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);display:flex;align-items:flex-end';
+var bt='display:block;width:100%;box-sizing:border-box;min-height:52px;margin:0 0 10px;padding:14px;border:2px solid #111;font-family:inherit;font-weight:700;font-size:18px;line-height:1.35;text-align:center;text-decoration:none;cursor:pointer;border-radius:0;';
+o.innerHTML='<div style="background:#fff;color:#111;width:100%;max-width:560px;margin:0 auto;box-sizing:border-box;padding:22px 18px calc(18px + env(safe-area-inset-bottom));border-top:3px solid #111"><p style="margin:0 0 8px;font-size:20px;font-weight:800;line-height:1.4">이 앱 안에서는 쿠팡이 막힐 수 있습니다</p><p style="margin:0 0 16px;font-size:16px;line-height:1.6">링크를 복사해 '+(OSN==='ii'?'사파리':'크롬')+' 주소창에 붙여 넣으시면 이 제품이 열립니다.</p><button type="button" data-x="copy" style="'+bt+'background:#111;color:#fff">제품 링크 복사</button><a data-x="re" style="'+bt+'background:#fff;color:#111">'+(OSN==='ii'?'사파리로':'크롬으로')+' 다시 열어 보기</a><a data-x="in" style="'+bt+'background:#fff;color:#111">여기서 그냥 열기</a><button type="button" data-x="no" style="display:block;width:100%;min-height:44px;border:0;background:none;color:#444;font:inherit;font-size:16px;cursor:pointer">닫기</button></div>';
+var g=function(x){return o.querySelector('[data-x='+x+']')},cb=g('copy');g('in').href=hu;g('re').href=OSN==='ii'?hu.replace(/^https?:/,'x-safari-https:'):'intent://'+hu.replace(/^https?:\/\//,'').replace(/#.*$/,'')+'#Intent;scheme=https;package=com.android.chrome;end';
+function ok(){cb.textContent='복사했습니다. '+(OSN==='ii'?'사파리에':'크롬에')+' 붙여 넣으세요'}
+function old(){var i=document.createElement('textarea');i.value=hu;i.readOnly=true;i.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';o.appendChild(i);i.select();i.setSelectionRange(0,hu.length);var y=false;try{y=document.execCommand('copy')}catch(x){}i.remove();if(y)ok();else cb.textContent='복사가 안 됩니다. 아래 버튼을 눌러 주세요'}
+cb.onclick=function(){hmEv('cp-copy-'+OSN);if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(hu).then(ok,old);else old()};
+g('re').onclick=function(){leave('cp-re')};g('in').onclick=function(){leave('cp-in')};g('no').onclick=function(){o.remove()};o.onclick=function(e){if(e.target===o)o.remove()};document.body.appendChild(o);cb.focus()}
 function secs(){return Math.round((vis+(last?Date.now()-last:0))/1000)}
 addEventListener('scroll',function(){var d=document.documentElement,h=d.scrollHeight-innerHeight;if(h>0)sc=Math.max(sc,Math.min(100,Math.round(scrollY/h*100)))},{passive:true});
-document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h;try{h=new URL(a.href,location.href)}catch(x){return}
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||a.closest('#cpsh'))return;var h;try{h=new URL(a.href,location.href)}catch(x){return}
 if(h.host===location.host)return;var k=/coupang\.com$/.test(h.hostname)||/coupa\.ng$/.test(h.hostname)?'coupang':/^health\.drkimworld\.com$/.test(h.hostname)&&/^\/guide\//.test(h.pathname)?'guide':/(youtube\.com|youtu\.be)$/.test(h.hostname)?'youtube':/^(www\.)?drkimworld\.com$/.test(h.hostname)?'site':/^(mall|health)\.drkimworld\.com$/.test(h.hostname)?'mall':'other';
 if(k==='coupang'&&PFX!=='-'){var si=h.searchParams.get('subid')||'';if(/^hm[a-z0-9]{1,20}$/.test(si)&&si.slice(-PFX.length-1)!=='p'+PFX){h.searchParams.set('subid',si+'p'+PFX);a.href=h.toString()}}
 // 12-24 운영자 실기기: Threads 앱 안에서는 쿠팡이 '사용권한이 없습니다'로 거절하는데 크롬에서는 열림 → 안드로이드 앱 안에서 누르면 그 링크를 크롬으로 넘긴다.
-// 1.5초 뒤에도 화면이 그대로면(크롬 없음 등) 전처럼 같은 창에서 연다(cp-fb)
+// 그래도 화면이 그대로면(cp-fb) 막힌 화면으로 보내지 않고 안내창을 띄운다(12-25 운영자 '왜 갑자기 쿠팡 전환이 안돼': 아이폰 3번 모두 사파리로 못 넘어감)
 if(k==='coupang'&&(OSN==='ai'||OSN==='ii'&&/Barcelona|Threads|Instagram|FBAN|FBAV/.test(UA))&&!e.defaultPrevented&&!(e.target.closest&&e.target.closest('button'))){e.preventDefault();var hu=a.href;clearTimeout(FX);
-FX=setTimeout(function(){if(!document.hidden){hmEv('cp-fb-'+OSN);location.href=hu}},OSN==='ii'?2500:1500);
+FX=setTimeout(function(){if(!document.hidden){hmEv('cp-fb-'+OSN);cpSheet(hu)}},OSN==='ii'?1000:1500);
 // 아이패드는 자기를 맥(Macintosh)이라고 알릴 때가 많아 터치 점 수로 함께 가린다(OSN)
-// 아이폰(12-24 운영자 "아이폰도 어떻게 해봐"): iOS 17+ 의 x-safari-https:// 로 사파리에 넘긴다(애플 공식 문서 없음). 안 되면 2.5초 뒤 같은 창
+// 아이폰(12-24 운영자 "아이폰도 어떻게 해봐"): iOS 17+ 의 x-safari-https:// 로 사파리에 넘긴다(애플 공식 문서 없음). 안 되면 1초 뒤 안내창
 location.href=OSN==='ii'?hu.replace(/^https?:/,'x-safari-https:'):'intent://'+hu.replace(/^https?:\/\//,'').replace(/#.*$/,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(hu)+';end'}
 if(k==='coupang'){if(IA)a.target='_self';CT=Date.now();clearTimeout(CX);CX=setTimeout(function(){if(CT&&!document.hidden)hmEv('cp-stay-'+OSN);CT=0},4000)}
 if(k==='coupang'&&!ss.getItem('mk_cu')){ss.setItem('mk_cu','1');U=1}
