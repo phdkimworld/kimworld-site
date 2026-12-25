@@ -29632,5 +29632,104 @@
    ],
    "not": "세럼|앰플|스파클링|크랜베리|카무|앨로|베지테리언|퀘르|커큐민|리포|츄어블|구미|1500|분말|가루|글루타치온|콜라겐|아연|2\\+1|철분|실감|네춰|바이탈 뉴|3병|1\\+1|파우더|타우린|아스타|with QC|완충형|스완슨 버퍼드"
   }
+ },
+ "heel-crack-winter-urea-10-cream-story": {
+  "title": "발뒤꿈치가 갈라져 양말에 걸릴 때 · 우레아 크림",
+  "point": "제품명에 우레아가 10% 이상이라고 적힌 발 크림입니다. 갈라진 상처에 쓰는 약이 아닙니다.",
+  "crit": [
+   {
+    "k": "우레아 농도",
+    "v": "10% 이상",
+    "rx": "(1[05]|2[05]) ?%|100000ppm|우레아 10(?=\\s)"
+   },
+   {
+    "k": "쓰는 곳",
+    "v": "발뒤꿈치·발",
+    "rx": "풋|발\\s?(뒤|뒷)|발크림"
+   }
+  ],
+  "note": "갈라져 피가 나는 자리에는 바르지 마세요. 당뇨병이 있거나 발 감각이 둔한 분은 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "오이보스 우레아 10% 풋크림, 1개입, 4개, 100ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5684819602&itemId=18819680997&vendorItemId=85950034089&traceid=V0-153-f23be413e0992bd5&clickBeacon=11c49650-0095-11f2-8b49-0b7121bd9a34%7E3&requestid=20261226035744922178993291&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/ejscI3JHuQvch3pjeuzsDF-QO5atHXUaomw1i4yzJVnFUlZwIt8t2upekD39e8-az01vyVouBQFXcOfqEHR_fg-ceXmHY1t_t6BnBHW-B4BtA1vfJLIiwcWlgT0ioN-e8EpvX0x2CCDKQhnM3Nb8qe1u6P10yYcIaSvglU5OcwjUQmQS7d8RW_Qw0rGwRRmk0EKXz2FpWiFEyDk4VspsZ_CO8uuQA1l8iX2WwX3ryjsoJu8jVsyZR5tY_mvbWeGORQdzP0DzREJrMfHnuHP0OPutGZ0V3XYFFlm8Nh4gRtLxovfRpUWi7rFBgcbNo0CvfblqeVXR2sT-i28NsqD3RipyX8rSD8l0M-ThKUj43In13TEeOabG_G5b9zaPcSLqT2FSgyzSw6XiDnNMyVCkgSodxirsokYITCRMcilDuBxcNpyQVs_efWvIaXZMTpFvY6UC84vVQqA6CElbaVuaDkXelTWgKZo57ugCkVKaSto5RVUgGvwitVSYSYoY0j-8d1Ck_d0ML4aunvdi_s3w2PK643aBg5lg3xVlBCZRBzCLJTRa1regP0NhfJfWziB2Khg7tlL-OkI3luSctQ==",
+    "price": 51600,
+    "rocket": true,
+    "src": "search:우레아 20% 풋크림"
+   },
+   {
+    "name": "넬라 우레아 10 풋크림",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=340274908&itemId=18866949881&vendorItemId=85995792821&traceid=V0-153-926cb11e364887fe&requestid=20261226035655716129535374&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/x5ay83yM9_Cs7DwEx3PuSG10nps9uZqMUCUmSL_s9xvRJYWD1XLeB-a6MHljFYSyKlVv-0QPy1ibBbTcZW8owykr1LMJa8C7MQSXpgMYXvP7p1NdHKYrIdBM8MMyMUoLBvRQ2s5vJphkuJtTHPjgZjcho2eQxuk452ts1jO9gUG_FXPGiKxONvwfg7EOFABHm2OXkJ12kP_xvw2sTjaZ1J7hQJt-zSzZ_wgzalnLZHvmcqEb_9j2vgmIoG0u2sW8onKc8vGURlux0d8Dy8CwKKyZRekWYMzD3bD44NvRPLbr7DCFNsrymeiW5RrnJmhRYkrROpD3BVOGc4JbBrdAfAcsn2WtRKtwvzrxUILL7igvjkn5W3xfErdazC8_uiYjbOraZ6n97RXitBIeqSFLUP6A8o5gDm7fz8J-PHIwooBFV9kC9QKD-Ovl52uB07UHn9jFrF8f--XADSTBTeWAE2l6WZaIaA5hjHLnUwPw5xjHmunRmA_jYEQ2HDm8CB7k8wuLV0gT530_jprOU77AFdr4DtoLNpvs9qL9tTgZco9n-ouzTBUxWuSDDsvWKTgkwPPxhm4KMo8BzcZc0Ua3nj9d_wjb",
+    "price": 9450,
+    "rocket": true,
+    "src": "search:유레아 크림 발"
+   },
+   {
+    "name": "오이보스 우레아 10% 풋크림, 1개입, 12개, 100ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5684819602&itemId=29237527987&vendorItemId=96156209840&traceid=V0-153-f23be413e0992bd5&clickBeacon=ea0e9ce0-0095-11f2-96e8-50a6a80665d2%7E3&requestid=20261226040347813069997941&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/HXrK_0BS2N23T7TrHcPt-ehNUWvWIOjYBynbmZb9uSc0rQa2NoPxiT5iMHNEcweKQgUyUbEjmzBLSB0iLhRe1ztpmND20sjn7UcNcPlg1Fb5NoWu4aPAbuybhtUflviHwahssp8qm3YeI2HLaJEuPom_vnnF7XPMZAO_Iw_ebxEEX5bvZzhMTQyn9i3QbG_WIC9_v4qQfOzdo2wzDc1DIbVBRdxNsMbRWklntI6-lVrZCvj3qX-VcWyxMM6GfqFtEL4N2k4IWfwmOOZgolv6EPVzIXf-kfS3m-oG2jgFOcAYgOaiGhLgv9kr2tL6iZV-GEOpytQpgWFQzhrre_lKKfZSikvLHmVaBiQurzhhHR5x1VS5XP6Ico2FG3m1AcDK6RbJI8aUrKsFfVJZoDqv8XG0QvwI83gntjORyb5uIeRj8kU77mrc0ETa2jOveksvZgJXBAXQO-A-F379Apa0cxyqDMLomF-ZMAWZ0SrSqZakh7HQHHuZz5PGainuSSF_q2mdJxorVnBfopatJPV1p-NlxQ==",
+    "price": 154800,
+    "rocket": true,
+    "src": "search:우레아 풋크림 10"
+   },
+   {
+    "name": "겨울철 유리아 피부연화제 풋 크림 (고농도 우레아 10%, 고보습), 1개, 80ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9725970150&itemId=29173264829&vendorItemId=96094709676&traceid=V0-153-cd39f01c6cf2aa3d&clickBeacon=12399f40-0095-11f2-bba4-8493157ed5cb%7E3&requestid=20261226035745714015771858&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/PZKbNL57G0ClfhvEPSfG1mKmH7o6zEuIF0sHr1C7MgbwpM-HohV2IMZ7IgEHqzP1E4Ytz1zdBHZJabmWcyTtXySd-kyYVhurD8uZ5Hek-UEHhEsFZKszfpORf8Z9f1LwZY9NCeznjBI8jR9az_z8pXmMCFw6l6NYD2XAQVydk-x3i97v0ji9000kkfe8qdE5GGgU9_Mpe-PyH3gvtC4danOeSHVpX1LDh_QgbTnum2vekRwrihd_WFcDT8TacnbrJYI2NmTMXjxXvA1JPwDO7nrPzxIT2umjT3qYT7uzQlZ4U123lxwsfYmW5ssV_S9Uro7NqXLnCdrTFCcWYucQs_oJx9MNCJk6YzTycRlnO8_2HQzBdpb8O61BVooDV6f17UzHItmXpJACNxStDvioVzVr4Hev-NKmhESzapr_m0FPitoM5UIpoYEz3LzUEvsMXjjZjS2DZWbbfI9K-RTT6k6gD9Iw37jFQOF9uidcJ9zNw5fBcaPjFVu8JoA0xUEEy3DzOBi0wBQwo59xut3YHYA0_g8W1QH42iQWNp87HlKieNvzvXu3yuAlTehYqLTUJ36YdSDE6S-hVYz2AUsQm_His_E1C5Py6zfGXbg=",
+    "price": 18700,
+    "rocket": true,
+    "src": "search:유레아 20 크림"
+   },
+   {
+    "name": "PurOrganica 우레아 크림 20% 발뒤꿈치 건조 갈라짐 케어 데일리 풋크림",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9836724314&itemId=29464607212&vendorItemId=96179523094&traceid=V0-153-7a892a2272ab65c5&requestid=20261226035655286203957198&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/AncbdyQhm50VKoILArxlzLxoNcyLsnCriuNtiIAOsomXLZr2Nf1_xO31uxhrMCMRxykS1ft7TOfujuziu0c5VbItDWx31Jo1509BKHS4CR7nZ7sfrNA5th0-wbjSqzImbsp9wu99qbr6qWS9vcOSZIVjhTS8SxhJ09CW9B3bwctcgdSZSEOVaJrLNjIyKc-eqsosUONd5Ph_gn51Ao4LQJkRHo-wK1iHFZuZ4-hL_7n9AGoVCebHEOMRzsn8_do7-a2dG6wfIKVZBFj5_BFBQhXjaoRAExHbf41OSSVfNsUGVHmXeXvWMwr6wbFP0Ik6AHh89CJGQNR_1j0dlJUpFJNlzAtSFL_3cSRWhAtIMPpvMhEPDg9URQhFk-XG18JtZR5Gf3Nu0pKpcyc-soaaXKNlO480iCCHapSb6psg5hRWrZHYuwVe0FveG0h0RsMgayxCKbAK3JwuhPpC_td10Y5pAeWKT6xtI8tSPuuPLBPF_EJFnKGsvBfI6j_p4HXTeQ96dsqIy2zlQaXPVhDAyR9zD_G7B8XRPGu6K0WsnXvkZabP7ZojWnmMyNncy1vkiwG6SGhkm5hwhk-gcMOA-d-5xQyh5iHRDgzgu-Fx7aA4_pxFAyU_nA==",
+    "price": 42600,
+    "rocket": false,
+    "src": "search:우레아 크림 20%"
+   },
+   {
+    "name": "약국입점 메디케이 보드란 풋크림 대용량 80ml 우레아10% 고보습 발각질연화제 발각질크림 발크림 발각질제거",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9138703532&itemId=26899897214&vendorItemId=93869340348&traceid=V0-153-c6ed70283db7813d&requestid=20261226035655716129535374&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/RgLVl__H-iTq20GLRocMp2_zEBHZt_XsDPrGiiWSWiGo0WAW-fDQNKLQP5UL0wWs8koRhecgOfV63y8Un0ceZjDKOE1tBcUHJA0jyFWdUtNjpjO9hp_J8ioaPh1oEca97Mjd5Ik8sCKGeFd1-F4UwrYy-mDDhB6RyZShrLreoTMd-Ityjzc412ljvWFMva7hc4mInDbTNGpB4uYAXqO54O4Qegt0BHq_XEi2e5t9iuRnnYD4kyegs1rsrYZPK1BWLL1caqiRwotDda9Wblsyh2vK6vvJxQKlCfpKBM1rwTKcxud7NJSBDmFCyeBC7iPLKM5bWgyMaLMCjOV1b4qeDWw00UY290Y5IRmkH_vauQ86Fp5Q4AzpeZJCR4edNYFF6x8SuifEmCDMB2u0aUirn0fsV4FfvvJJipjqCJUV_qZdtPYXCM6H3kcPmCLFofQJtmOTk_Wymq-6hwhceXBljN2hFZhZzLXSuaoUdsRa-Rrm0slI07v1hEKtyyOJw8qhWdiPxKHnWQpK9mmeLRgZLJbzkE9XdMeIVEzOhtLt8nxKVLQ4phQARg7zjRXYihuDXy9e77znuSICS4mnYgpqWxkgE9dWtIX0057qzRWmN2AxNUaKZwq0qA==",
+    "price": 19900,
+    "rocket": true,
+    "src": "search:유레아 크림 발"
+   },
+   {
+    "name": "오이보스 우레아 10% 풋크림",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5684819602&itemId=9397778530&vendorItemId=76682787860&traceid=V0-153-f23be413e0992bd5&requestid=20261226035655716129535374&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/lUnDYU13IVQ4u7g6lRgZW9oWE0e-rOMKDSWbWGl1x0rE8S4phM7voX5cDIEvTEuGiBt3dOKAJj-taeBh8kytzAhAdpkRb_BxpNuUTqp-9ryHB3osFqG1yfMimngIlUehc5k_hTACF9H5Pnsrwm32mpAeqdcnbnmWJKEliQDsEqtiMKeKjTMcdwhYzHACHVuo0ht_cmJ2Um3ZwlXAvXKwxVHTSrrhNBzyibvUqvrbHGW9OXPOKub5-3WpJXow3-Y-MwZO6YEMQEzRr3lcbITo7mo1x63AryeIbEQCZeMT-XnSMm1llWPufzPYqi69HSUNOirdQKiREDmxjYxt-RgHfCfQRKsALiBs6tVbXPn5nZMTtSmwgEqsje0FW-fPE5-7PPpom8sEzAZ5QGqK-OkgOsbz1yNct5CnWmXPBfmosuOXtUAHHe1PVNyW1l_XGXRh4hFCFWAQNnXugFRard1VJTpWbGXWNAh1U-sGZ3B_DtuBdxBmz_tgtsXBDpvXlEhszIO1mDwlYEkCbhscXBlcZYyz9TaSbFLh7McC3-3xri8zun_TJCxgE0VMnC1PKjgU2hmovVzqrs0kQfKp4dEXqCWHPzp-TkU=",
+    "price": 15260,
+    "rocket": true,
+    "src": "search:유레아 크림 발"
+   },
+   {
+    "name": "겨울철 유리아 피부연화제 풋 크림 (고농도 우레아 10%, 고보습), 2개, 80ml",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9725970150&itemId=29233162931&vendorItemId=96152064826&traceid=V0-153-cd39f01c6cf2aa3d&clickBeacon=e955ad20-0095-11f2-9f9f-743d5f663bbb%7E3&requestid=20261226040346592169766713&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/8Rt9qVgoarMd8y-t8ciRHSLzeZGipt5jy-vCfYBLH8wx9h1P1D7kYXqdT3xDlT670_hFo2DeBoqeGTmJQ8Tr9a8jGGljQZFNUzRhOTegzayfZXX-g-MVdqrGvrYAMoW1B7boz5QHB0eXaYi-VET71mkDmtF5tne5zQ7UMXClxOhNDuPcG50I1VuDL42yesOdwwj6yWdH-KNjq68h00KTgmaAS3zbHgu5BDTF8DyuvsUjmsfokCaDZTBNk_camTKjuEV-mge9X0Bm2vlUZJhgm8RsO6xbx3rWk29_q83wpS80Ne35Oac_tTeRX6i6uZ_DhtwIuQHKIogCb6E4SPYNtJPVg1y3gMp-zv2ArktIEbQQIo87dfVx30EjbByTcPoFGY8Nauc6VaPuholZ1pjxjpsAnrVuBCvQk-S74CXBr4nVfKoSyZnq01SLfwOytUvY-j3rihkibavzWfe0lM4HSktEMZ3QRFyJEG3rgBl6FlzbgXpASSuWOQ-6GykRHc_ZnZKXNTYN0wwuDAdzOjkts2OAcP5QvG7CZrikI5w=",
+    "price": 35040,
+    "rocket": true,
+    "src": "search:우레아 10% 크림"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "발뒤꿈치가 갈라질 때",
+   "우레아 10% 이상"
+  ],
+  "rule": {
+   "queries": [
+    "우레아 10% 풋크림"
+   ],
+   "all": [],
+   "any": [
+    "(우레아|유레아|유리아).{0,25}(1[05]|2[05]) ?%|우레아 10 풋|(1[05]|2[05]) ?%.{0,8}(우레아|유레아)"
+   ],
+   "not": "40 ?%|60 ?%|살리실|14개|염색|손톱|샴푸|두피|강아지|바디|1개입, 1개, 100ml"
+  }
  }
 }

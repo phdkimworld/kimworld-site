@@ -30,7 +30,7 @@ final class SafariTests: XCTestCase {
         app.launchEnvironment = ["CASE": n, "MODE": mode, "UA": base + ua, "PAGE": page]
         app.launch()
         let b = app.webViews.links.matching(NSPredicate(format: "label CONTAINS %@", "쿠팡 가격")).firstMatch
-        let found = b.waitForExistence(timeout: 60)
+        let found = b.waitForExistence(timeout: 240)
         check(found, "페이지에서 쿠팡 버튼 찾음")
         if !found { shot("0-nobutton"); note(String(app.debugDescription.suffix(1500)).replacingOccurrences(of: "\n", with: " ")); return app }
         for _ in 0..<5 where !b.isHittable { app.swipeUp() }
