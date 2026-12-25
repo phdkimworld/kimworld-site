@@ -29341,5 +29341,90 @@
    ],
    "not": "렌틸|콩|주스|즙|대과|홍로 부사 꼬마|선물용"
   }
+ },
+ "back-pain-hard-bed-medium-mattress-90day-story": {
+  "title": "허리가 아파 딱딱한 데서 주무실 때 · 중간 단단함 매트리스",
+  "point": "제품명에 단단함이 미디엄이나 중간이라고 적힌 매트리스입니다. 허리 통증을 고치는 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "단단함",
+    "v": "미디엄·중간(10단계면 5~6단계쯤)",
+    "rx": "미디엄|미디움|중간 단단함|중간$"
+   },
+   {
+    "k": "종류",
+    "v": "스프링·라텍스·폼 가운데 편한 것",
+    "rx": "스프링|유로탑|라텍스|메모리폼"
+   }
+  ],
+  "note": "단단함은 회사마다 기준이 다릅니다. 써 보고 반품할 수 있는지 먼저 확인하세요. 다리가 저리거나 힘이 빠지면 진료부터 받으세요.",
+  "items": [
+   {
+    "name": "[베드리움] 듀얼 써포트 척추 지지력 특허 6성급 호텔 34cm 국산 유로탑 매트리스 (SSQK), 34cm, 중간 단단함",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9103981158&itemId=26765407672&vendorItemId=93735953075&traceid=V0-153-c940aeb00e9a2e42&clickBeacon=f1d766c0-0061-11f2-8bee-0d07ab96857c%7E3&requestid=20261225215147033107238461&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/wZBiKFZQRl0qi72SwazViR1cYTP7FshOk4QH1Ymx5y7N-ukowZlkfwL6wAObvsmnC15YMLRPVe3ou5KRLqOg03MusEKhgsZ_wvVQbwwCXSs3uMZl1BWSCGBcXd3-RqkRgyYdPzsrSOycEsVwxWbNYNvglJj-Z6hvzW4qZAyta6cn9Z16YRgteTodImw440ePHBn51TyV1hGgsVhM95Vge5h5ytyh7CgV5o8BCpT_-aMnE5_yDl2CQqZQImExt-dtiklf1nk8Xp0s-z3kYf0wj1mYe86Or73cW2COoHYvRgGzemGIHX9CYEWIji_kLvIaLrd25iR6im6bbXmAWgRGhnB9-VBg5i3ycTUwHKDMJs8f9oVmZFJHIuCZmTSoRYUMFffye58qeCihVEM-HY_TV1ihn8pNc0VSrexma3fDU8FzPfrf_D7jMioqKn7ACNpPV0q8abXlDBDE717qcoz_nJIG1dBLPQtKVH-JnkQGhWOzEYt1OV4p98ieoTq3_Fncz0YsbV2YlqQCZN73zyhdqirWxl4qq5WkWE1OtY2Ilzw=",
+    "price": 699000,
+    "rocket": false,
+    "src": "search:미디엄 하드 매트리스"
+   },
+   {
+    "name": "HOMAVO 슈퍼싱글 매트리스, Q / K 매트리스, 기숙사 가정 겸용, 편안함, 두툼한 허리보호 지지, 고밀도 라텍스 메모리폼, 통기성 우수, 미디엄 경도",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9543063411&itemId=28467497129&vendorItemId=94714406900&traceid=V0-153-2e5535dd72f1059d&requestid=20261225215145918267935523&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/e18LXHnG44VAn77Ye0BNoJbVNYTEauJKY7VXtvFwHBmF_VeZLB1_1ist1YLhIQ_tDnhpqUvL1QhnGE9hT0vBWov7HPUW6YAxIEwXBTJ5idG12HrEhE42AQXUX8QUHWI1ZwgbK10z5hyOB2rezFU-r00a7YsKpVXCqG-jrBrLXerC-ZQyFXXRdhe1OmGTW_PABWsX37-bwVM2gNQlVTWqijmvnbBf4G3IQ6-NVhSWAKwCeTO5FY_NuIQT78TfV8XWCJR0Scj88cqTQJgykyUziKM9NTUbGrF_rQdJAwJwCMwvK9ORcN-YZGSbxhJHawAbGne30vMbupi9Ywu6TqkGZp_k2e-U3UATK-gshfsD0A43iVRz9JrOkO-lnAo_fLz8lwrAxbo30tbhJhd4ttfvjx9F1YoGypMIvZ97GmKfYAiSG4jOfEDKaKJp8D1g2qphew3UiXvknIK9rleMPY5v_7OwKV71-iD6awzjDeLzaRqsehnJ3ValUmXKtM2qQ4nBj4fh5uO5RQdLT6-dgdMBNqzwqp8lXia3fkQTkzCELG7bCvBWDxyeCHJQ2w==",
+    "price": 135100,
+    "rocket": true,
+    "src": "search:중간 경도 매트리스 토퍼"
+   },
+   {
+    "name": "KURUA 프리미엄 매트리스 무음 독립스프링 매트리스, 중간 단단함, 25cm",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8944016965&itemId=28479125488&vendorItemId=96191309828&traceid=V0-153-953e0d3a10f8b568&clickBeacon=f1d766c0-0061-11f2-b7e1-a82e4b4713bb%7E3&requestid=20261225215147033107238461&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/W56TcZCStL_5Y0UFWxjmbfmoJTNpmFKCwMfUiFWpZvE4t7h0T5h4ylV5ReifVCIYgISg_a-hqCxuOFyPKRcgCFc2aGyDrVdV2hYkvws9fynTsLBgyFu0bhrqEaa2U5Jd_A825dTFAlqAOAbm4RWltZxsEjKENPugdXo3HliM_fuzRvyOCWp1sSOmTamOeMR9rJcvG9ItqsN-5k3aDM4jZ5YOiFx68bGXoBdGhSDsvTtRVxlYk7p54hq6aoEymoc1jYDL-JMQ1C2iK3fosE0UZq0ZnltRG6TVgM9FaicvY-ylTCsQDjtUUOWECA7yth-mzhPn2KSpYYdNdwz8IyMu2dvXSZCwOYIttR_nSSjWTnuUVOy15DGwh7qIRSFAF0NoraQV4lctV4qkLAvR7J9RDISFnp4HOu5DLdRr8V6hrjPKp9nNmVbQhTrD_5sJAmmDXyZBCXmaSPX_eSm7H_KRZiHFxT5D2Oe9Cu20OkE0IM-biQ0iXizW1VYaXNcUwSyOVXXjpGoVL6lWo5iDQ4A4ph2ylXpec0L9olVX16es7Es=",
+    "price": 242800,
+    "rocket": true,
+    "src": "search:미디엄 하드 매트리스"
+   },
+   {
+    "name": "Qicco 침대 매트리스 무음 포켓스프링 바닥 매트리스, 25cm, 중간",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8659825390&itemId=25135115465&vendorItemId=96360914695&traceid=V0-153-e21451a0a55c30e9&clickBeacon=f1d766c0-0061-11f2-8a14-17e309aadb11%7E3&requestid=20261225215147033107238461&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/XuNOpv2kyNeSG_hrXuBFLdJ8cPivmOyGhnLZvIuH01nkD4So6vJ2WKpESb3MqaDjMwjzFeDDD6x8hDtHo48UpcC5xJ6dfoR7x5eRrxJzsNsI0jbiOBWF65FWsXglsFyqZPR0IzgcNajNXnYpf_6UVHM_UMfjI6J4AYtJDnpxqlt7NY6SacH-Ol2IbcHBBOlYmhhYWPlJF_5S_9IUlxa4gShyhU4GK14HFj_7ao2sQMVq5tWcY3My5MBIYEypGokC5popi3s_SlzdLJVXpip9mhDeX6eMvsV4pAcmRkPeLezjT49x31b7MuuhyBJkDtBeE-Sn5NNrDNZhVbgcdLB0iS2mmHGIYWwiHRaDQPjIribTYY627KZK43gpYjvzzeKSmDraA-UZvCN5l7gzbc365P043McggMM-CoSviJ02aoBWuhjSV3UJ7orlSSZhemISWHZXm6anFnQisZYpBS14WRomT5vUJJQIQ-KqYn9r5t0rEB6Ihz_LGXIVpASZQg5B44ESDYHIja3pIRDDUlXdB7FaXZHUX7vmk1wFpWETbw==",
+    "price": 159800,
+    "rocket": true,
+    "src": "search:미디엄 하드 매트리스"
+   },
+   {
+    "name": "동서가구 국내 제조 누메로 유로탑 매트리스 방문설치, 300mm, 미디엄",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7431567105&itemId=19303020885&vendorItemId=88836951742&traceid=V0-153-29d4a82c3ccf583f&clickBeacon=f1d73fb0-0061-11f2-a83e-e50ca1620f6a%7E3&requestid=20261225215147033107238461&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/1PyRqN-Nhm9QVyqD1AyKBjdzv6mv2UV0-EtL4IlY0laTlTrtreSNocjKGwhloyu7P101OiEZgei-WYn_kVDKFx8an0fHj57tpigZ0O1ybsj0SR_43QOCstX16wkGFSnRBFUV9iJMXfVUzARgFxs5t706yDesXJcIfZfrKi8PhQgSiAo99qV64FIYAPB-9tYBsnADX_1Z4Ev6ugS8lvlQwu_wkKk6OyPU4W0lfellVe4jAfyGxj1VMKoiaLPQglJp9L2IO9GfnReZdxZSoOfXDaDeoircBYBgUf3xYUB_aj4UTmOQSMrKazj1NcQrAfQsSCyBwxckve7EpYycaAqwAWnBrNRRfQBEKR0jY3kp-99rW1ocOtGMxu44IpZELh9FSCEb87KVc220biAWIfTHoslaApXRrIULiPUlrGBOEGDG6mg-0AKgKFlYC8xuk-6SsgdT8PC1s3X__4Zq0Li3pOjr8Y3e4WakWYCC4MRg28iWrbnkRBBOksCXXUQeu35q_Jx_va4aNXL7FzYIIXd8ETg=",
+    "price": 410000,
+    "rocket": true,
+    "src": "search:미디엄 하드 매트리스"
+   },
+   {
+    "name": "천연라텍스매트리스 싱글토퍼 롤매트리스 매트 바닥 미디움 조금단단한",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9747748663&itemId=29184505338&vendorItemId=96105629913&traceid=V0-153-79c713c96586ec47&requestid=20261225215148343204059875&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/yIAKF_x7ZUHfsoghyGih1IoSE-gXltRAvg-Q1ofhj1vjZDS_UciVOgvIM21N_3VKcZIJiUPD_yL-g0F-_Q2MVLBZaX-BJLrkQBo6RyRytiJNxfx2IIn6VDS6kWiDqHS5cHfGPxqCdb16LOOefcu2afzhmgKidshzhYA3BOZXxAEbjBkdoG1uZc4rO4N3YtrodM01JNEtrc6cwpzXmlnJqKaeNPgdbNzHBdZ-MA0P9t3Ge0v4J-pKrUXgHzDOK-bmgyDYzSYjnhWuwZGMeAO92XNJmCIPFt0UuxGq2foWhrxySJplFFq0TGAYam7rULpibTgqMi_S7a0h_bR4YgcnPdrb2579uaI2fDzKKbRbaj5uMc2FKl4RjcECKdCXCVgVPT_VXyCmpkgAw3OrXX4MHY8hb4zl4f-aopSoblQzrN_qLmtYZzz1HTIG_D2L2jdgSGTrm6xzo0I0yOz9BNVtfLPBSUT5tODCjR31l0pv3VOog8i3IC22MS610TECc8V_rdsusk4wpyzucDE0kaLWxEtGLWo3eqhggyun_UrGCbZDfK1ybEf-tP4uxz5KJV7vBNxeGPVz8SBbn2qm2jv7LAsXK34dJNW9L8CFdRPbDBAKgMLsbcJo",
+    "price": 87600,
+    "rocket": false,
+    "src": "search:라텍스 토퍼 7cm"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "딱딱한 매트리스 말고",
+   "중간"
+  ],
+  "rule": {
+   "queries": [
+    "미디엄 하드 매트리스"
+   ],
+   "all": [],
+   "any": [
+    "(미디엄|미디움|중간).*매트리스|매트리스.*(미디엄|미디움|중간)"
+   ],
+   "not": "커버|패드|강아지|차박"
+  },
+  "kind": "tool",
+  "kw": "매트리스"
  }
 }

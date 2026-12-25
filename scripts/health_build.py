@@ -1257,7 +1257,7 @@ def post_pages(c: dict, cat: dict, w, lastmod: dict | None = None) -> int:
                 + liver_note(d["items"]) +
                 f'<h2 class="ph" id="picks">기준을 표시해 둔 제품 {len(d["items"])}개</h2>'
                 f'<div class="grid" id="pgrid" data-sub="p-{slug}">{grid}</div>'
-                + '<p class="note">✓는 제품명에서 확인한 기준입니다. 숫자는 제품명에 적힌 그대로이며, 연구에서 먹은 양과 다를 수 있습니다.</p>'
+                + f'<p class="note">✓는 제품명에서 확인한 기준입니다. 숫자는 제품명에 적힌 그대로이며, {"연구에 쓴 제품과는 다릅니다" if d.get("kind") == "tool" else "연구에서 먹은 양과 다를 수 있습니다"}.</p>'
                 + (f'<div class="pnote" id="pnote"><b>{"드시기" if re.search("드시|드세|먹", d["note"]) else "쓰시기"} 전 주의할 점</b><p>{esc(d["note"])}</p></div>' if cut else "")
                 + (f'<p class="pp pp2">{esc(d["point"])}</p>' if crows else "")
                 + '<script>(function(){var s=document.getElementById("pstick"),g=document.getElementById("pgrid");if(!s||!g||!window.IntersectionObserver)return;'
