@@ -29157,5 +29157,90 @@
   },
   "kind": "tool",
   "kw": "족욕기"
+ },
+ "dry-eye-screen-warm-mask-10min-2wk-story": {
+  "title": "오후에 눈이 뻑뻑할 때 · 온열 안대",
+  "point": "눈 위에 올려 따뜻하게 하는 안대입니다. 눈 건조를 고치는 기기가 아닙니다.",
+  "crit": [
+   {
+    "k": "온도",
+    "v": "40도쯤(온도를 고를 수 있거나 증기로 데우는 것)",
+    "rx": "40도|온도 ?조절|스팀|핫스팀"
+   },
+   {
+    "k": "따뜻한 시간",
+    "v": "10분 넘게(상자에서 확인)",
+    "rx": "타이머|[0-9]+ ?분"
+   }
+  ],
+  "note": "눈이 붉게 붓거나 눈가에 상처가 있으면 쓰지 마세요. 얼굴 감각이 둔한 분도 피하세요. 눈 수술을 받으셨거나 녹내장이 있으면 의사와 먼저 상의하세요. 10분이 지나거나 뜨거우면 떼고, 올린 채로 잠들지 마세요.",
+  "items": [
+   {
+    "name": "비타그램 골드아이 USB 핫스팀 온열안대",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7774618889&itemId=20998481459&vendorItemId=95769213440&traceid=V0-153-30f5f617a98a7f50&requestid=20261225180449733050166521&token=31850C%7CGM&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/tl4zWgqsCGMZtRICtrXCrTCScVA62Fwl8izCQ8U8sVfpluFQf4ewBAX8kiQwZGx9mtVI0lIQqgc5J63NQhbMGW1wLW7An2PQlKdeyL4eAahw-6POMm8x_WA4z7iV2iFyU0dnqVL87j5gzgdF__Sm4EauzlOk806oVQwpf2VDQL9bWAU24lO-xQC1EtSvgPqF3ee7vHZ2653nhuhcHb38wqucAqLWl_c1bdI7TozQr4lchk1eNeDJGTXiRC5e8fFtAGMPLJy82-JyOPWtEIzr4AOGwo_JiCG6NcGyRCxOtkCElPMLXlTNDwzCBPsp17kh8mwn8LftSG93_-myIHIRGkuZOEYo8ToF5TzHVkq52nc4WBCWtxKZDldC3tVj8rJvslXjc2BCopxTYrFZRJs27DlifOHVsJsYL7xjxF1t9BHtCyD8MBJqYPOZ_IbC-iJdzfB39o_WA4uliDfcqDMu2QC2e4qjKyX_49mw5EagCWrsjgJ0nAI3xz-ZUlYQXzMBm7HXo3gzqiSY9_UcpUYN_lTw7SVw9_90cqA361AqYjZ7bxNYK8l87Q6xitWcRWYCP0rtroYAJhUktHsg7HpjR3A29Oqx7OpWog==",
+    "price": 19900,
+    "rocket": false,
+    "src": "search:충전식 온열 안대 온도조절 타이머"
+   },
+   {
+    "name": "라이프엠디 무선 온열 암막 안대 충전 케이블 수면 부드러운 와이드 밴드 온도 조절 타이머 빛 차단 포근한 세탁 가능 스마트 눈 피로 온 찜질 휴식",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9161025953&itemId=26984121958&vendorItemId=93952927650&traceid=V0-153-0f6a9012b680f179&requestid=20261225180300411297699630&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/12QS_SnUQGXrvhV_12Msp4g9P4pQ4075QqBa6g-NUz9HfqihZnZVoC5VHKCcAs8wuCt8oOGRJA8aJEZVMagwCWIQlQKv6W0QsobZQezGyY1FrXFg3aeIMmkjXjQDN6zQ4JuqE2GKNUMtyqlK5MuwAA2zOKtgnEA-OBKiZ6l-mDQkIxe89yUlOFtJfFjN2fMTZSZV2qPZjBYN0v_YPLpBls2oQcEMeWT1w5YYIDErGndaVuG75ktLiJ8qYQJ9h_ReX54GEpAcKeLGle0EkgF6eWX_GcnKkPWH2BkowKdRojUBS59wrM5gE3G66tMatpMnnacZTZ5SwePhqkd0hn9fnJOtwOx4NyjauAd2IBIvGmhCpk7T-LivDFto8XGIDbFVNOCF1D_F7zCQ-rWSN6FztQ28I3kkG_iyK2wPpTBv9cWAls4wR48q18KjthadQSUomhHl61CACP_mPdak9bBgKXoKnPZjobLLSk4dmTpYkPK6_KcHIhKy92IU8iYvBcK050-X3EmAdkoq6KbkbEQVa7XdcqCmdBGw_JULjm0sp-j32tzLkS7B6f_lNA==",
+    "price": 24800,
+    "rocket": true,
+    "src": "search:USB 온열 안대 온도조절"
+   },
+   {
+    "name": "충전식 온열안대 무선 USB 1500mAh 3단계 온도조절 탈부착형 눈찜질 안대 충전케이블 포함, 그레이, ES017",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9794225001&itemId=29325249946&vendorItemId=96239628123&traceid=V0-153-956de111123733cb&clickBeacon=fc214620-0041-11f2-b2bc-5a7282517a5d%7E3&requestid=20261225180300411297699630&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/6DxguUHNEGzl6deN6AMwVgDC3P9sluf5p5bE1hPRuEBAok7nhGygTdK4oVItxXVhQI-3v7dCe86R4DvRB9U1YIFM_68fVNZGnu_CMzSeD1ouKc8gDjro2kUmXs6xQfkOQtcBXv4rssg5sY2zN0sbzeDguJFP9xWorh4-7x0reN8arryBGRiIkORAumjWUI-BG6rKTyt44cNWO-HEVtjQ0ACn3w0xULSdfjDGYZDwTs4ZVfiW2BPIo5bm_a0YTLTt3j6j6oebaEb9OD7wGcEDYPHDKVIcerZERl-AA1xkv_EOFq_Xu45_-wdP2cLi7HMhbNEsNiYpNDO-VaEFlVi5IafaAaWDxo8zHuR2_aCzGcDSxl-jSazEeZ1hMRPtESwVbJRH3aJ5bqoQXF0wpqdTuQ8GmGoEViittvmBlnek4LchQdmBNWwfl5oQLsw9VgAgKx0kxw32Ku3VoyYYhaCdyLDfeSfFgI8d2o2SaQKstMbmym3BN8s-VeQXuoiClazzcGBR6TMovQvVtOvHiWDmqv0CMqxoYvTDVf2nvRR2-A==",
+    "price": 28900,
+    "rocket": true,
+    "src": "search:USB 온열 안대 온도조절"
+   },
+   {
+    "name": "오늘하루 스팀 아이마스크 온열안대 수면안대 눈찜질팩, 1세트, 50개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8551295675&itemId=24543343862&vendorItemId=95904403018&traceid=V0-153-c91140e76093827d&clickBeacon=fba6e600-0041-11f2-bda5-9d3ba49611ed%7E3&requestid=20261225180259618213884514&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/rOc1HCWpdDy27F2arBohS2AQo24NlorR-of1ZutCDl27yIwPkgzU86yb1R_dzH1HzfBBJx71bZF_ABGY7y-CY85FbFCyjc_0Me3d_t-6LGS1lrtkRGyogilRC0d_DRaukq4TRDxap5FqDNJz9lPVXkn9KE3ufjTUmn79sSTYB8y7WljM06QOTCm_vmLF4By4llV45fL1eFHaVZCSXC5k5l9LOT_Q5GQlz0rQqoK8XgclHhww9M1slwkIRDYHRz9ZjVoKvAssOTCWo1Z-TW3PPLrDlSILYTm0jfGXw57kVyAvUlaFmwQmTPpeHzFrDJP_WN6YGxRSP-Y0g7rLcyb10qIIa7n6l2MXVO_UgKfbDfnzjqiF1Ek17hUfgZJO3I8HGE5XuJ98aafZ_N5xrLaOhVemvSEMVgyZp9g68P11shsms07OFyv5y4eVorHNse2csNpWuybIJGINxKfOW_kM1vk0Q5v2AiQGR4-VU1vE2L8bwXRUt3eHJvDol8zT9sv89BF8Xapr8ttTcsNYsHtrcK6Ra_0Ou15P5YrpPBKmnM1SNnAfZ8u6tasfyKF1onSM5EjFWb8nDATYe7BYtdG4NOF27tqNof3upwIv3w==",
+    "price": 19250,
+    "rocket": true,
+    "src": "search:수면 안대 스팀 온열"
+   },
+   {
+    "name": "USB 충전식 실크 온열 안대 온도 조절 타이머 블랙",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9749378672&itemId=29191629985&vendorItemId=96112479064&traceid=V0-153-5c41515718787e91&requestid=20261225180300411297699630&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/u9O1_Oy-s6I5NJhyu-GfKxdcSZdZgmDAEBzGSmm1plOzunkOJHi8VD7Jv2ak6lC6gS6zaie6p7Oo0vQxGSC71ybrpPuVHOBijP009pKYCpIslsX7vzdyZVoN6v4avN6cmUiMI9z16UgGUJ9DX6k7w9PdkeA6D0v_iWbOI2VpxqiQhjBygVhUBVTal5QHvIQR1DYCLOn17VZKlrdnGP6xGRAJ3r25VcXsrG8ZIv1POyXN9SlUN8XjI8DAg0eQ7inwpofeQJkOSGiNJX72LV7e_-wcaK_cUTXEU7QWBJRmHyJuGViUP2bADl5MDiy9p3_Y-HNtfVzmKO5LjtKZJwVOY3RpRYK9ni-KIRuxzm5SjM4j0uk0H9orcAaLmPsxuZCUv_PeJn4ezm_HHLWURgdguC_gmctPUalAAzNf4MhFx959PD_Maq5NV5WeqcSEIV17eWKpOlwN_RLIVrdbxArvb_Ys2IYpe0jGEnumvEYBfZOuimWU6cHdo2etQQCsYlP2hykc6hrwjnYrNZo8y_UFRuEfYtund9eoI3qlm1qWRhjY5QovRJWeJFzn",
+    "price": 19330,
+    "rocket": false,
+    "src": "search:USB 온열 안대 온도조절"
+   },
+   {
+    "name": "수면용 온열 스팀 아이마스크 일회용 찜질 안대 눈가 보습 피로회복 숙면 휴식",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9564360887&itemId=28543407473&vendorItemId=95007281614&traceid=V0-153-2363163eb768627c&requestid=20261225180259618213884514&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/sz9rviYuGLVYr8jjs9XjdnaiobUkjyhg45NVfUiu1g--SvC-abEyBHu2OdvSaLSOush2MBls8FGK_U06M1IwXByx4CppFAWXSJRLNhnaIWHzgXfzyUAdECZOuT5zMZzCdMkYvTCM3Fz04c7hNxQ_78RiCUluNtylQOhuIzDwJdGyyXkHJuJ_gETYHfd2uP-lQ2VzWqcekouD4-ThoWD30IS25NVhw5QahToorBwyNHIEpsuL4yAY7Rgf1BJur5HciczBhPhVts6RVZ-vNZloIgdXXP4niqeJuYzTA1ELRw_FzMsMLH6VTwoW-EUXnVRGd3u3NMQpg5_ZW-Qk5BqDlXudsZTa_6vCYCZHg9RcXrefcNthLfxcw159prpBYbxKRH8yCaNVZw0JgP87Su2GYDO20lJln2ciVnrWwF5ewJQpFVF2bGJw1omwgPVjSwDJn64VdZazxVVi53sQwMyEbzH8J8Qz19R8-rAgvdfY2-0TxosVIFi1RACfyyI_Vy2PQrAzsy56B7oDENmENJ1SWnXzwBC5hPIXECXtCIahBvdaw-9WTf4Wd1p-fdRfpKpDD3mW7oeHO7_wpbD-nQBArHNcA7kxT5_DpY0Y6wK8Fj_bUXsFN1po",
+    "price": 300,
+    "rocket": false,
+    "src": "search:수면 안대 스팀 온열"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "40도 안대",
+   "하루 10분"
+  ],
+  "rule": {
+   "queries": [
+    "온열 안대"
+   ],
+   "all": [],
+   "any": [
+    "온열.{0,12}안대|온열 스팀 아이마스크|온열안대"
+   ],
+   "not": "진동|마사지|기압|지압|안구건조|가습|의료기기|메구리즘|코지사이트|골드아이 무선"
+  },
+  "kind": "tool",
+  "kw": "온열 안대"
  }
 }
