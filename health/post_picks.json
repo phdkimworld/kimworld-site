@@ -29525,5 +29525,112 @@
    ],
    "not": "BCAA|캡슐|[0-9]+정|졸리|오메가|CoQ10|딸기|오렌지|망고|애플|젤리|구미|그레이프|[2-9]개|플러스|HCL|염산|농축액"
   }
+ },
+ "bp-high-vitc-500mg-8wk-story": {
+  "title": "혈압이 조금씩 높고 과일·채소를 잘 안 드실 때 · 비타민C",
+  "point": "한 알에 비타민C 500mg이나 1,000mg이 든 알약입니다. 혈압약을 대신하는 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "연구 하루 양",
+    "v": "비타민C 500mg 이상",
+    "rx": "(500|1000)\\s?mg|1000 플러스"
+   },
+   {
+    "k": "한 알 500mg",
+    "v": "연구에서 가장 많이 쓴 양",
+    "rx": "500\\s?mg"
+   }
+  ],
+  "note": "1,000mg짜리는 하루 한 알만 드세요. 종합비타민에 든 양까지 더해서 하루 2,000mg을 넘기지 마세요. 신장결석이 있었거나 콩팥이 안 좋은 분, 혈색소증이 있는 분은 드시기 전에 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "컨트리라이프 버퍼드 비타민 C 500mg 타블렛",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8289153393&itemId=24420854637&vendorItemId=91331037777&traceid=V0-153-a7dc0e6fd898ef51&requestid=20261222235822371164940022&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/7cwf8KVbVXW40A1F7cXHSkb6FLqHMhuZO5n5_YG_bX5DmSsq88-lt3I8SNOjNokOiTqQNAE9ebYCTqrBcOXZuXNWZsrT1FpxFYLiNQQeuZf_OxhUmkKGN-eiNhMolNrNEpPQuPow02hFD75dTLgLuMilkqs0xOb1ZZZqukLknUMcUHf130g-t7dPJSv7mxq6c9RciZ0WnkuslDdj2U5lLku90Ui7n1lNjc2yWNkSsT3n0BvVS7-bWe3aDXBQRhp23GBjn1pPg3Qh97ZtaoGYqQg3TGT5_0PF0qm1eLjXNBPQOgVImGHJJ52GNZY_QiRwZCPJNJerSk0w9sBAO-ifcHt9y6io9PMpFOfp1TWNQ7914FuAuz2TDRaQ0bvb475QTcPIf-b2qMwGV0of3SX19nh3mHYWm2jTQ1eDkO6P2t6NduB5MV_wFYKdKCdYoPRWwQWRgqyX01brLtiPl8M1Z2JCwTCPJ2XI3uQndYerXkPk5Kw1z-1iueuCngOYesIqJeII5YAc6nEzoK-9ZzwkJeevkV73sXOCZUv3iFzepGkBtcDgSzSvGTw=",
+    "price": 28100,
+    "rocket": false,
+    "src": "search:컨트리라이프 비타민 C"
+   },
+   {
+    "name": "블루보넷 버퍼드 비타민 C 500mg 180정 아스코르 빈산 브산 베이트 칼슘 시트러스 바이오 플라보노이드 헤스페리딘 감귤류 플라보놀 루틴 효능",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9061202978&itemId=2086309088&vendorItemId=88949710766&traceid=V0-153-f4fee268c98bc9e7&requestid=20261223040419555001836566&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/SNVbCpl6oWh1NebMSNtjjzJz7zgwQSwe-b2UbdSIeowdavczMCnjGCjrdupFYhnLFsU_vaIrV0199AxZJPVNcOFs2thyW-BBZuklHHEGWosWuTQrQDYAJM3sOy3vvrgvTRG-i98tHxx43B7I_SajZyqfYu-yAERSf_JlQcfcndNIgdK9I3k709JFsSq2FbSe3dMbJFjv37RJq2WaFLNJxltCemMkUbXG9XposR9O4KUG6LGM9PyOZ_waW7f70JDy0cJrOvHnZflM-Jd8cMq2LzzLTnxfHmoB2CjlSHcuB7VpMKXpcyVxoxjS0RJN8GGm_n8G9dHsQbMrtiLVBtRUvHdYqOxRB9EAwwfIFTghly2SmKAC9frRCckQ7JbbBDOysoI4ubpWHqRXTegGRcTbSHZRCJ9J9X24CuDyI7uupMowKJU8L-F4DVWJXHt3T9uitFmsTu1uUpdMur8emDhCutlRZMINda1U5SaPR9tk6NoIfYWDLM1KfUr5cLr1jTxrplHGYLNk4FIKuQ1aRheU7-Kw4_cWBUQz3JgnbasjKe4WPt_WIcpHBL3Q",
+    "price": 41500,
+    "rocket": false,
+    "src": "search:헤스페리딘 500mg 캡슐"
+   },
+   {
+    "name": "SOLARAY 솔라레이 비타민 C 1000mg 바이오플라보노이드 로즈힙 아세로라 함유 캡슐 100정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8702654708&itemId=29001426485&vendorItemId=96104108760&traceid=V0-153-973525011717590a&requestid=20261222235821751120960828&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/JnGnnBLIyWzooaIUJkNiBzB0AIKfShhOzJsplVFIruT8l_SWcQBCV5uRLi5GyEA0dDrZvrLoCeRJihPoLVrOpj2yg3brwBsweu9KdgKpHL-Wou06fVFqdc5sQfKRLU5fs_-fyeBmtuoNeEkh3IQ6ZwBmHIDGuyrr8Ql4DtvJMUtDocEsxVhMXeEViiTN3bGkykSrYMX6kzd9z3vBlJTnCg2ztcrnEuX-Eam7F64q2zcwuHcDI0tTvV-Tj9olFqkpwkqHjgD6EHMQJ3jW7him6RSl9eisQcxvFlu0SoLY9lwfmLC_SnAlFajwUtvVbOGBcDnLfCK_a-R5p55H_QuZ-GB36bX5imtfC2i7WhQ2JnRdYJWmwAPMEKMKXAa0qpp-bhzZLCSq8rhjOOwJBdWC2vlvGb8C35rOuX_O1bwNFWmJhrXkCeMIUX09QAwGxWxU1BbUm2XCnFG7gpIcXz92LAT7tn9B-N1o6NXXseYqHFW8MS73dcAmjEhtzniVs0SvkU3zO12gx4O1S3MpihaOeKiMJ07J83FtlQk91A1D_mcCAH5s6QfF",
+    "price": 84890,
+    "rocket": false,
+    "src": "search:솔라레이 비타민 C 1000mg"
+   },
+   {
+    "name": "Nature Made 비타민C 500mg 100정 Caplets 2팩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=1281743580&itemId=24243074749&vendorItemId=91260081486&traceid=V0-153-0dc5ed511e1f7e16&requestid=20261222235156908001839742&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/ExTZp14fBWrMtAJ0E2vI23Eec8IHQifS9gZQ4M6degti-w-L5tN1GkkVNT-FA7sJtMdujCVB_No5ckM_N04hzYQsEMV4cyN-7i1bx7Mlm4c33Qq4aLaWEQe9tjYgln4hbpGP8yLu1W3_A9lCI1yEzuIDyZX9sFRjg9FBWRJmvC13zIFhfsxQnJYzbybxgblZHMc7dxUFSqNuJdMypqZaAJlwgrXdl_80YUNDHHB9ND3_RUPVwlUsTx026R3z3K_J-9KHkvgCJxXHL9oqx5dJEgT2684p8_JIFqUDBCEJa1fNom4bbI43_lTvb40J88fJYHOpCSB0iapkIxkCxMNW1ZnYju3scLc-0DsqzFfN8cvyG3Z8kjHKlG-nmlUN7iROOo4TrevmRXhRNMXwlB0TJEjc__TlQHxHvDkDrlJuFBlQioI8dfx9-379Tt7beGcigJEu_jyVRpN0oY1sFw9PgzTql7y9tGxD-yeZ2IX78lotzXSAb9kfWIOa7Ef74Z-HeaaJE2ljKp8JpRnSnDbUpBR1J2SFSFXQl0-hp0vq4BnmZAzH5wtI",
+    "price": 60500,
+    "rocket": false,
+    "src": "search:네이처메이드 비타민C 500mg"
+   },
+   {
+    "name": "커클랜드 비타민 C 1000mg 500 타블렛   Kirkland Vitamin C 1000mg  500tabs",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=5972961490&itemId=11174419186&vendorItemId=96512478463&traceid=V0-153-c17cc4b30104ca29&requestid=20261222235604068059221115&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/cILj6ZqmfMa5MhSTcAw_hTnEGnm3UapJ5053OExFOJ0cngBUc-v4h2bCGDx3II9iJ0W-Qm4j5DdwFXGUUxqElcSvm7hsb4t5Ii-tTgSyLnrEEfJHeOBrc-3DEzwSMFXtz22-3EIkMayqFhGpr55Rgz3PpvG5YlK_Xh3sqfSVrtUm3ZkmFsmP25zkEJFJPWiufbqVS7xVch0QYc5cVjq3bCiX7U-PGVlbbyovGnN8OoTAx3pRdrCdkqwJKf7cUykDpXGDFZW2ewLQmHjLNau1YaeakNOHqZ0NlBSluXJMduGMQCtwn8M9U_2Z1siLXF-z2ALkqeaf4qsWW3F_mSVo2SRU2eTPVFAJiLcJpCaunrK6PHBFzCT_IYFsWgTgHnfRilmIw9-zwwGtbvw8sSKABvhgrjkSwKC6lD61-lodU1ZFoo1ZeCjw6I3GnBzswlASJEfyNzqWqr6Ssu46xyZbohRGWX3V2B_rcN5Mwuxf2ZqyGB_39sG8rJFvaQRf4PCJn6x5VXWaIs1gqNclrCAfdS2PGkf0HpX9jRkSUqIbZ-T1teCBt75k",
+    "price": 62460,
+    "rocket": false,
+    "src": "search:비타민 C 1000mg 타블렛"
+   },
+   {
+    "name": "커클랜드 커클랜드 비타민 C 1000mg 500정 x2통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=5972961490&itemId=20959341888&vendorItemId=88888444215&traceid=V0-153-c17cc4b30104ca29&requestid=20261222051444946202881179&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/SjapgZ9x6NhhnZhUStUK3JYH6GvLD6jA0JGwGZX2gbSgAtB8YDp8Ae2SYIKJdplgKAnk2VKZMk-38w-Vz4cC5kCDQ96xm-gz-OaECRRj1fkCgfbB4InpZJdh-GW2UjlVNsb4-GFy9qnK4w44Mnc-vkMOqd2oVgzo6Jl6aBdsVw0601ysuX15pwTVb9G8ZEGYtJqVY1elQpTEH7wyqFoOtWeufdNQmX3r5TY1QSZkF4Ra6b-Ix2MUjb6-DSddKv1gT2Fb8FkiTapvQU5sOq_W24_e9IItoAJRhHccEsALs56vohdJ5utvQkNszW5KZ1ga53sAkiM_w504_2eMGWr37kb-Mg6VqC9Vk7e6OlaYJtmXfnRK4KHCoHZXPXZB0FEpgCRNpwPfmzTap8pnUMmFICX-TyEFhcNVDxqVy4YLxkcwfjIx2XsGiFDr7Elt_b9uOh2Gb1qLlg-FVVdeou9hky0v7RqeeRI2DcigveH11Inn2AsIuzkQ4SfwqICgUwBV3zhT3KxCkL_w6R-9Kdgntt0jNcBkl66Pjs8vWZ-LpdMlLpD7Yc_S",
+    "price": 21000,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "닥터스베스트 비타민 C 500mg 베지 캡",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8402642643&itemId=17593691917&vendorItemId=3087887480&traceid=V0-153-96657875e9f26782&requestid=20261223143350967242640381&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/EYReNhiuPcz8zme7EYDfEi4-ZT3Vk6-1wG8q9TNRT-jxHyzQh462nngqtQ22pJYbKIwKx9D0mFsGyfTVRYA_LxkBqBGfvARU2vm6k1glAmWpjwGtp9y6ZqrB-Q969h_elSZcNBii7xKLJo9yNHzHzffupc5h3NliRw16u5nIqTUdOjEWaIi-dTOn58y0VlFH2yGEcHb6Iv2jUBLoNktfhGG2B4hCLgpfg-lFqOuYru2fWFviex5MmIysqFrQSKlYagjAbpcawJcBUE1o4n2LvtGvYPqEuyDqA6Kwdm2w49-9pSXGTv3mMXkCGZ6ZCuSo2C1vX83zvPNSqtaLc00x_pRMp8e9DjtFeDO3f1y1elTTONyxpLYPv5Bkbt4SAIFSUUjYRX1Jrvt0-N3DTStJrryt7HxWMSMl9X9hMgbz9st9vZf89z36xCm7InRo2CtLeMiUnh0kNuPvYwe8IRbsW73AYcerIrkZCUcIGoVjr5LPjD6SDUzebLQfLgvECVE84Lcv5UvyKaPoMrNbw7yf5tHtTS0M7y1sgXq57ejKWVq9GJmYpWzqIcXhp7cqCWrZNMBjdXqC80-VaEgh3hj0NKTLc_uCT9iSzOmP-2UwAbHx",
+    "price": 15840,
+    "rocket": false,
+    "src": "mall:vitamin-c"
+   },
+   {
+    "name": "스완슨 비타민C 아스코르브산 칼슘 Buffered 버퍼드 500mg 250정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7808568028&itemId=29053916421&vendorItemId=94223513324&traceid=V0-153-edde01be904b8cbb&requestid=20261222235254679253255770&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/vJvepLkv_X1aDsIcvDgGUBZd59ibDn4ilRJBYzHw0u9WBfujdbYIhynWN1N-A2l2K5KFCvcRdVbBsgE0K2aKfWeBm4D2t0Kbb2vDpVQwkLduXStNUn_DE-FhJKq0_LIA08M6s9FzA1T-yypTVKRc5rDoUgVwIbbF_A9de3AYls1oQsKIMNyyNhM0FZgNqVJKiWEFHSFNbSrVx6tLbW2ccw9lDu-ALK_3Vn55TpsaOBTrEllBsBUs9CLiQZRbLDf29ixlNualP-AYQ7n7Dq2eUUKsh6FGcz2kUz1Q-UigmrP10VQe_imcPgZq6mZP1i6tj2uAnbPhUsQlD7_5styAjYdFIhE7GbwrU-RwH_dOUJ9moiTh-qA_KQVFyzcifz5WVEHImAc0kHvyCOs8abMAnpUqD0kqRdFCHS1nbVVdRPl19xcJFxs8B7pBja2m3sNIxofS0z34l5IZIcuV57OMMfRaYcOpBHU4reij1CgH7p_rB8_f-hsP6et-I5hArANsfZaIHd0K7a-9EkASOxcHQdePrLDB0CGcUA4H0eMYbXNfiT5hB4Q4KpVZwQ==",
+    "price": 32400,
+    "rocket": false,
+    "src": "search:스완슨 비타민C 500mg"
+   },
+   {
+    "name": "고려은단 비타민C 1000 플러스",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmvitc&pageKey=8157279876&itemId=19470052569&vendorItemId=82828034366&traceid=V0-153-45d1564dad0526b5&requestid=20261225002725878288554383&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/KwAHiNA4FuIuQnsIK7rWqhrhzS0mQ19Jy0QLbm5nX61_3iw4tcOtfBFVgF6JTGEaRaptXvOdmc2hInYGQGWTFrP9TDKORbLxBT_5KtUqKjj-fBRPm1BRibAAN3ubQY1-eQgwuAGWXCWhupeoeeUQpBJdonsFhXYgMsKUOye3pXN_rdLmfbEVjMyic-IbF2Xk4WR8ZVDgzWSMWJOC4YPbXbzwrF-6fJdKIuTpn89WoAxx0rtiasKQ7w6HBrA_8xD0vbNpSJetI3PZbRZQv7h4Y03zsJnwx0A9l7RqvWcl_dBi2PZnLAAWyN4kfwlOY3YFIBCsjfC10W5rbRAKjOZaNdLVvF_ZaoZWjCh7AW_NjoUSda2b8gRxx1PLeM9-Qy9somjHdnFDZsKgvohNBGdQqvWOBQROdLbSqaFn3RALvtCJqh6Be-wA_wWU10lwtb88Wi_ta0-QfxAxiIT4O5BDQ02xd0OgapBAeIqsDkVAFt-g5o3DRY_D3GRIntg2biSqWYuzfB5Jo7esU9LRH8bZRF9_ddBDI0JqemOqILhCa4ABv18sElhr869Hx-G9Dg==",
+    "price": 43560,
+    "rocket": true,
+    "src": "mall:vitamin-c"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "혈압이 조금씩 높다면",
+   "비타민C 500mg"
+  ],
+  "rule": {
+   "queries": [
+    "비타민C 500mg"
+   ],
+   "all": [],
+   "any": [
+    "비타민\\s?C.{0,30}(500|1000)\\s?mg|비타민\\s?C 1000 플러스"
+   ],
+   "not": "세럼|앰플|스파클링|크랜베리|카무|앨로|베지테리언|퀘르|커큐민|리포|츄어블|구미|1500|분말|가루|글루타치온|콜라겐|아연|2\\+1|철분|실감|네춰|바이탈 뉴|3병|1\\+1|파우더|타우린|아스타|with QC|완충형|스완슨 버퍼드"
+  }
  }
 }
