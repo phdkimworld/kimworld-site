@@ -23,7 +23,9 @@ final class SafariTests: XCTestCase {
     func start(_ n: String, _ mode: String, _ ua: String) -> XCUIApplication {
         name_ = n
         continueAfterFailure = true
-        safari.terminate()
+        safari.launch()   // 처음 켤 때 오래 걸려 미리 켜 둔다
+        _ = safari.wait(for: .runningForeground, timeout: 60)
+        sleep(3)
         let app = XCUIApplication()
         app.launchEnvironment = ["CASE": n, "MODE": mode, "UA": base + ua, "PAGE": page]
         app.launch()
@@ -45,13 +47,14 @@ final class SafariTests: XCTestCase {
             if safari.state == .runningForeground { return true }
             let ask = sb.alerts.buttons.matching(NSPredicate(format: "label IN %@", ["Open", "열기"])).firstMatch
             if ask.exists { note("iOS 가 열지 물어봄"); ask.tap() }
-            usleep(200_000)
+            usleep(300_000)
         }
         return safari.state == .runningForeground
     }
     func confirmSafari(_ sec: Double) {
         let ok = inSafari(sec)
         check(ok, "사파리가 앞으로 나옴")
+        note("앞에 있는 것: 사파리=\(safari.state.rawValue)")
         sleep(4)
         shot("3-safari")
         if ok { check(safari.debugDescription.contains("drkimworld"), "사파리 주소창에 넘긴 주소가 보임") }
@@ -67,7 +70,7 @@ final class SafariTests: XCTestCase {
     // 1) Threads, 새 창 방식이 통하는 경우
     func test1ThreadsOpen() {
         let app = start("threads-open", "open", "Barcelona 390.0.0.38.109")
-        confirmSafari(12)
+        confirmSafari(40)
         app.activate()
         sleep(2)
         shot("4-back")
@@ -77,7 +80,7 @@ final class SafariTests: XCTestCase {
     func test2ThreadsExt() {
         let app = start("threads-ext", "ext", "Barcelona 390.0.0.38.109")
         sheetTap(app)
-        confirmSafari(12)
+        confirmSafari(40)
     }
     // 3) 둘 다 막힌 경우: 안내창 글이 바뀌고 링크 복사가 남는다
     func test3ThreadsNone() {
@@ -92,6 +95,6 @@ final class SafariTests: XCTestCase {
     // 4) 인스타: instagram://extbrowser
     func test4Instagram() {
         _ = start("instagram", "ext", "Instagram 401.0.0.21.76 (iPhone16,2; iOS 18_5; ko_KR; ko; scale=3.00; 1290x2796; 1)")
-        confirmSafari(12)
+        confirmSafari(40)
     }
 }

@@ -2,7 +2,7 @@ name: iOS simulator test (Coupang hand-off)
 
 # 건강몰 쿠팡 버튼 → 사파리 넘기기를 진짜 iOS(시뮬레이터)에서 눌러 본다(2026-12-26 운영자 "사파리 니가 테스트 해봐 아이폰 환경 에뮬레이트 해서").
 # 진짜 Threads 앱은 시뮬레이터에 깔 수 없어 앱 안 브라우저를 흉내 낸 앱(tests/ios_sim)으로 한다. 쿠팡·통계로는 나가지 않음.
-# 결과 글은 주석, 화면 그림은 비공개 저장소 ops-data stats/iosim/.
+# 결과 글과 화면 그림은 실행 기록(log)에 찍힘.
 on:
   workflow_dispatch:
 
@@ -39,23 +39,12 @@ jobs:
           set +e
           xcodebuild test -project InApp.xcodeproj -scheme InApp -destination "id=$ID" -derivedDataPath /tmp/dd > /tmp/xc.log 2>&1
           RC=$?
-          set -e
-          while IFS= read -r l; do echo "::notice title=IOS::${l:0:600}"; done < <(head -9 /tmp/iosim/result.txt)
-          python3 - "$RC" <<'PY'
-          import re, sys
-          t = open('/tmp/iosim/result.txt').read().strip().replace('%', '%25').replace('\n', '%0A')
-          print(f"::warning title=IOS::끝(코드 {sys.argv[1]})%0A{t[:6000]}")
-          x = open('/tmp/xc.log', errors='ignore').read()
-          e = [l for l in x.splitlines() if re.search(r'error:|TEST (SUCCEEDED|FAILED)|Test case .*(passed|failed)|Test Case .*(passed|failed)', l)]
-          print("::warning title=XC::" + '%0A'.join(l[-300:].replace('%', '%25') for l in e[:25]))
-          PY
-      - name: Publish screenshots (private)
-        if: always()
-        env:
-          OPS_PUSH_TOKEN: ${{ secrets.OPS_PUSH_TOKEN }}
-        run: |
-          shopt -s nullglob
+          # 결과는 실행 기록(log)에 그대로 찍는다. 그림도 작게 줄여 글자로 찍음(공개 페이지 화면뿐, 비밀값 없음)
+          echo "RESULT-BEGIN 코드 $RC"; cat /tmp/iosim/result.txt; echo "RESULT-END"
+          grep -E "error:|TEST (SUCCEEDED|FAILED)|Test Case .*(passed|failed)" /tmp/xc.log | cut -c1-400 | head -40
           for f in /tmp/iosim/*.png; do
-            sips --resampleWidth 500 "$f" > /dev/null
-            bash scripts/ops_publish.sh "$f" "iosim/$(basename "$f")" || true
+            [ -f "$f" ] || continue
+            sips -s format jpeg -s formatOptions 45 --resampleWidth 330 "$f" --out "${f%.png}.jpg" > /dev/null 2>&1
+            echo "SHOT $(basename "${f%.png}") $(base64 < "${f%.png}.jpg" | tr -d '\n')"
           done
+          exit $RC
