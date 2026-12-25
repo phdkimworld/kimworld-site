@@ -28965,5 +28965,96 @@
    ],
    "not": "구운|20p|20개입|맛병아리|맛있는|혼합|쌀|저당|단콩|촉촉|찐|삶은|냉동|과자|스낵|파스타|두유|통조림|씨앗|캔|레초소|칙피스"
   }
+ },
+ "constipation-white-toast-to-rye-3wk-story": {
+  "title": "변비인데 아침은 꼭 식빵일 때 · 통호밀빵",
+  "point": "흰 식빵 자리에 놓을 통호밀빵입니다. 논문에서 쓴 제품과는 다릅니다.",
+  "crit": [
+   {
+    "k": "식이섬유",
+    "v": "100g에 6g 이상",
+    "rx": ""
+   },
+   {
+    "k": "원재료 첫 줄",
+    "v": "통호밀",
+    "rx": "100%|펌퍼니클|홀 라이"
+   }
+  ],
+  "note": "밀이나 글루텐을 못 드시는 분은 피하세요. 변에 피가 섞이거나 갑자기 변비가 생겼다면 병원부터 가세요. 장이 좁아졌다는 말을 들으신 분은 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "!노커팅!(맘베이커리) 100% 호밀/천연발효/ 무설탕",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8213933991&itemId=23585940468&vendorItemId=90611820075&traceid=V0-153-b3e88d1e380f3d62&requestid=20261225135103069204052163&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/LVoVcYdY94aquf_jLR9zxBcY2HbD99o38K0x0t0TPzkaUem6aErUQvAfPQlAGBfYfHMyJbRY7JWV8kMyrRPTH52aiMVStrRzCpG3O08G3w9wgQY_CcywPaU2J2v0Wg6uU5FVwSbCfMK5icSc14FKq-_LUluLLEUoc6n1uyPVieAW9tL7UcxdCdWzRag5FqAF2dY740TU4cdaaceYZBsv_bIVtmWwjKLpBw21WrGhxuNcab3vt3PmsJKU-w1zoMv_e7ITgAl1lL_E1Bc7NK6i1ggiDXbiFoOthnhRBlylirItRNBjJIgIn6KBScBIP0O0-BJjKoBQyriIKnsZE2nFYBGYV9cXDQraDygtwgnV4tfgywE_ar-ehxsr-FqzMQpCHzKJGdl1VXfSm7OtbZK5g7cqg0Yzoj3N4RZ_ZLTNDZMtluR1SfHP8J7Kqi38EMnRyxmr1dm30XEndSGM99rFuXcKjKj0B9OR7JArtyhwNmfc3ca9wzpMkEToAxTJr29Tb_DwuzCT6wk05ZLAA1K4L7WRGvOs-Y7hfI3PyYL3JAZyqfQPqjD1jtJEkQ==",
+    "price": 8000,
+    "rocket": false,
+    "src": "search:호밀빵 무설탕"
+   },
+   {
+    "name": "메스테마허 고메 펌퍼니클 브레드 원통형 250g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8499259284&itemId=24602107376&vendorItemId=91613576443&traceid=V0-153-9b0b02fc7f309a82&requestid=20261225135103990165226992&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/eGD5g_oId0KeDI_QeCEsGqQRqNjh7INylYPuKFgwYKFF1iMdJTHsqIdF3aZkXfGqZH28Mcy0OBEtEARdvGqvl6pplfwg4BMz5tk-7zh7FMmBjmIZQts8r74FyYSnecSOhiHr56nBAM2gdUCVPPti5HKpAkKbFOhJDYF2D1mTaPkVFFR7nXZ90mNuW1v8w1DT8dK4RozUjTHDWE8sibGMmRHbapOfbnz4m7epF8eVqzxuufPbWTPCVJNTkfJuKac4m5h9AmA5t--8V6ybV__68dC8a4ZR9fM2-WWQ0zi2A6LkMdm3ZY0-uF2R9dt6lDIZO7o8s4VA__GZ7Q9NHdRp87q4OHBlGVz9DhY7Csv8Hop5VQDp-DCDXEqxHGk5BXi6wSO7_9i6zcC_zNzGU0dQGvRipJbX7HWwHO62K7ZJvt15W59k0ntpR-_u2KAozwmJYc344JoEUbI1qzTEInhqBhZ2pT7U61QmUu1KHKWc3k1fRmlk2X2qw6JI3SRZtHtA9kfWC6EIuMgi3d6u1cEELAhhXGbdqQdB7RQ8rYpAkxVzV06_c1lhHjH3",
+    "price": 5900,
+    "rocket": false,
+    "src": "search:펌퍼니클"
+   },
+   {
+    "name": "메스테마허 홀 라이 브레드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9278981483&itemId=67544&vendorItemId=3273056949&traceid=V0-153-7cf27abf90f65ed6&requestid=20261225135103484297690713&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/MYKPXdq8RQRvPMAnMYEOiMsQGuuZkSzJNZH-NtU1XgWIqg-kzQ79I_S6FqwhskR08NTWD2sk3C6-elOH6Ms87q7_cGzbg4EF-ySOZ057zKJc1eHxUoc-Qo4C4YCJNLJQ4x3pVrRrSmXgz1w3elXfsyOrw4dppguwEJTmtZ8N2E6SCcYslNGMgsuF7WaHDIdYYgEqpdNcU45x-xg3OxRinFEjnJIt1xBWWkwjqA-AJTjtOE30rdZ3tvEsX7WR7JDgiQKeEAJxGRC5ovuq2TePVYvpmZTO5_ZmPu0m7l0V2Zu7-JgX2ArxtLha_xhDPg4LepR7it3fAc0TXib4NH4Kd0IUyAqIJ7bQQbOms_PgWph32bqABRWNfQnsBrYqZTXRC8qccePKUv0MZPt0qRDDCSzYhVFRRkaJCKxqOQ_9ec3vVZuRCZ7Ee0ZDgA5_FwwDNmROl-mClzsd4pRzzFpffgjSPjmX8fwo0xUPZ5QyVFO43s7jOL1HFd3s6mtuE3LSEjgz8VLS3dSWNG213fy5oGRpNhNWxLLaLWIWYf7czJkN_KGyNNtiG10=",
+    "price": 8880,
+    "rocket": false,
+    "src": "search:메스테마허 호밀빵"
+   },
+   {
+    "name": "메스테마허 내추럴 펌퍼니클 홀 라이 커널",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=27713&itemId=3102634194&vendorItemId=71090412865&traceid=V0-153-b88bd416cb4145c2&requestid=20261225135103484297690713&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/Nby8Fsgp0hArldboNR6v2caaVVKh89AGxBw7wYNu9F-S8H1ft5TEwrqU0jWsjb_f5DgCr-hfM_Vxn6cYd_nlF7BSEjnDzDSuZoa6ps7IlcBMwtdOqQJ5SfQQPbf2mvOm_0WmuL_Xkva2nRadwJydyk1EluEc5S-Qr3LQRzZgXqqsmGjoaqxK9kZQkWO8UX84QK8W0zUlEMIXNWmJza1a66s2F6_EJISUzgVO_H1-35cfLbou6IBMF_jbGNjAPE3PzHDKvFjZ3Shu4vymMppyNE_zQKBQeD9-JmHYbF5D2XwuQSQHNKDZdnQxLcwAWO9zpXeK3T-3EcPcdr5a7m5QjU7tbybXBkpTRlgChcEeR-mJNxgp6NzB5frnwpC9bifstGSESGqvNgupZd-HZKUWLUU0cHttC1CgCE9SzCzQae0_qWEwsrUlxV3FxX612nVvYUOlXVRyxgkc_63do20Ky-INudyG_4xYMP8N1yEfqi5ao3sNjcxWQLkaoLrIDefDJ4Oty4TSoAgsCh4tAAJcUrbdeA6RuAoMyYSuNhipoay5qAVG6A==",
+    "price": 22570,
+    "rocket": false,
+    "src": "search:메스테마허 호밀빵"
+   },
+   {
+    "name": "브레드컬쳐 호밀식빵 100% ( 유기농호밀 무오일 무설탕 무우유 무계란 무버터 맛집 통호밀 )",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7712649173&itemId=20678193269&vendorItemId=71226490590&traceid=V0-153-7f58fe8c13be73b9&requestid=20261225135103069204052163&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/Kx8knj3n99kqLAOsK6_njbw83eQ6RFBWkvjNDnj0jMpNGB5yrZ9_pqfRFEyu1Gl3dh9teBudD2dRZmOeG9pA4q1vzMa9j6DsX6IJ76h7Kn8smz46RuItIYBOOeUzUwUCK8yIryxqGX7azpaGmfwzsPjowkswGn9brRa7tayUv_vJ221fPEvtGEEaimVW1ehhHMy_AHRDqCtrAqksRd37-68bOAJ1a8UERuJ_Kougio25bXRYpwcRnxYQSVkyPkq-VianNCVqQ1ijzGliWm7DBxBziKGXHCj90D5QhU7SGebPz_BYq-LUcbxCTg7ehBeGFp4MKscYBdb4zc6JPSwDJ3YEIKqEWap51nmZkJseZtEHmBtkhGLDj0iaFu5IFVyhzEwhGFaSr1GDYp7w9kNFgkG8WRKZoFkhxNFOj95wOylcMjGwlpqqAmRY3AY7vcfmaeQA5AbjwwVXYU_kyRYRuu_augaN6lnakD3wmpnybDoR3m4i_UwGJSosyegsaHnan52FAweuojEI22uPQzMai9-CDxwl1fCYlA85t7q3el5lndHiL-h58cc=",
+    "price": 9490,
+    "rocket": false,
+    "src": "search:호밀빵 무설탕"
+   },
+   {
+    "name": "브레드컬쳐 호밀빵 100%  ( 유기농호밀 무오일 무설탕 무우유 무계란 무버터 맛집 통호밀 )",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7712648474&itemId=20678190470&vendorItemId=70913024677&traceid=V0-153-21b8d1be308ebbe8&requestid=20261225135103069204052163&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/uOvtUAwI8-xBYrbkuCPl1Dggv79c9YD65qH6IQxFMr2NkUQrhGjhIH6wNFeeM0KPPJ-WqvQD6k3iWbkLyj0YtBuWSwqD64VX6vk2FNxn-h6YK9vagjDzEHzZ5nmWoyA7H1CI5-mMRDIPDVDmwucwzDUcWkre1Z_f9YbvgHOoFCNzfVBl_7Wqhw2ptQa5zfjJ6ZMOFRw4gzXaeidsQkvUKniTjF6YgMtdPi--q5Qm6qDHdVuKW1fAhJygVRooDSC2wo_yOAAgbzrpj-rB9M3f9RJJ44YVX5E8aWMCMZhys4DRZeR6brB2HAnxNhrNvLIkAKg9a6xu0VGKwUkDiyFDCqZqWJcD1q_qOiNSNYAVqurQIMtjgEQlv1isO10f0JOPrID1MsUOQ_QGOCWRKOpW-Ad1OSe7gHke3ZS20SJo4VX3L4so1IYLViIdXpqXxBzUf2GC-bRyLzhhmb1_242_ZlCvndSHZ_baUYhDacKJ7fmKClpB3iJ1ODBhpfuep1eMTOrECdJI8o-syjqQ1JXyZKiOVFt66k0K7fcPujqcf0ZtaHD_SSGt_kFdrQ==",
+    "price": 9500,
+    "rocket": false,
+    "src": "search:호밀빵 무설탕"
+   },
+   {
+    "name": "독일빵 펌퍼니클 브레드 250g",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8803462510&itemId=25636685925&vendorItemId=92626752513&traceid=V0-153-c5a419ef1d02f811&requestid=20261225135103990165226992&token=31850C%7CMIXED&pt=0&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/NtHWKLb9oQ-YqWioNqaegbCkbJ_y6V7hl7rnO6hE3zkHhddbrnrPjUTXlZlLqgdfJAIbY2uBgw5mx5vAc4msEgw4lWnMvAB-tT3qKoJEZvZf5tDyeLD9taUJYViacpt0FUmqIPRSRttpdYRTB5cVWdQHb_4842rJ7lMja1_NdgLNGcy0mh8klWSq-lAKoCNKd7BZ31lPb8u6yjH7nU9RY1hHGCkDu673UmHl6cfRRo3fNlgsuoccpSGC3NFAyKAmFn7QPOonK2SKZsnsLHzAePSgQszlvZcT2FUUNfZh5GuWhcDA1Ef0X0K0an3pxt-ytf4KPX6da82wJBZP6Sh2hNUjYJXTbnXA4y28AQK7qKINHVTFHvp31FVaHtX7VthGCSR7v_7SDjGj1z2bfriAWZX0Oh1nmUc1qOaIcuqvF0P9rRIyhG6MweRxUMmDuGS9hzauD-81yMFxykPAZju4-4izz9F4UHg7dbctcafrm95QlQjpKhBhhbBvMTF0Ei8TWLlG0_E0PlPWSSY46M_5sCMOwJ0nYCXbJ-GVu-pUTQysm-gMJqoFm_SruRU=",
+    "price": 5300,
+    "rocket": false,
+    "src": "search:펌퍼니클"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "흰 식빵 말고",
+   "통호밀 100%"
+  ],
+  "rule": {
+   "queries": [
+    "통호밀빵 100%"
+   ],
+   "all": [],
+   "any": [
+    "호밀|펌퍼니클|홀 라이"
+   ],
+   "not": "쓰리|피트니스|믹스|가루|밀가루|깜빠뉴|크래커|건포도|베이글"
+  }
  }
 }
