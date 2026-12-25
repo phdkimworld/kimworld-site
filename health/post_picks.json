@@ -28866,5 +28866,104 @@
   },
   "kind": "tool",
   "kw": "만보기"
+ },
+ "ldl-white-rice-mix-pulses-cup-story": {
+  "title": "콜레스테롤이 높은데 흰쌀밥은 꼭 드실 때 · 렌틸콩과 병아리콩",
+  "point": "쌀을 덜고 섞어 짓기 좋은 말린 콩입니다. 논문에서 쓴 제품과는 다릅니다.",
+  "crit": [
+   {
+    "k": "하루 양",
+    "v": "마른 콩 50g쯤(논문은 하루 130g쯤)",
+    "rx": ""
+   },
+   {
+    "k": "콩 종류",
+    "v": "렌틸콩·병아리콩·강낭콩",
+    "rx": "렌틸|병아리|강낭"
+   }
+  ],
+  "note": "콩 알레르기가 있으면 드시지 마세요. 콩팥이 안 좋거나 당뇨약을 드시면 의사와 먼저 상의하세요. 강낭콩은 덜 익으면 배탈이 날 수 있으니 불린 뒤 끓는 물에 푹 삶으세요.",
+  "items": [
+   {
+    "name": "도정공장 씻어나온 렌틸콩, 1kg, 1통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4314564132&itemId=5011906508&vendorItemId=72321819595&traceid=V0-153-f8bb432cfba888f0&clickBeacon=f1650020-ff54-11f1-acdd-07e95c2ed5c3%7E3&requestid=20261224134611716044461632&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/KrMATJ2PJHTtUlnAKo6tWKFNsfbA-94XWtA6biVbjEvNcVCd1N7Psg1Wm3J-y2hjBnJ6PYYjk2RrnpkyUP2l6Q9me5CM2uuUIKpxFH3pCiNpOKDYFyJOsD8UpRvIyUKfbqmVtOjOHVIdpPQxqpKo9gwOpQa0Ot_j8AsE-FrguwoLfhNwvjO1D_DIyLrRYBoZsLw6vO3MKWjnfwbf7lUQVrAFYXJyG5nKeOUoD5S6S-1As3i3OMuDiNz2ysIelm3wtQ_PmLRmO8MHCyY919Q29gpygqJ1wmkPXYCk_VA6GmpookjoJmRXE0gFndAXdOazwpYGS5HUZubAk-iIsf24mgoTpksMfaQYKN1B6jiblKLkom9WXmfk58QQUzZImnp8A7eJORNJlsUrtQJyI7grWgKSodmHY29t-sfEmEwdYzOdVJeXW2jYLloLlLb9IvAEvGrjuK4LvsHJMfIUgfhJ8OttJj4MWn9FfSZLdqnMmN4yywxbCGBJVUWViBsn2RvwBkbON_Cczlu_A3qOQuN8",
+    "price": 8240,
+    "rocket": true,
+    "src": "search:렌틸콩 1kg"
+   },
+   {
+    "name": "두보식품 렌틸콩, 5kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9171853302&itemId=27032298470&vendorItemId=94000831534&traceid=V0-153-8940e0a627fceb23&clickBeacon=f164d910-ff54-11f1-b1f1-24fd9fdef252%7E3&requestid=20261224134611716044461632&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/FRxXCbPZDeCAl-eqFXEuSEh4pyxVySBCyJobImSnb671NKmuxLcvYiNOi1rHFCUvSkgFxuj8jfDp2L_GhQ-84A1SG17RgYrK6cf0WqbQolQoCBlv7f6kF8aVt3md5avCwVnNPpIGETpAXsdhXXmsXvm4ZMj8_KMIj1Icavscpdr9yGqYBdXEM4-MOfrhnCatVPZ_53aqfaOE5NZ10vjfMGD7tEsRfVEJ95Ye_vZ6FC2ItWOWDp_f40r8N7GxIJ6RhpRXKLScCKAyq4KgGDUAJoXIyYiy0QL_8qnwSr52i5e0jT_QG0DkirEPe9UnLNsl-m3ySW5j8WfJDriAi8iRagLBU2e7CzPdONj0LcjQ1-X8kuqrUgauRm7-yAKbwikgqyFgkeQAqbJlrW4TgjJGVq3-N7Lzl-oGzkG1tu3QmJzwNTSrzhYHUkV-kr9X4j21qgbsuW3yTz_1MQm0cSoLOxO4zmTEEl8yw5FRsu4YrLswwOSLlcLrTMTpGNxDdGLiWMDdRft5T2wLlYUEEgN5pQ==",
+    "price": 9900,
+    "rocket": true,
+    "src": "search:렌틸콩 1kg"
+   },
+   {
+    "name": "두보식품 바른곡물 렌틸콩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8636312239&itemId=25058765705&vendorItemId=92063027885&traceid=V0-153-5b79170dc1eb32cf&requestid=20261224134611716044461632&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/LULnvkGuXqYUa2gmLTl5J4X5hGcP0o7rRTVC2ZQRblvgpPChSL2GlDEykPj0ONEm4eUK1t8ZXPHyxVMP2MezW4Kpd-LaV4fbtEjVanZviuniqcXu7ig17AsEjZqjcLcjBQCxlYrZDE21XkYpaPlWuu9eDJ9hFDTINlPfu3xCyjOzproJ6AtmZ8r7SrdzdDiFmIQnDdqI9IHwS7f8aRYkcR-d9gH8eY5wDwek7x7g81ggBSqYJYJAKicgbTN1wjDYn2oz5AS1z2jgfX9Y98L-wlhxOHds7TWlOpxHyyy6pEQ5VddiocdkeWqZUtsoVkyQ6f4AJxthT99TnAkxBL66i7h7Cdu1glWfXlwRGgLRluHlZrIczGJpvzfvMDAJN5x3xv15q8gyateGXz6EUTxRI2Wbe5hXMGiXtJmMZoucr6EKac1VkHDzo0BNGoKfuCxHrgs-dOm3jO3X17YyygeoDopFOsELxtGnv3FLTSndje2YAzUS4nq2rEokVgDJ8-8Z5sDUZ2S8nNsD3ihyJIVtiywxbhxAHo3w85Q=",
+    "price": 3490,
+    "rocket": true,
+    "src": "search:렌틸콩 1kg"
+   },
+   {
+    "name": "르구르메 레드키드니빈스(붉은강낭콩) 2500g, 2.5kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9302317099&itemId=22010850275&vendorItemId=89058278488&traceid=V0-153-1180c05d8c55d0c3&clickBeacon=25159420-000e-11f2-b784-c78a3c395851%7E3&requestid=20261225115155340077085820&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/U91R6TTics8a0aPsU-kBNKHSRotOetCldYqsil1Sf_WMPBwzStkvK5Zp7aS1Jukp3HbzEnSdyJaBUrjoSYhExVDre1xR22xNJpDJetnUt8bMHVzioliYggjx7CJIioPRGOkufDbv7T3xWXZHeolT9e6doNtu-rIPpBiTQzAMhawWB11m3Hd1BdiW4cl57vwfTZDlGKmf3FU9GQUV1s1S2QvWgoWxXT7pkEAICdA6aqhnDVKgFTwjZxLrEJJ8Z5_tkw7KGUuwYeeuN9lRsbWM-GmzsduoBgLhHxO9XSb9l1K3G_vhWp2WugnuqfrWu1QtOOtqkngjsLQsEUJU5jdUPCxWORx0WDp2DePnfZpEJC8AwzYcW4Uk1mx0B07KG3xoAt0Fi-WT58STwygfaXzb-M9PMVEITa0fFMwmUyjikUnFoSIIuOwJiu872G31gOa7_3CkJeQrVAmpyqDaSvfqDGCbw-artixm1PVI21D4NZxG9AHOIALCPHu1geyl4clfVZ3A8JZx7Eh3KMaE-DZ9sL16y9_ZifgCVIp1MtlT3FTSzyskaZS7-DPCEqJf",
+    "price": 15500,
+    "rocket": false,
+    "src": "search:강낭콩"
+   },
+   {
+    "name": "대구상회 캐나다 병아리콩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6928071041&itemId=16754689552&vendorItemId=83936237259&traceid=V0-153-a99ae1b41fdcff80&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/JlJ1IKKdsiGFDTyhJgkm-fO2H71c7Ns4vavpOxXSGCMd-KuxtQ-8nqXesP9Cr8_7WJ_jptRTDLu4aJ7dROrS9tQ574GrEPwiCtRehsvnLhp8A5b1KWHhiJZIuejs59Xt6DssALp60Sk2hbnlgB5hmVPsAgwgIgGqeezWSH2CKOLP2wh08cxlejo-jMBrqpfN4p4ywbYyrbXiI2-JtE9k5TZEkgK0twgFf1yoGsXcNL1wwKX8N0Bv7LgPgDJI9oZpvIXB3JFabRqoAV7qBzmxjHS9rw2qyzI7uacM1NxapdfbHPDtFKdrbULsd8iA2wAfqSI6gACK051LfC3VnzZPRiNejNIieGyBUmPVR_JE7LPae0zmEmBhDqSVFUMcXNYdvEOc3diaTkllgp2bWxAsnySRDLPQh8cVBKC4EHx6wsb7VKlyrmL4Mlo_q6Az-5wdnwglzt5QUYWgjjvzYgsFsTRejeF1Fkg7miYiQyLzNu35n_8_m_N7df0Kc-u4Jss33bX52HGl_w-Rc8XRWouVv8F3IM9qi_ufAOBObRNFf_lsoLn0_AZkNfry-gEqePTmODoz2w1T8d_TO4AWWeDR5qvRX2yTumdn9cLB-YXlFbXuJoM4kPG4CPdRnk-uM22J_w==",
+    "price": 2980,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "조은약초 매화 강낭콩, 1kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7852094005&itemId=21404390063&vendorItemId=88460966183&traceid=V0-153-70747652e9aea359&clickBeacon=25159420-000e-11f2-90bc-02c679e8ec7a%7E3&requestid=20261225115155340077085820&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Kly1EafnPGi3sAjgKu_2OQZNnsHFvAT_v9dQN9dV3DD2oyPlpng_rJgyXGRwaJ7b3r2thdbNpfFhhv4E6m3ehE7D6ky2dLbVnrk60deB5nEemBKTqYs7RJG5RJPi2ebptZWBX6t6SsLw7vkAnzSSaet7qOve9P6HLHwQCyp-koOCMoPpndUNl_9YjDXHwYvL1q9UC3rfUbt_4-rAVNbMRrVaXeuvbRA1xSymRy06_h7Fis_cxDb2kvXZlbNXV9P3EgehvtZpxc95XVjz_zXDQ-Ey820lLDmYN31axJ0a-ziJV9GqMALKT38bfbWS6vdo8kw920WFpvoPST8cp1XN53Zn1jJvnko2Cf46xi4OZp0Qh86y-67065WvgMYyNgnA713XRgPkIIK2o9gTcdQyZ_VTIUJbZy3v4s0WnMEdROqd3wM5SHAW5YSFKkCDsj9EvA0SiNYjw7edPvSvW6sNV7FrBi6uY5SnUsND0RSu8Jg9sCXJHTM_3nJv3jpHs914rg5RI-dVJsmowwFrGJ1vvu-jMfNB5vWLw_lixgV71w==",
+    "price": 9200,
+    "rocket": true,
+    "src": "search:강낭콩"
+   },
+   {
+    "name": "엉클탁 캐나다산 병아리콩",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6213174355&itemId=16754691071&vendorItemId=83936238538&traceid=V0-153-102b9b57900b63d6&requestid=20261224134610876318035298&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/flNRiDxsKF8yiYb6ftudIhU5E_MfzG5QjsZojENYIEBsFB2enUc_mEiaHkbdaBJmUt4KiA5rf4mg5oWkP_lWYIgG8l6Gl28s6fGPB9EGbXRJk9TiwxC3-0-7lud4q5KwLfLpiNsUJazm_ZOlmL4l7J4x_h9RRgecH4M2qVG_m-bqeBVknN6inI1MI2lP8438KvKBlFNMc__6Q8Hso8vrdgv5c3wO33rHM8XCSrXKSi2CqXB1n4J4PDZxN0o3fBP6aIz-YRyO8f2cxV0Mj1XKyz5XesANikNPXlb50IaEKHc9AdmM-ap_lYej3LUIKYik-EIdTeCbqzSyYiQvLIrbrNUDoaUWsa3AO8AKpGYVH05mtCiUXzXmEYOkqoBxiBDJeB8Xop1TAEcsAl9P8omf3ncNqMVDvk5egNWnLDbRJgdBwdF_Fub1ZBJib7I9SVxIOQcln-3ZRUzxzH37wR4FPE8BgpO3jKDS7ohVcra_lMyByaz1YFRExdpsFyUvW-0fVJz6Xfmyv0wcbidGrLvF2aOlex4lV_L9cGRiBFUXxx2JgGTOdBVBXhgNm0eBiAfd0WiajZ0sx2L6e-WdNT87iSvn2dsQnPBh",
+    "price": 2590,
+    "rocket": true,
+    "src": "search:병아리콩 1kg"
+   },
+   {
+    "name": "도정공장 씻어나온 렌틸콩, 2kg, 1통",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=4314564132&itemId=5031686976&vendorItemId=72341489965&traceid=V0-153-f8bb432cfba888f0&clickBeacon=24cacf80-000e-11f2-b890-03d6c1aad562%7E3&requestid=20261225115154851165221529&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/XYtUkV23PYyZop7SXW2m4quJUCtnFu75aEwzFSOeT_AfdgMCWccnPIbPC3xWzcxSDbsY0YyNPUgVzV5drl_nt_AnTVDEZOLsCFQzcq53xFjp0IDF51W13uQxfBVgdKzStCUSBbBFBTFV3KCuI--W8x5dqNMHy3Vw5-zlcN_8pzQ5fPlpi9F8rWbkIb-wjToylLyUZxqukycE43FjU082JMbKoLdo2aFKSdwt-Tkz_oPLqKvZFm_GsmCf3Z6Avvv01ghklBniCfDhdshunpxjh4MU8V8rhROVx31cdwA5RkvQfuYiaVwIx4zmLTQBNf8fg5pGdK4LJby_70mJ-mLziC7Scj1nchLmF-U2rgaw1WP49fKNeh5yTpOZxg_kG2eajrA1DIhfyTGndWSJ6L7dLCaCbsyzlCUVYNdILQ_MfQUXLo8PHqUM-HcYI-EDdMBVpKKK8NWzy6jaF0Ps5qtop-ZiaE8oPXRrr5EcgByyMH3_kUYuSropGinmVgZYuqzm8pZ768YT0unxYBHjTo4h",
+    "price": 14990,
+    "rocket": true,
+    "src": "search:렌틸콩"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "흰쌀을 덜고",
+   "콩 하루 한 컵"
+  ],
+  "rule": {
+   "queries": [
+    "렌틸콩"
+   ],
+   "all": [],
+   "any": [
+    "렌틸|병아리콩|강낭콩"
+   ],
+   "not": "구운|20p|20개입|맛병아리|맛있는|혼합|쌀|저당|단콩|촉촉|찐|삶은|냉동|과자|스낵|파스타|두유|통조림|씨앗|캔|레초소|칙피스"
+  }
  }
 }
