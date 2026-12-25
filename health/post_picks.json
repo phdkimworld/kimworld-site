@@ -28765,5 +28765,106 @@
    ],
    "not": "퓨레|오일|생과|버터|피스타치오|스무디|과카몰리|소스"
   }
+ },
+ "bp-high-walk-30min-not-10000-story": {
+  "title": "혈압이 높은데 하루 만 보가 부담일 때 · 만보기",
+  "point": "평소 걸음을 재고 거기에 2,000보를 더하는 데 쓰는 만보기입니다. 걸음을 세는 도구일 뿐 혈압을 바꾸는 기기가 아닙니다.",
+  "crit": [
+   {
+    "k": "걷는 양",
+    "v": "하루 30분, 일주일에 다섯 번(모두 150분)",
+    "rx": ""
+   },
+   {
+    "k": "차는 곳",
+    "v": "허리나 손목에 차고 걸음 수가 바로 보이는 것",
+    "rx": "클립|손목|허리"
+   }
+  ],
+  "note": "쉬었다 다시 재도 위 혈압이 180 이상이면 걷기보다 진료가 먼저입니다. 걷다가 가슴이 아프거나 숨이 몹시 차면 바로 멈추세요. 심장병이 있으면 의사와 먼저 상의하세요. 폰을 흔들어 걸음 수를 올리는 기계는 뺐습니다.",
+  "items": [
+   {
+    "name": "브레베네 만보기 손목시계, 2개, 화이트1+연핑크1",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8962837650&itemId=26015711292&vendorItemId=93003732207&traceid=V0-153-fd4e0270c76fa985&clickBeacon=6fa88580-fffd-11f1-9683-7971a8b46cbc%7E3&requestid=20261225095218967179006096&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/dlHpZnHxejzwqDoIdgdX7oyAhK1X8vOMhn_IfVv_i14n_jXc5KxdrkTgqdou56RtY9u03GMQ3DmaImZ3EBsjYSD8GO2hd-1fNurS-ia9H7rxocp7PTK__ivyLbU3LOdU7NXOAkqMdUYOIdHX0JtftB5c1sCjIiTbssxuO19stRO1iHa3zM9TSL5-yg4JEKcOvncpzQuhKam_v66APg2JNI6ef7alvZdqQolBrdI4Xefx0hnLCMZSI-ULZpokRQryx2lZUU9gSNP71fGZMikE28kbAt4EKVzNx-MvpTVL3oiYgwGjAON0MPLhffEi6QkkcNMStj1N6GkoFRCw5qaV8sz25Jm0zeQOqNstmHMAiQhZIhTPGmKoemrbY9A9c5-utyD4LMWxBkxnjFf0GSEeHZdLn4U97mofqLTwu9JAHQJGSVapbqoeow_OTYExogu0pM5B_omx8Ny2v4VBbZj5uFbPI4Qneu7njA4TIkez3mifEI5edoHtQprXeScHYRHdhobk_fxg9KiWYCZdVCWu1vDwJzQd2_lFh_WapykppVs=",
+    "price": 10900,
+    "rocket": false,
+    "src": "search:만보기"
+   },
+   {
+    "name": "팬지스 스마트 손목 만보기 시계 초경량 방수 디지털 만보계, 1개, 퓨어블랙",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9822470990&itemId=29419317155&vendorItemId=96329431282&traceid=V0-153-c2f239da0db5f92c&clickBeacon=0c5dee60-ff13-11f1-8a78-3ea312dddff1%7E3&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/RLsGeVNYJkPjFh_tRH9vdwfzkMolxiZzgCYCEbbWJoXO49iIJTSopQojCYvdHa2UafQ1cVKFu1E0VaDkG8TLXAiF-Lb21Kf2fxLW02S4b168bAqmGRcsHAA9Y1hDfoJqmunPNuIZREqoZ28f8GCrfHF6DKDIzV-GkuADKJpWWjaoJ-vZWi7f7B7qYDLmS3C74cMEeZJRz6Cbw6GjNrpuHlEmw5AfkoQDyfnqgTgpZY_wYCnCXN9tT_2J1j3ZDYMRU18nGNbpw0m8sZ988_K8MvCfufYiimIVrVfT9_awOLPSjpg4Oi3VOBFIN_6li_93aVDLU0gBzQaBMvTrFj0E_nZkwJJe31aLeH5w5LqIjfgUomtMy33gtY8C_XWXx4JnvyaUjVjURTSxQOweT9S92a3otH6ChBMSBzPJFyym3OBCnMkLjlcmwuXMcDzeCWNUUN_BqZxLVWnt4fkscSLmjiLrA8Ej2G0tW0g_U37JfpH8MhBCzvt84_MmGAD_kSyFKePuadFnTK4swzSv1CMs57O-Tc60dKGMlDK9j_AYNXuT",
+    "price": 9900,
+    "rocket": true,
+    "src": "search:만보계 손목 시계형"
+   },
+   {
+    "name": "하네르 디지털 클립 만보기, 노블화이트, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8719292118&itemId=25796547423&vendorItemId=95182655047&traceid=V0-153-1b645e7649e377e6&clickBeacon=d5f7f910-eedc-11f1-8031-7d359ad76fc7%7E3&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/Q5qGk3cZnH9lKOfQQyoFOp-XSy-wK70CimS8UrE5lFN0htVUdHs3V_FkkBTZ_wsiIFGObdIJJ29SN1wbko3XhiQbhgjGYy0mahmXJUqLFf0rjxlrkczgABMvq0o8WAG32gipFm6skeI24Lf0GoCOQJDM5ue0X3xDkOMC7SYz6szomgsoY7ajEN4NOvKPuIbDCcH-szUAXfWH05a-H3jqb43FeRitucMmGFCmSI1sF5PTPJIcpX4ze__PlaM1EftfNfg4NQFlprcLsLS2FoWGgQ5782z3-x6uslskVmfAiYpK7PYFpvNOzZTo6sJpOXNQff4_4VHEOGWExgSOjiqOFUp-2V0CYOpux1UknuXsisvhcLP2hBoLyvzRZSWQ0RQ2wLB1TT_HZKc55CyASKOsQLOaEbutuBTPRXs1-AH_k3_L_MmFkW4iUfbW4R94Mi2De7-ZYxd-TM1Vkr2DmUMwX-q-H_k4ZsyNzpKyGxTcl8Q8CQzLBHxUyzrnJSYWqdxU4OxKVVvQk0nKttHZfHpBnWYnLaPX4Uk7a6yEDkII4NpputT0exLOqqR91_mU43frwGMIR7aXiY5Tb1o30e9-75ME98d_D3qoQr12j6XPsCMFI4I4vKGKhl4-Pvjw7QawJQM71jcz_daBCKSPlQ==",
+    "price": 5000,
+    "rocket": true,
+    "src": "device:만보기"
+   },
+   {
+    "name": "지크호 초경량 스마트 만보기 시계 만보계 방수, 1개, 리얼퓨어 화이트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9077599127&itemId=26665068023&vendorItemId=93943022079&traceid=V0-153-0e8250b2991fd59d&clickBeacon=0c5dee60-ff13-11f1-a290-86a902ffd190%7E3&requestid=20261224055430147326041665&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/O5te_xHn8Fcy9sBcO7CeW5gPhEH0v5Rh6No_2RTG3JFOwgA_31wCh1nkWP_wZ7ZPf1rekGJlDxEvObIVui8clgQTX47JoauVg7ScvjaDNNiYER1FIYWVPYlWgBlzt2_g07vaF3DGo1I1___sB6GLJVB7Ufq9MPVAd3d7Y_V1p9BqwzINuywBb0CQtanoW6a9j-RBEReQgWclkKsiSibfFWUVnoizzbJooBPN2ah3xZVQ6NfbOOIVrCsPLCGs4WCW-DkvROTFwwOxTlrLL8u1QuMwDBuGG50qyt7m6mxbSDXY8b5GO0t2BI-oDy9bLx6S3tNLrgecvIeCbi7-4_hu3hOYG6Aftv4zIAujbj1ILk3NhRoBE_VWyMwyDnQiBqhNcKtO3iEb0NSRNkVnB9ei1AwmBhbr9vCVPIuU5m0dznWFtQmz2jazp33v6PZdn2WUG8mYlVX-Q6nFv2FzbDKpR1O0HQRPegtUacLIzNZRi2NKzWgXr3WEiJCslIRRqLHk7ndOEbd9w6LsvLqnEnKkEFERXzl6Tp_0B_QODUygRQ==",
+    "price": 11400,
+    "rocket": true,
+    "src": "search:만보계 손목 시계형"
+   },
+   {
+    "name": "하네르 디지털 클립 만보기",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7654594024&itemId=21606861126&vendorItemId=90012154118&traceid=V0-153-00c688822cb6e824&requestid=20261203144607437088874513&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/2LaavnwcnAXDd9m72O5WEeG1-YD9n9IOetbSRsKOTTMAhS4SYwIXqejxDzSAN96jIZx1Xde9_04rWL_rMrCf7bRx1RoHCR31kFb-g8XOwR0N6xzlxzQiUfX78h55vAiijdmLo41t6yaQf5It0uQ0giQxyt4r9CZC3D7y3OQ17IO8vGXg7O3jXgohAJAY8_BkcY544w_oxBbwrD0zYKtR2vxiiSUXHZnDKh2tivvE5TYnfNtG2IrnPpLj8Od4x8PTJpLQNe0lJ8ZnAAzdHwUy4VvrPGzavb59m5p5qWtFRkEu874bN5H77T38gaWVBLhQWZI0DlcN_m8ikTTAAOdsILM38Hh6Do_U_aqn2-ax7xLvyXM90z3tB7WFFyxuULLDp-s2_BNIAUecjzA9Og_PGt31af_dI7x9uUP7RYo_pebheUanN41ny80cakmMwC2n5am5ShVSQkzqAmy2lxSuAIJlAVH-dZRAdluvjPMx0DbbcVcZm95ahPe3PuZGP8d-HqeqsZruE-Y08x6hDXJyQu5oiIeJSPkvyNl2KD80jNFHmHW_IgaW3pkdvxXREq4JItfnUdSzUPNRFydPGF5SE9IYTVPsJPK7Lx4dt3SGiwNaYpNwI5s4UA==",
+    "price": 5950,
+    "rocket": true,
+    "src": "device:만보기"
+   },
+   {
+    "name": "브레베네 만보기 손목시계, 2개, 블랙1+화이트1",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8962837650&itemId=26015711296&vendorItemId=93003732254&traceid=V0-153-fd4e0270c76fa985&clickBeacon=6fa88580-fffd-11f1-87d7-747154625570%7E3&requestid=20261225095218967179006096&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/9cGkftlU8BPdUI9F9UFJZoxR0UMngec-3HNvUTdjHRV47tLraQRqCS0KefST64qaqLhmPKLP9mMhQsWCCcsCqIEikzsFNu2E_VEF7FAqv2KPtcb7Shl3aAuU-a4BFk8yrmTcHHtIGqnb5_kCB4EP0O0rrIUhFq5S5sZsddc4aRVcsTsnT7MnzW8gfuXeYypWJ3eK8fmYGQU7zmOcSEY4eZ3BrHQa-a90yaqoFrH4uYvr5tQ7gsiNGm0GSQcq3IglAWx9_jvaDtUU2deyA4vuIK4dnBppAh_3unINCoYFFBkyFKubsQwPNDjGq9GdWfAEwMEoLVKR9GRurolseyPheyndw8usBpO2TO7KyUQ_dgP_9tMPdRPuDWLFQGx2WRBJrQWTC4G4CC_WzpLvy15VKZkYKMtA8OxXVjncnW7vOaYiouor2vngge6oSQ7dVzuKCnWmrY8zm5eh2SGs7cgtHZFw7PW3za22URSGrViE-O-QtTOlMeoDtMRaITEOBsvxwmw-yCwHakLEvbVTWV2TspvdGSaqxXRPdMH1SkcL_uM=",
+    "price": 10900,
+    "rocket": false,
+    "src": "search:만보기"
+   },
+   {
+    "name": "팸팸픽 건강 만보기 손목 시계",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8405840473&itemId=24301520535&vendorItemId=91325162254&traceid=V0-153-e0db38bb722d02a3&requestid=20261225095219764129531908&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/YqjSXay4gxhVm5LVYjI6LHcKzTTeRM3TIjNYgjZzGJ4x-K7swhEtfHGkiQ7dC8tCjkbk83oqXnQ6EhCCWKDk2mBJ8NQlaiUgeug2nhn9C0gm4LQuqCynWUjGkw3MdQ4jCJHPSh6yWNqYvJfCTwrs79MRIYSU44A5bJLWxS-ptnvFwaqOrxnrQwNSc71kTBHx1SmZHYnicUUVfUBdhVHhcRE38bGKwB2pwz7QEjJckA5RREE6iFxsHfPJN_sH_37kkoptp5jfJsz7ho5rcfG1bdpBYH-wK6tRlmHLg7zrgfXbVh7WexjsGvuMnvqav6N2AbMToJToqMChv5oKnyf6hD7awfIkqIbztKn0_nXPbCEh9dI0TlAKSMDZzVY51DlRx6Z2e_Wo0i1WyO1oyHUe7WofijmD8lzDKqxaumbAPXE9tqS32jdlcmU7-rDJcGy26ZyYnpiPFOsq8ciKN9sl1SG_J-2s_qiCptdc8MbOtgcROrAznH0ZL1GV-szbcdWkNb3oS-McgpFO24fuLHPe9rOCr3v8qIR_o6vtVySlH5JGNg9XqzZK5vufgg==",
+    "price": 9800,
+    "rocket": true,
+    "src": "search:손목 만보기 시계"
+   },
+   {
+    "name": "아이워너 만보계 KS-2000 클립형 만보기 걸음 걷기 달리기 러닝 횟수 측정 기계",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8559836776&itemId=24929072173&vendorItemId=91935256517&traceid=V0-153-e036ed279e77c50f&requestid=20261224055430616326924280&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/DQP3j7gjKGxH-sIcDTVc1CDBrgsgOo0sqCGEdiIM0dKJ5iRUrCFNKZzbBCm4O2MmhVOAsykbBVcEh1-ZCTowS52uyWs7dDwMhXYmc6P_6k3UAQ_ICv295BRi6cSqRDpQ9novHUrXvYxEj9fkkXBX6V80fj4UYxpaD31_ZRWjwAWQcnCNFoiOGJNFtqw9OGm5E1PCoO8SyvLnEAOIaD5_ZxS_uj2h9LoI6kgQcB5Dik72ex_DIcx2jZDuAudQx4Kz3AFR6GrSCv7oo5E8fiRIwq580dwqCAtvl8N_ptgo8jBaLtTPKbPyO6HCjb76yX4PLQMr3AnOSOuJF3buhgMZdOR9nxkN1DrIbTHf2bqc2ZFoV6tM6Mx0nuuHYDumrKVM3nNpNfR1oFyOVb-2k_Wx1pZRMqh-yFo6SXnRvv_fZusH3e4z7G_RFGMlmI7on93HrIHDmIX04OVesWxf5Jj9DdjNBPMjlDDQOs85AHMsx-uVCcDea5nEyDaGrcShTkgmbLzRWi7DdfSyX6SNnfH7n_MlIt2A05ipqsNHRWy6JjdfcU_2JOcMS1tJoSfoCmjT1dtnpMgE_KfdCSbPFaZQG9M2wQjX5o91Xoz-NJWO7ll0cTjsFIMEIg==",
+    "price": 39000,
+    "rocket": false,
+    "src": "search:3D 만보기 클립형"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "만 보 대신",
+   "하루 30분"
+  ],
+  "rule": {
+   "queries": [
+    "만보기 클립형"
+   ],
+   "all": [],
+   "any": [
+    "만보"
+   ],
+   "not": "오토워킹|자동걷기|흔들기|위시|진동알람|3P"
+  },
+  "kind": "tool",
+  "kw": "만보기"
  }
 }
