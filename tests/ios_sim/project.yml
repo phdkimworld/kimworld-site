@@ -1,0 +1,37 @@
+name: InApp
+options:
+  bundleIdPrefix: com.drkimworld.simtest
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_REQUIRED: "NO"
+    SWIFT_VERSION: "5.0"
+targets:
+  InApp:
+    type: application
+    platform: iOS
+    sources: [App]
+    info:
+      path: App/Info.plist
+      properties:
+        UILaunchScreen: {}
+  InAppUI:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UI]
+    dependencies:
+      - target: InApp
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: InApp
+schemes:
+  InApp:
+    build:
+      targets:
+        InApp: all
+        InAppUI: [test]
+    test:
+      targets: [InAppUI]
