@@ -29840,5 +29840,104 @@
   },
   "kind": "tool",
   "kw": "라텍스 베개"
+ },
+ "ldl-afternoon-bread-to-almond-6wk-story": {
+  "title": "오후 빵 대신 · 소금과 설탕을 넣지 않은 아몬드",
+  "point": "소금이나 설탕을 넣지 않은 아몬드를 먼저 모았습니다. 연구에서 쓴 제품과는 다릅니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "아몬드 한 가지(소금·설탕·꿀·시즈닝 없음)",
+    "rx": "생 ?아몬드|무염|첨가물 없이"
+   },
+   {
+    "k": "하루 양",
+    "v": "42g(35알쯤, 빵 대신)",
+    "rx": ""
+   }
+  ],
+  "note": "제품명에 원재료가 다 나오지는 않습니다. 받으시면 뒷면 원재료가 아몬드 한 가지인지 다시 확인하세요. 간식에 더하지 말고 빵이나 과자 대신 드세요. 견과 알레르기가 있으면 드시지 마세요. 콩팥이 안 좋거나 신장결석이 있었던 분은 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "더바른상회 생 아몬드 1kg 대용량 업소용 식자재, 1kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9337227306&itemId=27688203366&vendorItemId=94649707432&traceid=V0-153-3185c7027f56e45c&clickBeacon=b5a6ba30-00b5-11f2-978b-34694d0c382d%7E3&requestid=20261226075123757203957550&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/LQqV2tS_8Ql_biRpLaHok6n7zaPAqOgUlgOEhQ7X8LWPzppi7ZWDYHk90RLcUiy5zfF09nAFwkkv6o3V-6sWGss8_F2Bue8dfOGsn-GFWgaecARHEg-a9SJ-tGfYqVJOAXx7nA6MFWt-ZPpwLTnXtsdmBAKMvAme_1KP8uqt0CEy6nWd-7gDW8lFNrckFNSUHLiWzITd3t9hSlYUWs8_zlHZsGyhoXMh_MTLIa-sC3SAahGhhfteGQ7fzFKXibLuHAWRsTs9GoMe4iWe8pxMpoxIFAvB17iSR0K1D-r0kYFo024yEaGVzO9ucTlCugsrI45PGTt7IMmmpnXNXehPtSDoE-zL_tiu5YCD2aeOiVsuh3Ujqh-lTJzTxTQh5iZlpxbWV9O6Q_bgX593i7giDdk2NS6l9w6lEzlZgprHZxisD6hC_UB9qrFtMfLVyojtsXcyxwbJou4DxLKPK5Xn88ynfnSM4FwrIZxc8UZybV2dJvwnqWWAg3CmIPi0jBo9m9mjmoOMsHz8YepZnwSM3_UXKqevXGbEjU7pOTGa7OuI",
+    "price": 20000,
+    "rocket": false,
+    "src": "search:생아몬드"
+   },
+   {
+    "name": "[가온애] 무염 볶은 아몬드, 400g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8180480438&itemId=14310290691&vendorItemId=3118449574&traceid=V0-153-34ee837698fc3484&clickBeacon=b5ebd980-00b5-11f2-8e15-98d4a02c8665%7E3&requestid=20261226075124254008361881&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/11sQ_03P9J-v16_f10g8nzeSgsc_6ADBE3Pngd82bGVAQpuurhYnFG3657ZRhFvFULm4gZrN8qvSmIIY10UGKJLRM0iXF76b9x7kd51btpP-JsIsEx8yvRXH5EMNnlzmCPHlMbEqZGn9Ri4Bk9sEKxFQbePzpx24IXmN46jvomzpnI5yQYYFkwqTI7b9YRtQg-6Gb1Hwo50lfGV6AMCUGoBA4vQRhqss9qFPHFc2Ek5TGgaxk0IA07hdK4W39slDF_r6RJ_j7231mUD35xmcxWtq4-R8E3wFZ5ifMgTWKDjdWfKCHbpqPZv7DywryfkxAOYPbployNPQiavuvCtcmpU4uNJnvzZRl_b4IWS0TvluaNRMGPn4V-S6pPJhhceEmxTLygD3vIHAtTm9up6btL_P_bCpiqEmltiReEJd_6C2Bfyi2kDlIP9TYt9kqWNu_4Fnr11ygGHOVesysKxo0pri6eetZQYyvvy_bWI4pzrBvTEaHmVKlI7swW78stc3sV2OHPU8Tly-msMKqXFXK_g-sI0D1NNvNJsLbSr5",
+    "price": 9900,
+    "rocket": false,
+    "src": "search:구운 아몬드 무염"
+   },
+   {
+    "name": "너츠브라더 26년 햇 생아몬드, 1kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7680091316&itemId=20511006568&vendorItemId=96069540465&traceid=V0-153-22a3db148e74267e&clickBeacon=b5a6ba30-00b5-11f2-b6ba-1b8a6fa19215%7E3&requestid=20261226075123757203957550&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/5D0LxGM5zNHERSOP5Ic7T7OXl4nIGxTRVkDpfJDAaUtgdH3tN7CDsASisAfAd9ZCh8olpDdaebSVMilPHyErFRWXw98lsZvKnI2GrpQL1bilMYFRVYDq1fiRUb4ZC44JXzSahDg4szmvGaA-DDaHBh1g7L7VImjjA2n8mfreN2klG5NNRPo6WkS7P04Iz5roXBtGNz6GBGe87s0quLnFbtRKf23XZLAFUuxnPK1-l7yv9C54JJG9953mhClQgLFW2RmPWNoVUcJFbIQQetJzA46zTZyc5P9Vga2rfez5P0KRESwIh32U9bpG1Hafrwfe5owLzXer2BaihdDNFdjBb9a7wUkcUSNuL3h0gd62KKJsKHMs2vjx3YGHLA1hYK53zqoAwUv9cT-gdiGDCqOin1pKKg5a-I8_ULiADzEbNPCV5tukAJ86ykVbPGKYpVUG_dFHpx-xHZOcayUrtk8OZ9LNyM0aVSG49hvcRKg1-JSSIydSIvmNfGG4yLOgnozh9AWcByNC3VRiLBAXllFal_GaECNNyo4hEced2d1AfFA=",
+    "price": 21500,
+    "rocket": false,
+    "src": "search:생아몬드"
+   },
+   {
+    "name": "비너츠 26년 햇 생아몬드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9787238674&itemId=29303583606&vendorItemId=96084803408&traceid=V0-153-744016bb51c6a092&requestid=20261226075123757203957550&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/sfDVvHWkS3Y9JKQFscDp7H-QHMEZ-RQpWZ63EJAfPgxaslZ_l1QJAAWbjgzbqaSy7kkSKVN_fVHORbsSOZfNaplb5Rc3L8tpV2AAw743E7JdYjuZtDNyVtGYSABSAs9_9NW_zizWlO9EFuJLPOpVzmU4QZzWup28H1OvT0vX01g8gxO3sR5zkF7DiYYSfmu7ESET6H1yY1DehZBqdgkM9PO6L7VnGc_7lLLJrZ8Iyr6SIK_Khwn6yyirW4Fxed6zgqaCGH2E5VpeejxxAdJvuqvMZdV4CfFJU1qeN-Vz0BAvQXGPCGFhZ7s361k2AnBwyDRpnQ7MRIL0aMZWZLlHIkEiATL7NyVtD8F7cKQbFnOp0hiYulG7zvI95QXOhc2asMLCvGgGoiOgT80ZF0s3f5Ur1u2-wjIILHjnQfk9dcPHeIBiRVDiL4aqeYulUPD9FmAwbhlNNKHMGL7N7Va_mwKLHqW29rZAyOOf02b7Lhi1tnLofTRKRRKw7me9y-RCIkxhPCsdVr1STux45fpy1WvWiMQKBTwEML350Jd8QOiCphrQQjVdUe8xjDQ=",
+    "price": 18900,
+    "rocket": false,
+    "src": "search:생아몬드"
+   },
+   {
+    "name": "황토마을 첨가물 없이 고소한 캘리포니아 볶음 구운 아몬드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9483171025&itemId=28236870440&vendorItemId=88103704047&traceid=V0-153-0a12ea29f5ace9ed&requestid=20261226075124254008361881&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/YsI7jinBkAOhu2nZYq0vng0o_L-8MJLjNqH0lXX5o2WC8JM6AlBSgSrV3php0W-J_zljWfYC7PPR9vJIrr2XjJap5PdtiJkcvWe6l4HWIATZlNFpLpf4EZruLdUZcQIFb8CIDSaXkdxgScyJwPYrAe3qx6GjcHKcnIzqXMPb467PQvdxtpUw9i7MSQj8Gti2TuxINbOvO0fg8-IR9ZqAwxB-4N4hKoPnIMSaeyjrdop7yzab03o89FuIkbXWbHsYZqvF-QyUMSG8lM4Jn5cwgJH9-6XGo0VGUxmBfwOxxi7p1EhjAwmOUggJryGZNxJpADa_GEuKZ8aMw0IIWMUzt2vbRhZ3NfeYvd6RBZS_N-tFCuIH0J9AwSu_t9KJw0emEQUmczH4H0qhB9POHmGKnGEqT7q2k2VKngHLmlxMhqUDdX0h-3UpWMbhcBDb6F1m7qrFgivWShqrKDzYz_g5BPhX2YfOD8Nd307tu_ba4kwu-MZMRv986f7gaGh0qQVjmoxi4cL1cVToaT7l9pRTXrNoUvb5fW5o644QShuHenL5v5hoc--7lr48gKg2C2Evxuv-pBUuUWzHSVdWy0DSND0zt1KKoYgtuqbR5ZE=",
+    "price": 16590,
+    "rocket": false,
+    "src": "search:구운 아몬드 무염"
+   },
+   {
+    "name": "푸드팜 생 아몬드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8552577925&itemId=24765116809&vendorItemId=91773371124&traceid=V0-153-3158703f5fc9c7c5&requestid=20261226075123757203957550&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/lZZbkSO4YE3Qd4uqlcQ1IKuvnzII0oU1kR6FGk9dwymyD2rOaBDB33QHNOwOIMZEn88Nf72ONL5NyOp5ntNA_y-a2mQx3dllIMcA8kCVFzI4PtHDWzbJzTS7FDpvkh3yTZ-fPNnSa0Ky1z-Msx1Xmy4qlBvJbciqQnKvnxmmQ9XO1Qv5fBJY22zVpusgzsmSAuQkKsYgLcOd-oOx9N8HyvanK_mRecg2Hv15BdJ4obFtgWn8TMdyf3qNx-zsitHwDvtE7WuE8sdcxXjcGXQghU4Jdo887WR5_h9mMYUFM3C4YnruTIFje2rHHmd3IKZgM6cVpVgG9uISATeSFjx2O5tVJRsQ587jpLL8zwwiuH0rrrxYeyZTSxPHUbRQVOJeFpnieekW3Cfvi-dqPg90g7sj03ZTh6KDHKvI18Vmt_A1n0lr2xHq8iys2NVU-g85x8n21GeA_xcXlYgAsl7iuAVhJzHu2QOzBNouZORU0nrqdhgzvEV75iys6GrpxMwBRS552xSCjVEWzXOjsE_DJkhNTkGo1nlIFwchMtjibG11escpQuX7SqWwdw==",
+    "price": 18800,
+    "rocket": false,
+    "src": "search:생아몬드"
+   },
+   {
+    "name": "다맘 생아몬드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7581025341&itemId=28297992902&vendorItemId=96340802119&traceid=V0-153-7634fd419ca377c0&requestid=20261226075123757203957550&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/fRguWG8hWxd_2NIrfbKtrOmX2TWzMQIJEL0t4nW1oeQobXqCj_CDRsXS3s514JG4snnyB08X3Kpz5CREGy7cS6ToMH4MwJexiGR3yUY7zFdTieMFYgzH0KAg-0osicxJi0B86EcT2dzwAzReNnXFcbL2JzxP9famRU8FW1CHPq3K6eD1SOHrAI2rMA329tIAaXnjOs6Pllly4fGwFiKJgpHAjPntG1mzkTuwtjVcAV2UUQg05YzNnnJhQOo8eQO7hvVpPBhJLLIuKata0fitfAIc2o73OUgczu_sHra9klqELeGpSrj5aGgsEy12zY6SCn9zXAnIQzfgy_n4neACubr87zcFAKXonH3cpqHMtYyMBJRu32vQZ1Qe7YieyBK1dKFceRgtx0BflqN02rv5RXGseKU6PMeGpT6JrI6-X4uk5HldORvIxM3MoPwo6SiAZq8TP0_ry2vwdmPRHT3sqI1XP99VLUoj36UfqzPBszjKwp2Ife2AtMUcSi0dgrI8tOLFegOKmGzR1RYKKIiLrg7ivosWl7afuAFuOkIwjwfFVp4bRvxZNfVQ0A==",
+    "price": 24500,
+    "rocket": false,
+    "src": "search:생아몬드"
+   },
+   {
+    "name": "우리가스토리 생아몬드",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9716806887&itemId=29076088046&vendorItemId=96002097687&traceid=V0-153-fa33deee53e493b4&requestid=20261226075123757203957550&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/OD4fUeprna9E4Cc_ONLfkR1IMwMlt-O2r-a40rhLz6_TG4D-yfCyug-PvPJwdMUsFzt3pUdq1qnG-lHTQQQ1LJiKf0hi_DGxIBl2nJaPM7j33WXJk-MriB-24eodaD8w6WrgKwfznZ-ne9ddubVhgzAuMWyeBWfLmYeyPIeIktaRuz9-Kw5KEaKOiErta_vx0D7Y9P1pwR1z3K-l-O50BkkICpHHIyA-EFTdMkm2pIu8plraRspJ63rEj_pAViPoybNx7ZHMLe55ZDl448cpFaJPgDusf403qSf_yH8nOwwO6YX5M0E4hqhpsygFksM_uOWC7DbZz50f4ZBQHxo9JZ2RM9Q_H_vaBQFQbqiJLzOFeqTKLUIik5uMdfwBiwCe80JJF8ojpwHpl6OoEjd7D0J1pKKlHrGXN8K4aq1ZS5_dLh82aYbp5x9vDjG13pR5RcbpCwzWYq810K5u7qiDQLU_eWZlVAfC-fSGhOKiPPe0ARg_3Q8hxtD66hJjwVZ6PvbyA42lXYixAP260GVY7tsnBbNb8iIkmXU=",
+    "price": 17340,
+    "rocket": true,
+    "src": "search:생아몬드"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "오후 빵 대신 아몬드",
+   "하루 42g"
+  ],
+  "rule": {
+   "queries": [
+    "무염 생아몬드 1kg"
+   ],
+   "all": [],
+   "any": [
+    "생 ?아몬드|무염 볶은 아몬드|첨가물 없이"
+   ],
+   "not": "호두|하루견과|코코아|고구마|허니|시즈닝|2개$|식자재$"
+  }
  }
 }
