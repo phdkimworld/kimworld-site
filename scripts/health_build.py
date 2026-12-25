@@ -1287,6 +1287,39 @@ BLOG_NAME = "김박사 건강 노트"
 SM_IMG: dict = {}  # 사이트맵 그림(image:image) — 경로 → 그림 주소
 
 
+def load_notes() -> dict:
+    """health/notes.json — 검색용 글. {slug: {pick, at, title, hl, kick, tags, body: ["문단" | "## 소제목" | "[표]"], table: {head, rows}, refs: [PMID], links: [[글자, 글 slug]]}}"""
+    try:
+        d = json.loads((PICKS.parent / "notes.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    for s, n in d.items():
+        if not re.fullmatch(r"[a-z0-9-]{3,80}", s) or any(not n.get(k) for k in ("pick", "at", "title", "hl", "kick", "body", "refs")):
+            raise SystemExit(f"✗ notes.json {s}: 빠진 칸이 있음")
+    return d
+
+
+def note_body(n: dict, slugs: set) -> list[str]:
+    """검색용 글 본문: 소제목·비교표·문단, 끝에 관련 글과 참고한 논문."""
+    out = []
+    for x in n["body"]:
+        if x.startswith("## "):
+            out.append(f'<h2 class="bh">{esc(x[3:])}</h2>')
+        elif x == "[표]":
+            tb = n["table"]
+            out.append('<div class="ntb"><table><thead><tr>' + "".join(f'<th scope="col">{esc(h)}</th>' for h in tb["head"]) + '</tr></thead><tbody>'
+                       + "".join("<tr>" + "".join((f'<th scope="row">{esc(v)}</th>' if i == 0 else f"<td>{esc(v)}</td>") for i, v in enumerate(row)) + "</tr>" for row in tb["rows"]) + "</tbody></table></div>")
+        else:
+            out.append(f"<p>{esc(x)}</p>")
+    ls = [(a, s) for a, s in n.get("links") or [] if s in slugs]
+    if ls:
+        out.append('<h2 class="bh">하나씩 자세히 읽기</h2><ul class="nls">' + "".join(f'<li><a href="../{esc(s)}/">{esc(a)}</a></li>' for a, s in ls) + "</ul>")
+    out.append('<h2 class="bh">참고한 논문</h2><p class="nrf">' + " · ".join(f'<a href="https://pubmed.ncbi.nlm.nih.gov/{int(x)}/" target="_blank" rel="noopener">PubMed {int(x)}</a>' for x in n["refs"]) + "</p>")
+    out.append('<style>.ntb{overflow-x:auto;margin:0 0 1.3em}.ntb table{width:100%;border-collapse:collapse;word-break:keep-all;overflow-wrap:anywhere;font-size:15px;line-height:1.5}.ntb th,.ntb td{padding:10px 6px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}'
+               '.ntb thead th{font-size:13px;color:var(--muted);border-bottom:2px solid var(--ink)}.ntb tbody th{font-weight:800}.nls{margin:0 0 1.2em;padding-left:1.1em}.nrf{font-size:14px}</style>')
+    return out
+
+
 def blog_posts() -> list[dict]:
     """올린 글마다 한 편(최신 먼저): {slug, pick, at, mod, permalink, paras, hl, story, tile}. 같은 글을 다시 올린 것은 하나로(처음 올린 날 = 발행일)."""
     try:
@@ -1323,6 +1356,12 @@ def blog_posts() -> list[dict]:
             tags = list(dict.fromkeys(x for dim in ("성분·제품", "고민", "대상") for x in tg.get(dim) or [] if x and "확인" not in x and x != "일반"))[:8]
             by[s] = {"guide": picks[pick].get("guide"), "tags": tags, "title": picks[pick]["title"], "kick": kick, "slug": s, "pick": pick, "at": t["at"], "mod": t["at"], "permalink": t.get("permalink"), "paras": paras,
                      "hl": hl, "story": st, "tile": tiles.get(pick, "")}
+    for s, n in load_notes().items():  # 12-25 검색용 글(화·금 1편): Threads 글과 별개로 쓴 글
+        pick = n["pick"]
+        if s in by or pick not in picks:
+            continue
+        by[s] = {"guide": picks[pick].get("guide"), "tags": n.get("tags") or [], "title": n["title"], "kick": n["kick"], "slug": s, "pick": pick, "at": n["at"], "mod": n.get("mod") or n["at"],
+                 "permalink": None, "paras": [x for x in n["body"] if not re.match(r"(## |\[표\])", x)], "hl": n["hl"], "story": {}, "tile": n.get("tile") or tiles.get(pick, ""), "note": n}
     return sorted(by.values(), key=lambda x: (x["at"], x["slug"]), reverse=True)
 
 
@@ -1418,6 +1457,8 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
             paras.insert(min(2, len(paras)), f'<h2 class="bh">이 연구 한눈에</h2><div class="bq"><p><b>어떤 연구였나</b>{esc(st["study"])}</p><p><b>무엇이 나왔나</b>{esc(st["result"])}</p></div>')
         if len(paras) > 1 and "통 뒷면" in p["paras"][-1]:  # 12-15 가독성: 마지막 칸(통 뒷면 안내)에 소제목
             paras.insert(len(paras) - 1, '<h2 class="bh">통 뒷면에서 볼 것</h2>')
+        if p.get("note"):
+            paras = note_body(p["note"], {x["slug"] for x in posts})
         fg = figs.get(p["slug"])
         if fg:  # 숫자 그림은 그 숫자가 처음 나온 문단 뒤에(없으면 셋째 문단 뒤)
             _d = [re.sub(r"[^0-9.]", "", r.get("s", "")) for r in fg.get("rows") or []]
@@ -1432,13 +1473,13 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 f'<p class="bk">{esc(p["kick"])}</p><h1>{esc(p["hl"])}</h1>'
                 f'<div class="bby"><i>김</i><span><b>김박사</b>{esc(p["at"].replace("-", ". "))}. · 읽는 데 {mins}분</span></div>'
                 + share_bar(save=False)  # 12-15 운영자 "공유는 위에 떠야지": 글 머리(작성자 줄 아래)에도 공유 줄
-                + (f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg else "")
+                + (f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg and not p.get("note") else "")
                 + f'<div class="btx">{"".join(paras)}</div>'
                 + (f'<p class="bsrc">처음 올린 곳: <a href="{esc(p["permalink"])}" target="_blank" rel="noopener">김박사 Threads</a></p>' if p.get("permalink") else "")
                 + (f'<p class="btag">{"".join(f"<a href=\"../../search/?q={esc(x)}\">#{esc(x)}</a>" for x in p["tags"])}</p>' if p["tags"] else "")
                 + '<section class="bend">'
                 f'<p class="bl">글에 나온 조건을 맞춘 제품을 찾기 번거로우셨다면, 그 기준과 제품을 아래에 정리해 두었습니다.</p>'
-                f'<h2>글에 나온 기준으로 고른 제품<span class="ad">광고</span></h2>'
+                f'<h2>{esc((p.get("note") or {}).get("shop") or "글에 나온 기준으로 고른 제품")}<span class="ad">광고</span></h2>'
                 + (f'<ul class="bcr">{"".join(f"<li><b>{esc(x["k"])}</b>{esc(x["v"])}</li>" for x in crit)}</ul>' if crit else f'<p>{esc(d.get("point", ""))}</p>')
                 + liver_note(its)
                 + f'<div class="grid" data-sub="{esc(sub)}">{"".join(card(x) if x.get("image") else shop_card(x) for x in top)}</div>'
@@ -1448,7 +1489,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + cm_box(f"b-{p['slug']}")
                 + (f'<section class="bmore"><h2>{BLOG_NAME}의 다른 글</h2>{"".join(blog_item(x, "../../") for x in rel)}</section>' if rel else "")
                 + '</article>' + SHOP_CSS + '<style>' + SHARE_CSS + FIG_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}</style>' + BLOG_CSS)
-        lead = " ".join(p["paras"][:2])
+        lead = (p.get("note") or {}).get("desc") or " ".join(p["paras"][:2])
         desc = lead[:150] + "…" if len(lead) > 152 else lead
         img = f"{base}/og/{bimg or 'home'}.png"
         ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["hl"][:110], "description": desc, "inLanguage": "ko-KR",
@@ -1463,7 +1504,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
         _k0 = p["kick"].split(" · ")[0].strip()
         if _k0 and _pt.startswith("통 뒷면"):  # 12-15 검색어(성분명)가 제목 앞에 오게: '통 뒷면에서 볼 두 가지…' 제목엔 성분명이 없음, 콜론 하나만
             _pt = f"{_k0} 고를 때 " + _pt.replace(": ", ", ", 1)
-        title = f"{_pt}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건·고민(네이버는 앞 30자 안팎만 보임)
+        title = _pt if p.get("note") else f"{_pt}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건·고민(네이버는 앞 30자 안팎만 보임)
         if len(title) > 70:  # 12-15 검증 반영: 통념 첫 줄을 중간에서 자르면 '~고들 합니다'가 빠져 효능 주장처럼 읽힘 → 다 안 들어가면 첫 줄은 빼고(설명란에 온전히)
             title = _pt
         ld[0]["keywords"] = ", ".join(dict.fromkeys([*p["kick"].split(" · "), *p["tags"]]))
