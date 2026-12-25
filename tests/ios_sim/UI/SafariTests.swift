@@ -55,9 +55,12 @@ final class SafariTests: XCTestCase {
         let ok = inSafari(sec)
         check(ok, "사파리가 앞으로 나옴")
         note("앞에 있는 것: 사파리=\(safari.state.rawValue)")
-        sleep(4)
+        var seen = false
+        let until = Date().addingTimeInterval(60)   // 처음엔 검은 화면이 오래 간다
+        while ok && !seen && Date() < until { seen = safari.debugDescription.contains("drkimworld"); if !seen { sleep(2) } }
+        sleep(2)
         shot("3-safari")
-        if ok { check(safari.debugDescription.contains("drkimworld"), "사파리 주소창에 넘긴 주소가 보임") }
+        if ok { check(seen, "사파리 주소창에 넘긴 주소가 보임") }
     }
     func sheetTap(_ app: XCUIApplication) {
         let s = any(app, "사파리로 열기")
