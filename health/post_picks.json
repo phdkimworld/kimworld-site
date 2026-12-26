@@ -31019,5 +31019,108 @@
   },
   "kind": "tool",
   "kw": "안전손잡이"
+ },
+ "desk-all-day-heavy-legs-stand-756-story": {
+  "title": "쓰던 책상 위에 얹는 높이조절 책상 · 모니터용은 너비 90cm 이상",
+  "point": "쓰던 책상 위에 얹어 서서도 앉아서도 일할 수 있는 높이조절 책상입니다. 너비 90cm 이상은 제품명에 적힌 것만 표시했습니다. 놓을 책상의 너비와 깊이, 버티는 무게, 가장 높이 올렸을 때 자판 높이를 상세 설명에서 확인하세요.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "책상 위에 얹는 제품",
+    "rx": "거치형|책상 위|받침대|높이조절대"
+   },
+   {
+    "k": "너비",
+    "v": "90cm 이상 (모니터용)",
+    "rx": "(?<!\\d)9[0-9] ?\\* ?\\d+ ?cm|(?<!\\d)9[0-9]cm|(?<!\\d)9[0-9]0(?!\\d)"
+   }
+  ],
+  "note": "서서만 일하지 말고 앉기와 번갈아 하세요. 올리고 내릴 때 전선이 당겨지지 않게 하고, 접히는 틈에 손이 끼지 않게 하세요. 한쪽 다리만 갑자기 붓거나 아프면 바로 진료를 받으세요. 숨이 차거나 가슴이 아프면 119를 부르세요.",
+  "items": [
+   {
+    "name": "높이조절 모션 데스크 거치형 스탠딩 컴퓨터 책상 테이블",
+    "url": "https://link.coupang.com/a/jOdX6p8tzw",
+    "image": "https://ads-partners.coupang.com/image1/8mSx0vKqHrwsThqV8jkSN-hYfP6Fo7V93sDMlWZuvOMnYf1BAWv7LhgIuj4QfK3m-_72NSIXPR4N4LZgbl2lmSGCVcvLhnmSlIpwuoNGjP7mh-sFfHiJnZrl2kajmYLCv3K0GPi_xTkszUeuQF4FBLEKum2WKXXFF2qIuj0SO61SrNJWTvx6WdsOOV-Brj8g13NZg64MPpxkzHshkUd8yP5NrTGlH_LEqpmghR5hk--J5euWZG9_CRnDLfYwUbp1vtklGDWiPznkY1CMoP9s-Ru_AWWPp9_u9up1T5HZ8rd0vSKt7PwWSkxmuCIZP5eBMNykQA2GRDS0Bfp2OjYeifFgLBeX6G4dJIwMLz3k2ejII9toDsKsmPvY1eHppRwvTAPeGJBn-xQFflEMJmLtsdVhJd2WsNVodL6kI2EmvZ7wrEmkZ7Rd-hxRMYpj6ezq-blOX62VIb59dpMydBnh1v24yciMuSARxalE1SrQ9WOnZfnlNmmHwup0llUBdjmYFSmaKjdBKppvgkqo29n7JV-INWOXwg7ZovsGOAj3t5Uv2Lr1Q-LtDhjzFw==",
+    "price": 98900,
+    "rocket": true,
+    "src": "search:높이조절 책상 모션데스크"
+   },
+   {
+    "name": "빠른배송 마녀픽 책상 위 원터치 높이조절 스탠딩 데스크 X자 리프트 접이식 노트북 테이블 블랙 화이트 5시건 당일출고, 3.화이트",
+    "url": "https://link.coupang.com/a/jOdX6wj7ZI",
+    "image": "https://ads-partners.coupang.com/image1/myZHg1e_BI86v3GPm4DkSP3xMFkYChw6BIbZMxXrw4de9Avy7ZcSLiDkqV0lfA8YkVhAqz0c1u9W9lC5WkirotDjN2hr90NPx47h_NKzGbb9JK747MxZZnqfAUpdiw97Y_iXfQACZ_wG5iPU1UlB4CkfVZ7WPTnp26g1WqhZMT9aGyAhvKJEiSJDyZqxQd9IU84-XEab8K4HBIIiPwrChfBN6y0mZoEbPBUe3BsniqKTHHTCFgbktODPnxQeIyPzUp0pKEVSfWV1jXKuSarb4jLJ7gQDq9-zdRsLFadi9Tnb1j93RN8cU6lSHrlb0zTg1VAH1oSRd8x7G_A9Fw2kvf2BjnqQ4GWRG80h5ZpyuI1ohCU8Bl3_2ewQbdSXT60hZVlqhTP-jl9LH_2e9Rqx_XIH3CJlhXFXtZ4SJyk7olMa0RiMxs3Q9nWq-YKuQAQr1jYkq2M_CETN-oACiHI-88MdUCDTme05ZbXFg1eQGvxfoIi9hDrtfJdBjJ-f95nGx1GAwCxel9L2-gXcw7aNbGIqXrAp_tuc59F1dniSBr6jI5U5BqafwPgxRhvf52rwsGwJuJ4fVAJEAedLcNboKivDI1WFdDvCVhXVikY=",
+    "price": 41100,
+    "rocket": false,
+    "src": "search:책상 위 스탠딩 데스크 높이조절"
+   },
+   {
+    "name": "높이조절 모션 데스크 거치형 스탠딩 컴퓨터 책상 테이블 승강식 컴퓨터 책상 95*40cm, 검정색 95cm",
+    "url": "https://link.coupang.com/a/jOdX6COz8u",
+    "image": "https://ads-partners.coupang.com/image1/6jCg_OfIN-rIx0Rb6tcyslBxH15QdG4lPacpYKVaLGIkINpclBykURdXLmoGrBTZWwJSKeyC3uDOxQiMzzD1sDEDcEg1dTFuAqIYK1Iqdq9cDSN430bxLH5P8cXrMwnH-rLrC2Umve1At297v9Zz9EGT4_cKJjc4gOKiVckflkLXiqwH3W4EFXbyt-NtbIyonz-b46Dp62Pq4yW132M8sAakvNwNTr79-ZhcUIHy9Q5ZO7gp_TJvI7Ak8t9LDFtWbr52WvsIvmDG6cc0Hsz7urf9ivMFf4om4ZdL9MWIgtnjorpNcJi559jE3cMGS5rIueCwbIFXNnV0CfF_mGrfF7rP550ZiYCjPxeh97VWNRKE34Q0c-uPPvHF-3zgRCrMWQmUKju2W-nM22tzaWRkrEL7xD_Jj3vLIvTvXmVNfl91YeuHDdk20iqKFA-U-vRakGOHZBj8gQ7pIgxI0yWLwUtTVI1a7qH4MjcgVS2cSGkFpZ40xPr8ErYvb6bAgAXosVNKaWniVkuPwYQz1-Xdar7CPPf3myp1L00S1o7GMw==",
+    "price": 109800,
+    "rocket": true,
+    "src": "search:거치형 스탠딩 데스크 높이조절"
+   },
+   {
+    "name": "Ergomaker 전동식 스탠딩 데스크 모니터높낮이 조절 받침대 모션데스크 무선 충전 가능 91*64cm, 화이트",
+    "url": "https://link.coupang.com/a/jOdX6KzAWa",
+    "image": "https://ads-partners.coupang.com/image1/M_kKM-r9Ka9HsBwZM3nwVMf2SVjDXL9rWW92LNYSR3WfT1MQP9QS4ppsuYQ-WzbdqjZ7aMK2Llgb_ZnVYvjSosB8TdqaGyFn-WRFbqFvFfyri9gDO93LGl_2mX98RMJcKhyTgUZH_uozTRFpKNSQraexvh60bQTP_ORppJrFnIZZcZHuOI5dOegX4GkELF5XNsnkgbcKtBOXazBHzhe0FIe3zfofQ4cQxhKEh8SMhKaWUb7bsFXgr_gLyvSHzYMxAKTPEfUmmsZM-3XtaQmR6PqeegQM5Hp9IwOyoifAKcW9l93k7B5kxzDiAMn-1OfWzuI6OPXWr-7v9526lPro8Gi11tz426VN7juWwv1cXJZ7aSBhk7L58LxNXKBKx9iu0liX4kFVNQ2OLryyNW2IgvakdTLnTELb6JaaEMX7SAfjug3fp_OafNVEJZln4dfZ2rZTg82iTzN08h7lOqzPGvkcEa5mlr2KHE29RBzJY7L-as2sGUlS4KkqMAtwhTt0R-Jf5WRcFFsuHlhmfMU451OZcbEDpitBEJfkzKktNCM=",
+    "price": 279000,
+    "rocket": true,
+    "src": "search:모션데스크 전동"
+   },
+   {
+    "name": "카피어랜드 덱스탑 거치형 전동 스탠딩 데스크 NE950 ONE SIZE(950 x 615 x 156~480 mm)",
+    "url": "https://link.coupang.com/a/jOdX6O3EzY",
+    "image": "https://ads-partners.coupang.com/image1/og9SYALveki2x0_Fol3zlux0HE6YkkNIiTgjEoidauXaj3wsMUpfiq5eU6uY4rA73VMv9WWfMBDsptL7OSz_pjGcS21yc_ANWDuj0FH-nM6NYX4Ip6NQ8xa-bLRcF76B3lM8vgP5GisiPzU5edYBsvcj5R5p6AlDPZvzp_YlbktpLp7spchLxSqnCDLOY3U1wagKJx2euxbevtar2qq1TzYPqgKnP8pT7tGFidJ3qBFhzKUlqdxxlDeerOPlLIKPANLY8ZCr-A7a6WkQ0aswfwiOY7KfY_4if7xxU0b9VUZQSaFuELbA2sCW4EES9FuRB6SQ4tmGr3Fd6f26r00cQdzZxtGanTslZz0kIimyWqin8TCJNY4Dg1aYNBcA28D6j5JKULgHucILjTj_kJbDVuaZntfMqJPTjbX18zmIXJ8tar5QErxiWc_Ua3CHONoVSS3GrEh3Q9En7NaIdhLopVxP3resfdmCYSVeuIl1NvUe-YQFia-0eJZtV6925wZH6LTFkiuLBpIaMtUHJ71MRqw_oeXTFLC25FQ=",
+    "price": 145500,
+    "rocket": true,
+    "src": "device:책상 위 스탠딩 데스크"
+   },
+   {
+    "name": "아우스 높이조절 스탠딩 책상 스탠워크 거치형 모션데스크 스탠딩 컴퓨터 책상높이조절 유압식 높낮이조절 스탠워크, 블랙",
+    "url": "https://link.coupang.com/a/jOdX6UpIcu",
+    "image": "https://ads-partners.coupang.com/image1/fB-mNfuiTVLXhglNfFZ_2iWJqEmjvGkk4a5XdfMItDQqdQXcWPeayDwVwFv3OOye1OCEvy3iaPl55RUDg8-05UtNEXU6A2-6mhPxak0KU4DL-Q8eLEZE5gStrR1PhRR61gOqnlLBNvlmY4vFJMdMDK-T9K9zp0gr8iM2ShmBQ_J3-25ZX8HTKGjzzbHX7HkN0ECYZuuoLP77FW6TSzct4hY4jbR2aQdmshPqxnr2dalsW2qFibOZsK-ZxjqpKmrE81b4IM8q3kpnpz48mkx5mwy3KpLvG6yjFzqF7iQs9IG44hIvAITfZUoDPquYrQS2zn0N-nDujLta8LlVM9Pd12S3ReaVfQdEGIPfMDdOl1twQSUrCX7AFb0vFD40Iyem_ERm6uCiM-s2SV3c7c78NNlSXx8Qva4t2JILWXdZdPbN0jH7ZVvQFLHaJ_qkG_aZveGK0h3jxNb0Ju1ZWEgXprQH40Shqez-YdwK8771f37KuLvry-x4szVNixDLRf2GztfN6mozWOj5NIixxvvDS9OVaUKRC9mWASiRkUdA9lc=",
+    "price": 79800,
+    "rocket": false,
+    "src": "search:거치형 스탠딩 데스크 높이조절"
+   },
+   {
+    "name": "루나랩 스탠딩 책상 LITE 높이조절대 910, 블랙",
+    "url": "https://link.coupang.com/a/jOdX6ZY5C0",
+    "image": "https://ads-partners.coupang.com/image1/hBJahQ13ZhbfcMnbhJ-I3aNLGB8pooYMW8G7XIZtmdmZUX0dZW9Q0TLVcMSYDBp3CuNkX-1WLNcvaM_PxdI-WXi7ESH8FrwreIHHRQ0WW6EY606TALK2ulPgAtJ12wsdylKU2VlBGmksWgWnGphuuXtf7658h6L1oLqETuE5dmdMALD_IruguR8_GVfUxXUt2BUTGd4Rbmgb4Z_A6Tqp3PXsSMP_i9Rdoxh7D6AEtZp6H4tMSo6-KCiDOtezJwACdGC-xcKbglx56uVLk2vCYNszDXYB2X7T90rPXllcgAoQkx_-YewwIJRKMCjrFKihvenMwO8O0ijE2Fw1D9fXDdGR__JI4SvwVR_WAAVBm8z7fTgg1p2ghOOgGL3t7jlzSrqfSf8XcOIXv07ww8zTgRxhkhXcoYwN_Xx1XIDtJZxlSg03H8UEkeVg43JldVFfwOFJd_39Ea-HxS5e4SDeDsezNCTMsHCSeSitvxNDECH5GJmJFgrijoFezP2CvCxVOtv9CDRcYzuk",
+    "price": 122000,
+    "rocket": true,
+    "src": "search:모니터 스탠딩 데스크 거치형 가스식"
+   },
+   {
+    "name": "오름데스크 모션데스크 거치형 스탠딩책상 높이조절 노트북테이블",
+    "url": "https://link.coupang.com/a/jOdX640IiO",
+    "image": "https://ads-partners.coupang.com/image1/58b7q1M8T1tWy0VI5_E-6BopzN2NkwN3CSM2VIx6aUm0DkJIdf2m3EuA9dpZp6VhNTrvtaDaMOZAu3yIoqY3fO-A69yIb-RlbkM2jzU_SC4lbGIFePTM9BjctN-qufIChYjsfcTJdrrkevjkcOllgoWE3FwIdcqDckglTkE2raaaADC2-zOVwb7Rvq_XmY4ef3dQlQ8mEc6jhlipwnhxEgvzOaAjNIzshJXjG-J9h8Hw-dm0f2rJ46HtG51cUl6w-PSrJ-o5CSybcc6ZFEmYi1c93JVrHWBd6NvtjDmGPCnnDTV3rLUpIFFsWQrUetV_OAtCa1KRRM5SpsD_eBhnBDzZMRIr2Lc2bOKsj51MuKMS_WUOOInaS7QXYwIt3-Xy-Rs74Qo8FkH1a2Xf1kYxVJa65-kN7nWoQDPSO_GI_3l-eBfJD0dYl4hHV03NeqeOMhF9bL08eMeiRwSgI422pVopAcO_ikEFyOuf4CzgN75jzenMb37dEb4U2luwzbNkSjT_OMwd6VAvLH1eRW0qAcFKvcVrlLk6khd_mKpFhm0T9V7tvZ-iQYYS",
+    "price": 109000,
+    "rocket": false,
+    "src": "search:스탠딩책상 노트북"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "하루 종일 앉아 일한다면",
+   "30분마다 한 번 일어나기"
+  ],
+  "rule": {
+   "queries": [
+    "거치형 스탠딩 데스크 높이조절"
+   ],
+   "all": [
+    "거치형|책상 위|받침대|높이조절대"
+   ],
+   "any": [
+    "스탠딩|모션 ?데스크"
+   ],
+   "not": "마이크|모니터암|학생|다리만|상판만"
+  },
+  "kind": "tool",
+  "kw": "높이조절 책상"
  }
 }
