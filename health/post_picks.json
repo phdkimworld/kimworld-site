@@ -30481,5 +30481,103 @@
   },
   "kind": "tool",
   "kw": "변기 발받침"
+ },
+ "heel-first-step-toe-pull-stretch-8wk-story": {
+  "title": "아침 첫발에 발뒤꿈치가 찌릿할 때 · 아치 깔창",
+  "point": "제품명에 아치 깔창이라고 적힌 신발 깔창입니다. 통증을 고치는 제품이 아니라 스트레칭과 함께 쓰는 것입니다. 길이와 크기는 상세 설명에서 확인하세요.",
+  "crit": [
+   {
+    "k": "안쪽",
+    "v": "아치가 올라온 것",
+    "rx": "아치"
+   },
+   {
+    "k": "길이",
+    "v": "뒤꿈치만이 아니라 발 전체",
+    "rx": "발 ?전체|전체 ?깔창|풀 ?사이즈"
+   },
+   {
+    "k": "크기",
+    "v": "신는 신발과 같은 크기(예: 260mm)",
+    "rx": "[2][0-9]{2} ?mm"
+   }
+  ],
+  "note": "발이 붓고 뜨겁거나, 저리거나, 다친 뒤 디디지 못하거나, 쉴 때도 계속 아프면 진료가 먼저입니다. 당뇨로 발 감각이 둔한 분은 깔창을 바꾸기 전에 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "[국산+특허] 실버리 아치조절 기능성 깔창, 1세트",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9219809854&itemId=27244041879&vendorItemId=95740346371&traceid=V0-153-08b49e8ce5775cbe&clickBeacon=7b8778c0-011a-11f2-b0d3-341e546e2daa%7E3&requestid=20261226195245403147295721&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/6IOzrPKyxHJ1yBIZ6Htz9RSO5GFQWkmRgSYFfmVq6SnrMtwwOGgFPSYjLlO08aphRqI5h4NU5fcgtRxzr3EGijEa00vggiip-7bDPCGiN_H3pJoBJP__cHQKieTmod4gKxYNg6ct3zPuMgnIPjRm7NWfyaFYIyl4cvP9E0AqJdtEjKMnf7SrzIyKpb9LFNNtDig7ElFRh1gi_DNT4_8AxLCWtmRbzppBmXVrUCWnQ-2JFFJitRIy7R7LLocwomBr7zW2rWc0gAM3V14HNSRb0aSE7w2hopgp51mlKxpwgGPBJxO6669gZwfprZAoE_3eb7opFnSp8ZEl7hHrsyj0bRCDbW3STVYKBG2XOr1R2pcUw67aWEu-ucSA5NH0JQ63Ze7x0O7bU2mDo9arSGurGGrFqLkrq7we81N1_8IYbAJNDL-Al-QFMsLJfyyp3wk_yLXcOeyBXabjJs47a6eyVJhIkV8ev68CdyeLZx7PzwyN8ufIFLfRITL3yA2nUsGfF28bLUQIUc6JxmWsAVYYtM_BViZ5syYJUgcZzPbCYu0=",
+    "price": 30900,
+    "rocket": true,
+    "src": "search:아치 깔창 기능성"
+   },
+   {
+    "name": "이노벨런스 기능성 아치 쿠션 깔창",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8260852238&itemId=23797483244&vendorItemId=90821456619&traceid=V0-153-359fd07a5801a9ec&clickBeacon=7b331730-011a-11f2-a56f-96a0401d7978%7E3&requestid=20261226195244909015778041&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/ka3-RypfReoMwSUPkWkNgaqAocabAG8pEHvg5VpuoYLSmcQdNgn2runUKc0z3MjAF15Wf9xeJvsWFpViaRTbIT7id9sGwztyTmWcMSqmyppj5et3_jcGQAY3KuuQ_rTTYU5NA-1pi9Zv8BhGB2vNVxsyG5yNkkunaWSfFjBBlmnP4Tf2Z-Ms97mUidE6iePo6ylZ2CX6gPssBsHCycHw6KI8bfSCxeo34oe1GNL5gm8PsIXUCCT224sAHdaf2gRBBuqAlRiUPwOhJLfphTlUek_aPZsX1XXzE6rYpS3dkpLF8YQslTMgIsVjTTuVask9bF--mAXpeN-xWPqeoNZvP4IjrUYDSeQR5W4VrsW5nD9Y_ODVNnrruSli1Wna1rvnypUbMJxR4H5ncqrSLhiY0bYBiCBdwhdF9RZjuEBK-X7rLgkHmlf4R6J-RBlbLhIyh5lodQwV3j8w3EorUeW8YBlKHFa7CI4wv_cHYJXkCHUCtl82LYjXcGXUYN9mluSr4THcQFPEnCXy0RWw33IT7we3Q5K1Jvt5TKhOpSghRyOduxb00t4hi8_HqbgBN3pOHNu3fqR2Ups7CkC-u-Pbwo6Mm-pVqGajWYtp",
+    "price": 59900,
+    "rocket": true,
+    "src": "search:족저근막염 깔창"
+   },
+   {
+    "name": "웰럽 시그니처 기능성 아치 깔창, 블랙, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7392758815&itemId=19116763965&vendorItemId=71445597686&traceid=V0-153-8acdae31b7a115f1&clickBeacon=7b8778c0-011a-11f2-9306-93a5d3847d18%7E3&requestid=20261226195245403147295721&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/FxMgvp3gIMHIoD78Fwo8qdKShP04U8EO0tUqEuQUdizcLZ2d0CakFrCgCMEP9iIY5ZHGunEV5h60kaVZdU6ujdWUaxyT1CZypgb_g55UzzjY92u787KG4PHjUQ1oZy1pWSAWYfvcP7izvpE46zOxwq6rsp9l7Ywb2QMbmLzZNQmi3uHWQm3jBYokD5EG-Lfu9EnHt0IPPACMQbApFJEgcHTSk4IoRaLIwe_R3mSyQju5tanjqzGdQWMlXs6_bBsAhYFzuvs-1jpF1exvcrZLhku2yCTosCWBU7PfxteMhfB6U5JX_cwGEuMphn1HYjasG0Zk-06rua8a-3nO4TzLjdrrEppUwcY4ERcr8es6vHoiEmE9_ybU_VTFb5vV89_jVEjqDjgOJoS-a7CzSeyQyuEnVZBJYbOkWij6_MkpnMdG3nnd5SAn9gc6YhbCLDgA7p2tYDCwzTgZ9f8oOzLVAI8jXkpSpYcKCcTRiUHu8yoUol1VO654XshFpBB9qtjrxP7j2D74FWZ5oggIzXvBmWAqxRuL-LT0_FlSyTQbc_I=",
+    "price": 15390,
+    "rocket": true,
+    "src": "search:아치 깔창 기능성"
+   },
+   {
+    "name": "바디인솔 1+1 아치 기능성 발편한 깔창",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7972887783&itemId=22089129851&vendorItemId=89136143211&traceid=V0-153-342e30b935b537d2&requestid=20261226195245403147295721&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/uA6HEsOsHrJp1TmwuEeCVx9bMTkYbaioDEoXWP9a6qILio9cVGKk5R2aHGeQNKw4KpSh10FqML-v_7BTC8D0NsjI95-oOEp8wvgJUAki5soZBZ-BrJAdTi4E-6Y07btIR2LxwVnU6gW-Ry8uHp9W1yVNUD9ahkgsmDLegQlyg1QbII9e-XzF8xFYRO3Uv_i9cZeblO0m1P1buIKeeczyfcOuU3pGx8CcYohEIh3Xi1_72QvBuSiHZ82DE3AQzNNPMQxY3neaWrQIBgwL41mzNixWsL1nuRGd6Y2zYOcRCwHyKdCGaDb15ZLmXx6mLfXOp_h5fgYar0lWRSSXvod8QFjcQGuNBPcesoL0yOtn9Qp4cwQftWC7osEvzmnXpkyVyil51dW8K7FVIIjM54oi9TepfNr8DcRw5ow1IILy1NdgzzrywoZer-ZTM8aEr7PMaoifd3YWB_agneZhN3cXBs7xbtxBxnFS-ONn72Od89Q3Eu4B8WJX4rrE9PQLpcC7aF8dahcCNApoNuBTAdaDmGdPrRC4doJ3rw9pmHgFVnMl65fCCBkcbPJ9gmw=",
+    "price": 9900,
+    "rocket": true,
+    "src": "search:아치 깔창 기능성"
+   },
+   {
+    "name": "모매착 밸핏 기능성 발아치 깔창 군인 군화 쿠션 아치 인솔",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8556422188&itemId=24777833531&vendorItemId=91817070339&traceid=V0-153-d286128b112528e9&requestid=20261226195244909015778041&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/LfLbwcRRthg_3qrPLaHQMaANTKbRL2O9iAs3APfDJinNLi5Ls4P8jnCL506aupGLfrPTcYmN_t6dF4m2SPC6tJgrzjSbczF4LlD_G-owBLfsX1yjJoqF1Sr_-5BLMKGiBblLr1wme3K2nQljoOOiAQAq0A3v682Z2adsX4UWBcqVZ8IXtu05SRAWsmSnvKC2ItVSrF5HDBLD1ZXej6vE6oUMOdLdAP6omho6NDwwCiXpgMTgp_Jvr8Ixy9HOkfyXDG_RbZUugRmecjdmLUb_N8OSaXgNGcssmt0jJaSLX_eSJPq7ndtSUu3NY8vwB0bLrhkSTj5soZpBm1bMznql7gw0OKp8Xooa14asNkg6RYjc17vuPmHhTL0TYa0mKHZOWdX-y7qE9kqdQ8y0p5RAkb89zwgTZ_kOwZNgEjMEJ5CZ8p9CR7LVKUZQnGHYAc36FUw43ElM8aVn7qfMlsR-rxhtIOsrGXmDQAhH_6FT2A5DLyqtP-2m7AXc2HiNXyn8i2m741Tao27fDejgJEg2IcTclQTzRnS9M5vYN72oRbbFs2sDr2cIsaPVS0Efmcm3JDicpwwgd2-A1gtUaiyHX6IuUgGC8C1mW8Lv0LLPRdU8c22Gzdb1",
+    "price": 14190,
+    "rocket": true,
+    "src": "search:족저근막염 깔창"
+   },
+   {
+    "name": "네비오 1+1 발편한 기능성 아치 쿠션 깔창",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9844841948&itemId=29489740327&vendorItemId=96397596158&traceid=V0-153-761cd6f5fedbe0ce&requestid=20261226195245403147295721&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/lydVTV4YtB4dcGp9lyDO4447mTQZoxG5Zo8lpmTUmJAhcDmz42ElYe977vmiD1oXFYksJ4TWi7KNpqkmiGZGRAeVD1ETTYhQstJ-SDfOaNFzjbdaV7Zplf9d3RHGcq9K3-qIYmgLMa1IF7gR1Ns1FEMtwEIqaTMzuQ4mqeqrHzZoLdTVJ0mq45SEmvDX8hIZpa1xzMCTT4NmZQwSh-xQAKN2LQrLGtfY0Uc13DZh7dD2Foij0-lPFiPAFmT1LmKcGOEYgpnKoG5k483ypBg4DDyd5MU-MybGpDebr619NnmZWanbJDjn4t1jThZPlqxagXH6YWX6s1ZDqwhnY30FDVGNlTmK6I4nWb0pvsQ0Z-bfdbPZneREj2cT7BbCzbJtzYIrrXBH4C6-Lg6n0GpOM6EbOrnfoxFgShGIcg5tNorkVS_6QSKeFyrljEf6sL9G25B_tjFInwQPFodrfFV9gUCcO9RQGc_xqtD84jrCkAxhRYmms37FTLyXuJKdYFDo5cKiORxFGuzzleI-FGtj1tloYS4Ve84JrsoCAuR3djum-1qDt1L9KuCVTyo=",
+    "price": 12600,
+    "rocket": false,
+    "src": "search:아치 깔창 기능성"
+   },
+   {
+    "name": "소웨이브 인체공학 신발깔창 발편한 푹신한 아치 쿠션 구름깔창",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=7428330754&itemId=19949229784&vendorItemId=95968766078&traceid=V0-153-3ab7b5f29022f1eb&clickBeacon=7b331730-011a-11f2-94e7-906bcb10a971%7E3&requestid=20261226195244909015778041&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/o9UvgTwFYN1zg7ZIo5Bu0B949CSglKmojvFUP5uBsz94UicuN9rkGI7hAAm1UfAo_28XFrZDJQI30EGQk3ht5hcaSRXa5dRDVfvb46yqYlgkoq18D03oVnnbbIlFSAqs9vYr3ft2aOYHpbv7Jrjjwqgu-zI9VbIAQOoHXo6DE8RnsZgX_0gDVlixpUP94l4qUqJn4t6_6lutuzc1QyYoVDr7qYEQFGS7jWKMnm6mUbTZ3F-22HU--Pp3bgapslqmVd93AevJYzSicgmfikQ2Tnu0aiwC4x7ct28i4ZPWgMh3fAJ-45b0dkUU5i3kDDo4j9hCJqbXs2J8sUfPCDbk_C-kzPbVYSANaASLNkrf3s6mDoG8dVdk16FdILLXnO3bz9Ti5Pj3tUBbH74NJznICxEF37eInDydyTVVSGodRqKwgqWZHUeFR1eAcbv16KJpzoxynf0lErw-V1lfW7ZlWiwt23ia1JawC9-mNEL79Ce0utYrbbxZ58xjCEky1FYK1qNBw1cBYLFFwETM5odcaCa0JrpBWzSWiSp91KW6RfwBjaA8mm-JGCNeuCdUNPxrEdF96BSXs1uXaINst73avw4TtzcqKw-8G-V7UGc=",
+    "price": 19800,
+    "rocket": true,
+    "src": "search:족저근막염 깔창"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "아침 첫발이 찌릿할 때",
+   "발가락부터 당기기"
+  ],
+  "rule": {
+   "queries": [
+    "아치 깔창 기능성"
+   ],
+   "all": [],
+   "any": [
+    "아치.*(깔창|인솔)|(깔창|인솔).*아치"
+   ],
+   "not": "키높이|슬리퍼|실내화|패드|7부|하프|족저|무지외반|평발|교정|보조"
+  },
+  "kind": "tool",
+  "kw": "아치 깔창"
  }
 }
