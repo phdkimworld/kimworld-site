@@ -30742,5 +30742,80 @@
     "철분 비스글리시네이트 25mg"
    ]
   }
+ },
+ "bp-on-meds-still-high-magnesium-2709-story": {
+  "title": "혈압약 드시는 분이 확인할 마그네슘 기준 · 하루 200~300mg",
+  "point": "제품명에 200~300mg으로 적힌 마그네슘입니다. 혈압약을 대신하는 제품이 아닙니다. 제품명에 적힌 숫자로 골랐습니다. 마그네슘만의 무게인지, 몇 알 기준인지는 상세 설명의 영양정보에서 꼭 확인하세요. 구미는 당이 들어 있으니 당뇨가 있으면 당류도 보세요.",
+  "crit": [
+   {
+    "k": "하루 마그네슘",
+    "v": "200~300mg",
+    "rx": "(?<![0-9,.])(?:2[0-9]{2}|300) ?mg"
+   },
+   {
+    "k": "형태",
+    "v": "구연산 또는 글리시네이트",
+    "rx": "구연산|시트르산|시트레이트|글리시네이트|[Cc]itrate|[Gg]lycinate"
+   }
+  ],
+  "note": "혈압약을 드시면 의사와 먼저 상의한 뒤에 드세요. 약은 마음대로 줄이거나 끊지 마세요. 콩팥이 나쁘면 의사가 권할 때만 드세요. 영양제로는 하루 350mg을 넘기지 마세요. 설사가 이어지면 멈추세요. 일부 항생제, 골다공증약, 갑상선약은 시간을 띄워 드세요. 마그네슘을 붙잡아 두는 이뇨제도 있으니 드시는 약을 의사나 약사에게 보여 주세요.",
+  "items": [
+   {
+    "name": "네이처메이드 마그네슘 시트르산 200mg 구미",
+    "url": "https://link.coupang.com/a/jNWQDYISU8",
+    "image": "https://ads-partners.coupang.com/image1/9nZJmgHVGhr1GYkm9vq8qFLdgMlEw2741WgyMnhOvncq7U38r53U76fGBwKwlJ6bUlkuyCIxi6RngriFPLICXE8v5u8wdf5uOUdpLSvzfVJVYt9uDkhTOa1pZpQl2A1sv5FJc1sK6O5OGwonu8VkrnyQQbd3qe4ouTWQIzZeQ19Jsv_BQ5fXohv9On9UiAa2rhDFXSf2cSsF1XGY-Un5b8-XTgcIlU3KOjbVdWJPtd6S5p69F8lVYc-u22h8LmNOVoirD3_akvnRZCmn28aMQ1A4JKbNMFyF7ocuoe9rERaOJ0ko-yDa6rzXd4zebH36_zmp-AnKZl_DgHAN7N-XJ8gUGrv3bqioWQc8jQBv2H2CTwfGHebeeWUeCszxI-rykgn-uYQVvuP6qSagirO7AbgRPm_0NAnDAVY-ETFM1v1jmLtQFuTDWbiBB-m3gQINf9DLp7PlHEWPjXpFOK_uxbYk6K7SYnUXYWjO9m3ew1VOy-RvM4t5vMrUUWt0JEjwxFDci_vM0FGXovgwC6XN6xqXt0sWZPX7cxVYaIpYU_sY3niWp-ug",
+    "price": 27160,
+    "rocket": false,
+    "src": "search:마그네슘 시트레이트 200mg"
+   },
+   {
+    "name": "Nature Made 네이처 메이드 마그네슘 시트레이트 200mg 60구미",
+    "url": "https://link.coupang.com/a/jNWQD14x2G",
+    "image": "https://ads-partners.coupang.com/image1/DtIFi8v3JFc1iQE5DiI7vZ3Pxbyuu5WSfT6Fks_2Mq6kMgfnesvUevI_uxlDVm2yG23nRbcbdgqpKwFH5_elvvPRhHc9qic5ydMLg2HNZm-Dq8Htyodf0m26NzYPpWGqXGiV_er8VtO4bkaAjALYMLCBru10tdy0A7Ua2KhfZkDrwoxQeBme2Pp-KCkNMBK-M99RFGDY8MZabkGdiYIiYXm6hJiM_ug_uQ9YRpjzPDcMR3EoATugnQ0OCRdMhhbL0Tvo3P2WNmTMPg-XHyE_y0j1nWGEXPSjXMY-k8AqgpTX0k0sSHzgllMXBYKnSUgMLcqdaPIMTlwgYD6alxcaHVnqngkzVjBRf77_zKW0bINFOTgz3xeNa2TxFHj7Eyw_KGD3ox1XNsStoTiOVyzmpVyp48GuWtTq1W-efGCP0uK5_pXOyVypzQKRj0iyR87biWzF6NhHFFx23WWJl3ex1zYGK3JA3FH0Yd27O3LDa27VHXYUAwHw_YoCHmjKYuyZu2fVuMZNIbbYSPepIn1z36EmqDkSMdUIfZVXq3OvB8NUhceB29xd8Rk=",
+    "price": 44900,
+    "rocket": false,
+    "src": "search:마그네슘 시트레이트 200mg"
+   },
+   {
+    "name": "호바흐 마그네슘 글리시네이트 250mg 소프트젤",
+    "url": "https://link.coupang.com/a/jNWQD7qBFc",
+    "image": "https://ads-partners.coupang.com/image1/fuQplPK8TYnbwjq6fq1fmZzZnAmUAMpGa5zcrxzxvnCFWWqiJUufJrXAw2_ESjDI6h1jw2lSCPYA0i-L3vr-zm1-VFlOGlRJRziznmsN4Jd3oDalnLiioJIeA4MQ4crsv0N9cEP9ZjQCH_DcthAGWEvLnfyOgglvNIdrMH8Qope3sd04MQOJW2fFPfGT8Mk6_2EVk93aVqnXqUgCwHLrb6eQNMP5y-zIFgZWKdqn8bn7r32ZeXN7xltOCbiwGAKtmgXTb5NALaMV-OEaaQQJDAposOvtZ58OhvxFS9qr_K7xQPbL58Z-OAlDMbSlmLNpFngVDLMVZdG-98b1I84_hzCNZL4Quf_Jt1L4791AS5rFfHyBhozQXvpbrZ1DCu7yXpv6qiFGt2dEqOiOgBkzf6szhLRbWGEibpwA-QQO3OrYWwCv96iG9PWtvu2cgFoNptIuClFlHEJpLUgbF7TXIsZcLUNTXLgFuPufqLZkgk43cHrRG2ni5E_lc-oNKz5YKDzdaVPjnBYyl4svZwey5T-PWBv-1hkoO4v_LSBkyE4SynpmWcAy",
+    "price": 13780,
+    "rocket": false,
+    "src": "search:마그네슘 250mg 정"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 코티드 타블렛, 1개, 150정",
+    "url": "https://link.coupang.com/a/jNWQEcZY5I",
+    "image": "https://ads-partners.coupang.com/image1/-00n3vzhs5Y1BGRR-_Fn9vfob2b2mglMHLzZb3_oOWT0340bOxPVmWw8N4eecYg5xzd2Q0gOzDI9AFifqwRSVNqm1LCA60b1YIzAOOcCnjwRmwei6DxcWHF72EVYRYqKBegrJb1fMQNrtVM07hGE7b760zK1VCi_1vQxNuTv1ctVPv0C1164w_x6wCFNTv_mI_Vw7fp6zaeMzt-Ov1P8YiQaXJDeacMpXDIb6oVcazWum4cL3-4e6RQKjAtJ-sF94LFC6UMJwaMEAS43jKp3zfYJBCzKn7pe4fQiaCDTOHtWZIXW9u9DQpJF1QcrRHp6uVtJhwWopoywUqJZNRLsKapgzW22eNEAABzIa-JkK1U9gZki6kKZDiFKfo2utEltu0T15kDJXuHCLbKApf93FUOmG3LzA_tX2N1hZe6rvXs5IDoyP5R2ZG3cFXrwKFTUQ0DCI8G7XS2QyQAseItpayZZoI9yJnC0EoYs008Dg_8BQOrWdniffWPJTr_iRxapIVHSzOnM-Kjcd0RvfV-posO9mOll",
+    "price": 43530,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg Qunol Magnesium Glycinate",
+    "url": "https://link.coupang.com/a/jNWQEfKOI0",
+    "image": "https://ads-partners.coupang.com/image1/kEGgjVM5bznc-RZHkJWthPPW8VlPAsQb0h3598R4h3VrquhyBW7I-wgYYFDC93qPfhM1N8dDG8nxJeOd1yNLjFubbChZMpjv4gOlA4HcLKD9HGmsoA1Zao09pBx_8-XN6COmBZ3zmV9Db4zGjftwAaYeYQFIlG9-HzvImX0LjOrHADEpWWHoBwEVpRj8ub7xW8ykCQKWiWBgvoXzgO0y-Nnu2h1tzd5UPUsql-B3wzOwCUPRrNFalxTDjT1ZIp8EZVQ6Lh1Kf6fQzkou1KXBeejqH_VpuMDgDJgrkZwNOOpKCX0E6CyOG3wWhSC4EOPGeQGMS5eRbKSF7WNqMg_MxB96E8UOqaMtqqAX1RV6lpc4m-O5gUL0C7XZm3ik-IELZRkEGwFrEMg3B3O5CrcxXG459g6Wa352i-mgsSxv6oHeVxX5b3WizcHUTRA6CWErHj9CyRmgEnz2_ev2yPlfgvgftrtaBlpWjiHGpwGloHn05qXBtcfjwCy-wzcMHOX_J-joyVqUMl7l2h2w3VZDqk75C3A1jZs7n6C3iG9PFhuQ-ScljuO0DTsDSmk=",
+    "price": 78300,
+    "rocket": false,
+    "src": "search:퀴놀 마그네슘 글리시네이트 300mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "혈압약 드시는 분이",
+   "마그네슘 고를 때 볼 것"
+  ],
+  "rule": {
+   "queries": [
+    "마그네슘 글리시네이트 300mg"
+   ],
+   "all": [],
+   "any": [
+    "마그네슘"
+   ],
+   "not": "Klaire|비료|EDTA|분말|구미 젤리|칼륨|포타슘|칼슘|60정|High Absorption|타블렛$|징코|산화|파우더|비타민|수면|근육|고효능|신경|스프레이|큐텐|400 ?mg|500 ?mg|3팩|쏜 ?리서치|퓨어|메타제닉스|3개"
+  }
  }
 }
