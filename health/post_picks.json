@@ -30664,5 +30664,80 @@
   },
   "kind": "tool",
   "kw": "튜빙밴드"
+ },
+ "iron-upset-stomach-every-other-day-150-story": {
+  "title": "철분 먹으면 속이 울렁거릴 때 · 한 알 20~40mg",
+  "point": "제품명에 한 알 철 함량이 20~40mg으로 적힌 철분입니다. 연구에서 쓴 100mg보다 적은 양입니다. 피검사에서 철이 모자란 것을 확인한 분이 하루걸러 드시는 용도로 골랐습니다. 표시된 함량이 한 알 기준인지, 다른 성분이 더 들었는지 상세 설명에서 확인하세요.",
+  "crit": [
+   {
+    "k": "한 알에 든 철",
+    "v": "20~40mg",
+    "rx": "(?<![0-9])(?:[23][0-9]|40) ?mg"
+   },
+   {
+    "k": "성분",
+    "v": "철분 제품",
+    "rx": "철|아이언|[Ii]ron"
+   }
+  ],
+  "note": "피검사로 철이 모자란지 확인한 뒤에 드세요. 다른 영양제에 든 철까지 더해 하루 45mg을 넘기지 마세요. 병원에서 받은 철분약을 드시면 따로 더 드시지 말고 먼저 물어보세요. 남성이거나 폐경이 지났는데 철이 모자라면 의사와 먼저 상의하세요. 아이 손이 닿지 않는 곳에 두세요.",
+  "items": [
+   {
+    "name": "캐나다 캔프레브 아이론 철분 비스글리시네이트 25mg 순수원소 쉬운흡수 위장 부드러움 킬레이트 120 식물성 캡슐 Canada Canprev Iron Bis-Glycinate 25",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6618682232&itemId=15038833175&vendorItemId=82261374046&traceid=V0-153-83d783d1995182e5&requestid=20261226235555298313430203&token=31850C%7CGM&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/Uz9CZ4Be4-pZe4p6U7M04aYcq8Y_423aCKsZWuvyLkviahu7KsA4EV_qm1zZZQiDT-BWpktufKG4yEPFCOEZVmezepsGk_y0_HxNaAlWwUodFWuj-AQsaHa8HkiKHll8G5_FINqnd17kGLGBoBkveFbNnKvN0yZk61ulwwrq4u9ah8MV43wlwo1_fxAkbJTsSaOJnmnpXwE2AAg024KZ48wSIZPDRWaW7N6BTjoWg3kjRt1w_ar4dLAhP-aK604-XS2piv7v-Lyd7h85mtapjhlJZasLl-MPFjgrGhwy1iyjoSmRoGgsGAfru2wewxQhtJtOfOhVpSAeGafrkomg0cptPcCqEq3ms5uMGCsmpUIbsQsuELZrQ-dG5JU8ihZvX3hd3at34omjCHzjt2bbb5MS4PLd5ash22SaWBxfmmuISwYdo-MsR6k-vd9MVYsI7GJ4RXrjnxdZql703_tNII4rddJDnqyR4G9061FYV5PfHcmz6dPrq6U5A-hNIwWleFeaGp9zPhiLFSq1kiremaP7VEN7-hEJrkdo9JP_eHBbeWwYQQG_",
+    "price": 49800,
+    "rocket": false,
+    "src": "search:캔프레브 철분"
+   },
+   {
+    "name": "Klaire Labs Chewable Iron Chelate 클레어 랩스 츄어블 철분 킬레이트 30mg 체리맛 100정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6846334943&itemId=2430287917&vendorItemId=70424245468&traceid=V0-153-92cc5aecb852514b&requestid=20261218095345692052691315&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/1urwxlnRd4KzcyN91vKfQsCFR6BNUCcyCdzXpUf1U7VswxGcDEfoQAqhbyCheOAa-wHMluoxeZ079VM-uSsuegaY9oE9nY-nL1Ujy1vWHAMZ_iDpGuM88bhrfJiFS3ZNdXrx7cfb4MeY1GTacTCk_3y06WyUvpPWMMamaurprDVzKAyfDGHuNnHCXkKSfiL8gGswZnyaKvhoCb6wLI9s9kCze2nzGAn4Wy0ouN48eP7NiQRThK0Phu-ZlDsmXReGeXPG7J89qOBMUtI1DAHbPB_oZG-bidsBDxz9bFJgcERQH1tzbDvVInVqf_1l5CmjEk7ww_QCXlyeCWNCYAH32Jm_TyaJgLvfyv1ItJgqxYsSoxmHh0FJLxxW9HhiSTy3A-z6fPdsiWtjPvYhKtq6FSE47Yz0WTBSAu5a-ghCjTqj4n1AdyVDzKtPHrWHyOI9IwiEF5GE-fF_pdSmtARnOcDAXRtXTA2zo0fOmM-0-13kybV5wTfUR9quUeR0zHV28uUK-uOnZAYnOXW_nhexapcu-R14wspv8PAVRl1nhO3IKijF25c_",
+    "price": 75000,
+    "rocket": false,
+    "src": "search:철분 30mg"
+   },
+   {
+    "name": "뉴트리코스트 철분 36mg 240캡슐 1병",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=6873426927&itemId=18376213719&vendorItemId=85765105389&traceid=V0-153-edc3a73768438efc&requestid=20261226235554768204057968&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/4EJXD7A8OHrYVm2v4OzaJegpHbQ6gDheJwK4qz2nbB-lY9_iSdD03Dgwu2BA3rgE-Dqp9-1zHazoQC8eFgBuIOr3nuA5FJOSR2vUO4DyccA5afIfb01czT5JwXmFegT4kzOd5nIJfDH6nUTd4a3PCROGckf3ZtpMfP5_6ym8Z3EyJ412M4Soodl93gNRn9Rqbnp7a1l6XWBwIy_GVk0O29jxEPue223qZ9U5mvOzsiMMAHCelUk6gqSaBQF0DuCuKYF4btd2t9799n8p_EsYAcEY3tmY4h-Hx3oz4pQ2cnIjMonaB1eWYnEGq4zOU61a56oIfcHIeoMfGFj-kDddN0b0splL7qFF3ks0e42BMWQsMsoEtF4MV45VWLiOedvYVG03ys5Z3PL7d4beXJkSXLp2XfbGSpRaYlnTIw2RUcEDOQiZh6cqsMo_TAWJVpv1PuPS2W77YmRCcAAGWu41lff6QrgD2Ad_XEtluSnW4d1uDYkIQwOu32XXggIigJl0GHlE2vHyKQ9UPVtA_d17yYbV7K_6Hq2MMB0oUjL0ER_z05S5xD-f7vGn",
+    "price": 22900,
+    "rocket": false,
+    "src": "search:뉴트리코스트 철분"
+   },
+   {
+    "name": "뉴트리코스트 철 비스글리시네이트 (25mg) 240캡슐, 순한",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8658171974&itemId=29177759160&vendorItemId=96099029554&traceid=V0-153-0a47265df0272046&requestid=20261220235549602141982711&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/TdjHF5-u0zc8f5UsTZhCxY1Wq4i7i8EZ6ToH063ARUN0cZ5RapUlbGfVH7YUmFPQ22QKjAdYpZB8YwxH5fxolsm2P68-ZrIuuUqd-EXBg5jtBoz_3bNG93hVH0c76gdk1SQ_-3mf5n6knOZ94zgLXiMtTh56bAnAD3bGzcP-LAz32kKWMLyJ19cd7rfxODgMu3OOWVWdV-3D8Z0R73dcZ4jOnnU3tek7RHbAAbuWSNX0jJzdlGwsqk-PacbC-kn7rugZ8nrj5zjrfcUro16MD4-SZGDtrOxuU278f5wHF8GvoVEDG3nV7uSFmiQ6_g_Yl42iPLX-hEsslS_ofm2yRkKSUv39wTYSHdjJCgMg3T06cKtyaPpJ9cbNKS4HG_BBobgEi9eL-sXI_RyJfx9oBNe-3-d5Ge5Roox7XJoFqLebTj4xVFLq04Ydv5hoW3c5cYYUvawffHd22RCj-bZzYY_l7bYUoYqjEk0KPMtQ8mRmsPKyotq0gd-o7SAML8kNFDUhm4fcVK-x2u6XSBYegu9QCib2PETNVZim5g7Ah8fvqTXZNlcL",
+    "price": 50600,
+    "rocket": false,
+    "src": "search:기존 철분"
+   },
+   {
+    "name": "뉴트리코스트 아이언 25 mg Nutricost Iron 25 mg 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8658171974&itemId=26568977511&vendorItemId=96454602576&traceid=V0-153-0a47265df0272046&requestid=20261226235554768204057968&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/8I-mrTb3pN2f-hY18HeEH1XasPnpDnL3_MCHAF1VKb02qUBM7uFOBOetsUcNrOi_ERk9yv4kKnWkBbQYT2VjebxiytenMMrrGlucyArjDye6uj6NnhBDmoO-qnk1EA-qHgzbG3wQFGE-mAdwq4H9RWSd8sFjbl0KQ6gANPfNN7UwHcqJfpgWRaXP6tVAtC3GaYE4hyCr1ecc3K1Pv38Fp6b5LVdRhcIk3xoArgBdqwi48U10E7mimggXc_I1rEg-bTqt6m0dlaa2ZMDunetHfST9lkqLoqKQKgoXd-OrC0qFFp3GnpSp4KPVi3kr12iZ8pOK6onbv8I6sXRTWEK2FcOUmAdmxtpQyCaFKM_hWmX73u0srK4ULUqNupnVNFXGFVY6nOaVydvB5NjF-8ZoqENzfVVE-ItsZ4ahvlN1ArX9awN8O5ce8592rARELHbDrKbmCwlkREM99-r4vhk1Ga1FLOvgcWUX2i4BUKZa8Vym1M9NUR9AKxlb9ZyNTPYc6f-O4sA4vMUEd-ZhkUhsjrbtlUHL_NsaY80QN4gKT0FuxjuKIhf0MqrSfw==",
+    "price": 50600,
+    "rocket": false,
+    "src": "search:뉴트리코스트 철분"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "속이 울렁거릴 때",
+   "하루 먹고 하루 쉬기"
+  ],
+  "rule": {
+   "queries": [
+    "철분 비스글리시네이트 25mg"
+   ],
+   "all": [],
+   "any": [
+    "철분|비스글리시네이트|아이언"
+   ],
+   "not": "프리|멀티|종합|비타민|칼슘|마그네슘|임산부|임신|어린이|키즈|헴철|빌베리|x3|페로첼|서플리|저서|볼|악력|엽산|폴릭|구리|아연|쏜리서치|퓨어|240정, 2개"
+  }
  }
 }
