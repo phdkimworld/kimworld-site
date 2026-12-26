@@ -30836,5 +30836,106 @@
     "마그네슘 글리시네이트 300mg"
    ]
   }
+ },
+ "cough-laugh-leak-pelvic-squeeze-1817-story": {
+  "title": "기침할 때 소변이 새는 분의 외출용 패드 · 120cc 이상",
+  "point": "제품명에 흡수량이 120cc 이상으로 적힌 여성용 소변 패드입니다. 새는 것을 받아 주는 제품이고 요실금을 고치는 제품이 아닙니다. 해외에서 오는 제품이 있을 수 있으니 도착일과 매수를 상세 설명에서 확인하세요.",
+  "crit": [
+   {
+    "k": "흡수량",
+    "v": "120cc 이상",
+    "rx": "(?<![0-9])(?:1[2-9][0-9]|2[0-9]{2}) ?cc"
+   },
+   {
+    "k": "종류",
+    "v": "소변용 패드",
+    "rx": "패드|냅킨"
+   }
+  ],
+  "note": "젖으면 바로 새것으로 바꾸세요. 살이 붉어지거나 짓무르면 사용을 멈추세요. 소변에 피가 보이거나 볼 때 아프거나 갑자기 새기 시작했으면 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "120cc 27cm 흡수 냅킨 포이즈 덕 30장 많을 때도 안심용 (여성의 가벼운 소변",
+    "url": "https://link.coupang.com/a/jN07Hq1f1E",
+    "image": "https://ads-partners.coupang.com/image1/D9ejcjFoy6F3Y-kAD5HwNP6Mo9gmgiS0W_oSAtSEU5lo2KcUwAOQV-vozBW_z6-pQPs_GXFZdS3C4njfv2vrwnx8jSM1vh8SOPdLFPhFnpiHA1rcm2uEm1Is4dF7b3y5zuyP3jm0v18gwRW3HsHWFQ8p8ljAWnL8_5r3Wz0fzM05PKV_lRLNwzj1AFLhTLeZ8hlnwELHW9r_1HRNXV8z98Dcrvn9ODQQT3HsCyQd37mDUYnySfVoJf9_IPuTBDhjaDRmjN5_D0do0JCaJ5hXVVxoB4VNFb_9ZxF26rT4vOXhIsokbYtFmbPbpFMNiLCbv8KuuVDh5BCgTrQUCbHuTFxCwx5RcHIN0maW4g14bVLS9Kn1ojZViAazGt0De_mgWfJTni3tXsk1XV6VVaFBHbYDPbrM_thLv--Ymx1a1a1V6I3Et3aydetJsY2KrHuZh_6noE-mfXBWMSNbFpcFirDY_CFUsFSZJU8NAwgJA75bzByQMIy4qGWera0l8ZEUw6fLs-LuPE9lVXstTpWJhlTED6YKatW9yYnY80N5fzUEzkwKWBUzja7RGA==",
+    "price": 31180,
+    "rocket": false,
+    "src": "search:포이즈 안심패드"
+   },
+   {
+    "name": "170cc 포이즈 피부 케어 패드 장시간・밤도 안심용(슈퍼) 24+16장(합계 40장)",
+    "url": "https://link.coupang.com/a/jN07HvtGrk",
+    "image": "https://ads-partners.coupang.com/image1/9p5iz2RpC3_kbcxY9tj4LqfM9u7kok04cpQ9f-E_y8WvHagOl5Fmt5sg1c3m7alcNhEYmAesTnd1DPBRa5eP3HzQzuVThVcprwn5zp51ttrfuq6BR318dU4cI5SP6t1RbRWPhTlch4IF0caNiNPhY72VpMiS-GMxuDO5jmjD75IoOMD04VMBZlmnVl2nzsVYhhqJI3dqc9zLEjs0bGYlCoN78Ev7yZyTT55VspdIb5o65d_t1x8G9uzyi8o_ylje-o_TqwfcQn3UuUUTo_B2wnOkxoPXgUmWFEKsYryDrRsOuzegHZxsnuAuDkfUseVp1vRQdmnm2B-_kOx3k6iSv5CEoSbpSX6hZ0_PkW4K3cwF7sX81eSKs8qe4s2ev0523IyUd-8oqdEf_SbuyNH8yZpSYT1a0m6r1co06lwZQaXK3nq296hKEXb9K5qha_j5Rc3tSNuHQ6kKAt1eFb4aENUlbkeseVygsda11DcuBR-yHZnh5O_FDSQXpyKPG0EBG7g5bydI9GYqfMVrcXu9MzqhL1p41Qy0G0BcP3GiizyQ9bzxnFtSbxUmyg==",
+    "price": 51040,
+    "rocket": false,
+    "src": "search:포이즈 안심패드"
+   },
+   {
+    "name": "흡수 냅킨 포이즈 170cc 30cm 덕 24장 장시간・밤에도 안심용 여성의 가벼운 소변 누출 용 스킨 케어 패드",
+    "url": "https://link.coupang.com/a/jN07HBnJJs",
+    "image": "https://ads-partners.coupang.com/image1/AS5KKO0D9hqZNpodATpmuC-1f9v7f5P-ZVE8XlTpQ5DIzGOiseQmGI5ZWPqO1IIYtjP_AsT3gJdEK2-_PWd473hlJxd22dSkTKG7SX8B2P6xYfZCe_8qqu8xPkZgWV4bO4In384kwEvWGOkKqLg4zdsl-LNSZQxQUjvYApjgHZULAMb7R2CyE_V1_fzsyfagSvDWy_YBH50EfUdNbp-a3uD6pongnFHUE-H5ryZ_viM3Bb5t2ojQNf3vBKYV7xcCdtTPvXFAfocNNGeybzcXjyo-2Z0XKY9P8pAvqQVjcFzf9RUsWK4gFBkrUdoMImiw2whCq04T3hYLU7BMTTgsyVl6aG7BrDbbT4B2ABrg27kpD43VKtaW_la1zLx58hTC0fAwglOSfol82taLL0i_y4FTObTqacFysn11xZPKREnulL_CxUCMsI2XxjMN6aWgkbM4_c_sMjqkgqe9cbvVMs8G3605YBwnaHECjrI7sr9BtXHxYfFRjzyJCTJRtrYAJC3dtj2mDoknV1M8H6J6c6SVcVCMQi5gzCBmo8HHZdzl-vy48jGjqr2m2j4=",
+    "price": 26880,
+    "rocket": false,
+    "src": "search:포이즈 패드 170cc 여성"
+   },
+   {
+    "name": "포이즈 스킨 케어 패드 많을 때도 안심용 (레귤러) 120cc 초덕 60장",
+    "url": "https://link.coupang.com/a/jN07HGaA5Q",
+    "image": "https://ads-partners.coupang.com/image1/RXpRwHORSE4xlTRzRb5mB0jR1WYEkSzzh148CbQ5XW6VJMtL5KYN83nDIP1Gaw2m7IyLCTV30VEkA8T3YiRXHmGzGg_Z9BBiNi6HdQYyRTkMvgfGFy5r9A-1SUt7dhjZNf4jurmmRBnuiGefuj4ytO1Ol8rEEdDPPnhFl7FCZEhBo9UvEVoRICnUxfOy3lqvrpnoYDMJXZU7LH_DgvL-_7Dzai0dRK0L-zVl0FnCCzU3ZfzapjQxVDabK-M0fGZlu5o-I2EPnlU3ZOBE34zV6SC2SsJBZYDwSTpJJMuKRzWGu7O-k4ouWx-B-3UmEqVlaHk_k0F7AzAAe0j5Hp3BgHBGlOzPF1K6WuKQpHma7_yimvEH-AgvanPTvxEpKmna7q-b0TTiW2YigC_oc7KlEMCqYKRWJlHl1V6yIQKUv5PiQkZaoltvwD8DDvAGfhju6V2TGz1WR_VH8a_rFdYcVAdUljwVEX2r-9i4n_8pqrh63E9h-3GggSIx4uTDOSpILa_SP6IEL1gq4MFfmNW47UvNEVtx54iTRvlmIjAvAzIyeXC2h7DRjlQn",
+    "price": 47690,
+    "rocket": false,
+    "src": "search:포이즈 패드 120cc"
+   },
+   {
+    "name": "흡수 냅킨 포이즈 220cc 35cm 초덕 40장 특히 많은 장시간・밤에도 안심용",
+    "url": "https://link.coupang.com/a/jN07HLaMge",
+    "image": "https://ads-partners.coupang.com/image1/-ZtUwpQmOXqjavDh-dbCvePvwIlG9T8Nknp5c3cFS8eDenq_IYvneUajqO6-85qY-OzM52ODX898g3UieGJ7SGDgacgrVK18oFkrzATZAUUh6skCUyQ9BY_FVpPGBwtgBwMHuyjV83n7VNA_4h9Q-kepphgiMIKcxEtaIkpeti247nZ4EooFLob91txqiw2Eh68fh0c0b6rGH0M6CjzOk0pDIsarwdMPdauhZNW_Mqe4k1mcDgvLLND_0smtdhPPbbbjuzq7sjrvHIWZc7kCXgDEH4QIj_Um7L4DWr4E1pYE093Kni8Yrip2Cu35OCCvKii-qhK1M7p79OZn9mz7GIsm-eqaTUbZduHMobWTh3Ga0YbHNIOZn46VTtvTn1Q4XnCcxNxt8lmzSl6YHkZ-pCnQnUTwfBz-euloIj1LZT76-8gLgRohFYohOfNghwZnadWnNMzbf3-b1ugY2ASu9rTzGQFbSC1BlWHeqc7AjnAiEm9C2tqf1PLf4wl5u6Xozfm4Mn1J6qJb-7one70EOFRrUEqtwxM8lCtMUeg2kW_Gd6t92b6Vzb3InQ==",
+    "price": 50820,
+    "rocket": false,
+    "src": "search:포이즈 안심패드"
+   },
+   {
+    "name": "흡수 냅킨 포이즈 120cc 27cm 덕 30장 많을 때도 안심용 여성의 가벼운 소변 누출 용 스킨 케어 패드",
+    "url": "https://link.coupang.com/a/jN07HQcoV2",
+    "image": "https://ads-partners.coupang.com/image1/GDYfoNT4m3IBiUtsGBr8jeB8R0WsdIyY9HeTsxS3XogfAOerybXSw8GKcQFJXKGDfaYT9zB3VR7qF-_6OQRlXjbr_w0g1wryfnY5gX88UWfZSTcwaF18bViuY_0ER1vzUIyIE0sD_dH2pjkbJNC14tsAw3rnkJjut4LBwj88cWRdGsinxkWXEYXf5SJuMdNIC8fIGKUnXDLLbKqHH1H0Xo_eXI1zXxCshkS4CD6Lrn_zcuoTnk_mS9e35REk3JTpogbGNG3cehaY3jDdMW1Be-6HO3iEtLBoiVuvpcAB7WHfqIHu0NU9K39o9uIgnTZi_ANwxDtM-OgmsR1peRxWuXz_BYPa0-qrbTGhlzP-iAYOLOv6HKliQiCMg_mpO_RECwMuFYHmgNwbS0b8JZoacHKmVkTVKEKCtBTlm0XF3eQt0myEDq0UWW1qmbOFecj8sRt3R-tNPTffCp7E2L0_E7vZ9atYlk1FUX0ELnw29QDmmnJkcPJybXJAuETeoUXjpUCJ4uBzWPPCFcggyb4rSZQjdTRG0XVu_QF38iHm5xaAQjw-VTmcIIzH",
+    "price": 25030,
+    "rocket": false,
+    "src": "search:포이즈 패드 120cc"
+   },
+   {
+    "name": "& 170cc 포이즈 일본 제지 크레시아 피부 케어 패드 울트라 슬림 컴팩트",
+    "url": "https://link.coupang.com/a/jN07HUX3HU",
+    "image": "https://ads-partners.coupang.com/image1/1pfaavKozaiOppv51vqmO5tCU-GzetWV4YnLLe0YlkiFER3P2w3HyaNwnR7XTfcHfdaLuBwRxEtiD5vrZlydOF8miEa-hpS1J-p2dINgCpEefmN92eI8sbo7BGMKzlShpbUsAt10BWtlXDZBUgDqoutx2uanvMBJzRtLefE-g168qwd8BnzVeksHygcQU1T3dO6SOxRS1N36kuBrnJfCAyDF-de2jjAyKVpyCNrujkiD2wB3LSCvC0VnF9NHKUH35ZEPm5LTxm3c8ighVq-K-9yA5VguRpxOWaYx9QVZZ6SIHtE58pjRd7-nbiZXl-6OXMld6CyU6LIefpgdWl0b1wlu1o5RlMvvv1Od45UF3rh2Y9ohpc9OYrP4Dfk0TqBVNTYnSprCjk7pMWjZTMiduK-xJOovq1aG7JsemdlnnwzRmy4oEDHMIV9NyPR45kzFVLrSolThY8b1r__1kRZUG_vNJ9M5yT4I4CSUhA7noBra1qtIbXGgL2CvaIC8mJ5rubaOt96FKXm-3cJzZGOStpIMLe1JKsQ64XxGYAETFItTdZTUEHkCmcg1",
+    "price": 33100,
+    "rocket": false,
+    "src": "search:포이즈 패드 170cc 여성"
+   },
+   {
+    "name": "흡수 냅킨 포이즈 120cc 27cm 총 50장 많을 때도 안심용 여성의 가벼운 소변 누출 용 스킨 케어 패드 세트품",
+    "url": "https://link.coupang.com/a/jN07H0BIsu",
+    "image": "https://ads-partners.coupang.com/image1/qTmNHdNW7K_uBGzdqayIw33vu71TlLF6-aIHHUz0C4CjkNzS-t65POoV81X16rxM67MxTgmXSX7gBStrNm10U8oFeQ1evZ2_tC-9mozRZa_9nPcXqIJAOfDZ559Zeu77EV-MTg_SQOFnItBX86vdUzrBvcjpZMQZ6tMNCe3QuLmNYyjElqWtxHl-jcq22k2QztSgCT3ndLj4D4k3WIT21c6qDiij2BRL5wcpBWJAaNmWyVbL3DT1JG8n653GpAv2-lipEKtFFPU7tWAPtYVgtOEajlsYpSyG0nBs9ORT-e6MRxwyaWQlWtmygjRgDPrj96ELGOPlOhviDPvobn85X4_LjYSNkkaX3_r0geKPPqnB0UakoWjx3jfbJNuaF6Vgf62vQpJR1cnGt5u25rnklTrwWI7bTot_5hyh4viiMF86tIu5dmI9GiL6JoGWtACaJLjYUbtH_sySnE7Me_gy4VQK3b3aKJmFyLAWsPoqCIpnt_f3XgVaAT9mQMqwphMGmE6nv1Xn5emF4u4IOiMXlSrPdnzbeF_ensuhkAAKWf6Aiq3JDk7OBZI7",
+    "price": 29700,
+    "rocket": false,
+    "src": "search:포이즈 패드 120cc"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "기침할 때 소변이 새면",
+   "조였다 풀기 하루 세 번"
+  ],
+  "rule": {
+   "queries": [
+    "포이즈 패드 120cc"
+   ],
+   "all": [],
+   "any": [
+    "포이즈|라이프리|요실금"
+   ],
+   "not": "산뜻한 패드 용|남성|맨즈|맨 |남녀|케이스|패딩|깔개|기저귀|생리대|(?<![0-9])5cc|(?<![0-9])80cc"
+  },
+  "kind": "tool",
+  "kw": "여성용 패드"
  }
 }
