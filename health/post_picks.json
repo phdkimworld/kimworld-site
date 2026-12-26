@@ -30149,5 +30149,114 @@
   },
   "kind": "tool",
   "kw": "온열 찜질기"
+ },
+ "knee-oa-walk-cane-other-hand-2mo-story": {
+  "title": "걸을 때 무릎이 아플 때 · 지팡이",
+  "point": "제품명에 높이나 길이를 조절할 수 있다고 적힌 지팡이입니다. 무릎 관절염을 고치는 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "길이",
+    "v": "높이 조절(내 손목 높이, 예: 80cm)",
+    "rx": "(높이|길이) ?조절용?|[0-9]+단 ?높이조절"
+   },
+   {
+    "k": "바닥 고무",
+    "v": "미끄럼 방지",
+    "rx": "미끄럼 ?방지"
+   }
+  ],
+  "note": "신발을 신고 바닥에서 손목 주름까지 잰 길이에 맞추세요. 아픈 무릎의 반대쪽 손에 짚으세요. 어지럽거나, 심장이나 폐가 안 좋거나, 손목이나 어깨가 아픈 분은 의사와 먼저 상의하세요. 무릎이 붓고 뜨겁거나 자꾸 넘어지면 진료가 먼저입니다.",
+  "items": [
+   {
+    "name": "코벨린 경량 지팡이 높이조절 미끄럼방지 일자형 어르신 노인 보행 보조 지팡이 알루미늄 실내외 효도 선물",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9690877197&itemId=28983657864&vendorItemId=95912761128&traceid=V0-153-a9a22def9d1a84e7&requestid=20261226135400881024447786&token=31850C%7CMIXED&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/87jKvZ6ixXFN6gS_80_2M1M1JnE-1Wiyys-C6fBl1kv__3r1U-BOD8ymGjAGor6EUWOPEPF0ogP1xHF85wO4wAjI8tS2t_3Q4klStRw7c23X-ou_UfOykNkU_uQ4xaoDHmYNZUlS4GpvUgmKpaUbNyDP3XJWvaLY4L92rCJ0U9_bOs1l7VoqfZaIKnqSALfLkJBc0kXfUIeLPYUxkDY-d35msjRX9aB8btLB8iB977mXn9Swo6MMoiMAoLRh_uz5goKbMy3wIed3X_xv2RTi5pMkkMNjdNP_JVMu0TD495BnxS8td-YkjPtyVUe5nrR6FlqoTRaJPjmmQARVYjPf_PjiTxjUE-oo62BYEReEw35BnR-mp8pYT6JfRd1iBpeAz76w4SF1URQlBCJWK_2_V1M945BwX9A7cVhqSvPTbyZx1CNlFdp0JsDdMcXh8pB2CtkizZiAjHjg3wMAZSPw5YCjxS9ByLmoyrXCafpCGJNe1P6aM9bghHVama7XEgrhE7aIr1Qxhh9G23sDIOzxBfpHLL0MBTNqhKBsw-4v3hpfXdgl1Ff8IZ4I8Q==",
+    "price": 15400,
+    "rocket": true,
+    "src": "search:지팡이 높이조절"
+   },
+   {
+    "name": "초경량 알루미늄 높이 조절 가능 노인을 위한 미끄럼 방지 지팡이, 1개, 보라색",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9247091927&itemId=27923074195&vendorItemId=95184436409&traceid=V0-153-62ecf23682aea29a&clickBeacon=5de220e0-00e8-11f2-bd3c-b4adef22744b%7E3&requestid=20261226135400881024447786&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/LS62TF0S-cPKIEq-LVuGc-cjUi3aUsH-7AzjJvO59c8LcQavluujz0lvhPtgvGMgFtGnmLchmSDH_1YxzxXpGZAOcFTq3h4EZE3jqHM77wCLxBZ--izrivSVu9BKu_BFfH88D3QkiiZxJUa_17KniaUnrGmAlHEpUbRYHJN4tqqIoWz64NliS6razomyK0CibWFsvT09p4KLOcuF0aLkFvmPa-0FPGrUSirqsexLnfVoDPX5iBDelRfTxmHS2hdOS-NBz0ngneY9q-1XnWLD16GpE4GSg6bNqAB_alARGuxAu9Vl5JkQuhyfRRYC19a3j_uIEB5MH5gOCIQFUy2efvWJlKdR2X3yBtht5XLN1kltKE0TWqPL_CKGCHcUQH5T0WejLxVuta8h15QQyliVxDYvy5eTe2L58YaXrKiratjPAcU0R1NdNj5ZAtrRiiMFrNz97e6pVCTY2BNQU266qrIO6NoJB1h--D59NfjIHITXioeDj9gVzhARdMpWx29-cUPGK6_DX4nHgDr0wlqfhmq81YT0KoUoqp5C0P7YbgOE",
+    "price": 18000,
+    "rocket": true,
+    "src": "search:지팡이 높이조절"
+   },
+   {
+    "name": "NEDYOU 노인 미끄럼방지 네발 길이조절 꽃 어르신 여성용 가벼운 지팡이 GZ-11, 1개, 스타일 A",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9535563778&itemId=28440245272&vendorItemId=95791569852&traceid=V0-153-3704dc532850f29e&clickBeacon=5e315250-00e8-11f2-bfd0-d4e46db9b2b9%7E3&requestid=20261226135401356076577554&token=31850C%7CMIXED&pt=1&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/JzmDGH_w6BFrCecYJw0T1x9w8cWM04rnKD5T6sF6EzNWigjtCKEDEklcA6d8xZwdTPuGj4pBB5ZLt_nRuNqQ1coYE1sW77aIA5p6KyHJhLjAr8PSIp7HbL9jpgfpE4ouzD2QWpJFb8yC63tvvGSJoHTDlc1jOUqEKGysZGz2x5ya4HoT_KRL6Ijh1XH5q5vDJAW2WduQXm9DOW7C1tO5qlbvUDkOiAu5uL51JhFoP0sCY09fDQzA6IFhnImudqEVTADJPKZ_CrNGYAFPbKwfar0FugvbBCphJZh6ESmX012rBLhGAsrA3PJlTDm8CRk5XgJD30sIIh_10DlOa_ycrU0ZCDTkT8dz9MYMtfJKKPN_akgddnCwFnBPJXdd8d5yBbEdednJ9ctblRZe2qao7LLZHDDuWbeEA_v0tqat4o5WCzo23bNE2U_1yWjGDa2JUMXQAdfJlKmvw4qtldsdcB3Yb67nCQpI_17ahp52RkdzTKCIlVIxAjwaYxMGS-vU_dXBWsdF_yUgaFCZY-aFvyFyHnQQHFczBoqPw9Cr_mREBe7cE6rfETiCXqSwq6TObNE7NFu06ATYwitl0Ukzcj0=",
+    "price": 25500,
+    "rocket": true,
+    "src": "search:네발 지팡이"
+   },
+   {
+    "name": "앙플러스 어르신 높이조절 튼튼한 노인 지팡이",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8472782678&itemId=24515809198&vendorItemId=91527761133&traceid=V0-153-c9523bd3b0c1a59c&requestid=20261226135400881024447786&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/_h91RSzzEFPaezG4_jrsrk3g4MsspjxMNUMS0WeYRy1SWvBanVlseWNvNVD5vWdFIW6EQ3Yyb8KhywlJjhUM7qfkLxPkIzavaAUtYmTENFEhAbCeDDu0qLEmAH6EId0lOfOYY58tJjfAq4KR9kUsa7w6niRj74JWBlWTwpMRJ9YXbboQExPJHb58cp3uc84B2GEgaM-D5QLC7NlG2onH7_NpY1U6P6zErcU5dp8G2qSRHQvL53QwC1DttrGxKp3wzVtBOvNNL5zOVlULHofcXFh-9NBJJIlwBiClU1lHekhu4inXPoS8gQsCrQi3FtdrDzndAc5E35OaqIX873o2lfWIG3N95Y5KCjlFHeZVvbIhzRwrBSfo9TK2GA3lrf-j7XvFENOcIcGHMI1cRbclj95APjLZO3ktEoRAm5XU9xhpT-CKk4aWxbXhwFRheJJLrPmH_LnKXA8k7lxln7TLsCqfxZ6eqmqP6ZuxFMYaOVkblfFXg3TLtURVsTw48IhOu_6DftPLbVBeIYuW_uavcfbrBFi1wtoyll7_biA1-K5BNRZj7lPrIdNi2Q==",
+    "price": 9500,
+    "rocket": true,
+    "src": "search:지팡이 높이조절"
+   },
+   {
+    "name": "순수국내제작 현대 노인 어르신 네발 4발 지팡이 9단 높이조절 62~92cm, 1개, 실버",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=8736571729&itemId=25390686988&vendorItemId=92384420159&traceid=V0-153-19ab1c95d6cd2b78&clickBeacon=5e315250-00e8-11f2-9e6e-beb53ded5ea9%7E3&requestid=20261226135401356076577554&token=31850C%7CMIXED&pt=1&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/i1yRolHkrz78AaDFi9XS68xuuml6_LHGB3JJI4px6aZHHU7Ch-PSVYhpSdI5zbO1nV-9jXx4vV_iPq-_NvgTPK_bR8tRmIBUtWlOAFG_19nPXCtswAiJV9Sy1qjrnt2EoGqq1S5zjU5nBQyfnmApZdx0yVb6VE5GLOPWOfX8JTHBGviDJbe8ftoZByTLn1iu6B6rQxZdoiWbjbmCJswN5vGsweo2J1ZrHVB9u_jP9Y0IJ-_khHLxuaPKjs7KeXBSa71mPjWQpFXnXWZgFxhrpUfRYN42tujVrx1NZ00tomLF-tGZZoObnupBVJJhJRY2OHI2yX7GeHgaIIHPnT3LDZ56BFwwk2JrDu4ginogIAYPBVVO_OPicnII34EgyPf5DhFVOT9NXKHn4KK9Mcg68J1qkC6LKE45zU9hRy9ETbo9uhJSiyP1gwlf6POstmAZjok0uvVXPclwuUDk6G9_jHHvBPFDp9qnEtfIQw2vDs9bbVAOoUF6I_qFw7S4oINbQ8IXNSbG5bDDquWgFnyCUpGr05_Xzy48CWIhcf4DjmA=",
+    "price": 24900,
+    "rocket": false,
+    "src": "search:네발 지팡이"
+   },
+   {
+    "name": "라이프엠디 이중지지 지팡이 LED 라이트 높이조절 이중 손잡이 실버 스틱 초경량 알루미늄 워킹 스틱 노인 걸음 지지대 미끄럼방지 네발 1발 고무발",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9402282046&itemId=27929684706&vendorItemId=94888124684&traceid=V0-153-4580bc23e0cc47ea&requestid=20261226135400881024447786&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/Gw-_LKmp4QHOlJUYG6-_W7GuHNAndZcG_BU7XqWbYgL6TvgmafrjBC55_P5rNC_Js6IUY2vXaumj-epSPxh-rz4HVzyEJFK21cYRkQbZrleKk0TP5wHYwmuxJdu3rt1F68Po93PnoigFnC3FRszGWms3PI2YgjkWD-E6r1aUIPaP7uz6kgP0VbKgkKb6q4cqPEpuxO9g5NE5z5wO-gXut5XVXAVyR6xSoIeqeCPNf7sdc4ADInlyeAcqjkn4FHJxNRLbwkwsglPUTmF5JNA0ZgsctDYMd1pb-qAbsNIETWflq8NCdsUVAutPRGE5MOJ1icRT0SiJOlCEisVbCHYMTxUYd3qNY_QjD-_l4KIdFMnLwHyYZ2LwpmLdfgWS-mdFE51gNgMrLefRMEKhWPXRe855zSNMp43LpGyYalNWxZ7sfhhJdtQCoYi6BIzOTU00QqQqKecNLqdTBMlzqrRWO5cT7KbMspOuA5YHtyLGr_Y8ZIoHHTK_sylzDRhwOLZ6ToYwJjxR9Ciycial4cg4cg6fueb1ewjZZvXCjkR17r1g5PpCcvi7EWTewQ==",
+    "price": 19800,
+    "rocket": true,
+    "src": "search:지팡이 높이조절"
+   },
+   {
+    "name": "[접이식] 효도연구소 선물용 지팡이 어르신 노인 초경량 미끄럼방지 길이조절",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9720590093&itemId=29089825826&vendorItemId=96030537512&traceid=V0-153-d905a3ec18ab3b34&requestid=20261226135401789155013448&token=31850C%7CMIXED&pt=0&slot=6",
+    "image": "https://ads-partners.coupang.com/image1/539hD9hq1S4eK1RA50YEvyNtlCK5ZumTHPhnWvhmatKWXUGjAWIXFWUuj4JNiayGysft4iaBjmFlT8_6jZT9wvyYE6uec2pmJgR7SKLg7TheRBlM4ejKs98UlfaxfOsNoA85cOQfQilpj_8CWrJpVwY26fnz3-vF_rs2xPgvSs9lY6slO_iE5ZgYKb9Z1GWCizjv5d4hqPtp5tM48TNqNDivYq-hPEPQANc77U6KuSYJXwIP3wFCv4MLZTHxCn4awpAWgiP_8vdCnoirTIW_tp24c9cNbp39qJcG-pAyLaPwR41_5y94uvAItI3wvxX-8atUyvrGPbPNTU3CLYggwGTTztNDu7bDy1TGNkpV_j9fXnU6oO1Cg2LCrZrcaMnSKJUs65QlvwTBhM_SICdJk6Q5brpSItV6F2YQ8o9JG0ariIZhDTSw8nsfiqBibrcEoOVkmWQ9Up-yuCwyaW6UtAi9AcngkHK2M3EIGkUy_TF2KZbLyfEk66E7Zg52fFJxSKmVjw-EYhlzbT2CWgKqfo4IjOQcSZYl3Fo44NnYTy3K06VGPNvVYbxx",
+    "price": 18910,
+    "rocket": true,
+    "src": "search:접이식 지팡이"
+   },
+   {
+    "name": "코벨린 일자형 LED 경량 지팡이 높이조절 미끄럼방지 어르신 노인 보행 지팡이 알루미늄 야간 산책 효도 선물 고무팁 포함",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9701291751&itemId=29020842553&vendorItemId=95948554484&traceid=V0-153-2617e7e13e6bfd24&requestid=20261226135400881024447786&token=31850C%7CMIXED&pt=0&slot=10",
+    "image": "https://ads-partners.coupang.com/image1/md07mLTqHuqqj91QmfFj663rlycz88BMh3BuA5IdIPhUyyuyC8fQ3MIbOEe3XJYbCquhbpnLxz20jLWR1t3EhetSvUZiBT0uY4yBvtzWCvH21DnCLZ2XWg97BrRVpcURrXVn7D-HWr84EkfBmycdr5Gatb5DEyGGCszGGopPSlZh0lqz2IeQNNetCjYkbxK7lLooT3H3OmBjdT88T0EeNIohDAbP2hBn43ZPURO7scI_90wOjAvom6deVc5hR89AGvE7x4Jar0oZrHmiJvWRUT_B3PaX9c7Hc0uWYkyXhIlvF34tc8C_bzDySN1IxjBbZIIe6TQ6oZbLBo5nzlnkLZEEacQ3sy7jQPnK47DAm8snwqAU_3img7BT8GMGQDmJP41pcuCtcvhhbrOEF-o7j0xrPAX2Z-R15xzZAl_g7DXKjr2nzLk1AbtdN_gA1Oy2geJw_AepMZzUYyS2tayLJ0uUBCKVODfW6TIcZJxd4Pxb0inLWhDtpYbiAUM5oUoLvq4k-5tNGXww9LxzHQP45gB6aFpiFqLqDULcVtUEBBLLiPPI1ESwNAZJVQ==",
+    "price": 19400,
+    "rocket": true,
+    "src": "search:지팡이 높이조절"
+   },
+   {
+    "name": "그린카멜 3단 접이식 지팡이 휴대용 경량 높이조절 노인지팡이",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9247809990&itemId=27350967851&vendorItemId=94317144975&traceid=V0-153-3de8f308edddf1b5&requestid=20261226135401789155013448&token=31850C%7CMIXED&pt=0&slot=9",
+    "image": "https://ads-partners.coupang.com/image1/HLfyUFKhCoGbLcu1HP658WCFH4Djbyxbpg8yGWkH76hFPsdtVqGYKh_XLGOOt_Srp4pjtStBOzQV7-3Ae1M5eZNh_qVXaE3q27BVE6SRxGRacNnpgYDAurbZ_xGNB0GReE-9CZblCtovr-GuP7wSmjz2CG9Jskq4DMFN_wkAHkL9ba7Ua4g5QpWQw4L0eGemCz_B51DeFgx5q8zin-9tqn4-NgeNewSOXtkmAW7ZEjxeIABQGEFhKbXm5xMPiVPCODiR9Ma5AYAWmGYjxsNI0StCIgxMKpr3Ae38xT-ybkM-X2L2eEwLVddaGvpneK7GOITjjQhP8KA7DamyljyZPCOaL-eN4yshjoLFU2VK11-7khgxAgsGfyQgf20Mkr1jasJYKXYgWLSNnCYPxSZmytEoVzzoK0Pklg_YDMjW5GWlssV9FVQcg6MRu9ENtxwHGUtNorT07o5CoMhlTphd7vbuHh6ht85YaNwwQ9_CCMiL6s8enUFjuMiqFFZu_3hL2b3M_NJDyv7M2szt4OsKaHR4s-9mNF3shikN32u7NPXURP7KunFJeTMp",
+    "price": 11000,
+    "rocket": true,
+    "src": "search:접이식 지팡이"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "무릎이 아플 때 지팡이",
+   "반대쪽 손에"
+  ],
+  "rule": {
+   "queries": [
+    "지팡이 높이조절"
+   ],
+   "all": [],
+   "any": [
+    "지팡이.*(높이|길이) ?조절|(높이|길이) ?조절.*지팡이"
+   ],
+   "not": "등산|3개|2개|추석|비나띠"
+  },
+  "kind": "tool",
+  "kw": "지팡이"
  }
 }
