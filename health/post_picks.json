@@ -30799,6 +30799,22 @@
     "price": 78300,
     "rocket": false,
     "src": "search:퀴놀 마그네슘 글리시네이트 300mg"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 타블렛, 1개, 90정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8600678811&itemId=28242824748&vendorItemId=95196387861&traceid=V0-153-e0cdfac575a540d9&clickBeacon=6b9968c0-0164-11f2-b45f-8e7db123aca7%7E3&requestid=20261227044201462078440425&token=31850C%7CMIXED&pt=1&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/G8FCl-T20qNQ2qn3G2_FcUSDg668QVDoaVs4iLWAdCFrWpkratk-0BTHW1RYYBFAtv8i6wgDrKBniDk9Pn0flLotjBEByS-mZ0Zlui98PtR80i19EkhssEDDrjwEKHTWiA_fpXVZAVbiIIDYnq2UduXlzCo46q9fMK3is-NKkjHouJlGnfpyiNiNQhyZlRMj3atPKQx6YFkThjC0UDu81OU_1NwuxfprjPk0itMtcLju7Qtj1wOAcarUg9hlrfrFrRdHx-TdDd9pgYwTdci1NtwVhEeMWNoLNxrRaQ5sovI0KRCTicRglCuHQuLKQLnMoForTl2hmql_DF7qbYdQ8tMztekpH3US9Q6ZdF98GEknEned7plSyf-13Y4weDslnv4rBZwXijMI0tzWe6EXXjJFw9mKX6c4C64RT4J2n_otSeUfBJpYGwwXwBlm0rhgPEKSoGtKDhoFBC9-tIghXOaoV32jiHG5RSdylDhbP7mgUDXd0wJlUD8AKrdTD0Z00Uj1NjkUfaatllLvynoGJ4TWAcOGCyodnKTWCN1p",
+    "price": 29050,
+    "rocket": false,
+    "src": "search:마그네슘 글리시네이트 300mg"
+   },
+   {
+    "name": "메가푸드 마그네슘 글리시네이트 말레이트 시트레이트 300mg 캡슐",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8289746159&itemId=26219934015&vendorItemId=95542268939&traceid=V0-153-dec2660b2cd4f8cd&requestid=20261227044201462078440425&token=31850C%7CMIXED&pt=0&slot=8",
+    "image": "https://ads-partners.coupang.com/image1/yNs60Q2EbsfOyjrDyNutzohMEU5KZ2MHjhU1cNVPZSZzNzrhBs4C9mq93SbOn0cScdWN3XBwnb9DkwoRDlR4IjhOL19dlfMQNnh2IEBrOgfp89VsLVRobsGttm12lAO1Mon4hizcXiaku1ebEwnyNwljbbtjLmg8FZBK9a7OkLAL2W1HlEbQsH6I6xnplgGgTM-CEBLUWoydcNjZpCfs7bAZbs28xfhVRFLPnJw3F1UI7z_lwlCCwPmQ67csRY13RCFtnlKOg4ttSvwij3WTlLY_obiQ4zhX2W_NVtmUfQCh9eRlu_NPhnhn67s0PZRze5S0966buwluF_WqP7lvz6HLVlvU4K2GzzBl_tJAOjcM4cfy_xktiCPyjNhD6VtVg7evP4uHfZtW8Od-WwB5nLYcjDKSkJuNGNwV96ZySrjnMcyWvPZyHGGLLLAL4VckAcyQL7_ZFiNHGQzYqSGStTN8mux0PwakXrd7JWRcRk7j012H2Ua2LyPlO6zKjW2DTfWCPrgFHJUqQzN0VXE1tkd8RClsI7Hbn6dPUTMc1IlBb8o0JYqB0Tw=",
+    "price": 16290,
+    "rocket": false,
+    "src": "search:마그네슘 글리시네이트 300mg"
    }
   ],
   "order": "fixed",
@@ -30815,7 +30831,10 @@
    "any": [
     "마그네슘"
    ],
-   "not": "Klaire|비료|EDTA|분말|구미 젤리|칼륨|포타슘|칼슘|60정|High Absorption|타블렛$|징코|산화|파우더|비타민|수면|근육|고효능|신경|스프레이|큐텐|400 ?mg|500 ?mg|3팩|쏜 ?리서치|퓨어|메타제닉스|3개"
+   "not": "Klaire|비료|EDTA|분말|구미 젤리|칼륨|포타슘|칼슘|60정|High Absorption|타블렛$|징코|산화|파우더|비타민|수면|근육|고효능|신경|스프레이|큐텐|400 ?mg|500 ?mg|3팩|쏜 ?리서치|퓨어|메타제닉스|3개",
+   "done": [
+    "마그네슘 글리시네이트 300mg"
+   ]
   }
  }
 }
