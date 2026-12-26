@@ -30937,5 +30937,84 @@
   },
   "kind": "tool",
   "kw": "여성용 패드"
+ },
+ "fell-once-bathroom-home-fix-1513-story": {
+  "title": "한 번 넘어진 뒤 욕실 벽에 다는 안전손잡이 · 지름 3.2~3.5cm",
+  "point": "제품명에 지름이 3.2~3.5cm(32~35파이)로 적힌 안전손잡이입니다. 벽에 나사로 고정하는지, 길이가 달 자리에 맞는지 상세 설명에서 확인하세요. 넘어지지 않게 해 준다고 보장하는 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "지름",
+    "v": "3.2~3.5cm",
+    "rx": "(?<![0-9.])3\\.[2-5] ?(cm|센티)|(?<![0-9.])3[2-5] ?(mm|파이)"
+   },
+   {
+    "k": "종류",
+    "v": "벽에 다는 안전손잡이",
+    "rx": "안전 ?손잡이|안전바"
+   }
+  ],
+  "note": "벽이 단단한 곳에 나사로 고정하고, 달고 나서 기사나 가족이 세게 당겨 확인하세요. 속이 빈 벽이면 설치 기사에게 맡기세요. 한 해에 두 번 이상 넘어졌거나 일어설 때 어지러우면 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "ABS 지름 35파이 3.5cm 장애인 욕실 화장실 안전 손잡이 스텐 계단 노인 안전바",
+    "url": "https://link.coupang.com/a/jN5gFG931w",
+    "image": "https://ads-partners.coupang.com/image1/swoNo4Vq5ByWHbVXs9BOS4ntSXd9Kadt26LzBAYpba2VBsABCdM2NgbhNmjlAGLMGNTzxJdbS9k3ACDVrNS9SHKowGetf8C4kvnZFQiG2z8W1tqDOUD9R2KUxSWXOf1NNqMRwnp4AlY6BCWN4WYp2IfBTCuxK7fEdh2RxGdcJuatSOgbyRk_kpQHU8R9uSx4sy3kZbmiSqpGFODGcmG-LxHE7ZphhdTfS6QoIfT44lMs7wK_b1W4D_huWGEmhIDwxDKem3JJ9Tdi-_z-zXL8I2yG1zCIU6yvXalYD67hy21-H8OsNk4SvACNgvGf5iBWx9pJe0nfAcCxfsjycYMPUb1S041H7VMlYMwbuOcsmf3NnmHmaeaaTxQ0iNmm9Xp0g3OveVlpolj0OVHoqtWr2cn8rocmkS7DTxtGLDi5NPoFEkCfhcYyaobk3hnx3aQmmGQmXiyBckfVsMeFq1FSFldWFLIO9JZ_Inj--SdQ2gIs0YA98fX7MhrJTvTpyLWaSldS8mmayxxpobVX6DZ2VM17vZEkLvdaz_69YDOc2CWVRUubfN4zzZ-RngLR1yMgZSc11Vx2JarUxUQdU7uKly677eaqnxZJI8Pvw_z0KFY15VN6s5k5ow==",
+    "price": 10300,
+    "rocket": true,
+    "src": "search:욕실 안전손잡이"
+   },
+   {
+    "name": "모칸도 안전손잡이 지름 3.2cm 노인 장애인 환자 화장실 안전 손잡이, ABS_백색, 2개",
+    "url": "https://link.coupang.com/a/jN5gFOdIqq",
+    "image": "https://ads-partners.coupang.com/image1/rGmuuS7YQq-QjebwrLObu3d4mYFenyDaPAMzRIera-PQJMoDwQWEADSAOgg93Lr5u3AMrT8oVSTCN0Upwi8irh4kkWUw57L08pa6ctrfpOE59Qu2cCHhovczsdarznpUP2ZAsvcG7_f2gBaE4omXgtp36Xx4AbkaG5GQ-_Uv04oCaSCJ1ZSIVniLEK6-1LbSDxGc8bfswYA0crGRtMNmDI0W-_KEVzVa06BmFQ5h0Gr7S4nDhR2KldCz9pN2-QlUlIbO3kJ_pMOriQYAoXIoqjdsJwvxIERw2xalijBlbe_uELK9voSHuHJlRfWXO3O2ltOl0iR4scccdTPO_fuee792b8YOUyY-cgJ9c2svE_jBFM2i8gOMAGECENrRpCc4ruBMjre3pXciOgHC9NvQO8bbvsLI8HP7EhII51wYjUY9yXlRn5cj9JJ_JW0TaAhk_wXTjcMPKivCP7ym9Zxe3LWaO0pMpZsgDObxJ7pXum3YTUNJJ3791rqaLfqn9GdIaPyAitzhqwJYpXp0zolrEsvPqcIxdh7Msh2gjWILjPIpKPpeZuuVB6PbOIBjp6P0ck2tEPwN_s00CEDFKKLw1HT6NMOUUyAxI2ddM7Q=",
+    "price": 38900,
+    "rocket": false,
+    "src": "search:욕실 안전손잡이"
+   },
+   {
+    "name": "GZ 스텐 안전손잡이 32파이 고급형",
+    "url": "https://link.coupang.com/a/jN5gFTdTAO",
+    "image": "https://ads-partners.coupang.com/image1/kl5LavFumEKXhaJikvl_4XzhYTYnFddTqA673FPB6yzwaOwchvR8sDSOCN4WdP80lq6XXp8eQyvopJrLXueKGW1cQR_eBAi7KU14gNT9AHqzEFgtydjaDI3-Bj4GWMUTbDBiXGq1Qx4z9ogHpUAe1tzVjIR2vCRLPnb3V0vE9Qw5gvTyCvmkWZHkYIbMX6vjTRCm6mAY0s8zZidgrNhPytM4ypN6_och3tw-KXhB1Da_E5Eq-8GPy9c_kxRmeBgmLc9T9otYwb2yLn9xmJow1n4-T5BeKD-aqC3tUhow5a6tc7z-pflvEp1ypnY-cnDwGHLQIOD6ljsZ_l1jW4FcOGkdv5jx_W9yu8IpRhajuzdLDyniWwGVrHQXO9xb5NI3LYnh95DcAEHkcNn5U6uzuT80zY9BY5zLkyC7ZKbFhYxoElDAF5zfLOOIF5_7PnfqaigDtNcZRTM83VbZJbkkgjeW-VXXbMfTtcRPTtdfXw90RRh3rYVJeQAK5wjII921ERA5r3pYKMKbyfSTZTwaNVkMQjKOBskWL-YVsQjCfztWk3bFb97ekblufHuNP0ht_OEINXjC8ow_WsJe67GW5IpSIrp1bvvqbu_eJnxk",
+    "price": 7400,
+    "rocket": false,
+    "src": "search:안전손잡이 32파이"
+   },
+   {
+    "name": "안전손잡이 지름 3.2cm 노인 장애인 환자 화장실 안전 손잡이, HBP_무광, 1개",
+    "url": "https://link.coupang.com/a/jN5gFYOIwK",
+    "image": "https://ads-partners.coupang.com/image1/0zPH3SjMEWkHUivM04f8JeT2HOjT-HL4WbqEC5cdnL-dBL95GkMaQg2Y2-6oz9S_yNOwjuuoD-wivYOjysZxyPKIwTFs0Ps-HoAJ8oXQlRLAVO-TthVjj01X5IVwzVs7IecDqb10vMB7UyfQE78oTyg-Z7qQH4JQYNdTKwH3W2e4IJwbd-9ifVPdN87-t9KltfFMTyywANqqN8zgw4ukKZA1KiykXE7VM5wXCwgxl4MBj-kqH0sjqjSfsgThZowPQ3qnTEoBOjrduI7FUE0TVnEvA1UsQynm3tFNTpjeapCxOYb6vfX4v-6tm_WjXQYzWTUjoKmGocvD8RYKazHeZVTlghf4yjq4cfCZZdUMQvqxg_n50IUJ2ZQrR2LeKOMFk1HdsHBoIBe6QTGs9b_U8VaAAv3aG2otzQTvLhaXNoRJ1Vh5qdDFWdgMI6HiB4iuq0qX7OWvNWSVihZ_jWhw8MngkcrqmR8EGAQhusWn3rfoUjz2mCGm10ASxP-jnSnYvQB5Tw0-HZHXuas8FNwJh_ioT14CPOPm_aTN4OOKWA==",
+    "price": 19850,
+    "rocket": false,
+    "src": "search:안전손잡이 지름 3.2cm"
+   },
+   {
+    "name": "Daybyday 바른생활이야기 스탠안전손잡이 직경 3.2cm",
+    "url": "https://link.coupang.com/a/jN5gF58Ltc",
+    "image": "https://ads-partners.coupang.com/image1/m8ZxygYczOT92CMZm2Lcad_w4aJjGIE8To9_bavQz0_JetXll0eZftXEhpYS7Z0ncnGRNy7p98IboVQ2z1SUADm-_SUXAWRdIpEtCa_a3Cwx0d_E2xOxpp0gWaIYvJKYpmm3rlatQfKk_NXghO2lf79eBSXJ0QikEWhqLFkZfiz5-ax5y40psPPxrkyeam4PDIHI-raYbJIc05gte1J9SM8-4EImZ5WO43euRfROz3dYPSuFUID5cB8YIftPSh184EQOqMCxDJEFY5PsktR1uwGZ1e9SVFgfMncvcAeo01EdRsWom5OWUBNDnyyhNYOlq4lczzv19P7i6UgVv2SfYLuaswPs9eZl7cVvS1YXpgW5CRwbd_3LAeTFQYYu6xETzoQ48rkGZBDsHrzXyr8j8g7wlnxyhI2G0IRIh1hthpbylE-KkjFBMGFe3x7mLWmCQyHoobRcB-s2OoHF9Uf1VjFkChImx3CrS1l4jIUKTDCHuAwCH1kHIiMwI0aLbtAtcJ61lhBrzI0M_G_uy2aQYgU-MnWYyaIsHkr7GhzhxZZ2yDl0FrAFNfZ5hTwTaxmgtrYaEyMqqlsApomDxnGTAcnWWwHsfQ==",
+    "price": 11800,
+    "rocket": true,
+    "src": "search:욕실 안전손잡이"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "한 번 넘어진 뒤라면",
+   "욕실 벽에 손잡이 다는 자리"
+  ],
+  "rule": {
+   "queries": [
+    "안전손잡이 지름 3.2cm"
+   ],
+   "all": [
+    "(?<![0-9.])3\\.[2-5] ?(cm|센티)|(?<![0-9.])3[2-5] ?(mm|파이)"
+   ],
+   "any": [
+    "안전 ?손잡이|안전바"
+   ],
+   "not": "빨판|압축|무타공|접착|양면|붙이는|변기안전바|600x900|600mm|벽부형|좌우 겸용|강력 안전|노인 욕실 안전바|연통|흡착|원목|(?<![0-9.])2\\.5|(?<![0-9.])25 ?(mm|파이)|핸드레일|상하가동|세비앙|유리"
+  },
+  "kind": "tool",
+  "kw": "안전손잡이"
  }
 }
