@@ -31480,5 +31480,92 @@
   },
   "kind": "tool",
   "kw": "실내자전거"
+ },
+ "night-acid-wake-raise-head-20cm-228-story": {
+  "title": "윗몸을 비스듬히 받치는 경사 베개",
+  "point": "윗몸을 비스듬히 받치는 경사 베개입니다. 제품 이름으로 확인한 것은 경사형이라는 점까지입니다. 가장 높은 쪽이 20cm 안팎인지, 허리까지 닿는 길이인지는 상세 설명에서 확인하세요. 가장 잘 된 연구에서 쓴 방법은 침대 다리에 받침을 괴는 것이었고, 경사 베개 연구는 작고 결과가 엇갈립니다. 연구에 쓴 제품은 아닙니다.",
+  "crit": [
+   {
+    "k": "모양",
+    "v": "윗몸을 비스듬히 받치는 경사형",
+    "rx": "경사|웨지"
+   },
+   {
+    "k": "높이",
+    "v": "가장 높은 쪽 20cm 안팎",
+    "rx": "(1[89]|2[0-5]) ?cm"
+   }
+  ],
+  "note": "허리나 목, 다리가 아프면 높이를 낮추거나 그만두세요. 음식이 걸리거나, 까닭 없이 몸무게가 줄거나, 누우면 숨이 차면 진료를 받으세요. 피를 토하거나 변이 새까맣게 나오면 바로 응급실로 가세요. 가슴이 조이거나, 식은땀이 나면서 팔이나 턱까지 아프면 119를 부르세요. 쓰시던 약은 마음대로 끊지 말고 의사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "높이 조절 역류방지 베개 웨지필로우 편안한 삼각쿠션 다기능 등받이 분리 사용 삼각 등받이 쿠션",
+    "url": "https://link.coupang.com/a/jOUGwoaUaO",
+    "image": "https://ads-partners.coupang.com/image1/tMOj6Saf64_DiGgmtMfBJYn-jR7LaHhqK1-Qo4B1WTp_LL1iBIvCxKGFDggofqCmT45uBrJwIFKZ3_FrUbDO6w3NkkbfyN8kyi7rxCVWUdAoqD9vEjJ8RuiQlIo4F72TdWV0yNn6Z6O_xAppbSi6Ss4wQv-IOt3B5aFWCSDWtrrSFIlXT9-v1GvLCtyquV10V8XV6YvFcikxY24M9cNqt_Q9Vhlf7wumUL9Ao6gZEDSBUIo-YArla3_5-hJChrv9OBLpgN5oHLt1mExyYlE-eUUCtCMk1S2kt9jDTuMoAW9OEzVICBRwcEZ1W3IpqVKFkqH6VC0wUGfsvuGyXeAPjeBIn63bOj8q9PtUnLZwUEiVfptKo8VAI70sBOURgL5_jqYDgfZF2LKyre_P-XNLXy3s2mhVXolWdhCCbjxGOC3NPn9B2-eRaBqyLgfsiTcVCX5T70B2uZzyElfz2zOHynYKtsKK_yzhlewbhinJ3a8TEUnzI9onI4uIXe9xhc7aF69A9kdx6L3medlfeKbULWFefp8RDZOXW-HUgqIZcBFNtXJnja36WUJ1",
+    "price": 45900,
+    "rocket": true,
+    "src": "search:역류성식도염 베개"
+   },
+   {
+    "name": "역류방지 쿠션 베개 등받이 경사 상체 매트 성인 커버분리형",
+    "url": "https://link.coupang.com/a/jOUGwsUe5Y",
+    "image": "https://ads-partners.coupang.com/image1/pH2EPcM1hpWpjH7opL4W2_6KMT3mnQjRFAoB1-dAegJcmniKNG2ualtihhXMCEotnonfc-kYieGQd3K4yT82PA0WwBHNvxOJOT7821jVh3uRuhlU0m_cOaz_9pYuN9S61a-Zki17dKoAU34uM3AaQkrix0ExZTNiNgM_N2WtYTHBVR-tNmti2Sj9pbqgp_8uzpC3YDVxucNJl4t5hH2fN7tXK6hT-mIBMjbVLRvKuyeZv7nr0z8Fw567GSB3YDk0OvKWulNgBg87sFitAFxyP1m5fZzwbIFTG9CcbyfcYT2iDp_ZQtiUvCXOrXOMKrZtklClC7iKu89SxC-hYOgKNoA6x8tuCrrq7j65NatrcPn2LvZlKRneR_BlbCRyZVTsFnX0Jz4CBgvCYs-tx0kCkAqUINksnzANkroE2LlqyJuR9ozoI_Gx1ey3LvGWxXthaWP83KpbmlKgApS6uguO9RryKZ-x0V4n54eW2fcR_VBEHWTbH3uvxbCiWMdrX11lHI0i_o20fsEtgk0WEOLZZ5VkGPT-03HAz7QMScmjz6kyU_haHGnqHJsP2Q==",
+    "price": 96900,
+    "rocket": false,
+    "src": "search:성인 경사 쿠션 상체 매트"
+   },
+   {
+    "name": "MOOZ 웨지필로우 다기능 베개 상체 경사 수면 쿠션 다리베개",
+    "url": "https://link.coupang.com/a/jOUGwzkpUG",
+    "image": "https://ads-partners.coupang.com/image1/4Zy2qc06QhDC2qzz4aoGmO0CmwZelXD5L5gPyTryejlQXKmztXMPtaMNbhRSfUEaO8ozt2CwSFmXAXeRuV_oaUrSbGup8TX-EpT8UpMcIqL-B68J4ddcHl5Mv7dIYmI7nhY-_prkJoIzcIafdiXyS2qggbjsW1LzunhelZ-oIqfR4jtaE378RmzFPYnRkVXYJPCyty_xDIrebmzu1rr_HvBWraVR-w525D_nbd7Bo-wmxn4hQ1IF4V17LlVS0leN4rV3JsQrfEEun8S0j_t4h6Lf4RGGPMGzjwq-VnHjGsi-qFwW6-WzxSfjka-nSNs8lCYQLA-vT6wqtAF_tVQVX7owyFzn9cEWi_-bmDqLIvdmOwQlp-0Py3-CX-qtAtDbiH6CGSqPYpP0u3_c_otEdnkoAymm1r6MgK33_3--2PaWeygWhtT9uMHD7IOSqI_653Jn9zDhNkWwGlWMejjov9wCf8j2pG7AiHOxuRY9i-97-vA_r6K3AAzaJZkPf2uGxkVr4eDzSx7Zv3asnSBXnX2lZj6SyppWwuggq9cks662ZQImycOm_Trn-g==",
+    "price": 59900,
+    "rocket": true,
+    "src": "search:역류성식도염 베개"
+   },
+   {
+    "name": "역류방지 쿠션 매트리스 필로우 삼각형 경사형 베게",
+    "url": "https://link.coupang.com/a/jOUGwFcPYG",
+    "image": "https://ads-partners.coupang.com/image1/3ilbFbJnpyeE6U6t3oWwMhrFl0-Wo5T8Fty_L2GI4QA_tUnhTOFimEFgz3HkSm0ALfy25nejun2PNhBJXXJpB3R9-cH1Rt-lmoFOAuQqW-DFK5OOJKMJ9Nx7BKJfk4Ux4-lNqIasLJgKyy4XBBLt4moNxhdHIiEkuVtCI8Czz0JwrbuVOZK5z3O615Bga2OkuXAFBmhGKjiLUhlsijyN9VIkLlcWly8sDpNr4eECmKEMLnpiFRh_aMDyOKnYoF7Keqo4ZPcHvZm8cBYpfUvJP-_UMLf_k7aiEA2iAE2giFvkJzEPNOIWaY_I9xw3JQOjnJ0qF30e7jbQwQiSHvDwdbPBZ2_wANTZNE7rJboERUS1LW9_J_z4t7fp3SXniD27__kf6zH1mQ_57sWgDB8_VjrStkg7cNY6NxsZrvCHfVLPYneT5yT9BpfAXOd5hvOaGE1SqhQjkGL-c31anU2THEDT8JKLgsPkgj2bJ8rUy6PRFEWt4i0aOlqLevtgCkqeSZN-fCT6Anloww3whgGacMdeJf8YyJzb4qGYJ34eAtmJd0kulU9fcodhL5CwHnTcYDo2iwRiiZo6FB4NOd7FK-RAXSpHuxyGViizfhy4ekpNLUxhf1fenQ==",
+    "price": 165500,
+    "rocket": false,
+    "src": "search:역류방지쿠션 성인 경사 매트리스"
+   },
+   {
+    "name": "닥터신 위편한베개 역류방지 속편한 경사베개 침대등받이 다기능 웨지필로우 쿠션, 라이트그레이, 1개",
+    "url": "https://link.coupang.com/a/jOUGwKf5SC",
+    "image": "https://ads-partners.coupang.com/image1/ycH5w2RF9-io8Is4yUxVjxMXgsVMAHGz47VjYZ0RhWhNqtqVXd1ALqNI4MnqAvJhd1GCb4FQp-CgOe2nUF6w39cK4X99cimdzKwWdJ1mtxvOFO4imvQQDoXTz1bbolO0AHJDED3Uaze2xsackEeRTc3Z8EGydLUQTRkBlnnSNQKIAok7UqBOb2DywV_KIqTEphqPjS9nlWXnzZBL1b6SWDfPnuSAba7bvik6oe1MBlhGXU1L5OTDhfIKDxEcgIGAWAXzV27dvVfPJ4KYj5R1jH3_sFXhZM6x3GiL3EZPl423b4z_gxITfLJXc99PxP0n1KurTsHX7Uo9FMBRwqvYzn6ZRNzeIMm4dj7ialmnv4bQHqYScuv1R_Cy_vR899-42jtpZF5Bu3MjQtNYqxQ94LksHT7N3nSmqhKyyXKlGPng_Gf1XPs39p-Qt3cclpOHyw0BYisrmaOIf_rSNUfC7g428FELCouwTHcojLfS6cEwG9Hw8W5HAW32IQYEmwlW16nlnvHDKq4pEif1fHE8rQ-Co5Dq8mkdX2RHes5t6g==",
+    "price": 65600,
+    "rocket": true,
+    "src": "search:역류성식도염 베개 20cm"
+   },
+   {
+    "name": "베개 등받이 쿠션 필로우 노인 상체 매트리스 경사",
+    "url": "https://link.coupang.com/a/jOUGwOLl6W",
+    "image": "https://ads-partners.coupang.com/image1/N3R-Uv7iqowxyI-pN4mHR1P4VyFJGeTDY-60nP9Efxn2TA8creKSpVaE-q0a70TOCBtTVxCa4G4saK7RA61kXnMYnb9BYdqLILqZh9t-sJkKNBU2tlnO20KiJDXUDUW19UwbNX5L_Y5lGzUPs2PF0LI0CC5y8VBvqZGF-Pc2NlkKg3JxU3ZA08anZvIu1QR6sS9xcdf2ltwNzx2wWsxGBV1QG_SYL5hOF7u2olEoxDjoB8NK07E9DzA4ukc2IMdm-kq6bAjIkZFXizyNzIxztTz5ABSld3kHu-GoxALFG1kmE5UXLMAMfjh4w_ZHFtng4pKwg-EoXoGR_uebu448cO9tSabw7kEXZPuAo_Jx4azxtdVJjEvZVzBENIp_umrVBQIO-6Rn-yA9us0YAc0OFbRhxKwdwvKhu7wu69evUZhwR8TDDVuLtLaAT6S4jHZixu4WoWS6_oW5g8ckXUXYtqgttzAOF3PnxW44hXxoAPt9AMjQMLPU-VBkOKBY2SvdHze1R9rlCoRFNH3qA6mdZUkweepGMCfm9bYDEocBjUEvHFE87LPGYQ3l",
+    "price": 40100,
+    "rocket": false,
+    "src": "search:삼각 등쿠션 경사 매트리스"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "누우면 신물이 올라온다면",
+   "윗몸을 20cm쯤 높이기"
+  ],
+  "rule": {
+   "queries": [
+    "경사 베개 웨지필로우"
+   ],
+   "all": [
+    "경사|웨지"
+   ],
+   "any": [
+    "베개|쿠션|베게|매트"
+   ],
+   "not": "무호흡|3개|엎드|경추|뒹굴|유아|아기|신생아|방석|의자|차량|자동차|운전|임산부|임신|수유|하지정맥|다리 ?올|발 ?베개|강아지|반려|독서|커버만|본품|식도염|리브맘|에어튜브|방지 수면 블루"
+  },
+  "kind": "tool",
+  "kw": "경사 베개"
  }
 }
