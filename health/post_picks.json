@@ -31989,5 +31989,82 @@
    ],
    "not": "가루|분말|파우더|쉐이크|음료|쿠키|초코|허니|바나나|귀리쌀|그래놀라|초콜릿|이유식|냉장고 쏙 롤드 오트, 2.5kg|영양한컵 롤드오트밀, 1kg|부드러워 먹기편한|캐나다 오트밀, 2kg|퀵오트밀, 2kg"
   }
+ },
+ "no-sweets-glucose-still-high-coq10-3422-story": {
+  "title": "하루 100~200mg 코엔자임Q10",
+  "point": "제품명에 100mg이나 200mg이 적힌 코엔자임Q10만 골랐습니다. 100mg은 하루 한두 알, 200mg은 하루 한 알입니다. 원료가 유비퀴논인지는 제품명만으로는 알 수 없습니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "코엔자임Q10",
+    "rx": "코엔자임 ?Q10|코큐텐|CoQ-?10|큐텐"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "하루 100~200mg",
+    "rx": "(100|200) ?mg"
+   }
+  ],
+  "note": "하루 100mg부터, 많아도 200mg까지만 아침이나 점심을 드신 직후에 드세요. 와파린을 드시거나 임신·수유 중이거나 수술을 앞두셨으면 의사와 상의하기 전에는 드시지 마세요. 당뇨약과 혈압약은 그대로 드시고, 약을 드시면 혈당이나 혈압이 더 내려갈 수 있으니 의사·약사와 먼저 상의하세요. 속이 불편하면 양을 줄이거나 그만 드세요. 공복혈당이 126mg/dL 이상이면 진료부터 받으세요.",
+  "items": [
+   {
+    "name": "닥터스베스트 하이 앱솔션 CoQ10 100mg 소프트젤",
+    "url": "https://link.coupang.com/a/jPORxKWkjk",
+    "image": "https://ads-partners.coupang.com/image1/PzVv2qDxpMGxFT1vP75FmxKgq5Y-0jNPW5lPKJMY-HlalU9zAnlsor_QKYxKmEa5suUGiXayJX635k4VScChI4MPFmlhZTFSb1nOfJDJboao8QQfRDR5-cG_qM8X2BeA4Q81QgD6vR7jG63ZtcGyiGCa9nT2gBMEWOfcBLj_YPU5AqKeGdalPLURWAqaTup7wR7Kk7BrS1RWv2XDF3YewNTefEkHo23NvMWuv2zNNVIstOWoQ0x0mFTkWBIso6WdBtyr6MfpVxsICV1fWeuXH0d-E8ehfo_n_Q6i0zLJCUefgxP0tdHDDXGFu9H1FyvcrlvrrGVn6jITRAWgmWIO8QtYKaFNz3SFp59t80SjR_1sDndOLSHifRYeqfLjl-6TcvgfF197LWa3SdttRrpDcU6IiHHUht3liJCx-IKwqeZAUAicsmao1rvDzOIvSCGQdnHNTVxUnXlzaUHBYKeLUeea57RJqwWBd0wLwTGmmH9PTDc4rnfOPRBgKEMKFL3kWM8TCN1zk_5d2VoQb6GT_67BqnDDPHwkMgfCuDdKqWNFOLNbE9c=",
+    "price": 20370,
+    "rocket": false,
+    "src": "mall:coq10"
+   },
+   {
+    "name": "스완슨 코큐텐 100mg, 100정, 1개",
+    "url": "https://link.coupang.com/a/jPORxQzY3U",
+    "image": "https://ads-partners.coupang.com/image1/fZKc6TPvjgWt9Ug6faKe_HrZW3BEbasKqGYYdP6P_hQ2n0QUEwpxcJTs87Vpnwz-zwvTIwicFn0vvQ2iCNPh2FiyP7fWdAToMMua2b0ZPXVORAzSzGJnM1pvCHlGEuegVnPtHij51XWEtpSlkj0phNaIfd-Tiymv2DXYQvae0BJzhaat04bPp6ElG9XZyw7QMCdgctMIUNoqKjdAvunI7OHoIjrWHXB8rdtrKwWuXlz8Aa74ZWy1W7N8_TRpVky9VfaG0Gw5H2sbXBS-k8NDymef4LCNoOfA4bCQTrMFXkwqO7n2LGsWj0JLocXxBloz1DTNHz6lfVJ-4_3OoCBelDY4hsa56DGVU_j3uPAiLO6koIP9MBjOR-d8J8X5xcd-UqDrq__6f6OovR3YqbGryw8pUz1BrZxD8IKkiAaszSYsNKWDaa0hp7t4BhuKkDlRfjjyXj2kES8VpibRkW8Gqug9KM3IbE0zFzxpbxOlVFW4N40IPgaPrWgHMk7GmB_H18j0GlXs_q80zZuyisSI",
+    "price": 26040,
+    "rocket": true,
+    "src": "search:스완슨 비타민C 500mg"
+   },
+   {
+    "name": "스포츠리서치 CoQ10 100mg 베지 소프트젤",
+    "url": "https://link.coupang.com/a/jPORxVu0yW",
+    "image": "https://ads-partners.coupang.com/image1/oRCYdGn8c5B24q0VoUnaWagBo-fA49Nl_weyCa6WTVJpp6fli83bb7llAd_Io9bnqgT7rV8Nz09-OAaQg13B2JsmZkMMxD0qTL1hiaFhNbfdaAwfrMb-wAaPeKOioF3UErzgbZs_gergZsTJaBDWggidu0QRpN_emyJHns7xQxqY1oAAOlkzVHvhqLXLmTs_eV7j7q72fRsYtgbc02L8PRgVmr1OH7Pfvs5xxnYktXUeOKd56obzXflkJVb3olth6G8Zbt2B4vLpxRG22RSSku9tA5FIYMcK5_UZpByJerOjFjMNx5g-ZYXjcfLtlb6n4ZsB2pj0wdEY1EMCKbfUO6uHQlmqb48sh5ZF7gZrmeq2xOLeWS13XGP3ZmSZ3xZIwW3lkdBjEagD_fYT1iDlcaZL5J33Ho5AYiEA9jKXVJO0e0PkggynPCANB4dVrx6ib3MhxVN_LgsFp9P376U5ck-6MMjQhvEw57fOlX1B6pQVJ5R3-ohXKt5ZlKL_pdCUEZzAG0Q1fJ_KENz2vHi8mrmPsauaOMFl08KrYMeYY-RHXVKtGWbc",
+    "price": 27660,
+    "rocket": false,
+    "src": "search:스포츠리서치 비타민K2"
+   },
+   {
+    "name": "나우푸드 CoQ10 200mg 베지 캡슐 비건",
+    "url": "https://link.coupang.com/a/jPORx0ygsS",
+    "image": "https://ads-partners.coupang.com/image1/Lp0FaBC6kOM-XibnLtTiBSWZbF6ggQoUCrETg6C5-E6D-GB53AjddJ3Rpt-O5ZmW8Sg-URdCr62Ay0Kf8GEIiqMKj_A5aF2vJYMhnmVq4eU5zHHddjlmnIgD6LiElwsuPPZSxGAQb_mHboqg6YxOLmtfmKIK2gJaNMqkxlObNbVNI5GmRkU92I8K9NzBg3J5JbqTvAwzSa_3P6V04MZHoZthB0qCoiuy3X0froGvyyzJ45KvngsVObAMYHatj8sAUmjypeRba3JN_qeKrl3yg1YL-eBliCcdmN4Jmg_-LCqoql7WNnnZryUZ246L4n6b4Zg4N4FF903VV287WoUu_UTBV1zQZBGWl4WJ_bvATrEPmKd63uynfUB9WBREYbkstu45Cn-8M4vf2jEwxyYiCkboTV8mklSSk80j62aeF1EE8tRqCpfRbldxEBvAMIrSQ0huuEnan0o8dqJ8lbuRtNYfJl3aw4XWSkmyRTDnjRPzWbHXHxt--8yVFlknJ90NlZWLeGkzk8f9mGoEJGhK53GeTJ_y3uMA8JfcqtTxfQftMdmVqw8HPos9AW4YtQ==",
+    "price": 24540,
+    "rocket": false,
+    "src": "search:나우푸드 비타민C 500mg"
+   },
+   {
+    "name": "닥터스베스트 코엔자임 큐텐 Q10 CoQ10 200mg",
+    "url": "https://link.coupang.com/a/jPORx5Uj5o",
+    "image": "https://ads-partners.coupang.com/image1/pSZtX0hPt9tulbWJpf9WlwPye5dBRSxWJ6l-L84GRTL3vZUmQptyR3ZTdxjPYBcGPlrArWh_NsjfPEdf-mv6lOvBdomSM_RWK6JIm-XmyamRAFUr_DwwZWuvfHCsI5-eCO-ZLlsXErFR7h2R6xQ5_N-KfOYEslcEoOHBVPT0O7BavgdOJ3J_6Pz2wO7JyeMSD99xe1sNXYHV32gOpV83DnGIqHIKMs3ZEbVof72fo_9aNgirhz-uAHI36cY4KlF3i7KM8i8Bhj-6ucd4C1QOxpZs9Ckj7NUe5vt1RgxHz2VhMUtK__ptiTCzd8PLk3RGbNq0Q1GdedEQH1RXcjUBBli7jy4yLfXNXfvXryLzJx1hoeTGO5liehyWpn8NDWKcJO7J6NIk4V8xzvcIp21QgvHiSa0Fg_yyhaqiSY-g9_krjNVfa1aUy0VVrMwHgnaEVRvk9Yo7juftfdkFa1Oavr0duI6MrWSUhhSWgQCmCisvKJ0p57Mw_aKLMaXQ753mtJI0oz09HLqmMuiRildeldVE8TLViuEoeTqkTMhNSk6P2h4XzeF6TeDqag==",
+    "price": 55080,
+    "rocket": false,
+    "src": "search:닥터스베스트 L-카르니틴"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "단 음식을 끊어도 공복혈당이 그대로라면",
+   "코엔자임Q10 하루 100~200mg"
+  ],
+  "rule": {
+   "queries": [
+    "코엔자임Q10 100mg"
+   ],
+   "all": [
+    "코엔자임|코큐텐|CoQ"
+   ],
+   "any": [
+    "(100|200) ?mg"
+   ],
+   "not": "유비퀴놀|소프트젤, 120정|퀴놀|우리가족|Colbert|Vital|3개|2개|4개|6개|7개|8개|12개|360|듀얼케어|부스터|비타민|혈압|마이라이프|프리솔라|Harvest|스완슨 CoQ10 최대|나우푸드 CoQ10 100mg|나우푸드 코큐텐|헬시오리진스 CoQ10|닥터스베스트 코엔자임Q10|베지 캡$|1000|1200"
+  }
  }
 }
