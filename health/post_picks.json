@@ -32069,5 +32069,82 @@
     "코엔자임Q10 100mg"
    ]
   }
+ },
+ "less-salt-bp-still-high-chia-372-story": {
+  "title": "하루 30g씩 먹는 치아씨드",
+  "point": "500g과 1kg 치아씨드입니다. 하루 30g씩 드시면 1kg은 한 달쯤, 500g은 보름쯤 갑니다. 원재료가 치아씨드 한 가지인지는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "치아씨드",
+    "rx": "치아 ?씨드|치아 ?시드|치아 ?씨"
+   },
+   {
+    "k": "용량",
+    "v": "500g이나 1kg(하루 30g)",
+    "rx": "(500 ?g|1 ?kg)"
+   }
+  ],
+  "note": "꼭 물이나 우유 한 컵(200mL)에 넣고 저어 가며 30분 넘게 불려서 드세요. 마른 채로 삼키면 목에서 부풀어 막힐 수 있습니다. 처음 일주일은 하루 한 숟가락만 드세요. 삼키기 힘들거나 장이 막힌 적이 있거나 참깨·견과 알레르기가 있으면 드시지 마세요. 혈압약은 그대로 드시고, 콩팥이 안 좋거나 혈압약·당뇨약·피를 묽게 하는 약을 드시면 의사·약사와 먼저 상의하세요. 집에서 잰 혈압이 135/85 이상으로 이어지면 기다리지 말고 진료부터 받으세요.",
+  "items": [
+   {
+    "name": "잡곡다움 치아씨드, 1개, 1kg",
+    "url": "https://link.coupang.com/a/jPTcgX19Vc",
+    "image": "https://ads-partners.coupang.com/image1/RN9vvQG9Wvo400WjRLWQ3QZnf1NT8XOL4TDFJgcUGbO8cYqArvkAUYz3axmmTKPzavEbnQnwfGeFdolDM9FIEaot1_vH4kwnXuQR1fYErPTDzZioGvD2SL_UyJJuvSXbCbzEbiP18ufL5pZmQH-fZ3kxq3CShx4iM-0o8cSSJmQz0uWZpxk4nk4N0z7wJ_PrWLNGIhLSYC_8Dsb5qm50gMTePEcznw2ihF_ayy0ALcY7qVViyCL-HVkE16m-VT0PgSd1qvAwlqfBuTQvBLCzpp_mrtYge_fYCfgBOqCkTrJMwfSpnVbdzVEP2yXz0sPpuXORfZq__ihA2kjocVCYubKZilzhAK8Z70gJ5Aue4STrB0mEE-wYjjOx-mpuf3YqsT2M7lOqNkn3BRV7ZcJ7iMwx-fPIndTFxg_Gt_goUO93IddfmFq6GKHTCqLHsrB40HChWAXCBgd8OjnVugDdOJ03WDYjX3LlEYCr_EGH2ZABmqz9B_sx6P449eKb0ce0rHLDXBUKITOR_A5Gj2v4LeL7H7jTmZGgZ27acSXsz4U=",
+    "price": 9500,
+    "rocket": false,
+    "src": "search:치아씨드 1kg"
+   },
+   {
+    "name": "더담은 치아씨드, 1kg, 1개",
+    "url": "https://link.coupang.com/a/jPTcg3NibQ",
+    "image": "https://ads-partners.coupang.com/image1/StZe-LX8dOYrRf-CSjeqtukwvF8J3xp1go5fXulsBbR45vzfGJpO6u3MlhGheFc2yla6h9ubxCzMF4ihB295fr7gsXQI5-1gmwFVuXtv6I42zhbEfHU5GR-numQqHW-pOK6Rc6oTQTxRBpQm8RjwSAmo7ythr8YR9syf0oEFmXjDyPOfznpOjqpzraBe0nVJ2QJXN6tK70lc9647pIC0vyMyUY-iIlURXow3EnLd8lVEE16Y88xN9xrqayKpVnyD3areYQ8jgH7DNW0o261Z5wS5_kSGSVK3uSN6qQohemUAXhamJBwxgebPYfIk44d-Fri_lWo1JRsJizs79rRF1hvoIAvXtYRTKKnEVqRqgAAggsIe8GrgcBKWGyg9GMDw2ZPiQG0t5mrI6q6BwfLd3eoaOD810peoe1estIkY-GoppR6RB8Ymgj97aW_Z3NU3AQ5hogNgZ46gS9S-PmYnByamCfj-bS6Ho6o0s-QAcOg47jPzuxxtIfoZHRouW94eQ2MkK5zACCL1N14xCfrcD3vjlHWrECR4w7OKOubj4cY=",
+    "price": 9800,
+    "rocket": true,
+    "src": "search:치아씨드 1kg"
+   },
+   {
+    "name": "두보식품 바른곡물 치아씨드, 1kg, 1개",
+    "url": "https://link.coupang.com/a/jPTcg8tNim",
+    "image": "https://ads-partners.coupang.com/image1/SdAU1Cr78u2N_xGASQ0_J0ifCy5OQ2uEFaUchSwiQCVldhKRT7sp5-Rh9k5Nwoc9iGrgZEslQoiC4VyOXXroGXkFnCKVrWnpff7fFXxcWJBAYFaRMaCHfzoCRZNOI8ymd2YTQ3wgPxRzxXRPctXQbvBUHtpe9LaIUrZX7gvS1KtWbZCSUFqxyxQi6kiO1rskm4Br_t7XC6Xa3Wf6ckwMARrnUd7BbqCc6Xsc6fuyeOkK86JNtU5oG81ysD-QLCtSA8OUncrYcAL3hPrGV-vz-wJZWYphtX0VgMtPCCa9uIZIE0nBCIX4aSM-_ExzSKabhefF02puhS8APNXfSKwUTkeFVbJUzc_LnrcfRLLPCS20JAmoR0evZerkwIxPy01oWxjtOkYQXkPs0jmXH3TYpBvMGgBSbiZI00OQ2JotTzE7JIrOgNG-j0vQG5Fe6jcVeqkA8FO_-wViYPiXaTAoTXok7iUnI6tipJg9gxegrVvIiRsXlhwZjppn59tFmA_knDJWCW387qXcIDdaTJny0Q==",
+    "price": 13500,
+    "rocket": true,
+    "src": "search:치아씨드 1kg"
+   },
+   {
+    "name": "두보식품 치아씨드, 500g, 1개",
+    "url": "https://link.coupang.com/a/jPTchbWvim",
+    "image": "https://ads-partners.coupang.com/image1/0WKnYWWsm8kAD_d40WIh4TYblU0ZJ7Mc-HQHhh4pIcVc6iNiRhg9tR0hfxURBH8QTnhKIIPPgk5pAaizC_scp2PYmJYAM-48G6D5kYnVQhF8RHvUnm-5UuyxfZCfLpSUd_pYcI6F4jE09bankUG3AtCAK8Sqf3pkZkQLtGQfL-UHIxrCeJI3UHfqRcn7rwuQjWk6EeWUY-nrgaGSPK4ffm9T3V1O0WoYLcrsnd6iOfw2t7vgcWkNJK_1b5-C6Rr4S2dNJ2vkylpcNvgLqHAayvaxr2TfdfXEFPlmPWUFJ7bNDh4LEgufvwAZ7hUbYqYpvLSNi0wXSie79vQwQJ9Uk-UgDV_7yF1x9Q49fggIHR9ztliwyurXvxE0RCsKcVJ4WgAOg4Is3BMh6uz75kMla-I8db2_xYX7yf7RSuIDOMwyyZqufQplZKKjRVAcWOmYWL5a-bPhxmTwM-bvZ4247AjEqE9clsREh-XOpCpj2Tnc6Y_VpbQ6Zc7Xt16Ku0hVU6A2GdVcysK9ZPfdchY_0Ms=",
+    "price": 5100,
+    "rocket": true,
+    "src": "search:치아씨드 500g"
+   },
+   {
+    "name": "건강곡간 치아씨드 통, 1kg, 1개",
+    "url": "https://link.coupang.com/a/jPTchgXrlA",
+    "image": "https://ads-partners.coupang.com/image1/cVmibCnjAsCBQK2VcYT5uma6G-UTTIfb3VDDl5yGJB-9L1fuycSsILgV3Kr357fqomAfvDZGtDTahe1kRCUc1tBAJ9tES3iplR6sSSs09eJrnPV--ShUESqpCdwBV0iGImqHDSP0Ygj3u5SbGXUclG7oZvAucQFIBHrXrWNSJQ6aQV1kxJfoAYKLinbOzPM9Izok_fNbf0BbxTEmw141VTdD57KlxSiJeWXhGGnRIL9wUV6965aMBlziRfRAoEaE175ogU5HWz2H_bSlh01KG46YjfWKOrPtKwbNXjXourh2XXfYI-zulSrL3YsYPLbjqK1ytXtVU63x5QC6trkkhMDqDFPUuPtwzavqZLJt1CkLCt5gsiBmnuWNsyx-uGeRrFh_YVtlwvFSAk4nTQ6v56gwk0pHBv8Xsq4jdfXRQuWAEnc1wRNc_BBjI5kwQjRnPrjUF7fvSasImeJxnhIRktIJAj1BFseeJIup57eQWhQuvEGWfOC-HxBiE-s2AQSxK83VkPdCofbLTGYQmKZSk2c=",
+    "price": 10800,
+    "rocket": true,
+    "src": "search:치아씨드 1kg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "싱겁게 먹어도 혈압이 높다면",
+   "치아씨드 하루 30g"
+  ],
+  "rule": {
+   "queries": [
+    "치아씨드 1kg"
+   ],
+   "all": [
+    "치아"
+   ],
+   "any": [
+    "(500 ?g|1 ?kg)"
+   ],
+   "not": "오트밀|음료|워터|젤리|가루|분말|오일|바질|2개|3개|유기농오버나이트|통$"
+  }
  }
 }
