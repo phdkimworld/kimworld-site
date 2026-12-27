@@ -31122,5 +31122,91 @@
   },
   "kind": "tool",
   "kw": "높이조절 책상"
+ },
+ "constipation-quit-early-fiber-4wk-1251-story": {
+  "title": "변비에 4주 먹어 볼 차전자피 가루 · 식이섬유 하루 10g 넘게",
+  "point": "차전자피(실리엄 허스크)로 표시된 가루 가운데 300g 이상 든 제품입니다. 한 번 먹는 양의 식이섬유 g에 하루 횟수를 곱해 10g을 넘는지, 원재료가 한 가지인지 상세 설명에서 확인하세요. 통에 적힌 하루 양은 넘기지 마세요.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "차전자피(실리엄 허스크) 가루",
+    "rx": "차전자|실리엄|psyllium|Psyllium"
+   },
+   {
+    "k": "한 통에 든 양",
+    "v": "300g 이상",
+    "rx": "(?<![\\d.,])(?:[3-9]\\d{2}|[1-9],?\\d{3}) ?g|(?<![\\d.])[1-9](?:\\.\\d+)? ?(?:kg|LB|lb)"
+   }
+  ],
+  "note": "큰 컵 가득한 물에 타서 바로 드시고 물을 한 컵 더 드세요. 삼키기 힘들거나 장이 좁아졌거나 막힌 적이 있거나 차전자피 알레르기가 있으면 드시지 마세요. 드시던 약과는 두 시간 넘게 띄우고, 당뇨약을 드시면 의사·약사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "차전자피가루 질경이껍질 분말 500g 1봉",
+    "url": "https://link.coupang.com/a/jOmXkAoJrM",
+    "image": "https://ads-partners.coupang.com/image1/DG-ZpTHqlefmT_Z_DGIEQGv3tHObxCtw2vhNA1w9HKSWovyrU7S2x8Y5uwUOUy5hP_xlesFuGt8c-SHK1HJCRQRwgSe0iJGcdxwf_sevsTiGQle68PrKc0YPoj6M7tdO2xAfa-OMHTXrKFb8grtg667rJtM-yYl3Ec43sXw7xDBMTq1REgV8RgbZv3uqtg8PCbADICu-0u0fLvlm-hjKyJ0y5lQ5Gzd74cHibHlXOAvsvoHFPj-NlrK7M0KOLzw7A6TmVL4ldJBRldcIoJ0Qq7SVVnjZSXZJj7Wrh5TGeN1bXfcpwz-3KFSoIIAcJV0rfIodcUcWKPt5-uBtOQg9CyAJJDdnH41mALK7NpAIJoypKcRp_R5PpWS8mDRyXizs59utKPnx05X_-P5Qhti4lTc6dmb01I3COrGsgmVUGsWWo1oSzcFKdmZh1apQAm79jVr7EGnaGmsICK1Az2vKMzYtTOTojz-l6_T8lkf0MWq_ACLjjYn36xbt8O_fEC58aG3OTxI35U7PxotX2zleuKyGn88n7XKeQtBl3FRIPq4_Tf0WZwGEk-pGOpOee0L20CgoXQpyx4TYmhLX",
+    "price": 8990,
+    "rocket": true,
+    "src": "search:차전자피 껍질 가루"
+   },
+   {
+    "name": "Yerba Prima 예바 프리마 실리엄 허스크 파우더 680g",
+    "url": "https://link.coupang.com/a/jOmXkF1bBQ",
+    "image": "https://ads-partners.coupang.com/image1/4iV_KLRUdCnS-C6U4t1sF3LEI73kPbwluWv6ezkK8xqAYWFswhD9tCt4djF0lBEzBQRdIXNIrevOia3PGpmwFFSbtrRJ4BNfuaRFYBJ5VleXRUqkGRhw-SIdZ2H-Hc9YtBgFo9PleTetz6CIEZCPkQSxBuOsjS2BTC4LgbQW0x5bUbiqIk6TvX4ap01-GHKf08Ex9snFi0LWMdTzMhi_izWKV8pJmZ3Sea4pA90AG_0CYaxmDpA9pn9hTL3t0jtXy4DNHfXQo8q7h4WjxlJPQbSgiGLQTQSc1xd-8LcPCaQb8AFlhK_XyxOfGhmnAAzGR8xkYpnwvDMDEocu8nQ8Uolqd3ccB8GSRuvg8FET2KmF_70kUtXDj93Y8nZ0dqyqc8libTz2DvVny2Dd8Kj2ik-Y5Bt53Eig7sb4_voYeLQPiOHcZ6YSJMvCbAjHX62HlJJiXppXc8W2NgxJamneH3-vjuNExwYVpyzHVb0F6Qh5kYwtvZp4c8k4y_qFZ3vwLleyB3_3mxJLUf4OsBIp5Ps_LKDegynVaUnH-5JvjgntgutdfMA8cAeuHOSK-sBvTk8nfwMyT_vY6uFwjdUIF47eYDra_J0VKUELGMDjxf7CkLHEdbU=",
+    "price": 55000,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더 680g"
+   },
+   {
+    "name": "비바 내추럴 실리엄 허스크 파우더 680g Viva Naturals Psyllium Husk Powder",
+    "url": "https://link.coupang.com/a/jOmXkKHrNs",
+    "image": "https://ads-partners.coupang.com/image1/Y5WSCDdJ48VgumEYY4z0RoHEzht_2dTbY6uytEiGMtpipOlp9ZF7CYooSXDPE79dDbXcBdstzMsXruYqpGp-XwNH_u5hV9jf7oAyi-hVIxoQpH9YbQn9QhzlaoWW5i_-GACz5QsgqwLqihFmQ8BvAXQA4uieC_XyxSeTn9LQu8LPfXpm-nRJcXV8lC8vBC4as-RRpPp3oScwz04ME9oUoaqwApmFf0HQm5025-_xjD8El_Bzbo0iWBbhGWeRJlHPcQO2UmvkyT8nQhGs98JQ5pPcGCx32O-kuoUdsVClSWgx483bwLmyT6ZdGApdKKK4Ru9Tbl_Rhep0gnjEwiNBs1q7atZBaKn8Ziw5k44DKQ_OipnApVTniyHv2qCpyN2padOkYVBMZZJzBlC4HKLq3wrGpYUQKxWHK_r_evd9icnskFO8jAdrQmoYhkBBcnLC7sRFMRmccOIAWvUXGwCbmnHZ2ZI3pWI8Qe5fViKcHbI8iajN3IPO4fs2RjpAJdzp3P22CR7mjc_Uh44OsAU2JZFDmhKM-ZZK8Qane2N6GGklSUuZ9OuhPYSNyQbt9TZmI-G3wIW4qY2QrJuZ2hGGMfqpUB7bVfYxLj7P1WGdqby3h-aXygvXGw==",
+    "price": 47000,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더 680g"
+   },
+   {
+    "name": "뉴트리코스트 실리엄허스크 차전자피 파우더 1LB 무맛, 1개, 454g",
+    "url": "https://link.coupang.com/a/jOmXkO9Sc8",
+    "image": "https://ads-partners.coupang.com/image1/mgHge5vBB3D_lposmu_-6yT6tBpg3kxZ1BRox1EzU0Ev0GhqNZ3IPejRVxYoYUU75skGCZ0-nybL2dVxgj29rMAOT_j9om-Fttkk0c_vfb9LC8hYqjaJZPpVA-X3ihe5rRXvlYM4853qnvvRsu55dzDId2xFecbqddVNPxKfIzwk7xKqwaAg5PFY5xH0l5EbTNDxy93GcOQYYBQ9dH4HA6LT6jWr3wLY9Y0DoLC6ycl0Xhlf9JpC1j4wM_1De-9rByq6SjmPWsnoNH2JJMjg5QSpgR3sH6YEqh27_wtJv1evIjT_6yRwVZmvO3Ecop9Cu1aUDrPY7_7xNuJ4cYl1dqfQzvH_XGDTpRtOOBcFqkUmTiejRLdT-QWyc5BE3jTwiyB6meeUgUTT-Mt6MR-PQJGx5fd0orJHeEiMVPOEDznz6J1Nh3GqTir2B0KugkJsjR102x3yKF2opYOnowq-ND42MNBkjp7cc3MXV-7uHLi_gk5pb6zWhWZ8EthotPHl3mbgQA933h20YZzMrtF3hhXk3l-G4zM8EaJwtz4U2jQ=",
+    "price": 28900,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더"
+   },
+   {
+    "name": "나우푸드 실리엄 허스크 파우더, 1개, 340g",
+    "url": "https://link.coupang.com/a/jOmXkTVwY1",
+    "image": "https://ads-partners.coupang.com/image1/0mktM07XpahoQOn20mTxmDwjvCabhmWlyfz_KU1XN_dVFSizSLvieDM1vypdR1EM-WIQH7pMN1in7H3XvaSSfypzPf-0p7PUEFJ2lDgmo13YUOT78VgtWcJ7SB2NbQzc-7YbPhzBNRkVszG2k5bdk35lZuD4V9FhICVkGyrNdmaF7JpL7eQkRNQQFtSrWa4qFvVuUA24uFvkaOhXMqsaBMg0fvY-O_4MaygCVD8CQ4zw0Od6vrZ2xFF8SaFJe6_ahawKhuwjUsQZCxZki4IkrBatNgF3dJEVEy8ZK-4ZeQl7u9bVf1rSh54m7T1W7jD9xEgBzzbf0FEuaRadhYa5U-7R8jFsTCIfKEamz12IdHt43aGbjcisScJGMdjLj10HsWVA5u-p8C38aBH3vhWditkRqte2A-QIO8gYQS-aFPS18ZCZpv3pUB09BqbQW5D5JsqomH0_VL2p2XzT_hs78Ev-F6gwXuNqXSbiTOuN9bf_g83me5OeQAFeqyMoH7zvitURx2Rc71YQi7e5QEr7mEoCdnXmuwwKonnBaPg2vwKS",
+    "price": 17800,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더"
+   },
+   {
+    "name": "뉴트리코스트 차전자피 파우더, 무맛 Nutricost Psyllium Husk, Unflavored 680g",
+    "url": "https://link.coupang.com/a/jOmXkX2AUu",
+    "image": "https://ads-partners.coupang.com/image1/GOO6i5UrLOI3bPw1GDepCmUg0K4LtSRrsko9qphzFAA2WMy2Mo4MIKy7b546IRr3EYymMAIATQ5csXrKAVj6bco7C7oZq-l6gaPBeMaf9MloIlDfksYm2BsNjaEf69eTn5kmwXaalDFHmIw543MxNAM3mdUQ3afPOarsdxGz-MTAQHVCdBFYKbZ9aEIKnTFxkrphiB_vbJp9qTNsb49SXgmGklsm4vkD9M0tbSxOrf1j9JT5MfoG3JPI9J2MV2mAP2WZEbmRp9TClxUbrSMKDa5tcQ0xDj-9KcRFd-utneKMXcMdsOoQ0Gf7MDhdt9_-E0DGRjFI9FTq4eTtpUzm_LmVoLa_4eMMXQSDa4ZRox9joPLKh7vAl_-zgDUunDMWFk_YBQVRYGBDxNPZn8FsVEYV9gTo24YBza0-iqqV6dM6CwCx0R9v-6br4uVNLFoIDyjlnKa5TOHggYBW9MAd3juiMMJHCE1D3paYYW11hrPvlBwblKFq4tBnHiU4Pg93Fk8Mz00Jl4r1Ml4cDz8xhqjCsx3Rp3hBOyxwfXyO18i9M3UJpoEzyOmHvJc0T7PcGfds2ue9zKlgd5H2tHEkPnr5wG_4RJDIVZfwpuHtXeRjCeAkzA==",
+    "price": 81900,
+    "rocket": false,
+    "src": "search:실리엄 허스크 파우더 680g"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "며칠 먹다 그만둔 변비라면",
+   "하루 10g 넘게, 4주"
+  ],
+  "rule": {
+   "queries": [
+    "차전자피 가루"
+   ],
+   "all": [
+    "가루|분말|파우더|powder",
+    "(?<![\\d.,])(?:[3-9]\\d{2}|[1-9],?\\d{3}) ?g|(?<![\\d.])[1-9](?:\\.\\d+)? ?(?:kg|LB|lb)"
+   ],
+   "any": [
+    "차전자|실리엄|psyllium|Psyllium"
+   ],
+   "not": "340g 3개|어성초|다시마|차전차피|1LB 무맛$|애터미|캡슐|mg|쾌변|환($|[ ,])|타블렛|태블릿|capsule|tablet|젤리|구미|쉐이크|이눌린|혼합|복합|씨앗|알로에|스틱|유산균|정제|알약|강아지|고양이"
+  }
  }
 }
