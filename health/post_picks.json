@@ -31567,5 +31567,92 @@
   },
   "kind": "tool",
   "kw": "경사 베개"
+ },
+ "hand-fine-lines-daily-sunscreen-903-story": {
+  "title": "SPF 30 이상, PA+++ 이상 선크림",
+  "point": "얼굴과 손등에 매일 바르기 좋은 선크림입니다. SPF가 30 이상이고 PA 뒤에 +가 3개 이상인 것을 골랐습니다. 용량은 50mL 이상인 것만 골랐습니다. 연구에서는 SPF 15가 넘는 선크림을 썼고, 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "SPF",
+    "v": "30 이상",
+    "rx": "SPF ?[345]\\d"
+   },
+   {
+    "k": "PA",
+    "v": "+가 3개 이상",
+    "rx": "PA ?\\+{3,4}"
+   }
+  ],
+  "note": "처음에는 팔 안쪽에 발라 하루쯤 지켜보세요. 붉어지거나 가려우면 씻어 내고 쓰지 마세요. 가라앉지 않으면 진료를 받으세요. 상처에는 바르지 마세요. 점이 커지거나 모양과 색이 달라지면 미루지 말고 피부과 진료를 받으세요. 약 때문에 햇빛에 예민해질 수 있으니, 쓰는 약이 있으면 의사·약사와 먼저 상의하세요.",
+  "items": [
+   {
+    "name": "닥터문 프리미엄 알로에베라 울트라 선크림 SPF50+ PA++++, 1개, 500ml",
+    "url": "https://link.coupang.com/a/jO3CEoNnj2",
+    "image": "https://ads-partners.coupang.com/image1/r-SvKbNr9umd0EpyrybhMbpwIea_m37tAiGXCTPEE0UHznZrR1V72fYvEk2gag12gMyKLnw2MomsF9Rh7fL2bmMxwytKp-9xIyyZQCjKuhjk-oy1wzjIb4pKVbotdFwfDLHwiyUwo8RA4XkavBv_sBUyexrz8bf6pz6y5b6TrZOZcUC3r7S_lMLHoO9jmWGCQzwHo_9DW44mj-4irAwqT5SmM4KLbPJSeWqj00bxi9Rle5T5ZO5Wti1eCSuepsMS7cE9iN6ob2S_Bz2j0iBoZLmdra6aFQiCjGLaLTufC5n2rpYQLPRT9-FViiSXQpd3nEH2SsjwAPobZ0F74wpZxByoLJPxig74z-hiA7ACV4atT9ByX1eULPAr9fgkCOQMDtEB6ospayj6aBpceyKQajiqfh2SDLdVfOTBav2U5mcE5X8cEuiICmVLMsWb8TlmVWKGaRWZRdQdhAa9ujQMrospYUOrd0bEFuYuXeSQJeL2d1VcpAuqEHrP2YLjDTZpKgV4gpHqjfyZCeLmevIeabSu24e_zqvsbDXDJ9SwJOk=",
+    "price": 18900,
+    "rocket": false,
+    "src": "device:선크림 대용량"
+   },
+   {
+    "name": "썸머홀릭 울트라 스포츠 선크림 SPF50+ PA++++, 1개, 50ml",
+    "url": "https://link.coupang.com/a/jO3CEuwSmy",
+    "image": "https://ads-partners.coupang.com/image1/LUsyXat6lKLbFPfqLU23PfaUsZqEotnAIvqu_ZgCPIu_BXh18R-BqlNIh9S-s3z7x-n8q4H9x_RrbQl8jfiYf0jZITn6Hj3Nj8DEFQ6RqyuoygQE5vOGN9PVgKmW8k0LbyueE68t9Oq8QxJqEp1KLHWC6VQCxp4ntg_X29f9Yj5AtRyH-SdO3pkBY96hiPrZMwAo-yvZBwdFtI1s8ojoZFRsHDjMemLVVOq2pS7k8F5FClDX4-OyS1jMXSASK6LI_zFPghqGsnpk0cmHBP9KGgXWzwy5BwgP58NfaW_A4Y5BjiPXIDRa7Zy3Q0rLAnB7qfcHvDQ4PveDUNNWbq0SeqMGDFITdSTJhYxQjP8qqeM5x1o3YbE6376QOkmnDor6sUMSCADAWy8uQ6p44sNcTX3HEiz-4PA_zGAE7MMEPuleUwhRSR-eBz8utpvT4PHEoDAT2Ic57oiLrWk74gzeT_vtYwHHPH3OyOA_KyEUe43bAKItHepjBITQCFh9_VsZ4jTcBckUYVJ5syMxnDYX",
+    "price": 15040,
+    "rocket": true,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "터치미 퍼펙트 썬크림 SPF50+ PA+++, 500ml, 2개",
+    "url": "https://link.coupang.com/a/jO3CEAoBNY",
+    "image": "https://ads-partners.coupang.com/image1/son4eytq5-eDw80HsuMA53wh7QWl7Cg8HE0HVy7LOzpl8CaGQvRSi_Nq5Cb_eR-5MnRVIPlhFLUGvE5nbFugIeLz1zJ55c2AY3Sj3vUOXDaEYqPodwcUkJJPNTI1NBfi1S0YdlrrcaiCbmhoLwq6iff0SavWyTg6xpt2tmPWA7Z6FiHFzS4MZPC9JiD9h8ACd3mg2ELHcALMr14G0AvQg0ArTv72-SYURTVSoRRWzK8uKt8djo4UHHNyG5EeaV1iOlfwYngjexlEAPmV1MH78p-8MjO5ATo6mHDa31MtoVmVL1PqZQ5UX0phoyRt0AxtGdQFZskN5hbD1qPxsYOa7kPnbS6W-_pT6lG1nyFWCVdXhbck-mDai9YcUV6gV9zwM7LICgMvCbUNiaJR1b_Ms3wpcAFr6d38OEFZSAU4TIvX866dtnKrbYtBlwPlMOusYbllrV5zPwAPHwIWP-YG9gQYApaAp_9HIFismKJRHqZGcV3DZWAP8EhCUEaU4EhcvQc3xv4hoRenNzUuC2mPeP_taXb91ndJmrwxuwGuBmk=",
+    "price": 34900,
+    "rocket": false,
+    "src": "device:선크림 대용량"
+   },
+   {
+    "name": "썸머홀릭 울트라 스포츠 선크림 SPF50+ PA++++, 1개, 200ml",
+    "url": "https://link.coupang.com/a/jO3CEEpjtA",
+    "image": "https://ads-partners.coupang.com/image1/T4xJ2e-H68Jx3BkAT2qZfPlTtq7MJQs3_v4wwtoDwxuFv5SsNfFkWlY6N3DrSgvR5uRrcBIiRVH1KHFFDGgpzlpk1TDmU8sxm9l_uWKKFdS7Ml4_vehypDeDMLNc-FeKE1W82Yoo6y-f0Ofoi_AhTaKIOCg1HLQNAFJBaFX5OW58bTqxzAa4VqQ-B1SGY3zC__M8VEyMaz8FK7Bl8NnyjexoJm3diFlGt33IMvfIcwHt0YQtPjs1Uvo9f0pAw8MM9Zn4B26Y-f5y2rX_X0k8ZpyiIFJNJ-uDADO3CECToHA28K3ngI3IuBGT0wsVVNNTSaUEHWQTnHnjcPrMGKmpxYqysAxXDe88t804Z4v8nxM9i8bLVkVnyqJxzVk3lEYKKf_rmge2FJWp-t_D_0jiirrIYER8zt6GVWC0KHaCRU9hjY3990uB2JPx-KkG8WiCizZnXXp3kwnrscG-oC70-_351Dcsq1y5gOL8SFL_e39hhgVanAJ2ppJaYRgBQ-QEzXqo5q0r8ZRm34Hcplho",
+    "price": 35620,
+    "rocket": true,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "터치미 대용량 선크림 500ml SPF50+ PA++++ 선로션 자외선 차단, 500ml, 1개",
+    "url": "https://link.coupang.com/a/jO3CEHMbbE",
+    "image": "https://ads-partners.coupang.com/image1/zVhMsUtT6qsZLNQazeeCt8X7w2DlEx8NdIigvu_s9RSPAhiKIammi4pSDb11LNn5F96PhflhFWpoalYP1p_Ips6OH6oWpk4Tj3hv1sQM_a08Ia5N1GeRwcMQNE_oZDd6uNsNg8EIUJ95B9wez_YsG_c7SSEBel0oOgllEge0rYxaNrCQ3wbwMwh1eSJaIt2VztsUhW97D6P4-nqfXJNV-jP5CuUHniAYz5sXqNSbGuAPY4RR2pgaJU9y0cVsxqNX-nrFNqHCcCm3ysamATSIh0zf5xKjVMDuRKCmrP849ZG9amLYqaa3dW8q7edj5lTj-zEKiZkosD4dOgZovIr_AvL2RTRsI9utpB3sx2Ig6XfmDpgW-5wS_4FT-3AMKGAvALjuG8XD_JdmTm9xg6s_7SczySpG4llUHM8ekDbi0W7mW67gqSXOpAmX8UvRnj0F-j_h50c4JZEVmpZygUlYea7GL2w6iYJaM0RFOhrJgvRVxGA9QStihQTCpOSq0-oBluSsRH9gqIPfoNbs7ncerOjKHVhcjKulDXuCGZKXJg==",
+    "price": 17900,
+    "rocket": false,
+    "src": "device:선크림 SPF50 PA++++"
+   },
+   {
+    "name": "은율 데일리 케어 프레쉬 선크림 SPF46 PA+++, 600ml, 1개",
+    "url": "https://link.coupang.com/a/jO3CEN7ck0",
+    "image": "https://ads-partners.coupang.com/image1/ZuPYX2lvU21koPorZjlWaSKa8TS9IgqlawGSr3V6JPDlztVZmgAe9rZYu9YjYB_scH46QLgTXUweq_oUkKbaYinKhxBZLGTGLI8XfyySNtYDrBZ-i_cCQlOWsz5VtYDukbdv1djO2lpiVhtZMrdNMIOoK15AHVJ9I5WqHhnUGNJsMmsvX9cuBeEf_Vn36CwkR07AfMsgnzCU-TSzMksM0fw_VPnLIJAKs3VgooXPQ-rVtD1moObN-abyQR1zITJBe_Bw9h8zgL7gfJPonRW78ajTv-e3SbvY5IsAqKUiCeomh7NAHv25iLMuNH9YdtkgwvdJR49dYAl3DgWNoYHHlGDrmFnlAjwJXmr8cV9jzjNBidAtldZWuTFsULPII3TgI_cOeP-8P5PFXd2XaxUW95N2XJ_tdg9SUuWhC6gIkFWzE8vT1NyB8QFGGK8UKGUdoI4_MjM8LAxxsvf5LD23CqBWqyjmyfupQK0Lkk5eJzTKMMdw81dU_lVpuAvdFRqBS7HFTCSNKaoGpVNvM-yNfDq-KuydyA1uq0w_s_c=",
+    "price": 37800,
+    "rocket": false,
+    "src": "device:데일리 선크림 PA++++"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "손등 잔주름이 늘었다면",
+   "선크림을 손등까지"
+  ],
+  "rule": {
+   "queries": [
+    "선크림 SPF50 PA+++"
+   ],
+   "all": [
+    "선크림|썬크림|선블록"
+   ],
+   "any": [
+    "^(?=.*SPF ?[345]\\d\\+* ?/?,? ?PA ?\\+{3,4})(?=.*(?<!\\d)([5-9]\\d|[1-9]\\d\\d) ?(ml|mL|g)\\b)"
+   ],
+   "not": "트러블|여드름|미백|주름 ?개선|기능성|아토|애터미|유아|아기|키즈|베이비|온가족|톤업|EGF|600ml, 2개|DRMOON|FCK"
+  },
+  "kind": "beauty",
+  "kw": "선크림"
  }
 }
