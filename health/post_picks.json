@@ -31208,5 +31208,83 @@
    ],
    "not": "340g 3개|어성초|다시마|차전차피|1LB 무맛$|애터미|캡슐|mg|쾌변|환($|[ ,])|타블렛|태블릿|capsule|tablet|젤리|구미|쉐이크|이눌린|혼합|복합|씨앗|알로에|스틱|유산균|정제|알약|강아지|고양이"
   }
+ },
+ "omega3-daily-tg-still-high-2g-72598-story": {
+  "title": "중성지방이 그대로일 때 · EPA·DHA를 적어 둔 오메가3",
+  "point": "제품 이름에 EPA·DHA 숫자가 적힌 오메가3입니다. 그 숫자가 한 알 기준인지 두 알 기준인지 제품마다 다르니 상세 설명에서 확인하고, 하루에 먹는 알 수로 더해 보세요. 한 알로 1g이 안 되는 제품도 있습니다. 양이 많을수록 심방세동 위험도 커지니 1g 넘게 드시려면 의사와 먼저 상의하세요.",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "EPA와 DHA를 이름에 적은 오메가3",
+    "rx": "EPA.*DHA"
+   },
+   {
+    "k": "이름에 적힌 양",
+    "v": "700mg 이상(한 알·두 알 기준은 상세 설명에서 확인)",
+    "rx": "EPA ?720mg|500 ?EPA|(?<!\\d)700mg|1280mg"
+   }
+  ],
+  "note": "식사 바로 뒤에 드세요. 오메가3를 여러 해 먹은 연구에서 심방세동(맥이 불규칙하게 뛰는 병)이 늘었습니다. 심방세동이 있었거나 피를 묽게 하는 약(와파린, 아스피린 등)을 드시거나 생선 알레르기가 있으면 의사와 먼저 상의하세요. 중성지방이 500mg/dL 이상이면 진료가 먼저입니다.",
+  "items": [
+   {
+    "name": "[180일분] 커클랜드 시그니춰 슈퍼 오메가3 rTG EPA DHA 700mg 180캡슐",
+    "url": "https://link.coupang.com/a/jOvatUnjQy",
+    "image": "https://ads-partners.coupang.com/image1/X_bWq3wWIMln5e_7XwsIeALyv5xnPqdRhq55PFzHc-qdU9FCg9DDFOnBFGImkBvOARM7OgM38Y2MXBf2ovC5y4MEzFcr98M7UTmtjviHJidtlONhVKiCBPlMQFp8eqs4qPmyA4SJlAyRNye0drXZhewN-WCtW5UtTzSx5UMDpV1cpWXMZmiH8MEfxN3mw2qIpLHAlbdbBR3Yw737tgLcxBgh8XfoHkCKUY2TMAPBpi1iaPmqe015ap04P8ym7_HCyLfVJCqNo7iMwLomdF2ZbJcMpVwfVWJaewR1XQQxGwd7ooFeiT-BJOssGh1b_2YkP4oGgDpEa4-q_Nj4-Z1APEC6bTMZZWHCUQLuB3PBLFem3EluawfSCQ2izGlDHd659nI6CVB0ygTfuc1KjQuRtoqGqdNd9wvZxwKKcRtUgp5D1QA8oFVix3U-BrsMW5ImIgMAJumQqq56X2litH-0N6zyZhmZeqaaSkVWFiK4qnG3hU080xJSjMmrmieMcc_SyDBxstIlXaLZQiKVecLAnS3Nn0NrROrwzNn9uOmeOJY4gwoDCtowWGzG",
+    "price": 27210,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "[정품] 커클랜드 시그니처 캐나다산 슈퍼 알티지 rTG 오메가3 EPA DHA 700mg 코스트코 대용량",
+    "url": "https://link.coupang.com/a/jOvatXIYX6",
+    "image": "https://ads-partners.coupang.com/image1/qVO3odqiZb42iu2hqRv9cYVKRStDVcDI1Q2TmYrJasE2UPEnXyn7RIYRyF4tFrwlM9rS2GkLKUX8s0nw4O5Nl6cPPdq0rhFCs3C4FmaVixAQJZN-KpfS4SdpDaDNf93F5To5l0S3hNnScsobq1KAqe5ApobGqwI_wvtWj5JZzyBbs3K-2Iy-_pCHWa1zM_DBz0eZ2n69hPc-qPOYlaKJfRLme8UDWC1J2HZdd-JgnEjJWj2VYB_zOZzKY5izFOrVB5-SiAeiu6-YJlU94ujX2TefEu3JeTNlbJGdj9PFvvjS-6vV9dsNZxzxiwUqDfTpilngY0rm8jXr3mkqyEN4hfSBm_rT7Nq6kBxOH2mioC2EbFbn1iyPpDjmKJg3dHyKMIDHFhQxoNK0U580WAbEv-_TPXWiHQJyPdXdKNIa5aGSETM2KjdGLWqcnR5cHEQSj03TI5Neh8-06m42tCWeDgAURyUi9dcvvDLK-VmeMstEG-QEr1hO-sBsitKi8O5dRam8wlRJl7WMsXjoWdP7Ht_M29omLtHRmzAeTn1N0tYQ5tAfYqGi-ztQniYvQH0nrXfXc2MPVb_BfVOXNUQFqpixJTqQdt0F2u59wolSk1uemA==",
+    "price": 58250,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/a/jOvat242AC",
+    "image": "https://ads-partners.coupang.com/image1/oZEDQ2IxE4VFmobVoTXnpz8Ju_EWVXcnKPwxTxkdI5QX4QXRuFSWEY3bafBauFlTireHOAuzTocyI6nA5UOlQ7y5VAp4phA3Va0kqnTcYNBAYyp94ceQGrxIb7tUnl4yWAYpo60EcvCKLnqkThOB9zKTaQmdMyfq_t10dN9vvWPzWmMI752hudu-n06fRLlzsq6SHBRbC55WN-0OqC4kcmRcN8rb_gK7S1kUXtFrjE5oRbg771hcZIVuX4r6y2BY9XraBgDv4mVExy9Cyf2zBpei6eV77cbiYLF-13pVKFsz4kv8Q2FRbGeudmWLv4S5ErjB2fu18szysWw9L8Aa3ys_Zn-1oL4a_jawUbpoo37oIwnqfoHyqPtd4gNdYzeTQWHjLF5KP9LWbC-5dnG2AAKvgB1d03k_9UMAqPeHntcgPHCquUMG1B2Kmo9RAW5KZ369O4wkRvKZK_3y4hJKPZrologLpZYm5L-x3wu9qwa1avgUqaUY1Gr-AEsULVlQb6mPFoV9D-CNeLlUmmpzAtAAfKgV3k7vTF7DEVoCXBO4OkTTPX71Z6E1UWwlyoDN4p9icYHCwD5OTjhJYGL6abEEP6QpHWzyvPqPIzGbv6hDW1I=",
+    "price": 40080,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "건기남의 알래스카 알티지 오메가3 1000mg x 30캡슐 2박스 EPA 720mg DHA 280mg 654260",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmomega&pageKey=9870951445&itemId=29569995731&vendorItemId=96474690275&traceid=V0-153-cc73b681edffd12a&requestid=20261212212726823250700759&token=31850C%7CGM&pt=0&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/0bTP1h9_5eu7y0Hs0WqQllxIc-yfBvYxy2oR_PgNvots-pMdhHWjJR9eiV3-0FJVCSqwCBeYouPztvwTkfm8NNU1TOUKOtZX5kEVMaC8Zgl2LXUmunhomVzd8sVtT1WqMtm8wc8FPR1DO44DKbjs_m685hlNhR43EE8vrBiUBM_MWQUPu-kGfXq0gVyfWq-9BW7RPXC-zLiI4UcMnUvFuy3zhR8uVsrrF4vJKDTL25-zXRqz6gY27eY67jmhXKL--_yE4QglBZe8IWJFTm5I64hxLq6LnLvgnDk27xdeZL1jf553BiW3LC9h9RJrVBB7cMRIJaZQpz1O5CLF58meD0hyPuDyaBnRaapZJ93Rgn9PdofKCBTe9Br9eoz-IlxIDHnLl05Ul5ErB9ZD9IC1q4c5ai6oqL8W7cSX-tSrJqZURR3Lqtb9ptWgkozlZ5mvhVgvBMiLJF5Ejf_qRUQA4EPZ04ZkjLX5WnZjF7JNOdpGq10x3ntlpscCcVvgSShCeshL5NeVAPijrKaVWZxRwQrDJP3Ks1MbX805dXaxCEUHwmniQbfC4xtLrkU5If7P9ZKIs_2HC1eduUkRQvmgbBa6fDrS2y-8CsQnmQn-rtqEwg==",
+    "price": 36800,
+    "rocket": false,
+    "src": "mall:omega3"
+   },
+   {
+    "name": "노르딕 오메가3 얼티메이트 피쉬 젤라틴 1280mg 레몬맛 180소프트젤 EPA DHA [배송품질보증]",
+    "url": "https://link.coupang.com/a/jOvauaDBVA",
+    "image": "https://ads-partners.coupang.com/image1/bWX_EvJxJISMkhBgbcNKmjyk6O7zmd3WcaYbG0eB-BVspnIAitUb4ZZoPfz9J4R5x49Yu3FaH1AZ9onnJcKoMTh3V4yty56dt2Nzn12aUP5YipDWFSOibdTOvb9fm1Y1DwyKk_SnkXf9TbEj66dLl5-xjtzJko7aQl4DRKkY93EkwPpopm6-4D7yQheVyix8q7r4kvW3KQm9VkvD61ZISYj-WOvbC2LVELsqig_K-H8GLTnywPetcpuubsTVGc3MSf0e1GHIgjsn_ldCUQAD9DVGB5FRT0JiUlyJterribxmtXp4SnVFta2r__lpN492ZfitMBDJXrQTmflDTdxh1KTXHIrCLWtQK2KECBwMNj0vLa5Cx8wjLlGPPsoNkunPjejLZcePVwnmwDE06QcuaF-WE2qWvrANHW_sqx5QdqxArhuV7d4DbT0SWqt34nzdzrm3I7DkJ1tJNS_hjQPfY2lDzR1NIsd7uZcW9W9-IFul8uy3ahty6xq4JaYyoeOBfVynuj9zT5GcgwbqCNdp5hEQci9XzwBz9ci4HA-uwPZnHAHM6EuCy6A=",
+    "price": 67900,
+    "rocket": false,
+    "src": "search:노르딕내추럴 울티메이트 오메가"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "오메가3 먹어도 중성지방 그대로",
+   "EPA와 DHA를 더해 보세요"
+  ],
+  "rule": {
+   "queries": [
+    "오메가3 EPA DHA"
+   ],
+   "all": [
+    "DHA",
+    "EPA ?720mg|500 ?EPA|(?<!\\d)700mg|1280mg"
+   ],
+   "any": [
+    "오메가"
+   ],
+   "not": "60캡슐 2개월|DHA 소프트젤, 180정|3개월|6개월|12개월|4개월|5개월|크릴|물티슈|코팅|어린이|키즈"
+  }
  }
 }
