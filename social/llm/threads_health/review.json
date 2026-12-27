@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T21:53+00:00",
+ "at": "2026-12-27T22:53+00:00",
  "posts": [
   {
    "id": "18103100372451123",
@@ -382,6 +382,24 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "18135730186831897",
+   "at": "2026-12-27T02:50",
+   "hook": "혈압약을 먹는데도 위 혈압이 잘 안 내려가는 분들 있으실 겁니다.",
+   "views": 1665,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bp-on-meds-still-high-magnesium-2709-story",
+   "their_replies": 0,
+   "score": 1665,
+   "views_1h": 866,
+   "views_1h_age": 1.0,
+   "views_3h": 1016,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "17908688301612066",
    "at": "2026-12-25T08:50",
    "hook": "콜레스테롤이 높다는데 흰쌀밥은 꼭 드시는 분들 있으실 겁니다.",
@@ -399,24 +417,6 @@
    "views_1h": 928,
    "views_1h_age": 0.9,
    "views_3h": 1133,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18135730186831897",
-   "at": "2026-12-27T02:50",
-   "hook": "혈압약을 먹는데도 위 혈압이 잘 안 내려가는 분들 있으실 겁니다.",
-   "views": 1640,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bp-on-meds-still-high-magnesium-2709-story",
-   "their_replies": 0,
-   "score": 1640,
-   "views_1h": 866,
-   "views_1h_age": 1.0,
-   "views_3h": 1016,
    "views_3h_age": 2.6
   },
   {
@@ -539,7 +539,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 1280,
+   "views": 1281,
    "likes": 32,
    "replies": 24,
    "reposts": 10,
@@ -547,7 +547,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 22,
-   "score": 3080
+   "score": 3081
   },
   {
    "id": "17957251212344960",
@@ -593,7 +593,7 @@
    "id": "18125727386323299",
    "at": "2026-12-26T22:50",
    "hook": "기침하거나 웃을 때 소변이 찔끔 새는 분들 있으실 겁니다.",
-   "views": 1182,
+   "views": 1184,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -601,7 +601,9 @@
    "shares": 0,
    "slug": "cough-laugh-leak-pelvic-squeeze-1817-story",
    "their_replies": 0,
-   "score": 1182,
+   "score": 1184,
+   "views_24h": 1184,
+   "views_24h_age": 24.1,
    "views_1h": 923,
    "views_1h_age": 0.9,
    "views_3h": 1044,
@@ -824,6 +826,22 @@
    "views_24h_age": 26.0
   },
   {
+   "id": "17928983040529927",
+   "at": "2026-12-27T20:50",
+   "hook": "검진 때마다 LDL이 높다는 말을 듣는 분들 있으실 겁니다.",
+   "views": 941,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "ldl-high-every-checkup-pecan-dose-102-story",
+   "their_replies": 0,
+   "score": 941,
+   "views_1h": 390,
+   "views_1h_age": 1.0
+  },
+  {
    "id": "18221404555363402",
    "at": "2026-12-23T18:01",
    "hook": "입이 심심해 과자를 집다가 LDL 숫자가 떠오르는 분들 있으실 겁니다.",
@@ -901,7 +919,7 @@
    "id": "18003516909023932",
    "at": "2026-12-22T09:50",
    "hook": "갑상선약을 먹어도 항체 수치가 높게 나와 불안한 분들 있으실 겁니다.",
-   "views": 823,
+   "views": 824,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -909,7 +927,7 @@
    "shares": 0,
    "slug": "thyroid-pill-antibody-high-fear-selenium-6mo-story",
    "their_replies": 0,
-   "score": 823,
+   "score": 824,
    "views_24h": 793,
    "views_24h_age": 26.0,
    "views_1h": 211,
@@ -1001,7 +1019,7 @@
    "id": "17902726053614557",
    "at": "2026-12-27T06:50",
    "hook": "변비 때문에 물에 타 먹는 가루를 며칠 먹다 만 분들 있으실 겁니다.",
-   "views": 765,
+   "views": 769,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -1009,7 +1027,7 @@
    "shares": 0,
    "slug": "constipation-quit-early-fiber-4wk-1251-story",
    "their_replies": 0,
-   "score": 765,
+   "score": 769,
    "views_1h": 603,
    "views_1h_age": 1.0,
    "views_3h": 692,
@@ -1096,6 +1114,26 @@
    "views_3h_age": 2.6
   },
   {
+   "id": "18497554552128888",
+   "at": "2026-12-22T22:50",
+   "hook": "혈압이 높은 편이라는데 이러다 고혈압 될까 겁나는 분들 있으실 겁니다.",
+   "views": 732,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "bp-checkup-high-side-fear-taurine-12wk-story",
+   "their_replies": 0,
+   "score": 732,
+   "views_24h": 716,
+   "views_24h_age": 24.3,
+   "views_1h": 243,
+   "views_1h_age": 0.9,
+   "views_3h": 365,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18083018375765126",
    "at": "2026-12-25T00:50",
    "hook": "중성지방이 높다는데 저녁 반찬은 늘 고기인 분들 있으실 겁니다.",
@@ -1113,26 +1151,6 @@
    "views_1h": 548,
    "views_1h_age": 0.9,
    "views_3h": 649,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18497554552128888",
-   "at": "2026-12-22T22:50",
-   "hook": "혈압이 높은 편이라는데 이러다 고혈압 될까 겁나는 분들 있으실 겁니다.",
-   "views": 730,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "bp-checkup-high-side-fear-taurine-12wk-story",
-   "their_replies": 0,
-   "score": 730,
-   "views_24h": 716,
-   "views_24h_age": 24.3,
-   "views_1h": 243,
-   "views_1h_age": 0.9,
-   "views_3h": 365,
    "views_3h_age": 2.6
   },
   {
@@ -1800,22 +1818,6 @@
    "views_3h_age": 2.6
   },
   {
-   "id": "17928983040529927",
-   "at": "2026-12-27T20:50",
-   "hook": "검진 때마다 LDL이 높다는 말을 듣는 분들 있으실 겁니다.",
-   "views": 390,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "ldl-high-every-checkup-pecan-dose-102-story",
-   "their_replies": 0,
-   "score": 390,
-   "views_1h": 390,
-   "views_1h_age": 1.0
-  },
-  {
    "id": "18105898400534829",
    "at": "2026-12-22T13:50",
    "hook": "아토피가 또 도질까 봐 먹는 것까지 챙겨 보는 분들 있으실 겁니다.",
@@ -2016,6 +2018,24 @@
    "score": 390
   },
   {
+   "id": "18103139456204108",
+   "at": "2026-12-27T12:50",
+   "hook": "무릎 관절염이라 움직이면 더 닳을까 겁나는 분들 있으실 겁니다.",
+   "views": 326,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "knee-oa-afraid-wear-bike-724-story",
+   "their_replies": 0,
+   "score": 326,
+   "views_1h": 190,
+   "views_1h_age": 1.0,
+   "views_3h": 236,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18106106090429401",
    "at": "2026-12-16T17:50",
    "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
@@ -2089,24 +2109,6 @@
    "views_1h": 237,
    "views_1h_age": 0.9,
    "views_3h": 279,
-   "views_3h_age": 2.6
-  },
-  {
-   "id": "18103139456204108",
-   "at": "2026-12-27T12:50",
-   "hook": "무릎 관절염이라 움직이면 더 닳을까 겁나는 분들 있으실 겁니다.",
-   "views": 310,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "knee-oa-afraid-wear-bike-724-story",
-   "their_replies": 0,
-   "score": 310,
-   "views_1h": 190,
-   "views_1h_age": 1.0,
-   "views_3h": 236,
    "views_3h_age": 2.6
   },
   {
@@ -3084,6 +3086,24 @@
    "score": 356
   },
   {
+   "id": "18117885971182720",
+   "at": "2026-12-27T18:50",
+   "hook": "밥만 먹으면 혈당이 높게 나와 밥상이 부담스러운 분들 있으실 겁니다.",
+   "views": 144,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "after-meal-glucose-whey-10min-before-244-story",
+   "their_replies": 0,
+   "score": 144,
+   "views_1h": 117,
+   "views_1h_age": 0.9,
+   "views_3h": 133,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18083292956754179",
    "at": "2026-12-18T13:50",
    "hook": "검진표를 펼쳤는데 '빈혈'이라는 글자가 보이면 덜컥 걱정부터 됩니다.",
@@ -3236,22 +3256,20 @@
    "views_3h_age": 2.6
   },
   {
-   "id": "18117885971182720",
-   "at": "2026-12-27T18:50",
-   "hook": "밥만 먹으면 혈당이 높게 나와 밥상이 부담스러운 분들 있으실 겁니다.",
-   "views": 134,
+   "id": "18123735125078954",
+   "at": "2026-12-27T22:08",
+   "hook": "월요일 아침입니다.",
+   "views": 132,
    "likes": 0,
-   "replies": 4,
+   "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "slug": "after-meal-glucose-whey-10min-before-244-story",
+   "slug": null,
    "their_replies": 0,
-   "score": 134,
-   "views_1h": 117,
-   "views_1h_age": 0.9,
-   "views_3h": 133,
-   "views_3h_age": 2.6
+   "score": 132,
+   "views_1h": 132,
+   "views_1h_age": 0.8
   },
   {
    "id": "18584767270078503",
@@ -3638,20 +3656,6 @@
    "views_3h_age": 3.3
   },
   {
-   "id": "18162568786515074",
-   "at": "2026-12-13T22:08",
-   "hook": "좋은 아침입니다.",
-   "views": 65,
-   "likes": 3,
-   "replies": 0,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 0,
-   "slug": null,
-   "their_replies": 0,
-   "score": 175
-  },
-  {
    "id": "18159297874551799",
    "at": "2026-12-16T19:21",
    "hook": "크릴오일은 중성지방용으로 사 드시는 분이 많습니다.",
@@ -3686,6 +3690,20 @@
    "score": 92,
    "views_24h": 41,
    "views_24h_age": 25.0
+  },
+  {
+   "id": "17997703284079163",
+   "at": "2026-12-27T22:50",
+   "hook": "저녁을 적게 먹어도 아침 혈당이 높게 나오는 분들 있으실 겁니다.",
+   "views": 0,
+   "likes": 0,
+   "replies": 3,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": null,
+   "their_replies": 3,
+   "score": 90
   },
   {
    "id": "18112964882344923",
