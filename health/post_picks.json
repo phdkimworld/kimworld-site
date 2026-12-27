@@ -31289,5 +31289,93 @@
     "오메가3 EPA DHA"
    ]
   }
+ },
+ "parent-arm-skin-tear-lotion-twice-984-story": {
+  "title": "부모님 팔다리에 하루 두 번 바를 무향 로션",
+  "point": "제품 이름에 무향이라고 적힌 로션입니다. 전성분에 향료가 없는지 상세 설명에서 확인하세요. 용량은 제품마다 다르니 함께 보세요. 연구에서는 향료 없는 로션을 하루 두 번 팔다리에 발랐습니다. 이 제품들로 한 연구는 아닙니다.",
+  "crit": [
+   {
+    "k": "향료",
+    "v": "제품 이름에 무향으로 표시",
+    "rx": "무향"
+   },
+   {
+    "k": "모양",
+    "v": "하루 2번 팔다리에 펴 바르는 로션",
+    "rx": "로션"
+   }
+  ],
+  "note": "찢어진 상처에는 바르지 마세요. 처음에는 팔 안쪽에 조금 발라 하루 지켜보고, 가렵거나 붉어지면 멈추세요. 발바닥에 바르면 미끄러질 수 있습니다. 피를 묽게 하는 약이나 스테로이드를 쓰시는 분은 멍과 상처가 잦으면 의사와 먼저 상의하시고, 약을 마음대로 끊지는 마세요.",
+  "items": [
+   {
+    "name": "나드 마일드 세라마이드 바디로션 무향",
+    "url": "https://link.coupang.com/a/jODVlLL6mO",
+    "image": "https://ads-partners.coupang.com/image1/cL5UIezB32nnwWXNcHDKtkUBpcZzKxdITmCFE8P_21SKOcgbceCiRMbqWVRt3lXJHB5ZGnStSbnWMCu54Qq0pCaNYB-zIEp-HyjeEYTkOshe3W2M9xmINLhueon_AuAaoP_C_XZ1FnpsqrNXQZl-DBJfEaKOI-vfL3wEwy9rvSNkYiYBYf_e-9g-4M4Fdi6kUDGqP3JIvnQMj29UR16_1ZgTYn-nxLyTymZ4YFImCBNo4DOMUyx4WaajLfVUli9OdvlS51JQeUFv1TpzKdYFxeJhJmLExmvOZ88erej8HOQE_0gklj5uEPUASBIeUgp3iJAwS6-yEPj4BqJmx-jw2MQ-KpryAkYoJFahmeY2lEWMbRkQyA29BVE7gtaBeL2S5s_Bw6e26UGBioIsGqkRAFSSUGB6fUYdYvCd7gsBqYBGnwANRIpKvTS0Yg21DI4EvOuxtQ90O0HdRhI-FyE62SeUXwFAnawALv7YET-BbuM2krJofRMHma3pmhLybwPRZ2_HnGreAz0qQ2N9VRU2sBVOHjGsTWjXv2DdC4-TsItmM0rOaAmDIfxFZrGjQAiwhR43MCbMpXvhFS9I28bUI1rHcrWPme0=",
+    "price": 14900,
+    "rocket": true,
+    "src": "search:무향 바디로션 500ml"
+   },
+   {
+    "name": "일리윤 세라마이드 아토 로션 무향",
+    "url": "https://link.coupang.com/a/jODVlSOybc",
+    "image": "https://ads-partners.coupang.com/image1/FnGTr6GizbBwDQ8FFid_aQNg7qlYcmPJDzwhXXqb3l_8bNhm78EPi9ypFaivnHMKeM7c64C4l901RGxSMqBjyQvg6P4H_tgVyOuJgY0awRHpGhSKxrJWs1x7-YleKdEwh4XBV1E7Rq9uXvITLch7CT30QxA5eIE1yEExsOfSQSCwndvrC4P08kLiLBqYaT_e1TGJovfhurxCEZVt_MdRxdaz03jzqCJ3H9uXMtan7mxHMu_Zdwi-bXMA3tFexXhpOnhfIA3ujB4dIY4vs0VkXsuYUEM91kVCALR2LbqwzdBza_cSSfQJesRym1s7zwZzSZnBfI-3Ov1dmnRcroEwbFHMFrulFTgmM8V2Y_u9YCV8aOxIPRk4VsGhpjUfEQblKXIq_3kxAAi5rfxZ8wTjNYoel5FeYd8X1ubcQAH2p3nr7PgWFL6YFQ0c3u6srpJZbH34GDM3o5kVaGD4ZXuAV4a9S4JZj7UJLcSDZmYIQjohjGm-cVHTKbdN5n5IZO1jFjKGoNWiWWHB7XKmdNk9qky88rrM5NYIsSua5Q==",
+    "price": 15000,
+    "rocket": true,
+    "src": "search:무향 바디로션"
+   },
+   {
+    "name": "밀크바오밥 패밀리 바디로션 무향",
+    "url": "https://link.coupang.com/a/jODVlYgr5E",
+    "image": "https://ads-partners.coupang.com/image1/yl0CSgXzEOzW6iTwynvDymIy_PuA9lpLIlrLttfkifVW2798GN4lWLBRVjJ05nDoy2eJ7iuta8vj8VqBO9O_PBV8BaK5m8z2fSCKgxw3Vz-237_h_4ktKJRj6lseKEc40B0EGnI-1TdXOQoa0QipkNNuGSysSPSGQucbGPTvEoYbvClK_9GAluKqxYxmpeOpRw90t4eQqS2uQjJnLFSD4lZXDMgDqUdnH9UcmIrhKud73jSfHC6Vm_x3s18IPNUTIRDIC32JF0OHP-C5yJn9PaaZLOGO-KEaDkZl7_jLpyEQVaWWWpBu5mmoARX5j1tNYNFi--3p8-Um0r2_N3t64fooryru4GFR9AVe0cxeMVh1yDfWeCUXVigxzpSfAIY506uqg2mPLpnc9BeGaMwHa02jcmT8dQtIePxHNyO1OXnfdBZY6XeQL8W7XTEDILHRAehh7k08PnRJEUt6PsZfANsrJYbhXCCcpqk-5i-9F_UN4aNBpA6gm8tjEB_SOkAS_2pIYSSLeqZcRreJH2ucwmlJuUPY3dvZScZOVZuERo-_Zg3zuieE6TmhT3XSCDMZxOZwBrVeowD_NKxqbiZSI8oZ70VB",
+    "price": 10410,
+    "rocket": true,
+    "src": "search:무향 바디로션 500ml"
+   },
+   {
+    "name": "미라엔젤 매직 모이스처 무향 로션 500ml",
+    "url": "https://link.coupang.com/a/jODVl3jHZA",
+    "image": "https://ads-partners.coupang.com/image1/REbyD5EvwjgkQuM3RKNDkb7YdhW9KkhBhQyCmcyAfzY46S_85XXWtEbLFjMwML7ICmyOGmP8cQDeYp9FY_wYIM5WI9rICLANIvJmc69-4qb2HF_aw2HUJYCOgWncrpVRb3j4y1fgnbowP0fdEKUTn2d4jwtn4uBsDU08VvQ3EnFdCFdoK8yfZajFC6KQU9xc1O6LsGOUNDwW2ugqFX7MkkGKvXgr_s0fKbSgeNRT86dN_mVdfn6gsPL2vYCfR7hHVNl3mFE87zjmcTUZTYqUHEnf05HaowDBYqbR5V-_ElrpeSA8qXaIWEU3iXaEgMmb9aYwIkrfNEmlivktOTS11uwjx4vKZ5eN8Xvu5FFklI65tTul1YArLoTQLke2NJuOjNZumHX1suK3dbFQOCTiW4wpGC3BLrIQlCwO-th-xbGs4s7jM3cgzybokGJ2dUU1FhA1Mi-yiuLMEe6wSjJxJiPANPSvDlOV3eTJNjC5IM-PjZGkLXwLWoxroCGpmn-imG1OZkQ09Dz52U7kw6J5VBYeL5h3Hq-LdRp_bj_E91StPH1lrtMCRRhI",
+    "price": 20000,
+    "rocket": false,
+    "src": "search:무향 약산성 바디로션 대용량"
+   },
+   {
+    "name": "넛세린 모이스처라이저 바디로션 무향",
+    "url": "https://link.coupang.com/a/jODVl8hzjg",
+    "image": "https://ads-partners.coupang.com/image1/krK0MNrlpfQ1Zzy1kvvvWBtOelH1985ln7q2MMUxf48IimNCem1u5fIVGLu4NgU-ATqMTwRKS6RpJkSYVPLDV7O_yZQ59AgzGO6nrPFhEogWqjL8ig58aHE9eL2n5POJ8GOr19qL3o--pURToOpoG5lFUt9LbEM-01RBZpSYqL-OSDz4yHpEWd56yZqsntIFmYId4KgI3729PsFxt5l67LmVNVL3JmfjiPmqXB39MBPYBkBdSjEBWzeUjl0nwXuVc_2wLOApKGkPBRfvOJqG9226MDvQp2vbTB9cs53EqHGwi5h4-Vtztdm304pVqi3j6iK7yXHz6iy3pKfydgh1GH8rv1Gh9fiqs8o7f1W-79ceQBJUoe1aDcMVIZ4nPB0Pkrv25QegHje6EV11HEJ6eFKrbpC1y4uMVYJxJtSKQPg91h4EeUBIl_CKPLYoAJJ8rrhvhK_Bnt6w-WwfRKBMxVa3BtffkoRiiNvA1EpfkkQBxEWQwIspUM5j9MPe5wJh3NWZoaldp3LCoDSzEPZRkLR46wTHONmBmYgWUFpa9Wz98tFQqDx9VbcYmUCEU6Zx8oNhF5gf-2WcsskDKFAMlMVNHJltMXBY19Oj2ZfGKlKqiI4lExrZ",
+    "price": 40500,
+    "rocket": false,
+    "src": "search:무향 바디로션 500ml"
+   },
+   {
+    "name": "온더바디 퓨어더마 모이스처 바디로션 무향",
+    "url": "https://link.coupang.com/a/jODVmeJbDo",
+    "image": "https://ads-partners.coupang.com/image1/atc7HUrnrCRH9qssaj7JLjwQy_VQeVIyhPWeBU8-vR9YhY-qbVCq9i7_DDECU0Fhw2OTmZKEBt8jtYiG5pl8MVUO55TF1lT9JJfk4Up-itg2HcDXAb-qzGe5nFaJXSrsZiq96XWw0r0DVAcmtzsbhLJDkgshobEOaKjBllMs2K3L31pOWUL891KrDSXGofRWnGT8hMBgQXXaBQRuWqcWq1ijZRn7QCKy2pcWXUM2ejevE8yaV15U50OdJbaMyZP_Qjc8cubclzv9zoH8CMG-E7DZ8y1I5Iued9lxMC7p_0tXK1n4ePQTyAkbd-whIieIU2XC73UynMje8-iVqJgYGmiVUARZ-mgPHGdLc-eICpw3Cbkk8dIscwPYOPEmIsYSpkcJp1mzQnaOs21kL-rKpVKx79CZM1LULTJGhY4iAxFq6ha6vWtW7aG5KFdsx-tpP3lVCQA63phdAIufUb0UEkKFKvY0N-1powqdtORJi20Kd9-flE7VqOyo4SvZ99JwIeDShc99JfbNWIGVjAsY-sFCo0ZyFzvf2Xszgw==",
+    "price": 11730,
+    "rocket": true,
+    "src": "search:무향 바디로션"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "부모님 팔이 스쳐도 벗겨진다면",
+   "무향 로션, 하루 두 번"
+  ],
+  "rule": {
+   "queries": [
+    "무향 바디로션"
+   ],
+   "all": [
+    "무향",
+    "로션"
+   ],
+   "any": [
+    "무향.*로션|로션.*무향"
+   ],
+   "not": "각질|굳은살|우레아|유레아|유리아|살리실|발크림|풋|헤어|선로션|썬|쿨링|제모|아기|강아지|펫|세트|바세린|워시|핸드|모공|각화|베이비|유아|키즈|남자|샴푸|선크림|페이셜"
+  },
+  "kind": "tool",
+  "kw": "로션"
  }
 }
