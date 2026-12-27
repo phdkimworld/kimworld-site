@@ -31904,5 +31904,90 @@
    ],
    "not": "캡슐|애터미|쾌변|장연화|어성초|2개|3개|3통|2통|x 4|x 3|차전차피|8oz 무맛$|1LB 무맛, 1개"
   }
+ },
+ "ldl-meat-cut-still-high-oat-3974-story": {
+  "title": "귀리를 눌러 만든 오트밀",
+  "point": "맛을 낸 컵 제품과 그래놀라는 빼고, 귀리를 납작하게 누른 오트밀만 골랐습니다. 하루 80g씩 12일쯤 먹을 수 있는 1kg 이상입니다. 원재료가 귀리 한 가지인지는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "누른 귀리(오트밀)",
+    "rx": "오트밀|롤드 ?오트|압착 ?귀리"
+   },
+   {
+    "k": "용량",
+    "v": "1kg 이상(하루 80g)",
+    "rx": "(1|1\\.2|2|2\\.5) ?kg"
+   }
+  ],
+  "note": "마른 오트밀 80g쯤을 아침밥이나 빵 대신 드세요. 처음 일주일은 하루 40g만 드세요. 귀리나 글루텐 알레르기가 있으면 드시지 마세요. 삼키기 힘든 분은 푹 끓여 드세요. 당뇨가 있는 분은 밥 대신 드시고 식사 뒤 혈당을 재 보세요. 콜레스테롤약은 끊지 말고 그대로 드시고, 콩팥병이 있거나 약을 드시면 의사·약사와 먼저 상의하세요. LDL이 190mg/dL 이상이면 진료부터 받으세요.",
+  "items": [
+   {
+    "name": "대구농산 냉장고 쏙 롤드 오트, 1.2kg, 1개",
+    "url": "https://link.coupang.com/a/jPHpYZ5KmG",
+    "image": "https://ads-partners.coupang.com/image1/F1_3urqLJVMymilHFwhW_AM6ajtBNjhPsZUGHTg_rx-9px484MY4-G3TBO8WtG4tXw039xESki4ltCWQkegJJRal_1RR-k6bLqOY3ix2Qg1kNUO2AojVm62T9vfao3mmeevH1iGDUtogtqQdPOGPRjw771d0cfnXTugizTpo4b07ibR3RJWIz4lVpP8pkZmvWZSe-3f739I9-3UEwrRWN7awC3wvqmWqPchmyUa4N2RII4vZLK16kvU2JXC_vNOy92QS3MQ2-xBplcu-pWt_2N3t52v2pF5XnFMjjzc-nTAlzyozBoCHi8UADOry76vbjQuqHgud1y-LkOzYU-Z6l9hPvJJTixy0WP4mHz4ILg_tMlECzHFgFDQTNoAHQbAjKM4AZKZgqbhPpPoIKnRKOme4Y7dE9GUGGDyjRT5ko7uNxyXL9AFPc98UEPiBbuEbwjf3hIsHJEWG0xgFTYRujA3QwNHtqpaZ8-ZHkJrX4T9onhwiedQ9U1Q6vPrr--xpVmb8v_2adw735gZyYE0quw==",
+    "price": 6980,
+    "rocket": true,
+    "src": "search:오트밀 1kg"
+   },
+   {
+    "name": "건강한밥상 간편하게 먹는 퀵 오트밀, 2kg, 1개",
+    "url": "https://link.coupang.com/a/jPHpY4Oko0",
+    "image": "https://ads-partners.coupang.com/image1/xgrHZOcfOUDRPabixjfehz_tU0v7X7ozWzXqEwWGKStYg2JiivTxReT0uEqhEkV2BceGAiQQ4QytUDoafDG5GqiRG4gAHUHaHA4_A-K6OCOz0HU-IXVAWC1a6XnHK-Zimc7szMvTXI_0AC6WbEdwGsabEQNw-MZ41VOG2ijuKXY2kVtrHm_C5cFoN5iHQp1dvzSA0BDUkts1qXwnLS_92dNsITHcj5XbdWCea2Qxz6hocXDYu6pOBwKCeTF2hNUl6QeYBiU7oLxjqwcDBw-9g8IY875YBYuhsmVLnVyzgytfi4HynbiyEXx004lLPM3kBb6LtZ29PKKTt4jsuvUwZ54COlCSvr3RiZuFoYdPMaVvO_I5EWLUgEzfms94pjcPux38KKNSm_47annH-KN0YJZab-inY6odcMQX6z6z4mzzUZkPp6RM78flgTXynKM_QLAdv0SHmdOBY-ocWd3WNkLOv9nMVy09j78wx_e-TGb0_N1A1qMcRCXR3ThNwZIaNNl8fhthnX-Ui8dirPgpLd8=",
+    "price": 6980,
+    "rocket": true,
+    "src": "search:퀵 오트밀 무가당"
+   },
+   {
+    "name": "오트라이프 캐나다 퀵 오트밀, 1kg, 1개",
+    "url": "https://link.coupang.com/a/jPHpY7NeI8",
+    "image": "https://ads-partners.coupang.com/image1/qrcC0Wc9qk6zic8Rquz5HWg-Szd_XhkuipJA6TC_cQFaE1XB8FT1-MgYG1DCF8CCgvesmZcX5R2mYvyAUn7-lpXUrEV7NL5VfZQQWbYivz-qfAlPDVCApgv1IJNfBKkWse0wDQRhjeBevtKNnzKnX0W-8xcAYIzFottYQb1UkDoAIZOxeaDnWgpmFw7_rjOAFN3wcg0BeRsYkd2zhtvSTYpdwGx1X04CBhm952vbTaO-YeaNIzwwfRw7BxKiBozu-DE9rcUUW7VdvaPTM7672QfeBsMZaru8ESvJ5e_KIVlJb64jhO648EQlhKNvSK5n32-A12c8Bvd7pL278nQtjD_pTc4RzhbujKEN-uX_PVbMZfVYuRwVUfjtyf8PO-erE5A4IvDMfNeNfpS1EKYLrYP8Hc3ETJjHLdKM2u8GT2nykpkeCDv7lSi_zIUiguPNFVwPLjkQ3Tc5U_U3OaYG49J4DM__I54U0wJ2HeoE7zp0uMgCknGYETTPpp1qJEGmyhukJM_exVYR3InYBl9h",
+    "price": 6900,
+    "rocket": true,
+    "src": "search:오트밀 1kg"
+   },
+   {
+    "name": "헤이오트 국산 유기농 오트밀 1kg",
+    "url": "https://link.coupang.com/a/jPHpZcolfo",
+    "image": "https://ads-partners.coupang.com/image1/DoyAGoRxizkARgF_Dhz7NU8gphCUs56sEQKfbqQHKxrIiT_-IVjuJgA-8AwSsubEYyCZuBAo11mszkyA_R6NFnOaQKnPOdtxSlbY9MYHUOPD_2_211UrOVdO8JgiXPNAzochK3ptd4BaVkvYf25QVRududkzqpYQaqYcZFbVKyBM8goCGsrePotgMG8O2d2GN3iwZ74YOtOcC4XM-izxa7hleNDGWHu19yQp4b5VKHI3DUMfjIEbDohQPw5Bn3GZBdDaLbOoU3JkGwqCTqO9lw2qySc3Jh9HV2Cl4e0uJZUTmFj7tnTpBHgKjze3z8p14No8ik6K0LdOr3u7bAzrBZDzzAE3f2yHXsA7Wl1kQK3IwPhR9gMPtoas5UpSIeH5CDuEdITmqUmwrmkSB-h30_SrLpI-DFqTB7QRrSkEUn1nj0TiGcDg3uRME1sUP0HRAPsbLFvwZ1vrwsZywIVWXDXQOFbHGWvPGyzwo9-KF69xoTKtK_QbJMR8DS8g7Rm1xuHTSkMNiUXgs-_s4KZKFjuZ1crryOi1TmIVflBExPK0BSD-p6_0peum4w==",
+    "price": 12600,
+    "rocket": false,
+    "src": "search:오트 베타글루칸"
+   },
+   {
+    "name": "베이커스랩 프리미엄 롤드 오트밀 잔류농약 검사완료, 1개, 1.2kg",
+    "url": "https://link.coupang.com/a/jPHpZif4GO",
+    "image": "https://ads-partners.coupang.com/image1/fGNzudajfDsuUMAffKzunDlPZ-WwMHtnhB62DAu7HSWbd7_fwaxshZsuLaWj1kR4AQhqq58B6qTS4x5BRip9IhDAmT3USiOA2BSpeYPKoAPoXuKr1amljPrza4ASrxML3-qYNPC4Dev1OQje0DfjUH1JOcRvB6cTNqRL3uWGbsnHBgLrIm_j2Zb50xs3EuGpASNRn4c4zhV6JlkQhuEbNrhGViaI75gmHH4cdtUUxbrj7U34_L-8Ozw_YSz8qOueIAON8GpfmMQnhLKAXCkZueq06btWwhfqxL_6htGq7E_LhOk64suegcmlmNfcL-spTR9AiXVjrUpmMCvXYVUvlVYvkxZIPz2ifx3YPtIy6-l0B6X_V6CUIWDNhEsHjZ1cMzSdID51hMT6W2fgmY4IWLZbCYUWvoJeqFGzDR5DHQIgukj3cHo92q2q88Umz5iCfa6pNJR3ik3axsOOK03U6NSDgHUwqQkNU9iFVdnkQni1a0J0gIjNCb-Mba_nYon4gaZ7UtMn7Iqg1wZYwBROn1lEbcQSjyBDxGXoKzL-9ijUuotQpVYFkGLcGZrV2vveMb6i8sU_rwLihPEM4Qv0nA==",
+    "price": 17980,
+    "rocket": true,
+    "src": "search:롤드 오트"
+   },
+   {
+    "name": "골든잇츠 유기농 퀵 오트밀, 1kg, 1개",
+    "url": "https://link.coupang.com/a/jPHpZoGfvw",
+    "image": "https://ads-partners.coupang.com/image1/Ddx4ycSsxWIc5vEvDcks33XTMRhNpWekQvsbQ4aO1fop4ZaaMKLI4dejGqwtkxPILa7J_FWFgxrqUfDddTFg-SxTypV-E_BHvheu4Vcy1ESWaQMlTv370Hf_WNB_mq6Eau0TSbN-dJAJrXdUf0R3RcxM5EcHMHsWnin2L4_q_cC2Cw57sah5RXSexEUvPuVE_RLnYGtOjHufGj71DDAIsJjEJOM8BETRU9_Dwfd2ThrvQSYKOBIotPYcBuhjKq-2EQ3FNiXMkNYjlA7kBbusx_RAXmAS9hgtOMy6tctH3RzFxbtkltk093PtpD3wgwrMS0Xsdfdwll33tMSNCnn8jXBbh7KtwlhxKvwbo8RgspO08BS-36PRNkIJhoAbPCMKtNXUOBfFHetNhJ13rvD6Q6oRni10s-YqsAEXiGsl2MJ12UWhqf1ViaxKBwcBRf6lmDTVLY2RYrF3U0S1NkAo69-mi5ENsz1IBWuEcqebIkCdEP-4-HTnsIIadKWBJjdA0DTFw-YJodZbSKjLobfm",
+    "price": 13860,
+    "rocket": true,
+    "src": "search:압착귀리 1kg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "고기를 줄여도 LDL이 그대로라면",
+   "아침밥 대신 오트밀"
+  ],
+  "rule": {
+   "queries": [
+    "오트밀 1kg"
+   ],
+   "all": [
+    "오트"
+   ],
+   "any": [
+    "(1|1\\.2|2|2\\.5) ?kg"
+   ],
+   "not": "가루|분말|파우더|쉐이크|음료|쿠키|초코|허니|바나나|귀리쌀|그래놀라|초콜릿|이유식|냉장고 쏙 롤드 오트, 2.5kg|영양한컵 롤드오트밀, 1kg|부드러워 먹기편한|캐나다 오트밀, 2kg|퀵오트밀, 2kg"
+  }
  }
 }
