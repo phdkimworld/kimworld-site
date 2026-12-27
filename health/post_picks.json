@@ -31734,5 +31734,90 @@
     "유청단백질 무맛"
    ]
   }
+ },
+ "ldl-high-every-checkup-pecan-dose-102-story": {
+  "title": "설탕을 입히지 않은 피칸",
+  "point": "정과나 강정이 아닌 피칸만 골랐습니다. 하루 45g씩 열흘 넘게 먹을 수 있는 480g 이상입니다. 원재료가 피칸 한 가지인지, 볶았는지는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "종류",
+    "v": "피칸(정과·강정 제외)",
+    "rx": "피칸"
+   },
+   {
+    "k": "용량",
+    "v": "480g 이상(하루 45g)",
+    "rx": "1 ?(kg|KG)|480g|500g"
+   }
+  ],
+  "note": "하루 45g, 반쪽짜리로 30개쯤을 과자나 빵 대신 드세요. 300kcal쯤 되니 그냥 더하면 살이 찔 수 있습니다. 견과 알레르기가 있으면 드시지 마세요. 콩팥이 안 좋거나 콩팥에 돌이 생긴 적이 있는 분은 의사·약사와 먼저 상의하세요. 콜레스테롤약은 끊지 말고 그대로 드세요. LDL이 190mg/dL 이상이면 진료부터 받으세요. 뜯은 뒤에는 닫아서 냉장고에 두세요.",
+  "items": [
+   {
+    "name": "넛츠피아 피칸 반태, 1kg, 1개",
+    "url": "https://link.coupang.com/a/jPksWEiptk",
+    "image": "https://ads-partners.coupang.com/image1/ik4h5hI-Q-cE6pigijNFru68MjGlwG8LegPxROmWXEN8C0zuVy4tm94H_unuW7Wkz6ZaUWQtWIezHcI4WNSSjuqAjEeUl3meYJ6wiQtdGoBvWLwvhTKoRb3GUOrdUBNoHyMdwxj3dSs3giUwzXU2uClKaZA79XafFioEGaZvXhD2vQf4_l6fOkXfYtYaOQI7Lp-9Q8heib7dgfWbt52C3Sc_RLDMfo69cHEq8V9KrAk_5Kl6UgGdJ9r7Zj3snnGllNtomTqvFhJ1pcs6TaR-9tySWDVWplcyQHZqAuhdbzMJtkxIZdjticjElSsPL8Td-GVVlypzv4pcRu8pKTmsThtzhgEEMXWIGzz9Lr27ZSWNuvoBIhFfNbHC43oWxOSUPbvq_8r7jTod9oDUyA-Vu8x-c56cm_fAf0WTBFEgzS4oIYoXIkHE1m0nejbEGz2boM_bquVyuj4y0qVjQPdMwY7mdjLXh5nMBJKJMQsnUhOjzm6sTXfCX-pnNEEzxSZwSA-hAAeBHZRIDC4LI_69zpQ=",
+    "price": 29900,
+    "rocket": true,
+    "src": "search:피칸 1kg"
+   },
+   {
+    "name": "저온시설 보관으로 신선한 피칸, 500g, 2개",
+    "url": "https://link.coupang.com/a/jPksWJ9n1U",
+    "image": "https://ads-partners.coupang.com/image1/kl7pXZQTgFYJjRcwkhRp_HXMSx-H4AgcIlyFf02sAepU6bArGHB-zcnyB_-nzcsw3K73Kgo6E0SvZoL5CH23gG2zryA-hhGFXX9myzMlg1MiQ8XedDjgrQyLIUMnqiSML4mwhWXXkY8I6VQSTmu0vj4c_GDORuuh9ifHy0l8sh8DRMG3dLJAe6e4FOJp_IJhSR8PF3ibGg12YLPaaDpljAIryEl9lqybZ10PHRozNrADklkD9KRTEAlBWF08MhMgUmALxspMIYyI8HYuvsTsCrtWgydhFeIv01jvnBspEfa94_GYy4M3KF9isJBHjHcD0py8LssF0h_wZ0SJxQi2e9Qhh-klhkTmafDv-HOZj5CgxHsyoTY0zP636bjOHf2zhQ1J6J_84F0gdKgYn_CAZ4VNpCYMKQYsLLzmFQpx5wPeysJvfpMmYZIJR00VRJFJM1S3db1YrpViXwunECS3MrckYWXlFVVW5DXeitjAOMgdT-VNlbciusmm0f62flPdij5Lbq1VqpmTiu7D_A-A9VR7_PbHkT9Vi3dUXWDUtv4=",
+    "price": 39800,
+    "rocket": false,
+    "src": "search:구운 피칸 무염"
+   },
+   {
+    "name": "너츠빌 25년 햇 피칸 반태 1kg, 1개, 1kg",
+    "url": "https://link.coupang.com/a/jPksWNY5Ke",
+    "image": "https://ads-partners.coupang.com/image1/BS9NsqxTYdT-TUbVBQwC3dnvhJFzrNRFev5yMSdIcUKgL1or6ZltQ0OUwofsp4AbNpUFEATv-anaEE7OiP--y2Zj7P2K22yNHo49RsUPA03NAFisJq2dfuWev6LqkyikTyhTxZr2WbsSDil4T30repAoGOylvf0u17SzOHKFDKVSt2kKDGMjd1Mkpevn_WM8O6vUdG9J7b-liE2nvJtm9d-TY2BItz895q7_PK0KE7IdNlV7w8guCuCHAxRnDaf4HckY1MqoGrNRbQtKTkY9BCvN-Hfo0oA2neAdNk4_L-akh1zWopxyhsgFXvM03-uYWezmLqBNx1aCLsANV8El4O2KlJ1K50NAWeEQTeIT69DLQgK8MkF8sfRaHTTTwMCp4wVPsCPC9BTRP79ESuDHA_w6fd1RyGiPxJLV5e65mzqC_PlRXY2O_WpaE1ThH4rbpT5XZpBnGaJPniGRhdDD3Y1yl5cQ8KsvxVsidiUUifDVR3bEYqogSk04hPHGLbiJDXrTppaYbZr7hQbmYkPsdfZh9fysvL7yxjsE4Ntixg==",
+    "price": 39900,
+    "rocket": false,
+    "src": "search:피칸 1kg"
+   },
+   {
+    "name": "서래푸드 피칸 1kg",
+    "url": "https://link.coupang.com/a/jPksWTqZEG",
+    "image": "https://ads-partners.coupang.com/image1/k_D2EfxO5XkytpZtk_F1hMcS2s6XWckDEFRUnIFrmzyU06wpmz435BMr4KV8a_GxX-YNPmHNqfp6_BMXvsles-ZZnuBHm86XP-_4WGeE2_x4pQvGBDvhALm9OZDgDB_6OC3iwaCsNcu6CP994bVaf84bWXmbiJhNoNomN4epgnUuDCz2OVb7jQ_UDhPizjVj6MoszwvDdIaxJe4O4yyeossNBf2V7VUUzN6ij9GuieYs4kz8ZtFuH_g_VZ2nuPBThfbWhKX4LMKwr08r2SQ38cdOxW1a3NgauXFZwHQ6AFHCOp0hUhd_lqJ2tpP_IPV7E8MYYXi7rCwC31ZX-o5k-pl66Sf0PY_UTmruXCoNMfiGtPZzkYN8wk1v9FIpe8_6iyMsghn9k2G5p2NyngY5iQzVjbXJWntBMsbHQ4SOacTJcHgIk9tfFisLbfHi0-UQi95qRuXBHIqwWUjtuYTOyV0JOsoMRlgGh8raDTxJ5XUIa6sQJTqyOVaS_ctkqs0qmWokA2EhNx6taCGlB-PGvkaRH0bB4a6LgFA_NIDwHY9Z2geTmaVY",
+    "price": 26100,
+    "rocket": false,
+    "src": "search:피칸 1kg"
+   },
+   {
+    "name": "IF1 피칸반태1kg",
+    "url": "https://link.coupang.com/a/jPksWYlkw8",
+    "image": "https://ads-partners.coupang.com/image1/kXDXeN3ZyyOUldmMkVU7O7uWKQt1PX7FNv4H8pXbjCKYHGOfLF1sJtmJkEa2_w6fT06FB5oSPp_RmVCsFhHFSsMvCOKz13KBJFNTaJCsxcW_T6gZ-o9_aMd-YMuTz2qj1oAY3OCCxfWLKSAYuBx8WCCt0TDdnz33H0Xww3_p_xtRH64safPNcfS56QgZ_eCKf2uhIvVBDEiPvXNyHf3Grps-GIovCpz97W52N9gyAjW3e7fAU4ebxU3xKvm9f__LNW05lar65NZMxQtliYZpD-0cx1kfQLobbOMDW1Rj2B7RYiiQ9gSXaRxHLy6gySFfKAFhIcNGd-ssZj6TPZLmFY00_Y-fftE2buhUP10gwbcbezakrlZA5Jwqoq_tQT0QE62kglBDHGZ1pTdKOYgPulgu3lQuJRnuQx-x-1r8uwr_vyvqpEWyVr41tobZCC_cGX46NhUIGcaii_ZHeefb_nxe18zIPzgAmod7vz5dFZHXkmtoMzdvrUC0f3ATOsu7iFPQqdQnudxX8Klusg8Y28tnOt8yFlGnVAXwl0g6CDmjPI8s2k9uGnFA5uk=",
+    "price": 28000,
+    "rocket": false,
+    "src": "search:피칸 반태 1kg"
+   },
+   {
+    "name": "세척 후 매일아침 구운 볶은 햇 피칸 지퍼팩, 480g, 1개",
+    "url": "https://link.coupang.com/a/jPksW1Tq7o",
+    "image": "https://ads-partners.coupang.com/image1/D3eLQJlPjQ2YRW8hD0oBmtzuY246Y77HGrx-7Tlq4MNuLuLVwoFD-8zwDYphHOxvvTwRA2Wf9dj0wypLLoqUQbYpyyFtvlGXeqBCNyPCFmNTT07bJ449D_nggJ1FsLHNUMPhAr6GCmXfrvfSFBnhnYei4tFg_CqOft3GOBe6SjJVzaQmgLASnEy_biAPEANwoAhstEwNMGk-TUmhI9abld3ffn0FsPptxaRLWVd1cXClP-b024Gclat0kI6QteEDwZ-AlHeoejWQ1ONkeA4jvrx6OHl-zFudI0RaIU8sfLSEG1Y_lwMNXXZgTG90ewLs78PSI8-_eqViuTy0Z0QUDEn-MNNnvGv4rFZKkVVW9L_I0JJV4N6vr1a6WrbKwqSKKioI1lw8durusX74b5uhvuq0lDqra6TGsKbPQxgdIwIN2kusRiH5UF8xHq5IQbg-GsN-Rg-vrlmL9BIXz5DWdzSwhlgBIvPsZwrL1kcPDoHkhqcytJlecSN_W8mcM6idXfwYjhI6H5UP0u36Z1emrBgP5BfPcQB-4sfaTR1rItU=",
+    "price": 28200,
+    "rocket": false,
+    "src": "search:구운 피칸 무염"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "검진 때마다 LDL이 높다면",
+   "피칸, 하루 얼마나"
+  ],
+  "rule": {
+   "queries": [
+    "피칸 반태 1kg"
+   ],
+   "all": [
+    "피칸"
+   ],
+   "any": [
+    "1 ?(kg|KG)|480g|500g"
+   ],
+   "not": "정과|강정|분태|호두|보틀|5개|6개|20개|허니|꿀|시럽|메이플|캐러멜|카라멜|초코|시나몬|코팅|소금|솔트|솔티드|믹스|혼합"
+  }
  }
 }
