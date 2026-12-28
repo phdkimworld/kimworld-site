@@ -862,6 +862,9 @@ check(_thp.short_link(_lk + "a-b").endswith("/p/a-b/?t") and _thp.short_link(_lk
 # 12-20 운영자 "마지막에 용량 스펙 정리하라고": 용량 숫자가 글 앞쪽(연구 답글)에 있어도 결말 기준 요약에 용량 줄이 붙는다
 _bw = _thp.split_link("고르신다면 통 뒷면에서 보세요.\nhttps://health.drkimworld.com/p/knee-oa-walk-afraid-boswellia-worry-story/?x", "인도 105명이 150mg을 하루 2번, 90일 동안 먹었습니다.")
 check("보스웰리아 추출물 150mg 하루 2번" in _bw[0], "Threads 결말 기준 요약: 용량 줄 빠지지 않음")
+check(_thp.dose_part({"k": "용량", "v": "480g 이상(하루 45g)"}, "하루 45g, 30개") == {"k": "하루 양", "v": "45g"} and _thp.dose_part({"k": "연구 하루 양", "v": "0.5~6g 가운데 3g(1000mg 세 알)"}, "하루 3g, 1000mg 세 알")["v"] == "3g(1000mg 세 알)"
+      and _thp.dose_part({"k": "연구 하루 양", "v": "하루 10g쯤(227g 이상이면 3주)"}, "하루 10g")["v"] == "10g쯤" and _thp.dose_part({"k": "연구 하루 양", "v": "5g 안팎"}, "하루 3g") is None,
+      "Threads 결말 기준 요약: 본문에 없는 숫자만 빼고 하루 양은 남김")
 _pl = []; _sv = (_thp.pub, _thp.pub_retry, _thp.url_ok)
 _thp.pub = lambda p, **k: _pl.append(k.get("image")) or "1"; _thp.pub_retry = lambda p, **k: _pl.append("글만") or "2"; _thp.url_ok = lambda *a, **k: True
 _im = "static/social/health/link-bp-home-high-arm-size-cuff-story.png"

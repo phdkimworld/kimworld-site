@@ -171,6 +171,19 @@ def crit_ok(c, story):
     return all(n in story for n in re.findall(r"\d+(?:\.\d+)?", c.get("v", "")))
 
 
+def dose_part(c, story):
+    """12-28 독립 검토: 피칸 '480g 이상(하루 45g)'·차전자피·치아씨드·타우린 글에서 봉지 크기나 연구 범위 숫자가 본문에 없다고 용량 줄이 통째로 빠졌다
+    ('용량'에는 '양' 글자도 없었다). → 숫자가 모두 본문에 있는 조각을 찾아 그 하루 양만 남긴다: 쉼표 앞 → '가운데' 뒤(권하는 양) → 괄호 밖 → 괄호 안."""
+    v = c["v"].strip()
+    tail = v.split("가운데", 1)[1].strip() if "가운데" in v else ""
+    inner = re.search(r"\(([^()]*)\)", v)
+    out = lambda x: re.sub(r"\([^()]*\)", "", x).strip()
+    for p in (v.split(",")[0].strip(), tail, out(tail), out(v), inner.group(1).strip() if inner else ""):
+        if p.count("(") == p.count(")") and re.search(r"\d", p) and crit_ok(dict(c, v=p), story):
+            return dict(c, k="하루 양", v=p[2:].strip()) if p.startswith("하루") else dict(c, v=p)
+    return None
+
+
 def crit_link(link, story=None):
     """12-03 운영자 "쓰레드 마지막 링크 타래에도 마지막에 기준을 요약하고. 찾아보기 어려운 분들을 위해서 이 페이지에 해당 제품들을 모아놨다고 하 아예".
     12-03 운영자 "링크가 있는 포스트가 길어지면 접는거 같아"(오메가3 짧은 링크 글은 타래로 이어짐, 글루타치온 긴 링크 글은 댓글로 접힘):
@@ -190,8 +203,8 @@ def crit_link(link, story=None):
             continue
         if crit_ok(c, story):
             crit.append(c)
-        elif "양" in c["k"] and crit_ok(dict(c, v=c["v"].split(",")[0].strip()), story):
-            crit.append(dict(c, v=c["v"].split(",")[0].strip()))
+        elif re.search("양|용량", c["k"]):
+            crit += [x for x in [dose_part(c, story)] if x]
     summ = ("이 글의 기준을 정리하면 이렇습니다.\n" + "\n".join(f"· {c['k']}: {c['v']}" for c in crit[:4])) if crit else ""
     extra = "\n".join(l for l in link.split("\n") if "쿠팡 파트너스" in l)
     # 12-03 운영자 "저기는 딱 저 길이로": 타래로 잘 이어졌던 오메가3 링크 글('이 글에서 말씀드린 기준에 맞는 제품만 모아 둔 곳입니다: 주소')과 같은 한 줄 길이
