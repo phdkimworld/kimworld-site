@@ -32385,5 +32385,82 @@
    ],
    "not": "클로렐라|614856|혈중지질|체중 감량|해독|면역력|추출물|2개|3개|720정|60정|300정|뉴트렉스|키즈"
   }
+ },
+ "tg-and-glucose-high-taurine-how-much-1024-story": {
+  "title": "한 알에 1000mg 든 타우린",
+  "point": "타우린이 한 알에 1000mg 들었다고 제품명에 적힌 것입니다. 하루 세 알이면 3g입니다. 카페인이나 당이 섞이지 않았는지는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "타우린",
+    "rx": "타우린"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "0.5~6g 가운데 3g(1000mg 세 알)",
+    "rx": "(?<![\\d,])1,?000 ?mg"
+   }
+  ],
+  "note": "혈압약이나 당뇨약을 드시거나 콩팥병, 심장병이 있으면 의사·약사와 먼저 상의하세요. 드시던 약은 끊지 마세요. 중성지방이 500mg/dL 이상이거나 공복혈당이 126mg/dL 이상이면 먼저 진료를 받으세요. 식은땀이 나고 손이 떨리면 혈당을 재고, 낮거나 잴 수 없으면 당이 든 음료를 반 컵 드세요. 의식이 흐려지면 아무것도 먹이지 말고 119에 전화하세요.",
+  "items": [
+   {
+    "name": "프리마포스 타우린 1000mg 캡슐, 1개, 180정",
+    "url": "https://link.coupang.com/a/jQsamAS3si",
+    "image": "https://ads-partners.coupang.com/image1/D41N_GYCr1v2r_JfD37VIm1ihANuF6bL2qJskJBw1UH5K0XosbKKtfyQFMcEPfWJWSmW-im6grmmBKUiLxzLo8hexICMvEXLnUPW_gR2YGXToDUCkuDbe90rUmCsuckmRrRqY-KtcmhOO9IDKcm1JqUAPTBt61di4hICswKkYrXY0xubLu7hiS-5PZFlEsBqyV0pV-rvwP-FPz6Ilirz4AetM1aXU5AsDOJk6wh_GzGILYRdWoYCv3uzON5gdgfJuaKTl2-N9G2Lq12aQKa0RR8i3R7Uj4pSdbVhBqpsSift03LtO-ePCJzZNzT33hPNM6pR58k_p1MnfMuZL7wIiq9TRsk5U-Z_Gb1-_NULheDFeu9o8OYNJrjv2MEuHdslrxpLEjFK4t9JUnqPDolaO8vQQFUk22WfHqUoikuHIr5Ji1DEf_M4yGS7VJd_zyUWXSd_AofVJBe3DqJVLLYTv7acKX1JuXQyNi6XiybaaxGDrHHTvvVpu6p8MFarrYp2YLkBieRs3z0pJvXrYttSytUCv-5Q5mBq_ex_fZjRxoa6uOP1BUfy3fGWjqH1QSSQimfTFBIM37VoMRx5sJrqGWbgwkrxcG5A3XRagQ==",
+    "price": 21000,
+    "rocket": false,
+    "src": "search:타우린 1000mg"
+   },
+   {
+    "name": "소스내츄럴스 타우린 1000mg 캡슐",
+    "url": "https://link.coupang.com/a/jQsamFXvWK",
+    "image": "https://ads-partners.coupang.com/image1/6Y-aoRH5SNB9vbQ46cq_ZhqCIQA2o9fkYUoMdOaQA9nO77S6vx0l2aflPnpsfrWbiRVJ60msykd_689-k2TLm_2SSudpIlixHxk47ldHwqIo7U2AP0XjTvV-xX4Skjn1ixv9b1_biH2XRRoiPrYkpTux5r9UAOukpHYx_PLY86ZepN65LMBUBU92YlLbABcst7MXDkrIN4jtX_91k2BeZeH3xhS6VI4ITQ7UzRbV8r0yin4kRyUvrb55GB8dwbNcuPPl5JqqfcnHq7jroyFhXRNChYUbL6hf7PrLRCd7_h_oPxyC8VoaFGEu5TijFxC8KVxyK6QA2GoU07yRQ7B8GXDVzK9OCMPfISDY93QBCBF0uniu189HF_DXunNA8kn4TAobGcBVr3kJxyFuq-n335NwmG40N9M-QhWTBp4y-88NNZuS5qMaqp_oMVSTJeeJ1MXIEimf5vWSRxCvW0bhZ4snoJP3n6cF9kzYf_njrBRE_MKpuOPb4hXeOXmtOm-_9MiXouga6E7Au-YIYDKC0jTYpkvx6u8dz8siHm4xZDmXTjmAUi5TPC9IVhIPKkrfmXBRso95B_3SM4-M0AlrKZyqFCOUj4JT2swglFi70OWjM7030Rh6fmk=",
+    "price": 25060,
+    "rocket": false,
+    "src": "search:타우린 1000mg 캡슐"
+   },
+   {
+    "name": "마이라이프 내추럴스 L-타우린 1000mg",
+    "url": "https://link.coupang.com/a/jQsamMFhTw",
+    "image": "https://ads-partners.coupang.com/image1/dt9w06MN8ZLT02-WdkS47OeFdu-aMhW4T3ypaSlAVCYufGqw24kY5CLWhHNbSE4a57pSjGhoaZUumHru6Q4uSZicdf6YEwsVe8ywVPpHTVHbgNrmOnwTPEZ6W1E3CM1YMCvLgUK_Kv6XJncgm40Eb-L6r0jI83rIdMMfM-OFCPLqMUmh5Qv0kz-fypdau60pN7ISp-NIu8klIx0OfE1uhd6P15UZ_vuNveTUKBXyUgeYuU6izaZTNIeN5489EBHA-zNGD-XSNhFaf7GYoYqcAsYiHfReHz6toajoKzkAxAmnaVSYHgOIgTKRzmgaKxeew-kMftfASc5S9ruX7ycoHYUMnnQITV9G-nIT4fLkxBxXGm0CkWQ4EaYWQDB2G5A0zhL4xyqm5JUD1mfaE9uKUkTuSjY-v8ejqH37EpF4CkLQ8ZrT-5InwcnOgc2QAdBVOkdQ__z-rfpdlKJ5Gj53LPcyp-lRWCVG0WZQQmZFw0rdehmjNsTQAzNaTdEbbILBKnSZFKrXFW361UfRZnP-6dDRJiwTv3asFlE3Abnn4x0TlTWVEysj0kL5_to36CLP-EYRTOMtXAblr4T4KKiTcu3qwWcvIq-l93vTkJcmvLCkT2oZKcnX",
+    "price": 21800,
+    "rocket": false,
+    "src": "search:타우린 1000mg 캡슐"
+   },
+   {
+    "name": "라이프익스텐션 타우린 1000mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/jQsamRlMZ2",
+    "image": "https://ads-partners.coupang.com/image1/VBjrodNIihDUZjlAVKfD1frL-cNtGVXG9-Po9lVzytaZDWao57byMNYZE8wpsyRqYY0TLHe4bJNrIj3GDlDe-E-5gFGeFOyQpnstRE-SyjEGxgx8TQADDLBpHgMEpDP-uI65RwXKRhbd10LBMjZdCHZU5YnkIxQj6ce_nhjjluAi_PC1BsJqQl4d8UCSp5YRceeI1TWb6WIg7UwMAEtcoZj6Yl2HuxdPK0tdNMAy9hjzmLh1conaouYKripTIVTp_QNx-DJRK1TrLdPhFkB-At7N-hbzGfDFNrZ5qIexfTvFGrkBFlL9lwr71ax3s4ZQU14LKQnaX2gAabrtXQX-stzHHYi6yzKn0WmOrI6pFXrTr6jkQ8o0NKh_0m8Ek7kyr4iDHviz9JeOHEwGJUlo_MkiEdrd-Ky0-kCEXShws4S3NJmZ3DShQ5UX-G-JzBUq4sMhxjsHSvw18AbEbnwFjEaeug8_DgJ-C5mpagqRNTVEYqxujv-TuvBUfvxBG5tccssHKQzAuN7WWBAFgoxyNUgczNHW_9p78JfnPHFvmBYIvx19nJXzltlqhLmH2M1VzahiaW9lK8hOMSEbpCUFukm8GkY2zSvJ9KZBSGilzAgR3f8R3EYI_A==",
+    "price": 13410,
+    "rocket": false,
+    "src": "search:타우린 1000mg"
+   },
+   {
+    "name": "나우푸드 더블 스트렝스 타우린 1000mg 베지 캡슐",
+    "url": "https://link.coupang.com/a/jQsamWHQCy",
+    "image": "https://ads-partners.coupang.com/image1/E1dfkIbat-ilbcyZEzUXPqQKVe7q-rI-qIihoFBaqTPwqWvnSNCl0CwlIc7Gh1ioSYXHp6nEAMx1FwlRVQtfM7Zp-9afNEMtUw_YSFPv4WXGxI_ABdwwGSo8_XaYhZB54KNnkSTUYkP97zQwb_nIA78w9JttuRGSuLzCYo0CZCqZ5_qPACHqReosqcIZB8NthT-PoA3NZp_QbVu-N_B9D_ptagKO4gC9Ggi9qwal0XK8MPBrAd7S_7huMiW6drpxGS7_HZomFKi3m52cgobmXqjCTGGbnx_Q4Yj4LlIioO7AhUVsY1pS9bCyLxudTJeQmtKpxh31bHrL36AjNo9BHopzeQUfsA7x_5Am1qN54TKWru49MLxQlmDSUBEf3d6gApyiPFnwL3FRrSBdQoRLAfEhbBs4WJM_h5t21vcm12waaXwqV9EBFVu9M00mju30sFYDP4949j3mvd7t3amAzOH8yEfrZAMrmmA5rS4RX3LW1gn0zDjw3AQw5cRS7JwvRT5ilxPhsbMEbvY86aAu9GS4adrn_OaAqlUuKWHS6Hfmsdxsjw-FxIeWrCCDi7S4Uupjc9lLvEGl9m1utFFiRXzShvYdnlYr9ui3PLY0WDMEkzBuf6lr",
+    "price": 21320,
+    "rocket": false,
+    "src": "search:타우린 1000mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "중성지방이 높다면",
+   "타우린 하루 3g"
+  ],
+  "rule": {
+   "queries": [
+    "타우린 1000mg"
+   ],
+   "all": [
+    "타우린"
+   ],
+   "any": [
+    "(?<![\\d,])1,?000 ?mg"
+   ],
+   "not": "아르기닌|비타민|마그네슘|파우더|스틱|음료|구매 ?대행|미국빠른직구|2개|3개|250정|소스네츄럴스|120g|360정|100베지캡슐|퓨어인"
+  }
  }
 }
