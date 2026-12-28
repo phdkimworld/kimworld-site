@@ -32300,5 +32300,90 @@
     "비타민D3 1000IU"
    ]
   }
+ },
+ "weight-up-ldl-high-spirulina-how-much-1035-story": {
+  "title": "한 알에 500mg이나 1000mg 든 스피루리나",
+  "point": "스피루리나가 한 알에 500mg 또는 1000mg 들었다고 제품명에 적힌 것입니다. 1000mg은 하루 두 알, 500mg은 하루 네 알이면 2g입니다. 중금속 검사 표시는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "스피루리나",
+    "rx": "스피루리나"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "2g(1000mg 두 알·500mg 네 알)",
+    "rx": "(?<![\\d,])(500|1,?000) ?mg"
+   }
+  ],
+  "note": "루푸스 같은 자가면역질환이나 페닐케톤뇨증이 있으면 드시지 마세요. 와파린이나 면역억제제를 드시거나 통풍이 있으면 의사·약사와 먼저 상의하세요. 두드러기가 나면 그만 드시고, 숨이 차거나 입술이 부으면 바로 119에 전화하세요. 콜레스테롤약은 끊지 말고 그대로 드세요. LDL이 160mg/dL 이상이거나 당뇨, 심장병이 있으면 먼저 진료를 받으세요.",
+  "items": [
+   {
+    "name": "[샌더슨] non-GMO 하와이안 스피루리나 1000mg 90정, 90정, 1개",
+    "url": "https://link.coupang.com/a/jQjfgkO2hw",
+    "image": "https://ads-partners.coupang.com/image1/H1cXCKbmt5e8IvW9HyspVJIhDxqwg1-4pbLP56RBGt1Ol4PycF7cz50Mf7iGjVDgDAsTuxQ4jUYIUks9k-H1IgnhpbNmSIseND1h7si8K_vbEogHMwHDGdh6fwwV8FLl9vcdW7RUOvkW5snXyTFGagviTD57XANuZNw-yswmK8CtJqUkIiWEys8_Fh4L7YvtAaoXep_reAC5LPXGqy_an9TPjfpxa3sJzGMwFHdiM_fyPhsnWcTPwzGLODGQWQq0lHqxSjeBvzHxshr2_qNgJV5xxhYo8Fb_9DzwLsgx3yxOmAREeqrvujlVy5XIyT29w8Lmw4J8Tx8mZzIs5fyUZiMy9DHOMwGQQenr2PdZLRR0UTiW06mrvsN3DL4FlOT5uWb4rGmBcVw8B2pq60xkghuu1iBy1Ymb-UXzCXBsYzYpQZ7umR8HuMzjzmGM8M1PmmwG3jOWwiMq7h_CvGL3mzzcqyuB6ZGFoggSatnIZzJb90Oi9jWp1LME5z3ByvVSkpIRpq5dnOc2v6qW0FIL_NnNBqfosYtrjw7R6yyEBA==",
+    "price": 19800,
+    "rocket": false,
+    "src": "search:스피루리나 1000mg"
+   },
+   {
+    "name": "나우푸드 스피루리나 1000mg 타블렛, 120정, 1개",
+    "url": "https://link.coupang.com/a/jQjfgrFJfM",
+    "image": "https://ads-partners.coupang.com/image1/gwXnumdGR5ovm11pgyroO-vvTUb6wj4fsPdXZorbM0wWyfk2zw4AbmgAyqdd5Ed_iLMAFReQgo_OKXQqYOBQTOt6hgw5wY7trN-l_FeQED4H7hsBffSymsZojD04QkO5z4AgHyrX4PajVTqhnJGtqanuUNKu5JSYHnS-cPoj_xKkrMxNPUYss2Q0NpwP_Gbt1TQDFsB3pB9zd_QHIi4tpIdrUQcOpOzB4g5l70lCet-n6DQ6nwqFNmM1gb6CXE7TCOOpAC0l9aL9By4vYSDzcKMVX7w_6p9-3ZDzWfhnuKVrWyDpSLGOAYmllbxBHkjvrW65md34eNZauglwHabIGltrwjfFtiZh168mx0WIOtCr0jfvs0xOx2elZ_RDDYXroryhQKdrGaNP3TKzhvAJBdknF0uLS6VxfeR5-QHmiYYjIwgX2RUpmqKxPnDkqM8LLpA_hTZZWlu5VtCx9i8lqL2NB6jZUfPlxu9lltVh_33bfBUBAvcG4mt3m1XtjwBVJIk0bhZzeAhUueOTSalq1lH7NAbTFtUl9RlC",
+    "price": 15730,
+    "rocket": false,
+    "src": "search:스피루리나 500mg 정"
+   },
+   {
+    "name": "트루블루 스피루리나 500mg 500캡슐",
+    "url": "https://link.coupang.com/a/jQjfgxSAgu",
+    "image": "https://ads-partners.coupang.com/image1/5geBq_BJe6vbkaNz5sFY7F1X0_MtuT1zzLRqWPcKqcJ9XLZX0goFmkzAEAmCttdiAQKBUqoCkid0YDkimYXPgT6bxug9aJOCkuYumvWS15Ag2jvL-t9Gl9vG1kxJk4s9smWWXX6TUbbtDj6Q9HXHFw41J0MGsSV7HRnmkRuqcy3b7DNPgjgGLNLgyKnHI2CyiYZvZimghVIqVF8EeO2EMLyY8r4vCQ0pQbARA6w0Grtgupuse3erveKhQbHrFtKfsfKVVTu0NtVoCqTcqSS3cppeHyGMH9qksWB0FX8vhUOGkAsRzlK8jd_BKvJ-fcQJYICao9A-z7duM3oT4TNBKtKCEZ3YGL6d8DuM6aJgR3Wpzw_ennXZwbNFfwA4MkGRW4ftDHesbnFLqAyuS2vEg5AS5GWPoTSPGCWlOP_eJ7KFDtPztmjqwU4sMEnKgKS9Z3TPChrSXZfKqE3jdHEag8M_4u7Iyo8AzvnLSp87h4Qj1U1_MPw4i_GCAvwW-QV_SW5k8h8lWkiNj8DaHLEUWdqcu_RxpqxzJHlGm3bYNPsI-4dRMGRivs45jA==",
+    "price": 46090,
+    "rocket": false,
+    "src": "search:스피루리나 500mg 정"
+   },
+   {
+    "name": "나우푸드 스피루리나 500mg 타블렛 글루텐 프리 비건",
+    "url": "https://link.coupang.com/a/jQjfgDJyO4",
+    "image": "https://ads-partners.coupang.com/image1/rQV-Cli038KRiWtIrc4MiC9qN7Vy7E0NUHxQvKTCNzUQBF9M9P3b8iI7KverD6lGUwDk8Q3wiDzjTVwg5rTQjUv0SxKWcr71-vGJMJih2l93h1MNMtNqRksDtwgJVm1STMwUeXQCn0rtYJnVJuPPbKzVq0wfLXRsIELwFPqlFFOvYgtjalQgI-nxlAKMbPek7X6vrUk_QErDmv2kJMWCSh3PzTR6DF1fFuQzavCnt0k_4aGg8gOraFNUNFAFaNtd5FBED32RKkcvpkfcG1vvLTtX4yD4KARxn8eE9vA8U45sUFOv_VTjMzkBMsZB2gxVducu2hX3qxpiS-_Sv_lBnUueFRWG9ybO3EfqpykqWCPhO0Ds3VKCagiCV71bSZ56ZwqUS-mHl5M_U8H1ZIVwmk965mQE3C8TaEWSUwy07dc9-GPDSYG7yjZI0aLNrYge5H9ZuN4OGVEwGhRMfhV51VDpc4R8NMCWe38gsrF2mjpVz3NR6dKK7pAlc5G8rkDGHPUZRw-eElD2NjDov8BJGej5uXjbTxLHpku1sULUhR84ptwq4Ta642fx",
+    "price": 9060,
+    "rocket": false,
+    "src": "search:스피루리나 500mg"
+   },
+   {
+    "name": "뉴트리코스트 오가닉 스피루리나 500mg 240캡슐",
+    "url": "https://link.coupang.com/a/jQjfgHUn6G",
+    "image": "https://ads-partners.coupang.com/image1/46TRKelZODzb3MZX4-Rj0d4PZdBpasrdXomF_4DFxJeOf5Ajzq1Jp_O4dDTmHjtsmO4iUpkjOPxEDRrCP6InJhciFk8CLBfwIjHJ2FHZuIIs9sPY4dPCwIoxwtliVz7E7CWcWaRFCDXsq7JA_xQGPZwCPJiaEhIzI5g9RLilZhC4ATQV32ivAj7QS53tsjGqAO5eWh5wE0jAXLdp9a7noRhLHM1OXb7pyG8eYVUUshAGMe-jBXt6GCIStZNSGpsqra1ZIbGmZIdghSAJFjb9Km_8FVZ3rcOwW9VFNWkZ4nonbl5DQc-U4hncJe6xgL3450_8gxZRPPI_PCMbaIUgQyNL_WWwHxDYKDA_ToJxS3UySNZt-kAg2pzxSxh-OcBFrbG5EGMjQstMUdLflS7vNDPY-FwHWqGiBaUgCU_re070Izp8b3ZJxr-Ox_mr6EPrRwrkJzpcCCwYz6DAH_MzH8qanQyjQbkSG5KZg8pmDotaCoCmK6iaAQlEthaXqnCT1owZiKK4O1D9z6Q8jkX_YYTYVun8iWCBBI1p1pnI-qVYI6YqFpN8HQPSSw==",
+    "price": 28400,
+    "rocket": false,
+    "src": "search:스피루리나 정"
+   },
+   {
+    "name": "캘리포니아 골드 뉴트리션 스피루리나 500mg 240정 프로틴 단백질 비건 식이섬유 탄수화물 Iron 비타민A 베타카로틴 철 나트륨 Sodium Protein 해조류 업록소, 1개",
+    "url": "https://link.coupang.com/a/jQjfgNuwp2",
+    "image": "https://ads-partners.coupang.com/image1/YvkRRxaNJ9YYRWrgYiKAENAh975h9QxRjoqWpPnvy_rRgLe9hdSliwx3W-1a5tmQyswFGGjcyA76LLH-CcKSGiL0uFINTWJurfTrUtjPSs1EmMHsLOmBwuEqTLm3Q-fxF-j9fhORAFrSmBV5qj86FAOk6Wb9FucqHh3PYyR2v1UeenrHg8FlzLEqmGoRMwD8XNNROGNuDfOpr1N4YjCQ-2ldIz4oPL4hixUmNuI1uCnh-Za-f1DLtphByLeR41N8ziXcz0TOtuxQixjRRHOwkXALqgy87x6CEdNWvWRkLIkRIQJSlOrqYJDUq4EFBb3teLJvESGchwZSJ_jbAdKvWwkg_TWTkU4hCABK2qOSpRlBuHt7XjwtokQaeewR5L1uYf2NsSjxKdBe16Qh9qx1M-kA6zO2xHg142EUyvAypT64RL89i4BYwZvvDBbxT40WOAReg1Nl-mKTpiCCamlbZzawfTVtgIH_iyJnMiOpYoZw1cU9cRU1kjkwvPBoKajyT0llR17Z1lQ3IceCHekZAFiSgGmY3D3-i9XCItt52w==",
+    "price": 29600,
+    "rocket": false,
+    "src": "search:스피루리나 500mg 정"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "LDL이 높아졌다면",
+   "스피루리나 하루 2g"
+  ],
+  "rule": {
+   "queries": [
+    "스피루리나 1000mg"
+   ],
+   "all": [
+    "스피루리나"
+   ],
+   "any": [
+    "(?<![\\d,])(500|1,?000) ?mg"
+   ],
+   "not": "클로렐라|614856|혈중지질|체중 감량|해독|면역력|추출물|2개|3개|720정|60정|300정|뉴트렉스|키즈"
+  }
  }
 }
