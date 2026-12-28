@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T05:37+00:00",
+ "at": "2026-12-28T05:48+00:00",
  "posts": [
   {
    "id": "18103100372451123",
@@ -559,7 +559,7 @@
    "id": "18108814565322540",
    "at": "2026-12-01T23:47",
    "hook": "영양제 뒷면을 논문 숫자로 읽어 드리는 김박사 건강월드입니다.",
-   "views": 1291,
+   "views": 1293,
    "likes": 32,
    "replies": 24,
    "reposts": 10,
@@ -567,7 +567,7 @@
    "shares": 0,
    "slug": "pinned-topic-request",
    "their_replies": 22,
-   "score": 3091
+   "score": 3093
   },
   {
    "id": "17957251212344960",
@@ -1065,7 +1065,7 @@
    "id": "17997703284079163",
    "at": "2026-12-27T22:50",
    "hook": "저녁을 적게 먹어도 아침 혈당이 높게 나오는 분들 있으실 겁니다.",
-   "views": 760,
+   "views": 761,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -1073,7 +1073,7 @@
    "shares": 0,
    "slug": "morning-glucose-light-dinner-psyllium-395-story",
    "their_replies": 0,
-   "score": 760,
+   "score": 761,
    "views_1h": 600,
    "views_1h_age": 0.8,
    "views_3h": 708,
@@ -1711,7 +1711,7 @@
    "id": "18103139456204108",
    "at": "2026-12-27T12:50",
    "hook": "무릎 관절염이라 움직이면 더 닳을까 겁나는 분들 있으실 겁니다.",
-   "views": 453,
+   "views": 455,
    "likes": 0,
    "replies": 4,
    "reposts": 1,
@@ -1719,7 +1719,7 @@
    "shares": 0,
    "slug": "knee-oa-afraid-wear-bike-724-story",
    "their_replies": 0,
-   "score": 503,
+   "score": 505,
    "views_1h": 190,
    "views_1h_age": 1.0,
    "views_3h": 236,
@@ -2036,6 +2036,24 @@
    "views_24h_age": 29.5
   },
   {
+   "id": "17926162968515956",
+   "at": "2026-12-28T02:50",
+   "hook": "단 음식을 끊었는데도 공복혈당이 그대로인 분들 있으실 겁니다.",
+   "views": 325,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "slug": "no-sweets-glucose-still-high-coq10-3422-story",
+   "their_replies": 0,
+   "score": 325,
+   "views_1h": 230,
+   "views_1h_age": 1.0,
+   "views_3h": 319,
+   "views_3h_age": 2.6
+  },
+  {
    "id": "18106106090429401",
    "at": "2026-12-16T17:50",
    "hook": "단백질은 운동 직후나 자기 전에 먹어야 근육으로 간다고 알려져 있습니다.",
@@ -2090,24 +2108,6 @@
    "score": 324,
    "views_24h": 310,
    "views_24h_age": 31.5
-  },
-  {
-   "id": "17926162968515956",
-   "at": "2026-12-28T02:50",
-   "hook": "단 음식을 끊었는데도 공복혈당이 그대로인 분들 있으실 겁니다.",
-   "views": 319,
-   "likes": 0,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "slug": "no-sweets-glucose-still-high-coq10-3422-story",
-   "their_replies": 0,
-   "score": 319,
-   "views_1h": 230,
-   "views_1h_age": 1.0,
-   "views_3h": 319,
-   "views_3h_age": 2.6
   },
   {
    "id": "18121444058023685",
