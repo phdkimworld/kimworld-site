@@ -32228,5 +32228,74 @@
     "비타민B12 1000mcg"
    ]
   }
+ },
+ "vitd-low-checkup-how-many-iu-163-story": {
+  "title": "한 알에 600~1000IU 든 비타민D3",
+  "point": "비타민D3가 600IU부터 1000IU까지 들었다고 제품명에 적힌 것입니다. 하루 한 알 기준입니다. 25㎍은 1000IU와 같습니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "성분",
+    "v": "비타민D3",
+    "rx": "(비타민 ?D-?3|D-?3)"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "800IU 안팎(600~1000IU)",
+    "rx": "(?<![\\d,])(600|800|1,?000) ?IU"
+   }
+  ],
+  "note": "종합비타민이나 칼슘제에 든 비타민D도 더해서, 의사가 따로 정해 주지 않았다면 하루 4000IU를 넘기지 마세요. 핏속 칼슘이 너무 높아질 수 있습니다. 콩팥이 안 좋거나 콩팥에 돌이 생긴 적이 있거나 핏속 칼슘이 높거나 심장약, 이뇨제를 드시면 의사·약사와 먼저 상의하세요. 메스껍고 목이 자꾸 마르고 소변이 잦아지면 그만 드시고 진료를 받으세요. 수치가 10ng/mL 아래거나 이미 이만큼 먹는데도 부족하면 먼저 진료를 받으세요.",
+  "items": [
+   {
+    "name": "솔가 내추럴 비타민 D3 콜레칼시페놀 600 IU 베지터블 캡슐",
+    "url": "https://link.coupang.com/a/jQabwmM6PA",
+    "image": "https://ads-partners.coupang.com/image1/sutbr5FQpdnmiGNCssS0eWpO0q_E4l9nPyZ-liq80d1yfheler_iB-ZZzzRCFGo8V0WJuJfNQD8reAQW35fo8nJhIaqiSr8ftaQ-uyOoCDzx3d65ZzRj9AbK-yeHhOrJNUHxzP37SIPjcr6Sv5VtQKGf0diV8NaW7kALo_FcDYgaYv9JEv2iW-JPJPJiGv4g95N1x52YlwMxNUbjVJyXlFI-lMTokIGBYPY_KL6Ltpd2EBn9O0ayIhfK6CWrXYnPq3s9ZzpFaoqpimvJCgcTYRuhpNCTpkqB1UmtgFKrDWEdspi8KgzXVvl0QZVFTez4lQSUrDAZR_Uyn8EZzp2Yy7hI6i-UfA122TGc6qfWzQfDx6mpgGqNP2FJzfOo4w9qNQ_xypXTlHgRf3IbR2Tx7CKhIZwrmQH0Bu-DboPQVFT5ePOwcH9tGy6bZWIiihgc233Tq1Eh9AcrsXlS-WyAfsEylydsriuKcFesWoNWDQWJv0EhqUYVG03nOLyUVb9xBIRle7mAgMCHRTkLI0Fe5GN6is3s4WSApZmZTSV_iW2zscQ3fJZXpTA8yfaOVh9va8enTdxKTkuPNhJwArkOpHjw4vpDWV3QumvSSoeQ0oQ9D6ya",
+    "price": 12800,
+    "rocket": false,
+    "src": "search:비타민D 800IU"
+   },
+   {
+    "name": "스완슨 고효능 비타민 D-3 1000IU 25mcg 캡슐, 1개, 60정",
+    "url": "https://link.coupang.com/a/jQabwrOJvo",
+    "image": "https://ads-partners.coupang.com/image1/EurT8yv7GmsM2Ql6EqgxtQUS1WEHT_oQsG6TKT5co8B1aZRUYFmb9KaKJEFZPQF4kH6shA8SxliCbY9esAhCdUHnvdo-EVRhDqS3ChbRM0NflxuBtNQqjshTcb6zlNDmUiNwsNjdYuS3E8Vi0G5WqkxlO9Qni5Y-DGwN0ZpU60r9XbUjFxvYHEAew-RbXZt44uFYB0nYATMCiGjtpruP5ty3o6J4O7nUD26EotLw2U45cQov9dwad8dHGGvLfiZAJYFE21jANoo4fw8riaG9lcPOdaTXoCEQUCe59mZEbnaCIyc7uL_EeNSiSvBbJfZXyXU8agzI4dj6y9Sls8spyOaykTjED_j19Z6MdiivfvZRXSlAGv7p8tHrmpb7CThfHWQcpT3lfBNfVe3jD6OAUPFrIBaUydNPnZ7K3twjPEbWo4hIZdOJAbEoTnx71bBhVb6q_TCxiCzlDakfvDeyJ9cYghkNX87k5Cq-Gy_QEVogM4TWCT2pehjxv84zxBcZf1d9MiWt386vdikcbs6kPmkM",
+    "price": 8650,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "신바이오 비건 비타민 D3 800 IU 30개입",
+    "url": "https://link.coupang.com/a/jQabww9Axo",
+    "image": "https://ads-partners.coupang.com/image1/D3MTJgRbif-TqvDeDygJmpjDzseYLKZFlP43eoDlZ_qK6M03BZhXhsqEHaaGNBKIyLs_ORgOzBgy9UCgwD7t_MWMWRXLM6i6efrkxOhejg8lKVKRJcJ8qn0iIERdnvq9FGF5S1C2ksOagxR-UDKYeCeQXs7xoAG-jW-aEm6KFOXGFzNRgk7vJ7DexPUZiY5osXhjJCyiSH2f4BGw0MFdoI9FzNOAlX0IRGwJe-MhfRHkoWx3dH7ElulHd8fuLEOkC1WY53jP89Vopk2kqQJ6HLhugIbDOiSz9EoUASwQLC3Q4Q0g9ZBM1laSkZr-EzjE91tn33hwqHO5-4vxBG4lYHhKEFc6pgD-hpZB-KCbHY5mqxYh0kbWM3SVsMUeh-wTeZA9KEX5DveHMfmHYK9sMAD0yxapor_WHxm_-lTrooO8kB5ukwPssRxi3r9dmNP90MYNovsd4NMo6beuvoLe_30p5RGp1OkhE1775Y8B_9JAybcKdm46PmR0AxE1B2uUt4c5Vf390lcQuyxRkNSf_brTD1m1iE0Uq9AcbqTsMheBwJ6mHG7x6Q==",
+    "price": 45900,
+    "rocket": false,
+    "src": "search:비타민D3 800IU"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/a/jQabwDD2Ga",
+    "image": "https://ads-partners.coupang.com/image1/jbfO2guQaNcvEvypjUsev9opYjm6wl45CWdcKDCvKZsiGi9R3vVRUO6UkB_9MBrEYOwHX2lnHVKlu5dgYmXL6VjhDHjuMYMADM_JVHkSEqT02PvNeTbLk-mAYo8x30hJEPpyQdneengU5QZy9WVa94c95hraJI9ib18jLPq256W36BuNVcBLM2OwMO1XlGFnGBbLEed9O14s16xh4UOcvmpd2lVdutXYXQa15NOMUXNzf59JPYo_YshaB0H3GcmIY6GuloY4Nqla6eLBfsUkWTrzK54Z5U12J08nlglIgEDgPDOKjUTXafUGkLx9-aNHVLb16eJ6fI7XY4N_DF3JORr0wQXLE6xsL-bNXcEIgC8nf3gASDtmPyEphTNd1TCrZWg0VNmZX0WRPmK9cKq-QfJYw6bAPtBdjvcTTDGX4GzrR-FySHjvV-nCTMiDr5S3d-N7jioeKNuihBrrXT9_aiOlm3lhEJn-Kg8oQqA1nRbilSWREmsqAclDIsueDMH2sWPFJ76PbCkQf2GDExCZpsgnGic6AZwEmiH_ZPpDC3Olr6CTXYLZAg_o2M-ATwdjrDFSrhyrX5_D7Jgh2EIMHBO_bDpVa7T6hWJKEGnJDDk=",
+    "price": 12830,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "비타민D가 부족하다면",
+   "하루 600~1000IU"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 1000IU"
+   ],
+   "all": [
+    "D-?3"
+   ],
+   "any": [
+    "(?<![\\d,])(600|800|1,?000) ?IU"
+   ],
+   "not": "K-?2|MK-?7|칼슘|마그네슘|아연|오메가|키즈|어린이|베이비|60캡슐|DHA|Pure Encap|리퀴드|액상|드롭|스프레이|스완슨 비타민 D-3 1000 IU"
+  }
  }
 }
