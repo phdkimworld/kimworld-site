@@ -32550,5 +32550,74 @@
    ],
    "not": "콜린|엽산|40:1|레시틴|사프란|GABA|타우린|카이로|2개|3개|X 3병|360회분|500mg 캡슐$"
   }
+ },
+ "a1c-stuck-worry-chromium-200-twice-509-story": {
+  "title": "양이 적힌 크롬 피콜리네이트",
+  "point": "크롬 피콜리네이트이고 한 알에 200㎍이라고 제품명에 적힌 것입니다. mcg와 ㎍은 같은 단위입니다. 200㎍은 아침과 저녁에 한 알씩이면 하루 400㎍입니다. 종합비타민에 든 것까지 더해 하루 400㎍을 넘기지 마세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크롬 피콜리네이트",
+    "rx": "피콜리네이트|Picolinate"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "하루 50~1000㎍ 가운데 400㎍(200㎍ 두 알)",
+    "rx": "(?<![\\d,])200 ?(mcg|마이크로)"
+   }
+  ],
+  "note": "콩팥병이나 간 질환이 있으면 드시지 마세요. 당뇨약이나 인슐린, 갑상선약을 쓰시면 의사·약사와 먼저 상의하세요. 갑상선약과는 네 시간 넘게 띄워 드세요. 식은땀이 나거나 손이 떨리면 당이 든 음료를 반 컵 드세요. 당화혈색소가 9% 이상이면 먼저 진료를 받으세요. 드시던 약은 끊지 마세요.",
+  "items": [
+   {
+    "name": "소스네추럴 크로뮴 피콜리네이트 Chromium Picolinat 200mcg 60정",
+    "url": "https://link.coupang.com/a/jQFz1VyiNE",
+    "image": "https://ads-partners.coupang.com/image1/7oj_SSLVvsmjm-zi7icyggcYYfFQy5vQgyDJGm-rfdcntEYbRn6mWFf1QdXPUlYdcbYV-BP3xXHYZPNlOfCyPR3b6jwlsdUbzq1x0xcbIjne1n7tM9lUPYaBPa5cs8IIaxM0qbBCVKh7ZN4XBZ4c9hkw_OKqoqJ3akuUcg1omTamc5VDT-O49QwOSRH7FQDYxlJfe17X-HR00HZGoxrgnl1EIAMxg95pOqWmsMTxxt-cjeUnJnMI4zqbmDtEgT8AqKvAOg3mgdR93DcRBntsx0BB0uqVfziJ931Wgtf73Ukfkh-n2uIVHvTFfnKNTi8fczbPyQPAH9pudfF2Obb2wHctV1FNRuBGX7V7HzZ8oDUygG0xa1weWX3CHVOjDbzkcsfAHTU76EAFpLT2miwS7VOgxJVvF1bcZnFa1zer_RdzZpaO_9WAdNSM78sjFrTRYzSjSfOllGbrg5rcIR2NM9hQ5pR6KMEZ_gvbziM418VgH5NpWSbO1-cJVBTWt4gTt6aFrR95u2xmeimA_vxbIPo6UglXalIfRirpjE38AR81buTkBn_fNzo=",
+    "price": 35000,
+    "rocket": false,
+    "src": "search:소스내추럴스 크로뮴"
+   },
+   {
+    "name": "21st Century, 크로뮴 피콜리네이트, 200mcg, 칼슘(탄산칼슘), 90mg, 100정",
+    "url": "https://link.coupang.com/a/jQFz1Z0Jdk",
+    "image": "https://ads-partners.coupang.com/image1/wZF9VOEMaujlDm82wTeHk2WrbBgURw7bucoh7Q_q0ofgBZnCRGoxB8APClE7VXmWVF8dUSu2AfYw4HJZTcK4Vri0HyYmCZLP5Pbft2R5jIxhaoQK1lbAS9uFJcQ-m7qR2MW-fOzIKI9IhcUai26rBSi145rMvAKg1lQZKCddTYGmXvtInm8Ayj5hVne_HOG7Fy3-LN_loczjOMtynOzhKGE4EoGTkXYiiJuaTy2fqUCT-Qyouu_AVJOQ4V5YIBHFKr-w6ocpGTue1Bn6T7lQabx2RR1fe6h3gyO1gDV5aN5AgHAAhstl_M08Nkw_f-a8Eb6Sq3Vvl5YalZOoLzKqhdD7ZKOyD9HX7XV-F8rVjaoQGa2Qd5CY5xcLuNp0kACJEEbm5nrh_0X9A0d0DPpO60Gi2mwAKjI8ZwdH0fCdewHQ4GK9lKb3lf8ftWyEFZeZAzxhBgSNvIYak9fnvFH2KQLg6uFHkpRiv9UfuoG7UhjnQnkXvkcUTbye9EC1WLuiV2Lgd9sU4UwFK8E4Mr9qo_tW_xFi3_SX7V2-bwDErWcc2m8e5dc5fyynXQ==",
+    "price": 16000,
+    "rocket": false,
+    "src": "search:21세기 크로뮴 피콜리네이트"
+   },
+   {
+    "name": "나우푸드 크로뮴 피콜리네이트 200mcg 베지 캡슐 비건",
+    "url": "https://link.coupang.com/a/jQFz15lAfk",
+    "image": "https://ads-partners.coupang.com/image1/WxggEQmmVITSp1PpW2OMDO3WBxibZUfiVMs3lxGPZWDR9Y9LYSXC-9NFZp4gnfUQnF8wAmdGxlYg5MxmxeJn4O8tTdcHC6JVXQB88k-zyNpe6sK069sUFYhtdad-vv1YUxfa31ZIAl8Q-nnx-QHk-w9GH9aRi5S-Fgfyaw1r6MPt0cDccY6ipV12kwROLYzJojLMAnVnzvZNDYm-g-lWPQLx3JLD37cuONjafPnyx-70cNqawGwvUCFguAaGoYPFbmZRMiYWYesEGsbFWxCUNqGguKI8N_cz2GnN2MPzvZbbZz0cNqTHRA2etxgRYz6FonGg3qSELgBig4yC5X_o12WubVBnp2sEg_1GxyHlLqparEoZRVkenyV8fIYyu4JCS5Epd6Yiiu5p0B9KAML2W4lI5cdTsEGVblHXSVvdw2oXrX2JmtI7PRPg5cr-xz5ecbNC3w3ckoLBVxiDcXbFefRZAINn5q6WDQTp6SttweflBiA1jHpLQEfVhUloH8cibjfh10p2kIcRoPXW-MUhGxhKpKMaWjR9zLXumaQWJgtQTg==",
+    "price": 12470,
+    "rocket": false,
+    "src": "search:크롬 피콜리네이트"
+   },
+   {
+    "name": "Swanson 크로뮴 피콜리네이트 200Mcg 캡슐",
+    "url": "https://link.coupang.com/a/jQFz2ap2JM",
+    "image": "https://ads-partners.coupang.com/image1/4v3lgKTu8GyfZ_-w4oG3YGjD6ouBUpNLtu37jbPADyZcc7Oy3nKAxo3plh3X0N3vHycQOTPIouyHkYJAKDUAgjqAOffNsq6p_CbSzV34VjVXVtwGobu1x3aWwPxHJu1ppqg1XNM__VkWxcnQfWfWCJRKIz4rPYpVdYriogyUt0Z9B_d_Z_0x70gXnTul41yCSPM-IzvkqGCajcqiwTpiQM7INb6xwBPgALYc8pgdtvWKGtK7Q1h2M-WAQ9lWYQkbdx67s-FFPIMIlP0irTAbw8jDL3vHHKfAAV23onEFeZfRG2AvrEFHE3jLzZmcBoHFupYK5iK9-bURZhftNNTQ_S8OPKJq8RHcu8o1gKqu1czzwmAWRPtT0cld3xNKHoDaRkVCm7iWmKJdBTsn_ULRKdaxX1uFyOENt7wL0XP_Jy9Xz-Fsg4clMWpcbIBWMlPoFJRNb6NEF0LOobE_kPKhPBr1b4bn_Qvth_gjxdILvIAixsR6pf9R525hk0oLMeEm3HxLCrCIprfUHPfLu0CdxmKPPs9psHDsgacnNJJ5ImFw2UXdOutQ_FJb",
+    "price": 9440,
+    "rocket": false,
+    "src": "search:크롬 피콜리네이트"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "당화혈색소가 그대로라면",
+   "크롬 200㎍ 두 번"
+  ],
+  "rule": {
+   "queries": [
+    "크롬 피콜리네이트 200mcg"
+   ],
+   "all": [
+    "피콜리네이트"
+   ],
+   "any": [
+    "(?<![\\d,])200 ?(mcg|마이크로)"
+   ],
+   "not": "솔가|니아신|팩|1000|2개|3개|6개|GTF"
+  }
  }
 }
