@@ -32759,6 +32759,14 @@
     "price": 39900,
     "rocket": false,
     "src": "search:크레아틴 모노하이드레이트 5g"
+   },
+   {
+    "name": "BARE PERFORMANCE NUTRITION, Creapure BPN 퓨어 크레아틴 모노하이드레이트 파우더, 1회 제공량당 5g, 근육 성장 지원, 무향 30회 분량",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8744165601&itemId=25742550335&vendorItemId=95565619900&traceid=V0-153-0cd1939884223f79&requestid=20261229004219980274221532&token=31850C%7CMIXED&pt=0&slot=5",
+    "image": "https://ads-partners.coupang.com/image1/KYsrPDeTqyZW5pCCKXxWh1r2HIL23VPSZpWJfThsnifna55wUOiq66617xE_42MYHEjSLrNI64NgCQf6wMEq88vJPHlozExm5AE61JiZwsiDXBm_mlKheQsipeweRbMbWeFC5LPBDFuo-FP7SOvbPk2q8S7tXcJeFmBIbCR6QQNMRTSwSjP0nWHojRtzjrBUzMXjJ2xjeA1k_aezAjPEdvqVbR86TLCG2xmtCyJTZ2uLEmR4mP-ss2EMpasVoOeBnibzIs4GA35UKmMD9rHaqhRDdJl_xdkmZW8Hpv5IP_4Dqknj7mSjHvAqJyEXjoSDitR9yMwMdV3Sshqh1x-F2fCYK9MuVleOJPJudsgourxqK4A6-2bWq0Z2XjgRYGEpAFZ8_d4ktbBMugobkhwM73L3FmVRVBVcEKACxBFd2Rdpv9uU4jRiPqyKGpQsOoT8tS9_5YMutiDgcIgjCuX_4NkSwoPdjo7-VwxUANfSsPSikjSD55fCuWh-IK-XPadIL2aTuSTT6hd_4o9XN6_TFsOeATTNJ2XOkbuVtIkYGAuPtvtIOQj2qufH",
+    "price": 86000,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
    }
   ],
   "order": "fixed",
@@ -32777,7 +32785,10 @@
    "any": [
     "(?<![0-9,.])5 ?g(?![0-9])|(?<![0-9])5,?000 ?mg"
    ],
-   "not": "벨퍼포먼스|캡슐|스틸핏|젤리|구미|, 2개|, 3개|, 6개|2팩|3팩|HCL|HCl|단백질|프로틴|BCAA|베타"
+   "not": "벨퍼포먼스|캡슐|스틸핏|젤리|구미|, 2개|, 3개|, 6개|2팩|3팩|HCL|HCl|단백질|프로틴|BCAA|베타",
+   "done": [
+    "크레아틴 모노하이드레이트 5g"
+   ]
   }
  }
 }
