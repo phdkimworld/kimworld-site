@@ -33025,5 +33025,74 @@
    ],
    "not": "마이라이프|소스네츄럴스|250정|아르기닌|비타민|마그네슘|파우더|스틱|음료|구매 ?대행|미국빠른직구|2개|3개|120g|360정|퓨어인"
   }
+ },
+ "metformin-years-b12-low-1000ug-50-story": {
+  "title": "한 알에 1000㎍이 적힌 비타민B12",
+  "point": "제품 이름에 비타민B12 1000㎍이 적힌 것만 골랐습니다. mcg와 ㎍은 같은 단위입니다. 연구에는 흡수가 잘되게 따로 만든 가루를 썼고, 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "비타민B12",
+    "rx": "(비타민 ?B-?12|B-?12)"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "1000㎍",
+    "rx": "(?<![\\d,])(1,?000) ?(mcg|㎍|μg|ug)"
+   }
+  ],
+  "note": "메트포르민은 스스로 끊지 말고 그대로 드세요. 비타민B12 피검사부터 받을지 의사에게 물어보시고, 모자란다고 나오면 의사와 상의해 드세요. 의사가 정해 준 양이 있으면 그 양을 드세요. 손발이 저리거나 조금만 걸어도 숨이 차면 미루지 말고 진료를 받으세요. 콩팥이 나쁜 분은 스스로 시작하지 마세요. 위를 잘라 냈거나 눈 신경에 유전병이 있는 분도 의사·약사와 먼저 상의하세요. 석 달쯤 뒤 다시 피검사를 하고, 그대로면 의사와 다시 상의하세요. 두드러기가 나면 그만 드시고, 숨까지 차면 119를 부르세요.",
+  "items": [
+   {
+    "name": "브론슨 비타민 B12 1000mcg 베지테리안 타블렛",
+    "url": "https://link.coupang.com/a/jRPinWdd6G",
+    "image": "https://ads-partners.coupang.com/image1/Y3u_-nJ9qQh1Ejv2Y_rQSXYVeSuecMoOtw2uF2RpQEed7bKzqgH1_Z8PkZdzfTYcDP6tuGkUEA5z8iWzThbuGO5g2bzUbIDudjmu5DyJxcKku65BIyKT-kDn_BfNRvIh3gLiRe2sr9A7aXbOEJ0wYgAJOPe5XnWLYJBT-ICMdVYZwopl6S2ZlYm1hE8kjH7BuoXphWUri9Hp1-nLqrdTPF0ZAgpYOP0znuidfxE2svG76i2WzdWtdniwPvbYz92d1W06GoUjPqegIFi9XnD1nFbNRA4MQQzeREUVM5kAys6dKDNVVMyhaRZyjZ68xagBIQYpgdWEFOkzFjktT7DIycodVQdfs5FchnifduxhMFqR6OK5avIMXHd_3AW9qXh81Z6Ric03fUiXGJdbTCUiBkhniOsZ3zLNZhQEttb7nILT_zL9E4ZcAywEGbv6bLW_UxkouD69WMuxIVpKvkGaPFdqFIj3S-xGBKL5mNNwBo1Nypqg8cTj6Wncecy--kCLqpqLe7R7eUuxsfSk3nZ92_SRoTpUUz9-9FPDm7PjBuyPPKeXbAljZLPMmIT0O51AysAfziUeOfNmQ67sVia7NGZ94NpaL7WntqKstiU=",
+    "price": 19150,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "비타민 B12(메틸코발라민) 1000mcg, 120캡슐, 비타민 B12 보충제, 에너지 대사 보조제",
+    "url": "https://link.coupang.com/a/jRPin0nmLI",
+    "image": "https://ads-partners.coupang.com/image1/5D22EY9AF2PIOJZ55Cn4w1uY6ctXOH6egR_m3DJKRx7O_KEpCF6OZXehiHBLo7ttaN7ql8Mccg65pF0C6WIABvJdKxRWvNOeGNQiepdHuiAg7Gx43D4kFSDZIiDfMvRfhQ0DexcoOv25azSXNKf3kibec76a36UA1KCevdMx3__556a-Gjspaizy1BCK9UkG4umdOzmuluxdHN7QkhMrxDxaM-P9mUYcmSn_6RQTUldJXINdKFVzrT9GT_8IKm5AlXh-SWgE8ALokKvgMpIfe94klBTw6F4ZAGmLAat8-6BK41s-4YokrqVu5acQINzPjEscSo_wJ4uohzx1ZmloAoy942YyQ20ktr5Pbr4dnNL85Ur_FxABVhgoGV81DxRw6bMtlMxVKaxqEnIRReDrcWmbtSIh5ttKzxi8HIwK2phdfdnQTw06Sqa_dpxHfK405bWBEHQ_hGJm3Z0tWcGSAUoftCg7MshO5YyHU_jF9E0mV7zyHSUFczMAylDu0D5rJrPC7eoDz11PyisRzuqU2Lku_CATMSEZD6NJTRHvXCReglPMCsMK-pi7Vm9xzfv3pj15sZZrg37N1pFl748XS2-Gi6Ok7vfY0k4=",
+    "price": 16100,
+    "rocket": false,
+    "src": "search:시아노코발라민 1000"
+   },
+   {
+    "name": "Solgar, 서브링구얼 비타민B12, 1,000mcg, 너겟 250개",
+    "url": "https://link.coupang.com/a/jRPin5nxV6",
+    "image": "https://ads-partners.coupang.com/image1/GRz78DjusIVC51gtGQEMjuFvppF6-8KPXWLDnhz1n9HRoBKdVLOnaayIbTDVFy4WqG4uLKl4sfPeW_VFDvGYwZhm9-emJANXAOd9RcAVGRBTuTiqshciqWNr_in_O1nnKQFuVShanJtXWO-0CmWGq7FO-j7HscWuKPn3jeH1ouyfThVVp-ODUXnUS9IHWRwGNLvOZNlJtK0zHDsW7u4blpHc0_pee_C3uU6pZ5K_8FHn0fzXWkm-m3rA1MVS9SSIcH_CMmEzhT0xrrmSVuIiHoxTMWLf6B6SE-WXcHNkOw3CpfuoOdMAi-FEByeLS5d05two3HYA174ZitDbamygu_cbBIGEO3wof7e2NTCxL28z99pDS21mEYpVf_umN-M5kotnCL8argyyQqIKdbtdivRFpyVk36oLIp-CA1tcC0LZZZ1wa-EttuUl8apgoGGMy1ExQV7Ad0r8Q5_olq9ruiU9FyvOLUSDkpdHiFqBatG8lMfHWpwbKbau3tjmX34jONfLe7Gmo59Madf7mORvCpIAuwf1QAg_lk7TP1BwaVGZ9ATXdN-MGGItl2g=",
+    "price": 35000,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 120캡슐 1개",
+    "url": "https://link.coupang.com/a/jRPin9MrUy",
+    "image": "https://ads-partners.coupang.com/image1/JP9cRxGGnETamm-jJDl8IxTvldhZKDqMpSZELNx7Uct4tE5O5KVfxxyGGACUyf106RtDxrmlCR_-G2Q8Va70Cl0NTstoL8_cXu_mdtmfIkVXGJkB-xIxNG5Vuh9B6ekrJPpOltbxPjOWsnxMVe-ZHPqY3r3ZcnFKqyAMOT_w9jfhKhjdCzi5nDr0Jv1LCqeSEIAuXS3hfVRGUQ6jeHtYlHl03e6fkGmLi1OMhFuWmUs9P1T26IdavT1UM2NTaylmFGkJVQObNjUWUHcO0QBLQC7I5c_RiHKWhYRZSEN5khxv9A7NgGAFjhihvUxjeAYzXGKsQ_JtD-xH_mviqO09O_vh_Qc17J6OnkP6jERstVCrH9FOh_QueNbvNcOWEuhh23VdbZnuNkS2QO0FljaHDPZsGowgB--0rq_XFrmaS3iKelURcYXV4vzwgfx4FZsgErlMgD0guCwCYXeA6a9uEUAYxWDb0ONEtfyJllcQthDl1EvVod8jkwzlV2uYSzkqI8-DqBIbTI2iROEq2opMYv5Siah-ZuFLyMClMucZcMUAQ1sT8v9sJZg2uQ==",
+    "price": 14500,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "메트포르민 오래 드신다면",
+   "비타민B12 검사부터"
+  ],
+  "rule": {
+   "queries": [
+    "비타민B12 1000mcg"
+   ],
+   "all": [
+    "B-?12"
+   ],
+   "any": [
+    "(?<![\\d,])(1,?000) ?(mcg|MCG|㎍|μg|ug)"
+   ],
+   "not": "재로우|컴플렉스|기분|5000|2개|3개|240캡슐|Swanson|엽산|폴레이트"
+  }
  }
 }
