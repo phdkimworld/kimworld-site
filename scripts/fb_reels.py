@@ -72,7 +72,7 @@ def main():
         if st != 200 or not u.get("success"):
             fail.append(f"{key} upload HTTP {st} {err(u)}"); continue
         st, fz = req("POST", f"{G}/{PID}/video_reels", {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-                                                        "description": caption(m), "access_token": TOK})
+                                                        "description": caption(m, fb=True), "access_token": TOK})
         if st != 200 or not fz.get("success"):
             fail.append(f"{key} finish HTTP {st} {err(fz)}"); continue
         phase = ""

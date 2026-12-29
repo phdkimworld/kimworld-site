@@ -271,13 +271,26 @@ def test_reel_caption():
     import re as _re
     src = (Path(__file__).resolve().parent.parent / "scripts" / "ig_reels.py").read_text()
     ns = {"re": _re}
-    exec(src[src.index("def caption(m):"):src.index("def main():")], ns)
+    exec(src[src.index("def caption(m"):src.index("def main():")], ns)
     a = ns["caption"]({"title": "제목 #Shorts", "reel_lines": ["가: 하루 3g"], "tags": ["영양제", "Shorts"]})
     b = ns["caption"]({"title": "제목 #Shorts", "find": "마그네슘"})
-    assert a.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" in a and "· 가: 하루 3g" in a and a.split("\n")[0].endswith("| 제목") and "#영양제" in a and "horts" not in a and "일정액의 수수료를 제공받습니다" in a
+    assert a.startswith("[광고·쿠팡 파트너스] ") and "저장해 두세요" in a and "· 가: 하루 3g" in a and a.split("\n")[0].endswith("] 제목") and "#영양제" in a and "horts" not in a and "일정액의 수수료를 제공받습니다" in a
     c = ns["caption"]({"title": "제목", "find": "마그네슘", "find_note": "양은 통 뒷면에서 확인하세요."})
-    assert "기준에 맞는 제품만" not in c and "마그네슘 제품 모음" in c and "양은 통 뒷면에서 확인하세요." in c
-    assert b.startswith("[광고] 쿠팡 파트너스") and "저장해 두고" not in b and "'마그네슘' 검색" in b
+    assert "기준에 맞는 제품만" not in c and "'마그네슘' 검색" in c and "양은 통 뒷면에서 확인하세요." in c
+    assert b.startswith("[광고·쿠팡 파트너스] ") and "저장해 두세요" not in b and "'마그네슘' 검색" in b
+
+
+def test_search_next_step():
+    """12-29 검색 조사: 페이스북 캡션은 '프로필 링크'라 하지 않음, 논문 정리에서 같은 성분 글로 이어짐(모음 글 제외, 4편까지)."""
+    import re as _re
+    src = (Path(__file__).resolve().parent.parent / "scripts" / "ig_reels.py").read_text()
+    ns = {"re": _re}
+    exec(src[src.index("def caption(m"):src.index("def main():")], ns)
+    m = {"title": "제목", "find": "타우린", "reel_lines": ["가"], "reel_save": "저장해 두고 걷기부터 해 보세요."}
+    assert "프로필 링크" in ns["caption"](m) and "프로필" not in ns["caption"](m, fb=True) and "걷기부터" in ns["caption"](m)
+    ps = [{"slug": f"s{i}", "kick": "혈압 · 비타민 D", "title": "t", "hl": f"글{i}", "note": None} for i in range(6)] + [{"slug": "hub", "kick": "비타민D", "title": "t", "hl": "모음", "note": {"links": []}}]
+    h = hb.research_more("비타민D", ps)
+    assert h.count("<li>") == 4 and "../../blog/s0/" in h and "모음" not in h and hb.research_more("루테인", ps) == ""
 
 
 def test_fb_daily():

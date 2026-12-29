@@ -1435,6 +1435,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
         figs = json.loads((PICKS.parent / "post_figs.json").read_text(encoding="utf-8"))
     except Exception:
         figs = {}
+    hubs = [(x["slug"], x["title"], {s_ for _, s_ in x["note"].get("links") or []}) for x in posts if x.get("note")]
     for p in posts:
         d = picks[p["pick"]]
         st = p["story"]
@@ -1475,6 +1476,7 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + share_bar(save=False)  # 12-15 운영자 "공유는 위에 떠야지": 글 머리(작성자 줄 아래)에도 공유 줄
                 + (f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg and not p.get("note") else "")
                 + f'<div class="btx">{"".join(paras)}</div>'
+                + "".join(f'<p class="bhub">함께 보기: <a href="../{esc(hs)}/">{esc(ht)} ›</a></p>' for hs, ht, hl_ in hubs if p["slug"] in hl_)  # 12-29 낱글에서 모음 표로
                 + (f'<p class="bsrc">처음 올린 곳: <a href="{esc(p["permalink"])}" target="_blank" rel="noopener">김박사 Threads</a></p>' if p.get("permalink") else "")
                 + (f'<p class="btag">{"".join(f"<a href=\"../../search/?q={esc(x)}\">#{esc(x)}</a>" for x in p["tags"])}</p>' if p["tags"] else "")
                 + '<section class="bend">'
@@ -1505,6 +1507,8 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
         if _k0 and _pt.startswith("통 뒷면"):  # 12-15 검색어(성분명)가 제목 앞에 오게: '통 뒷면에서 볼 두 가지…' 제목엔 성분명이 없음, 콜론 하나만
             _pt = f"{_k0} 고를 때 " + _pt.replace(": ", ", ", 1)
         title = _pt if p.get("note") else f"{_pt}: {p['hl']}"  # 검색 결과 제목 앞에 성분·조건·고민(네이버는 앞 30자 안팎만 보임)
+        if d.get("seo"):  # 12-29 검색 조사: 새 글은 '고민 + 성분 + 하루 양'처럼 실제로 찾는 말로(화면 큰 제목은 그대로)
+            title = d["seo"]
         if len(title) > 70:  # 12-15 검증 반영: 통념 첫 줄을 중간에서 자르면 '~고들 합니다'가 빠져 효능 주장처럼 읽힘 → 다 안 들어가면 첫 줄은 빼고(설명란에 온전히)
             title = _pt
         ld[0]["keywords"] = ", ".join(dict.fromkeys([*p["kick"].split(" · "), *p["tags"]]))
@@ -1712,11 +1716,22 @@ RES_NOTE = ("연구 결과를 정리한 일반 정보입니다. 특정 제품의
             "숫자는 PubMed 초록에서 확인한 값이고, 관찰 연구·하위 분석은 그렇게 적었습니다. 드시는 약이 있거나 수치·증상이 있다면 의사·약사와 먼저 상담하세요.")
 
 
+def research_more(name: str, posts: list) -> str:
+    """12-29 검색으로 논문 정리에 온 사람이 다음에 읽을 글: 같은 성분을 다룬 최근 글 4편."""
+    k = name.replace(" ", "")
+    xs = [x for x in posts if not x.get("note") and k in (x["kick"] + x["title"]).replace(" ", "")][:4]
+    if not xs:
+        return ""
+    return (f'<h2>{esc(name)} 연구를 한 편씩 쉽게 풀어 쓴 글</h2><ul class="rmore">'
+            + "".join(f'<li><a href="../../blog/{esc(x["slug"])}/">{esc(x["hl"])}</a></li>' for x in xs) + "</ul>")
+
+
 def research_pages(c: dict, cat: dict, res: dict, base: str, org: dict, w, lastmod: dict) -> None:
     guides = [g for g in c.get("guides") or [] if res.get(g["slug"])]
     if not guides:
         return
     idx = []
+    bp = blog_posts()
     for g in guides:
         eps = res[g["slug"]]
         qs = "".join(f'<li><a href="{g["slug"]}/#{esc(e["slug"])}">{esc(rfix(e["question"]))}</a></li>' for e in eps)
@@ -1735,6 +1750,7 @@ def research_pages(c: dict, cat: dict, res: dict, base: str, org: dict, w, lastm
                 f'<h1 class="t">{esc(g["name"])}, 논문으로 따져 본 질문 {len(eps)}개</h1>'
                 f'<p class="rnote">{esc(RES_NOTE)}</p><nav class="rtoc"><b>이 페이지의 질문</b><ol>{toc}</ol></nav>'
                 + "".join(ep_html(e) for e in eps)
+                + research_more(g["name"], bp)
                 + f'<a class="rbox go" href="../../guide/{g["slug"]}/" onclick="hmEv&&hmEv(\'research-guide\')"><span class="rk">고를 때</span><b>{esc(g["name"])} 식약처 인정 기능성·하루 섭취량·주의사항</b><span class="rg">가이드 보기 ›</span></a>'
                 + '<h2>다른 성분 논문 정리</h2><nav class="chips">' + "".join(f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in guides if o["slug"] != g["slug"]) + "</nav>")
         desc = f"{g['name']}: " + " · ".join(rfix(e["question"]) for e in eps[:4])

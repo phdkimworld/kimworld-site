@@ -44,7 +44,7 @@ def gh(*a):
     return subprocess.run(["gh", *a], capture_output=True, text=True)
 
 
-def caption(m):
+def caption(m, fb=False):
     title = re.sub(r"\s*#Shorts\s*", " ", m.get("title", "")).strip()
     notes = [l.strip() for l in m.get("description", "").split("\n") if l.strip().startswith("※")][:2]
     tags = []
@@ -56,17 +56,17 @@ def caption(m):
     # meta 의 find(찾는 말)·find_title(그 맞춤 페이지 제목) → '프로필 링크 → 맨 위 찾기에 ○○ → △△'
     # 12-23 흥행 릴스 조사: 정리표 영상은 첫 줄 저장 안내 + 표 내용을 글로(meta 의 reel_lines), 프로필 안내는 뒤로
     rl = [str(l).strip() for l in m.get("reel_lines") or [] if str(l).strip()]
-    # 12-23 릴스 진단: 인스타는 앞 한두 줄만 보이고 접힘 → 대가성 표시와 제목을 같은 첫 줄에, 표 내용 → 저장 안내
-    head = [*("· " + l for l in rl), "", m.get("reel_save") or "저장해 두고 통 뒷면과 비교해 보세요.", ""] if rl else []
-    # 12-23 독립 검증: 릴스 캡션에 대가성 표시가 없었음 → 항상 첫 줄
-    head = ["[광고] 쿠팡 파트너스 수수료를 받습니다 | " + title, "", *head]
-    if m.get("find") and m.get("find_note"):  # 12-23 독립 검증: 표기 읽는 법 영상은 제품을 그 기준으로 고른 게 아니라 '기준에 맞는 제품만'이라 하지 않음
-        lines = [*head, f"{m['find']} 제품 모음: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색", m["find_note"]]
-    elif m.get("find"):
-        lines = [*head, f"영상에서 말씀드린 기준에 맞는 제품: 프로필 링크(김박사 건강몰) → 맨 위 찾기에서 '{m['find']}' 검색"
-                 + (f" → '{m['find_title']}'" if m.get("find_title") else ""), "찾기 어려우신 분들을 위해 기준에 맞는 제품만 한 페이지에 정리해 두었습니다."]
+    # 12-29 인스타 조사: 접히기 전 첫 줄에 제목이 보이게 짧은 '[광고·쿠팡 파트너스] 제목', 저장 안내는 영상마다(reel_save), 제품 소개 줄은 빼고 찾는 길만 한 줄.
+    # 수수료 고지 전체 문장은 끝에 그대로 둔다.
+    head = [*("· " + l for l in rl), "", m.get("reel_save") or "필요할 때 다시 보시려면 저장해 두세요.", ""] if rl else []
+    lines = ["[광고·쿠팡 파트너스] " + title, "", *head]
+    where = "페이지 소개의 웹사이트" if fb else "프로필 링크"
+    if m.get("find"):
+        lines.append(f"더 보기: {where} → 맨 위 찾기에서 '{m['find']}' 검색")
+        if m.get("find_note"):
+            lines.append(m["find_note"])
     else:
-        lines = [*head, "성분별 기준표·제품 목록은 프로필 링크(김박사 건강몰)에서."]
+        lines.append(f"성분별 기준표는 {where}(김박사 건강몰)에 있습니다.")
     if notes:
         lines += [""] + notes
     lines += ["", "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.", "", " ".join("#" + t for t in tags[:5])]
