@@ -33832,6 +33832,14 @@
     "price": 28890,
     "rocket": false,
     "src": "search:피쉬 콜라겐 펩타이드"
+   },
+   {
+    "name": "모단디 뷰티 콜라겐 플러스 바르는 저분자 피쉬 콜라겐 펩타이드 분말 가루 파우더  스킨 바디 헤어 스켈프",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8810433330&itemId=25664598759&vendorItemId=90941332834&traceid=V0-153-f0a9de5e769a4f15&requestid=20270101044220520225905663&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/E_YIo0mCnP5TwWobE--q323G9y_C0cGf1V07D081cia4yOyjVSPdSP4uBJ8zA5A7AuObfRuAVKr5lPNlUbclqCzCcTxRHcreTAfmYMn5Btdc3sGyuH2_hubjpgx5USFhV7aoLCVxWbGoV9UX4S-FNvhIft8OhIiRQ4SO_HgdL4bu9CyYU1sEAN6PWCcHxFPggggpV15oBGjJ0Cw5K7FzIGQ0_GVyBx4rNXSHAg7fgAIbNMcJ9lqO_8cAYEimwYIXfJ1bwj_jpV23tzY2tdrcbjPyqVuchVFJeuEFooW_9gi1TzoY3FsK-yB34X4D-J6I996-DfHYcuLwzBzJfj8ycfg7E7XETZv80GC0t2IMB4bJkHNN3FDu1sReWCBxoY4t_226j-nikSmFUlrLPdDyJmvQqQuplxkcn_I4WqL0bJYDPDDnMEiWRRWyd1tPNS9D3eswCfs_D96DqZrdi0kDlNwVn14dqgtwa0tsv2Mv9btuwQnmDytTrFLb47Y2LH9ZncqJ_ul0bvYWd13ywE_sxd6QdVm1-IPKDzco_e5rX2xX0mnOzz4=",
+    "price": 90000,
+    "rocket": false,
+    "src": "search:저분자 피쉬콜라겐 분말 200g"
    }
   ],
   "order": "fixed",
@@ -33852,7 +33860,10 @@
    "any": [
     "^(?=.*(저분자|펩타이드|펩티드|하이드롤|가수분해))(?=.*(분말|파우더|가루))"
    ],
-   "not": "히알루|Pure Synergy|디톡스|젤리|석류|음료|앰플|크림|팩|680g|사은품|2개|3개|비타민|유산균|프로틴 파우더|2형"
+   "not": "히알루|Pure Synergy|디톡스|젤리|석류|음료|앰플|크림|팩|680g|사은품|2개|3개|비타민|유산균|프로틴 파우더|2형",
+   "done": [
+    "저분자 피쉬콜라겐 분말 200g"
+   ]
   },
   "seo": "세안 후 얼굴 당김에 저분자 콜라겐 하루 섭취량과 가루 고르기"
  },
