@@ -33660,6 +33660,14 @@
     "price": 9900,
     "rocket": false,
     "src": "search:알룰로스 분말"
+   },
+   {
+    "name": "원아 저설탕 100% 알룰로스분말, 1kg, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8862974651&itemId=28930183988&vendorItemId=89452727579&traceid=V0-153-7b16f7dcfad2ecc3&clickBeacon=e0416400-0549-11f2-9c98-abf9c8483d58%7E3&requestid=20270101034205422179923681&token=31850C%7CMIXED&pt=1&slot=3",
+    "image": "https://ads-partners.coupang.com/image1/9F4ak02Svw_-8r439L5RW5erehCpsQO60eVZ_onROCWmzoSoClI8qBcCRo4kRUaS2EnbeAF8rULbjlBcYai6vg_j-Ycor1ixzd1NYSzuFhuLJOxUY7UywPb9xfsikcESg99HmD7cW65883F9v1qqKN7_L1iaKPaONF3n5jf79VV6sjs_b7Ts13MuMXVdzYe_Dw_k9urCg_ilW9gbXsYyxNFUP9J2Kpk_pf9ElKB5nUE1ckvPhVyq30jPkBmmulEPqqdTGQ13SLWNLMiaTDYZlPCmxE0AybPLMe-2kn64p3-BOe3dqYr2olPjkiY8k-k6POSDcaL5RNq-iSgi3my2GErrXNE509RMB4r3lQwzYWYFqZRM5NSHM6xBBpGlTcFUq1RQT6-lnXlTaYk8SGh7pYXxAFavRTV2-xOVvPvdV9igw3S4CKDE4BiPM27hg2RitETlTUz73EikAL_Rga7WllSNWGEYfCOaH7vAl0uaim_61Qf_jFXrzTHARAq-WZfveD1PHKaQcPtYCtBa9677s5XURL5yE8FCiFyPku-D8mEi4RNLbWr_f3zFsZJiXBJy4tvnLJEtdI3ei4K5wkhZL62HZNEF3kBx0Q==",
+    "price": 12900,
+    "rocket": true,
+    "src": "search:알룰로스 분말,알룰로스 파우더"
    }
   ],
   "order": "fixed",
@@ -33678,7 +33686,10 @@
    "any": [
     "^(?=.*(분말|파우더|가루))(?=.*((400|500|800) ?g|1 ?kg))"
    ],
-   "not": "시럽|스틱|에리스리톨|스테비아|나한과|몽크|2개|3개|커피|믹스"
+   "not": "시럽|스틱|에리스리톨|스테비아|나한과|몽크|2개|3개|커피|믹스",
+   "done": [
+    "알룰로스 분말,알룰로스 파우더"
+   ]
   },
   "seo": "당뇨 있는데 단 커피가 그리울 때 알룰로스 하루 섭취량과 분말 고르기"
  },
