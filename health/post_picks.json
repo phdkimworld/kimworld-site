@@ -33329,6 +33329,14 @@
     "price": 35000,
     "rocket": false,
     "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 120캡슐 1개, 1개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=8213688394&itemId=28085598376&vendorItemId=92122596760&traceid=V0-153-97d9f5a20666b434&clickBeacon=7da846e0-0541-11f2-a634-938c49f20237%7E3&requestid=20270101024204012180439810&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/zGCZgvDPxjFhwtNuzLqGqiXjD-MIXm-gOh02xXW4eY775AWrCc6FD2VxH_rQ7ccqsnvG2Yf6QCbJd3BXLYUkWsLjektBKFxkzUdevO70PJuX3CYdYgqYZW8XInyaN_NYMIwT5fjgGwonv3KMf207hA7s318SlAvN7b_bGya0H_Qfpq24S1rm3M3vj1SA9Cw_wmFQ6r-xn2s22Vl0X2aBb9Hm2mI0-L1T0hGcpsXBhzmftTjA9wm6tJA_gjKZgoakJfntEasOQWTkgZ2N4K3T_6i8CokX9bJTuUKSFU37KSozC7s4ZrbBC7vzgPXcicnk9XKcUOskxQugnFSD0Cz8RblqtNAL9QS3_QJSmCHsrK41NsCkXDnMlpvA8ePNSIYeaQZJWR0QkbFiShDdqnYxVQRUYrhCvRGrHORkCQ6TPti1aITOELCTnoGj_OYagcna-oGnd8L0Umys4tMe5-GTn2kO1QPm7L_NXokoxIdMx-3d78EQm91NoWOOrgt5gsTKURtc5w2hv7e4OnOZCZ4RKKt4hwX6X6Viux-DEEHwlbU9Yl2hx_3u8FMLd4EwoMuxXINuf10keNYNkcenPWmELn1v7mReWTFMTA==",
+    "price": 14500,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
    }
   ],
   "order": "fixed",
@@ -33347,7 +33355,10 @@
    "any": [
     "(?<![\\d,])(1,?000) ?(mcg|MCG|㎍|μg|ug)"
    ],
-   "not": "재로우|컴플렉스|기분|5000|2개|3개|240캡슐|Swanson|엽산|폴레이트"
+   "not": "재로우|컴플렉스|기분|5000|2개|3개|240캡슐|Swanson|엽산|폴레이트",
+   "done": [
+    "비타민B12 1000mcg"
+   ]
   },
   "seo": "입안이 자주 헐 때 비타민B12, 하루 1000㎍ 먹은 연구와 제품 고르는 기준"
  },
