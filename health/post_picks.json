@@ -33102,5 +33102,339 @@
    ]
   },
   "seo": "메트포르민과 비타민B12 부족, 하루 1000㎍ 먹은 50명 연구"
+ },
+ "donor-turned-away-hb-low-iron-1647-story": {
+  "title": "한 알에 철 25~36mg이 적힌 철분",
+  "point": "제품 이름에 철 25~36mg이 적힌 것만 골랐습니다. 연구에서 먹은 양은 하루 37.5mg이었습니다. 한 알의 양인지, 철분 한 가지인지는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "철분",
+    "rx": "(철분|아이언|아이론|Iron)"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "37.5mg(제품은 25~36mg)",
+    "rx": "(?<![\\d,])(25|30|36) ?mg"
+   }
+  ],
+  "note": "철분을 드시기 전에 혈색소와 페리틴 피검사부터 받으세요. 남성이나 폐경이 지난 여성은 위나 장에서 피가 새고 있을 수도 있어 까닭부터 찾아야 합니다. 철이 몸에 쌓이는 병이 있는 분은 드시지 마세요. 위궤양이나 궤양성 대장염 같은 오래가는 장염이 있으면 의사와 먼저 상의하세요. 갑상선약은 철분과 4시간 띄우고, 항생제를 드시면 약사에게 간격을 물어보세요. 생리 양이 많거나 어지럽고 숨이 차면 진료가 먼저입니다. 배가 아프거나 변비, 설사가 생길 수 있습니다. 많이 아프면 멈추고, 까맣고 끈적한 변이 나오면 바로 진료받으세요. 여러 통을 겹쳐 드시지 마세요. 어른은 하루 45mg까지입니다. 두 달쯤 뒤 다시 피검사를 하고, 채워졌으면 그만 드세요. 아이 손이 닿지 않는 곳에 두고, 아이가 삼켰다면 바로 119에 전화하세요.",
+  "items": [
+   {
+    "name": "[캔프레브] 아연/철분 Iron 비스글리시네이트 25mg 120베지캡슐",
+    "url": "https://link.coupang.com/a/jV4v0fqYN2",
+    "image": "https://ads-partners.coupang.com/image1/LWUXGLDl8NlpIfZNLTMPPky6ZC7NVcQ5tdozwvBuIHP6L54kuR1KfIpS-tCWy29IEAPz7dsw2A7trRb03Zv18sYVbg_a2bSXrwnMyn3XbitlUvOUebHwqU1U8NAvt-D36N6ZHrhWteeZ2n84qxTDPXr9QPKHZp_REdqntylayC6z_LWxrDTinbrgku0eevTKqwYSMuoGOqhlo8sEKFfvM9GRaks-6FIl7-vOWlPUecUWimjWRVYy5l9huDH2XdeiojAFdR-IuVYiHo4LX3hXytJZEQu4oRGRI1BKr7XZUotESTEA-LMOSTAg3ncg62wHQ2d47V3rkre5zzzoHjQBwAUParKsWCPZgy-2LY6Navi1jfHVGd8rOLV26JYTTnCfm-GVrrbKxnX51r5iA4aOzL-VVocIBTaxY2_oP1Qj7tAoOWjWBkkyJ7hwHomNzhLW_XTXCJKuOAiM5bHYjglE1J6_hoeP-bkVzakd0r1ke1-3ff1waZwBifn-NdeEXpr24Rr94ylTogOdht8bldvvu2If4trF32w35EFcPrZbrQoPL83YST4koA==",
+    "price": 21000,
+    "rocket": false,
+    "src": "search:캔프레브 철분"
+   },
+   {
+    "name": "캐나다 캔프레브 아이론 철분 비스글리시네이트 25mg 순수원소 쉬운흡수 위장 부드러움 킬레이트 120 식물성 캡슐 Canada Canprev Iron Bis-Glycinate 25",
+    "url": "https://link.coupang.com/a/jV4v0isIWO",
+    "image": "https://ads-partners.coupang.com/image1/Uz9CZ4Be4-pZe4p6U7M04aYcq8Y_423aCKsZWuvyLkviahu7KsA4EV_qm1zZZQiDT-BWpktufKG4yEPFCOEZVmezepsGk_y0_HxNaAlWwUodFWuj-AQsaHa8HkiKHll8G5_FINqnd17kGLGBoBkveFbNnKvN0yZk61ulwwrq4u9ah8MV43wlwo1_fxAkbJTsSaOJnmnpXwE2AAg024KZ48wSIZPDRWaW7N6BTjoWg3kjRt1w_ar4dLAhP-aK604-XS2piv7v-Lyd7h85mtapjhlJZasLl-MPFjgrGhwy1iyjoSmRoGgsGAfru2wewxQhtJtOfOhVpSAeGafrkomg0cptPcCqEq3ms5uMGCsmpUIbsQsuELZrQ-dG5JU8ihZvX3hd3at34omjCHzjt2bbb5MS4PLd5ash22SaWBxfmmuISwYdo-MsR6k-vd9MVYsI7GJ4RXrjnxdZql703_tNII4rddJDnqyR4G9061FYV5PfHcmz6dPrq6U5A-hNIwWleFeaGp9zPhiLFSq1kiremaP7VEN7-hEJrkdo9JP_eHBbeWwYQQG_",
+    "price": 49800,
+    "rocket": false,
+    "src": "search:캔프레브 철분"
+   },
+   {
+    "name": "뉴트리코스트 철분 36mg 240캡슐 1병",
+    "url": "https://link.coupang.com/a/jV4v0pfsQe",
+    "image": "https://ads-partners.coupang.com/image1/4EJXD7A8OHrYVm2v4OzaJegpHbQ6gDheJwK4qz2nbB-lY9_iSdD03Dgwu2BA3rgE-Dqp9-1zHazoQC8eFgBuIOr3nuA5FJOSR2vUO4DyccA5afIfb01czT5JwXmFegT4kzOd5nIJfDH6nUTd4a3PCROGckf3ZtpMfP5_6ym8Z3EyJ412M4Soodl93gNRn9Rqbnp7a1l6XWBwIy_GVk0O29jxEPue223qZ9U5mvOzsiMMAHCelUk6gqSaBQF0DuCuKYF4btd2t9799n8p_EsYAcEY3tmY4h-Hx3oz4pQ2cnIjMonaB1eWYnEGq4zOU61a56oIfcHIeoMfGFj-kDddN0b0splL7qFF3ks0e42BMWQsMsoEtF4MV45VWLiOedvYVG03ys5Z3PL7d4beXJkSXLp2XfbGSpRaYlnTIw2RUcEDOQiZh6cqsMo_TAWJVpv1PuPS2W77YmRCcAAGWu41lff6QrgD2Ad_XEtluSnW4d1uDYkIQwOu32XXggIigJl0GHlE2vHyKQ9UPVtA_d17yYbV7K_6Hq2MMB0oUjL0ER_z05S5xD-f7vGn",
+    "price": 22900,
+    "rocket": false,
+    "src": "search:뉴트리코스트 철분"
+   },
+   {
+    "name": "Klaire Labs Chewable Iron Chelate 클레어 랩스 츄어블 철분 킬레이트 30mg 체리맛 100정",
+    "url": "https://link.coupang.com/a/jV4v0uVNOS",
+    "image": "https://ads-partners.coupang.com/image1/1urwxlnRd4KzcyN91vKfQsCFR6BNUCcyCdzXpUf1U7VswxGcDEfoQAqhbyCheOAa-wHMluoxeZ079VM-uSsuegaY9oE9nY-nL1Ujy1vWHAMZ_iDpGuM88bhrfJiFS3ZNdXrx7cfb4MeY1GTacTCk_3y06WyUvpPWMMamaurprDVzKAyfDGHuNnHCXkKSfiL8gGswZnyaKvhoCb6wLI9s9kCze2nzGAn4Wy0ouN48eP7NiQRThK0Phu-ZlDsmXReGeXPG7J89qOBMUtI1DAHbPB_oZG-bidsBDxz9bFJgcERQH1tzbDvVInVqf_1l5CmjEk7ww_QCXlyeCWNCYAH32Jm_TyaJgLvfyv1ItJgqxYsSoxmHh0FJLxxW9HhiSTy3A-z6fPdsiWtjPvYhKtq6FSE47Yz0WTBSAu5a-ghCjTqj4n1AdyVDzKtPHrWHyOI9IwiEF5GE-fF_pdSmtARnOcDAXRtXTA2zo0fOmM-0-13kybV5wTfUR9quUeR0zHV28uUK-uOnZAYnOXW_nhexapcu-R14wspv8PAVRl1nhO3IKijF25c_",
+    "price": 75000,
+    "rocket": false,
+    "src": "search:철분 30mg"
+   },
+   {
+    "name": "뉴트리코스트 철 비스글리시네이트 (25mg) 240캡슐, 순한",
+    "url": "https://link.coupang.com/a/jV4v0Alr8S",
+    "image": "https://ads-partners.coupang.com/image1/TdjHF5-u0zc8f5UsTZhCxY1Wq4i7i8EZ6ToH063ARUN0cZ5RapUlbGfVH7YUmFPQ22QKjAdYpZB8YwxH5fxolsm2P68-ZrIuuUqd-EXBg5jtBoz_3bNG93hVH0c76gdk1SQ_-3mf5n6knOZ94zgLXiMtTh56bAnAD3bGzcP-LAz32kKWMLyJ19cd7rfxODgMu3OOWVWdV-3D8Z0R73dcZ4jOnnU3tek7RHbAAbuWSNX0jJzdlGwsqk-PacbC-kn7rugZ8nrj5zjrfcUro16MD4-SZGDtrOxuU278f5wHF8GvoVEDG3nV7uSFmiQ6_g_Yl42iPLX-hEsslS_ofm2yRkKSUv39wTYSHdjJCgMg3T06cKtyaPpJ9cbNKS4HG_BBobgEi9eL-sXI_RyJfx9oBNe-3-d5Ge5Roox7XJoFqLebTj4xVFLq04Ydv5hoW3c5cYYUvawffHd22RCj-bZzYY_l7bYUoYqjEk0KPMtQ8mRmsPKyotq0gd-o7SAML8kNFDUhm4fcVK-x2u6XSBYegu9QCib2PETNVZim5g7Ah8fvqTXZNlcL",
+    "price": 50600,
+    "rocket": false,
+    "src": "search:기존 철분"
+   },
+   {
+    "name": "뉴트리코스트 아이언 25 mg Nutricost Iron 25 mg 120정",
+    "url": "https://link.coupang.com/a/jV4v0ERoZM",
+    "image": "https://ads-partners.coupang.com/image1/8I-mrTb3pN2f-hY18HeEH1XasPnpDnL3_MCHAF1VKb02qUBM7uFOBOetsUcNrOi_ERk9yv4kKnWkBbQYT2VjebxiytenMMrrGlucyArjDye6uj6NnhBDmoO-qnk1EA-qHgzbG3wQFGE-mAdwq4H9RWSd8sFjbl0KQ6gANPfNN7UwHcqJfpgWRaXP6tVAtC3GaYE4hyCr1ecc3K1Pv38Fp6b5LVdRhcIk3xoArgBdqwi48U10E7mimggXc_I1rEg-bTqt6m0dlaa2ZMDunetHfST9lkqLoqKQKgoXd-OrC0qFFp3GnpSp4KPVi3kr12iZ8pOK6onbv8I6sXRTWEK2FcOUmAdmxtpQyCaFKM_hWmX73u0srK4ULUqNupnVNFXGFVY6nOaVydvB5NjF-8ZoqENzfVVE-ItsZ4ahvlN1ArX9awN8O5ce8592rARELHbDrKbmCwlkREM99-r4vhk1Ga1FLOvgcWUX2i4BUKZa8Vym1M9NUR9AKxlb9ZyNTPYc6f-O4sA4vMUEd-ZhkUhsjrbtlUHL_NsaY80QN4gKT0FuxjuKIhf0MqrSfw==",
+    "price": 50600,
+    "rocket": false,
+    "src": "search:뉴트리코스트 철분"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "헌혈하러 갔다 돌아왔다면",
+   "철분, 한 알에 몇 mg"
+  ],
+  "rule": {
+   "queries": [
+    "철분 36mg"
+   ],
+   "all": [
+    "철|아이언|아이론|Iron"
+   ],
+   "any": [
+    "(?<![\\d,])(25|30|36) ?mg"
+   ],
+   "not": "서플리|페로첼|x3|2개|종합|멀티|어린이|구매대행|빌베리|마그네슘|칼슘|젤리"
+  },
+  "seo": "헌혈 못 하고 돌아왔을 때 철분, 하루 37.5mg 먹은 연구와 한 알 25~36mg 제품"
+ },
+ "coffee-many-cups-ldl-paper-filter-64-story": {
+  "title": "커피 기름을 거르는 종이 필터",
+  "point": "드리퍼에 끼워 쓰는 종이 필터만 골랐습니다. 연구에 쓴 제품은 아닙니다. 드리퍼와 모양이 맞는지는 상세 설명에서 확인하세요.",
+  "crit": [
+   {
+    "k": "재질",
+    "v": "종이",
+    "rx": "종이|여과지|커피 ?필터"
+   },
+   {
+    "k": "크기",
+    "v": "02, 102는 보통 4잔까지",
+    "rx": "(?<![0-9])(?:1?02)(?![0-9])|[1-3]~[45]인용"
+   }
+  ],
+  "note": "종이로 거른 커피도 하루 600mL씩 마시면 총콜레스테롤이 조금 오른 연구가 있습니다. 커피를 더 드시라는 뜻은 아닙니다. LDL이 높으면 먼저 진료에서 내 목표 수치를 확인하세요. 콜레스테롤약은 그대로 드시고, 줄이거나 끊는 일은 의사와 먼저 상의하세요. 속이 쓰리거나 잠을 설치면 잔 수부터 줄이세요.",
+  "items": [
+   {
+    "name": "웰브루 커피여과지 2~5인용",
+    "url": "https://link.coupang.com/a/jV4znQns9A",
+    "image": "https://ads-partners.coupang.com/image1/nm-S0l8lz-PdSxdKnpRSTwu5AFIWzHa9Tm2dupRBXZnpGlIa3cl70c8zUd8AT9AyoQ-8wanf9SGS7FOW1flPzuxS9iOa7R-ZKcv2O2n-JnuJv8kUTew1BBGtwVMb5NFeJBsvNt-013kW38Pn8kSncaADu8b5NRfRxHE8QPlSeZuik25Pjfq_-TZ8G1Ge31JTOQ9vZBCkxGD2skcReAhIX0jQ-C6MKb-x6qtqPtbZiu8gdAUq0b2gXF2bYiqlIcfObUidcBdOqmJ_5eQYm_CJtXcwB2saBmRk3KHKzmXJVIJblu4_pZWNdSIUdSF50Hk7KI70BfwMZMYWrUyUarzj4yTMAp7X49EMyO1krpv4nWIEbBJmmvLTN3tNnUbI7biuieyS2whlRUW081thWsZdQ1GcbcvwPa0xA0x8YuDXVHoX9T9qKai6fu0uCLC7zS5cCKMDYhst4nm0rTgSpxuWP4RaYDjQcYr4VF4OVQs31lWlvsx2DHRg-WUsMyyIbRst5MylVqJO4hm2xWTEdnw0H2F0aG0jUGy3Ma5cucZNN4Mh8ItQsRz8DQ==",
+    "price": 6000,
+    "rocket": false,
+    "src": "search:핸드드립 여과지 천연펄프"
+   },
+   {
+    "name": "하리오 V60 종이필터 02 화이트 VCF-02-100W",
+    "url": "https://link.coupang.com/a/jV4znVuBR6",
+    "image": "https://ads-partners.coupang.com/image1/UBXYBi_69NA_7ar6UG4JoTdqie-P1faObzJ6a9d5fo3EtIC92zA1olKav--Iu_MCdum51R-5_90C9cG-dd5T_EdBtNpyGi2ixVUwqZ6SlXR_EkazO4IM6CP3uroNMAWWWt3nuQN0I9I_qH1d-M3ourjy8xRVGRWxkHrGK7dfQ0XVLuUhINqJuAO0BJyJj4d2gjR7haFJ8B1KPftbpiwzVZ3JKA9UT3QCkubhQ1439egXhSYjih4x4D9XyWtNsxC_6xVfqOFllvDUee2BBN1KSilVV01ND9KQ-d4XuoTPXOgBDf-8zLmszpYZlAhzQXAIL08L1obnseCo1w7zh21uthF04bT5QTJiP1-QJLXZagDkh5j2veTyDcZyeuX1xInBl-GEACcIoDqsEso2N8LKxJ3H36n0oM8VqwhDeVP9cw6I0cPl4H6Lj9C_CovnmksGlvyt7JYeJwiia3uk8CkgYJNINox0hk1p41919jWCPQXzq9FL9GwK_nZa5lwc9K_XOZXf6ltnlmuubj1CNd0PXB3fuybl77E-DY2SLrjOFqQUeZydSnU5S-E=",
+    "price": 3970,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   },
+   {
+    "name": "빈플러스 V형 커피 필터 1~4인용",
+    "url": "https://link.coupang.com/a/jV4znZ9i5Q",
+    "image": "https://ads-partners.coupang.com/image1/b0xQutbMQBwYkB0Nb9OwAiEl8Onxw8G3rSi-fz-k29isspHg8nNxYUslgtbJK1aiNPdt2xKJ6Hw7Uyk018Sl9MuUYcJPaK6nYZQ4BxX1VTUbTrw71pTdmGFH0qdEO_BTwJouu7ppMvlFUBD8apC_Q1t3oNT0CRf21DrdKcwj831Z9OE6rFNaEx4wkRyXlovHiJ_wU6cRBP2MqXkdwQtEe8XwKZsXFc2LZghf8H7PEcCha8UC6zqIDD_zdS0QLGknLvlAypyPWwYJ75iFmh9o7BNfLrV1ZpDDyzm_ng2D_r1rV-kqcXuJwMzdEH1fWsiqNwaGMNtpXSgdMA6MnH8tqBs3Ud-OmdQL2yuAvpUK7mC2ByC97omwpD5wa9vPdyjvPtQ6Z5iWFJOTM6YZ3VBGHOpxK9D65mjK-1p9mgB7nD45U6FAI1331CUKog617xMwsJRD53tqa9i43ELfSiXZJLhzoC6wqpLAFhd-0ItVtXRkgjeMrsenkUaqeL9pvVknruP2EbbcE4W37iAGpet7OaKNrNkg_NBYFNg=",
+    "price": 3200,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   },
+   {
+    "name": "칼리타 커피필터 FP102 화이트 2~4인용",
+    "url": "https://link.coupang.com/a/jV4zn5ae84",
+    "image": "https://ads-partners.coupang.com/image1/yKeGhVi-dkMIavR-yG-2K57VaEMTcUh-B3Xuj8Kd66hXdGkwikUBt2G3ThCJeK_Xi3Go9pBpfSa4L6iMF6AntSzaXtslr3_bVnW-zdWbOPJUiwnFFKX8Xv5_y90B58Et3Hi4_rACc2FD-6N_BrWgOtgf3T0SI0VBhRBRec1VuxN8fsagEO3uYbrrfKGHz9XpB9cCFh9T3Lq74wOsnwQRlcBBu884y2YxkVB66itf2JXwv2ujDSfYOwWe_TwsatXXUfI4SyBSFlXTi1MA1qGxgb7qgn9YhSohgIjq_YdsbRJRCM6UJrzELHUWiy1Sy9r74Osct_zJamNaPEMZQ_zMLr2fAhPkvK2wl8A_Cbnw9-aOBEMhJX4-HTIbSPslHFllpas4MrueiLXKS_JAW7TEH3XsECHbrYpIeBw_nfYCY7ou7YuYY1kze3VzDvH7HiPlkMN-ifSWyWiEqSYuZe_YDnGgXJtfMS1rRaSm6QJLzzQG1xvaAd1lwtvUM3kjc-vWKiP39RdQp6mMqnvB1JBZ8QwBaSfbe3I4_FKIlQ765BKZWqzPuEVpNA==",
+    "price": 6420,
+    "rocket": true,
+    "src": "search:칼리타 종이필터"
+   },
+   {
+    "name": "칼리타 커피 필터102(FP) 여과지",
+    "url": "https://link.coupang.com/a/jV4zn8PoBM",
+    "image": "https://ads-partners.coupang.com/image1/cI35phJ2MNYBzFZ0cKwD7ZCHGCiw7L_a_B_64CJrdKG6TMjArQ8FTCkOHVrLHEdHGPQQuz3ih_Hz4AQ-rIQDdYHrTWYfBcdpZD5iEyLMhRYwLVn9Gi9bKMTzj2IUHlFgomh7GP4RrmcRhl4c4OpvylDHsYttyfzkogUUVVZIBkeaIRGAa1idjycdv3sHGkpqsUmrvaFWyz7HOwzaXNVZq_R4hCGSmw1F2x_vmtEbEbOFqXfE9w0FCS5UBSOTsR1Q9HCfW5mrKVP3pOaGxgkoYDGOUGxQErLuzX9kfC2AS6Y9vc9LkJqnByiqN7TuA2Y3w0e7vO_4IIZWq3V4pPy4CWoo9pE21cfPX4YTeFp7S9c_YH8PhCNWP-sFof3Y03jDNdJxQQzhXbGeVe8FMc7M0tp6-8FwX3tkm4kK6NMRrlLX-Ab9kAmUoBz3XkB9sAYjk_OrGTXqBCW0wSqmI7q7rRUZCbL9FcxVWGJwD6ro2J7bCWFjiV5_8QtVxi0VTLUFtIfAGbEkeRQ8EWLjhVEyAbHPOscIje439hfoQ84dlZpj0qx67Z8cGw==",
+    "price": 3460,
+    "rocket": true,
+    "src": "search:칼리타 종이필터"
+   },
+   {
+    "name": "칼리타 커피샵 커피필터 102 화이트",
+    "url": "https://link.coupang.com/a/jV4zoed8sm",
+    "image": "https://ads-partners.coupang.com/image1/VjLUxBt_hSBKtHygVulNrxqFMeWAcUqMt602_qPrDRCXdXLOo8SYToykGwwNHHgdEKESopBqeGrQ0K-mNvghiJpWS0ehjVMW1o2QAakLG2yBlH3UEO0GH5dLmqD_zpMQ0B1OlDybXCapmq-eM9bpJ0YulEJ4xW-FE_96W_H28_R1BkxvSgeo4ZCn9v5LzwtF0OfZ8YVfqMcjOIf_q1nbjUFFP7BjyOs482VNYOSUaAtVnEqJJ1K9cfWDcf2BxC2L4GgMQ4LqP0TslIPINkKZnXlVrrKjgqw90iZHhjWJlpcGCMzkA-H3zRuEydMP2ulcZ7is_FL2fWmvfwOZ-nU6tP1Ld31DL3ZMz2ZMZd6p4xK6OT0YITos_xY4xCehcn-zp5Fd2q-IzQo20donubR_om8MjNxJGq9lsF1Zin7O1vRQLtOrGpmGc2QuvuXBo4Cc_RqtV9EBrkzjjTVk81QABRJNapihSv9mGUc-1lhik5SsIvbvJV0QuUVQqVk3-EdW7Oa99BkYNEyZZJ0tra1rtEQeR-8vIbNW",
+    "price": 3820,
+    "rocket": true,
+    "src": "search:칼리타 종이필터"
+   },
+   {
+    "name": "하리오 V60 종이필터 브라운 VCF-02-100M",
+    "url": "https://link.coupang.com/a/jV4zoiBex2",
+    "image": "https://ads-partners.coupang.com/image1/herAFenI1oFyOO1khSV2bTQSxAmEIOcKdlJQPbY8OC4jOaspZG9iScPG0iAFegcU8Ss7ttYoT4hV5s1vQuQE0CgG7WYK3qQcZjJC-cV3e6txeZAcfdqGlKKtCw0oHZWM9LcOjOf7lTfFgfkNyGeCPeysI9ECoJP1kBBpq3pi60a7c6AAj1gnI7xlU92KmKGwmpNbTQQwBzI5xr8iTbUeYmJm3mzZ3TRcfimR10oxWz92mc6TyafTooSWOIxNuO7ksKytRPhKqtD6hpkGZBO9mmbJvtb6Z5K1ZIX0y3_wy5gpaiohoTfY3b5bpdjYqVI-b7PoUfdLAKP2F0ZKnEWs25DW0jPy_iXx19rucaozbgZvE347Iu4kVP6rz2JnXn2B_owzP8pvbMa38fjQME1YXwtKrzvTmeO2Q6Asdlhp7EIoiS21eCHzSFa2-rzG92QO_36AvcAGqZ6d8ly_2TLGZO46AK801u4t255xmIWxKsogY3oduphl3Yn7vj3pBVQXX3C0akAdqhe8wTRa0crFmqeS9y1pIIY=",
+    "price": 3970,
+    "rocket": true,
+    "src": "search:커피 종이필터"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "커피 여러 잔, LDL이 높다면",
+   "종이에 거르기"
+  ],
+  "rule": {
+   "queries": [
+    "커피 종이필터"
+   ],
+   "all": [],
+   "any": [
+    "하리오 V60 종이필터 (?:02|브라운)|칼리타 커피 ?(?:필터|샵).*102|빈플러스 V형|웰브루 커피여과지"
+   ],
+   "not": "코맥|드리퍼|드립백|세트|옥수수|에코그린"
+  },
+  "seo": "커피 많이 마시는데 LDL 높을 때, 카페스톨 거르는 02 크기 종이 필터 고르기"
+ },
+ "mouth-sores-multivitamin-vs-b12-160-story": {
+  "title": "한 알에 1000㎍이 적힌 비타민B12",
+  "point": "제품 이름에 비타민B12 1000㎍이 적힌 것만 골랐습니다. mcg와 ㎍은 같은 단위입니다. 연구에서는 혀 밑에서 녹여 먹었고, 여기 있는 제품은 삼키는 것이 많습니다. 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "비타민B12",
+    "rx": "(비타민 ?B-?12|B-?12)"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "1000㎍",
+    "rx": "(?<![\\d,])(1,?000) ?(mcg|㎍|μg|ug)"
+   }
+  ],
+  "note": "입안이 3주 넘게 아물지 않거나 눈이 충혈되고 성기까지 함께 헐면 먼저 진료를 받으세요. 자주 헌다면 비타민B12와 페리틴 피검사부터 하고 드세요. 먹은 뒤에는 수치가 높게 나옵니다. 콩팥이 나쁜 분은 스스로 시작하지 마세요. 위를 잘라 냈거나 눈 신경에 유전병이 있거나 약을 드시면 의사·약사와 먼저 상의하세요. 여섯 달이 지나도 그대로면 그만 드세요. 두드러기가 나면 그만 드시고, 숨까지 차면 119를 부르세요.",
+  "items": [
+   {
+    "name": "브론슨 비타민 B12 1000mcg 베지테리안 타블렛",
+    "url": "https://link.coupang.com/a/jV3XSEXvLE",
+    "image": "https://ads-partners.coupang.com/image1/Y3u_-nJ9qQh1Ejv2Y_rQSXYVeSuecMoOtw2uF2RpQEed7bKzqgH1_Z8PkZdzfTYcDP6tuGkUEA5z8iWzThbuGO5g2bzUbIDudjmu5DyJxcKku65BIyKT-kDn_BfNRvIh3gLiRe2sr9A7aXbOEJ0wYgAJOPe5XnWLYJBT-ICMdVYZwopl6S2ZlYm1hE8kjH7BuoXphWUri9Hp1-nLqrdTPF0ZAgpYOP0znuidfxE2svG76i2WzdWtdniwPvbYz92d1W06GoUjPqegIFi9XnD1nFbNRA4MQQzeREUVM5kAys6dKDNVVMyhaRZyjZ68xagBIQYpgdWEFOkzFjktT7DIycodVQdfs5FchnifduxhMFqR6OK5avIMXHd_3AW9qXh81Z6Ric03fUiXGJdbTCUiBkhniOsZ3zLNZhQEttb7nILT_zL9E4ZcAywEGbv6bLW_UxkouD69WMuxIVpKvkGaPFdqFIj3S-xGBKL5mNNwBo1Nypqg8cTj6Wncecy--kCLqpqLe7R7eUuxsfSk3nZ92_SRoTpUUz9-9FPDm7PjBuyPPKeXbAljZLPMmIT0O51AysAfziUeOfNmQ67sVia7NGZ94NpaL7WntqKstiU=",
+    "price": 19150,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "비타민 B12(메틸코발라민) 1000mcg, 120캡슐, 비타민 B12 보충제, 에너지 대사 보조제",
+    "url": "https://link.coupang.com/a/jV3XSJ2ESG",
+    "image": "https://ads-partners.coupang.com/image1/5D22EY9AF2PIOJZ55Cn4w1uY6ctXOH6egR_m3DJKRx7O_KEpCF6OZXehiHBLo7ttaN7ql8Mccg65pF0C6WIABvJdKxRWvNOeGNQiepdHuiAg7Gx43D4kFSDZIiDfMvRfhQ0DexcoOv25azSXNKf3kibec76a36UA1KCevdMx3__556a-Gjspaizy1BCK9UkG4umdOzmuluxdHN7QkhMrxDxaM-P9mUYcmSn_6RQTUldJXINdKFVzrT9GT_8IKm5AlXh-SWgE8ALokKvgMpIfe94klBTw6F4ZAGmLAat8-6BK41s-4YokrqVu5acQINzPjEscSo_wJ4uohzx1ZmloAoy942YyQ20ktr5Pbr4dnNL85Ur_FxABVhgoGV81DxRw6bMtlMxVKaxqEnIRReDrcWmbtSIh5ttKzxi8HIwK2phdfdnQTw06Sqa_dpxHfK405bWBEHQ_hGJm3Z0tWcGSAUoftCg7MshO5YyHU_jF9E0mV7zyHSUFczMAylDu0D5rJrPC7eoDz11PyisRzuqU2Lku_CATMSEZD6NJTRHvXCReglPMCsMK-pi7Vm9xzfv3pj15sZZrg37N1pFl748XS2-Gi6Ok7vfY0k4=",
+    "price": 16100,
+    "rocket": false,
+    "src": "search:시아노코발라민 1000"
+   },
+   {
+    "name": "뉴트리코스트 비타민 B12 1000mcg 120캡슐 1개",
+    "url": "https://link.coupang.com/a/jV3XSProJg",
+    "image": "https://ads-partners.coupang.com/image1/JP9cRxGGnETamm-jJDl8IxTvldhZKDqMpSZELNx7Uct4tE5O5KVfxxyGGACUyf106RtDxrmlCR_-G2Q8Va70Cl0NTstoL8_cXu_mdtmfIkVXGJkB-xIxNG5Vuh9B6ekrJPpOltbxPjOWsnxMVe-ZHPqY3r3ZcnFKqyAMOT_w9jfhKhjdCzi5nDr0Jv1LCqeSEIAuXS3hfVRGUQ6jeHtYlHl03e6fkGmLi1OMhFuWmUs9P1T26IdavT1UM2NTaylmFGkJVQObNjUWUHcO0QBLQC7I5c_RiHKWhYRZSEN5khxv9A7NgGAFjhihvUxjeAYzXGKsQ_JtD-xH_mviqO09O_vh_Qc17J6OnkP6jERstVCrH9FOh_QueNbvNcOWEuhh23VdbZnuNkS2QO0FljaHDPZsGowgB--0rq_XFrmaS3iKelURcYXV4vzwgfx4FZsgErlMgD0guCwCYXeA6a9uEUAYxWDb0ONEtfyJllcQthDl1EvVod8jkwzlV2uYSzkqI8-DqBIbTI2iROEq2opMYv5Siah-ZuFLyMClMucZcMUAQ1sT8v9sJZg2uQ==",
+    "price": 14500,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   },
+   {
+    "name": "Solgar, 서브링구얼 비타민B12, 1,000mcg, 너겟 250개",
+    "url": "https://link.coupang.com/a/jV3XSTwTGS",
+    "image": "https://ads-partners.coupang.com/image1/GRz78DjusIVC51gtGQEMjuFvppF6-8KPXWLDnhz1n9HRoBKdVLOnaayIbTDVFy4WqG4uLKl4sfPeW_VFDvGYwZhm9-emJANXAOd9RcAVGRBTuTiqshciqWNr_in_O1nnKQFuVShanJtXWO-0CmWGq7FO-j7HscWuKPn3jeH1ouyfThVVp-ODUXnUS9IHWRwGNLvOZNlJtK0zHDsW7u4blpHc0_pee_C3uU6pZ5K_8FHn0fzXWkm-m3rA1MVS9SSIcH_CMmEzhT0xrrmSVuIiHoxTMWLf6B6SE-WXcHNkOw3CpfuoOdMAi-FEByeLS5d05two3HYA174ZitDbamygu_cbBIGEO3wof7e2NTCxL28z99pDS21mEYpVf_umN-M5kotnCL8argyyQqIKdbtdivRFpyVk36oLIp-CA1tcC0LZZZ1wa-EttuUl8apgoGGMy1ExQV7Ad0r8Q5_olq9ruiU9FyvOLUSDkpdHiFqBatG8lMfHWpwbKbau3tjmX34jONfLe7Gmo59Madf7mORvCpIAuwf1QAg_lk7TP1BwaVGZ9ATXdN-MGGItl2g=",
+    "price": 35000,
+    "rocket": false,
+    "src": "search:비타민B12 1000mcg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "입안이 자꾸 헌다면",
+   "비타민B12, 한 알에 몇 ㎍"
+  ],
+  "rule": {
+   "queries": [
+    "비타민B12 1000mcg"
+   ],
+   "all": [
+    "B-?12"
+   ],
+   "any": [
+    "(?<![\\d,])(1,?000) ?(mcg|MCG|㎍|μg|ug)"
+   ],
+   "not": "재로우|컴플렉스|기분|5000|2개|3개|240캡슐|Swanson|엽산|폴레이트"
+  },
+  "seo": "입안이 자주 헐 때 비타민B12, 하루 1000㎍ 먹은 연구와 제품 고르는 기준"
+ },
+ "period-day-one-ginger-two-days-before-120-story": {
+  "title": "한 알에 500~550mg이 적힌 생강 뿌리 캡슐",
+  "point": "제품 이름에 생강 뿌리 500~550mg이 적힌 캡슐만 골랐습니다. 연구에서는 생강 뿌리 가루를 한 번에 500mg씩 먹었습니다. 가루인지 추출물인지는 상세 설명에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "생강 뿌리",
+    "rx": "(생강|진저|Ginger)"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "한 번 500mg, 하루 세 번(제품은 500~550mg)",
+    "rx": "(?<![\\d,])5[0-5]0 ?mg"
+   }
+  ],
+  "note": "진통제가 안 듣거나 해가 갈수록 심해지면 먼저 산부인과 진료를 받으세요. 많이 아프면 참지 말고 진통제도 드세요. 피를 묽게 하는 약을 드시거나 위궤양, 콩팥병이 있으면 진통제도 먼저 물어보세요. 생리가 아닌 때도 아프거나 양이 갑자기 늘면 진료를 받으세요. 임신했거나 임신했을 수 있거나, 담석이 있거나, 피를 묽게 하는 약이나 당뇨약, 혈압약을 드시면 의사·약사와 먼저 상의하세요. 수술 2주 전부터는 드시지 마세요. 속이 쓰리면 그만 드세요. 생리 세 번이 지나도 그대로면 그만 드세요.",
+  "items": [
+   {
+    "name": "네이쳐스웨이 진저 루트 550mg 비건 캡슐, 100정, 1개",
+    "url": "https://link.coupang.com/a/jV30vQY9vg",
+    "image": "https://ads-partners.coupang.com/image1/iMAwIOp1RtPhWKKViEvvzPBgHjFATQMMvF7fLOEJLHbKjcBeW5Zxo8ujIGUTkEdqdYAdTHkpg5HudZXPV3SMeqfgspvrkJ9AN-ELvFKHH6UFDyBhpzgHd1OKF9ZkrSzHICXhVUGP4aapVmfyikl3iXAqJH6oA-a1GrDE2va_iidxdKap9hhMH_3lAUGmcc4wRzu5s_PVdxqNDWRIKf2pip4mTp54O2_UuKEzBkIzVlXpIYMD1AAe-iRunQAdZU8ZC_ME4O2ceCfKi0Tr_U9h2wBpn-WzqEp5GMMf2qIuhP5C0dJpBuuDv8ABYPsq7HpgFoA3ER33-wWWsfAOdfqSHcMGMPXH4vWa86bTr2IRuFpfVJKCtHODGJFE5QlimwuuwIVu_AVMGaqnImmN_McH-3Pa21-DmoGq35nBdNP7Vc2uClvz3dcQbjCnqEALur2ptvlU3-R8ua_7w5n-Gob8Zxf33jVz6jkgeSzi9zEaJuAXbcdOcIP_A-djm5hYG6BvTCwEOQlycQvfmbB_Kp5Bmvezpm3Gg1zR58B5O5Q=",
+    "price": 13700,
+    "rocket": false,
+    "src": "search:스완슨 진저"
+   },
+   {
+    "name": "나우푸드 진저 루트 550mg 베지 캡슐, 1개, 기본, 100정",
+    "url": "https://link.coupang.com/a/jV30vWzhOC",
+    "image": "https://ads-partners.coupang.com/image1/OI7fSfRmIoPrl5-VODJL-eASoL6N7uVdWQuApBlJ9lSn_I4wZ89Sujnqeq2mx7PxZUVGADh4ecKCastf9IJhEF7tji_So1e9VJI66mQbia1qMaSUPF5T08rV3v2-veUWKvubLAYRjD7icU0JXY8aIProIthyLtwoeS5hzw5JCPSjIeU7HzFuVe4Sta77GYzViZJydAHqTFQAeWJRxMYMPXgRV-br4a7w5io1jTlyAerQ1bRgRAKlTV5ywxdCpkuvTThk9EChCQJ9h6Uu4_6cx01JXGnDZTKLEFWHJvylkxYAfpWPY0DJn2c9cUpkfWBL0WpoGIGvts9rNbg_8rYG4UliGlfIY5DtL2fdgRGYO_WOaDPIROzUjmm4FUORIAxercHegEkWDvjemBWGXDlvM5Jz0U3IQYDWzYNgsgETWuXRb8T2XZ9N4dwmm0DIuLvZf8iXKiRfBV6D-JLsEtL8z67IAkWSB-Y2HCD6cZ-q9Ec89eOxcPRpxvLE9usDRDmP17gahdbRklCW1F83O-m1CA07A4ZX_xIkl5PsaiL5KA8=",
+    "price": 12330,
+    "rocket": false,
+    "src": "search:스완슨 진저"
+   },
+   {
+    "name": "네이쳐스웨이 진저 루트 550mg 비건 캡슐",
+    "url": "https://link.coupang.com/a/jV30vQY9vg",
+    "image": "https://ads-partners.coupang.com/image1/SNjsL39ZYq5ahdqzSAwz8V9UrQ7lpjFa2_--cPAUmX70sl35lIIEyCNqm6Ijv7g6J8Zy8FMl_P_uxwX9gJBWn7cZ84w1ugMCfhgSBWXr0uEiFs9MlRPbx0hn3qNSKGV7KgLy7-PVqBva6v3O6qcA_adQ9eOYSl1MwrnVb00ZjwlDPyZL1KiVHF6XY20kNF85NVuRE9xJhnZFvbyADfs8wAx7_TmQ0pfELx3DEDFpysmhU6j029cf2q0twQI8yu58CDqnusIFSVn8MhDnT2mNs5oBjj2r5d28Gsgc8r1qxYzGHHWeTq_j5jsrmkKSgfheCt7DzJAxFgh3yBy1MmYuBukadsk4jYAvxXxnRDlIqoXE_bLbWwk2slewDi7hLYJZ_iW30NeiY4hWDlfAhEV8qtviyKe_8XlHC04w7sXA6FxEymEBNRP56a99-aiuZt1sZYyqrf2RIsnyxorhl0H13Cbuvr73V7MpouS3sCcm7aLibSdg_PNFVRfzcbHuU2YDZWxnAunDaQDzZKQNGcG0cjsYYDHQA-HzQmRCskmkwHBao-CUgPU=",
+    "price": 10940,
+    "rocket": false,
+    "src": "search:진저 루트 550mg"
+   },
+   {
+    "name": "스완슨 스펙트럼 진저 루트 540mg 100캡슐",
+    "url": "https://link.coupang.com/a/jV30v2dDbM",
+    "image": "https://ads-partners.coupang.com/image1/PDGQU1SM679uLpm0POFSvpVrxOEZ0Sb5-5zNCy3PBZWjhhRF0KoLVgHXdHbEnbmE5DFAbnREB_-pEBn9rAqnQg213FSqUIr1v2iDk1k1ZjRZpnxkimkb3NAvukKzudpmMil_PXIts0SWCK7Xc4gkgw5GeGqfJv6GiUk2gVdJbGHmp0iXi9BQ9P64awlvDbuqQVG4KI82PLu8-5t-8E_ltJR0yu7fmIX7o_T266cuRe-VyxVq-ewQAVWm4wmGXheakkWzB0oNy7We1WB-6diAiJ5W-hQUqpt6LD2aY4yl_-tktaWVLB9sfEudty1wDOwvE09lnZqLkkhbFkGSCcNg6QaDhO8n9TpG_QhojkS-mmohXlIkaVIw5FQMxm9N2OVHOdyi4k_TUKhrYNHOusPzTxyI-xjeSIs9mt2zGTSTl3LjW0ni95X4vpP3J7p82NXFmNyp7B63K1W44v0p3QvESP492gLLKza4C0x5hJd2-FWx34y-POMzJYV3cVLn_cWKm6jfXHWs6FqTsupkugqkY81kmzTtw38EI1RN3UjDZx2cI9Bt8kf7Vg==",
+    "price": 17600,
+    "rocket": false,
+    "src": "search:스완슨 진저"
+   },
+   {
+    "name": "나우푸드 진저 루트 550mg 베지 캡슐",
+    "url": "https://link.coupang.com/a/jV30vWzhOC",
+    "image": "https://ads-partners.coupang.com/image1/DDqagSjgMtKhZzpzDIn7iB0FKTnZORbmw4XmJurutAE1Zi4wjf-_BF8Pal0XFKt1F5Yl2LaCEZb5PvOhl1MRkDBzCXFHkpKut-9n9ejCWc5S7CbKMQv7cyEoAIalQnt6_4wrjCE-_doT4fVtQj1OhV9hnqw_kqKosuEWXyb1mMziLQJ0_rKV05LRLsVQR_yS8hGplF7_-uuHZN1xIBQ4SWrvKJDKlbyaX9ytpZ4VUPiZT3b8q0a8nh0PRp77RHmBkFcSSBm_adkZhCB6W-U_zjgr-cAUZITDDi18vxKVCr9Z-F_abuONaxRQBtBJFNAEvxwNSPStkTEPEuSwrX9xKB-kSPJnbcpoZA_6sYekuz8Shm2TFpnRchnor0feL7fjrPzRVgZYil2yDX-Qby3U6sTS65JCrNzJarCoQfpk9EbVn2Lqm6M872vAmBDUzg-Ewsw1Gi8N2YAEMecG5Ga500YN9GXbFyi2PWihVRFVMo1muS0rQhC5yJ1uWKVe-AHLtf9tSHElfESy6Es9B6ttmi7FcrblXsKaVE65AOYfkUrTO4UpNkhIeFM=",
+    "price": 10540,
+    "rocket": false,
+    "src": "search:진저 루트 550mg"
+   },
+   {
+    "name": "솔라레이 진저 생강 Ginger 550mg 100 정 효능 효과",
+    "url": "https://link.coupang.com/a/jV30waJXs4",
+    "image": "https://ads-partners.coupang.com/image1/hb-ksM0f0m38-NuIhTOXnlr1z-6FeheqBMuXhqELoRfQc-QZyQnp4QeBGGr1EVPMc5gcLdN2-KRywoSTGD0wjHtcVY5bQQ_1g-C9JOtCcT9TbnvRKO_SDgCMzima8xeKO5lQ8weinJpBrN1ts4TKGkACiKsWIPEEO397eYjwQPatxsKG_ngES4PoWDjE8JK9Z4c-WXaP4ejfnloTOMKEc8RQbCny1q7MbcJlV9_22pWvLPEM5DCQowYMqpyruI3Odd4KH6_cwkZUyFRhQsaBZjb3_a8X9HR_RiQUMP_z7sBmuFJzu5Odg6Z1qTAYtd1-mQcVNo52OnVXsUFRDJ164dA9w8wxg1GVnCCcJWGxnBOPUQnvzKiG4yc-8OMDIxU6Se9clwlvUilyIRfAZ5xCykztGPJj_yvcVZRte6tzZQwgrXK0ZgzZnrm-9SJKOV5BuRUo4bWV2Md6HYJA0tgsFg8acSccMUxi0yclpusDAaMtFNqG2MG1o7KAoXEoimDoXVZgKA7apqaLAYWPbK-9VFOv99US23nMxXWCAQjDCQnBII30raRkHw6J",
+    "price": 17100,
+    "rocket": false,
+    "src": "search:진저 루트 550mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "생리 첫날마다 아프다면",
+   "생강 캡슐, 한 알에 몇 mg"
+  ],
+  "rule": {
+   "queries": [
+    "스완슨 진저"
+   ],
+   "all": [
+    "생강|진저|Ginger"
+   ],
+   "any": [
+    "(?<![\\d,])5[0-5]0 ?mg"
+   ],
+   "not": "끄라차이담|검은 ?생강|터메릭|구미|강황|추출물|진제놀|3세트|2개|3개|발효|암팔라야"
+  },
+  "seo": "생리통에 생강 캡슐, 한 번 500mg 하루 세 번 먹은 연구와 제품 고르기"
  }
 }
