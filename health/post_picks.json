@@ -34433,5 +34433,334 @@
    "not": "소금|가염|시즈닝|과자|강정|캐러멜|꿀|시럽|볶|구운|카라멜|아몬드|믹스|오일|기름|정과|분말|파이|빵|곶감|, [2-9]개, 800|3개|피호두|껍질|재배한 깐호두 800g 반태$"
   },
   "seo": "LDL 콜레스테롤 높을 때 과자 대신 호두 하루 30g, 고르는 기준"
+ },
+ "prediabetes-after-meal-spike-pistachio-30g-120-story": {
+  "title": "이름에 무염이 적힌 피스타치오",
+  "point": "이름에 무염이 적힌 피스타치오만 골랐습니다. 껍질을 벗긴 것으로 하루 30g이면 됩니다. 껍질째 파는 것은 60g쯤 담으세요. 통 뒷면 원재료에 소금 없이 피스타치오만 적혀 있는지 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "피스타치오",
+    "rx": "피스타치오"
+   },
+   {
+    "k": "소금",
+    "v": "없는 것",
+    "rx": "무염"
+   },
+   {
+    "k": "무게",
+    "v": "160g~1kg",
+    "rx": "(?<!\\d)(1[6-9]\\d|[2-9]\\d\\d) ?g|1 ?kg"
+   }
+  ],
+  "note": "당화혈색소를 먼저 재세요. 드시던 약은 그대로 드세요. 당뇨약이나 인슐린을 쓰시거나 콩팥이 나쁘면 의사·약사와 먼저 상의하세요. 견과 알레르기가 있으면 드시지 마세요. 먹고 나서 입술이 붓거나 숨이 차면 바로 119를 부르세요. 밥과 기름을 그만큼 줄이지 않으면 몸무게가 늘 수 있습니다. 석 달 뒤 다시 재세요.",
+  "items": [
+   {
+    "name": "미국산 무염 생 피스타치오 비탈각, 1개, 1kg",
+    "url": "https://link.coupang.com/a/jWngMXXVwO",
+    "image": "https://ads-partners.coupang.com/image1/DXjf3GdoxBPaQ1MGDXPFkSILPV53R5GTc7iW5br92nW72jS_Llhuw6tcTKqhIQWYS7_-fDAlwtFGU5biYPSq76KE9W_fstKfb-rTfDqFrZqatxDovrsmGVBKk2d3-uYarjUmovh2XMyYCflsafBmNPQ-n4E1qyn6kLLD8BplpULZrf4eef4ZtECZjL21GzDO69Rz0QVoKl4hXdrquvHX1JIk-sZt94HvYqmXS4HJsr_aAInQ6CE1n5a0tpMqwn7mCQsssUWLGsYDOARluh26Ns_GL4aEqpL0IzT-x_VrH7ymWbBlWutkPXqQK-KIhmSxNp7fXSoNw2dYYQnwpixxjorQD2dFRY00BIXgM2v5nsKDmXXROwXs6b0pb6xZG8SP6hgdForKeD8DNskn7_ouNxd8RxXbrnJVN93VeFllesGx1MJgQ2g9lLgIbUPHSWAJbKUkddsdTSh7e7YCSth5IxH3HSEUoGgYD-ydzKw2ZSdQBHYJIC6V1mQgATI-AGKBDA3o-VwK08W4_Ep-z9-a7bm-xFhFkKkpk7Nh4hGWJaHnLUhNnhb2e2Ru9oxP18bCn9aIOC_oObW2KswLeukO3M5E_1X_Dr5psYvX",
+    "price": 24700,
+    "rocket": false,
+    "src": "search:무염 피스타치오"
+   },
+   {
+    "name": "원더풀피스타치오 무염",
+    "url": "https://link.coupang.com/a/jWngM3vsWq",
+    "image": "https://ads-partners.coupang.com/image1/GhWn9corFJNJ-Kf4GnxC10Bj2r7KXoMNJ_gT-Fp6_BbEh_AXaCi38H4nBRgBOA4IUT_IbAXLHq8HY1xxWEOMhUASHk-Q50zaXs9IJ0OtOSFpdeO0p0YeiEw8eXpUEyxjuu6i-gyl8fOW6ldV5nAq7NLjh_SBPDu0D-mAfnRBIR3uy4U6nUTCX3h2FHVPtCm3yiFeZGN_o-n00GOaPnbi3ldW9r0re8FfdzpfpJOyI3TCDxkDLsEhLFa8XWZbTcumkcdMtCbIqEiFa-o-PWnQhV4Kru2hskdbJcyoyjLL-q1wo75YR-zjGvVqpttPw3YrBrzdCqPmhmvGXphyD_r2PtB1qjjYc1IQGRU4o-jS2hZMBQ69ioqCwmCCKULSZfwRLuSsgwDwwcq3bvA9vJ2dqxqTgDylDgrfEdH172bu-NBIBsaXmALQYe8HXb_yU9WUUzP-soekPPStECgvStsfwcDetODe5DqJuR_1Ikg6wHMCgxfs_lk8Qiix-U0LYYlf3Bz3gK2-IBsY6_eyLCVQgnBOBWedsfI3lBCBb674yvfgeFsSvqd_NqNY28xspWEjOjiYcVheyZAgGtc4N_DMUMuT4zfYZvfeIigGaRznRnPbVMUt",
+    "price": 29300,
+    "rocket": false,
+    "src": "search:무염 피스타치오"
+   },
+   {
+    "name": "썸넛 무염 볶은 피스타치오, 2개, 160g",
+    "url": "https://link.coupang.com/a/jWngM8AB3s",
+    "image": "https://ads-partners.coupang.com/image1/llD2fftmfOInmCEwlgvhYzGCv38sLiXws5TGTdJycjwT6Gufir1MDLNS2fHbhp2gyHiQM-r0UWL_JG2iWPy0S1vuG_KcmFHNKAEG1IfnHKkdN_5suxgXTVxpmOGNpjgcl6qVy4ztvL2wKiyr39NbxHtUFbKO-IwVPnu86aWZdneZGvBXj0yIdv1pL1sorFU3FFhgl5NgLmnARFJyHSRznH0W0dBpmiv82EB5PJYGbPNMHCLRX5mzKNkseyp2MwbS1fDnv1N0jt7vMRDvE3O2Eoc7kTQI6AB4NRxItIKicl1SsHYVQ7y9C9B39XP-cavPcb7g78qH98kVXs-MufglMT8d-9ZxFmSTZPJtGIQnH0E4HZuGcGlhQthNHS7xOf1pI1lV1ctb7f9eF4v9sufeYuFuAI5CP6_ss_Cq-kyEIMtabTlFXIskkdQPgO6GCpfq9ZAzUzIpArjxE8CdRnMq66J7yMI0AG-kRWlURBtAxhjQp_LqAS6O1fsF2FPIZT-1Ni-lZ1Kbkm2UMSoZgK6Huc26iBCiMYoWx6f9MRIFbw==",
+    "price": 25790,
+    "rocket": false,
+    "src": "search:피스타치오 1kg 무염"
+   },
+   {
+    "name": "한끼공간 구운 피스타치오 무염, 1개, 1kg",
+    "url": "https://link.coupang.com/a/jWngNdcfBI",
+    "image": "https://ads-partners.coupang.com/image1/0IRLqADvEE2WmN6w0NVfT0mBUCAH5UEqrqVuGOUqBsesf9HbdK6TG_0dSHW5ESX_ZBt4-uS__QI4MIicQ1Ya1dBeebQmTshVtaFk8Umr3bEeSj_x7N0HzK0JxamPwckipzFV_PCkeYpIbNgXJUHIxXIDBVbL65cnKbWN-QfHnNzeVDRWQMUq8o0R7ExLa1t3I-VAFZFVNnCj7zHMPEEb-9zHLBRNGeo7KWp5qwpAdbxHll9PWPc1wORhSADVv4ReTBdP4FRIskOXIXHpm-YHhCltw0z4a_1n9-0HOYw1jAyJtq68EJkDzUiec3MJnHkLksfR-8R_hPjcLttPk5Clx-DX2r1vh1Y3CRdddXfF2Y4QiWgYji4cBfF6g6dEF3PauxOZ5VIIzEQU5fib8ZtXjdYSFvNs_KmHsuo4VdBIvEE1JkPBdtRaEpdP_Nt4YT4jheDT1u5q8MXpGbnFMJVYzY5NpkrRbOprvBYQSH2rs90UZBoxz6hWBLcxP6MudHflym5d7GIdF_wpIr-QF2i7MjJT3sj7kqep2pER09a1kPCGUQVddOwvekZ59pKT2t7QHysqtn39-A0Aj3W6moTP9WVNP2qJLM8C49_xWoTh4egR_Q==",
+    "price": 28900,
+    "rocket": false,
+    "src": "search:무염 피스타치오"
+   },
+   {
+    "name": "원더풀피스타치오 무염, 900g, 1개",
+    "url": "https://link.coupang.com/a/jWngNfQEIS",
+    "image": "https://ads-partners.coupang.com/image1/gCNsSmLeZQ3DglRMgPhJgJUDel2W-d3pLmQu8Hgd60ig187dSgoaLo2ZdUphz_MzclcKyTiV9OYeNhp9JsgbMOBlykbgfWqwSYXLYWOLD9l-_kwdajFLShOVZu0fx4-GlKouUj8o-Z1cuL6JESDbJdfsULCE-zBhiROY2VQHzDQ9N_SwdOuz_ic8oG-ctqrBu4l6Ev8_FfuROAbZnM2MFuEkS_GaAMq9Wcf5etC3gO24SCQGXjYkzon_oTeA2nQJOzOZ-PbjxkZz_S7AvkjMPDDgm2QWSS4DtsAS7h1HCFz4pnA2w-JXZC8fUCmaoAMYYo9pQreayQWdYsdta9T6M_yWoXXqXzEsNmFiItsWmkrLv0gfWwgA5lVHa0Fdqsi3RmNiMxpDIajSx82RSdvHE3K6EEfs8_wpQqggqg84Lq-HTHRjtlhV1M_6rQLhmKOx9V1GgTUOPd9thZfZN-IuPoyU7jehv9ft-VcDs6NdCEIPYMiIJgZ7M7cs3VypRfDyOks4jp0fFKhIiWWgaAsBfKoz-vok-r4HRxUBwmuAaZ6HU9fG001Wq7eMBjtigbTQn1kQ-mPur4EXKn2vujthlsT0CVnYxShIsGHWbUYjNjnkORcQ5dCQwQ==",
+    "price": 33000,
+    "rocket": true,
+    "src": "search:무염 피스타치오"
+   },
+   {
+    "name": "껍질없는 탈각 피스타치오 무염 500g",
+    "url": "https://link.coupang.com/a/jWngNjGBl6",
+    "image": "https://ads-partners.coupang.com/image1/mcS0suVxf9_IAuEvmQ4KGXbaDWlTS3WC3GVEEjD6cszEooYjSPYfSpp6TLjd2AATU75DAT9dbORq_w4CfEqzV2piXE2IxOGpfqHNlEvuo1ls7Ox2VE-a4CwC2x1Zkt4ai1hmYh0kQ8J-8_3-3-0HC3DAYhovOJFJaU-fImC-wKGrds8HFHEsiyZu45urcFSOL-Y7RcCsvdZwzNT4VUWpRwe-v41dYXGV_zlF1nnUuQ0Ds4SnPkq3rwmlIiNyrHgyECEn88cqWZaiJbMvmBBWzM3DKbIUloYRBgdgM5vvW_i6_EZSCfm16zKNihz-vIpcmgRLJZfWCNTD3leiCSvfnOTOT_N3dsaRZATnga4BtMRAme2kDQm3OBfWBKfNN2sCMajY-XfWUxABp55Qt5CVLWrLmFqvy2qIWi8pJ91bfBZyBTBbWc5juMWJmLezw-KRfDwV-4JPiIzvFKseqSGrBP0GN_qRdLwCqcNDSRViWUFaU1us0sTZO06ZATLh4qkdnno72eWeRpvNH0yEJhzztaLTGR4cUhezVJwN34El8as0WWdu02NSiPjCNy-ZPcUnC1yTP3_tLfZonTVoDGiigZ-8NT9HEKmTva9rJhpnvnhAjrjusjY=",
+    "price": 24900,
+    "rocket": false,
+    "src": "search:무염 피스타치오"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "밥만 먹으면 혈당이 뛴다면",
+   "소금을 안 넣었는지"
+  ],
+  "rule": {
+   "queries": [
+    "무염 피스타치오",
+    "피스타치오 구운 무염"
+   ],
+   "all": [],
+   "any": [
+    "피스타치오.*무염|무염.*피스타치오"
+   ],
+   "not": "3개$|5개$|[2-4]개, 800g|아몬드|믹스|블루베리|하루견과"
+  },
+  "seo": "식후 혈당 뛸 때 무염 피스타치오 식전 30g, 고르는 기준"
+ },
+ "rice-bag-too-heavy-now-creatine-32wk-39-story": {
+  "title": "크레아틴 모노하이드레이트 5g",
+  "point": "이름에 크레아틴 모노하이드레이트와 5g이 함께 적힌 제품만 골랐습니다. 5,000mg도 같은 양입니다. 맛을 낸 가루는 당류를 통 뒷면에서 확인하세요. 근력 운동과 함께 드셔야 합니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "크레아틴 모노하이드레이트",
+    "rx": "모노하이드레이트"
+   },
+   {
+    "k": "한 번 양",
+    "v": "5g",
+    "rx": "(?<![\\d,.])5 ?g|5,?000 ?mg"
+   }
+  ],
+  "note": "콩팥이 나쁘거나 심장병, 간 질환으로 붓는 분은 의사·약사와 먼저 상의하세요. 피검사를 받을 때는 크레아틴을 먹는다고 말씀하세요. 처음에는 근육에 물이 차서 몸무게가 조금 늘 수 있습니다. 혈압이 높으면 운동 전에 의사와 상의하고, 힘을 줄 때 숨을 참지 마세요. 석 달 뒤에도 달라진 것이 없으면 그만 드셔도 됩니다.",
+  "items": [
+   {
+    "name": "C4셀루코어 크레아틴 5g 모노하이드레이트 졸리 랜처 그린 애플 파우더 316g",
+    "url": "https://link.coupang.com/a/jWnK5rTyV2",
+    "image": "https://ads-partners.coupang.com/image1/2GjJNy00oMfd35wz2Nrnp-wQkH2g-NYNyusoXHZGpuJCvOugM6IDhaUJrqdK5ABtt6tmKVwJ8PRIIsjLZMG6zk1hnwBmqn_P3oVPnvPhrOK8Fl6q6hB3QY1bcw2Lsv8eIkOd3evHPKyIy3dwmKMzDd1v6ND4PW8ImOdkM4MM8_2VuDhUOws0J3rHM1fch46N8u07SL2nuuc7rPGVFEflyuudXs55g0oCpKSBn9wkbRp-Ou-RwPzsehRAval5j6yK8OFBkjiXiulSsiNqXVcH3_hlyj5h2f8TbqmYCl7xRu-C1gnqf2DKc3-gbMxDirVm_k6aHF3V7Bx7C0f7npG6SX-hTItO_YTWCzkmEa6W7SCWV7h322CF7-Vb0Q1XUi2SNMWMH8sbtuOUvbZ8m9sFc40nPWDrOvxw_wJv-OVEariwxEkchSjiStH2Zsdzd8AidDGV_NNEShOT6X5OWz6DIGqxLzQz0-BzFLDNlCuBG3mnxEW4vtI_EZKm0ciXGRDRuJ8EV1oTunQherjGCAJCzHyRn-UsOQIIqgMSTmjB-Ehyyy7hDdPJ0VqKmJA=",
+    "price": 36380,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
+   },
+   {
+    "name": "다이마타이즈 Creapure 크레아틴 5g 모노하이드레이트 무맛 파우더 300g",
+    "url": "https://link.coupang.com/a/jWnK5wAiXs",
+    "image": "https://ads-partners.coupang.com/image1/2Wx96gbMLDEmABa52Q3ilm3XnAuanFUB4US6bEyDNVdO1FILihQpem-u9zGqpF7GMWKB41M9cIhwEvzB1ffpZXLBZmp_z83fRhqXOlKFCM3bSr23gOiLZCS3a8Y4cl15tgeeIG1awmEVCy02I365W1ptMh7l2IElq2gIN7YqHaPrcoXoJEvaUptXK8_M5tP4mYrK3qr7gNEFfaEvi0Xc5f3Uua2ryNXFgGCM3DARIATI1_eiUYz9NTi3I5C4CgWLb3ZZDCXFgBsRsj5LbyCCWdipilWlzgyEccCW_3zoQbazlOYD02xzKy11y1FLYB3iUTfpDZ_C-SLQIZW0S_QvkFtmwy41DGYdZxwNdDe8qOU8xaKZNPM_4gHkW7PxiDNqrnsqIiPktWGS43wydanhDZ8sRiJ5159uMoDUcc-ijHmyXoa50W-Q5nTFPOqO5ftJ-EE8ZAEQC2Zavc_Rl1CvZio7ATCvEHKA5ivkozkluzQph9-h5AiLSreGbX-uB1gwFlexx60d0C_AOYfUvfxZTm3VjDG5YM91AZmW7BpurznvbBUIgN4YsSgWEA==",
+    "price": 39900,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
+   },
+   {
+    "name": "올게인 크레아틴 5g 모노하이드레이트 무맛 파우더 Creatine 500g",
+    "url": "https://link.coupang.com/a/jWnK5BnQWq",
+    "image": "https://ads-partners.coupang.com/image1/Squf-ix56a0cyfwkSm2lifIeCAOHiuif5-p9jxjMSeU67vuB1iQ-AP1941U5VVzns2bmPPkg7ioa4SB5ewpbbstea5nMAoYiMhr8BiqaHW3y5ru-0kfgO0G2iDT8RTnv9S1Ud9WNPaR2KbG0fmVU-ON6FzrUft1tD6x3imO-0YGm4kXxZVXDRkx0ZNkJjpXlsNSQ5AxORw97zgVaz8qsW27jCPHMz0j1_pE-Kg09yS5YSobMGcqPHSszJBb6Rffls2NTNi1xIGGFAqLWzN6XnqiIXtTPHFzl0-XtEFv0ENHt2qOGns5LFoCS32Hn1W27kV-KEmE9ehLv67sBelpMdclzoP8cCcjLReBM7qqOgxUwPjVmB_2H5PUiLInUm33Z6k1rVYlpObji9xqaP4qGfiKf-qWm0BKl2KpMQculwDUbgDpN6ZHOY0deT5sVKPdHOt7UL-J307jK_gkWgI7tf6OKf0eaZTs3_jgWvvbG53NAVqT62CAF3Ly6xcScO5maWmV81IRiKAIzN_7VPnkOexfLMi_hNnjYS5lJi5M94qE3Xx09mOpJcJng",
+    "price": 47600,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
+   },
+   {
+    "name": "크레아틴 모노하이드레이트 creatine monohydrate 5g",
+    "url": "https://link.coupang.com/a/jWnK5GQhSS",
+    "image": "https://ads-partners.coupang.com/image1/cLE9_uG9m057cNI2cAHfdab97mtmbVOHCkJnLd8-qOpBlLKMTfZez2_n4LpCuQ-GYbz_ZYPGbaKjjD-xNG-v6VpCFjP8tLI-npK1aaDm4PMIfUl5qK0xg94aU_NE79uY7DTdTsLp4VLLly7P27sDc6yOTkIeVBiqZwh2FO9WmPe08i3oOSDlxoKSQcv2BTX7OWxJ5MEbwOoU3zAMAYk8I7URS8ORDlKOwXJNBQpfObpRP0xrbk20sVdyAZb4gPGYMBLyMSq5XD8RvHT_5iPsGYQz-I7DjtS0icR1HEsAYHh7YWl17FaCz2XtwycBPgKL5ciiKNgDE67icQ9dcmZNmu46F_lQ9r4Gjt7PzZe5CZDTXytKtlvxepjIZgdj6kxtgYG4Iz01O-LoP3dFZC8Od21CC8lKb4djPVslKD7bVi83bxOzlqohH5RQES4T8KGUpcx5BCQ6P-ZsrayEBdY_amVdVm-rtqrgmdm53npNfoLfE7zAgRWWU-Eap5i0pO8UUMuqoeAmrmE4_1pv7yEpq5R_5RiMZML2iQByfYJuGL8HBf7Wu8EzM70oNsA6",
+    "price": 57000,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
+   },
+   {
+    "name": "하티푸드 크레아틴 5g 모노하이드레이트 무맛 파우더 Creatine 500g",
+    "url": "https://link.coupang.com/a/jWnK5LLt2y",
+    "image": "https://ads-partners.coupang.com/image1/nOUtEqk9_rpHWVmpnMnLiBOsqDqm6rJQht35vn-Ft3y_-4ZEypA8GJz1Tunlfgm6kF9-F0Xxfg0Hg7Nds9bTeZ9qwX8fdkc1s1zo_CVVomD6LtkYDhEJSqtFZPo9lr7JMP2KSdH9MgcGcgfrWqI5dDVV8TlnGhP0KDW35gJrYkfCtjQDGuD2ZKpKm9NiolI85lBPJgNh1ioszgnP-GK4uPC89qYCv73ULK1FENMdbfx-DqHKzX6FTrskl4BPX9AIfVL0N3zTOfkq3-6WqxSusxrAqxdhW42OaUF6m_f1x9ozkYFwvHrnh9mkpb8VeBSNhyAN3ypaDR0cdjUsk_rMb2Q8-rUWYMnb2zzTSkP_Y1W62XhvbFw1U2iF84G06MKHUPdpxRvB1BW7K23uxaPXcAmG_3flrjWJv2HWDQhFQ_9OMjd_lDVyLZYby3Ejvkh0E6M7r-bCxATXXOgH0Q0LPNXuYIyTD5uvHA6rQqhLfbs-L9pkp5EqjZ7ZX2EQMDfiSH_6VNy1OnXFQX4ImBygRg9Lq5rlgbxtpdusdgt4uIodTNtkrKJ-j7OGwZo=",
+    "price": 48000,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
+   },
+   {
+    "name": "스틸핏 크레아틴 모노하이드레이트 5g 그레이프",
+    "url": "https://link.coupang.com/a/jWnK5Q1qj6",
+    "image": "https://ads-partners.coupang.com/image1/D9VYIRDKqYI4wYIAD3zwf_XxrE_5CeIThZ5YUGM8Im614z7c8eCWJsR32xi3UJ-1CjdeJjSW2P0mP8R58UPjGe0bVglx73aWX9X72EwpMUeHkAHe_LKN2gmLmCNxMvjQ4AnZ2e6b12xq-jbhxh9MOeCc762UsPELuvEQxu2WoFFuEdsqUsfrYbAq5K3pTnOkc4tC0iT2Azk-Xa2RkgaNDRSSZGLAUVFEBNE6f7Df8Q5iFDFQDVDUQjCATtmtgjrOQ2DMkbm_WtVNZWvCf2C2qOKyJeo7kAgtgJUfShq7TXsF9us30KgZR-Y_1y1ju8_FwBje7RoHqyrEqehrk6xdMnUZ1j9UcSfiPyG8Vl8li6We2hyNMeI0A2UVOSszhMGsqHgVbhcwbV3tnzdC3axd114gnMbqTwXWmZSiaGpxQuANKXq_xs89SDXGW1SZzgdoDkb2M1pky1zue_X-aftk9DuVRyfQJ-xxw8v_AJYPN2ZdAoBZ9MkTb9zkgUcGjF-VMHs5WmP0Naty-VXEIDnN3SSxZx9PwNyaiT4O0GPuFaP0r-0vVs_zlsgyz88=",
+    "price": 29960,
+    "rocket": false,
+    "src": "search:크레아틴 모노하이드레이트 5g"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "쌀 포대가 무거워졌다면",
+   "모노하이드레이트인지"
+  ],
+  "rule": {
+   "queries": [
+    "크레아틴 모노하이드레이트 5g"
+   ],
+   "all": [],
+   "any": [
+    "크레아틴.*모노하이드레이트.*(?<![\\d,.])(5 ?g|5,?000 ?mg)|크레아틴 ?5 ?g.*모노하이드레이트"
+   ],
+   "not": "구미|젤리|카페인|벨퍼포먼스|뉴트리돔"
+  },
+  "seo": "50대 이후 팔 힘과 크레아틴 모노하이드레이트 하루 5g 고르는 기준"
+ },
+ "hives-pill-taken-still-vitd3-4000iu-42-story": {
+  "title": "한 알에 비타민D3 1,000~2,000IU",
+  "point": "이름에 비타민D3 1,000IU나 2,000IU가 적힌 제품만 골랐습니다. 연구에서 먹은 양은 하루 4,000IU인데, 이는 어른 하루 상한과 같은 양입니다. 비타민D 수치를 재고 의사와 양을 정해 맞추세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비타민D3",
+    "rx": "비타민 ?D ?-? ?3"
+   },
+   {
+    "k": "한 알",
+    "v": "1,000~2,000IU",
+    "rx": "(?<![\\d,])[12],?000 ?IU"
+   }
+  ],
+  "note": "드시던 알레르기 약은 그대로 드세요. 신장결석이 있었거나 콩팥이 나쁘거나 칼슘 수치가 높은 분은 의사·약사와 먼저 상의하세요. 어른은 하루 4,000IU를 넘기지 마세요. 입술이나 혀가 붓거나 숨이 차면 바로 119를 부르세요. 석 달 뒤에도 그대로면 그만 드세요.",
+  "items": [
+   {
+    "name": "메가푸드 비타민 D 3 1000IU 25mcg 90정 콜레칼시페롤",
+    "url": "https://link.coupang.com/a/jWnxyhw3i0",
+    "image": "https://ads-partners.coupang.com/image1/fsGV5MzH5tGMgBHQfjN3W7spRRCPJTS8B0-LrEt2Mdo7P4nOL2ILJzFwQvcJuvB-tNgOAcE4AIB1o-I8pUoKWHelBO_b2TZ0MejlYeSotz8KcCQPs-AWCRgF676oEjnmGvRZhGvJLVX-OMJ6i0HgHQwqYxmqkMOn4L6plM1tqMZFeukEMDwcDlKlf-DpARGVCA24OrwqikC-r_1c0Pd4AjeaQE0c0lc_34iajy7nov8tVFzatuWyDElkTex5XovB2ZDrtMWWEqfKGddzvfxhgidcpk-GhBWVCKarwXf_nIil_mc_K5_XSmLM7Ud0z-YhOtQENnKYkEvuCoxhLhNv3NHYRheQeAFVK1g67pyDrQtjmd7rV8OwQHo0Haq5lWaU9N9aK9QQyRnQIzTWc5QrL2DbWrVg188A7dsEeiq7GmIUzdbs65LiMD3dE4czA-8I8nu81j4WAFDJ5xDG7tKudeWaFWr6XDxm0NsLncz_S3Esame5Z3pZTHstYBXxqc7ArlxVxyNOT66h-s0FQP1NRSGJWi-lruGuoIAsfj7Tcb4mOnJXr5Cz",
+    "price": 54300,
+    "rocket": false,
+    "src": "search:비타민D 1000IU 국내"
+   },
+   {
+    "name": "스완슨 비타민D3 2000IU 2 미국내수 스완슨스완슨",
+    "url": "https://link.coupang.com/a/jWnxyltNTM",
+    "image": "https://ads-partners.coupang.com/image1/-psyurf56_unWahJ-pNs-A-o0eHfQMRwxQ1mx8HqnPGKx995NpzXrU4dhIWRONwP_E53dWZchdMXp2XGHzco1k-iEi1bO2BiHRa13wQBPtbfUQ1krXvFgkg65vFwCdkICrE6Yz2Jf310Qwe6GVQOnvHyfJKVhq7MRnfzFRf1YjF6MwoaywE6d1v4rqKZV5k-LbeObvkDzTgAwo6x50sALJnt3AULTsfRJKWxEAip5sBGxXIgwoTRsmW5iCBy9KuOI2HdD0GY8O4L8gZVxWAnRdGnLdc6M6cOJwQ6UxaHj66AshWsoQLpqHCnDT5ut_oNQQAfus11zfAEWfaV-yv5J1R-qRgczM__2HS_HalBA90Mo8BG6L2pFUXGZyiAsGIcJLfLJV-Nr0H2I5ICW1O0gLOs9ctf_sTTbGKSJMmPUxK85TchIfGRZa87hg2u5BfmJ9lrdaLyYAIgJVs2qCezEMmXIHuO28crPwETdpDaQQaEnYaT4JelSks5SMmeujbM5403ptSoEd6dgMMiTr6YqLV4XuQGSsf6FVCr9qWkBcj3uiuVn8MYk-c=",
+    "price": 39500,
+    "rocket": false,
+    "src": "search:비타민D3 1000IU 캡슐"
+   },
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/a/jWnxyoFrNI",
+    "image": "https://ads-partners.coupang.com/image1/r0RWTLzY7zu16CgOr2ftm1fke7ezfB9lutCmHlFNNFtgASI4AIEy8syT2ig5COOYSSzzrTka4U-Nhox6COjb21edQSCks6Kd_cr5Z-PkTrJFF2xDd50P4aUQlOHfM8GphcDyJIO9OIzj0Pqle4VgPZHnRVtYjurZhrDzgZGqx0phS0kGHJsgPdOpn-Q_WEpUA2BozWayBgVY0-aOjgUPlLuaiXthtuPR5x4TMsljTatFZkQaT8yIhPqzySTe5HkDcUz3nuYVCHxJFJSogbfh78ywkdg-9gU4-DnFl6-Y1PEb2_ki-kT6m5dqNvTRHVlEaw5-Z5hEkG1mjPo4dmryMZJaLz1QLM8OuwyuhMHF9hhZuF_RdFzmte3lhifyfQZJc41L9ApEyFrhEiD8xTHyAGmGsmnLUN5hx7XpyQ2dV6KSbPfOJX2fcUpjxhpZGcDdflQFOhl-2qIYVOCy8U14aYLn4Th_gofjHQPTH7-5Q--2CZoQJJ1jvidfgEDl75iudybK_XW5qQ1AvOOjb8vkRv_3YSfTEI_LIuEj",
+    "price": 11710,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/a/jWnxyq2fMO",
+    "image": "https://ads-partners.coupang.com/image1/WOfBPlTbGj-YMsNoWBKKwuL-LyHEuYBHz9QvB9bMCaRmYaLLomO1yQxCEX2XH4qPr0CtqFsQ-ze9BWz_xBiXdOBx6qic9VeG6ARNSPufHicLKEZ1rJgmu1OGhRpL3JjXaajYGeAlXmQbTYIWf39zf5JDENeHVi46XjUc-wAWRfNK3I2wlrYA2VtPOLCAA7w0jx3u-O-uZPvRB5ozd7DivPU3OmkBVdEDRt-FrsWnnLmf5kmbJtVYonT-M8pSRBZb57aF7FZMwYYBnBUjWE9sFDjWt6t8NOhWs81E7RZsVCiMxfsJN67TYERapdgNNNSoiZbUMvj8lndNrbntICzq0SzPqMBly__nFDR0R1U0GV9J9KWVeBH7EqYPH67tMPWX947aoPzTobQUdSgcFy68TJhM9KDU0mkx5_e_3QKW3-04wKJOeDBZNm2tzyMkZc-IIYqfvs8FxbiXoxG97lWPrAzThynsmYyQBSPHl0CrI9Wof_sSt-2EyRjTkiFToGjHXp92Uo2lMrJO3OCuw8ItVEnYgQ_PrBFqtllJCtyHY7J1h6E7",
+    "price": 12810,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "내츄럴플러스 비타민D3 캡슐 2000IU",
+    "url": "https://link.coupang.com/a/jWnxyuiZ9U",
+    "image": "https://ads-partners.coupang.com/image1/o2fM7AqC_UilnJr1ozl5tIKV-j_xRb9SzcrptfiAqW3e-mhqH0Quby6e6Be2HF8fQbyw3iMG4vOx3efuurnLt5IGq4s4yavCcLsIXTFuV2XbMLpSwmRWycM_lYCXb61wcvpnxqHHkxLEF5MBHUunmB3NMjUi0oHWnqCqyHeK16S6bu0GuhrfGaRkrBCtcHlaS5zDGAT6lVxrhiQfHrvvC6pXOuxTEJLY-mTKqFMgJl48nCOOVGK5t_mpfy5irCr7w9iZ1s4yYlcJPrcdLMBunzE6zfMfbPjhkw_zppPS8ReSe5QvzlbknrQOa2VyYGbRB2_c18rZo2FKbbTA93dsUzW9TvUNq8JHUW-mf013AV1xrsPIwG5FSjNXyATk8CVByki74YEqp3ZDxJ8bpIjj7GiAjPk8TtpqWWvKPkehPsLRwRI-S4aoN0hZZPNzqpwJZcXawrCg13qNjd3K-oVXX8jCgJQspZY_9yL70KSMDl3-NhiTlU1rPvnXVo0K4TgHSRLD7P7OU1ANy5uz4SbSmPok7Zaaxzn1cQ==",
+    "price": 11790,
+    "rocket": true,
+    "src": "mall:vitamin-d"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "약을 먹어도 두드러기가 난다면",
+   "한 알이 몇 IU인지"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 2000IU",
+    "비타민D3 1000IU",
+    "비타민D 1000IU"
+   ],
+   "all": [],
+   "any": [
+    "비타민 ?D ?-? ?3.*(?<![\\d,])[12],?000 ?IU"
+   ],
+   "not": "K-?2|칼슘|마그네슘|아연|오메가|뉴트라라이프|60캡슐|키즈|어린이|유아|2팩|드롭|Encapsulations|리퀴드|스프레이"
+  },
+  "seo": "만성 두드러기와 비타민D3, 한 알 1,000~2,000IU 고르는 기준"
+ },
+ "morning-knee-stiff-first-steps-eggshell-500mg-67-story": {
+  "title": "이름에 난각막 500mg이 적힌 제품",
+  "point": "이름에 난각막과 500mg이 함께 적힌 제품만 골랐습니다. NEM은 연구에 쓴 원료의 상표 이름입니다. 통 뒷면에서 하루 500mg이 난각막만의 양인지 확인하세요.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "난각막",
+    "rx": "난각막"
+   },
+   {
+    "k": "하루 양",
+    "v": "500mg",
+    "rx": "(?<![\\d,.])500 ?mg"
+   }
+  ],
+  "note": "달걀 알레르기가 있으면 드시지 마세요. 먹고 입술이 붓거나 숨이 차면 바로 119를 부르세요. 드시던 약은 그대로 드시고, 함께 먹어도 되는지 의사·약사와 먼저 상의하세요. 무릎이 붓고 뜨겁거나 열이 나면 바로 진료를 받으세요. 8주를 드셔도 달라진 것이 없으면 그만 드세요.",
+  "items": [
+   {
+    "name": "나카 난각막 NEM 500 mg 천연 달걀 껍질 막 75 캡슐 Naka Platinum NEM Natural Eggshell Membrane 75 vcaps",
+    "url": "https://link.coupang.com/a/jWnoD7rrDU",
+    "image": "https://ads-partners.coupang.com/image1/0t1WRd6cUaLN0zLl0rXzw538HzM1PrNXyhmpTlWd_me5MIt6Aezs-q7pdYqsUHUAqi_7K-a1o50rVfaP0VagkrwNOb-qDIUAW1FCH787lOoqI-u8p5k_cjhFlQxwJSHIXloLEdknb_RHZTicc0ybKEdE8-MxHyvWBXlph6f7pj9bDUtuo5p2dzjBL-DTOAJvEB4pOIdZDfIOhjtzBcJt9qVYHjKRAx5Rw7_EXXRpqfITjZFWG0tgkuL8-tU4TE5ba9uFCL01fDa4uKt5OZ8lEY2fBNk3F9-Tl8bya9WxHEo0HAwkW9wo_QcTkMv1CE6lzFG0yAfGwu0IG1bCyOTq-C4PzsaAq3rGYb5xYgHWlm3BgOumJyJtBAxFXn2R_W547rCjqR-QBE-mQ-hR4Dbo-eI1RpoZLY8o15ZudyCWzK5F2Rok-SzYvBFoXoVxZsJeJGd-y1VOuurwS1fedbP0arkQNJ1pf9dKiWb63liDXxv1vtsGmE2KFemVoeJ4wu7TiTBPzlHQkmxANbA9rwrlaHoPJl-28TkWyLbCZhYaVudCEoU4UvZD6piSaNEDBygmhYimZ3zI9re3lWC2Ezn6qs91f2GYdN5x0rxmGTbLFLPG",
+    "price": 59010,
+    "rocket": false,
+    "src": "search:난각막 500mg"
+   },
+   {
+    "name": "웨버네추럴스 NEM 난각막 500mg 100캡슐+정품보증서 캐나다 직배송",
+    "url": "https://link.coupang.com/a/jWnoEckGke",
+    "image": "https://ads-partners.coupang.com/image1/zf8N51JT7O331AATzVDI8i-ctk_cAi9gSvGOuHRi2mc7ltPEo70uFPAiTLRaqhrHA7JBmB6jXASjXRt13ZQKqf6JR2UQdKTlNZPz8YoEekumfoDDtvqlodlyXdIhy2FhXegTOOk6Cb12WVQH9oPOK17LFmzBUosL8P3qaCp0ePfGxl4duTEDie4anPqq2FzhJT6TBskCTWMIJWcD0KDJL_g23YyGFwq4Idehef4dsqAwlOgFWTxRx_TWsa1r37Sblpb_-N56Q-GAAzfBZO7_DcLKcRaPFn0SqkrKMFG2ZAjBLqDa8hB35joiaujcqc3K0aAG6oD---Y9HKJObQ9NcFwSH1f_zrBHo_HANzy0rncyE8j1GLxPJO8Z2fv9sAW8o_M-yHZewas3t1SQ1f1HIG5nfQi0dXDJ7tDWzLB2fpPK-fr53L_ebpQS5wI5qmfG_WICzsF7hq8abukvFAvBiqS5jgH63ybqGi2gTJr1mSn3zU-f3GMEV2H2Jaz5pcyezHuLRgXxHMURBKz93Lc_0yJdNTZPkKKw9Ev3ZfPUWYhTmnBki7Y3JGjJFg8H027lg_mDQJi9MobdLEHBOdb1SZFLuoUk4RTUnG_qcHwP53qgozE=",
+    "price": 89990,
+    "rocket": false,
+    "src": "search:난각막 500mg"
+   },
+   {
+    "name": "애드리언게그넌 NEM 난각막 천연 관절영양제 500mg 캐나다 직배송",
+    "url": "https://link.coupang.com/a/jWnoEgPQaa",
+    "image": "https://ads-partners.coupang.com/image1/WM8WX66nm945LlzHWJwyEzyCl3AABASvmOxJFfWoA5rhJHxDskvcZAISkIcLGZfIDqeuHU8ugdaGRR7VQOUqFXXHYNxoAP982benc8iKjaeKWGj0X0i6ORJg3fAJIbDjRLI5qPKHV1bSzoDilFti06Ot-Qk9juTmhD72piLaPMuDvUFP6hPvv9C3J-tzWAVI2yvbH9klFCVmpGX5CeOxMNSOyOreBK1ptAJSxFs8jBD_rXEU289dXBdKGSFNQlGyTPBFmU56rN72_BNxwkI0Rxs0IsnvWmKvgtPL40nsi0DWZEtavMwskn6GQ1kC0njHZBYAHhl4TzMMLpy2oINIEtgHsrO1KeiKReK1w6myESpmNbu7u0Ag6Qp44YLgH1Wg2uDdwmr-nhax7iCNvA7bS_mwF4EOOc-SuKs3vLiGeAFVr3PgOHRJwCxqxI3fPQoYJwWAuHCuxnjIkjtfsyjnOCqGY7t6Tb6ZVP0e4OljDkiKL7guLQ8tcHGndezIJlcMw7QmLa6EiZZD7FcUmW7y6yWaiKkNcpuuuo0-wIh4Y41PLoSCmiiuL7qK5qZKoPQMWWb6XOUjlCID_9QWQZ2pjzhDPDP1xgllFIg5J2OfyyyBUU1FRg==",
+    "price": 69990,
+    "rocket": false,
+    "src": "search:난각막 500mg"
+   },
+   {
+    "name": "웨버네추럴스 NEM 난각막 천연 500mg 30캡슐+정품보증서 BC#1341350",
+    "url": "https://link.coupang.com/a/jWnoEkdouO",
+    "image": "https://ads-partners.coupang.com/image1/QifcShD2okv6JE-4QmbCgmlMDYsDpiTVcKO7ekvl6PRA5qZolCD4m2Kimo1x7nh56YRtQuYTcq6HY_RhJM6-b2eMLf0BfYveCeEyIP1kEso9RA0LzkGdsdPY14qTsgfn6NeZDRaClCcracp11ZgwLiVcGEu-U5XJhC-zQtBMj-jFb-FpIAkkXBp_luzlDRLRAUA7-F4QvKsu1dwxDcBiV8AOVL7NiOplnoMclaqPbHuVO2gnX8vWSPGYdjz2MGMFO3_2_GMPo0QI6rLedFRj8lo7T-_hK5t52lZDixkOT1za4MyilYMU-m663IQxe1GbQ7YcwI--BB7eEc729KTXJiqjhFbWQN2nmHDj0NKBFCyXVtjQNmYOLyzREENQmG4LN6Zf-NCkgFUo0WaoY73NVHJOgkSlGDMA--JCnLefzUGKJ1mSnToxmBCrDIHO2gGuGLu0tOuJly2PlbrxcxRc8_DIwvhlemPbDdCvao8li82Fb4wPwiAZT0qYGlgd5fCtZpqujdAAhvXS-CzN5TBKINlf-8U1yVSJQGQybwRXfUr0r3HRX-tcb473zzcNJDCm8ocrl6GiqmZ7w-m0Do6GHhPLs5e_k33kLkebb6PsRxdONg0FyQ==",
+    "price": 43990,
+    "rocket": false,
+    "src": "search:난각막 500mg"
+   },
+   {
+    "name": "NEM 난각막 500mg 120캡슐 4개월 분",
+    "url": "https://link.coupang.com/a/jWnoEpoejc",
+    "image": "https://ads-partners.coupang.com/image1/nLZzLSh4ZwZoztXDnMUXL4B0PEutrXfuBmKWfhCfB43TPBM0ve_E_u0gM9T4wU8R2J4ILi90--PAC_8aofp4Zw9KLK5nT0mbLh32q3VvCjGL_ZQmexz0s2MXMTDFzz6YD1aZ0c-NneZn5PzhKxcpgAu9xiN60LylzvyQoTwDMFwzKMFJUj2zHWUVNTIOzLnrYnGZITDvDxbV7nCnVDlO6U6Oy1s_Q5oPUQs8QZ2O-WnHs-u01GutkMGgljoEHIQmymbpe8NoYTesCPp98gL9ifzK0kQ6Dk8tNfwuSLI-8Voqw2a9AMs-_Mf_tp6UFgJiVJCZkSaeoXxxw8ir_lVItzMdC-NTBYE-peZFn_Vj0-FfTdx6GF9yygzaydCCOLOVCBG1wGE1RlP4VzzoW7Pv3hKUKSiwI54WiVRsFr73wO_sIFQrSt3xG5F_kGL6lSrOKQ5Ky90LPX3U6MP8xv_-EzKreMLlBlVpWrbxGihUIdNuSSrUZYNZ90PHJOwNnAbZtRRokjtZWVi0ePP2UBEfgen92d6_j-6nTnb9vCYYdy281U4Pc5zAmy_xdpMO0gFIz8KeLzLs69baGS-ATZgPSaOuTow9WLFWqyQ25FDBlO0zmY1wXQ==",
+    "price": 47900,
+    "rocket": false,
+    "src": "search:난각막 500mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "아침 첫발에 무릎이 뻑뻑하다면",
+   "난각막 하루 500mg인지"
+  ],
+  "rule": {
+   "queries": [
+    "난각막 500mg",
+    "난각막 NEM"
+   ],
+   "all": [],
+   "any": [
+    "난각막.*(?<![\\d,.])500 ?mg|(?<![\\d,.])500 ?mg.*난각막"
+   ],
+   "not": "콘드로이|콜라겐|구아검|글루코사민|3개|2개"
+  },
+  "seo": "아침 무릎 뻣뻣함과 난각막 하루 500mg 연구, 고르는 기준"
  }
 }
