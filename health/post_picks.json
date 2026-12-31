@@ -33947,5 +33947,255 @@
    "not": "살리실|60%|40%|20%|바디|닭살|당뇨|콜라겐|\\d+개입, (1[0-9]|[2-9])개|2개|대용량|각질제거|1위|피부연화제"
   },
   "seo": "당뇨 있는 발뒤꿈치 갈라짐, 우레아 10% 풋크림 고르는 법"
+ },
+ "no-drinking-but-alt-high-blackseed-oil-120-story": {
+  "title": "한 알에 1,000mg이 든 블랙커민씨드 오일",
+  "point": "제품 이름에 블랙커민씨드 오일 1,000mg이 적힌 캡슐만 골랐습니다. 연구에서 먹은 5mL는 1,000mg 캡슐로 다섯 알쯤이라, 먹을 양은 의사와 정하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "블랙커민씨드 오일",
+    "rx": "블랙 ?(커민|쿠민|시드|씨드)"
+   },
+   {
+    "k": "한 알에 든 기름",
+    "v": "1,000mg",
+    "rx": "(?<![\\d,])1,?000 ?mg"
+   }
+  ],
+  "note": "간 수치가 높으면 먼저 진료에서 간염 검사를 받고, 드시는 약과 영양제를 모두 말씀하세요. 지방간이라면 몸무게를 조금씩 줄이는 것이 먼저입니다. 간염이나 간경화가 있거나 당뇨약, 혈압약, 피를 묽게 하는 약을 드시면 의사·약사와 먼저 상의하세요. 임신 중이면 드시지 마세요. 눈이나 피부가 노래지거나 소변이 콜라색이면 그만 드시고 바로 진료받으세요. 수술을 앞두셨으면 미리 말씀하세요. 늦어도 석 달 뒤에는 간 수치를 다시 재고, 그대로거나 올랐으면 그만 드시고 진료받으세요.",
+  "items": [
+   {
+    "name": "블랙 시드 오일 1000mg - 유기농 냉압착, 소화, 관절, 면역 건강 증진",
+    "url": "https://link.coupang.com/a/jWiZAGDffE",
+    "image": "https://ads-partners.coupang.com/image1/6JfsSH3B1jhr00y16C70IM8gNCCK4HMB8MfVxcZ_BOihY6ZyJEaY4VHrTolYwMI4gU90AS7qKRMsRe-0Ah13Sj18-jzMeKrwKh2MEf75G9eRyon0vFWZEn5YxulNHiIuyy0GmNWqDJarXwxkGsyCqK6PvzNW9sjdEcHdD4kfsmIMGo4PO8ujGF9z-kWrOrgSKhRaXuBiKusL1RJNjg7cqaeiFTRFJj_Lzfgon1GUhxzNh6dgx0gd-WZpjtyQM6bopzPwGcPUAFtpekRbxDFyIr5ulywyuZMdV9baYnqi09gi7MwdaMAnja5XkPsyiQcGjUbuetsDrdO2eZ2bq5-iyLmBBliqAu0uRVLQGnJ0GisSSgqHR83jskFxiFK4HkfqKBbFPsQ_n6zxpFXvN8nTEh4-KIUYPgF-W6Gc8mHbRqVbUPtAePctKps-tPQU4tZTz9PMgiLz1R1lPgV0WewCoUuVREVavQRbiQtiz8bkRVnfdQL_VjV65DRxJFIsSjYJDjJMcl-NKIDFIQ7W2nCn5dtSadPOHAsfWla6_WDfTCAeJLKd2GBWjMbHAxsv6gf446D7Y9ed5qdkc_pVXmR5CN6f-Tc_xuW8gzhmSVvj6OBVPOf7SDVJ",
+    "price": 21780,
+    "rocket": false,
+    "src": "search:블랙시드오일 1000mg"
+   },
+   {
+    "name": "티모퀴논 19.8mg 뷰티텐더 터키산 블랙커민씨드 오일 1000mg 냉압착 90캡슐 1병",
+    "url": "https://link.coupang.com/a/jWiZAMzbKS",
+    "image": "https://ads-partners.coupang.com/image1/CBnaW3ceFOU1wn0LCAOG8utad-ryKV4us8yDRpveqM_iQcGPf9AZdpoM9gJCmVpCBgzynCDI6jo9G8mhlMdViYtQOYSrndQuCcDOZHdIy7Uv26avtEaHdrdVctLiJNdASeNIeAnejZ3ikQLlag2dzaCzsNMq2ZEO5rjQiPO6XJNTArw2MkprCjuqlaPgswszVKR65BzXnD78J3uiQ2MPx_umXoU1i4w6ewhSj7tfLSvQQFb9ETgcjiVbSu7jdYpvarDbP3XvOUrFvCUoxyQOyunhk-5VTOW9BveWpjLE7RVRMziL8kTB7n2wPk32Azj-kmcg44D0slqJSsed-uP7tO-4rm43jv1k8NtOn_JmfcirJoiH0PK7hcrRQjZLWfpXFylv9_yN2mRhtFbnmfYzrUDRkpv-e2DL8mn0foSwc9tblLXyhR1xMxpplegxpNaJY7BnJm5ECfLuCPMWvNyDGHqbLKtto_ibFmE3PC6EtVdAVilQiiM8uokekRh9WaPk-fBoDm82ViVfW9Oz96OwcLPaowguEThF11j0H_b_Nv3Z-AUHDMhLk5lsDhbMVd7dch3IkN6waDp9f35PuUIgNGpSVNSXweL8SSBq-TnkQFWeGDO-RJ34Ljk=",
+    "price": 48400,
+    "rocket": false,
+    "src": "search:블랙커민씨드 오일 캡슐"
+   },
+   {
+    "name": "나우푸드 블랙 쿠민 씨드 오일 1000mg 소프트젤",
+    "url": "https://link.coupang.com/a/jWiZARJ1zg",
+    "image": "https://ads-partners.coupang.com/image1/9ET8KUUB4bhCBsDn9KEpexxpdpeQgvajfojChuFWhPuxVIO-KYleJ592mmgO1W7CWyW5AtgG-KS5-rGgBD4ix8HKb_luNrMTw6-URMy66I5_F4SHfh3iNUhaPb5oBj1aIRumrN2a4sM3Mhy8Wo7MW-7B6O3tXRs5i7Ra0xlhYCNp8rCtqBTvDBmhp1liL1giMX5m-LvrlqRtHIfJ7G2JwgSkDsJy9ElfdUlKyi0bCblnuuOwr7CwYkR2leybHkpSaFkr78xD14AFvTse9oIqeiCEQSbxCF9u5C_rplBalB4kpLNCWRegXWgp2KX4sREflMzDDKa5C05_q4U4ahUUSmUCzDp5NJ9MHVqfqlsx_QogNq5lNhB6CwLc-j3imiGPW5r_CvQNGgLSW8qJWTrU7mL1_tNw8vv6a0_ZBhEVjW4-4pPuEK9JAn8uOnPTWV1SU8DKAFTY2rsh3shXxrr7R6jswrjJ4FNphnfIfJcWsO9-qqcPKUptgqvbWIy52kt8YqQVRV34xtxsDrP8OqHDK_7QTKCDq5QEdtOwhuNdfqKaV7dCLo6O3jAPh7vqBHKIYmM-Z23D81QDjr3wn2BGfwRMMYjUxFPxjAGyZpoRPl8o9iX6cQ==",
+    "price": 17740,
+    "rocket": false,
+    "src": "search:블랙커민씨드 오일 캡슐"
+   },
+   {
+    "name": "뉴트리코스트 블랙커민씨드오일 1000mg 소프트젤 60g",
+    "url": "https://link.coupang.com/a/jWiZAWWOQ0",
+    "image": "https://ads-partners.coupang.com/image1/JCwtEkIwbfe01tF1JDxjDOJi-XhS1nLrLo2xGNzWZSepxy8DGfcgGLGlfZ16X2nmH-HAAcw0Hx5fLj4Y3tWXyWNhyvj8CF6-CFkSWW94DTPvx1o0hP-ncbhSOFcHkFxJzswzMQfyG7FjcRDHeXLlKprojL_z2_S4eyL3_2sLogMOg_zgGf9iE1FCOK7qn6ElCgmxMBVm9Zc90N-t_hHqiKj3sLWICXzJf_enuvPXhPSvAOwaKahY0wr_14SCtUzS_zHOIzSVOTIH7xiy-_lLgTriScbfPXu-dfabBofLT9OsQcqv1KbjRFhkGHiJpT8MdNmgICSDsXfCuVvLkUlYdA3ioMEwZZlgdD9FHaC1wPiGPhhrBSteJfn7OKcTKdWAtEn-Iad4voDDu8n6D98YXs97KjX4RbwhH2wcTmRwF_wJO-sZ0b0m8HJxCqxzrbgubRvHW17FsC3KzGW21jb90M1uM3QMG3_L22oyVtYyiNKzfTymbHU10pnN6j7O8vUOffVLUxbN6f0OGqCCdjRUG759RdK5BWfwsMBM",
+    "price": 23660,
+    "rocket": true,
+    "src": "search:흑종초씨 오일"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "술도 안 마시는데 간 수치가 높다면",
+   "한 알에 1,000mg인지"
+  ],
+  "rule": {
+   "queries": [
+    "블랙커민씨드 오일 1000mg",
+    "블랙씨드 오일 1000mg 캡슐",
+    "나우푸드 블랙 쿠민 씨드 오일",
+    "티모퀴논 블랙커민 1000mg"
+   ],
+   "all": [
+    "오일"
+   ],
+   "any": [
+    "블랙 ?(커민|쿠민|시드|씨드).*(?<![\\d,])1,?000 ?mg"
+   ],
+   "not": "오레가노|가루|분말|2병|3개|3000|6000|60g, 120정|60정, 1개"
+  },
+  "seo": "간 수치 높은 지방간, 블랙커민씨드 오일 하루 5mL 연구와 1,000mg 제품"
+ },
+ "borderline-cholesterol-ldl-grape-seed-200mg-52-story": {
+  "title": "한 알에 100~200mg이 적힌 포도씨 추출물",
+  "point": "제품 이름에 포도씨 추출물 100mg이나 200mg이 적힌 것만 골랐습니다. 연구에서 먹은 양은 하루 200mg입니다. 100mg이면 두 알, 200mg이면 한 알이 같은 양입니다. 이름에 적힌 숫자로 골랐으니, 추출물 양이 맞는지 통 뒷면에서 한 번 더 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "포도씨 추출물",
+    "rx": "(포도씨|그레이프 ?씨드|그레이프 ?시드)"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "200mg(한 알 100~200mg)",
+    "rx": "(?<![\\d,])(100|200) ?mg"
+   }
+  ],
+  "note": "먼저 진료에서 내 LDL 목표를 물어보세요. 당뇨나 심장병이 있으면 목표가 더 낮습니다. 의사가 약을 권했다면 포도씨로 미루지 마세요. 여러 연구를 모으면 LDL이 줄어든 폭은 작았습니다. 피를 묽게 하는 약이나 혈압약을 드시거나 수술을 앞두셨으면 의사·약사와 먼저 상의하세요. 포도 알레르기가 있거나 임신 중이거나 젖을 먹이는 분은 드시지 마세요. 멍이 잘 들거나 코피가 잦아지면 그만 드시고 진료를 받으세요. 8주 뒤 LDL을 다시 재고, 그대로거나 올랐으면 그만 드시고 다음 방법을 의사와 정하세요.",
+  "items": [
+   {
+    "name": "Swanson 포도씨추출물 200mg 폴리페놀 MegaNatural",
+    "url": "https://link.coupang.com/a/jWi21mp1iu",
+    "image": "https://ads-partners.coupang.com/image1/ftL8p4egJ9mUHZgafkD2oCPUgglDFrSyBoS8qbsjdC7H4q5HMhvwXb9-RwxJie10rmCF2K83kWBoiOM3lSy_epQZozplRAj9O2wwbpV49mftSWx1s61hwYaju-5kbOMOs5Fyr99L_UBvSCGmTKtusYZjfj64MhaK5cGuBjnG5wFwk_6KlybKqeYZsiuk2_PC53dIDIU7GyTlcsvPe8fSC7Py-M-wB9z26oalA3Jo3vLgXdLKyo1rQqglNyYB0BC5GufsbdWcLywnYEvMNLIja4WXpEMJi5HplV_Ao7J204rE2OK-uSenepofeTnLutT9DXclqfTfCYE5EO-3DB8PvSriRkJq7Ujy9d1VscMImsET0W3cKl17M1qJtUwAH2Ixn-wsgsG69VmJ8IW5sl2tRwloiODzLNl9BDPSG3BbWcDnNfbKXur7OW-IQi4mSuf3qA3vBuF-zf2tX4gN_D6zuvZcq-Id2cFpwD8PKVEBxOG1ZTyI8UL7zJ76BHl_LeWSv_sA6gVHKv1DUbhvjtKSjssjYNiQIZVN2mq51zmLbas7KfDDNNg02_YQS6kqZSix82s_XcmCdrwOUciKIzP726lEvSp8wqB-KUYS3FJ-rF741XYg7iw=",
+    "price": 74100,
+    "rocket": false,
+    "src": "search:포도씨추출물 200mg 캡슐"
+   },
+   {
+    "name": "비타코스트 포도씨 추출물 200mg 캡슐 100정",
+    "url": "https://link.coupang.com/a/jWi21rSseW",
+    "image": "https://ads-partners.coupang.com/image1/RmRQXGT_6_PoMgL4Rulh7eMF1RoTTcxfzKddlrl0SgW1qNygYxTEWqoRLdhOfAm77TRrfKg3NOeDxrobhyfwhiqBfL9fOJgUo8kc8-Um-hcOq0TgUBLqrSlUiroyxOZLghaiWMN51muqugu2OPPXNfm5EwbWAdJN8oVXy9csHEW1UN_tciWTD8egfx1JkNdQrlesPeK_GYrjCf-b_I7Zqf6KEjnvBVQRPARTxZUoC1fR-BkWTbMgwQD8GRB4lcMHggD65Ld05wY-Qlh96NPt9WwgUTh8ir3aI-aMbdOI1YpwCrt8-pPLYTFxnzsqAwqoyJnB2d9ZjD8Lr1qjiRpMSe5wPEeXh71pSL8A3oI7eq_QHvazJx9R2JaN7ZgaS3kpwaDRNrCo4tnjtMZugPoER-3tCHiRnqSCzDgjPK3JUlf41a-AWKDyy3vlmgvcDbAyz_z_CroR485Xpa9p1vqMBxuUJ4k4P4tYqx5wK508dM6fRBGj4rbsxO8fdmxy7bYgNaT_7GdKDpYAf9lUHt88nPlnLtR-zyyltPVJi7qggS66aOEkwIx7xquynzRjX-ozhC9HV8YOghZd1ncJ3Q9UFskAZt-enGHuskT_gTICGLBz_Ib7PUQ=",
+    "price": 65300,
+    "rocket": false,
+    "src": "search:포도씨추출물 200mg 캡슐"
+   },
+   {
+    "name": "라이프익스텐션 그레이프씨드 추출물 100mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/jWi21w5fwG",
+    "image": "https://ads-partners.coupang.com/image1/1cDGKUyHPuH4epbw1frhDD0_4ajO5in4r-vqi_JlQ7ArIj2Hh1KEb4EsutD2mtrPbbdd2ktvlYbX3qWgfLBByO_mL46V--5FHsf0C1QrsDoFb7qeN2u9mKG650LskRe-6mtHftakZsKP04ZJx37bjjk5vcXQDVl6hEKP5cxasGhr6z3s2yhZGx-Bj9QvnV0UPPQPIpreUOqyc0ZD2bFe-QBRjgvqrqLeEqSVKWG5VTtXPL8r8AXyJ3Hsl4R1yt6dOltfd-IYPxsE9sEg3cuPTpDZMADLhMeoXF_0QwjzYurvoVk4rjL0SYRu5jgZjz7RhaI5KicThIRPsbbm9uE-B2eBReReNamEzNUuSwed4MCvbyXkV5lPp-onlJQeFatrHWXonZuDIhXcvvd0zlVBL18C-iiG9R6O4uM2IFi8pW_oCaCTvcTfaVEc5oEEdLq-kMUm9vFnqSLquPLpUnX_m3EBpi1qgrmDLd14-gklIeENDxqebdYiSdxS9Th9vNEZVsudPIhIOIA5SChlQMnaDO9HY25rNrsmkTgv4NzczpRGRxKX4eVleTVm",
+    "price": 32360,
+    "rocket": false,
+    "src": "search:라이프익스텐션 비타민C"
+   },
+   {
+    "name": "나우푸드 그레이프 씨드 100mg 베지 캡슐",
+    "url": "https://link.coupang.com/a/jWi21CUn4m",
+    "image": "https://ads-partners.coupang.com/image1/phSmL44vQgsGNQfrpr4V2NjfHwuX06zZLLU9WTwPSb1Ug8nIxRsAiOYHNB6WtEX4AW47wyRcOT3lzzPmTBQFNoc58v3fUUBnCQxPCqsn8FcqKhs5OUe2wIiFRNzfQC6JxieWNqAT7laAt2pXKXfxI_H6l6UwLqnpmP7TKeof6s3zHejJVdkWq1kQGMkKBkoLrKqMDauk_V0SDuWUkzZtMN4aGjsibyKp2jlXi-AC7ayPj1Jc8rWr3wjaact1WGu--0DXsTN_wZmmvmvsTDeG-K6XouXkGImWvi-0879XDMFek7xnnfB3QG_2VKxWQ8tp4BYKbzWN-TS2rMKax4XA6zf6EPXepwJv0Vn1mcFAeAqYHiH97PVWdipGWtH4CJITkMPLc1-fAemAdxulsMWrpvkhJLuk9VvJuYmhHtc2qqANiuMmiSrl2Iv3C6QUPPzY0OrR_vn3R0JEWrJ8mTzSxgt_YSV0uHcIxxo3qxeCZsUS2FJQJN_XjoL7q_RVN4wLVOqVQjiJYFVm7Q_Hop64x0g9tCO5sRtMLKwBj59W1p7Bxp_47VfQ2Ai6quc=",
+    "price": 16950,
+    "rocket": false,
+    "src": "search:나우푸드 포도씨 추출물"
+   },
+   {
+    "name": "솔라레이 포도씨 추출물 200mg 베지캡",
+    "url": "https://link.coupang.com/a/jWi21IQkzA",
+    "image": "https://ads-partners.coupang.com/image1/oJL8Zv7lsol6HYhUoCPGhjWTwK5p2B53urKyqT77c84yceUWde_QOEIlzb3euhe8ZzljHVjVggNR2n8L0Hpo7uReH9weftwG-uBhSUDXm1jvML2wcvp_nObqhDlmM09yUF-1-Y-WLxiOD7waOKS4pcVbO4RiksMXL_7IvZ7SmPr7Xk57PoVY88TYHK5hUkmpOC32sSal8m09vrJisueSdnUKPYJViUyiqx9wjl2nMPuBWIXRXJzIVwoXjuaobZwPruWUdxXKEE4EUfmvj74pSbrhoqJuSOHx0WvtVmqDEQoavfQ5HeDyF-QRS-p2OTiubXMcJOIcnxVc1vuNaSmV42k5vyXRd1TWggr0G4jRmbLB7B6Ms__wEoZ4bWbt_a8HtqrxkcUaJRvVpReC6WyMGePbMFRP_83dbNlzi5U1aN3Omx8IOWzw47otZ8b07HiYCMzWW8retnjxRJkXCbuUyi913boGZUnSQ4YcelPoPkUJg5NLJpASCVuKCyBp3LEbU-SqYhkTXk_7SdA-8LR4G1gqixfom4AswPZrS9uIVHOmoFwLi4jcPcpq",
+    "price": 17600,
+    "rocket": false,
+    "src": "search:포도씨추출물 캡슐"
+   },
+   {
+    "name": "솔가 그레이프 씨드 추출물 100mg 베지터블 캡슐",
+    "url": "https://link.coupang.com/a/jWi21NJzfU",
+    "image": "https://ads-partners.coupang.com/image1/HA8sk2UXBT8UW5xSHIPUp-3ozAuFrkMzAIHQtHhjYZIJNr9vSvnaxLzYbA7Z3Ojz2ZR_ZYiMXmfs28S5prsofyvz-BwEkpJMOPpqIvKG8qLgrCWWBiIASStaHi6OOI3tS0azpKQd0_CFk68E4NfWAVjv2PNFu8zhdgzClP6DCP0p3jZLr4a_Eq_h18i3bXJ9HuaNJ47CcEUpStJXR0W6fBHbPokrfLoADa-eR1aOc5hGlOjMd6QH2iyRCIYlSOtejGat8oM5hy2FtbWV5yleAY0xAZFU_4FS-Wbf6hO_3HklHBl5kjH6BexLvg0SOwcs2J_QYh0AG9Avq7qZr7eANhMcJJA2C8TfEraqbR52VxI9i2TEh0tJLxW-jXFz0f82b80NHvRP1h1jtPDnBhhjdznACgEDx2IUn0vq3Hj-naWmDLgMZ9dJvJdUO73ChF6RKxn78X8902GI4x6O3Q2XEZP6V9I4oU_Xvwpkal3nSzKxC-vkjqVRTlg7DUgl9WHlC0KhEsT9kagAeDudfyoO6XcQ5j-uhiLdrp1gfZ0fbuc_dR8ieGWJ05cDCEpknDLj36idfCHZ1jsCo0Z-kSfWGe77Ng0yGaaAcmuf6OJwa32X-9EcaknJCA==",
+    "price": 40000,
+    "rocket": false,
+    "src": "search:솔가 포도씨"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "콜레스테롤이 경계라는 말을 들었다면",
+   "추출물이 하루 200mg인지"
+  ],
+  "rule": {
+   "queries": [
+    "포도씨 추출물 200mg",
+    "그레이프 씨드 100mg",
+    "솔가 그레이프 씨드 추출물",
+    "솔라레이 포도씨 추출물"
+   ],
+   "all": [
+    "포도씨|그레이프"
+   ],
+   "any": [
+    "(포도씨|그레이프 ?씨드|그레이프 ?시드).*(?<![\\d,])(100|200) ?mg"
+   ],
+   "not": "레스베라트롤|비타민|2통|피크노|복합|스완슨 포도씨 추출물 200mg|200베지|200정, 1개"
+  },
+  "seo": "콜레스테롤 경계, 포도씨 추출물 하루 200mg 연구와 고르는 기준"
+ },
+ "night-hot-flash-kick-blanket-pine-bark-60mg-170-story": {
+  "title": "프랑스 해송 껍질 추출물, 한 알 30~100mg",
+  "point": "피크노제놀은 프랑스 해송 껍질에서 뽑은 원료의 상표 이름입니다. 이름에 30mg이나 100mg이 적힌 것만 골랐습니다. 연구에서는 하루 60mg을 먹었으니 30mg이면 두 알이 같은 양이고, 100mg 한 알은 그보다 많습니다. 여기 있는 제품은 연구에 쓴 제품과 다를 수 있습니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "프랑스 해송 추출물(피크노제놀)",
+    "rx": "(피크노제놀|Pycnogenol)"
+   },
+   {
+    "k": "한 알에 든 양",
+    "v": "30~100mg",
+    "rx": "(?<![\\d,])(30|50|100) ?mg"
+   }
+  ],
+  "note": "생리가 끊긴 지 1년이 지났는데 피가 비치거나 땀이 나면서 몸무게가 줄면 먼저 진료를 받으세요. 열감이 심하면 산부인과에서 호르몬 약을 쓸 수 있는지 상의하세요. 유방암을 앓으셨거나 수술을 앞두셨거나, 호르몬 약, 피를 묽게 하는 약, 당뇨약, 혈압약, 면역을 누르는 약을 드시면 의사·약사와 먼저 상의하세요. 멍이 잘 들거나 두드러기가 나면 그만 드시고 진료받으세요. 석 달을 드셔 보고 그대로면 그만 드세요.",
+  "items": [
+   {
+    "name": "퓨어젠 피크노제놀 100mg 1개월분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9816153141&itemId=29399058278&vendorItemId=96085189883&traceid=V0-153-716e6c880511a07d&requestid=20261221155240577293634497&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/xed97R_CFAolWsAixQVQCDUcM-r37Kq5Cj_BwCZwJXeSgdQBcblNOQxQ4j_sTN4WcaTABgbRW0rtbouJ4eP2qyQ6n5PjIRRUES0OH2v3ya0RlsKZm9QyOyTSgnsbCaQZQb2p3B4Grop6AK4glD3tqAQTxEJ_Xab_hbdbec7aKzd_aGj1omvH4q9siIXs6OjKTd7fVdSVhAXDGTZNaURNceURhViOCbUIJTtX5jA0Yu8Puw1_q8l9e07vqDhhULSIyZQcgSv5ndP-57H9JINnkw0Ytnzlw1kBmy3HVSSw29Rn0Oqb_5MjBvT3J145yqMuCcAPF8_V-9bGkI65ImSJtKzxfDpNWQbRRhXjjWDcaI-rZUQWmeZnTVBdi0BYrf6trcwby2BnXF72h_g86E3F_q4NcMQEQC7LrFuTTeOiWpwR1X2K3gaxegY04-DYmZV0GfPybuP1U3syQU577jsRL2hysTl6kCxmWAmOfX6rvi5Nb7OEJG4Q1oCnIa3NXCvNZ0DC6UhvhzAH7eGtdu7Hf3ritCYvTToufecQ-Cd6cmJ1z00uzgPupS4=",
+    "price": 51840,
+    "rocket": false,
+    "src": "search:피크노제놀"
+   },
+   {
+    "name": "소스내츄럴스 피크노제놀 100mg 타블렛",
+    "url": "https://link.coupang.com/a/jWi5BssYOy",
+    "image": "https://ads-partners.coupang.com/image1/boKggWA7fe-O-VhDbuBEpO191PghYB9CNpuIan8yBXXnnbyq9bQ9PNVmOQOTehNzf4jQ9agNkcgiTiwmKi21G0ZfDZzNc9WLfvgeVkthGQGKOZOriu2Is7vf8pXLdhBWNFFPoabogl7l_izcW0PZMxG28rVf54fpqJNhyvVkEdVoP1_3DOvcrnklurZbRxDhNTIR5xSWzbapN5rZk4nfA2epVk1Sjun6Fl1KhhDZzZ3Rr-6V6jtgF2IuxAczsNpN1GC9iuIKeb-vkdK-7ikr7Kv1FUsheJDEkRW15JYwNj5p3CbexSHXL0A2ELrviD6XyygJDW103CY_VRmfpXgKn6vby4AdLb9CTweDzBgVqtlg-W3gfhXuWxclpEFs7qSXNLldKwa5yW5nJu9mWJyj19Lj0eqQyn-Fojnm4-ch89nXcweBbQ3cpiJUFzV5y9mFPw70-fVvs7j0x_iWXrcMXUcEOpJcflh7P1FnD6mIJTQHFDJx1TXNodiJxiGHaUpwsdWnoNC8bH6jKhXJJqWiaxM3RCIobCVfydS2Q_0sFK3rs4C6QBZpz1ZPTA==",
+    "price": 84140,
+    "rocket": false,
+    "src": "search:피크노제놀 100mg"
+   },
+   {
+    "name": "솔가 피크노제놀 100mg 베지터블 캡슐 글루텐 프리",
+    "url": "https://link.coupang.com/a/jWi5Byc0S4",
+    "image": "https://ads-partners.coupang.com/image1/W41zqDtz5MHHqolVW40InMTV8Kdfx3C5-5wgaskZ6dFBkb5zLw0Wk3_BQeG6aXKfa3u0SvZ7k3YS-8U2WG8eQJp4IlfSUEjmyNMv00PobUMvJpeW3NYpjpPSwY8nBx_pFdwSp_im0thCLERPUUf4RFnklQ_aWmM9pbnjsxBLiwhdolSySZVzfAdEB2NWXYdYTkMLF1TNTiKNDFmf46elc_zEp6lFv-NjQqn0Dhr5AvYW-hjdd5uovYRnryLx5eBZtsGiF3oWM8NoUsi-36Pro_bckXlok4XdzaZZHntHE1gZs6a_QFP2lnZpbsjiAu5eNLef6Cikq4wvuP_nLWchyqx4IlOXXGp5aX_x8c852R6RqOvrGweHhYWEmemzyLDxOxx-Ryc_p7iGF7dA8xaKH3s-NaxRfoR50rFA8_4P5k_Bf9dGoSM7inFX7gVevx7bBKdIJLhJmQxwBFssBBQGcA4fRganhtmK4Nr6tOg31z9vjQQc368qiKgAES3-JBSP4ucmJ1oMze6FVxeezMVBQvy5jYTvUVBF75uxAdYGT_FEM43_hWZs",
+    "price": 48090,
+    "rocket": false,
+    "src": "search:솔가 피크노제놀"
+   },
+   {
+    "name": "나우푸드 피크노제놀 30mg 베지 캡슐 비건",
+    "url": "https://link.coupang.com/a/jWi5BCy0MC",
+    "image": "https://ads-partners.coupang.com/image1/ii_opCRsISy4iXhvivyZaO9UC6HAB5FM865UbqgEKy8GLNfJg-s0HPjWu7zoHOmmPZ6-oB_5Y2Xne7ZHHM9up6Gt2rclouxEf4F_OAshZQPx2asL6a5luD2sKisuHOFbEBVBSQBfbTKkK_OtNH-F5jSAwT_l6cHg_rMSzadv5XetOxHc3Qqd65Fl5OynLwfjHj6kDaNeaeci_rmZxZtFygApi-DKFanblELi_-rL8FbUNtqtsayVN-z2n3rrQcRTJgs2fcVUbtLViON6tj4W_N-P6ZTKJQ8RoEA5K9ECy45ZbCZkLkQ9SFqku306vohbjoVS6SXDovKhBcTuGhKif-2GIkEn4cuqdMXx-KkSxnt5ouqnUarqT7oKdZW0Ve2KUCS6d4XoE7Kugx941Ih4O4i8FeKKHKLt0rxdNfi9flzzVnQqq9e9e690CODHKO3j0lRbjy-LVAQHIaMALPD5tpKmWZJn4wuflURpDtz2seb1YJbl9zXCIIyhTn3X6gf0tzQ0CqX0o3jXuxxCN4dYj3RMT0Xz3t6mpxYR2UE-65dfaL7q",
+    "price": 24790,
+    "rocket": false,
+    "src": "search:피크노제놀"
+   },
+   {
+    "name": "닥터브라이언 피크노제놀 100mg, 1개, 60정",
+    "url": "https://link.coupang.com/a/jWi5BIn9ki",
+    "image": "https://ads-partners.coupang.com/image1/WPmbLPbtIMiOO8NqWIXYvExisTdufjTh8c9vdmb6dAk15DtKibOl3fjg60LZDAAMqw-QUXQXdkn17X2_WQfj2dZ5XpJxC9mEasDbqd5s6QvC8N9tZdnDTBx4-CXb39BA-D7kdN3MHu9luESypPDyq3cuFDjTH5LVgVBfYSZdgeNl1HZpGRM5fa0JoyNKx8Wa8vpDH78fpeFQ_yuE2x5gNj3SfCAWP9C6PyN34s29Og3lroW1ZvARwLSFiypEE6T1RuAA9Sqrky1-xO1M2XFmm4b8F18nRlQ0qErGYN4mCSO8nKFLXlWRhyXH97C3UzihFayCb_pS45RM3RsksQqjNuifbGSfc4UmRUQDg1WjRmSftUYew5HSF1ZFc6nEkADAcTF8-32AqZPAj1RognIJL9teFzPgG3MD_4G6zteIeQyVTBQwxQr5TimFKGpISKrUsqtLZEexQI1brutIeHExbwr16CPBEb82M05BPe4BzBZHqPa3w3-LcA90ohNB0gztTQMJnuk-rbT7WOrKVPpcPSV3xtGCNcCwxy8cTl3RTZXz",
+    "price": 67900,
+    "rocket": false,
+    "src": "search:피크노제놀 100mg"
+   },
+   {
+    "name": "라이프익스텐션 피크노제놀 100mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/jWi5BOj5Pw",
+    "image": "https://ads-partners.coupang.com/image1/M3EzcNEXrL2jRmR1M5zLO-TNs6PtjA7-RvW3dE4Pmq7OcJwIEBAO22b0fGmip0qtw-SrdGFKTsus4FamB4UzuaBttbVLZg6dLD3HH8dBVzs_mWNCOqdS7PJ9voa7j_o8IVhObmEdsG7M_zPsZnspn-lm8JVCh16pzERKwLRQqMSe01yeLTWx86LRdcLlSsRMnb5zbllz8SxzEyVpH_aLOeul4Rtuf2WPnWcnnjf5yPe0gX-gGbU_Pg0JUbnDwMF8LPOAN2ls3tLgZw9UCnka6bsX5TrlO6hhwfoo3fSoMDpjYRKtjsqqG1twVorFIr6Umq__9UTIIHsWs1m9ai2NuyVbPQGeMhKOBGLlsiIZVXgnwjAh3cz6Mpic60gbvOKaziutL0jHtMuzHpF-qdEulNZboQXML5PTCNkY_Ho8JqPIQz4zpaW5_PUZq_uvuRj8aG8MWs4o77AIyYRPzqHX5FAPK8xcgWusz6XX9Ft59VhlY1rvuWxK_OJXWd_y7tL17DVFv8uv2pyzFJcoKw2o7WM7vASe79IIQo1vWa1Btlaibxo=",
+    "price": 72580,
+    "rocket": false,
+    "src": "search:피크노제놀"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "자다가 확 달아오른다면",
+   "프랑스 해송 추출물인지"
+  ],
+  "rule": {
+   "queries": [
+    "피크노제놀 100mg",
+    "나우푸드 피크노제놀 30mg",
+    "솔가 피크노제놀"
+   ],
+   "all": [
+    "피크노제놀"
+   ],
+   "any": [
+    "피크노제놀.*(?<![\\d,])(30|50|100) ?mg"
+   ],
+   "not": "아르기닌|PQQ|2개|직배송|구매대행|SFI|60정, 1개"
+  },
+  "seo": "갱년기 열감, 프랑스 해송 추출물 하루 60mg 연구와 고르는 기준"
  }
 }
