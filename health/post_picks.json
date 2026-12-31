@@ -34108,5 +34108,330 @@
    "not": "아르기닌|PQQ|2개|직배송|구매대행|SFI|60정, 1개"
   },
   "seo": "갱년기 열감, 프랑스 해송 추출물 하루 60mg 연구와 고르는 기준"
+ },
+ "bp-creeping-up-magnesium-300mg-2028-story": {
+  "title": "이름에 마그네슘 200~300mg이 적힌 제품",
+  "point": "이름에 마그네슘 200~300mg이 적힌 제품만 골랐습니다. 연구에서는 하루 300mg이면 충분했으니, 200mg 제품은 그보다 조금 적습니다. 두 알이 하루 치인 제품이 많고, 글리시네이트까지 합친 무게일 수도 있으니 통 뒷면에서 순수한 마그네슘 양을 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "마그네슘",
+    "rx": "마그네슘|[Mm]agnesium"
+   },
+   {
+    "k": "하루 마그네슘",
+    "v": "200~300mg",
+    "rx": "(?<![\\d,.])(2\\d\\d|300) ?mg"
+   }
+  ],
+  "note": "집에서 일주일 잰 평균이 윗혈압 135나 아랫혈압 85 이상이면 먼저 진료를 받으세요. 혈압약은 그대로 드세요. 콩팥이 나쁜 분은 의사가 권하지 않으면 드시지 마세요. 항생제, 갑상선약, 골다공증약을 드시면 의사·약사와 먼저 상의하세요. 묽은 변이 나오면 양을 줄이세요. 석 달 뒤 다시 재고, 그대로거나 올랐으면 그만 드시고 진료를 받으세요.",
+  "items": [
+   {
+    "name": "산화마그네슘 250mg 180정",
+    "url": "https://link.coupang.com/a/jWlq0zN6xU",
+    "image": "https://ads-partners.coupang.com/image1/ZZob1-7pVHkHZZ6YZVOvSizJunC9cMLNgKP0PrCD7BJg1hIJXaU72xKIhMrsrFRSCYZU7Vc2HDqASLql-7A9WwmNmlBw1u6ywsOiuwAPkVzW-n8BAu3ggOMrSpEmGq1zJd4heLhwp_5skafIbQVF_DZ4s2DMWTyHorizY2QN2ikZdGYRae9s7NFt1tbF0jgl1xi2FxrkG5auapIxgIbyftCzw0fn-Yjv8YoY3dxApRWWEf1wadNpPMyDPJCish3FsImDala4iPvbS012914maVuVVWMNuxyp21NXX5QouFOUQpTKnPNUXCyIzyxfQ5T7dOPiKTi3KDokZu9dPnpz33ASnn6qEKzSMbGtCE0XkTX5ftTHNDFHka1qU8z1iIFDFK2L18aTjDjV2pVzmXwf_qh2-zjahQ6OeR_F0EZPL7RnWFCd5gaUS2VyLp_ejk34PGXC-g7S_lowNrdhey7mcj-yzd_cC_5pB_UHRDoBIhfHNFRiGMbjmlOd7lnqnaML-ktZwSzSd4WDYnbfUiSotiTiFllSglJin2PuwCnZCTd5chXBKSow7OXBptotGakI5X0F9FsH08PqRNNHEOHI2evG-XwVdDtc05sFQvJRTVamgG0=",
+    "price": 28900,
+    "rocket": false,
+    "src": "search:마그네슘 산화 250mg 정"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 코티드 타블렛, 1개, 150정",
+    "url": "https://link.coupang.com/a/jWlq0FPJKu",
+    "image": "https://ads-partners.coupang.com/image1/2exknmDbofi9QeRU2bY4Xv3fjWo0LSyOhCDxyRWmHJpBd3j4cufg9w7pdnbamnQ9UX4gSYapmlcAqSlO7BP4wBYb1kV7xuMVdpPihF2SR4AJMmyefgGE0VPKfEQ_yXo2FdL62XvEJBEmfTQQUMj6oh1MgkeTFgagGJXj093sMK-6uY1cKxN-fr0oLPpJPGqzSjAkM92alLO4GhJh9Fa3o9VoIQzaG9GRh2DkJVTwsNTvfx6CiIItCInvz1D2H5EElYggYjH02mNsf3hyHlWfOr7qm-KD95Im9VbmrPM6I-jOUg1H1xIbl0xCgcA9uhCJmNW0B6Kek9ijtRurAqctTyOxglmOq3HTFe9QlQp-LVM0G-nUR5Df-xA0azg_hPbBxGueQur72fAFcz_0HbyCmceU0ceR1NzGb3pzopzH1NNI5p8WmkiCKW73-tKQm-d8ipXdT5UvjGU8gir7Rl3kDrGAWaVQgBFXA16C7grEe725DpKUKHu6m6k4LBtjS7x7PscUDypM3HbaVtrPJmlK0woJdtiXl6JlElL2KNiVfeHYQxdu7HhnnK4wlLZD-_cLnZmferd4yBgmZQZx4x4RZ8q0CwtS4Gb4s3zpT4s=",
+    "price": 44580,
+    "rocket": false,
+    "src": "search:마그네슘 영양제 마그네슘 비스글리시네이트"
+   },
+   {
+    "name": "마그네슘 글리시네이트 200mg | 100% 킬레이트 및 정제 | 고효능 보충제, 1개",
+    "url": "https://link.coupang.com/a/jWlq0KbJD2",
+    "image": "https://ads-partners.coupang.com/image1/h6QdQyNjSbDNY7jWh4kt3gRUydevzcNIwi6dWJwdp3HKTrt7LNqNxiD0b9o_CGM4ROd5dW7YQ8VAwynjvbjIJCx-RVvA5XnJgSuQYGtz9jutdhyonXGQS_eynjbTG_2c_YsfLUNoBhcZLKehZv8MJFe9z7qNRHJrND6fYCpBHaohbmqUlWOR3wnUSufMNL2u46zu07ja6aKVxuvya-WH_cz_9Dwm5-yY6oZ911_Y7UXoawE65CWME7SKiur4m4tZ0nS9lqcwHn7VXcdKvjs4KrOZ-tgJrgb06BduZs3kAsRS_-U6waY5758zwWbSiioFX66zy1eVG8FmmaW0cpJQVCcX4aABBhLi1c-J0cM09xpEepPGX8VmmmUeei-Dsc5e68E_bqX5X8QgSHfpjlb-TtuFhCymGpIiuusr1fTcyH0jR20r2W5CxqF_-AW8JeDaok5bMBLSAiSAn7T26cc-1LLOzONVQBsTOE-JTssQPnS2bqPKqaK2JnPD1ISD1TS_hl_S20SGFAN0psNC8ujw8K3POog3BD6DU-OkPlLBzibE",
+    "price": 17980,
+    "rocket": false,
+    "src": "search:마그네슘 비스글리시네이트 200mg"
+   },
+   {
+    "name": "호바흐 마그네슘 글리시네이트 250mg 소프트젤",
+    "url": "https://link.coupang.com/a/jWlq0P0SbI",
+    "image": "https://ads-partners.coupang.com/image1/N13qygC4q0N8og7LN3nRgEUu2jH9MRMjLK9wI175Lba5PkM6esJXVLzQTeXTsYeQEnsa2lH9P395nHnsgGgtalyx18q26yTbrA-mJSyx7cFOPg1B6OithVenKu-DoW6FWK6Is5LOQXCHTm18KD2w020T1Z-S-xkX1oFyN3vuEraPSeVMkWR0Om_5r3bu0RppitnLHPCXoVdiGpqcEN7Rs04pQ-VL9t8tqLVG9e656jDp_fWIZu-qV0IOt1rA9__B8ypgw3K5qMEJzcqVGZdBE2WRQR7VoTIiac6UUuw3hIIdIpXd_5emRMaeB5WDhxXtBV0RRxOvlyW5BuoUN7lUIzH0UglGqHuVJf5nA4d5nw2cQ5n_dPZzewVAbx7_99R7mLN1-uGyuW6SUbzJter_eFOf_AxuZGP-hGCv-oLBPFwLcgmW978_AZ_12zcpL_p6oVlV_tTUl2m1OCWhd6QNDhgtdcJqjU121lDnwd4ZTP5Qj_nitjZxl6H818QpTGRqhMePtGw1zuSmZkdCQ_xsKSBDtxdY3ofzV4r7NA1djkSsfFYuA8VBmaJkecdLKLGP3eLR03uF9-hv-K_MbPiQOHYoXGhh10ZjGOD0pXkjhT8Jbwo=",
+    "price": 13200,
+    "rocket": false,
+    "src": "mall:magnesium"
+   },
+   {
+    "name": "네이처메이드 마그네슘 시트르산 200mg 구미",
+    "url": "https://link.coupang.com/a/jWlq0W5ddc",
+    "image": "https://ads-partners.coupang.com/image1/JGprukLth87wh_gJJO3xSnyravXCL9bZ4ebwYYhw321TwudPjGgHiOzcCEjzq86QfsqaEzoAh4ZzfQv4JjHXOQHyErbY2niwlEfRrwaaSm8dMkkgvXvWOk94Q7rDCv-wcDg3JZr_fGuyceDrhQLKLmvMhvAI8Hzh9vsJgfFsBJIrzEfis0mMY9GP7daMZbKPyNNbKzjfhuQwR4_kJDU4bazzBPDmfFB7a76kVom0p7LNqEOYyrTTWrGOhLFSE9EVdlhvhggij9BiYuvcQQbIgC5DU4ocDqVLU7Ne4pCQAfcGoGeCwtB4wUKPTX_UiRoYdUlfcIxpRVH35ZpcBsZOulJrStcF9mkpIPtDFBu6Vpq8AifbQmB1E0FfePlSp7e9i4hCz7f7zM27tndBkTWgyca85IlX3T8FblsTW_ids0p5rxkbYSPpBj0act8rqTHxx5ob5x5pqn2kpkFevLAtlLrk83UEkUGkl8ZHoCE7RvTgPZqyiCi2MRXjdbq3ymFlARN0oWUlCJaAFEtUjS75SEWxG_YTHGgDVnx9YzQFCMSRtjA9I_ItGw==",
+    "price": 24020,
+    "rocket": false,
+    "src": "search:마그네슘 200mg 구연산"
+   },
+   {
+    "name": "퀴놀 마그네슘 글리시네이트 300mg 코티드 타블렛",
+    "url": "https://link.coupang.com/a/jWlq01pfDo",
+    "image": "https://ads-partners.coupang.com/image1/aTQonMnrmX-HfokYaSDYg7z6JH1WTAiaYsNEfNrX19wNB99rV57Lk86PdhOsUfrA_KUplOogdFbQVA8XFOw7ndmwuN2XZepDmrvupL-cKadUKC0WuMOxP8QFUBzGU1EEsveEQ_75FtwQT-D_8A-4MzUNTVKoLMSsca2g75A3YCwNJOA1KQAog0igYps-SOXUdbk63KynYCR4d2NEAS7L0YbRjIHoxxxrr6yaFB_Mel4O9pnZTLrR95a1mzDOVYeL9uh4K4chvbWkcTy4W-Zp6GvsQayfkqqI7FB51GaR5JLOs6yYyJgl_yOG6Pf_A9ixjC45KlSg56u4Qu7PzF4M1NxntddyEVER64lg42_zWxnoVuw5eL0nsts2FQqhhOsT7WoOmysfhYXLEktgcQwMbMF0SL45A5M69ApeWD3JXeW6f0sJgZQL6aAgrVeXL60ewXZg4KyIUJ5cQAh_KnqsRjRtDrr2-5hrw92tDdVIfF6tM727ZGY9OBvm99F1JjPoA_7B8mhyZzexkmroQS1J1YBKCXnNJLs0pB5ucZFOY1fTBTgXhxgcFXF1VQeP",
+    "price": 19740,
+    "rocket": false,
+    "src": "search:퀴놀 마그네슘 글리시네이트 300mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "혈압이 조금씩 오른다면",
+   "순수한 마그네슘 양인지"
+  ],
+  "rule": {
+   "queries": [
+    "마그네슘 글리시네이트 200mg",
+    "마그네슘 200mg 구연산",
+    "마그네슘 글리시네이트 300mg",
+    "퀴놀 마그네슘 글리시네이트 300mg",
+    "호바흐 마그네슘"
+   ],
+   "all": [],
+   "any": [
+    "마그네슘.*(?<![\\d,.])(2\\d\\d|300) ?mg|(?<![\\d,.])(2\\d\\d|300) ?mg.*마그네슘"
+   ],
+   "not": "비타민|칼슘|아연|트레온|수면|2팩|3팩|, [23]개|자연산|독일|직장인|말레이트|60정|90개|High Absorption|고흡수|떨림|300mg 타블렛$|80정, 1개, 2"
+  },
+  "seo": "혈압이 조금씩 오를 때 마그네슘 하루 300mg, 순수한 양 고르는 기준"
+ },
+ "bp-high-side-no-pill-yet-taurine-1600mg-120-story": {
+  "title": "한 알에 타우린 500mg 또는 1,000mg",
+  "point": "이름에 타우린 500mg이나 1,000mg이 적힌 제품만 골랐습니다. 연구에서 먹은 양은 하루 1.6g입니다. 500mg이면 세 알이 1.5g으로 비슷하고, 1,000mg은 두 알이면 2g이라 조금 많습니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원료",
+    "v": "타우린 한 가지",
+    "rx": "타우린"
+   },
+   {
+    "k": "한 알",
+    "v": "500~1,000mg",
+    "rx": "(?<![\\d,])(500|1,?000) ?mg"
+   }
+  ],
+  "note": "집에서 일주일 잰 평균이 윗혈압 135나 아랫혈압 85 이상이면 먼저 진료를 받으세요. 콩팥이 나쁘거나 혈압약을 드시거나 임신 중이거나 젖을 먹이는 분은 의사·약사와 먼저 상의하세요. 혈압약은 그대로 드세요. 일어설 때 어지러우면 멈추고 혈압을 재세요. 석 달 뒤 다시 재고, 그대로거나 올랐으면 그만 드시고 진료를 받으세요.",
+  "items": [
+   {
+    "name": "프리마포스 타우린 1000mg 캡슐, 1개, 180정",
+    "url": "https://link.coupang.com/a/jWlycXtLSm",
+    "image": "https://ads-partners.coupang.com/image1/D41N_GYCr1v2r_JfD37VIm1ihANuF6bL2qJskJBw1UH5K0XosbKKtfyQFMcEPfWJWSmW-im6grmmBKUiLxzLo8hexICMvEXLnUPW_gR2YGXToDUCkuDbe90rUmCsuckmRrRqY-KtcmhOO9IDKcm1JqUAPTBt61di4hICswKkYrXY0xubLu7hiS-5PZFlEsBqyV0pV-rvwP-FPz6Ilirz4AetM1aXU5AsDOJk6wh_GzGILYRdWoYCv3uzON5gdgfJuaKTl2-N9G2Lq12aQKa0RR8i3R7Uj4pSdbVhBqpsSift03LtO-ePCJzZNzT33hPNM6pR58k_p1MnfMuZL7wIiq9TRsk5U-Z_Gb1-_NULheDFeu9o8OYNJrjv2MEuHdslrxpLEjFK4t9JUnqPDolaO8vQQFUk22WfHqUoikuHIr5Ji1DEf_M4yGS7VJd_zyUWXSd_AofVJBe3DqJVLLYTv7acKX1JuXQyNi6XiybaaxGDrHHTvvVpu6p8MFarrYp2YLkBieRs3z0pJvXrYttSytUCv-5Q5mBq_ex_fZjRxoa6uOP1BUfy3fGWjqH1QSSQimfTFBIM37VoMRx5sJrqGWbgwkrxcG5A3XRagQ==",
+    "price": 21000,
+    "rocket": false,
+    "src": "search:타우린 1000mg"
+   },
+   {
+    "name": "슈퍼뉴트리션, 타우린, 120개 베지캡슐(캡슐당 500mg) 1병",
+    "url": "https://link.coupang.com/a/jWlyc277fw",
+    "image": "https://ads-partners.coupang.com/image1/C57QiUO0vaeWOjZ5C7HM8SpwzIZR2D8RoYx76OJp7HEWLHcKRh7gGIX8JbFSN_ol4uA0bTR-vVTv8pvmRfpAi74bOn__2qz3HO6xxAOP9chOZqFVC_CQBPlRH2mhElOwRegtXAXHNaaDzI7Plp_vwFpzZxJhJA0uSOsEiA31vB_4Sjngzfl2rI8Aiz3N6elnvrrBaZz7B-V7hU3cGRoaiAiHpJGX5AHe15cfHU8hjU7pQCXIChYFzTruiNitf5F2h5iHHBcT2VTRpsMBkvS648gSg00G3i4d9zl1ZOZMUZDLZkKDMHw4JT5OxCny1YtMg9lDEPaNPSa9WDFGro5l2OQTBOWXkm-0deibzbYePkQFDuxTN4qZjgS_ZXsRXEVbT3tFGXmu4JLppMzXtpmo8bDgKocp4Ru0a-_ssW9IDn0Da2YxYznbgNzDfz9V-V_xlEwpD5Ie1pp2k0BQGTjlj6SA8NlYQyRDCs5hAMNZSh95pZLjMcChURPH0vvq1rC7WNMJ6zgZypMEGZcynC3QgHhnrN9EhjI2io45h74LhzlzU5CzoZFJSn8Jmp4XrQ==",
+    "price": 24020,
+    "rocket": false,
+    "src": "search:타우린 500mg 캡슐"
+   },
+   {
+    "name": "소스내츄럴스 타우린 1000mg 캡슐",
+    "url": "https://link.coupang.com/a/jWlyc7r9FI",
+    "image": "https://ads-partners.coupang.com/image1/6Y-aoRH5SNB9vbQ46cq_ZhqCIQA2o9fkYUoMdOaQA9nO77S6vx0l2aflPnpsfrWbiRVJ60msykd_689-k2TLm_2SSudpIlixHxk47ldHwqIo7U2AP0XjTvV-xX4Skjn1ixv9b1_biH2XRRoiPrYkpTux5r9UAOukpHYx_PLY86ZepN65LMBUBU92YlLbABcst7MXDkrIN4jtX_91k2BeZeH3xhS6VI4ITQ7UzRbV8r0yin4kRyUvrb55GB8dwbNcuPPl5JqqfcnHq7jroyFhXRNChYUbL6hf7PrLRCd7_h_oPxyC8VoaFGEu5TijFxC8KVxyK6QA2GoU07yRQ7B8GXDVzK9OCMPfISDY93QBCBF0uniu189HF_DXunNA8kn4TAobGcBVr3kJxyFuq-n335NwmG40N9M-QhWTBp4y-88NNZuS5qMaqp_oMVSTJeeJ1MXIEimf5vWSRxCvW0bhZ4snoJP3n6cF9kzYf_njrBRE_MKpuOPb4hXeOXmtOm-_9MiXouga6E7Au-YIYDKC0jTYpkvx6u8dz8siHm4xZDmXTjmAUi5TPC9IVhIPKkrfmXBRso95B_3SM4-M0AlrKZyqFCOUj4JT2swglFi70OWjM7030Rh6fmk=",
+    "price": 25060,
+    "rocket": false,
+    "src": "search:타우린 1000mg 캡슐"
+   },
+   {
+    "name": "나우푸드 더블 스트렝스 타우린 1000mg 베지 캡슐",
+    "url": "https://link.coupang.com/a/jWlyddd9dA",
+    "image": "https://ads-partners.coupang.com/image1/E1dfkIbat-ilbcyZEzUXPqQKVe7q-rI-qIihoFBaqTPwqWvnSNCl0CwlIc7Gh1ioSYXHp6nEAMx1FwlRVQtfM7Zp-9afNEMtUw_YSFPv4WXGxI_ABdwwGSo8_XaYhZB54KNnkSTUYkP97zQwb_nIA78w9JttuRGSuLzCYo0CZCqZ5_qPACHqReosqcIZB8NthT-PoA3NZp_QbVu-N_B9D_ptagKO4gC9Ggi9qwal0XK8MPBrAd7S_7huMiW6drpxGS7_HZomFKi3m52cgobmXqjCTGGbnx_Q4Yj4LlIioO7AhUVsY1pS9bCyLxudTJeQmtKpxh31bHrL36AjNo9BHopzeQUfsA7x_5Am1qN54TKWru49MLxQlmDSUBEf3d6gApyiPFnwL3FRrSBdQoRLAfEhbBs4WJM_h5t21vcm12waaXwqV9EBFVu9M00mju30sFYDP4949j3mvd7t3amAzOH8yEfrZAMrmmA5rS4RX3LW1gn0zDjw3AQw5cRS7JwvRT5ilxPhsbMEbvY86aAu9GS4adrn_OaAqlUuKWHS6Hfmsdxsjw-FxIeWrCCDi7S4Uupjc9lLvEGl9m1utFFiRXzShvYdnlYr9ui3PLY0WDMEkzBuf6lr",
+    "price": 21320,
+    "rocket": false,
+    "src": "search:타우린 1000mg"
+   },
+   {
+    "name": "나우푸드 NOW Foods 타우린 1000mg 100베지캡슐",
+    "url": "https://link.coupang.com/a/jWlydgdisC",
+    "image": "https://ads-partners.coupang.com/image1/jYt_zkh3EuuwhXO4jVR_Z2H9Ib1fTRo8veTL3X0T5wuDnTkOu3Hg2ao5LttPF3lJOdSVDRayXKNTDUGEL6-yplve-9P8O3Z7NbCWBBjPtuWgKcfVtgwTVX270wOU8qPYyFVz1v-i6A8GXOGPW3XkT6Wi5tJzi1yzF269eHqjBuFZkpRaT_vlpeA4uJhWRyBI8fUaswjCrTqSVBkTpZRG4PEI9xP3gdQhdq2Ho2mbcl-VhAUYHTgZm_A-vXjrteUOiTY_O3awafC_oo7GO9XHC-hq-Ts6kVsmANiEV69tCVqjpqC5_A4J4NgNPX29rLBQXC-Cx9zcYwpCD1OrV-4zSMY5J1kBy0-ATV99q4HRorKjP6Y8m7Mi0-IQeJOPKBfv80XnbwthshfketPEdXJE-nDd4RMu2HzO8LfRFKb3Ti-dHUHUaZI77_PH9TiDc16VPL77ZJlMqfYZ0AU32vi0H98DCoKE5Wb44Y9mhrvRhWKo0hapEUz5gwB1hoyKxUUXlUVqkwbJTvA4B_5Nh4W9FXFLKyicSLEfADOP42p1MCW6RASWCQbFeEyz2i5xVxcgl5TiMVra5dapdGxZYgPp9a4LePAJ3sIpg5hAEsS8Gqk_VTc6ZMLX694=",
+    "price": 26900,
+    "rocket": false,
+    "src": "search:타우린 1000mg 캡슐"
+   },
+   {
+    "name": "라이프익스텐션 타우린 1000mg 베지테리안 캡슐",
+    "url": "https://link.coupang.com/a/jWlydmZ2l2",
+    "image": "https://ads-partners.coupang.com/image1/VBjrodNIihDUZjlAVKfD1frL-cNtGVXG9-Po9lVzytaZDWao57byMNYZE8wpsyRqYY0TLHe4bJNrIj3GDlDe-E-5gFGeFOyQpnstRE-SyjEGxgx8TQADDLBpHgMEpDP-uI65RwXKRhbd10LBMjZdCHZU5YnkIxQj6ce_nhjjluAi_PC1BsJqQl4d8UCSp5YRceeI1TWb6WIg7UwMAEtcoZj6Yl2HuxdPK0tdNMAy9hjzmLh1conaouYKripTIVTp_QNx-DJRK1TrLdPhFkB-At7N-hbzGfDFNrZ5qIexfTvFGrkBFlL9lwr71ax3s4ZQU14LKQnaX2gAabrtXQX-stzHHYi6yzKn0WmOrI6pFXrTr6jkQ8o0NKh_0m8Ek7kyr4iDHviz9JeOHEwGJUlo_MkiEdrd-Ky0-kCEXShws4S3NJmZ3DShQ5UX-G-JzBUq4sMhxjsHSvw18AbEbnwFjEaeug8_DgJ-C5mpagqRNTVEYqxujv-TuvBUfvxBG5tccssHKQzAuN7WWBAFgoxyNUgczNHW_9p78JfnPHFvmBYIvx19nJXzltlqhLmH2M1VzahiaW9lK8hOMSEbpCUFukm8GkY2zSvJ9KZBSGilzAgR3f8R3EYI_A==",
+    "price": 13410,
+    "rocket": false,
+    "src": "search:타우린 1000mg"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "혈압은 높은데 약은 아직이라면",
+   "한 알에 몇 mg인지"
+  ],
+  "rule": {
+   "queries": [
+    "타우린 500mg 캡슐",
+    "타우린 1000mg",
+    "타우린 1000mg 캡슐"
+   ],
+   "all": [],
+   "any": [
+    "타우린.*(?<![\\d,])(500|1,?000) ?mg"
+   ],
+   "not": "음료|카페인|비타민|밀크|100정|2개|3개|34000|GNC|Source Naturals"
+  },
+  "seo": "고혈압 전 단계 타우린 하루 1.6g 연구, 한 알 500mg·1,000mg 고르기"
+ },
+ "after-menopause-belly-sugar-vitd3-1000iu-160-story": {
+  "title": "한 알에 비타민D3 1,000IU",
+  "point": "이름에 비타민D3 1,000IU가 적힌 제품만 골랐습니다. 연구에서 먹은 양과 같고, 25㎍이라고 적힌 것도 같은 양입니다. 칼슘제와 종합비타민에 든 비타민D도 함께 보세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "형태",
+    "v": "비타민D3",
+    "rx": "비타민 ?D ?-?3|D-?3"
+   },
+   {
+    "k": "한 알",
+    "v": "1,000IU",
+    "rx": "(?<![\\d,])1,?000 ?IU"
+   }
+  ],
+  "note": "비타민D가 모자란 분에게 맞는 양입니다. 먼저 병원에서 공복혈당과 비타민D 수치를 함께 재 달라고 하세요. 공복혈당이 126 이상이거나 물을 자꾸 찾으면 미루지 말고 진료를 받으세요. 신장결석이 있었거나 콩팥이 나쁘거나 칼슘 수치가 높은 분, 이뇨제를 드시는 분은 의사·약사와 먼저 상의하세요. 어른은 하루 4,000IU를 넘기지 마세요. 석 달 뒤 다시 재세요.",
+  "items": [
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤",
+    "url": "https://link.coupang.com/a/jWlAG93O20",
+    "image": "https://ads-partners.coupang.com/image1/WOfBPlTbGj-YMsNoWBKKwuL-LyHEuYBHz9QvB9bMCaRmYaLLomO1yQxCEX2XH4qPr0CtqFsQ-ze9BWz_xBiXdOBx6qic9VeG6ARNSPufHicLKEZ1rJgmu1OGhRpL3JjXaajYGeAlXmQbTYIWf39zf5JDENeHVi46XjUc-wAWRfNK3I2wlrYA2VtPOLCAA7w0jx3u-O-uZPvRB5ozd7DivPU3OmkBVdEDRt-FrsWnnLmf5kmbJtVYonT-M8pSRBZb57aF7FZMwYYBnBUjWE9sFDjWt6t8NOhWs81E7RZsVCiMxfsJN67TYERapdgNNNSoiZbUMvj8lndNrbntICzq0SzPqMBly__nFDR0R1U0GV9J9KWVeBH7EqYPH67tMPWX947aoPzTobQUdSgcFy68TJhM9KDU0mkx5_e_3QKW3-04wKJOeDBZNm2tzyMkZc-IIYqfvs8FxbiXoxG97lWPrAzThynsmYyQBSPHl0CrI9Wof_sSt-2EyRjTkiFToGjHXp92Uo2lMrJO3OCuw8ItVEnYgQ_PrBFqtllJCtyHY7J1h6E7",
+    "price": 12810,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   },
+   {
+    "name": "Sanct bernhard 생트베른하르트 비타민D3 1000IU 250정 2팩",
+    "url": "https://link.coupang.com/a/jWlAHe2acu",
+    "image": "https://ads-partners.coupang.com/image1/UlJqAVDVR4cx9C9NUgfsVWmhlPKBKimCw-JfDx_gpSmW0LrPTTvpgLceBcZ0pUfzaDCXbcvthxZ4dyd4in3M4javab0vAcPXf3-PdrJDJwGIFnCb469baO_Fskt4ZnpSRv3SrpzumDDsv_Uec0Ezx9Zy_RUvJLlK3NPVzKJLhB80rsNb15ccsEsKT0YeYcqvuPeqcC0SlR64pgC3lZiya9fmJdn0Sm_9HcbDEM4g8_uHnGBK4eGdfKXTFfCGiu0sJPbbzALek9ozMhmw6QzSGQNpZihnolwzf83mwJRe9j6AD5B2GSGyOxVjwlJcRlBnjxdTzx4Zuwgdhwexre6sECDvqCuJRn7V6fdabQZH-vYX1xbHB_Iyh7vXpgDpf93L_BwaEeFm2f7gonbALK--RWeCbkbw23vdRVPXuSSptOSc8eqp6izAU64i7i8fKqgnpEgb1v-MSunh1hhDXpT2m35v4sSHGpN6J5fkffYYtMV3DEx33gY_uIOrNAvoHDCxv5-asXCkfqhnqmNf2HMqoFIWkQPgAG3rUoaaNOuDmXbADs2zcJnEPTc=",
+    "price": 64100,
+    "rocket": false,
+    "src": "search:비타민D 1000IU 국내"
+   },
+   {
+    "name": "메가푸드 비타민 D 3 1000IU 25mcg 90정 콜레칼시페롤",
+    "url": "https://link.coupang.com/a/jWlAHkGvzE",
+    "image": "https://ads-partners.coupang.com/image1/fsGV5MzH5tGMgBHQfjN3W7spRRCPJTS8B0-LrEt2Mdo7P4nOL2ILJzFwQvcJuvB-tNgOAcE4AIB1o-I8pUoKWHelBO_b2TZ0MejlYeSotz8KcCQPs-AWCRgF676oEjnmGvRZhGvJLVX-OMJ6i0HgHQwqYxmqkMOn4L6plM1tqMZFeukEMDwcDlKlf-DpARGVCA24OrwqikC-r_1c0Pd4AjeaQE0c0lc_34iajy7nov8tVFzatuWyDElkTex5XovB2ZDrtMWWEqfKGddzvfxhgidcpk-GhBWVCKarwXf_nIil_mc_K5_XSmLM7Ud0z-YhOtQENnKYkEvuCoxhLhNv3NHYRheQeAFVK1g67pyDrQtjmd7rV8OwQHo0Haq5lWaU9N9aK9QQyRnQIzTWc5QrL2DbWrVg188A7dsEeiq7GmIUzdbs65LiMD3dE4czA-8I8nu81j4WAFDJ5xDG7tKudeWaFWr6XDxm0NsLncz_S3Esame5Z3pZTHstYBXxqc7ArlxVxyNOT66h-s0FQP1NRSGJWi-lruGuoIAsfj7Tcb4mOnJXr5Cz",
+    "price": 54300,
+    "rocket": false,
+    "src": "search:비타민D 1000IU 국내"
+   },
+   {
+    "name": "스완슨 비타민 D-3 1000 IU 캡슐",
+    "url": "https://link.coupang.com/a/jWlAHqqxEa",
+    "image": "https://ads-partners.coupang.com/image1/r0RWTLzY7zu16CgOr2ftm1fke7ezfB9lutCmHlFNNFtgASI4AIEy8syT2ig5COOYSSzzrTka4U-Nhox6COjb21edQSCks6Kd_cr5Z-PkTrJFF2xDd50P4aUQlOHfM8GphcDyJIO9OIzj0Pqle4VgPZHnRVtYjurZhrDzgZGqx0phS0kGHJsgPdOpn-Q_WEpUA2BozWayBgVY0-aOjgUPlLuaiXthtuPR5x4TMsljTatFZkQaT8yIhPqzySTe5HkDcUz3nuYVCHxJFJSogbfh78ywkdg-9gU4-DnFl6-Y1PEb2_ki-kT6m5dqNvTRHVlEaw5-Z5hEkG1mjPo4dmryMZJaLz1QLM8OuwyuhMHF9hhZuF_RdFzmte3lhifyfQZJc41L9ApEyFrhEiD8xTHyAGmGsmnLUN5hx7XpyQ2dV6KSbPfOJX2fcUpjxhpZGcDdflQFOhl-2qIYVOCy8U14aYLn4Th_gofjHQPTH7-5Q--2CZoQJJ1jvidfgEDl75iudybK_XW5qQ1AvOOjb8vkRv_3YSfTEI_LIuEj",
+    "price": 11710,
+    "rocket": false,
+    "src": "mall:vitamin-d"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "폐경 뒤 혈당이 오른다면",
+   "한 알이 몇 IU인지"
+  ],
+  "rule": {
+   "queries": [
+    "비타민D3 1000IU 소프트젤",
+    "비타민D3 1000IU 캡슐",
+    "비타민D3 1000IU 솔가",
+    "비타민D3 25mcg 1000IU 정",
+    "비타민D3 1000IU 네이처메이드",
+    "비타민D 1000IU 국내"
+   ],
+   "all": [],
+   "any": [
+    "D ?-? ?3.*(?<![\\d,])1,?000 ?IU"
+   ],
+   "not": "K-?2|칼슘|3팩|리퀴드|72900|NutraLife|Pure Enc|키즈|어린이|베이비|60캡슐"
+  },
+  "seo": "폐경 뒤 뱃살과 혈당, 비타민D3 하루 1,000IU 연구와 고르는 기준"
+ },
+ "ldl-130-over-walnut-handful-4611-story": {
+  "title": "이름에 다른 재료가 없는 호두",
+  "point": "이름에 다른 재료가 적히지 않은 호두만 골랐습니다. 과자 대신 하루 한 줌, 30g이면 됩니다. 볶거나 양념한 것이 아닌지 제품 설명에서 원재료를 한 번 더 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "원재료",
+    "v": "호두 한 가지",
+    "rx": "호두"
+   },
+   {
+    "k": "무게",
+    "v": "400g~800g",
+    "rx": "(?<![\\d,])(400|500|800) ?g"
+   }
+  ],
+  "note": "당뇨나 심장병이 있으면 LDL을 더 낮게 지켜야 하니 진료에서 목표를 물어보세요. 약은 그대로 드세요. 견과 알레르기가 있으면 드시지 마세요. 피를 묽게 하는 약을 드시거나 콩팥이 나빠 음식 조절을 하면 의사·약사와 먼저 상의하세요. 과자는 그대로 두고 호두만 보태면 몸무게가 늘 수 있습니다. 석 달 뒤 LDL을 다시 재세요.",
+  "items": [
+   {
+    "name": "산과들에 26년산 햇 견과류 1/4태 호두, 2개, 400g",
+    "url": "https://link.coupang.com/a/jWluEXVcNU",
+    "image": "https://ads-partners.coupang.com/image1/WeLXeRXmML8ZerwNWdu_bPXhQzm5WSURHwkpSuhH-TaOyuvj4sIPBd4gbcbUphyg-HIiPNhoeJJ9RnBfw-1XAje_kZior-tC31W7wghOhhNISfpvDLfJdm6itrCB8OlVvAP8BQpcK7xxyOegDS4WeM3zSmLUKaKI8gJPYQ3MsR8o1TkWU2QdKSQ_3OGq8SY25vOo65ExARr9PQP0TMYA6mBpqRTp9zkppS8OtwZABAbre49DBr9PwUZwHE-eyowTv4_yv0i1JvpWx52-PoTFtq8Pl6suOZEDcSuYSfUpZyzu2gomwCY8UkOWYoHgPSoM3k2svIOsydeX1_hCuGCmKhcnWS1lorZ2M7nWRgC9baY5UDz6WpKfiQ2n0IGxJJDgvqn5_RTa9f1AHqaq8N7O_uYb9_DSP9l9WzISCCVq7eIDGz1H6XISSBYqHfVQ2cL37GSuPF9db7VKtq4i7s2GKoDIyL6XlsoiiFknQVfGON_UtgbgKRQz3iVkohXOjMb8lzLpaydveHQZnttwJa5o-OXy4JtTUY_a5pDPXqbWxQ==",
+    "price": 15490,
+    "rocket": false,
+    "src": "search:구운 호두 무가당"
+   },
+   {
+    "name": "해발 2000m 고산지대에서 재배한 깐호두 800g 1/4태, 1개, 800g",
+    "url": "https://link.coupang.com/a/jWluE3KllA",
+    "image": "https://ads-partners.coupang.com/image1/Eb9RJ5ldp_Sq0N-qEYlEd1gr9qBYpA_GVI48m0qgpnX-o7HFaGVgAh-JHl8k9g7AsB0UyT3kjDM95nGzwuJltSWR-sjoZUj9dv-jNAoxWhtDl805uSsK8swkGpVFobyqrdP5Lr0ZCIRmDvALo8oGzpTwFFftgp7fNQ8yTKpFmcSZy3Tx_PdN1fj7tQrJCC88Rv_Hw3yae-we-xVNudDaxc988jJ8r6Lj3yGgcPwdRZGCwLGZpi4dtUpC2Qpmg4qqzsew75D78qHB67HRS2rVKAdt67pmgAJoMDWLT1DgZvVVsDGSBrab4oBR0I4ZcW7O1hxmbwlZ8QIHXZ6LR4xKutu5KwLRveFqMEMDcK2NZ0lv7EIAzp4Xwtl26D9qiJ4el8I8S2qOIrvhH0xIU84EbKidET6WteGx13NqQn9HIYgWUeqF2JcU4BIpyVzEBI9hS7J03HRC1CeDmxrzwUh2w1Tu6ewyGlkFabsYB1dMdM4Qbq_5nx4AzYAOnpUjMlGuJ11MKtdD0hy9uE1bvjhPKkUJvDT6_pHdyZ6NS8Yeow==",
+    "price": 15890,
+    "rocket": false,
+    "src": "search:호두 1kg 무염"
+   },
+   {
+    "name": "26년 햇 너츠빌 현지농장과 직접 계약한 호두 반태 800g, 800g, 1개",
+    "url": "https://link.coupang.com/a/jWluE9GhQO",
+    "image": "https://ads-partners.coupang.com/image1/eglatoWc-sXjP1Vaei84F5LCI9TK1g-Y8T4YZ6ARFfWLZomxSJnX-tPaDL6dE8khzhZO2DZ0Zcj6eCR5n3TTSwkZgS2qLHhfxW3oyM59bm6Yht6ULNS-J8QasAgH92ClkrQW0Vo78qN0T2kAceKpjw2lVZS4JJLyNDZr3TKBlgFJ2zAQuCMT9xTRzsHgt9H1dw8O_g-d9-7PsEgYOj2R-Mgwr4RNGFFw_Lyzzhdq-GDmEjqt2b7tg5gVj62hrSVppEvvHLxM1WyMhsF271fAdMLzhdTHara8p00n89plOYlcWAcifngs_C4POa7JGEm-SGOzEGRtGw6IWKwEeAKCcSs47AtrRiORi35Uhi8fl3qKOHTRYow1imK1FZcH4FBu5FfgbDv9nUIiuJRfbShC-Q9srtd38I7LV72VXiujjIffOaUqFUZpBNi3l948myyaURiLhbExyYO3_tDGnD3GOzQrb_AIDy7LP_1ZK_CE0LWnu00DehRlAqYhAuIn81f9YKQoJsIDgPjtWbjaPrV3ILcYH--b_nXrIjo_4Scp-A==",
+    "price": 23900,
+    "rocket": true,
+    "src": "search:생호두 반태"
+   },
+   {
+    "name": "리치너츠 미국산 호두 사분태 1/4태, 1개, 500g",
+    "url": "https://link.coupang.com/a/jWluFeQ7Fd",
+    "image": "https://ads-partners.coupang.com/image1/z83o2xzxfiHXF222zyDV8gLWkRy0TKBQ4DOAvkNSBQyHHIFbTYSPVKqosf6CpV6Dozg2LHTXvvEZhP-mllrqCZBmgfUrpiIL8Xvv233CJy8NPRN45XJAclzmcLtCPDnmYRS81bUFHjxG7ApW_eYVo07xrjNwKm9AjRmUcUY6jLcFxMicRya0pem0ZSto2qc9LblCWR1rP9FYQIKvjj2GZtifyRj_xLEd6p5RSos-S0KkfWoYvcLkciZ_3rQ_QaI-55Fyd4BbLqqCT2YgorBty9y8IzMHaYDEe0flc3U0o9i8jKCaz4sZaY_JLsbFB8Y_C9iwMQIGfdvCZUH7X2V06X6OgbaZkmErrxroUydEyetJ2KV-y90mxmSDpF4CvtWc-jDun6FbvNAUVfxudrspYe43eCitizkZlkliTwYRwoqdmHOWtNhygo2FrnpZ15K2Ok6C-b3nvlXsjPKBEUlXLcVxJIvictfXltT5VyxE3jjpsHUxQGBVjvqM74fkOaK2pGxcLoG5cqo8j_eaIoCyhRMAIRY8KekIinr9N16aWgM=",
+    "price": 9800,
+    "rocket": true,
+    "src": "search:호두 1kg 무염"
+   },
+   {
+    "name": "해발 2000m 고산지대에서 재배한 깐호두 800g 반태, 1개, 800g",
+    "url": "https://link.coupang.com/a/jWluFjuIGO",
+    "image": "https://ads-partners.coupang.com/image1/_-okisbRM_ui-yIl_2zIAPN484PK7UWnj_uc5UiKwFKjTpqTNJjvafilnJ2fbaRHDKRPqm02PbmBwpV8Po2w5rFAkjw5CDwIiDelzV2f4Csz57D-HztSBJARLiUpDkxXr1ov5DC5ADGFGpyya_RSQkUrgUrhLHw0MzqOpf1ecE0kr-d3sjZy0JMQaG0OmD6LB8Q-7pyWvWFUg4Q6HmcmbfoXyjyATnWplZ-r5EQSYzPhDRLDrx2DOb1sscDaSf7nhDkp6AbWuCaddeMBaNH9EpbK9gc7wZoXoHr9ZVjkFSwBGMWOH76a8JhEBQ1e-xTkFXCNVUkTAmgCF-tQhuZEGJpKQjUbTnNDXt38HO08exQhaKqTMCu8JUHvF5pbKtTSCUckAEJD7RTHMXu9ydZGL32r_fn8nBlSOkt6loKmnS6V2oHwwWNsGtYAJmMI24N39RPDwH9o07Iy303ewmEKSsHvDsHs10kITr73GSe0s6PqVe1QvfkgUa0ukBgWp7BINAAHjex3gdftA-pqH_IigOvK2yw8WJdMlC87n5D2A2Q=",
+    "price": 16080,
+    "rocket": false,
+    "src": "search:호두 1kg 무염"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "LDL이 높은데 과자에 손이 간다면",
+   "호두 한 가지인지"
+  ],
+  "rule": {
+   "queries": [
+    "호두 반태 800g",
+    "호두",
+    "깐호두 800g"
+   ],
+   "all": [],
+   "any": [
+    "호두.*(?<![\\d,])(400|500|800) ?g"
+   ],
+   "not": "소금|가염|시즈닝|과자|강정|캐러멜|꿀|시럽|볶|구운|카라멜|아몬드|믹스|오일|기름|정과|분말|파이|빵|곶감|, [2-9]개, 800|3개|피호두|껍질|재배한 깐호두 800g 반태$"
+  },
+  "seo": "LDL 콜레스테롤 높을 때 과자 대신 호두 하루 30g, 고르는 기준"
  }
 }
