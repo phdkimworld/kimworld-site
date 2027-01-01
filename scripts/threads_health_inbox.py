@@ -283,19 +283,23 @@ def main():
     st = load(); seen = set(st["answered"]) | set(st["flagged"]) | set(st["skipped"]) | set(st.get("spam", {})) | set(st.get("ai_q", {}))
     me = call("GET", "me", {"fields": "id,username"})
     roots = my_roots(14)
-    new, ctx, byid = [], {}, {}
+    new, ctx, byid, already = [], {}, {}, False
     for t in roots:
         conv = call("GET", f"{t['id']}/conversation", {"fields": "id,text,username,timestamp,replied_to", "reverse": "false"}).get("data", [])
         byid.update({c["id"]: c for c in conv})
         # 12-02 답 품질: 원글 한 줄만이 아니라 우리 타래 본문 전체를 맥락으로 준다
         ctx[t["id"]] = ((t.get("text") or "") + "\n" + "\n".join((c.get("text") or "") for c in conv if c.get("username") == me.get("username")))[:2500]
+        # 2027-01-01: 세션이 직접 답한 댓글은 장부에 늦게 들어와 두 번 답할 수 있음 → 내 답이 이미 달린 댓글은 장부에 적고 넘어간다
+        mine = {(c.get("replied_to") or {}).get("id"): c["id"] for c in conv if c.get("username") == me.get("username")}
         for x in conv:
             if x.get("username") != me.get("username") and x["id"] not in seen:
+                if x["id"] in mine:
+                    st["answered"][x["id"]] = {"answer": mine[x["id"]], "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "by": "session"}; already = True; continue
                 new.append((t, x))
     print(f"원글 {len(roots)} · 새 답글 {len(new)}")
-    if not new:
+    if not new and not already:
         return 0
-    caller = Caller("hwcomments", mock=dry); changed = False  # 12-01: shared 는 실행당 1회라 두 번째 댓글부터 실패로 표시됐음
+    caller = Caller("hwcomments", mock=dry); changed = already  # 12-01: shared 는 실행당 1회라 두 번째 댓글부터 실패로 표시됐음
     for t, x in new[:6]:
         txt = (x.get("text") or "").strip()
         if SPAM.search(txt):
