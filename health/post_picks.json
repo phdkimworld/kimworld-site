@@ -34452,6 +34452,14 @@
     "price": 16080,
     "rocket": false,
     "src": "search:호두 1kg 무염"
+   },
+   {
+    "name": "방앗간청년 저온창고 보관으로 쩐내 없이 신선한 캘리포니아 호두, 500g, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=1593908996&itemId=28474241203&vendorItemId=70713371616&traceid=V0-153-b51caa847ceaa00a&clickBeacon=3635e1e0-05bf-11f2-b4c0-3383aaa722ec%7E3&requestid=20270101174200766024447583&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/xvOfWnFfekpA5If_xpKbQhqXYd0uoIG4qObCLsRykuAr-tbbdOLNIK8WBNmtnbmNSr9AuZqTinEthZ-B6qRW50ztG9OJy8HyRQmTLW6o34256rgt-8iBPsJdtxCrURBdJuyU2ujPDEr_RK610Cow6OVl5T4O1lCx0st26tzyJJMlnBFYwCSo8RqDyCyBfzBdLfodH7r7l712S-Yuumv1Ff3se524uw4bDnt7bs3GrK10Lv-PdVshDN-DXgButgCCUgZVDdWI3FJsaO6n1Mrpqi_af--_mnSopgZBmOrjOyWw-SslTfJ_oHDWyTEmKkzSiMZeCOmy0dVUJ9FnpSj8I9Mm_OilAFzvhvb7kVykXeeak3fRCHJP_CC2uSbjY8jaR7_FGttccbr1vUhlCG4-jiUFdmr9_k6Y5-jC27BH0gQBHK5XJuN5eheOYWTmpC2ORBdRzOjMh1aSVGkhpdQXRfFvuo1cHlZNdJJhWa0LkBy-kF6-wE_S9_3d8l-MA4TeL3nNKfmHguJp9FzxOQlQ4eFqj-UWj7Yu1687Z1E=",
+    "price": 14520,
+    "rocket": false,
+    "src": "search:호두 반태 800g"
    }
   ],
   "order": "fixed",
@@ -34470,7 +34478,10 @@
    "any": [
     "호두.*(?<![\\d,])(400|500|800) ?g"
    ],
-   "not": "소금|가염|시즈닝|과자|강정|캐러멜|꿀|시럽|볶|구운|카라멜|아몬드|믹스|오일|기름|정과|분말|파이|빵|곶감|, [2-9]개, 800|3개|피호두|껍질|재배한 깐호두 800g 반태$"
+   "not": "소금|가염|시즈닝|과자|강정|캐러멜|꿀|시럽|볶|구운|카라멜|아몬드|믹스|오일|기름|정과|분말|파이|빵|곶감|, [2-9]개, 800|3개|피호두|껍질|재배한 깐호두 800g 반태$",
+   "done": [
+    "호두 반태 800g"
+   ]
   },
   "seo": "LDL 콜레스테롤 높을 때 과자 대신 호두 하루 30g, 고르는 기준"
  },
