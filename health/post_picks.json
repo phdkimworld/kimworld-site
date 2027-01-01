@@ -35006,6 +35006,22 @@
     "price": 17740,
     "rocket": false,
     "src": "search:블랙커민씨드 오일 캡슐"
+   },
+   {
+    "name": "네이쳐스웨이 블랙 쿠민 시드 오일 1,000mg 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9851428346&itemId=29508943949&vendorItemId=96492347805&traceid=V0-153-1bb506b8cfaa33f2&requestid=20270101144157935035777460&token=31850C%7CMIXED&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/TnzS3LEM9k9TDrsDTrcsRQE87jVwMzxh4a8cSPl16g4eOdOj7yTNFh9c_k1-XD3lzk_3b5OXcA_-whZiALu9Apt8RyGyU3R1cjNgPYQUG33F0ZkmH7zxNmgU6qlQfcjky_0BMFGUufglrfBdv1fN794oHx2zAzmw4hBjbJUQ6KASPRufniOxSZJ0N2p3V5NVgb_EPnnGCACdTe-QXIFInm9PySJuYlaa5O-NJTn33IFbFk35sO7-_rn7HKWs9x8BfrietNOTAfebVaH30UlcVww5vMG5g0Db-gtvuen1Vyb3ULL6OcoKGQ3_6d80mc-frQwFDed6GmtyVR7tK1b_X1HxGMwM8g3UCdogYmybhqTFflFX191sgl-mWyYhWf_jWuj2wi47rfcdsbY2o-y7j7kxI-B4hWGBQV-YA60_UAvOIJnYQYFNLBEcvKhJogL14fbn-z8zvQzxp9bu3KpPz-K6Yjzsh6KXWF3UUjiHVf9r_zQtHNrb1zwTwzBhnkrvGYC27CMB5oT8FJPyEFVit4LeN2-b5XgTBtgR3ehSIzgMWsh8O97wBtzP",
+    "price": 21840,
+    "rocket": false,
+    "src": "search:블랙커민씨드오일 1000mg 캡슐"
+   },
+   {
+    "name": "뉴트리돔 유기농 블랙 커민 씨드 오일 1000mg 블랙시드오일 티모퀴논 2% 콜드프레스 소프트젤 캐나다 제조, 6개, 120정",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9655372819&itemId=28861569285&vendorItemId=95795090304&traceid=V0-153-9dda20686752382c&clickBeacon=0f399a50-05a6-11f2-aceb-6ba7080e1e3a%7E3&requestid=20270101144157935035777460&token=31850C%7CMIXED&pt=1&slot=4",
+    "image": "https://ads-partners.coupang.com/image1/ogf_QN3iLuYogOhFokcFEx4lG0CbgI7MIpIXeL25FEZSDgpoeaeWlgQCpOKYomCNyYW0hi7aiFturg58KY8JyQ73dv_8BXKCM9CuqkOn7jMoUECiuX_kY4RNOw2wgs_iVrZ5ULsInUv6sHZSdMMGCClpYAQDKykhbdpqLkAuGVc4RXwI_4BpHf5CkwlaPcjOpMXL8ZUBJkLuO5wP-8qA88GktcrF_vtdmTnlw8wmsQmQdW8t8EBpNlFUNJQzdOI86z_J0Jpj19KK-nnqXEKD2evc8Qa8dgmZyYVQboOGIpc6lQ3lCfL1OFrQOQDn85zHrSN_uqj_JIpstl2ZlceZ8kkFkQAxvkEUj0acuYyKFdhVlrSqS9nftNpKh-loNdA2XblzklUAW3QfSiQV90se4i6LXA3EMpE4Xp26yusgcLHwHu6QbK50IJSR-aEYz7rbgwHFxsAnhWHbHVeu81_lZIsv1EkdWz5i0we085Fjntxp44FGoTqFCK4-jk81tLQUkAFH4D1JEVKLpn5MND8_m5OUv97r8HDQ33dA1P82",
+    "price": 167000,
+    "rocket": false,
+    "src": "search:블랙커민씨드오일 1000mg 캡슐"
    }
   ],
   "order": "fixed",
@@ -35025,7 +35041,10 @@
    "any": [
     "블랙 ?(커민|쿠민|시드|씨드).*(?<![\\d,])1,?000 ?mg"
    ],
-   "not": "오레가노|가루|분말|2병|3개|3000|6000|60g, 120정|60정, 1개|면역"
+   "not": "오레가노|가루|분말|2병|3개|3000|6000|60g, 120정|60정, 1개|면역",
+   "done": [
+    "블랙커민씨드오일 1000mg 캡슐"
+   ]
   },
   "seo": "혈압 130대와 블랙커민씨드 오일, 한 알 1,000mg 고르는 기준"
  },
