@@ -59,10 +59,12 @@ def caption(m, fb=False):
     # 12-29 인스타 조사: 접히기 전 첫 줄에 제목이 보이게 짧은 '[광고·쿠팡 파트너스] 제목', 저장 안내는 영상마다(reel_save), 제품 소개 줄은 빼고 찾는 길만 한 줄.
     # 수수료 고지 전체 문장은 끝에 그대로 둔다.
     head = [*("· " + l for l in rl), "", m.get("reel_save") or "필요할 때 다시 보시려면 저장해 두세요.", ""] if rl else []
-    lines = ["[광고·쿠팡 파트너스] " + title, "", *head]
     where = "페이지 소개의 웹사이트" if fb else "프로필 링크"
+    lines = ["[광고·쿠팡 파트너스] " + title]
+    if m.get("find"):  # 2027-01-02 릴스 조사: 도달 2,700에 몰 방문 0 — 긴 설명 뒤에 묻혀 있던 찾는 길을 제목 바로 아래로
+        lines.append(f"{m.get('find_title') or m['find']}: {where} → 맨 위 찾기에서 '{m['find']}' 검색")
+    lines += ["", *head]
     if m.get("find"):
-        lines.append(f"더 보기: {where} → 맨 위 찾기에서 '{m['find']}' 검색")
         if m.get("find_note"):
             lines.append(m["find_note"])
     else:

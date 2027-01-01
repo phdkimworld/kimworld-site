@@ -347,10 +347,22 @@ def stats(tok, pid, n=PER_STATS):
             break
         except FbError as e:
             errs.append(f"page: {e}")
-    st.update(at=now.strftime("%Y-%m-%dT%H:%M"), page=page, posts=posts, bad_metrics=bad, n_posted=len(done))
+    # 2027-01-02: 건강 릴스는 아무도 안 세고 있었음 → 01-06 판정용으로 같이 셈(빈 값은 None = 못 셈)
+    reels = dict(st.get("reels") or {})
+    try:
+        for v in call("GET", f"{pid}/video_reels", {"fields": "id,created_time", "limit": 40}, tok).get("data", []):
+            try:
+                ins = call("GET", f"{v['id']}/video_insights", {}, tok).get("data", [])
+            except FbError as e:
+                errs.append(f"reel {v['id']}: {e}"); ins = []
+            val = {x.get("name"): (x.get("values") or [{}])[0].get("value") for x in ins}
+            reels[v["id"]] = {"at": v.get("created_time", ""), "plays": val.get("fb_reels_total_plays", val.get("blue_reels_play_count"))}
+    except FbError as e:
+        errs.append(f"reels: {e}")
+    st.update(at=now.strftime("%Y-%m-%dT%H:%M"), page=page, posts=posts, bad_metrics=bad, n_posted=len(done), reels=reels)
     if k or page:
         save(STATS, st)
-    print("FBH:" + json.dumps({"mode": "stats", "counted": k, "page": page, "bad_metrics": sorted(bad), "err": errs[:3]}, ensure_ascii=False))
+    print("FBH:" + json.dumps({"mode": "stats", "counted": k, "reels": len(reels), "reel_plays": sorted((r["plays"] for r in reels.values() if r.get("plays") is not None), reverse=True)[:40], "page": page, "bad_metrics": sorted(bad), "err": errs[:3]}, ensure_ascii=False))
     if errs:
         print(f"::warning::페이스북 지표 {errs[0]}")
     return 0
