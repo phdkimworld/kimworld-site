@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check | post | hide_old(before 날짜 이전 공개 글을 초안으로, dry=1 이면 세기만)"
+        description: "check | views(블로그 전체 조회수만 주석) | post | hide_old(before 날짜 이전 공개 글을 초안으로, dry=1 이면 세기만)"
         required: true
         default: check
       file:
@@ -77,6 +77,11 @@ jobs:
                   print(f"::notice::토큰 계정이 쓸 수 있는 블로그 {len(ids)}개: {', '.join(ids.values())} — 건강 블로그 {'포함' if bid in ids else '없음(작성자 초대 필요)'}")
               except Exception as e:
                   print(f"::warning::블로그 목록 확인 실패 {str(e)[:60]}")
+              if os.environ.get("MODE") == "views":  # 2027-01-02: 몰 유입 0 이 안 읽혀서인지, 읽고 안 눌러서인지 가리기(읽기만)
+                  for rg in ("7DAYS", "30DAYS", "all"):
+                      v = json.load(urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{bid}/pageviews?range={rg}", headers={"Authorization": f"Bearer {tok}"}), timeout=30))
+                      print(f"::notice::조회 {rg}: " + ", ".join(f"{c.get('timeRange')} {c.get('count')}" for c in v.get("counts", [])))
+                  raise SystemExit(0)
               if os.environ.get("MODE") == "hide_old":
                   # 11-30 운영자 "비공개로 돌려": 6월 AI 양산 글(제미나이 점검) — 지우지 않고 초안으로 되돌린다(revert). 다시 공개는 publish.
                   before = os.environ.get("BEFORE") or "2026-11-01"; dry = os.environ.get("DRY", "1") == "1"
