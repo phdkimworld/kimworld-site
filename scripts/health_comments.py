@@ -84,16 +84,34 @@ def ig(method, path, **p):
         return json.load(r)
 
 
+def ig_rows(mid, count):
+    """댓글 수는 있는데 목록이 비는 일이 있음(2027-01-01 실제 3건을 '새 댓글 0'으로 넘김) — 다른 모양으로 한 번씩 더 부르고, 그래도 비면 경고로 남긴다."""
+    tried = []
+    for name, path, fields in (("목록", f"{mid}/comments", "id,text,username,replies{username}"), ("짧은 목록", f"{mid}/comments", "id,text"),
+                               ("게시물에 붙여", mid, "comments{id,text,username}")):
+        try:
+            r = ig("GET", path, fields=fields, **({"limit": "50"} if path != mid else {}))
+            rows = (r.get("comments") or {}).get("data", []) if path == mid else r.get("data", [])
+            tried.append(f"{name} {len(rows)}")
+            if rows:
+                return rows
+        except urllib.error.HTTPError as e:
+            tried.append(f"{name} HTTP {e.code} {e.read().decode('utf-8', 'replace')[:160]}")
+    print(f"::warning::인스타 댓글을 못 읽음 {mid}: 댓글 수 {count}, " + " · ".join(tried))
+    return []
+
+
 def ig_new(seen):
     if not (IGT and IGU):
         return []
     me = ig("GET", "me", fields="username").get("username")
-    since = datetime.now(timezone.utc) - timedelta(days=21)
+    since = datetime.now(timezone.utc) - timedelta(days=30)
     out = []
-    for m in ig("GET", f"{IGU}/media", fields="id,caption,timestamp,comments_count", limit="25").get("data", []):
+    for m in ig("GET", f"{IGU}/media", fields="id,caption,timestamp,comments_count", limit="50").get("data", []):
         if not m.get("comments_count") or datetime.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) < since:
             continue
-        for c in ig("GET", f"{m['id']}/comments", fields="id,text,username,replies{username}", limit="50").get("data", []):
+        rows = ig_rows(m["id"], m["comments_count"])
+        for c in rows:
             if c.get("username") == me or c["id"] in seen:
                 continue
             if any(x.get("username") == me for x in (c.get("replies") or {}).get("data", [])):
