@@ -34715,6 +34715,14 @@
     "price": 11790,
     "rocket": true,
     "src": "mall:vitamin-d"
+   },
+   {
+    "name": "라이프익스텐션 비타민 D3 1000 IU 소프트젤, 250정, 1개",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=6403413728&itemId=13700328692&vendorItemId=3279277158&traceid=V0-153-1482002803e789c8&clickBeacon=138a16a0-05d0-11f2-854f-277787b8d3ab%7E3&requestid=20270101194244002001533256&token=31850C%7CMIXED&pt=1&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/wZvjdv_ArtG-fCY0waKNd6HDXgrbpJVFXV5_bvU6Ztfc4kUqKl9wNakU6qwxvf8qtTfLmBmD0mYzEUK8eXhChLSycCHWUwPGJQhZ6MZomWOTJ-i6BrI6632G3yWjqZyUzh4RGfWAmQpf_8ttT_IhFJs0PPIGEUq915898t0YaLj2YKhG16oW5P1NVUfnF06vUruK0vwD7DP-Pum3MFZEa2Bf5P2y2dMQgPR0HipdtVuWNt9UX2jUgruj2QMjTNso8ZtqdYH0akEGDCxJFSUTgMGF6Pvjlf07tBys8zbX5Dh5s6CvVNT4QDaWrxPB9y4RLZy_WymMTA5ZQLdTXPborGs-uykc2KS_PT45iYOqrv-TxccpQT7CTTz7ydHVgGNVPOd29Zhz0mAAx1orgORA9nUqy8uEvs1WIwKu2PDYhCH2lauuWi94WoFq39wpSTLLdPkA9tdpnEu3ht8_jqh97EmfZJn7_RM9g61pjTHmecea8PQvWm0pPYvNLDGYgOwZVUlV1KPuilSYW816lTSXCEKHbsUeHK3c_zLDpg==",
+    "price": 15120,
+    "rocket": false,
+    "src": "search:비타민D3 1000IU"
    }
   ],
   "order": "fixed",
@@ -34735,6 +34743,7 @@
    ],
    "not": "K-?2|칼슘|마그네슘|아연|오메가|뉴트라라이프|60캡슐|키즈|어린이|유아|2팩|드롭|Encapsulations|리퀴드|스프레이",
    "done": [
+    "비타민D3 1000IU",
     "비타민D3 2000IU"
    ]
   },
