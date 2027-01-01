@@ -317,6 +317,26 @@ def test_liver_note():  # 12-23 강황·커큐민 제품이 있으면 간·담�
     assert src.index('liver_note(d["items"])') < src.index('id="picks">기준을 표시해 둔') and "liver_note(its)" in src
 
 
+def test_blog_looks_like_blog():
+    """2027-01-02 운영자 "건강노트를 좀더 네이버 블로그와 유사하게": 소제목·인용구·기준 상자, 글자는 빠지지 않고, 그림은 맞는 부분에."""
+    ps = ["연구진이 64명에게 먹게 했습니다.", "콜라겐을 고를 때, 저는 하루 몇 mg인지부터 봅니다.", "피부 속 그물이 성글어집니다.",
+          "한국 연구진이 2018년에 발표한 논문입니다. 64명이 12주 먹었습니다.", "물기가 2.9배 늘었습니다.", "그래서 이렇게 하시면 됩니다.", "세수는 짧게 하세요.",
+          "제가 하루 몇 mg인지부터 보는 이유는 양이 다르기 때문입니다.", "통 뒷면에서 1000mg인지 확인하세요.", "이 글의 기준을 정리하면 이렇습니다.", "· 형태: 가루", "김박사가 직접 기준을 확인한 제품 목록"]
+    old = hb._NV_PICS
+    hb._NV_PICS = {"x": [("https://drkimworld.com/a-1.png", "대문"), ("https://drkimworld.com/a-2.png", "물기가 늘어난 결과"), ("https://drkimworld.com/a-3.png", "통 뒷면에서 볼 양")]}
+    try:
+        b = hb.blog_body({"paras": ps, "story": {}, "pick": "x"}, None)
+    finally:
+        hb._NV_PICS = old
+    for h in ("연구에서는 이랬습니다", "이렇게 하시면 됩니다", "고를 때 볼 것", "이 글의 기준"):
+        assert b.count(f">{h}</h2>") == 1, h
+    assert '<blockquote class="bq">' in b and "<li>형태: 가루</li>" in b and "제품 목록" not in b
+    for x in ps[:5] + ps[6:9]:
+        assert all(y in b for y in x.split(". ")), x
+    assert b.index("2.9배") < b.index("a-2.png") < b.index("세수는") and b.index("확인하세요") < b.index("a-3.png")
+    assert hb.blog_cat("heart", "당뇨약을 먹어도 그대로") == "sugar" and hb.blog_cat("", "무릎이 아픈 분") == "joint" and hb.blog_cat("eye", "눈") == "eye"
+
+
 def test_naver_blog_source():
     """12-23 네이버 블로그 링크(utm_source=naver-blog)는 건강몰·본 사이트 모두 '커뮤니티·블로그'로, 네이버 검색과 안 섞이게."""
     import shutil

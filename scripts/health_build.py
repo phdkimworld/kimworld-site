@@ -1310,7 +1310,7 @@ def note_body(n: dict, slugs: set) -> list[str]:
             out.append('<div class="ntb"><table><thead><tr>' + "".join(f'<th scope="col">{esc(h)}</th>' for h in tb["head"]) + '</tr></thead><tbody>'
                        + "".join("<tr>" + "".join((f'<th scope="row">{esc(v)}</th>' if i == 0 else f"<td>{esc(v)}</td>") for i, v in enumerate(row)) + "</tr>" for row in tb["rows"]) + "</tbody></table></div>")
         else:
-            out.append(f"<p>{esc(x)}</p>")
+            out.append(f"<p>{blog_lines(x)}</p>")
     ls = [(a, s) for a, s in n.get("links") or [] if s in slugs]
     if ls:
         out.append('<h2 class="bh">하나씩 자세히 읽기</h2><ul class="nls">' + "".join(f'<li><a href="../{esc(s)}/">{esc(a)}</a></li>' for a, s in ls) + "</ul>")
@@ -1362,6 +1362,8 @@ def blog_posts() -> list[dict]:
             continue
         by[s] = {"guide": picks[pick].get("guide"), "tags": n.get("tags") or [], "title": n["title"], "kick": n["kick"], "slug": s, "pick": pick, "at": n["at"], "mod": n.get("mod") or n["at"],
                  "permalink": None, "paras": [x for x in n["body"] if not re.match(r"(## |\[표\])", x)], "hl": n["hl"], "story": {}, "tile": n.get("tile") or tiles.get(pick, ""), "note": n}
+    for x in by.values():
+        x["tile"] = blog_cat(x["tile"], f'{x["hl"]} {x["kick"]}\n{x["title"]} {" ".join(x["tags"])}')
     return sorted(by.values(), key=lambda x: (x["at"], x["slug"]), reverse=True)
 
 
@@ -1372,33 +1374,186 @@ def blog_html_body(base: str, p: dict) -> str:
             + "".join(f"<p>{esc(x)}</p>" for x in p["paras"]) + f'<p><a href="{esc(base)}/blog/{esc(p["slug"])}/">김박사 건강 노트에서 읽기</a></p>')
 
 
+# 2027-01-02 운영자 "페이지 건강노트를 좀더 네이버 블로그와 유사하게": 대문·프로필·카테고리(글 수)·번호 쪽 목록,
+#   글은 카테고리 → 제목 → 프로필 줄 → 짧은 줄 본문 사이에 그림·인용구·소제목 → 태그 → 제품 → 댓글 → 이 카테고리의 다른 글.
+#   네이버 이름·로고·이웃추가 같은 없는 기능은 흉내 내지 않는다.
+BLOG_CATS = {"sugar": ("혈당·당뇨", r"혈당|당뇨|당화|메트포르민"), "heart": ("", r"혈압|콜레스테롤|LDL|중성지방|혈관|혈전|심장"), "liver": ("", r"지방간|간 수치|간수치"),
+             "gut": ("", r"변비|설사|장 |화장실|소화|속쓰림|위염|위산|역류|배변|더부룩"), "joint": ("", r"무릎|관절|뼈|골다공|골감소|허리|손가락|어깨"),
+             "beauty": ("", r"피부|주름|머리카락|탈모|두피|비듬|손톱|발톱|기미|여드름|각질|발뒤꿈치|선크림|잇몸|치약|입안|이가 시"),
+             "men-women": ("", r"갱년기|생리|폐경|안면홍조|전립선|여성|다낭"), "brain": ("", r"잠|수면|스트레스|두통|편두통|불안"),
+             "aging": ("", r"피로|피곤|기운|빈혈|철분|감기|면역"), "exercise": ("", r"운동|걷기|근력|근육|뱃살|몸무게|체중|허리둘레")}
+BLOG_LAB = {"sugar": "혈당·당뇨", **TILE_LAB}
+
+
+def blog_cat(tile: str, text: str) -> str:
+    """제품 분류가 없는 글('그 밖의 글')은 고민 낱말로 카테고리를 정한다."""
+    if tile not in ("exercise", "protein") and re.search(BLOG_CATS["sugar"][1], text.split("\n")[0]):
+        return "sugar"  # 첫 줄 고민이 혈당이면 성분 분류보다 먼저
+    if tile == "joint" and re.search(r"피부|주름|얼굴|손톱|머리카락", text.split("\n")[0]):
+        return "beauty"
+    if tile:
+        return tile
+    return next((k for k, (_, rx) in BLOG_CATS.items() if re.search(rx, text)), "")
+
+
+_NV_PICS: dict | None = None
+
+
+def nv_pics() -> dict:
+    """블로거에 올린 네이버풍 글의 그림: {맞춤 페이지 이름: [(주소, 설명)]} — 같은 제품 페이지로 가는 글끼리 짝."""
+    global _NV_PICS
+    if _NV_PICS is None:
+        _NV_PICS = {}
+        for f in sorted((PICKS.parent.parent / "social/blogger_health/posted").glob("nv-*.html")):
+            t = f.read_text(encoding="utf-8")
+            pk = re.search(r"health\.drkimworld\.com/p/([a-z0-9-]+)", t)
+            im = re.findall(r'<img src="(https://drkimworld\.com/static/social/health/blog/[^"]+)" alt="([^"]*)"', t)
+            if pk and im:
+                _NV_PICS.setdefault(pk.group(1), [(u, html.unescape(x)) for u, x in im])
+    return _NV_PICS
+
+
+def _bi(x: str) -> set:
+    x = re.sub(r"[^0-9A-Za-z가-힣]", "", x)
+    return {x[i:i + 2] for i in range(len(x) - 1)}
+
+
+def blog_lines(x: str) -> str:
+    """한 문장을 한 줄 묶음으로(네이버 블로그처럼 문장마다 줄을 바꿈)."""
+    return "<br>".join(esc(y) for y in re.split(r"(?<=[가-힣]\.)\s+", x.strip()) if y)
+
+
+def blog_img(u: str, alt: str) -> str:
+    return f'<figure class="bpic"><img src="{esc(u)}" alt="{esc(alt)}" loading="lazy" width="1080" height="1080"></figure>'
+
+
+def blog_body(p: dict, fg: dict | None) -> str:
+    """Threads 글을 블로그 글로: 인용구·소제목·기준 상자·그림을 문단 사이에. 글자는 그대로 둔다."""
+    ps, st = p["paras"], p["story"]
+    before: dict = {}
+    after: dict = {}
+    drop, crit = set(), []
+    H = lambda x: f'<h2 class="bh">{x}</h2>'
+    seen_h = set()
+
+    def head(i, t):
+        if t not in seen_h and i not in before:
+            seen_h.add(t); before[i] = H(t)
+    for i, x in enumerate(ps):
+        if re.match(r"· ", x):
+            crit.append(x[2:]); drop.add(i)
+        elif x.startswith("이 글의 기준을 정리하면") or x.startswith("김박사가 직접 기준을 확인한 제품 목록"):
+            drop.add(i)
+        elif x.startswith("그래서 이렇게 하시면 됩니다"):
+            drop.add(i)
+            if i + 1 < len(ps):
+                head(i + 1, "이렇게 하시면 됩니다")
+        elif i > 1 and re.search(r"연구진이 \d{4}년에 발표한", x):
+            head(i, "연구에서는 이랬습니다")
+        elif i > 2 and re.match(r"제가 .{2,60}부터 보는 이유는", x):
+            head(i, "고를 때 볼 것")
+        elif i == len(ps) - 1 and i and "통 뒷면" in x and "고를 때 볼 것" not in seen_h:
+            head(i, "통 뒷면에서 볼 것")
+    if st.get("study") and st.get("result"):
+        before[min(2, len(ps) - 1)] = (H("이 연구 한눈에") + f'<div class="bq2"><p><b>어떤 연구였나</b>{blog_lines(st["study"])}</p><p><b>무엇이 나왔나</b>{blog_lines(st["result"])}</p></div>'
+                                       + before.get(min(2, len(ps) - 1), ""))
+    live = [i for i in range(len(ps)) if i not in drop]
+    if fg:
+        d = [re.sub(r"[^0-9.]", "", r.get("s", "")) for r in fg.get("rows") or []]
+        at = next((i for i in live if any(y and y in ps[i].replace(",", "") for y in d)), live[min(1, len(live) - 1)] if live else 0)
+        after[at] = blog_fig(fg)
+    # 그림 자리: 설명에 맞는 부분(원리·연구·방법·고르기·조심) 안에서 글자가 가장 많이 겹치는 문단 뒤. 그 부분에 자리가 없으면 넣지 않는다.
+    first = lambda rx, d: next((i for i, x in enumerate(ps) if i > 1 and re.search(rx, x)), d)
+    n = len(ps)
+    pick_ = first(r"^제가 .{2,60}부터 보는 이유는", first(r"(뒷면|겉면|제품 설명).*확인하세요", n))
+    do_ = min(first(r"^그래서 이렇게 하시면 됩니다", pick_), pick_)
+    stu = min(first(r"연구진이 \d{4}년에 발표한", 1), do_)
+    for u, alt in nv_pics().get(p["pick"], [])[1:]:  # 첫 그림은 대문 그림으로 씀
+        if re.search(r"먹기 전에|쓰기 전에|상의할|조심할|살필 분|확인할 분|피할", alt):
+            zone, want = range(do_, n), r"상의하세요"
+        elif re.search(r"뒷면|겉면|고를 때|고르는|살 때|제품 설명|통에서|봉지|확인할 것$|볼 것$", alt):
+            zone, want = range(pick_, n), r"확인하세요"
+        elif re.search(r"결과|변화|비교|차이|낮음|낮은|높음|높였|적음|줄어|걸린|쪽|연구|\d%", alt):
+            zone, want = range(stu, do_), None
+        elif re.search(r"순서|단계|방법|할 일|신호|하는 때|그림|음식", alt) and not re.search(r"붙잡|남는|이어지는|들어오|돌아|내보내는|쌓이", alt):
+            zone, want = range(do_, pick_), None
+        else:
+            zone, want = range(1, stu if stu > 1 else do_), None
+        cand = [i for i in zone if i in live and i not in after]
+        if cand:
+            g = _bi(alt)
+            best = max(cand, key=lambda i: (len(g & _bi(ps[i])) + (6 if want and re.search(want, ps[i]) else 0), i if want else -i))
+            after[best] = blog_img(u, alt)
+    out = []
+    for i in live:
+        x = ps[i]
+        q = re.search(r"저는 .{2,50}부터 봅니다\.$", x) and i < 4
+        out.append(before.get(i, "") + (f'<blockquote class="bq">{blog_lines(x)}</blockquote>' if q else f"<p>{blog_lines(x)}</p>") + after.get(i, ""))
+    if crit:
+        out.append(H("이 글의 기준") + '<ul class="bcx">' + "".join(f"<li>{esc(x)}</li>" for x in crit) + "</ul>")
+    return "".join(out)
+
+
 def blog_item(p: dict, up: str) -> str:
     ex = " ".join(p["paras"][:2])
     ex = ex[:90] + "…" if len(ex) > 92 else ex
     og = (PICKS.parent / f"og/b-{p['pick']}.png").exists()
+    nv = nv_pics().get(p["pick"])
+    src = f"{up}og/b-{p['pick']}.png" if og else nv[0][0] if nv else ""  # 작게 보이는 자리라 글씨가 큰 그림 먼저
     return (f'<a class="bi" href="{up}blog/{p["slug"]}/"><span class="bt"><b>{esc(p["hl"])}</b><span>{esc(ex)}</span>'
-            f'<small>{esc(TILE_LAB.get(p["tile"], ""))} · {esc(p["at"].replace("-", ". "))}.</small></span>'
-            + (f'<img src="{up}og/b-{p["pick"]}.png" alt="" loading="lazy" width="96" height="96">' if og else "") + "</a>")
+            f'<small>{esc(BLOG_LAB.get(p["tile"], ""))} · {esc(p["at"].replace("-", ". "))}.</small></span>'
+            + (f'<img src="{esc(src)}" alt="" loading="lazy" width="92" height="92">' if src else "") + "</a>")
 
 
-BLOG_CSS = ('<style>.bart{max-width:680px;margin:0 auto}.bcrumb{margin:18px 0 0;font-size:13px;color:var(--muted)}.bcrumb a{color:var(--muted)}'
-            '.bk{margin:16px 0 0;font-size:14px;font-weight:800;color:var(--accent)}.bart h1{font-size:27px;line-height:1.38;margin:6px 0 14px;letter-spacing:-.3px;word-break:keep-all}'
-            '.bby{display:flex;align-items:center;gap:10px;padding:0 0 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}'
-            '.bby i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center}.bby b{display:block;color:var(--ink);font-size:14px}'
-            '.bimg{margin:22px 0 4px}.bimg img{display:block;width:100%;height:auto;border-radius:4px}'
-            '.btx{margin:22px 0 0;font-size:17px;line-height:1.9;word-break:keep-all}.btx p{margin:0 0 1.15em}'
-            '.bh{font-size:19px;margin:30px 0 10px}.bq{margin:0 0 28px;padding:4px 0 4px 18px;border-left:4px solid var(--accent)}.bq p{margin:0 0 8px;font-size:15px;line-height:1.75}.bq b{display:block;font-size:13px;color:var(--muted);margin-bottom:2px}'
-            '.btag{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}.btag a{font-size:13px;color:var(--muted);text-decoration:none;background:var(--soft);padding:3px 9px;border-radius:999px}.bsrc{font-size:13px;color:var(--muted);margin:6px 0 0}.bsrc a{color:var(--muted)}'
-            '.bend{margin:40px 0 0;padding:22px 0 0;border-top:3px solid var(--ink)}.bend .bl{margin:0 0 6px;font-size:16px;line-height:1.7}'
+def blog_home(up: str, n: int, sub: str = "") -> str:
+    """블로그 대문: 이름이 얹힌 머리 그림 자리 + 프로필."""
+    return (f'<div class="bcv"><p class="bcrumb"><a href="{up or "./"}">건강몰 홈</a></p><{"p" if sub else "h1"} class="bnm"><a href="{up}blog/">{BLOG_NAME}</a></{"p" if sub else "h1"}>'
+            f'<p class="bds">영양제와 건강 연구를 한 편씩 쉽게 풀어 씁니다</p></div>'
+            f'<div class="bpf"><i>김</i><span><b>김박사</b>글 {n}편</span><a href="{up}about/">소개 보기</a></div>')
+
+
+def blog_catbox(posts: list, tabs: list, on: str | None, up: str) -> str:
+    cnt = {k: sum(1 for x in posts if x["tile"] == k) for k in tabs}
+    return ('<details class="bcat"><summary>' + (esc(BLOG_LAB[on]) if on is not None else "전체 글") + '<span>카테고리</span></summary><nav aria-label="카테고리">'
+            + f'<a href="{up}blog/"{"" if on is not None else " class=\"on\""}>전체 글 <em>{len(posts)}</em></a>'
+            + "".join(f'<a href="{up}blog/c/{k or "etc"}/"{" class=\"on\"" if on == k else ""}>{esc(BLOG_LAB[k])} <em>{cnt[k]}</em></a>' for k in tabs) + "</nav></details>")
+
+
+BLOG_PAGER = r"""<nav class="bpg" aria-label="쪽"></nav><script>(function(){var L=document.querySelector('.blist'),N=document.querySelector('.bpg');if(!L)return;var a=[].slice.call(L.children),P=10,T=Math.ceil(a.length/P);if(T<2)return;
+function go(n,mv){n=Math.min(Math.max(n||1,1),T);a.forEach(function(x,i){x.hidden=i<(n-1)*P||i>=n*P});var g=Math.floor((n-1)/5)*5,h='';
+if(g)h+='<a href="#p'+g+'" aria-label="앞 쪽들">‹</a>';for(var i=g+1;i<=Math.min(g+5,T);i++)h+='<a href="#p'+i+'"'+(i===n?' class="on" aria-current="page"':'')+'>'+i+'</a>';if(g+5<T)h+='<a href="#p'+(g+6)+'" aria-label="다음 쪽들">›</a>';
+N.innerHTML=h;if(mv)document.querySelector('.bcat').scrollIntoView()}
+function rd(mv){var m=/^#p(\d+)$/.exec(location.hash);go(m?+m[1]:1,mv)}addEventListener('hashchange',function(){rd(true)});rd(false)})()</script>"""
+
+
+BLOG_CSS = ('<style>.bart{--bl:#e6e8e7;max-width:680px;margin:0 auto}.bart a{color:inherit}.bcrumb{margin:0;font-size:13px}.bart .bcrumb a{text-decoration:none}'
+            '.bcv{margin:12px -16px 0;padding:14px 16px 44px;background:var(--accent);color:#fff}.bcv .bnm{margin:38px 0 6px;font-size:27px;line-height:1.3;font-weight:800;letter-spacing:-.4px;color:#fff}.bcv .bnm a{text-decoration:none}.bcv .bds{margin:0;font-size:14px;color:#fff}'
+            '.bpf{display:flex;align-items:center;gap:12px;padding:0 0 18px;font-size:13px;color:var(--muted)}.bpf i,.bby i{flex:none;border-radius:50%;background:var(--ink);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center}'
+            '.bpf i{width:64px;height:64px;font-size:24px;margin-top:-26px;border:3px solid #fff}.bpf span{flex:1;padding-top:10px}.bpf b{display:block;font-size:16px;color:var(--ink)}.bpf a{margin-top:10px;padding:8px 13px;border:1px solid #cfd3d1;border-radius:4px;font-size:13px;font-weight:700;text-decoration:none;color:var(--ink)}'
+            '.bcat{border-top:8px solid #f2f4f3;border-bottom:1px solid var(--bl)}.bcat summary{display:flex;justify-content:space-between;align-items:center;padding:15px 0;font-size:16px;font-weight:800;cursor:pointer;list-style:none}.bcat summary::-webkit-details-marker{display:none}'
+            '.bcat summary span{font-size:13px;font-weight:400;color:var(--muted)}.bcat summary span:after{content:"";display:inline-block;width:6px;height:6px;margin:0 3px 3px 8px;border:solid var(--muted);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}.bcat[open] summary span:after{transform:rotate(225deg);margin-bottom:-1px}'
+            '.bcat nav{padding:0 0 12px;columns:2;column-gap:20px}.bcat nav a{display:block;padding:9px 0;font-size:15px;text-decoration:none;break-inside:avoid}.bcat nav a.on{font-weight:800;color:var(--accent)}.bcat em{font-style:normal;font-size:13px;color:var(--muted)}'
+            'a.bi{display:flex;gap:16px;align-items:flex-start;padding:19px 0;border-bottom:1px solid var(--bl);text-decoration:none;color:inherit}a.bi[hidden]{display:none}a.bi .bt{flex:1;min-width:0}'
+            'a.bi b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.45;word-break:keep-all}a.bi span span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:5px;font-size:14px;line-height:1.55;color:var(--muted)}'
+            'a.bi small{display:block;margin-top:8px;font-size:12px;color:var(--muted)}a.bi img{flex:none;width:92px;height:92px;object-fit:cover;border-radius:6px}'
+            '.bpg{display:flex;justify-content:center;gap:4px;padding:22px 0 10px}.bpg a{min-width:40px;height:40px;display:grid;place-items:center;border-radius:4px;font-size:15px;text-decoration:none}.bpg a.on{font-weight:800;color:var(--accent);border:1px solid var(--accent)}'
+            '.bart .bk{margin:26px 0 0;font-size:14px;font-weight:700}.bart .bk a{color:var(--accent);text-decoration:none}.bart .btt{font-size:26px;line-height:1.42;margin:8px 0 22px;letter-spacing:-.4px;word-break:keep-all;text-wrap:balance}'
+            '.bby{display:flex;align-items:center;gap:10px;padding:0 0 18px;border-bottom:1px solid var(--bl);font-size:13px;color:var(--muted)}.bby i{width:38px;height:38px}.bby b{display:block;color:var(--ink);font-size:14px}'
+            '.bimg,.bpic{margin:30px 0}.bimg img,.bpic img{display:block;width:100%;height:auto}'
+            '.btx{margin:34px 0 0;font-size:17px;line-height:1.95;word-break:keep-all}.btx>p{margin:0 0 1.75em;text-wrap:pretty}'
+            '.btx .bh{font-size:22px;line-height:1.45;margin:58px 0 22px;padding:0;border:0}'
+            '.btx .bq{margin:44px 0;padding:0 10px;text-align:center;font-size:19px;line-height:1.75;font-weight:700;border:0;background:none;text-wrap:balance}.btx .bq:before,.btx .bq:after{display:block;font-family:Georgia,serif;font-size:46px;line-height:1;height:30px;color:#b4bab7;font-weight:400}.btx .bq:before{content:"\\201C"}.btx .bq:after{content:"\\201D";margin-top:12px}'
+            '.bq2{margin:0 0 34px;padding:2px 0 2px 18px;border-left:4px solid var(--accent)}.bq2 p{margin:0 0 14px;font-size:16px;line-height:1.85}.bq2 b{display:block;font-size:14px;color:var(--muted)}'
+            '.bcx{margin:0 0 34px;padding:18px 20px;list-style:none;border:1px solid #cfd3d1}.bcx li{margin:0;padding:3px 0;font-size:16px;line-height:1.7}'
+            '.btag{display:flex;flex-wrap:wrap;gap:4px 12px;margin:34px 0 0}.btag a{font-size:15px;color:var(--accent);text-decoration:none}.bsrc{font-size:13px;color:var(--muted);margin:18px 0 0}'
+            '.bend{margin:44px 0 0;padding:26px 0 0;border-top:8px solid #f2f4f3}.bend .bl{margin:0 0 6px;font-size:16px;line-height:1.7}'
             '.bend h2{font-size:20px;margin:18px 0 10px}.bend h2 .ad{font-size:11px;font-weight:700;color:var(--muted);border:1px solid #bbb;border-radius:2px;padding:1px 5px;vertical-align:middle;margin-left:6px}'
-            '.bcr{margin:0 0 14px;padding:0;list-style:none;border-bottom:1px solid var(--line)}.bcr li{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}.bcr li b{flex:none;width:5.5em;font-size:13px;color:var(--muted);padding-top:2px}'
+            '.bcr{margin:0 0 14px;padding:0;list-style:none;border-bottom:1px solid var(--bl)}.bcr li{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--bl);font-size:15px}.bcr li b{flex:none;width:5.5em;font-size:13px;color:var(--muted);padding-top:2px}'
             '.ball{display:block;margin:14px 0 6px;padding:14px;text-align:center;border:2px solid var(--ink);font-weight:800;font-size:16px;text-decoration:none;color:var(--ink)}'
-            '.bmore{margin:44px 0 0}.bmore h2{font-size:17px;margin:0 0 4px}'
-            'a.bi{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}a.bi .bt{flex:1;min-width:0}'
-            'a.bi b{display:block;font-size:16px;line-height:1.45;word-break:keep-all}a.bi span span{display:block;margin-top:4px;font-size:13px;line-height:1.55;color:var(--muted)}'
-            'a.bi small{display:block;margin-top:6px;font-size:12px;color:var(--muted)}a.bi img{flex:none;width:96px;height:96px;object-fit:cover;border-radius:4px}'
-            '.btabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.btabs a{padding:5px 11px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none}'
-            '@media(max-width:640px){.bart h1{font-size:23px}.btx{font-size:16px}}</style>')
+            '.bmore{margin:44px 0 0;padding:24px 0 0;border-top:8px solid #f2f4f3}.bmore h2{font-size:17px;margin:0 0 8px;padding:0;border:0}.bmore h2 a{text-decoration:none;color:var(--accent)}'
+            '.bol{margin:0;padding:0;list-style:none}.bol li{display:flex;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--bl);font-size:15px}.bol a,.bol b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:none}.bol b{color:var(--accent)}.bol small{flex:none;font-size:12px;color:var(--muted)}'
+            '.bart .bpf.end{margin:44px 0 0;padding:24px 0 0;border-top:8px solid #f2f4f3}.bpf.end i{margin:0;border:0;width:52px;height:52px;font-size:20px}.bpf.end span{padding:0}.bpf.end a{margin:0}'
+            '@media(max-width:640px){.bart .btt{font-size:24px}}@media(min-width:641px){.bcv{margin:12px 0 0;padding:16px 28px 52px}.bpf{padding-left:28px}.bpf.end{padding-left:0}.bart .btt{font-size:31px}.btx{font-size:18px}}</style>')
 
 
 def blog_fig(fg: dict) -> str:
@@ -1449,33 +1604,26 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
             its = order_items(its, ok=lambda q: [1 for x in crit if x.get("rx") and re.search(x["rx"], q.get("name", ""), re.I)])
         top = its[:4]
         sub = ("b-" + p["slug"])[:60]
-        lab = TILE_LAB.get(p["tile"], "")
+        lab = BLOG_LAB.get(p["tile"], "")
         og = (PICKS.parent / f"og/p-{p['pick']}.png").exists()
         bimg = f"b-{p['pick']}" if (PICKS.parent / f"og/b-{p['pick']}.png").exists() else (f"p-{p['pick']}" if og else "")  # 12-11 검색 썸네일(4:3, 검색자용)
-        mins = max(1, round(sum(len(x) for x in p["paras"]) / 500))
-        paras = [f"<p>{esc(x)}</p>" for x in p["paras"]]
-        if st.get("study") and st.get("result"):  # 네이버 블로그의 인용 상자처럼: 글 앞부분 뒤에 연구 한눈에
-            paras.insert(min(2, len(paras)), f'<h2 class="bh">이 연구 한눈에</h2><div class="bq"><p><b>어떤 연구였나</b>{esc(st["study"])}</p><p><b>무엇이 나왔나</b>{esc(st["result"])}</p></div>')
-        if len(paras) > 1 and "통 뒷면" in p["paras"][-1]:  # 12-15 가독성: 마지막 칸(통 뒷면 안내)에 소제목
-            paras.insert(len(paras) - 1, '<h2 class="bh">통 뒷면에서 볼 것</h2>')
-        if p.get("note"):
-            paras = note_body(p["note"], {x["slug"] for x in posts})
         fg = figs.get(p["slug"])
-        if fg:  # 숫자 그림은 그 숫자가 처음 나온 문단 뒤에(없으면 셋째 문단 뒤)
-            _d = [re.sub(r"[^0-9.]", "", r.get("s", "")) for r in fg.get("rows") or []]
-            _at = next((i + 1 for i, x in enumerate(p["paras"]) if any(d_ and d_ in x.replace(",", "") for d_ in _d)), min(2, len(p["paras"])))
-            _at += sum(1 for x in paras[:_at] if not x.startswith("<p>"))  # 앞에 끼운 상자·소제목만큼 밀기
-            paras.insert(min(_at, len(paras)), blog_fig(fg))
-        rel = [x for x in posts if x["slug"] != p["slug"] and x["tile"] == p["tile"]][:3]
-        rel += [x for x in posts if x["slug"] != p["slug"] and x not in rel][:5 - len(rel)]
+        tx = "".join(note_body(p["note"], {x["slug"] for x in posts})) if p.get("note") else blog_body(p, fg)
+        nv = nv_pics().get(p["pick"]) if not p.get("note") else None
+        same = [x for x in posts if x["tile"] == p["tile"]]
+        _i = next(i for i, x in enumerate(same) if x["slug"] == p["slug"])
+        _a = max(0, min(_i - 2, len(same) - 5))
+        near = same[_a:_a + 5]
+        rel = [x for x in posts if x["slug"] != p["slug"] and x["tile"] != p["tile"]][:4]
         to = f'../../p/{p["pick"]}/?utm_source=blog&utm_medium=web&utm_campaign={p["slug"]}'
         body = ('<article class="bart">'
-                f'<p class="bcrumb"><a href="../../">홈</a> › <a href="../">{BLOG_NAME}</a>' + (f' › <a href="../c/{p["tile"] or "etc"}/">{esc(lab)}</a>' if lab else "") + '</p>'
-                f'<p class="bk">{esc(p["kick"])}</p><h1>{esc(p["hl"])}</h1>'
-                f'<div class="bby"><i>김</i><span><b>김박사</b>{esc(p["at"].replace("-", ". "))}. · 읽는 데 {mins}분</span></div>'
+                f'<p class="bcrumb"><a href="../">{BLOG_NAME}</a></p>'
+                f'<p class="bk"><a href="../c/{p["tile"] or "etc"}/">{esc(lab)}</a></p><h1 class="btt">{esc(p["hl"])}</h1>'
+                f'<div class="bby"><i>김</i><span><b>김박사</b>{esc(p["at"].replace("-", ". "))}.</span></div>'
                 + share_bar(save=False)  # 12-15 운영자 "공유는 위에 떠야지": 글 머리(작성자 줄 아래)에도 공유 줄
-                + (f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg and not p.get("note") else "")
-                + f'<div class="btx">{"".join(paras)}</div>'
+                + (f'<figure class="bimg"><img src="{esc(nv[0][0])}" alt="{esc(nv[0][1])}" width="1080" height="1080"></figure>' if nv else
+                   f'<figure class="bimg"><img src="../../og/{bimg}.png" alt="{esc(p["kick"])} 연구 정리: {esc(p["hl"])}" width="1200" height="{900 if bimg.startswith("b-") else 630}"></figure>' if bimg and not p.get("note") else "")
+                + f'<div class="btx">{tx}</div>'
                 + "".join(f'<p class="bhub">함께 보기: <a href="../{esc(hs)}/">{esc(ht)} ›</a></p>' for hs, ht, hl_ in hubs if p["slug"] in hl_)  # 12-29 낱글에서 모음 표로
                 + (f'<p class="bsrc">처음 올린 곳: <a href="{esc(p["permalink"])}" target="_blank" rel="noopener">김박사 Threads</a></p>' if p.get("permalink") else "")
                 + (f'<p class="btag">{"".join(f"<a href=\"../../search/?q={esc(x)}\">#{esc(x)}</a>" for x in p["tags"])}</p>' if p["tags"] else "")
@@ -1489,7 +1637,11 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + '<p class="note">쿠팡 검색 결과·김박사 목록이며 추천·보증이 아닙니다. 함량·가격은 판매 페이지 기준이라 바뀔 수 있습니다.</p></section>'
                 f'<p class="pl" style="margin-top:22px">이 글이 필요한 분께 보내 주세요</p>{share_bar()}{SHARE_JS}'
                 + cm_box(f"b-{p['slug']}")
+                + (f'<section class="bmore"><h2><a href="../c/{p["tile"] or "etc"}/">{esc(lab)}</a> 카테고리의 다른 글</h2><ul class="bol">'
+                   + "".join("<li>" + (f'<b>{esc(x["hl"])}</b>' if x["slug"] == p["slug"] else f'<a href="../{esc(x["slug"])}/">{esc(x["hl"])}</a>') + f'<small>{esc(x["at"].replace("-", ". "))}.</small></li>' for x in near)
+                   + "</ul></section>" if len(near) > 1 else "")
                 + (f'<section class="bmore"><h2>{BLOG_NAME}의 다른 글</h2>{"".join(blog_item(x, "../../") for x in rel)}</section>' if rel else "")
+                + f'<div class="bpf end"><i>김</i><span><b>김박사</b>글 {len(posts)}편</span><a href="../">블로그 홈</a></div>'
                 + '</article>' + SHOP_CSS + '<style>' + SHARE_CSS + FIG_CSS + '.shr button,.shr a{border-width:1px;border-radius:2px}.pl{margin:0 0 6px;font-size:13px;font-weight:800;color:var(--muted)}</style>' + BLOG_CSS)
         lead = (p.get("note") or {}).get("desc") or " ".join(p["paras"][:2])
         desc = lead[:150] + "…" if len(lead) > 152 else lead
@@ -1517,31 +1669,27 @@ def blog_pages(c: dict, cat: dict, w, lastmod: dict, feed: list) -> int:
                 + "".join(f'<meta property="article:tag" content="{esc(x)}">' for x in p["tags"]))
         SM_IMG[f"blog/{p['slug']}/"] = img
         w(f"blog/{p['slug']}/index.html", page(c, cat, title, body, f"blog/{p['slug']}/", desc, "blog", ld=ld,
-                                                og_img=bimg or "home", og_title=p["hl"], og_type="article", head=head,
+                                                og_img=bimg or "home", og_title=p["hl"], og_type="article", head=head, low_nav=True,
                                                 og_wh=(1200, 900) if bimg.startswith("b-") else (1200, 630)))
         lastmod[f"blog/{p['slug']}/"] = p["mod"]
         feed.append((p["hl"], f"blog/{p['slug']}/", desc, p["at"], blog_html_body(base, p)))
-    tabs = [k for k in TILE_LAB if any(x["tile"] == k for x in posts)]
-    ib = (f'<div class="bart"><p class="bcrumb"><a href="../">홈</a> › {BLOG_NAME}</p><h1>{BLOG_NAME}</h1>'
-          '<p class="lead">영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글입니다. 글 끝에는 글에 나온 기준에 맞춘 제품을 정리해 두었습니다.</p>'
-          + '<nav class="btabs" aria-label="주제">' + "".join(f'<a href="c/{k or "etc"}/">{esc(TILE_LAB[k])}</a>' for k in tabs) + '</nav>'
-          f'<h2 class="sec">최근 글</h2>{"".join(blog_item(x, "../") for x in posts[:10])}'
-          + "".join(f'<h2 class="sec" id="b-{k or "etc"}">{esc(TILE_LAB[k])}</h2>' + "".join(blog_item(x, "../") for x in posts if x["tile"] == k) for k in tabs)
-          + '</div>' + BLOG_CSS)
+    tabs = [k for k in BLOG_LAB if any(x["tile"] == k for x in posts)]
+    tabs.sort(key=lambda k: (k == "", -sum(1 for x in posts if x["tile"] == k)))
+    ib = ('<div class="bart">' + blog_home("../", len(posts)) + blog_catbox(posts, tabs, None, "../")
+          + f'<div class="blist">{"".join(blog_item(x, "../") for x in posts)}</div>{BLOG_PAGER}</div>' + BLOG_CSS)
     for k in tabs:  # 12-11 주제별 모음(검색어 '관절 영양제 연구' 같은 넓은 말을 받는 허브)
         xs = [x for x in posts if x["tile"] == k]
         hp = f"blog/c/{k or 'etc'}/"
-        hb_ = (f'<div class="bart"><p class="bcrumb"><a href="../../../">홈</a> › <a href="../../">{BLOG_NAME}</a> › {esc(TILE_LAB[k])}</p>'
-               f'<h1>{esc(TILE_LAB[k])} 연구 글 {len(xs)}편</h1><p class="lead">{esc(TILE_LAB[k])} 쪽 영양제·식품 연구를 한 편씩 풀어 쓴 글입니다. 각 글 끝에 연구 조건에 맞춘 제품을 정리해 두었습니다.</p>'
-               + '<nav class="btabs" aria-label="주제">' + "".join(f'<a href="../{j or "etc"}/">{esc(TILE_LAB[j])}</a>' for j in tabs if j != k) + '</nav>'
-               + "".join(blog_item(x, "../../../") for x in xs) + '</div>' + BLOG_CSS)
-        w(hp + "index.html", page(c, cat, f"{TILE_LAB[k]} 영양제·건강 연구 글 모음 | {BLOG_NAME}", hb_, hp,
-                                  f"{TILE_LAB[k]} 관련 영양제·식품 연구 {len(xs)}편을 쉽게 풀어 쓴 김박사 건강 노트 글 모음: " + ", ".join(x["title"] for x in xs[:4]), "blog",
-                                  ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{TILE_LAB[k]} 연구 글 모음", "url": f"{base}/{hp}", "inLanguage": "ko-KR",
+        hb_ = ('<div class="bart">' + blog_home("../../../", len(posts), sub=k or "etc") + f'<h1 class="bh1">{esc(BLOG_LAB[k])} 연구 글 {len(xs)}편</h1>'
+               + blog_catbox(posts, tabs, k, "../../../") + f'<div class="blist">{"".join(blog_item(x, "../../../") for x in xs)}</div>{BLOG_PAGER}</div>'
+               + '<style>.bh1{font-size:19px;margin:0 0 16px}</style>' + BLOG_CSS)
+        w(hp + "index.html", page(c, cat, f"{BLOG_LAB[k]} 영양제·건강 연구 글 모음 | {BLOG_NAME}", hb_, hp,
+                                  f"{BLOG_LAB[k]} 관련 영양제·식품 연구 {len(xs)}편을 쉽게 풀어 쓴 김박사 건강 노트 글 모음: " + ", ".join(x["title"] for x in xs[:4]), "blog", low_nav=True,
+                                  ld=[{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{BLOG_LAB[k]} 연구 글 모음", "url": f"{base}/{hp}", "inLanguage": "ko-KR",
                                        "hasPart": [{"@type": "BlogPosting", "headline": x["hl"][:110], "url": f"{base}/blog/{x['slug']}/"} for x in xs[:30]]}]))
         lastmod[hp] = max(x["mod"] for x in xs)
     # 12-12 검색 최적화: 목록 페이지에도 구조화 데이터(블로그 + 최근 글 목록 + 이동 경로)
-    w("blog/index.html", page(c, cat, f"{BLOG_NAME} | {c['name']}", ib, "blog/", "김박사가 영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글 모음.", "blog",
+    w("blog/index.html", page(c, cat, f"{BLOG_NAME} | {c['name']}", ib, "blog/", "김박사가 영양제·건강 연구를 한 편씩 쉽게 풀어 쓴 글 모음.", "blog", low_nav=True,
                               ld=[{"@context": "https://schema.org", "@type": "Blog", "name": BLOG_NAME, "url": f"{base}/blog/", "inLanguage": "ko-KR",
                                    "publisher": {"@type": "Organization", "name": "김박사 월드", "url": "https://drkimworld.com/"},
                                    "blogPost": [{"@type": "BlogPosting", "headline": x["hl"][:110], "url": f"{base}/blog/{x['slug']}/", "datePublished": x["at"]} for x in posts[:30]]},
