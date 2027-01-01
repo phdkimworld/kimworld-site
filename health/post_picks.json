@@ -35321,5 +35321,663 @@
    "not": "이눌린|5개 세트|칼로피타|강낭콩|0\\.6mg|x3|16,800|녹차"
   },
   "seo": "당뇨 전단계 식후 혈당과 살라시아 추출물, 하루 500mg 고르는 기준"
+ },
+ "eat-less-scale-stuck-ginger-2g-1309-story": {
+  "title": "한 알에 생강 뿌리 500mg 안팎이 적힌 캡슐",
+  "point": "이름에 생강 뿌리(진저 루트) 500~550mg이 적힌 캡슐만 골랐습니다. 한 알이 500mg이면 네 알, 550mg이면 세 알까지입니다. 두 알을 합친 양을 적은 제품도 있으니 한 알에 든 양과 통에 적힌 하루 양을 통 뒷면에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "생강 뿌리(진저 루트)",
+    "rx": "생강|진저|[Gg]inger"
+   },
+   {
+    "k": "이름에 적힌 양",
+    "v": "500~550mg",
+    "rx": "(?<![\\d,.])5[0-5]0 ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "2g",
+    "rx": ""
+   }
+  ],
+  "note": "줄이려 하지 않았는데 몸무게가 줄거나 갑자기 붓고 늘었으면 먼저 진료를 받으세요. 임신했거나 담석이 있는 분, 피를 묽게 하는 약이나 당뇨약, 혈압약을 드시는 분은 의사·약사와 먼저 상의하세요. 수술 2주 전부터는 드시지 마세요. 속이 쓰리면 그만 드세요. 통에 적힌 하루 양을 넘기지 마세요. 두 달 뒤 몸무게가 그대로면 생강만 그만 드세요. 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "네이쳐스웨이 진저 루트 550mg 비건 캡슐, 100정, 1개",
+    "url": "https://link.coupang.com/a/jWD2k6WTAG",
+    "image": "https://ads-partners.coupang.com/image1/vGndKUfqPpLxvxDXvD8LkvzI1WI8-MIodVkH8_9bu944FC8XQr0PcmVGxdLDg9S-LeODT-W17EP6G_CUp8nA8wBQEYOraJsGfRHiHSy5t1BtQZI_ljtPkhTb1M4zozJiMcuiF7aOhnwTSAFGVpWS9pHa3wyWCkIgFzfdlvRZ7bHtvO8EON3A-7lY-dbvkBNEcgDgqCjiZC5TdiyNgTqpBmIn_Y0W8eUQsGX4yK75KOwCTKQspxpxnuo3ofbCXASGvEDdv8sTm6d5Z3FzCAG9cZuSWvANafsa6GMRFoBKTECjpFbbDG8MLOxxu4QiMO-RjOa-IhyPOJzSZeqDIFUG4LX4aG1NKQVwKE_AY2L-o7DACyohsN10D88qz06sFqlDVpgkFmhq92WNrRw8i6CS1OdvGZ6JMppV4GuNQOysVfo8zkvD0wNSlZy8VSliz2kdEKsJ3YLv4TPwteb8Z2yQyQYbVUlMJMawFr6zr4cZs9FtU1GQujT1Ik6Je1yh18EetCAa1H0BNnvksrI9wCZ8hnQ1X83a4xaNmPLn8T3qtZsdYZXHzKAqPqurgtMV8NVkll1jT1b-84PifyxazZXzXqdi65Kivm4ooQ==",
+    "price": 13700,
+    "rocket": false,
+    "src": "search:뉴트리코스트 진저"
+   },
+   {
+    "name": "나우푸드 진저 루트 550mg 베지 캡슐, 1개, 기본, 100정",
+    "url": "https://link.coupang.com/a/jWD2lb56aW",
+    "image": "https://ads-partners.coupang.com/image1/OI7fSfRmIoPrl5-VODJL-eASoL6N7uVdWQuApBlJ9lSn_I4wZ89Sujnqeq2mx7PxZUVGADh4ecKCastf9IJhEF7tji_So1e9VJI66mQbia1qMaSUPF5T08rV3v2-veUWKvubLAYRjD7icU0JXY8aIProIthyLtwoeS5hzw5JCPSjIeU7HzFuVe4Sta77GYzViZJydAHqTFQAeWJRxMYMPXgRV-br4a7w5io1jTlyAerQ1bRgRAKlTV5ywxdCpkuvTThk9EChCQJ9h6Uu4_6cx01JXGnDZTKLEFWHJvylkxYAfpWPY0DJn2c9cUpkfWBL0WpoGIGvts9rNbg_8rYG4UliGlfIY5DtL2fdgRGYO_WOaDPIROzUjmm4FUORIAxercHegEkWDvjemBWGXDlvM5Jz0U3IQYDWzYNgsgETWuXRb8T2XZ9N4dwmm0DIuLvZf8iXKiRfBV6D-JLsEtL8z67IAkWSB-Y2HCD6cZ-q9Ec89eOxcPRpxvLE9usDRDmP17gahdbRklCW1F83O-m1CA07A4ZX_xIkl5PsaiL5KA8=",
+    "price": 12330,
+    "rocket": false,
+    "src": "search:스완슨 진저"
+   },
+   {
+    "name": "스완슨 스펙트럼 진저 루트 540mg 100캡슐",
+    "url": "https://link.coupang.com/a/jWD2lgauWq",
+    "image": "https://ads-partners.coupang.com/image1/PDGQU1SM679uLpm0POFSvpVrxOEZ0Sb5-5zNCy3PBZWjhhRF0KoLVgHXdHbEnbmE5DFAbnREB_-pEBn9rAqnQg213FSqUIr1v2iDk1k1ZjRZpnxkimkb3NAvukKzudpmMil_PXIts0SWCK7Xc4gkgw5GeGqfJv6GiUk2gVdJbGHmp0iXi9BQ9P64awlvDbuqQVG4KI82PLu8-5t-8E_ltJR0yu7fmIX7o_T266cuRe-VyxVq-ewQAVWm4wmGXheakkWzB0oNy7We1WB-6diAiJ5W-hQUqpt6LD2aY4yl_-tktaWVLB9sfEudty1wDOwvE09lnZqLkkhbFkGSCcNg6QaDhO8n9TpG_QhojkS-mmohXlIkaVIw5FQMxm9N2OVHOdyi4k_TUKhrYNHOusPzTxyI-xjeSIs9mt2zGTSTl3LjW0ni95X4vpP3J7p82NXFmNyp7B63K1W44v0p3QvESP492gLLKza4C0x5hJd2-FWx34y-POMzJYV3cVLn_cWKm6jfXHWs6FqTsupkugqkY81kmzTtw38EI1RN3UjDZx2cI9Bt8kf7Vg==",
+    "price": 17600,
+    "rocket": false,
+    "src": "search:스완슨 진저"
+   },
+   {
+    "name": "솔라레이 진저 생강 Ginger 550mg 100 정 효능 효과",
+    "url": "https://link.coupang.com/a/jWD2llqrdY",
+    "image": "https://ads-partners.coupang.com/image1/caz6zShTMUljDgwQcRTbA64lbV5TnMXdp2VarQC0EBGSFJqj26qGng8UAv_g8ZZ6b_SHM24Vr3DIhQhNXW0ntcPSg8OC_5T5XgU6EQuYXMbXPIO9_KA6NkHUrhB8Q53BEq5OiUSp8KyFYHouUJ4qln-WfWGIi-RwzIcx7cM1-sn-ZF9YWRJ6F9KYV-mTr0nmDjakAC3t99TV-PtH0cHIzpWSIAKNakrZaAon_2rbrJxjHqcXD79CSdDi9j4DDlk6EW-sV4MhLI3iw9v73fYvnUJO0ZjQY8_lmwTs0Szw3uzXi2TZ6I0lLP74kxwsJZDSo7nBZw12PxM7rQOlq04bWark1TAPbYyaITGaN9BT3cRsnm2fv1fYGy6wMEKBw3TaQsq-EzPNSu6jfRcDaODrGzdwfewC9EESm8-r9UssxDY5S9pw2_ObYkB63LjfoPaP_k3ZWZ_I6pIwbxfvFCUPznkJQ4J3U3cGrpALnDGLyZaIl6NDEzTZbEkaYs8L-V-6bpXlHaPKl1_GsDv1q4tbH6sgvNgR6s4IM57miHF5JCXKvt08JJItv1E=",
+    "price": 17100,
+    "rocket": false,
+    "src": "search:솔라레이 생강"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "몸무게가 멈춰 답답하다면",
+   "생강 뿌리가 한 알 500mg인지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "(생강|진저).*(?<![\\d,.])5[0-5]0 ?mg"
+   ],
+   "not": "끄라차이담|검은생강|흑생강|강황|터메릭|커큐민|구미|진제놀|암팔라야|체이스트|사프란|3세트|발효|블랙|나우푸드 생강 뿌리 추출물|나우푸드 진저 루트 550mg 베지 캡슐$|비건 캡슐$|솔라레이 진저 550mg 베지캡"
+  },
+  "seo": "몸무게가 멈췄을 때 생강 캡슐, 하루 2g 고르는 기준"
+ },
+ "milk-for-bones-belly-rumble-lactase-47-story": {
+  "title": "이름에 락타아제가 적힌 유당 분해 효소",
+  "point": "이름에 락타아제(유당 분해 효소)가 적힌 제품만 골랐습니다. 이름에 세기가 적히지 않은 제품은 한 알이 3,000 FCC 이상인지 통 뒷면에서 확인하세요. 유당을 뺀 우유로 바꿔도 되면 효소는 없어도 됩니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "락타아제(유당 분해 효소)",
+    "rx": "락타아제|유당 ?분해|[Ll]actase"
+   },
+   {
+    "k": "이름에 적힌 세기",
+    "v": "3,000 이상(FCC·ALU)",
+    "rx": "(?<![\\d,])[39],?000 ?(FCC|ALU)"
+   },
+   {
+    "k": "독일 24명 연구에 쓴 세기",
+    "v": "3,300과 9,000 FCC",
+    "rx": ""
+   }
+  ],
+  "note": "우유를 안 마셔도 설사가 이어지거나, 변에 피가 섞이거나, 몸무게가 줄거나, 자다가 깰 만큼 배가 아프면 먼저 진료를 받으세요. 우유 알레르기가 있으면 우유도 효소도 드시지 말고, 입술이 붓거나 숨이 차면 바로 119를 부르세요. 당뇨가 있으면 의사·약사와 먼저 상의하세요. 드시던 약은 그대로 드세요. 세 번 해 봐도 그대로면 효소는 그만 드시고 진료를 받으세요.",
+  "items": [
+   {
+    "name": "Nutricost Lactase Enzyme Complex 뉴트리코스트 락타아제 효소 3000ALU 120정 2팩",
+    "url": "https://link.coupang.com/a/jWEbaF31FY",
+    "image": "https://ads-partners.coupang.com/image1/hR5DS57WIENhSvw7hWR7wU37TjbjjkmDM-ejJyZcumqOGj_kG3BoK-b_8X7AjewuYGmVl4bnKk7sEIvAeSVFnpfitLBbrN-mR-cIu_9jrl8hV_-mUARtqcW7xN537kQuO6QW0icPAgt757QgJ0qxUFiNZu9A2Fwhj_KzaM-hN4ag-ZNXBLgmQpJ6ydt5DAQZq911kuKk0dwCpymrEv2w4aPQQf8k_VSgrXjcleiX0WaPT32NJ-xX9mOtUWxVDRWLfbDVTrq9hOJWla7kDYlxP8LUOlkiIUAnaev9cNunyqh36es0mkY8i2UZpX2M2kLyWYymmahCXUuWlvvd8aCAY1B6iqW3jYgkCrROjR8-eYIHZh0vONyUtV7UVquaSuVEMR6FbxcV9-Tr_XMFxFogs5CjbXVa6DbvkWoBMROBX0kNlLUbjEcFVZaAS1IwMLYdUls6_AeuHzyhv83QGVuGRg75Xt0YTgsxA9wyEjDI5riL4xEqoYelBb8WQKMzHaAyjWnX2TcNTawTugO3tsg_82haKEeB85s6zzXgIX4xYuLAxzG_rkm0ICXGK97RqG82OFirx9qbrPdRoXzy1P7rn59YWiBqRoqxdoypMnsWfoCUIx4BDOw7",
+    "price": 43800,
+    "rocket": false,
+    "src": "search:락타아제"
+   },
+   {
+    "name": "데어리 락타아제 효소 9000 FCC 60정 유당분해 유당불내증 Lactase 60정",
+    "url": "https://link.coupang.com/a/jWEbaLolFY",
+    "image": "https://ads-partners.coupang.com/image1/CJjJ97sJ_U1MrIEPCE2tOS8GkCPHpz4DVOmr5k-2FJt-ltOGn5wckbQAXyRvqvCFk1htqUnf-_XYNR1MKCxbpR95t3ZwV1QAxVXnMrPFIraCQd6Oa403m6k8zLFyhk4we-9ixiChBZGbwt0QGOgg1zGZ_CweNcxjGM4ejxOmsPP2I7KZ_aKTitbGlyfRdJEllofGJDjTZWTRaFuvZxJ8bnj5b7ii-6hLCvmmkCz_ydGo3n45CjHXvt8WVO3vyIuauzbbnQoIzeh3WlFv0lAxlTTUzvi0r9ekAbL8jIB5oLSQjQfWERdVQtPVjEZVkbXbYixPta9EqReggsrC8cF2Ilvka3R5DhEttwaflaYkmpcN0kMQ5ksIGPvp0TN99alGgQIRyeSDoTLHM0lV_8VT1c73uDKrbwHca0T6CebrX3MTl44jYnetk940UoKzm6JeMjQQKZaEZU8KqAXCDdWLBrg9Fa1GsjkQVhPWqQerFVqX_rTGkMIKfyE6p6nzUPMWWNgOihz3TCx0R3JYdn6IG-ppMBSUGuqSE1rDw4w98XtCh4zrGCY_99WdkEdwLppYK-MOZJa42Wjr8UT-KiU8kXvs2NNZfXrEdaTQ-9BpEEtyg4jv",
+    "price": 40000,
+    "rocket": false,
+    "src": "search:락타아제 9000 FCC"
+   },
+   {
+    "name": "best naturals 락타아제 엔자임 알루타블렛 9000fcc 베스트네츄럴스",
+    "url": "https://link.coupang.com/a/jWEbaSgMgK",
+    "image": "https://ads-partners.coupang.com/image1/OcTSTJ_vOmEWRjLEOfSaM2wcTuDOB-2-M4j4jGdBfHvLKTOxGNeza-hHDQVYSt7EX8_0WsmITUQX3-4sdeVFlxzAPbWWkP2Fqgj8Wm64p93uqI8alwqhtxQsDLR-r6a3UySRpbjoVDgHQiMxXGgSIxvmEVz2gddVBiqMw9QmQuMzZQDT21-BSCKXSYi4hyEJlxsKRTTWRz2NVhxFArg-i2ebTRlGcMFbW_F1Cc5-i8mHvoN-QepE3WinNNMVRT-DHQaViQ1MqyRxB-huGL81z4nnw5O8Udd9Zd0pU8oX0VxejIFSSUTadCfJ8_r8Ps_iC9DzfzGsRqV7F1DXL_KMwDbAqR3Hw8Lt8V0cbk51kq8pijiFvrRKvEzgfBKvW2ej3TM91y15oZodHOAD37uy4Bz_co_wB4ysJVDvLyHAqsXcEele7E3C-jNAmX93WJKYR8qW28AJv_wXVGwY-F6OEi4ewQphinZD0iECoZWO72XsnsT88fxaWIdEvt5M_zUbD-5dB2DbOdeAa5L4W6dThC4dRgj1Mq2tVOffWcslmLJLktAhVH-zxm9iDTeNTyQZandOyP9Jn_qN4mvH_byuw9wPCVVUXqDf322-0In3J6QuLA6kUWE=",
+    "price": 54560,
+    "rocket": false,
+    "src": "search:락타아제 9000 FCC"
+   },
+   {
+    "name": "네이쳐스트루쓰 락타아제 9000FCC",
+    "url": "https://link.coupang.com/a/jWEbaXtzyu",
+    "image": "https://ads-partners.coupang.com/image1/ZqR4DvuyedBdon-OZvjWehYQ1U5NfwIUv44y3uOXey3t1Y8yTtX6CFCtEWhIp-07Yq5ghwA_lkr1rMXqCgZ2wEfuXa4rbPKKP6zyM3jVLEEBzK2VCzSNKRAB0OUWASNWZhJFm9ki1awEjtwQVSmdlNeOHORyJUWXeblaeajWg2_mrgu45y7P4whzyDEjz2S_uoBy4BfTarncPhMHNFw0erOKikl3YCy-GY8wYhf_SvrC7jknNnwXrz3NXTS15CPGZq_4sECMwLcdAqjFftAN_kzxYdsQV3Rv9wL3dRE4F6fRRsPIWQwEo552IwStoi9t89kKFKlJf7yp095YXoRtn7Nx-q7etAxt6Qkoq6fc_DN7_wEFtTn4iiMLEz2cR_M-XN-vC06f5DuZ2ETvXbVWz4aNkh-PrNhSJvEyQCxFa-nJ4-ZlYCqGOdEFjxxJnhSJrcaUyP0Mi-rcWJ5HmfGuKu6CLfXi6UBPZ8en2F0mxcaqayzSbJIkDUPwxtk1pZDx9QRyW9HPZhXOIij8PpWIGH5Ng_VFN68C69tdSKW9JFQJuSKbkyX80wR4r59ZlfwAMsgbR21FDL8k0OBZHBm2qk7BUryfERz57icN42-6IWkJ-5cMFeQ=",
+    "price": 45900,
+    "rocket": false,
+    "src": "search:락타아제 9000 FCC"
+   },
+   {
+    "name": "락타이드 락타아제 엔자임 96정 효소 락토스 유당분해 분해효소 Lactaid Fast Ac",
+    "url": "https://link.coupang.com/a/jWEba3Ajee",
+    "image": "https://ads-partners.coupang.com/image1/1FJ_qT3mRN_obDht1Kdfn6BxQQvvuGaN6bN3N7rbkxXhgZDE2qKrhdiJ4MQGd30vHa25e1J8fRmB3PefXe7MzIAYtDs2JwbUj1gF0gwgOLYwRusklyuuoR1hMZ1mic2uIGa6oPzmqvyULkZspVZaHv-PghLeHmhLveTeCT3Wt4X0j73uVP86s2B68ItVTUEobA-BEzEEZhoYTIVxf6ot-11HFTJdDer-gJ5A8-mSVSfG_6dKwcoXqORLyHxytFDWblLYxRpP0yLH3JiXogQbPxMwHAbweig29JT5Zly9aJi5d88MFHfY2gU-8OCkZ6sTcPvzpS57fGJEE4L_1sZCUPjTJUgju17f2kUTU_HHjcG5tZnFJWTwIuKF3-734WVipXm6YD7fyl2_qsK7YPgSuyYIO7-iA9qI8bTs302bNvVzxJHX4ZJhSPFbZCAhY4JFwCSPzOsLnX-Y7JGm2vwdnxrwY90SrHNaeFbc3Gz5-E_3QIjjeKxIkBI_AmTgPY9KCo9dtGKC_17V8s_PBRqgQ57jtQ8rIXNrJhfpOY4RT9VGz5BxtRQqyNHnsXO3zFQ_XMcnDhNx5lgub3rfEB08yaOHI6QTIyc7v-HdjQRV4j9KVX6f",
+    "price": 34480,
+    "rocket": false,
+    "src": "search:락타아제"
+   },
+   {
+    "name": "비트부스트 락타아제 효소 9000 FCC 유당분해 유당불내증 Lactose 240정",
+    "url": "https://link.coupang.com/a/jWEba9NQRw",
+    "image": "https://ads-partners.coupang.com/image1/9iNf3eXh43l7tVsX9vLEK7vPhsIA5jUldO7zG6UWcrDlHX_YTzQa4QQ58o2DC75hqWnfzIDO_2qS9mRCIZktFIJhI2p121m8ri-0wrToTYDxOFfdjD_KTwOFQcuXcizFcfOnezlJ7zYX-8tRWyiOr2evmxiUALZrgcFaD8NrYqej-FW8S6ztrSenrvf0u7o4Ym0Bmp2YVBAdg5jelmSgajqWTmFX3jV42h_dtbo6otus4-N93A_mki6pacwPKaZH_gQYRdWB84s3OvtQuCer1e6GldjWD69dnNEAiTW7SM-x0HaRk12elpCOiOCkttrAiGSQOmbod7O38Mrna-Fy_j1Zt5Bt1qOoPQhrmWlfXc1SVr3V5YdWS9JfWbyLmJnWpfwv7wEzBamf2UD_Jgx_0TrhwEB5fwC5pkO_Jop2vzI0u4W06DIBuccUqKAHlPObYBgHTUAq9rmscab-Y-ySSzBZDSu06-Ty-QzvKattUmmw131ybHajplYhIsTZ1tBUOfKloANsSShkf4_YTVBXu22A6ZjuZ0M6zDjdHTxxIr_U2elFVVqgw8Dhou1Wf-MhVx8_ExIgRsYgNwGsgEeogQIrUfbdQJ90bWo6mWN3oGU1iC-cTA==",
+    "price": 47300,
+    "rocket": false,
+    "src": "search:락타아제 9000 FCC"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "우유만 마시면 부글거린다면",
+   "락타아제 한 알이 몇 FCC인지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "락타아제|유당 ?분해|[Ll]actase"
+   ],
+   "not": "복합체|네이쳐스웨이 락타아제 포뮬라 엔자임액티브 캡슐$|초강력|파우더|3팩|아밀라아제|강아지|고양이|키즈|아기|드롭"
+  },
+  "seo": "우유 마시면 배가 부글거릴 때, 락타아제 3,000·9,000 FCC 고르기"
+ },
+ "early-dinner-morning-glucose-pycnogenol-125mg-48-story": {
+  "title": "한 알에 100~150mg이 적힌 피크노제놀",
+  "point": "이름에 피크노제놀 100~150mg이 적힌 캡슐과 알약만 골랐습니다. 연구에서는 하루 125mg을 먹었으니 100mg 한 알은 그보다 조금 적습니다. 적힌 숫자가 한 알의 양인지 통 뒷면에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "피크노제놀",
+    "rx": "피크노제놀|[Pp]ycnogenol"
+   },
+   {
+    "k": "이름에 적힌 양",
+    "v": "100~150mg",
+    "rx": "(?<![\\d,.])1[05]0 ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "125mg",
+    "rx": ""
+   }
+  ],
+  "note": "아침 공복혈당이 130을 넘는 날이 이어지면 먼저 진료를 받으세요. 드시던 약은 그대로 드세요. 당뇨약이나 인슐린, 혈압약, 피를 묽게 하는 약, 면역을 누르는 약을 드시거나 수술을 앞둔 분은 의사·약사와 먼저 상의하세요. 식은땀이 나고 손이 떨리면 혈당을 재고, 70 아래면 주스를 당 15~20g만큼 드시고 15분 뒤 다시 재세요. 정신이 흐리거나 삼키지 못하면 아무것도 먹이지 말고 119를 부르세요. 석 달 뒤 공복혈당이 그대로거나 올랐으면 피크노제놀만 그만 드시고 진료를 받으세요. 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "소스내츄럴스 피크노제놀 100mg 타블렛",
+    "url": "https://link.coupang.com/a/jWEdG8042S",
+    "image": "https://ads-partners.coupang.com/image1/boKggWA7fe-O-VhDbuBEpO191PghYB9CNpuIan8yBXXnnbyq9bQ9PNVmOQOTehNzf4jQ9agNkcgiTiwmKi21G0ZfDZzNc9WLfvgeVkthGQGKOZOriu2Is7vf8pXLdhBWNFFPoabogl7l_izcW0PZMxG28rVf54fpqJNhyvVkEdVoP1_3DOvcrnklurZbRxDhNTIR5xSWzbapN5rZk4nfA2epVk1Sjun6Fl1KhhDZzZ3Rr-6V6jtgF2IuxAczsNpN1GC9iuIKeb-vkdK-7ikr7Kv1FUsheJDEkRW15JYwNj5p3CbexSHXL0A2ELrviD6XyygJDW103CY_VRmfpXgKn6vby4AdLb9CTweDzBgVqtlg-W3gfhXuWxclpEFs7qSXNLldKwa5yW5nJu9mWJyj19Lj0eqQyn-Fojnm4-ch89nXcweBbQ3cpiJUFzV5y9mFPw70-fVvs7j0x_iWXrcMXUcEOpJcflh7P1FnD6mIJTQHFDJx1TXNodiJxiGHaUpwsdWnoNC8bH6jKhXJJqWiaxM3RCIobCVfydS2Q_0sFK3rs4C6QBZpz1ZPTA==",
+    "price": 84140,
+    "rocket": false,
+    "src": "search:피크노제놀 100mg"
+   },
+   {
+    "name": "퓨어젠 피크노제놀 100mg 1개월분",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmdevice&pageKey=9816153141&itemId=29399058278&vendorItemId=96085189883&traceid=V0-153-716e6c880511a07d&requestid=20261221155240577293634497&token=31850C%7CGM&pt=0&slot=7",
+    "image": "https://ads-partners.coupang.com/image1/xed97R_CFAolWsAixQVQCDUcM-r37Kq5Cj_BwCZwJXeSgdQBcblNOQxQ4j_sTN4WcaTABgbRW0rtbouJ4eP2qyQ6n5PjIRRUES0OH2v3ya0RlsKZm9QyOyTSgnsbCaQZQb2p3B4Grop6AK4glD3tqAQTxEJ_Xab_hbdbec7aKzd_aGj1omvH4q9siIXs6OjKTd7fVdSVhAXDGTZNaURNceURhViOCbUIJTtX5jA0Yu8Puw1_q8l9e07vqDhhULSIyZQcgSv5ndP-57H9JINnkw0Ytnzlw1kBmy3HVSSw29Rn0Oqb_5MjBvT3J145yqMuCcAPF8_V-9bGkI65ImSJtKzxfDpNWQbRRhXjjWDcaI-rZUQWmeZnTVBdi0BYrf6trcwby2BnXF72h_g86E3F_q4NcMQEQC7LrFuTTeOiWpwR1X2K3gaxegY04-DYmZV0GfPybuP1U3syQU577jsRL2hysTl6kCxmWAmOfX6rvi5Nb7OEJG4Q1oCnIa3NXCvNZ0DC6UhvhzAH7eGtdu7Hf3ritCYvTToufecQ-Cd6cmJ1z00uzgPupS4=",
+    "price": 51840,
+    "rocket": false,
+    "src": "search:피크노제놀"
+   },
+   {
+    "name": "닥터브라이언 피크노제놀 100mg, 1개, 60정",
+    "url": "https://link.coupang.com/a/jWEdHgc4e4",
+    "image": "https://ads-partners.coupang.com/image1/WPmbLPbtIMiOO8NqWIXYvExisTdufjTh8c9vdmb6dAk15DtKibOl3fjg60LZDAAMqw-QUXQXdkn17X2_WQfj2dZ5XpJxC9mEasDbqd5s6QvC8N9tZdnDTBx4-CXb39BA-D7kdN3MHu9luESypPDyq3cuFDjTH5LVgVBfYSZdgeNl1HZpGRM5fa0JoyNKx8Wa8vpDH78fpeFQ_yuE2x5gNj3SfCAWP9C6PyN34s29Og3lroW1ZvARwLSFiypEE6T1RuAA9Sqrky1-xO1M2XFmm4b8F18nRlQ0qErGYN4mCSO8nKFLXlWRhyXH97C3UzihFayCb_pS45RM3RsksQqjNuifbGSfc4UmRUQDg1WjRmSftUYew5HSF1ZFc6nEkADAcTF8-32AqZPAj1RognIJL9teFzPgG3MD_4G6zteIeQyVTBQwxQr5TimFKGpISKrUsqtLZEexQI1brutIeHExbwr16CPBEb82M05BPe4BzBZHqPa3w3-LcA90ohNB0gztTQMJnuk-rbT7WOrKVPpcPSV3xtGCNcCwxy8cTl3RTZXz",
+    "price": 67900,
+    "rocket": false,
+    "src": "search:피크노제놀 100mg"
+   },
+   {
+    "name": "나우푸드 엑스트라 스트렝스 피크노제놀 150mg 베지 캡슐",
+    "url": "https://link.coupang.com/a/jWEdHl0zyC",
+    "image": "https://ads-partners.coupang.com/image1/6vtm3snUblsUeOB66oivKMnuTSizSMgt_utpGwMXHzEqZ4NP235wDuZkjfFwXCZ9IiMnRJopJD9xn5r5EJw92a-XIou4GOCxnNFKfyh4wru2yMtDjrx9VT1wxa0K-BfhnadG_YYIanpDnXSUP7GwpjIMcLturEWG3Fqw2fayN2PXLv_IZlQa-S6o_8HfvyeyZoN9LkXS8nfOcj9NamwthLUD7R89p7G_vmgusE5OAvGu6f8KwKpEzRczYQty-vmACh67z5OYwM7PYk0evAeKEq6RsAmMdoPcvfWAEh2b_hov1M577vMXxygtAQOh2Yzx0KiJ9UTENUlQwwDuUlbn4MFIZhL3ELElpAlj9E6KZzUKVYp3JNy9pLswdND4P3yLxc2PnrETBJsy317VBD9mnI9wDjlfg2J5N8eM6b8yS5Q1_N9Tq-o-HMTkufBLCktpTK06M6-b_vFxIhTvK-vzcd66DNkeE6fM_f6wY6YdHf-ep7AWK6p24g8zG2AoORZ2pkeu9nM1b7eonutIaP4mhG-JfPuDBnwQXwuQzLhbz9Znazlq-9k7FCOL",
+    "price": 80290,
+    "rocket": false,
+    "src": "search:피크노제놀"
+   },
+   {
+    "name": "헬시오리진스 피크노제놀 100mg 베지 캡슐",
+    "url": "https://link.coupang.com/a/jWEdHqCc6S",
+    "image": "https://ads-partners.coupang.com/image1/O644OnppG3sM5rfYOxlkk8YubiE-PL2XqVQ2RYEe0B6GxuuPsevKuFUiK7cS3Uc-wZRYkEjY6tea11qfnxltBzcfc_fbjfRVTGH5BWf1OKITNqaGfdmoviJX5F1b696QiiLYhoanHc3Y5vwaykHJr0ojPG8c31P2T19lg8nAaFKiO3ktsu6Ww8k3a9HTfoYeQcsqZbMehYJ1Qs5_mzURgTnCtGFz4wgNmU8PbhCSle9IkX7UuFCgEGVtZijljJThgdBG6jiYmxif3QMSDc17jnUM6XQlOogY5mhAbjKMIuqbmre1fdZM6o3WMl5lcBgLoTQ0XLnn6bx7QczPRHeaKIZRfnmEcS5vwDJQqSTJarDya64sXxMaIo2kiza0HejY0a3BVhGLeH1mHDAIMyKyLLCvghaGcNUn1K0W9jqdeZs2pQqIy2q0kF7ezHAHGYTpl507O78WEe74LSiq82p4nvekL6l-HOBH0URxBFvmY2TuBplojSLtM5R76px1LulbJTp_V8lw8yMhBCEBXgyotavWjZK3yaZ7lWrXjJdamMKyD8HIA2JF",
+    "price": 78150,
+    "rocket": false,
+    "src": "search:피크노제놀"
+   },
+   {
+    "name": "솔가 피크노제놀 100mg 베지터블 캡슐 글루텐 프리",
+    "url": "https://link.coupang.com/a/jWEdHuYc0q",
+    "image": "https://ads-partners.coupang.com/image1/W41zqDtz5MHHqolVW40InMTV8Kdfx3C5-5wgaskZ6dFBkb5zLw0Wk3_BQeG6aXKfa3u0SvZ7k3YS-8U2WG8eQJp4IlfSUEjmyNMv00PobUMvJpeW3NYpjpPSwY8nBx_pFdwSp_im0thCLERPUUf4RFnklQ_aWmM9pbnjsxBLiwhdolSySZVzfAdEB2NWXYdYTkMLF1TNTiKNDFmf46elc_zEp6lFv-NjQqn0Dhr5AvYW-hjdd5uovYRnryLx5eBZtsGiF3oWM8NoUsi-36Pro_bckXlok4XdzaZZHntHE1gZs6a_QFP2lnZpbsjiAu5eNLef6Cikq4wvuP_nLWchyqx4IlOXXGp5aX_x8c852R6RqOvrGweHhYWEmemzyLDxOxx-Ryc_p7iGF7dA8xaKH3s-NaxRfoR50rFA8_4P5k_Bf9dGoSM7inFX7gVevx7bBKdIJLhJmQxwBFssBBQGcA4fRganhtmK4Nr6tOg31z9vjQQc368qiKgAES3-JBSP4ucmJ1oMze6FVxeezMVBQvy5jYTvUVBF75uxAdYGT_FEM43_hWZs",
+    "price": 48090,
+    "rocket": false,
+    "src": "search:솔가 피크노제놀"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "아침 공복혈당이 높다면",
+   "피크노제놀 한 알이 100mg인지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "피크노제놀.*(?<![\\d,.])1[05]0 ?mg"
+   ],
+   "not": "아르기닌|비타민|PQQ|큐텐|본사 직배송|헬시오리진스 피크노제놀 150mg|라이프익스텐션"
+  },
+  "seo": "아침 공복혈당과 피크노제놀, 한 알 100mg 고르는 기준"
+ },
+ "stairs-knee-ache-green-mussel-1000mg-100-story": {
+  "title": "초록입홍합 500mg·1,000mg 제품",
+  "point": "이름에 초록입홍합과 mg이 적힌 단일 제품만 골랐습니다. 한 알이 500mg이면 하루 두 알입니다. 이름에 오일이라고 적힌 것은 뺐습니다. 이름의 숫자가 한 알 양인지, 가루인지는 뒷면에서 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "초록입홍합",
+    "rx": "초록 ?입 ?홍합|녹색입홍합|Mussel"
+   },
+   {
+    "k": "한 알에 적힌 양",
+    "v": "500mg이나 1,000mg",
+    "rx": "(?<![\\d,])(500|1,?000) ?mg"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "1,000mg",
+    "rx": ""
+   }
+  ],
+  "note": "무릎이 붓고 뜨겁거나 체중을 못 실으면 먼저 진료를 받으세요. 드시던 약은 그대로 드세요. 조개나 새우에 알레르기가 있으면 드시지 마세요. 간이나 콩팥이 나쁘거나 피를 묽게 하는 약을 드시면 의사·약사와 먼저 상의하세요. 석 달 뒤에도 그대로거나 더 아프면 초록입홍합만 그만 드시고 진료를 받으세요. 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "Henry Blooms Green Lipped Mussel 헨리 블룸스 초록입홍합 500mg 60캡슐",
+    "url": "https://link.coupang.com/a/jWD60zNylE",
+    "image": "https://ads-partners.coupang.com/image1/rjvYhSMqH_yScbaTruUOXOiHqyxKtIAbqCEbyyH8V_N3v0nLoUAA_jhu_jsg0IcTQda7tL-jgoXyPhoOsBpVfUHs1BM0OH6EJXeHsgGGuen1yGThYzFQNHti_UBtBatpAqomrSKD6L3BWlJHNSWFkoRSU1O8WEYd1NO0y2ooF28aU4WPtsKTH13I9SnAEk60PFC9RnIyqcsFWXLjd-7qr35w1ww6K8P153JnEHE1DAueYumAuEHkT6BsqmsJ-ieVk6d_7JgCuNfGghbpLn5eK0D_XjLXP_pRZuO4dx7AcOWrPfhaPTDTby3ako2__gFUPKyly_ylYe0ijoe5H8r5jHS58Y9P1YXsWfUflOSFEij_LfwAKKaJn3lJXUqGFm7rO8unSjXV1VIdIEDRF1DVXOZaF4zKkDNPhCDHdGKPoQtimtQkflysIAoQHqBv-w84MJB_YsQgsRcg2EpboaF6v3dK2D3q4QOGllmrhMRwzcn-6cH2Up9EBJMQa5c0jAfT0Qplo4WmRq_C5Nvn0IGUAb4ArCKurqSu5h3o_c88o1jvFrJ767JsvBB5CtA=",
+    "price": 34900,
+    "rocket": false,
+    "src": "search:초록입홍합 500mg 캡슐"
+   },
+   {
+    "name": "와그너 뉴질랜드 초록입홍합 500mg 250 캡슐",
+    "url": "https://link.coupang.com/a/jWD60FPbye",
+    "image": "https://ads-partners.coupang.com/image1/M4flyKZZ0ATz9ftQM562HeTtV0M7St8kB-BklbbgCQ2nhJgJfZg5UkxUu0mZeJ84dyyySVYbgb_ikV031aAaP6y9PWBpKiDY4A937DAhtIS3pGr9WRDlx5Nvrnj8kR4_bEa_wWwuj0I2JTV8dLPXQiUahjZeTbVYYKjoGx6HObxnvsVHhMSKOES4jOv7FP5u56RjbHoedcaLlEDVP0_dme3QELkzO_RcVYz1gtxPWlGNOyy1Bi7aa3k4LuN8cy9IJxi1_8AS9mc35KUsA4bW3Gejkyrt418bOXpoFLUGY1Wot4tx0lr27ui_GvWJBQIA55_3aA2jwFD-yM4GweC3t7ZiEOBW4RjtliaO3pt7kHiWBFfXGJ8MgmuqhjbZmlNPXM_XcvV_JgZFDBTGlSyk58jzLWEPoYt3wuJrrJ13B8EzWt2YGAb6nYGdpYoKg8lCgajPX1tV3IJYdDflyliQOcapKFLIQ8qnLnXdJK7-7B7FXTatguF1zjdD7CqtYsOe1PiVXzJVMfKpavKut_nOVRjNh9C578WtV9lSicuUJ-NhvQEHhx6rfbX5Hw==",
+    "price": 84500,
+    "rocket": false,
+    "src": "search:초록입홍합 500mg 캡슐"
+   },
+   {
+    "name": "헬시케어 뉴질랜드 초록입홍합 500mg 캡슐",
+    "url": "https://link.coupang.com/a/jWD60KKnHU",
+    "image": "https://ads-partners.coupang.com/image1/pNZcZuBMfaMG5eYcpNUYkbFtp7adJ-I3gvHwQ90qEK5IOA1ZCUMFYyOoJk2spkmmxGKyKipM0ZSMg4L1ckKkRHDTyvf1S9pPAymcR-8SS4_bLYsDLxsCQMKxheiEnNs59wIb5vNEMjFGP-Hfj9M_ZLjT71JG5YD44Syz6Md1TZ3lCqVQCGYFCVtd_swPxWIt3-wVgpdWIyx2Jn6Lkd8clyGm1aBY0HEC_fQrMg1GKVSAjNqJJqTiagKu8F6HJjOtrRB-g-WCifelRJKC-IFeNMbO6ooJcJaZbfS6aXixWXxC0iYup6SCBv7R4EMN5qS6gYrXNfclsy6Z9MYMMwxRtUYXdRoz2-wv7Abh_6h9RFo0uFYH9fv_OI6MNt8v4mgr-RykshaqgTxVGMULrFmnp0BaMRjat4NLPUEnr5xlMEm6emLaEHHltiYARUfAqTjawBBHghmNj2fLtQ_M-62ArKhzYqkjPAN00y3Js2D043KL1WhlEkj9zScoWe7xEFgjhkamcWzVukdlj_x9Wci6Cvtml7GPrEUSAHwsLhUWkkX9wzpQkaGl_AA=",
+    "price": 65600,
+    "rocket": false,
+    "src": "search:초록입홍합 500mg 캡슐"
+   },
+   {
+    "name": "그린탑 뉴질랜드 100% 초록입홍합 1000mg 캡슐 100정 그린 푸른 초록잎",
+    "url": "https://link.coupang.com/a/jWD60Q65hA",
+    "image": "https://ads-partners.coupang.com/image1/qyrIdxif68BAR1qhqwggL0TZizouk0fqQqeKVdoDoRxEpvs2Hx4-yQRemw4Ny8bg8m0cNaevG-vxgw6CT2Z5DF4G5RKTe4E1oOTcyUF4ZShlUQL8kBvmkZoLFSIUsj1RuTwzP__l6tHOqIj0dfv2n34zVSJ7KYErHIO-voJw0-PystyM0uRqJihfKrh-cONWqpt8ktgbnz5huW4kHDd1xMd-YsFD3Iw_AFsPS1g-MAR-D4Eln7D0U966lPq5vLdfZqSSD5Ex1aBGTkqiMcXqX3PLeRlDzELTxz-O9crwkW7s72KLMwlvhR_mGZy2hTC7T4iOfd1nZHTPp_-a5huq0nNaYjYutOgb361ioXONNTk0rRQ2eHZh1IH0oDLDP900iq_MJR-kVsOCM_E7aLmzHyk1zqha6oTgnHbqlFifo5ZsCDv4idPvbac6Jc0NUzD2LxtxML5Kb-T5r52H0h5cPuIMzHlHvSrJGXXDH13iZhixqBiQz3w6p6jjDrGqUhatq4i16PhlydiVa7iVezZPsACDm3IysxAKOMqpfWXxCRkc-DE09OJqwA-RtKmLcpzhFcddGgrvHET-HVKML6e4AUa8NMt9YZax_Gy3z5UMu3YbmC8YhKkK",
+    "price": 35000,
+    "rocket": false,
+    "src": "search:초록입홍합 1000mg"
+   },
+   {
+    "name": "뉴질랜드 그린탑 초록입홍합 1000mg 500 캡슐 8개월분",
+    "url": "https://link.coupang.com/a/jWD60URVrE",
+    "image": "https://ads-partners.coupang.com/image1/GbxDqmDu0GdA_2X0GUj2kMjFS5R495rhCa5hqRTJAvY-K3l9nof0QCFH2vxyS-HAC5RoIgl3vqSjp8ck2gwETIMKXrrRYVhcSuxSRXUmVbPzQkLGcSHhjF135EDtoGeFTMBYWz2eojXp-43aL9o9gUdzzprPguos8BRWjgobBO1_EP67vbydqT_E5o6ggu5z2DEKZBRTTMl9sadHOvHqLEotzUEadb1q4wfoFqaEmftpq38Wl7YqqKEVCXAFlm5fU69nhaY8M9ThP73IczqXVO_e_hLT6GcM8vbpP9jT2f39GTWslYJeda76pYcllrSyEh99B_ogPSRgbtST1EpfdHyeMEAT2SH_IarnE8PmHxKD_OIVRd8F9qdZQ37qPwxrPHdKQ6gjeFOSOwy18e8NzPtarvbIVfszGbkddiP23yJjQ2JrB73WWPeaOlhvMQ8UT7AHmw0X1g7Tm9wn8k0emhO_Ze2Tau4mutNAFRCHYvLa3vCVrduYW3PuRYPBKmUR1rlkzgrcAZUg5j0d0vNRk_-QcUMNkukiy0dVzVbo2Yy7K1X3FqO1-H2cACFI",
+    "price": 90790,
+    "rocket": false,
+    "src": "search:뉴질랜드 프로폴리스 1000"
+   },
+   {
+    "name": "스완슨 뉴질랜드 초록입홍합 500mg 캡슐, 60정, 1개",
+    "url": "https://link.coupang.com/a/jWD60Z4IJo",
+    "image": "https://ads-partners.coupang.com/image1/aVqKphvqpNHXJSHraZVYNIpHPcIlbCOHXKXXWinQWBQj9-uW0mBwMsDZ6k_yzhwcCv49UjoWkNVCLgZ6klIUSAN4gesiPf-IfuI2ErJUB4hMQLcdN09UYQvUsbcJOoUNcGV5CdwDHriSWsT81EPZ19NXD5b4WW8eX8vtNczFyQTiOyXZRgrcpDXUGsCGavSJYnt7l0ktvWefWKQsGnDGeb_A2lWDFu73e_xFw6h9UpSWbTvDj3LWm5dvEyC3C5xKEIT7ZzBhagqqYU5j317n341KjChF1wu7JigNe8sSKeZyBinJCBy4awX76xMcmucizsXv4FUZB6xZJz1Buy4h-eJq-wHPTmij5bPeStJplaRmMWHzbxxbMtt6fylngIzwhJGGyLZI5KTIi_BvzJKkTPwlEd5kkbgKEHrbxJMdfKrkeh8ylz44DnjZNhOlOPZ_SAjNM7HmGHFaUaLF1uqil9iWrtp-Z6bp-vlXMao0EOla_zx-o0UDGvpqGGZWrR1JM14g1OvL11bnV7yl6ecP-hgsO8hfl1f32gh6kbw=",
+    "price": 13720,
+    "rocket": false,
+    "src": "search:초록입홍합 500mg 캡슐"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "계단에서 무릎이 시큰하다면",
+   "하루 1,000mg을 채우는지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "(초록 ?입? ?홍합|녹색입홍합|Mussel).*(?<![\\d,])(500|1,?000) ?mg"
+   ],
+   "not": "글루코사민|강황|3팩|상어|반려|오일|콘드로|2개|3개"
+  },
+  "seo": "계단 무릎 통증과 초록입홍합, 하루 1,000mg 고르는 법"
+ },
+ "sofa-stand-up-knee-hurts-collagen-5g-870-story": {
+  "title": "이름에 콜라겐 펩타이드나 저분자 콜라겐 가루가 적힌 제품",
+  "point": "이름에 콜라겐 펩타이드나 저분자 콜라겐 가루가 적힌 제품만 골랐습니다. 한 번 먹는 양이 5~10g인지는 이름에 없는 것이 많으니 통 뒷면에서 확인하세요. 연구에 따라 먹은 콜라겐이 달랐습니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "콜라겐 펩타이드·저분자 콜라겐",
+    "rx": "콜라겐"
+   },
+   {
+    "k": "모양",
+    "v": "가루",
+    "rx": "파우더|분말|가루"
+   },
+   {
+    "k": "182명 연구 하루 양",
+    "v": "5g",
+    "rx": ""
+   }
+  ],
+  "note": "무릎이 붓고 뜨겁거나, 넘어진 뒤 체중을 못 실으면 먼저 진료를 받으세요. 드시던 약은 그대로 드세요. 소, 돼지, 생선에 알레르기가 있으면 드시지 말고, 입술이 붓거나 숨이 차면 바로 119를 부르세요. 콩팥이 나빠 단백질을 줄이는 분은 의사·약사와 먼저 상의하세요. 열이 나면서 무릎이 부으면 그날 바로 가세요. 석 달 뒤 그대로거나 더 아프면 콜라겐만 그만 드시고 진료를 받으세요.",
+  "items": [
+   {
+    "name": "저분자 피쉬콜라겐 펩타이드 분말 가루 100% HACCP 피쉬콜라겐 추천",
+    "url": "https://link.coupang.com/a/jWEoD2CYGy",
+    "image": "https://ads-partners.coupang.com/image1/ujfBO2_P6em6zVPlun_lXyDO4oR_OUY3UH6AX8mk7zmR_a9ntrrZwPZHnsvSrrBxaXFNtCOtN5jQbfNbYzIFmPFKCbj6CGYOqg7lbyGgeUNcuV2QocWvtj0Qf7EyzS0wZ_8ypUISTdce6fCP23O3fGJxjuLQ02G--cwqSFLFyP41mh7RlHe5yWIZL4-AqodPcc0-CVa-ougo9FDJvY56s0n49LTlj4I-xc4WNntfib-NEqcJtyY4n6tlLbLpFc-xJDIhkt4EMc25pWSrh-ynoqNKppBbtVevox2-IhobpPHyF9lvgPIyk3lsSCxYJ3kBzTFqLD5TrlI5xZxCwov_H2Gv6uj2TIBZptX6nAk-HGZPQeb5cqCVQp40pCAXP0h-TfiebqujKdc02dAKH9ZDNlFCJueeqH9TQlLqSL8xDONO8IPOA1MrnbSR4qnDWHmUX2NAb9UMyqm84Tgd_CtSZxv4o-_-kUE1-49bEeHOoKNmsdIGgZ3VL7K5AIHQmVNnqX3zUPj0DTgulrgSYUyUURF3rwzYN-g3j9wKWHJJG_PAdlnBcvI15A==",
+    "price": 28890,
+    "rocket": false,
+    "src": "search:피쉬 콜라겐 펩타이드"
+   },
+   {
+    "name": "베스트오브더본 멀티 콜라겐 펩타이드 프로틴 파우더 무맛",
+    "url": "https://link.coupang.com/a/jWEoD75pC0",
+    "image": "https://ads-partners.coupang.com/image1/g5_WS83Am82HZ39og4ed-ze-F-9RIIDRS_hj7SKN0QMRSY7aSQjg9byyyF_8X3Ff8GHqIWCrF0I9jHQTjUg4Nn61hXjaCRG3y4_rNE-DlCHWqBUVAp6nvo6jUJWA-nKWusTScrSWdnv-Nrgz8LQ_xctF5vZ8fP3BVPKcNeC9s4j7dNgMv23265ZnDD1iXEdOogcj2YkP3WvzG2rDSKZvGdkH87J4-5RtYGxKj_D_qHMUTJ-VQYFLTrrhhD4YwpIGg3WQbEg03jwkH23OjT5DPWcVlGEXBlF2Q7i-OIIHi6PaYZgpEHDmc9dQpctCosgUYmucUpy0E_Zc7d6uLwx_Acse1KlTScVJ4msBI63IwbkMoO7Wvt8zUEe4DGsJsL0Jo0kip-XSFD2aXS2pUfFmbKK0YWpIhxR5yDwNzZ4xlGRZodqHtUvmuGfkxQJvLqc1bFvu9dBhEeaSQ8oOuqSG03vyE9b1Po9dPsudkEEl7AbyEV8JRSZ5Md-iL_VItls5WKDY3zyof8Ujrxr1YmnwhE6946ZDmmmKEvZ0W-GzeyolOZPrNHNm1g==",
+    "price": 48990,
+    "rocket": false,
+    "src": "search:콜라겐 펩타이드 파우더 무맛"
+   },
+   {
+    "name": "Vital Proteins 콜라겐 펩타이드 264g 분말형",
+    "url": "https://link.coupang.com/a/jWEoEcI0EC",
+    "image": "https://ads-partners.coupang.com/image1/bqRMzyrYwjhDc9OrbvaeDuz3BFxrt8WnU_Bqop2honfvtPbUxpH-P2yY0bRMSEAdR_2QnOAI6douYU4b6LkJS1U7ey5m1L2vsY7lAqep_8VRXTjA4llD78udLHAgHldNLnqvsksI9sN2YWgaz3X4IMEhyH6FTl0HTiLMMRZrPFOMOaGHWeZS6wRf3MRTHwNZIZK3oNZ-vW0qS-vbZmxKLjYTtNEWuZl46YFOyWqDPJD91B7EgzB2FMQAJKlntFeqvhztsqJse3_ReJqwhg4QCJnvcB-gp4pJotT598slMpaMOSEryiGwNw6JZuxIab73wICMV7f8fbLi7yrcdNHDFlLpV5Zdht8iwhMzBdJW61jTIXzQlZNonhsOlu-SNJ_UtuKx8Y6Z3VJmR92HHJYBC4c4Ni2NQ7PVQt00-Ki4ihbilhhSBIHOz2-Gl1TK853SBtvSf1ZILHD3U9cPjXvDGriUQQpLYcbpzUcLWjHiZVYYeT9IbApx1psgbDZBFp1Itzb2smrbwa1ZBC0nlHqG7soCi1EUwG6_X5BFIRbOBYEZWA6sA2Dv",
+    "price": 70400,
+    "rocket": false,
+    "src": "search:바이탈프로틴 콜라겐 펩타이드"
+   },
+   {
+    "name": "저분자 피쉬 어린 콜라겐 분말 가루 270g [원산지:상세설명에 표시]",
+    "url": "https://link.coupang.com/a/jWEoEhFIzZ",
+    "image": "https://ads-partners.coupang.com/image1/LgMXVpWWFQzQcC-SLliaO5B5UrB2jLgyCn3AKmVb02fa2Fs4el6eDzESZXfGCouyjIfLgYH8msfwLLC62nqgYJwcB0UpAzwKJVEmxoTCP8RBb6HmAYRwWzEZIyClTrjx9nGyDGxr4yzoPK1z6Z7x-E5zWaWFhx083OyOsEhSgwDy26xyA_dMH-hcQ1IqETiHREo3nnzCBiyfpS-PgNs5TmKaivOrrC0DTyBtq6IA6_yX1dBDQ57i1UAvjYFhv9YUW-fENrzzDKmxIWIInTN89HNOdtUWJucdEDtK6RrLimljQJhjMzDNyhuJEwrjLMgwvXwnY_t0GFpW3ehvxWNVAYCXWubmBgasBze7Fl2a7jmATzLinIKC6VSqdIdNDgrc_ZlIgcLvmqVrEXTpSHWcdIEVEUoSte1UTp87FpZE2IeYS5n1_fQNfm5RAUxoaEX_kGxmJgv1KRfSQMZAb9ZMtdqzftJiZwp5T6p1lYhYzP1YjPXlUoZaFtrC4gJhT0SaTbNvy2E_b7OqH5lmcjX2uXhYftR4ggryRqg0IeTe2yMcDvki5kcuEFnBrQC--485h2K8dZlMzn97-Xbg1FKxrhLnuWp6HU0LdHuzXiMCGO4=",
+    "price": 24200,
+    "rocket": false,
+    "src": "search:저분자 콜라겐 가루"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "일어날 때 무릎이 아프다면",
+   "콜라겐 펩타이드가 몇 g인지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "(콜라겐 ?펩타이드|저분자).*(분말|가루|파우더)"
+   ],
+   "not": "젤리|마스크|크림|키즈|강아지|비타민|히알루론|석류|비오틴|엘라스틴|세트|새로운 패키지|콜라겐 펩타이드 파우더$|Pure Synergy|더마팩토리"
+  },
+  "seo": "무릎 관절염과 콜라겐 펩타이드, 하루 5g 가루 고르는 법"
+ },
+ "painkiller-every-period-vitamin-e-400iu-120-story": {
+  "title": "이름에 400IU가 적힌 비타민E",
+  "point": "이름에 비타민E 400IU가 적힌 제품만 골랐습니다. 연구에서는 400IU를 생리 이틀 전부터 닷새만 먹었습니다. 매일 오래 드시지는 마세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "비타민E",
+    "rx": "비타민 ?[Ee]"
+   },
+   {
+    "k": "이름에 적힌 양",
+    "v": "400IU",
+    "rx": "(?<![\\d,])400 ?IU"
+   },
+   {
+    "k": "연구 하루 양",
+    "v": "400IU, 닷새만",
+    "rx": ""
+   }
+  ],
+  "note": "통증이 해마다 심해지거나, 양이 크게 늘거나, 생리가 아닌 때도 아프면 먼저 산부인과 진료를 받으세요. 피를 묽게 하는 약을 드시거나 수술을 앞둔 분, 임신했을 수 있는 분은 의사·약사와 먼저 상의하세요. 드시던 약은 그대로 드세요. 두 달 해도 그대로면 비타민E만 그만 드시고 진료를 받으세요. 두드러기가 나면 그만 드시고, 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "21세기센트리 비타민 E 180mg 400IU 소프트젤",
+    "url": "https://link.coupang.com/a/jWEghTkEM0",
+    "image": "https://ads-partners.coupang.com/image1/OSBBVn5EkkOYzBazOe1heIBTPOCwJu3KYBidyeT9ieh0_0hvn7AboBukAM-H17fXb-EzhQB6VayUb2OPNunPwmVKcYyWJ089BmSpTIXZtNrzdtz33X_xKBLa4i2E9LM-dbEVoK0jpPM3ASlZ9GUQTO7Fwq5kIpFRhrja0YM7PPu-Qfd_iHrOIqN4NRlQKNe8-bWBWoBxJYcRREXobdx_Heu0RTxxMFtzdnslOjibmn_DoNCDrVINPJbKsyTmKXXY0YE_Dh-EnVo8QBT7kBoqoLZ4BU7qAI9H31qFMAs6Pt9fQnR2qq74uwpVVUZNdR0SuR9D8zlZuP769plPiHOQ_2b9pEuj_ivvgN35rGO-pKPx1oIda-xjXdpi_-NE30S-G-7-g6BHkTSxi5h01LRLsGH9FiFVRny8wBPYEYEExXJ7vXD7GgBu5nw5akZmJvonEDLhRcmcPDuIuwC3kOL7nkfnk_zkpltFkuGc9hCkA26FbsYwvB9BtIIWsiGjeTTeiv66nhqx82EyVAgLO2qaxGUGJdlf0oJCVpcFyOD3C6OaQCqB_pondQ==",
+    "price": 20800,
+    "rocket": false,
+    "src": "search:비타민E 400IU 소프트젤"
+   },
+   {
+    "name": "웨버네추럴스 비타민E 천연 토코페롤 400 IU+정품보증서 BC#1341350 캐나다 직배송",
+    "url": "https://link.coupang.com/a/jWEghYLsvk",
+    "image": "https://ads-partners.coupang.com/image1/nvCuG5p1zD1HmA4unrt0b0xfs7swweYVeYnE90EPJaARocvtJrRSeTRHFqzHWo0B6nLk2jAM1QhH1m6HSZ1R4chz72cuPUh-gd7eETUMdC2vfcGjaL6e_CSjgeGoxhDb582ERenof3ihqnAbPFn1yzmqC42bEQnmrYN4Mjrh1--iJIBfM6MqCjffV06uzCFjeemFmYv6WSmD_ihKW0mjIhkSbpRbk6eL-TbQvumcEnawt-MpLLkQK7ltOQTdhyg719iFjB3qslvyb8xiCQlEplIMFEnmzrShG7cU6n8XeJZXVwPjNcmCvH_SJVVL9Gxvb-70yNT56TKyLNtbcgrYg_ebapzUQ89wstUxt7kZ6pyyQpU59dET1mTTMNA0RoZfRywyl2HB6TUPCSuZiGzyMsXQyf3zX3WrvS-bzb-521g0MuguBAvGMMW7s3l6xyu1G0B8XH1mNfXb2mj8y_PHeyo82lk2gf43kaHdvromewZoF765jaZsKn7rxztxoI_fGq9GZRCObu56XhJWKe2pUU-hvLuMuv_-tNu62Y7mqCCaUGW2LAWa",
+    "price": 42990,
+    "rocket": false,
+    "src": "search:천연 비타민E 400IU"
+   },
+   {
+    "name": "21st Century 21세기 센트리 천연 비타민 E 268mg (400IU)",
+    "url": "https://link.coupang.com/a/jWEgh46Ejk",
+    "image": "https://ads-partners.coupang.com/image1/DgjpEQcz4iFGog5dDqOk7MX1Xf6Q_THGJy9pyWsAl8p1BQ5g_8LSKl7yPCJIhVoe-RdcjRpQMSk7SgqzF_ffsp6L69Bnt_X4Mnnj2cwYLr-EwSzZOUnuYdrCXw8OFmqIV_UvZaZYeXTPztmZuqVZkoDy2NKLBC2ScbIzICs18aC5yZQwnJlHNdMbuIx_vz5LX9IPE-W-L5KUw9St1lBgEkong9azBe3bl8SnVm4q2UFk45kgkv4cG23_qNr0k4Bz85Zw2d8u4MJuXwqJMweJxSsAo3iGji--o3k14jgfTHojlfDTZm_XHBRSyySa-5qYvmnLdNnadviE18tLp4Z3bwDrV9tmzDhPIzih84oQL6-SQqJRa2TuF0KcJoAeqgKn40H5cRL-5EOD763zJeA-LqKgHgLs_K_2jRLwrIUR8Y50zdjFUfCZsbxWvNXywaqstk2kCrwJSYYra_3GUmA5zQyOxde7Yy_HubRM74Lna5U7krgf1IfD1avZYddT5ygG7qo8fi8GsiD1qZyo2xyCXh22TqW9NnfH1-EsgdPbD1pnefwNwb19",
+    "price": 78800,
+    "rocket": false,
+    "src": "search:천연 비타민E 400IU"
+   },
+   {
+    "name": "21세기센츄리 비타민 E 180mg(400IU) 소프트젤 110정",
+    "url": "https://link.coupang.com/a/jWEgh8noGq",
+    "image": "https://ads-partners.coupang.com/image1/zX4sy4Ahdq6WD3JVze3KiJHejUbGtvLISKNuUkX9l4hvWPTcPi97_-1HlcxFXA_q8NCW4MpyhPEbWxRuv_bdXyt0B-Y3q0WtzWJ1wmhId0TzBkqMRtlXf3JLsHaMk37vHcQTQDqIBC_je_IhLlPVzBNucUbmT-CtmGQATize4Fh4pdtPUxVZ7ro51-txlHNNqxK3xanumYYSWlyDUMp2XFBuxlfalbX4wi68WwF8xxXjmvIFmEOvwzf8s4VODGTWrjfLax7WU7Ws_Lro05Wj0rTgiuqUW7gUof2d-nYfNTcjAwcoqJFa6IfTv_wFgnev_Ej-EjBCH5xDou9TsZQlwlrzxb_C8x8m36N41Nif1KCNvIQXdy4hbjOo8e79wlu0NAgK9vBUfjaGKedmqIT7w9NyJFFeCmRwL2Ngp8MDlIpMMAfW66kSayJwIsfWfcyXtpZC9-qK11pdXRpi2R2uf6nM73gJ9144-U_w5T9NxrCAvE32JNOSXDZaqvx-Zuklyc3-QL3pW52AXR0g6kP0qnElE_ruZrYEyOuOXv2rdSf6Uf6uwQaoiQ==",
+    "price": 21400,
+    "rocket": false,
+    "src": "search:비타민E 400IU 소프트젤"
+   },
+   {
+    "name": "스완슨 비타민 E 400IU 소프트젤",
+    "url": "https://link.coupang.com/a/jWEgifJkPY",
+    "image": "https://ads-partners.coupang.com/image1/jaBKZFQ_YRFJqJ9PjXFl4NQY4vGvjATAbm4fby5iDrdtTKSGdDFIJFg6QdNxn3EmOX4p1VfUh2RnKLpr8qEeT3Fv9E-ydsJZQ1y5H-6-IbtJIpRIRMsYEGDbqFO_fTDaqI1YtNw0TNzOh_pP05BZxwEl90_HjZ8pMsBgM_RG6bCeEwlQWj4pY9c1WUa9ma70EEuG6yr6nyc6xAibPz9ATLcTCUkfwxJ998P-3JdpAdUtDLtvByUd2sElOCiP2Uj71exkgv1ci5tjfacuTI_V7CCWsvgm7ykKDCKYVK7wrx2P6ACd6DJoW5NmGRr4CjI4Y-hMWuLKKVXCJoP1OMU-q2jf11P5Y-ZxVBarnrgNXctRjxauiXNJYHGE8Uklxx446tTkS99spQgjn0yqT1oyzqaTm7hgIKkNKzaRUu6ABCH0U3I2UDY69BdWWyv7xNR7x91KbAp0WQKzQlKuO6OWYSefv_EKL8QPLo5f-09MrxUwQYW8ZjyCKIdyWoJisMiLc6lOeUdhpNgjStHryIsHfh9Ke-XqjAZCQ2KWVaILLWVr0H6iyzrJng==",
+    "price": 29750,
+    "rocket": false,
+    "src": "search:비타민E 400IU 소프트젤"
+   },
+   {
+    "name": "스완슨 내추럴 비타민 E 400IU 소프트젤",
+    "url": "https://link.coupang.com/a/jWEgiiDnBQ",
+    "image": "https://ads-partners.coupang.com/image1/gilft33XKC2WslGxgpbKvb5dZYrRNV_bjU1yZ9vkb2T29rKtPKSCZNqItDXZCr7Y0Xpum-cTx6QyUp6_Cl4MrOyWsxQRKqO5I2Zf3Qgg4v7Oq3Es1RY3D8HIk3YV7TstAgj4h1-_44f32aBlMZlmREXYNzcb5KaIiZI1RuPFrzTYss-O0jwDn7buzLMHIPhCV_YmN9FA4b69zUqD1Dcut6dE9gQK25UIR3AySZNZSkuhXmowH4zASRFgmgWzY50U-O9134mU1ROIlA0OICrbOmvQExUKyCcxAsyelsZFW9SdbIYu-Jt8fOYNgCWOm6ywr6nmBWFDAlhUsBpa4P8_lAvJjZlfjPzDyKVTFFeyxSNK3w1Tu-Ga3rSlh_2B4HHUUcGpZrZJJBi8jCSSJauIc9HJxLKQN33tgpgjadDiY39mHq1EqwyC4pQI457XKZroAPwFdoXePxZvqt84Mfz0FfEUOF9kAgUQOWi1J_bjUFLa3H2_Z2MPpDSr0KaS3Q5IhMXwXZTUuFROWnDkynrpc8_BrhM8h8BEIA8o5lLnmPTDglUaU9rUWw==",
+    "price": 31400,
+    "rocket": false,
+    "src": "search:비타민E 400IU"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "생리 첫날마다 아프다면",
+   "비타민E 한 알이 400IU인지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "비타민 ?[Ee].*(?<![\\d,])400 ?IU"
+   ],
+   "not": "셀레|미백|2\\+1|300정|250정|크림|78800"
+  },
+  "seo": "생리통 비타민E 400IU, 이틀 전부터 닷새 먹는 법과 고르는 기준"
+ },
+ "toothbrush-touch-zing-sensitive-toothpaste-12541-story": {
+  "title": "시린이용으로 파는 치약",
+  "point": "이름에 시린이가 적혔거나 시린이용으로 파는 치약만 골랐습니다. 어떤 성분이 들었는지는 이름에 없으니 상자 겉면의 유효성분 칸에서 질산칼륨 5%, 불화주석, 인산규산칼슘나트륨 가운데 하나가 있는지 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "시린이 치약",
+    "rx": "시린|센소다인"
+   },
+   {
+    "k": "상자에서 볼 성분",
+    "v": "질산칼륨 5% 등",
+    "rx": ""
+   },
+   {
+    "k": "연구 횟수",
+    "v": "하루 두 번",
+    "rx": ""
+   }
+  ],
+  "note": "한 이만 계속 아프거나, 씹을 때나 가만히 있어도 아프거나, 잇몸이 붓고 피가 나면 먼저 치과 진료를 받으세요. 볼이 붓고 열이 나면 그날 바로 가세요. 한 달 써도 그대로면 치과에 가세요. 입안이 헐거나 부으면 그만 쓰시고, 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "센소다인 멀티케어 치약",
+    "url": "https://link.coupang.com/a/jWEjTxekuq",
+    "image": "https://ads-partners.coupang.com/image1/oSh6plNfPxFzJ2eAoQrN5KwBLSEN_jjd-pupE-tYoSj7bqcugc4BzIeYP6i9h8LZtdrqoUaS1s3G0qoJZT-5LIdmu7lWiFGtsb2xraZZIfRtqeI_ihQdIq7JrX6OU0Q_riH-Ra8QNhpDhrQZpxv8LGsmODE1Tjzn4eo43rzOWgqO17tasyt7JqECv4RQEBSbU52Ix7z_hCwYGVvIEPCNLz9Uu2zMIWba1dcBK2PSpNVPf7_6K8jEgfl0vlkS8URmDOvHXkBEaTZ02rUVpPzINCJ5sHK50ZX51OpTK0jDv8f3lJIu8r1v3DjGA85tbmL0L1iypyUkeefPSJGVPJHDBOvD8sEgBfF1mHO0TjL4Ez9k1cmdGNj3Pl45tudBNzKT6vdO_f7hIAtioGw6TQ5xsa3Rllfc8_HVmR0tMp5rkYjaCFILyym3QDoKLx9BrtsYP_fbKO9Be-ZIt1HozMezi27N3rSISVpC44y-PYOjO44od_Awa9zS7BN17An_nKoHvnkmgUENz5FZ2gjJ0cEr0nWFducdw0TVCxyOlbbPuLPwyZzd_AeuY-Yfz7BWH_tqupYmKoXKEYvQPv2dO1HSbjCWf2CovB3LRapD9w==",
+    "price": 19850,
+    "rocket": true,
+    "src": "device:탄력밴드 노인"
+   },
+   {
+    "name": "크리오 덴티메이트 시린이 솔루션 시린치아 잇몸치약",
+    "url": "https://link.coupang.com/a/jWEjTCGLqS",
+    "image": "https://ads-partners.coupang.com/image1/r-tn8f94lxgpBOm-r9Fk8Gs5nvB8ypsYBiv5hZCSxlhxKc0YmUFM7hFtokgh9sf8ecgJT3TbfVg3j-itzJZjIGwv7oRQ7JNkx3nppUufYQTmaZ422tQGsB-Tx16ZyA5XW0Yl2Bf8TUXTa3vwt2Zga5zWApiqkPAUKEDpi5wivuWjm77NZU248tiyQ-qUM4f4JyhMvhF_AEudUheu5dQuMtMNvRaJNTahdtf5e1HngtOpU9Rkuv4NHBiVrWh5VQrSXZ5ZVU1gNEORO41vybikLd-mU6oROTjGOxU3yWl5eSSQkPnWoLj6ZlTdkJAmSc0Ic94JWw6WjBp2ARC2BP_4Gw3WStK_l-0aEDHv3bBn4sXOebLDp7OvRRIeZLS3tvQw9FwuU9gSTfVw3rw35d28yeeJrRyHqrsHyhk4gIGgLrUFpT4bKK8xDO9LxjsyXVD1Bn7D2m2zbUYNfL0ARbivP0RWzO6DiQbqCu4LC2foXeZ-ELurDbMxS8NW1qTOoqlMmruz6BWNSk9bf6urQCF7JpGby9LmA7yAu2WwvwesxFmwJGwzMdNM5-Hd0tnIPjycMakVfqV4-T7pkZYlP8l3PBHpLoKuyPc=",
+    "price": 13270,
+    "rocket": true,
+    "src": "search:시린이 치약"
+   },
+   {
+    "name": "동화약품 잇백 시린이 더블케어 치약",
+    "url": "https://link.coupang.com/a/jWEjTHBXAy",
+    "image": "https://ads-partners.coupang.com/image1/Um4iRMMckuEFeupgUlCxSApOEhv-zcHZs-0Gw_GvUiB1UYR_J5CqtKeuZzEj0j6wBmtHKBAkZAIPC_Rq4AvzoUsW22QFGXfUROdXOxDqXfQ1XRj5AqOiaNIrZi5luulJTZocrpteT4X0gn1k3nWr2kScmVefpOD2ay6G4pT24OFytshJkN_KflWZSz7XefiK6bAj_aOd50qv2j3K6pgpE7lP2TfmqVDSzkVGK57U4zaHxn7nMR8-ybVMvK9ClAutII3NMbYH3nss7F2y8oHBA3NBwQ5m6wbKDADLryN6299_-I1vOJXeDi8CSO56N4QhncX9FVckVh4ec9mrFn79OzRk4HEzRU77Omp9aKC91NIVpzRehSXU_adtV0ne269VAtuSjOY96hmCG5HYvJgoYqf6BPZT0oDCHEkpOPb6PpEfwnKX3KVswuR1K0k1lYgtvceSkrrn0KeoSb8_1la3Ay1O1lVaSOMw7DZEa4WZaNJlQGtgrhsza8i0KMugoqARFQvUObTVgasGOrNq_13CV9d7Na0bUD0sVDbUj8S4ZQ0pTOxeveS-_LfbjfId1SwUQIe_ACaTmidA0QYPTQBh--rFeOBbUXJer51dx10gzmvd2IL2",
+    "price": 22020,
+    "rocket": true,
+    "src": "search:시린이 치약"
+   },
+   {
+    "name": "센소다인 리페어 앤 프로텍트 치약",
+    "url": "https://link.coupang.com/a/jWEjTOggii",
+    "image": "https://ads-partners.coupang.com/image1/9qluUQYuCcGC-PRO9ieMunKfAE2k7b7H4bc6f-49JYlyiwADCiia-UXqiHQckkRhAq55Wxut7K3i1LWv6z0Wx174_LtUnSUKdScgSC-xJeMzsfB2DMRv4dj3mTJxkXWaV4ielM9MAXvIXh-Et65NccYf81LJBk8DIGi7ENV8owEskpv6SlkT7Yis5KJq5nw6S9QoiEuKD3uEBWWuXj470O4PlSIXZZtmq-BDJf-kAdSD544DG6KPQwpMdo3jgnbPtn2L5jlkIeksi_126xeiQZXqjN2y1dLRfDEfMaxBlvwP-so4QxJAMU5PSVTwikqM9KCoAHJSVfJcVdHfrPI_OvBtpD8o-8VPUS0kK0tggdbQV8MX7HyCvEegjN_xFCpRZnBTInyd07_FpJmVze92ROQbwfIbD-sU5oFPZ1X3dtaEAOO6zAB7IjDG0KejLBnjRloKO5-s2p3xHWuWGfMBUF6kZ3a3axXdWGwcrpe_lgUeymqEDKpNrExItGjTvCFFEn1vwl9kPKAv6zfcQ0JbjYOKlZRVhdXO7JZP9Bm6crlrTHpZ4N5Otc1URIl5xmD-RSbfWF5mH_XxPbzZHkLH9zU-og==",
+    "price": 19050,
+    "rocket": true,
+    "src": "search:시린이 치약"
+   },
+   {
+    "name": "2080 닥터 크리닉 시린이 치약 120g 2입",
+    "url": "https://link.coupang.com/a/jWEjTUQ5K0",
+    "image": "https://ads-partners.coupang.com/image1/uRWhQ3KHzpV1NdE7udZVNQjk48pLYsE9ktR_YTYIqyNrkrAKmVhvCHIA4uvQrT-TAfNtIb8AzRr97AtxBb464fe0MaBIzmVP_I0e18MpXCuP9HMb7M3mpsyTJYC97iE_nU1L5KzL7sl8EvCIkVzMT_l6pf4OWWRQz3Q74ijX5M9MT0HYYpTnxAdeAyFQLNBHZYMq0Q47sNR42TMGO36JmI5Y107gaguADorTIeDpK1iVPF_ttdcHv9UX3OO4BEH_F935fM5u0mDeX_wDYhSUuFjiupjdHGnD9-1upzFxguxpLyFqH4B0nHZw7cFpki2JmR6DkCaSGYBakEunRTkL9kQzO6ndffbN3PPe8n9SwhXsHgMGaWkQj0DdieAqNrR-dhdStVi2MBHc3XRd_9Wu37TNmXQDQMMZNaBY442WvN9edZJfuw3YMzg_zuv-NJYRswrbaf7bQtms0fT72rNQYUbmxIJTHCWvbYQ1AXiedZ7RJw4V6Brob880MFUdzIVdLQLS-rGQdYCI7Rd9t2Na0N6medg4hgM2iKjMH8K5jj3EZ2fuXf6uWe5Q-q-3pov29SPfUjwd32VX3maXagtsYTyGPZSPYGbFvz3Zk8xaRBhiNhc=",
+    "price": 7020,
+    "rocket": false,
+    "src": "search:시린이 치약"
+   },
+   {
+    "name": "부광 시린메드 에프 치약",
+    "url": "https://link.coupang.com/a/jWEjT124Xc",
+    "image": "https://ads-partners.coupang.com/image1/wiKGZxdsrbxCN3_BwkfzyNce8FZFRABT9JTTeIx-DOvqdmcdBcuCA8OV-ZLwBhj_18G2kzvtdNcCoxEN0bs9me1PJkNN1T9E_AxTnkTdyiQyUckVYhtF3-YSldUp5xOpAKEhLTxN01lWPYETr5qcwpDZvwSTb7aCLjnUfFsM2p23IKm4ux79HjLE4M0Kzu3UMRibgEeScWUVxEANerIeDP2M04ATezkOuum4mw1Zs8AYlM8Pb2ioG7fXLv0aQZhr7dJ7wscr63zmKQicl7dk0SgPUxMtmCYfolbA36GaTYXJ-xEbQ6LSV2OixD_Tk31iO9vHzV65vU7NJPATrNIWC0y9uhEADpef2BHrIF_s3VdU8nqvJt2LEsOOowBjWG1aBTi9G48B6hVFe6TbRDxRw8feE2BbEgYSL1L03p-OfmjkS-HjT3RcRoyC074oya4akATNsA627dKytS8oRLvB-GG0BN8SkKlLm-kb82_dSWJ7JMcuZ6SAfauxw-D60IhTeciLeU8ztjC2fS15zjLZtEA1ZmADnAFiuUrJ2342YhsTJBYQixnEXP-Dp3FbjSAkMNjN1LBrV6k68AiMDc5Od9cr6_6ndoUSg-vaYWafuobcFFvJ",
+    "price": 14400,
+    "rocket": false,
+    "src": "search:시린이 치약"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "칫솔만 닿아도 이가 시리다면",
+   "시린이 치약에 어떤 성분이 들었는지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [],
+   "any": [
+    "(시린|센소다인).*치약"
+   ],
+   "not": "칫솔|가글|투$|3개|5개|67790|시린메드 부광"
+  },
+  "seo": "시린이 치약 고르는 법, 질산칼륨 5%와 유효성분 확인"
+ },
+ "home-bp-135-over-pomegranate-juice-573-story": {
+  "title": "이름에 100%·원액·착즙이 적힌 석류즙",
+  "point": "이름에 석류 100%나 원액, 착즙이라고 적힌 즙만 골랐습니다. 설탕이나 다른 과즙이 섞였는지는 뒷면의 원재료 칸에서 확인하세요. 하루 200mL씩 마시면 1L 한 병이 닷새 갑니다. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "crit": [
+   {
+    "k": "이름",
+    "v": "석류즙·석류 원액",
+    "rx": "석류즙|석류.*원액"
+   },
+   {
+    "k": "크기",
+    "v": "1L",
+    "rx": "(?<![\\d,.])1 ?L"
+   },
+   {
+    "k": "하루 양",
+    "v": "200mL",
+    "rx": ""
+   }
+  ],
+  "note": "집에서 잰 윗혈압 135나 아랫혈압 85 이상이 이어지면 먼저 진료를 받으세요. 드시던 약은 그대로 드세요. 설탕을 안 넣어도 당이 많으니 당뇨가 있거나 혈당이 높으면 즙은 드시지 마세요. 혈압약이나 피를 묽게 하는 약을 드시거나 콩팥이 나쁜 분은 의사·약사와 먼저 상의하세요. 두 달 뒤 혈압이 그대로거나 올랐으면 석류즙만 그만 드시고 진료를 받으세요. 한쪽 팔다리에 힘이 빠지거나 말이 어눌해지거나 가슴이 조이듯 아프면 바로 119를 부르세요.",
+  "items": [
+   {
+    "name": "참앤들황토농원 NFC 착즙원액 석류즙",
+    "url": "https://link.coupang.com/a/jWD4IiODqS",
+    "image": "https://ads-partners.coupang.com/image1/hGaN1kBumwSxzQ_6hI48bBlObeaOlzKPEk0HEpQ85K0b1PO1HV9iDxXIRBzy3Fejaoq9UcJdloAXM8ZqpImGLkRHyekF57UjCfBiukm-_80W8wz5NSGVWQcMqV-CxO-ix1dcQ__zsePAcEJrV_L5pTKOjoctE0KehbIfI0OPzHTrreSpiVPSBmrnUJ26MwUJEz0RzHRQbIxKwx2GD3uDACOsMk0rf9V2LRGAuVatLm6Uxml6INDyDrWpWlwTfYV3KTiQ4l1y63QfxkXBsptdPwS0GeZYRr5VhnoNxixDGN0WLtSSuuGm87acqy7S1cC-vEtLEw5h5rPxGf3QybARvXSumwWzQ-Q_unaaPPBiUoY3EOqfIEJar3Uwdde0sNXMF10JpQtuHkknm5szLH0_O1VEepdMope4TjsCpmnMzhDdjehDJAhyGLjkft6XajLZH5qhdUpdbtkBubcdAgBv0nxvVNEc7JDVe4cfbm8kXMFSsLuL00JoCT0QGBTZhw7CMPO_N-lJlteXsv9QigIApUB9fj5JwN29SZ6FD7JYNF0UQy1QRaOEzyXR0HdZnmO-hzC0CfadNPjY-mQWf7rl-rtJdaCt58T5qzIZ8cWm54B3M0tH",
+    "price": 13550,
+    "rocket": false,
+    "src": "search:석류즙 100%"
+   },
+   {
+    "name": "디메스 석류 착즙 주스, 1L, 1개",
+    "url": "https://link.coupang.com/a/jWD4Io6exo",
+    "image": "https://ads-partners.coupang.com/image1/UCvuH-TOz9102Cs5UB9jDUDAC9aATTrQxBYe58EQYYlqT0AjvkFRtw7V1qFvyIQnKW9UQSqGSds77y1OMUWcBv8CulSVjV0Zw5mH1BFJe3K0MC1yn5DmaV8nQOlMU4pyaV8m3b3DWefF3Fn-UmPJjqce4gyLEN2NYecr2HzAiCQVEl6LiywrMU9tYbCXdRket5jn8IDGhCLGKbPdRYTIQlRAmXYIpiZUoIYdZluY2_SEUyktuMID1eSJFsdfyALTsdxIeT0JAmkMQ2ggf-vXxi1h553mP5sseT-UoRsrttJUh7eLmN-cPXhPWv5b_Pp_MCAzO57BSkuk8R337vq6tUHmLfFoWLiIuidzHJADEDPr3mALSwZtIIXWG5tmTgPlEXG--zuJlMsKxCCbL9aX2q9k84ug3ibg6NxsJ-qnlb0BBW1FySKGKeaNiVzQQDXdWPYfN0pD4DvcoaZ0VhiGbdeYaNmRRolvnmgLa6AOIiP_OyKrAyI7yiE9sm8I20p2kwiLrURAiC3zY2huNV1OhREzrLwYM6QJTmIPyqoLg6E=",
+    "price": 8300,
+    "rocket": true,
+    "src": "search:석류 착즙주스 1L"
+   },
+   {
+    "name": "참앤들황토농원 NFC 착즙원액 100% 석류즙 1L, 1개",
+    "url": "https://link.coupang.com/a/jWD4Ir2eMC",
+    "image": "https://ads-partners.coupang.com/image1/gN0dZmA0JCCcAyCIgKoEKHzaNz1eDy3mUpHHoPfWEJ_onJtQyiTDVgA5Wa1Bh2LZYFyFy7geLE47D6ISeiLy7PMK5iQS2IDKH-08gCGTPlaZtxfP9hiSxa5Gw5JIqqpnTLW2xPKWqKbJ2lkfxKoVD_eoKEmWRBL9br6q23Sd137sT1pRAOv9DO7Ef8ojpsorPgnNKAqqLT8iG9m_UMUxyWAhTYaYEfch_MfCd5SaP-VkTApCyWETHFVNHvUcqR-PUAHYtvgY_Zp1qUis0G1aqQFwNWS8AdPdHknzRaIhK2BsZVoSuR85TPSu-mSbMUpgyW7LQ0Yd5CbVuL_XR0IxvNL4p7qybbbigW7vsTKFUsma1e9B4JjuS-h7y0tIuGStLPqAornrumCL50Nt9q7cWISgcuHh4E15v6mlnjDp8ivfD0hSa5eO9mwiJVwx-TBXZJvTDv8FRCvVquSubjhXlPWbIRc-zi0Hb5PAjw3K-n5e2NP9-POFYi6CNCjmD-cYqcTNmJVkXkhei9SIZWvZM9PQ3vvEMqV7R2ikvJNj630e7oLxtw3MQH_yelFkK5rqQTJLrEarQp3mkBmfHrs7Mm4HpMHDmagD659fr1iRw6nRjQHK",
+    "price": 95000,
+    "rocket": false,
+    "src": "search:석류즙 100%"
+   },
+   {
+    "name": "착한푸드 착한석류100 1L 석류즙",
+    "url": "https://link.coupang.com/a/jWD4Ixia4a",
+    "image": "https://ads-partners.coupang.com/image1/l_l-qx6LI6j-WOXvl7Jw4oqlra4SA2cwbkhvQKjvGAc8T5Yeuh8HZd_Jjj821Elcn8wD3yv1P5IeAMMSR7UbKttOnMm-LMDSxBeorDRK9HVm61rNEVYwGuMRYoYVw_e5I-3V6HHWoIzirHRd_lE8tFtAN_oOGH60hr1jHah6TXmNKJaYYp6Qz28c1rcBWoIekz76WRb9rr4ic9b_HjcVGImwxr-ibBtGoEYxgoqAUO6t97xkwaN5V4F0LIoCT3VLiLuHyf1M3rzXwW_Z_7fO4ynbwZDr85taz1nNIxTZgn5zJmf6RB-5i5J2bvpdW-_assR0MdfpHQ3_5UpIwk4BhQ7qHOy5iHe3T1PWveSjuIXW0zb6DrLZcqqg56KINeHIMUNyaedDf5FtjSt6Id7Olai1GOzXSfx03dessbdvePnufiXmL-2clsjU7O0UfSLmOXmiQq2s1eYgvux7BxU97TOrjF8xQGXBOfE2HYLoZfWCmKXsFsQ4ukXPImFXqO6HEcBwilBu8TPetNJPy4mAN8JYo69wtNfJHAlQcwU09jUcb8KAdROLr1gOGRCkHx2V5qULOXVLV5rUa1749sZ0F-nGtNdJ6u2RlKpqwcj9SjDJXhM=",
+    "price": 16400,
+    "rocket": false,
+    "src": "search:석류즙 100%"
+   },
+   {
+    "name": "씨티라이프 석류 100% 원액 터키산, 1개, 1L",
+    "url": "https://link.coupang.com/a/jWD4IC0zUy",
+    "image": "https://ads-partners.coupang.com/image1/_ELWmV7sJf0IsVRW_A4qSb_4oAjQX75n2c_dr793aCD1S2RE1opj6RUAtVPr6isRBO1kvyae5xZaHzPa7-vxYXS60kP48p1bEF9k7lQwc0XKXdjYsAGweHNqtFNJTiRF6YghkAOVh80jx8piMwKnTnTIJDVrc4wy43sFp6UYrxR7diuVE2D-SSMTQose9MNMmVOXeCOZJ5p_YV0j8-jpFxBaPMZk6C0AcI4wvxlOi0QQ8bR3o9RtTb7I0PyNaQ5HBR-gU4nkAafz09qcJQTNUcWt9MFTQauiMzTAwkslxJGoPYBXSOAy87kFe_BL3elDB4N4IZ9kg4RL6b7Yqetb_rhWFnGk0mcmafJAzvJSA8HBuUd3t4x03uB22k9YRW2LrAuNQyv4-rdca7-JajeMiT_Yg2jHd0XXV4XFfN8flk4c9iK0pDWP9kXcwXXHF8T15nRvcAIa1t56CuBRfAzTvBmjx0PWB4hZO8xiBBCvfPdj6ZvzJpPGnpsH3H2DmpTlmS-DH8mgMQJyIrpz6APPbQwnzoo7U9vHP5a5Gk4=",
+    "price": 26900,
+    "rocket": false,
+    "src": "search:석류 착즙주스 1L"
+   }
+  ],
+  "order": "fixed",
+  "guide": null,
+  "og": [
+   "집에서 잰 혈압이 자꾸 130을 넘는다면",
+   "석류만 짠 즙인지"
+  ],
+  "rule": {
+   "queries": [],
+   "all": [
+    "석류"
+   ],
+   "any": [
+    "^(?=.*석류)(?=.*(100%|100 1L|원액|NFC|착즙))"
+   ],
+   "not": "타블렛|캡슐|젤리|콜라겐|스틱|생석류|착즙기|즙짜|추출물|세트|kg|음료|1L, 3개"
+  },
+  "seo": "혈압 135와 석류즙, 하루 200mL와 100% 즙 고르는 법"
  }
 }
