@@ -81,6 +81,19 @@
     }
    },
    "usd": 53.174303
+  },
+  "2027-01": {
+   "features": {
+    "hwcomments": {
+     "cache_read": 0,
+     "cache_write": 0,
+     "calls": 1,
+     "in": 4226,
+     "out": 507,
+     "usd": 0.027044
+    }
+   },
+   "usd": 0.027044
   }
  }
 }
