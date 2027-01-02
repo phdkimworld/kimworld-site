@@ -17446,6 +17446,14 @@
     "price": 29300,
     "rocket": false,
     "src": "mall:omega3"
+   },
+   {
+    "name": "나우푸드 울트라 오메가 3 500 EPA 250 DHA 소프트젤",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=9392378613&itemId=12932887739&vendorItemId=70393847077&traceid=V0-153-487643acbf1706d8&requestid=20270102204204740151647727&token=31850C%7CGM&pt=0&slot=1",
+    "image": "https://ads-partners.coupang.com/image1/gcWEMLIgbWNAjCSogTtkAgKde-qY56mLVZHwEMWG-s7EdT9bgaOKyKgvbvquNgYCgeRdl2xmtVNZmg-5xhouil0asuB7CnH0ybJI8QF0o7WCQAfs3K70304HroON22fGWL8UbVm6OCC_bN6UZUmyukUhk69SnlhG638VwmFAxImW2CbuPp-3u6KTFeGsn8FlzfU2PFhl21hwZE_qPMNV8o_d_Yc20dw1HN1YmDCDVN4tlLlez5dn1CzbUHHM9ZoJGFxZM0JNDrGT-sflwonWLSRh-1WI65iYklyiKucrqHBLT2gjMMufJUG8Ti44xUQ1WMWQcSF8ke2zm-uSSMQLC9QtUAGHyFbZfOLr-Xb5uFfrklQ4hs2Ty-qS29_bDZU6y3zTDdQo7xYRtVdepl0LbY-ZHc9PTL0bTfBs1isFcCyP6ubrluGBCea6noon1lyV7OI4_wS6z6_oMQSshJTxZ_W4hCzBVc7QQtNaA1QrQ7F2gFpcR1Cqxi1iEhhoTdN2MfQ5xyNCdlnKmOtJQFF0cXCM8GH8vPp3bM-c6VQdeDbARA8Xs5k=",
+    "price": 42210,
+    "rocket": false,
+    "src": "search:오메가3 EPA DHA"
    }
   ],
   "order": "fixed",
@@ -17462,7 +17470,10 @@
    "any": [
     "오메가|크릴"
    ],
-   "not": "coq10|코엔자임|아스타잔틴|루테인|벳|강아지|고양이|반려|펫|아마인|아마씨|들기름|어린이|키즈|임산부"
+   "not": "coq10|코엔자임|아스타잔틴|루테인|벳|강아지|고양이|반려|펫|아마인|아마씨|들기름|어린이|키즈|임산부",
+   "done": [
+    "오메가3 EPA DHA"
+   ]
   }
  },
  "bone-density-low-worry-story": {
