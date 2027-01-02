@@ -439,7 +439,8 @@ check(fd.data.items.length >= 1 && fd.data.items[0].id === uA && !("actor" in fd
 fd = await call("GET", "/v1/users/suggest", { ip: "80.0.0.2", cookie: LB.cookie });
 check(!fd.data.items.some((x) => x.id === uA || x.id === uB), "이미 팔로우한 사람·나는 추천에서 뺌");
 const dbRows = JSON.stringify((await DB.prepare("SELECT * FROM users").all()).results) + JSON.stringify((await DB.prepare("SELECT * FROM sessions").all()).results);
-check(!dbRows.includes("g-alice") && !dbRows.includes("4242") && !dbRows.includes(LA.cookie.slice(5)), "구글·카카오 회원 번호와 세션 원문은 저장 안 함");
+// 회원 번호 4242 는 무작위 해시(16진수) 안에 우연히 나올 수 있어(60번에 한 번꼴 실패) 앞뒤가 16진수가 아닌 것만 찾는다
+check(!dbRows.includes("g-alice") && !/(?<![0-9a-f])4242(?![0-9a-f])/.test(dbRows) && !dbRows.includes(LA.cookie.slice(5)), "구글·카카오 회원 번호와 세션 원문은 저장 안 함");
 await call("POST", `/v1/admin/users/${uB}`, { auth: "Bearer adm", body: { status: "banned" } });
 r1 = await call("POST", "/v1/comments", { body: { slug: "b-pre", body: "정지 후 글", t: 8000 }, ip: "80.0.0.2", cookie: LB.cookie });
 check(r1.status === 403, "정지 계정은 글 못 씀");
