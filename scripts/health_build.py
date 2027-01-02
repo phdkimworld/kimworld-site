@@ -231,18 +231,20 @@ def shorten(cat: dict, subs: dict, access: str, secret: str, maker=None, limit: 
             elif p.get("url") in old.values():
                 use.update({k: v for k, v in old.items() if v == p["url"]})
     n = asked = 0
+    good = next((k.split("|", 1)[1] for k in reversed(list(old))), "")  # 전에 됐던 상품 하나를 묶음마다 같이 보내, 전부 실패해도 '쿠팡 오류'와 '판매 끝'을 가른다
     for slug, d in todo.items():
         need = [u for u in d if f"{slug}|{u}" not in old]
         got = {u: old[f"{slug}|{u}"] for u in d if f"{slug}|{u}" in old}
-        for i in range(0, len(need), 10):
+        for i in range(0, len(need), 9):
             if asked >= limit:
                 break
-            asked += 10
+            asked += 9
             try:
-                r = maker(need[i:i + 10], subs.get(slug) or "hmguide", access, secret)
+                part = need[i:i + 9]
+                r = maker(part + ([good] if good and good not in part else []), subs.get(slug) or "hmguide", access, secret)
                 got.update(r)
                 if r and today:
-                    gone = {id(p) for u in need[i:i + 10] if u not in r for p in d[u] if p.get("seen") != today}
+                    gone = {id(p) for u in part if u not in r for p in d[u] if p.get("seen") != today}
                     cat["products"][slug] = [p for p in cat["products"][slug] if id(p) not in gone]
             except Exception as e:
                 print(f"::warning title=김박사 건강몰::단축 링크 실패 {type(e).__name__}")
