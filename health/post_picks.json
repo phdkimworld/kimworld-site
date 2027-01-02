@@ -5418,6 +5418,14 @@
     "price": 20790,
     "rocket": false,
     "src": "mall:red-ginseng"
+   },
+   {
+    "name": "천지양 뿌리깊은 6년근 홍삼정 골드스틱 + 쇼핑백",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4489672&subid=hmpick&pageKey=5920436975&itemId=29212338060&vendorItemId=96132255576&traceid=V0-153-5be51c235cbb98b4&requestid=20270102194233170096431913&token=31850C%7CGM&pt=0&slot=2",
+    "image": "https://ads-partners.coupang.com/image1/RG0E20RufhKOLNAQRDiOO6rK4TTdfY71NxIzM8H6K-U7GOfbQID7D9WWmAjswZat1zRH8q8ytXvmnXAzIMAnqoEnmDjaged_0KSTywjuTMABplFDgdRTpsa_OTtZKomIyOcHgmjcWNUh5qGSiPUOrHNbnZNCqRu4Jsj4UpYK4EzeEf5hRWxKV2gNmqII7-4rZN3akVgdkbt3Kr9cMzNqdVZ7PeomkM3uEEHEH0P_5N3W9wur7_6ynQRtnpiUT4n9EQVcXBx3xmd9Frcdc4QDaNPPAVsvXx0YvPhV684IVZHDmRajTVyj2nEsk7fIfmYurD5IMu1WPo4qh62OZq-Ko2hTCJHmNHU8yDh57zXNuSKlCs05gOK7DNMrqFVBfU_zBWyA_IBlZLIT3qKubmOJZSRvLuzOuER27c6qjA7uhnND5Q2Z0-bjYpDAcTr1EPdmJHE2ptjQoOr_V6RfZSYeVk2v_Lcv02L88JO1_h1fnaPOabw9m2EmygZzhH5nu-E0u4al_D68VxM-gHa8PmhM-d7Z0230uOurrm7piki4yeDPc1fi1AriPpFeJGSb1GV9Fv-gh-pElnTSqkbyIO1DdStTx0ewtz8rzrZ8OnQdig==",
+    "price": 59000,
+    "rocket": true,
+    "src": "search:6년근 홍삼 스틱"
    }
   ],
   "guide": null,
@@ -5438,6 +5446,7 @@
    ],
    "not": "석류|사탕|캔디|젤리|화장|크림|샴푸|음료|청\\b|홍삼청|엑기스|액기스|녹용",
    "done": [
+    "6년근 홍삼 스틱",
     "홍삼정 에브리타임"
    ]
   }
