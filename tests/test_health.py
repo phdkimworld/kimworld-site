@@ -21,6 +21,7 @@ def main() -> int:
     test_og_image()
     test_app_install()
     test_go_short_links()
+    test_shorten_links()
     test_fb_stats()
     test_fb_daily()
     test_reel_caption()
@@ -150,6 +151,22 @@ def main() -> int:
         assert 'id="sq"' in (_o / "search/index.html").read_text(encoding="utf-8") and 'class="hs"' in (_o / "index.html").read_text(encoding="utf-8")
     print("health ok")
     return 0
+
+
+def test_shorten_links():
+    """검색이 준 긴 쿠팡 주소는 단축 링크로, 한 번 만든 것은 다시 묻지 않음, 못 만든 것은 그대로."""
+    L = "https://link.coupang.com/re/AFFSDP?lptag=AF1&subid=hmx&pageKey=%d&itemId=2&vendorItemId=3"
+    calls = []
+
+    def maker(us, sid, a, s):
+        calls.append((len(us), sid))
+        return {u: "https://link.coupang.com/a/x1" for u in us if "/products/1?" in u}
+    cat = {"products": {"omega3": [{"name": "가", "url": L % 1}, {"name": "나", "url": L % 9}]}}
+    assert hb.shorten(cat, {"omega3": "hmomega"}, "", "", maker) == 1 and calls == [(2, "hmomega")]
+    a, b = cat["products"]["omega3"]
+    assert a["url"] == "https://link.coupang.com/a/x1" and "/re/" in b["url"]
+    cat["products"]["omega3"] = [{"name": "가", "url": L % 1}]
+    assert hb.shorten(cat, {}, "", "", maker) == 1 and len(calls) == 1
 
 
 def test_threads_post():

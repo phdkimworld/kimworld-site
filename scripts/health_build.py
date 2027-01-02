@@ -20,6 +20,7 @@ import json
 import os
 import sys
 import urllib.parse
+import time
 import urllib.request
 from pathlib import Path
 
@@ -213,6 +214,43 @@ def merge(new: list[dict], old: list[dict], today: str, keep: int, days: int) ->
     return out[:keep]
 
 
+def shorten(cat: dict, subs: dict, access: str, secret: str, maker=None, limit: int = 120) -> int:
+    """2027-01-02 운영자 "나머지도 알아서 바꿔": 검색이 주는 긴 주소(/re/AFFSDP)는 눌러도 쿠팡 집계에 거의 안 잡혀 단축 링크(/a/)로 바꾼다.
+    한 번 만든 것은 cat["short"] 에 남겨 다시 쓴다. 못 만든 상품은 긴 주소 그대로 둔다."""
+    if maker is None:
+        from yt_shop import deeplink as maker
+    old, use, todo = cat.get("short") or {}, {}, {}
+    for slug, items in (cat.get("products") or {}).items():
+        for p in items:
+            q = dict(re.findall(r"[?&](pageKey|itemId|vendorItemId)=(\d+)", p.get("url") or ""))
+            if "/re/" in (p.get("url") or "") and q.get("pageKey"):
+                rest = "&".join(f"{k}={q[k]}" for k in ("itemId", "vendorItemId") if k in q)
+                u = f"https://www.coupang.com/vp/products/{q['pageKey']}" + ("?" + rest if rest else "")
+                todo.setdefault(slug, {}).setdefault(u, []).append(p)
+            elif p.get("url") in old.values():
+                use.update({k: v for k, v in old.items() if v == p["url"]})
+    n = asked = 0
+    for slug, d in todo.items():
+        need = [u for u in d if f"{slug}|{u}" not in old]
+        got = {u: old[f"{slug}|{u}"] for u in d if f"{slug}|{u}" in old}
+        for i in range(0, len(need), 10):
+            if asked >= limit:
+                break
+            asked += 10
+            try:
+                got.update(maker(need[i:i + 10], subs.get(slug) or "hmguide", access, secret))
+            except Exception as e:
+                print(f"::warning title=김박사 건강몰::단축 링크 실패 {type(e).__name__}")
+            time.sleep(0 if maker.__module__ != "yt_shop" else 2)
+        for u, s in got.items():
+            if u in d and str(s).startswith("https://link.coupang.com/a/"):
+                use[f"{slug}|{u}"] = s
+                for p in d[u]:
+                    p["url"] = s; n += 1
+    cat["short"] = use
+    return n
+
+
 def fetch(c: dict, searcher=None, getter=get) -> dict:
     access, secret = os.environ.get("COUPANG_ACCESS_KEY", "").strip(), os.environ.get("COUPANG_SECRET_KEY", "").strip()
     cat = load_cat()
@@ -253,6 +291,8 @@ def fetch(c: dict, searcher=None, getter=get) -> dict:
             print(f"::warning title=김박사 건강몰::{kw} 검색 실패 {type(e).__name__} {str(e)[:80]}")
     if ok:
         cat["updated"] = now
+    if searcher is None and getter is get:
+        print(f"단축 링크로 바꿈 {shorten(cat, {g['slug']: g['sub'] for g in c.get('guides') or []}, access, secret)}개")
     CAT.parent.mkdir(parents=True, exist_ok=True)
     CAT.write_text(json.dumps(cat, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"::notice title=김박사 건강몰::받은 칸 {ok} · 베스트 {len(cat.get('best') or [])} · 성분 {len(prods)}/{len(c.get('guides') or [])}")
