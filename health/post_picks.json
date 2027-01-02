@@ -35880,7 +35880,7 @@
  },
  "toothbrush-touch-zing-sensitive-toothpaste-12541-story": {
   "title": "시린이용으로 파는 치약",
-  "point": "이름에 시린이가 적혔거나 시린이용으로 파는 치약만 골랐습니다. 어떤 성분이 들었는지는 이름에 없으니 상자 겉면의 유효성분 칸에서 질산칼륨 5%, 불화주석, 인산규산칼슘나트륨 가운데 하나가 있는지 확인하세요. 여기 있는 제품은 연구에 쓴 제품이 아닙니다.",
+  "point": "이름에 시린이가 적혔거나 시린이용으로 파는 치약만 골랐습니다. 어떤 성분이 들었는지는 이름에 없으니 상자 겉면의 유효성분 칸에서 질산칼륨 5%, 불화주석(플루오르화석), 인산규산칼슘나트륨 가운데 하나가 있는지 확인하세요. 여기 있는 제품은 연구에 쓴 제품과 다를 수 있습니다.",
   "crit": [
    {
     "k": "이름",
@@ -35893,12 +35893,12 @@
     "rx": ""
    },
    {
-    "k": "연구 횟수",
+    "k": "닦는 횟수",
     "v": "하루 두 번",
     "rx": ""
    }
   ],
-  "note": "한 이만 계속 아프거나, 씹을 때나 가만히 있어도 아프거나, 잇몸이 붓고 피가 나면 먼저 치과 진료를 받으세요. 볼이 붓고 열이 나면 그날 바로 가세요. 한 달 써도 그대로면 치과에 가세요. 입안이 헐거나 부으면 그만 쓰시고, 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
+  "note": "한 이만 계속 아프거나, 씹을 때나 가만히 있어도 아프거나, 잇몸이 붓고 피가 나면 먼저 치과 진료를 받으세요. 볼이 붓고 열이 나면 바로 응급실로 가세요. 한 달 써도 그대로면 치과에 가세요. 입안이 헐거나 부으면 그만 쓰시고, 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
   "items": [
    {
     "name": "센소다인 멀티케어 치약",
@@ -37067,50 +37067,58 @@
   "seo": "당뇨 공복혈당 코엔자임Q10, 하루 100~200mg 고르는 법"
  },
  "toothbrush-pink-foam-gum-stannous-fluoride-2890-story": {
-  "title": "불화주석이 적혔는지 확인하고 고를 잇몸 치약",
-  "point": "잇몸용으로 나온 치약을 골랐습니다. 성분은 제품명만으로 알 수 없고, 나라에 따라 성분이 다를 수 있으니 치약 통 뒷면에 불화주석(플루오르화주석)이 적혔는지 확인하세요. 여기 있는 제품은 연구에 쓴 제품과 다를 수 있습니다.",
+  "title": "불화주석이 든 치약",
+  "point": "제조사와 판매처의 성분표에서 불화주석 0.454%를 찾은 치약만 모았습니다. 한국 제품 상자에는 불화주석이 '플루오르화석', 미국 제품 상자에는 'stannous fluoride'라고 적힙니다. 이름이 같은데 값이 다르면 한 묶음에 든 개수가 다를 수 있으니 판매 페이지에서 확인하세요. 리페어 앤 프로텍트는 시린이용으로 나온 치약입니다. 상자를 직접 본 것은 아니니 받으시면 한 번 더 확인하세요. 연구에 쓴 제품과 다를 수 있습니다.",
   "crit": [
    {
-    "k": "쓰는 곳",
-    "v": "잇몸 치약",
-    "rx": "잇몸|검|Gum|치약"
-   },
-   {
-    "k": "뒷면에서 볼 성분",
-    "v": "불화주석",
+    "k": "든 성분",
+    "v": "불화주석 0.454%",
     "rx": ""
    },
    {
-    "k": "연구에서 쓴 기간",
-    "v": "3개월 안쪽",
+    "k": "상자에 적힌 이름",
+    "v": "플루오르화석(한국), stannous fluoride(미국)",
     "rx": ""
+   },
+   {
+    "k": "제품 이름",
+    "v": "센소다인 검케어·리페어 앤 프로텍트, 크레스트 클린민트",
+    "rx": "검케어|리페어 앤 프로텍트|Clean Mint"
    }
   ],
   "note": "이가 흔들리거나 고름이 나거나 잇몸이 크게 부었으면 먼저 치과로 가세요. 2주를 닦아도 피가 나면 치과에서 검사를 받으세요. 피를 묽게 하는 약은 혼자 끊지 말고 의사·약사와 먼저 상의하세요. 얼굴까지 붓고 열이 나거나, 거즈로 눌러도 피가 30분 넘게 안 멎으면 바로 응급실로 가세요. 입안이 헐거나 부으면 그만 쓰세요. 입술이 붓거나 숨이 차면 바로 119를 부르세요.",
   "items": [
    {
-    "name": "센소다인 센서티비티 앤 검케어",
-    "url": "https://link.coupang.com/a/jWSk85KtMq",
-    "image": "https://ads-partners.coupang.com/image1/vd_5rAqpfqmYdVsPvcX4TyhoZQkycZpCo0hAlbYQ2Xe6g-mA3YZB9USdiJFuyWuZLx3XFhIXxaVTxkgEtCGgKXH_LWYNNX-p6d-6pblUw1QYF-jzISKooV8itFyzg5QSngsU2Z_4hzVSr1ihA2mzwmQN5Ha3AfBPUzpjx8F_HwG0AhlJztT_nF43e0HLdWcdbCT9KZTF-UXY_jPCYr4HNbHm2AK9r5A2jVl6bMM5-XN05hjE1gVvhjoFyA4rlptalQamISP-GWGo7Mbo9sCs9-0csIJkVqVfKedYT3TkNL-7R2BM7ndt0m0mkK9xZoi0reX-GoigLP31GjLopCun3DqXn76IlccNp4qbUxqGNIoWPYAmuW2CDFCJgor_jocpWYohfrsz5GWJSymmEuYnlJfQKFfUna13tnXSX9Hr5vtsCHc9bkplVzmf3w2Yb4--kZFptrArXBrsM_apvFS4wP0W4jbWWGy7r-pQuEua69VuLIEAuwd560t0VADUbEWf1uk3Rg3E003opyitDKsvq1EjhxiHAJ0xgOnoyvlUCwV-SHdkjBu0gDN3ng==",
-    "price": 16000,
-    "rocket": false,
-    "src": "search:센소다인 검케어"
+    "name": "센소다인 센서티비티 앤 검케어 치약",
+    "url": "https://link.coupang.com/a/jXG1yf9w96",
+    "image": "https://ads-partners.coupang.com/image1/XJJmX1hNkDciZKeWXNm5FmUMydTaGAe5UBxivKuVtMyNv-9xQaEapNFRpNCRcGamVerfg975OUikVvxG1fCPERB0s8H88PpxPRd6tgbRdtaTpnJ5Cz7ZwIjlVjW7SFn1PyhdrOcKIyVzBerszmZEyuVUIMytP1HbPiUL3HJ4gXeRpn8jktzZGriDhS76zBlSloGjMNfeglY54LCNxtl48ygD1RcREBRd3EWrzDTUv0TbUX3qIfvQo7U5GK3-aA64SeAD_HkY19baeZLhO0TH9mBqCmWils2fPlt18mrEMSRPvicZ3zLHfylvnyJydHwd47GfNkNflzGXH2jPmvbs1XOUfHQYeqBO_qf4fEtETi8R78E41aJR2hzPgUtxouTq3z2xYHRiy_jNtOYyR-HoAPcsB817Pk6BBS3axAuM-VQohEXFmZR0-6vE8yZm2EKHIBSE8Mih2_JqX97PHzjqqHP946O3lkgsI4g7r94nzD1uW4fRz7z6hA9POGyT0Z2QSmaMcXgcphi5zGtu0pCEdPB-p683Zmq5S7I=",
+    "price": 8620,
+    "rocket": true,
+    "src": "search:센서티비티 앤 검케어 치약"
    },
    {
-    "name": "Crest 크래스트 프로헬스 안티 박테리아 치약",
-    "url": "https://link.coupang.com/a/jWSk9chfLU",
-    "image": "https://ads-partners.coupang.com/image1/tfWYotiTD5R9Yh4ntThcywrIBr0BBVIpZpz4OxLduhaWMUahkwZUjVVuB1xaDil8XDFX-YNE8W6oOPxPo61-UBX2XT-uiOqDuhwI6sdEjxBRSQYYWjGHYQ3gyx5yMAsEwiOsE0vz5MBPyOGtZLMUj_RZHcZlr-TC4oYqkI3ZdCwQq6rWGV-a5hpa18TbX6jKW92dipIKWvsnNtFguqe2659IlXP1viZMiAbCbLWvWfJEDyn-zVZ9PcZOGmvMekhBKMzFEZGGXZ-NTeGo-UXV7BEwfMMV5EKBRxFZxkcsEM_01lRkofLjYcNU-7t0mEh5w_8joib_951ZEF2AruaceKhJ0xiSYP98pQXGW1DpAXT2XFfOPE3vTg1e28HXAU_DIP5PWhIV1l5ywQznXbEAPO8MLTwUlXON6BfoE7iKEAVc1mTzHGjzUjTn8Z1-AyDI4MrIkBA2IvFKp8D04eXQhokr-p-oy8EMrAhNFmZ6MyEDxbGYe26axa35BS_u1sZpgh4aYcHNdS-1L4fnCYy52lXDq_xGhgc-2c54EEYgqAiA9jS_TrHjzuW0MA==",
-    "price": 38000,
-    "rocket": false,
-    "src": "search:크레스트 프로헬스 치약"
+    "name": "센소다인 리페어 앤 프로텍트 치약",
+    "url": "https://link.coupang.com/a/jXG1ylptrE",
+    "image": "https://ads-partners.coupang.com/image1/bSUgY3oEWzUktw2tbVd2oPDbOAwWKs59ebxy4tVGLcQBo7o5GI7m2zt81L2llMUcq4BdGBQZV1F06Do4beER82UtUUt5U60HHZF04pLbajlPgUdH9EouKN-uhnKPG-4znusX1HqYpZiUqsD0ssZx7p0OdUO13gDv-qp1l2kTkp9qVSo-YpfDr86r98XLho-Y4SN54Qvc8MGhEd4UG-WSSzZNxJZuhL8CtaFW0ZtVfOG6wX6WDlAX10-wTSzmF6JCj44Pw6Wu92OTkEJjOrcY1YxkAQVHwYtMykMax6zb5_b_fB1Fd55_r1ceNEYsTiabeX3q2GIOVbL9t3f7fHY_rYdD8Uq0qawHYG33TPZwkTFRa__IjPnW0hB2qX94-tfxIZvI8gqr2NwDgj5OZwjuhtQOMiIP50ZGp2S5pgreUAfFxoZPbFw-0FaH1c4jAfvdbj11qdUsJ_prKfv2u4NW9tkQQuX9W8rK2UeDofsrWsqqlscfEDhNjZ1dP7LYb2wPy4zk4ePF1jMVWSAImbYn9bi-FxHCv8NFi9s=",
+    "price": 8230,
+    "rocket": true,
+    "src": "search:리페어 앤 프로텍트 치약"
    },
    {
     "name": "센소다인 센서티비티 앤 검케어 치약",
-    "url": "https://link.coupang.com/a/jWSk9gd0mG",
-    "image": "https://ads-partners.coupang.com/image1/I9tUe3uuZFKq6u5eIxDdLB5dyn9se7qt_a9rIsZVbLUB53C885xv5Q1qeR8NLb-KAgehCi1f02MXgfRSOg0PtIFEbDMeEHzl3Z9tRzaGHfxSVzEvl54E7-LUzif5tsF4ZVjjJc_lApRml0pZwzSzIVuL8uAryXOl_mHiUo4nvSYiNP4cDdPirXEtclGBrGt8mScjBNTETJf6YANPekO_MqxTq-dBu8h-BniZHXAjh4-6jlFU7yXGePRw720K4N_CxrW-tTbRQ3Vgc90CgwDy9lk0VanHMyyiL6OdrqcSr6lG2Gl2yLv8Szmo34SofSdnVxYL-LuWJOmWrVvOda6R43a2q34fKfYnGtvWCMKjytXQ3yAaOvUA_RcjCQEwvlnb0t0v4KVVHWfxFihJ5CZzYxVrDptvjrkm94uh5PQd1Nqd7t_399sZ8odr_L3RaaZxY6e0qQD3zBZ4fmm2Aiunplc1pNFOJHZfIBU6_e9amL3Z81y72BKLP_tIdVWom67WFtVpgCvwInpCskVIzcp_By0Mw2N7HnIOwTKIyDe69W7pDVJ39Slw9k5LdlwtqnqOp6e5460WrNQ8vQsTVYe6S1puTX3qv6Sqj_o=",
-    "price": 23900,
+    "url": "https://link.coupang.com/a/jXG1yo4CUm",
+    "image": "https://ads-partners.coupang.com/image1/rACZUlMqcdmvsDTjrMiY0htlbOl0QAO5Bem3yZvTJcN-zkSwd04wJJErmllmGtkDB4_0ereoP3DlnHWxOmSa_4ybS_KH8Rb7ZHJYoUPTweD7p9By9GdhbvYoiFLFz-YI_aoREAl3H9xsX04hBv8GNVLhFaGB-cv28B_Y88Q5RYVKCZCE-4PfFMw9_bvo2UhWXo_7pqTsqjpPNKK4lN-qerNwGcXcAFUwY9YzLzrtvOJGWDujUiDem9VTl2TGchu-Npym0k-iAm0P8lEf6NKXP5J8U-o8QlkIy6Vd-xeiDjIZsJWjtMwiqUzFpKPCXMiHB339yUSNdWLlGrBsqjWo-jAkxqOSLX1dUD5TBplcFtUV5dGwNqKB1D98vhWQx0Ig3NmDvj-oDyd6wYymGurvKTRpYR2rt7c48-br5_ftQknm1xkP8cqEaAHmb1dHjEU0kMbX2ODHS3IdjPu4bHs0Y7yWy-nGurXVKgAjbQ5RCTSc5zoPnn0Egkq344Brko_gVcY5bV9mSdaHHxogCBlI5aWkUen4zR3vXUgJtmCIFw==",
+    "price": 17180,
     "rocket": true,
-    "src": "search:불화주석 치약"
+    "src": "search:센서티비티 앤 검케어 치약"
+   },
+   {
+    "name": "센소다인 리페어 앤 프로텍트 치약",
+    "url": "https://link.coupang.com/a/jXG1ysggOi",
+    "image": "https://ads-partners.coupang.com/image1/wGyEcXmbYYcTr-xHwNVpyfUFnO9OklLFap-IoNizZ7gZx5W4eLRONahDoawMgbhEJJrCH76gdNiXI5THSJ3LisUARHpmiwDsg9D4W1M7RE2nxyXyRfxftwFy6OaWT9MZZPd1MvzVIud0In5ygOaGK4_ye8ps2_JsMeEvhQCe40LFDCNMGZvv3VCYwK9VHFFHa8f2R7F0ais4rwFuP8Dl-9IkLhw8JcKLnv65NME0ZU6L5XtE7KzsXIMaf5-hqzTJi2shL0mNu7f6wDDruRKneoMYtmWjgfIDydoYVsUzzt0jOwDUPmrgglhwIBT69NfZoa8jp1KBxnF3LeXU-urafKpeyidpmrlCy2ogx6X4ZH3DjOHuKIE1C94Y2fZmPwxHId5RReaN3uz0vHSawRyiyCQ6wYh-ydW_ZMn_QadGcB-UZ4v3DNLYmaNzynDNp4Cutckz7UlY209_8nFp4C9RuK6pgYBcrBOrGvRzPTYyajjj4D9U7Jd7eS6m4kSD0LYjR22vuRHnj8_j_GLZOMjPjqKaIMxPBzKBEa8=",
+    "price": 15200,
+    "rocket": true,
+    "src": "search:리페어 앤 프로텍트 치약"
    },
    {
     "name": "Crest (크레스트), Pro-Health, Clean Mint, 3팩, 1세트",
@@ -37119,29 +37127,21 @@
     "price": 24500,
     "rocket": false,
     "src": "search:크레스트 프로헬스 치약"
-   },
-   {
-    "name": "Crest 크레스트 프로헬스 검 디톡시파이 얼티밋 클린 치약",
-    "url": "https://link.coupang.com/a/jWSk9r89Po",
-    "image": "https://ads-partners.coupang.com/image1/Wa5eIKuUuuD01l9VWZmt5zP2mOa4XFxqheUv0q486qTpeVpGkUVHfu4z1Djc88CDz1ttqU7q7dU2pAhTHOILoZp7YezAN-qFiSMgMnVIzZ85-fTacTlwKnoR6Z6JAII9f_bqLKdzv_yoVZPeLbP4QHCv04o-pmrv07NqU8_GquQ7VS7cn5IK_jZ5WlU1d6BkMuQF2T_kDxNK_glyBj0eL3HVd_vkSIQS4JGVhG8NYKVvR73YjNKadxBPtreoqnEsvpjFs2Y63xRdgB3rUiTqd_6E4riclKhpEAcdy54hZ3ZBqbom5-Wl0bhP6f-ETrN9fiFWi0mYqQLdRwu7oW-BZpZxjZo9PVOCkK137oqlFsOnjYBm8sOMt93oWtNox6v9s36EfoNuUKuMC57EjwsBrDpn-31yEFHVkGYo_wghkxyOZ-wLAoZbWDi77OqVYbnTaJJKRbMryngaQR5ibwxlwj1mlq6F6AdsuXjj0b-uAdadIxXc1ka4tE_xKyfObg_hkKjhsDiB-ITzbwZ11JjSkT5aASs44V1extpLmN6nLMbjhcg6cs9Bp5WFOA==",
-    "price": 47000,
-    "rocket": false,
-    "src": "search:크레스트 프로헬스 치약"
    }
   ],
   "order": "fixed",
   "guide": null,
   "og": [
    "양치할 때 피가 난다면",
-   "치약에 불화주석이 들었는지"
+   "불화주석이 든 치약"
   ],
   "rule": {
    "queries": [],
    "all": [],
    "any": [
-    "(센소다인.*검 ?케어|(Crest|크레스트|크래스트).*(Pro-?Health|프로 ?헬스)).*|치약.*검 ?케어"
+    "센소다인.*(검 ?케어|리페어).*치약|Crest.*Clean Mint"
    ],
-   "not": "키즈|어린이|파로돈탁스|7개"
+   "not": "7개|키즈|어린이"
   },
   "seo": "양치할 때 잇몸 피, 불화주석 치약 연구와 고르는 법",
   "kind": "life"

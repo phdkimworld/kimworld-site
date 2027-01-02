@@ -916,6 +916,9 @@ _fb = _hb.find_box(_hb.post_list(), [])
 _ix = _js.loads(_re.search(r'id="fdix">(.*?)</script>', _fb).group(1))
 _nz = lambda x: _re.sub(r"[\s·,()\-]", "", (x or "").lower())
 check('id="fdq"' in _fb and len(_ix) == len(_hb.post_list()), "홈 찾기 상자: 글 맞춤 페이지가 모두 색인에")
+_sn = _js.loads((SRC / "health/seen.json").read_text(encoding="utf-8"))
+check(1 <= len(_sn) <= 8 and len({x["slug"] for x in _sn}) == len(_sn) and all(x["slug"] in _tl for x in _sn) and _hb.seen_box(_hb.post_list()).count('<a href="p/') == len(_sn),
+      "대문 '글·영상에서 본 제품' 칸: 8개까지, 모두 있는 페이지")
 _miss = [s_ for s_, d_, _ in _hb.post_list() if not any(x["u"] == f"p/{s_}/" and all(_nz(t) in _nz(x["t"] + " " + x["w"]) for t in _hb.find_q(d_).split()) for x in _ix)]
 check(not _miss, f"영상에서 안내할 찾는 말(find_q)로 자기 페이지가 찾아짐 {_miss[:3]}")
 

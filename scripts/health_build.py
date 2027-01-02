@@ -995,6 +995,22 @@ def find_q(d: dict) -> str:
 
 # 12-03 운영자 "쇼츠나 릴스처럼 링크 안 눌리는 경우엔 바이오 링크로 유도하고 거기서 뭘 검색해야 방금 본 케이스를 찾을 수 있는지 안내":
 # 홈 맨 위 찾기 상자 — 글 맞춤 페이지·성분 가이드를 단어로 찾음(띄어쓰기·대소문자 무시, ?q= 로 바로 찾기)
+# 2027-01-02 운영자 "알아서 처리"(대문 "글·영상에서 본 제품" 칸 승인): 영상·네이버·인스타에서 대문으로 온 분이 찾기 전에 바로 누르는 칸.
+# health/seen.json 을 새 영상이 나갈 때 고친다(앞이 최신, 8개까지).
+def seen_box(posts) -> str:
+    f = ROOT / "health/seen.json"
+    dd = {s_ for s_, _, _ in posts}
+    xs = [x for x in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else []) if x["slug"] in dd][:8]
+    if not xs:
+        return ""
+    return ('<section class="sn" id="seen"><h2>글·영상에서 본 제품</h2><div class="sng">'
+            + "".join(f'<a href="p/{x["slug"]}/">{esc(x["label"])}<small>제품 보기</small></a>' for x in xs)
+            + '</div><style>.sn{margin:14px 0 6px}.sn h2{margin:0 0 8px;font-size:19px}.sng{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}'
+              '@media(min-width:720px){.sng{grid-template-columns:repeat(4,minmax(0,1fr))}}'
+              '.sng a{display:block;padding:11px 12px;border-radius:12px;border:1.5px solid #00704A;background:#fff;color:#141414;text-decoration:none;font-weight:800;font-size:15px;line-height:1.35;word-break:keep-all}'
+              '.sng small{display:block;margin-top:3px;font-weight:600;font-size:13px;color:#00704A}</style></section>')
+
+
 def find_box(posts, guides) -> str:
     ix = [{"t": d["title"], "w": find_words(s_, d), "u": f"p/{s_}/", "n": len(d["items"])} for s_, d, _ in posts]
     ix += [{"t": f'{g["name"]} 성분 가이드', "w": g["name"] + " " + str(g.get("aka") or ""), "u": f'guide/{g["slug"]}/', "n": 0} for g in guides if g.get("slug") and g.get("name")]
@@ -2088,7 +2104,7 @@ def build(c: dict, cat: dict, out: Path) -> int:
         if ks:
             more = f"shop/{t}/" if gr else (f"guide/{gds[0]}/" if gds else f"p/#t-{t}")
             tiles.append(f'<button type="button" data-t="{t}" data-m="{more}" data-ks="{esc(json.dumps(ks, ensure_ascii=False))}">{esc(lab)}<small>{esc(hint)}</small></button>')
-    home = [find_box(_posts, guides), '<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
+    home = [seen_box(_posts), find_box(_posts, guides), '<section class="qz" id="quiz"><h1>어디가 신경 쓰이세요?</h1><p class="qs">하나만 누르시면 바로 아래에 맞는 제품이 나옵니다.</p>'
             f'<div class="qo">{"".join(tiles)}</div>'
             '<div class="qp" hidden><h2></h2><div class="qpp"></div><div class="qi"></div><div class="grid" data-sub="quiz"></div><p class="qn"></p><a class="qm" href="shop/"></a></div>'
             + '<div id="qtpl" data-src="quiz-t.txt" hidden></div></section>']
