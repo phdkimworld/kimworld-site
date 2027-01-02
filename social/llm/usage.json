@@ -87,13 +87,13 @@
     "hwcomments": {
      "cache_read": 0,
      "cache_write": 0,
-     "calls": 7,
-     "in": 31686,
-     "out": 3097,
-     "usd": 0.188684
+     "calls": 8,
+     "in": 36520,
+     "out": 3513,
+     "usd": 0.21634
     }
    },
-   "usd": 0.188684
+   "usd": 0.21634
   }
  }
 }
