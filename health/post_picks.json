@@ -19184,7 +19184,10 @@
    "any": [
     "호박씨 ?오일|호박씨유|펌킨 ?씨드 ?오일|Pumpkin Seed Oil"
    ],
-   "not": "추출물|기름|ml|박스|2개|3개|세트|180"
+   "not": "추출물|기름|ml|박스|2개|3개|세트|180",
+   "done": [
+    "호박씨 오일 소프트젤"
+   ]
   }
  },
  "thyroid-antibody-positive-worry-story": {
