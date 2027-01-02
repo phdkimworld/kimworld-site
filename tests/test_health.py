@@ -167,6 +167,9 @@ def test_shorten_links():
     assert a["url"] == "https://link.coupang.com/a/x1" and "/re/" in b["url"]
     cat["products"]["omega3"] = [{"name": "가", "url": L % 1}]
     assert hb.shorten(cat, {}, "", "", maker) == 1 and len(calls) == 1
+    cat = {"products": {"omega3": [{"name": "가", "url": L % 1, "seen": "2027-01-01"}, {"name": "나", "url": L % 9, "seen": "2027-01-01"}, {"name": "다", "url": L % 8, "seen": "2027-01-02"}]}}
+    hb.shorten(cat, {}, "", "", maker, today="2027-01-02")
+    assert [p["name"] for p in cat["products"]["omega3"]] == ["가", "다"]
 
 
 def test_threads_post():

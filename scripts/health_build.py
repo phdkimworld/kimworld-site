@@ -214,9 +214,10 @@ def merge(new: list[dict], old: list[dict], today: str, keep: int, days: int) ->
     return out[:keep]
 
 
-def shorten(cat: dict, subs: dict, access: str, secret: str, maker=None, limit: int = 120) -> int:
+def shorten(cat: dict, subs: dict, access: str, secret: str, maker=None, limit: int = 200, today: str = "") -> int:
     """2027-01-02 운영자 "나머지도 알아서 바꿔": 검색이 주는 긴 주소(/re/AFFSDP)는 눌러도 쿠팡 집계에 거의 안 잡혀 단축 링크(/a/)로 바꾼다.
-    한 번 만든 것은 cat["short"] 에 남겨 다시 쓴다. 못 만든 상품은 긴 주소 그대로 둔다."""
+    한 번 만든 것은 cat["short"] 에 남겨 다시 쓴다. 같은 묶음에서 다른 상품은 됐는데 못 만든 상품은
+    판매가 끝난 것으로 보고, 오늘(today) 검색에 잡힌 것이 아니면 진열에서 뺀다."""
     if maker is None:
         from yt_shop import deeplink as maker
     old, use, todo = cat.get("short") or {}, {}, {}
@@ -238,7 +239,11 @@ def shorten(cat: dict, subs: dict, access: str, secret: str, maker=None, limit: 
                 break
             asked += 10
             try:
-                got.update(maker(need[i:i + 10], subs.get(slug) or "hmguide", access, secret))
+                r = maker(need[i:i + 10], subs.get(slug) or "hmguide", access, secret)
+                got.update(r)
+                if r and today:
+                    gone = {id(p) for u in need[i:i + 10] if u not in r for p in d[u] if p.get("seen") != today}
+                    cat["products"][slug] = [p for p in cat["products"][slug] if id(p) not in gone]
             except Exception as e:
                 print(f"::warning title=김박사 건강몰::단축 링크 실패 {type(e).__name__}")
             time.sleep(0 if maker.__module__ != "yt_shop" else 2)
@@ -292,7 +297,7 @@ def fetch(c: dict, searcher=None, getter=get) -> dict:
     if ok:
         cat["updated"] = now
     if searcher is None and getter is get:
-        print(f"단축 링크로 바꿈 {shorten(cat, {g['slug']: g['sub'] for g in c.get('guides') or []}, access, secret)}개")
+        print(f"단축 링크로 바꿈 {shorten(cat, {g['slug']: g['sub'] for g in c.get('guides') or []}, access, secret, today=today)}개")
     CAT.parent.mkdir(parents=True, exist_ok=True)
     CAT.write_text(json.dumps(cat, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"::notice title=김박사 건강몰::받은 칸 {ok} · 베스트 {len(cat.get('best') or [])} · 성분 {len(prods)}/{len(c.get('guides') or [])}")
