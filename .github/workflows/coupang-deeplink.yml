@@ -30,14 +30,21 @@ jobs:
         run: |
           pip install -q pyyaml
           python3 - <<'PY'
-          import os, re, sys
+          import os, re, sys, time
           sys.path.insert(0, "scripts")
           import yt_shop as ys
           sid = re.sub(r"[^A-Za-z0-9]", "", os.environ["SUBID"])[:20]
-          urls = [u.strip() for u in os.environ["URLS"].split(",") if u.strip().startswith("https://www.coupang.com/")][:10]
+          urls = [u.strip() for u in os.environ["URLS"].split(",") if u.strip().startswith("https://www.coupang.com/")][:60]
           if not sid or not urls:
               print("::error title=쿠팡 단축 링크::하위 ID 또는 www.coupang.com 주소 없음"); sys.exit(1)
-          m = ys.deeplink(urls, sid, os.environ["COUPANG_ACCESS_KEY"].strip(), os.environ["COUPANG_SECRET_KEY"].strip())
-          for u in urls:
-              print(f"::notice title=단축 링크 {sid}::{u} -> {m.get(u, '실패')}")
+          ak, sk = os.environ["COUPANG_ACCESS_KEY"].strip(), os.environ["COUPANG_SECRET_KEY"].strip()
+          # 주석은 한 단계에 10개까지만 남아 10개씩 묶어 한 주석에 여러 줄(%0A)로 적는다
+          for k in range(0, len(urls), 10):
+              part = urls[k:k + 10]
+              try:
+                  m = ys.deeplink(part, sid, ak, sk)
+              except Exception as e:
+                  print(f"::warning title=단축 링크 {sid}::{k // 10 + 1}번째 묶음 실패 {type(e).__name__}"); m = {}
+              print(f"::notice title=단축 링크 {sid}::" + "%0A".join(f"{u} -> {m.get(u, '실패')}" for u in part))
+              time.sleep(3)
           PY
